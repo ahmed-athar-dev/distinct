@@ -28,13 +28,13 @@ let list = paramSubj ? res.resources.filter(r => r.subjects.includes(paramSubj))
 
 app.innerHTML = `
   <h2>المكتبة الذكية</h2>
-  <p class="sub">مصادر حقيقية متحقق من روابطها بتاريخ مسجل. ${paramSubj ? 'مصفاة على: ' + subjName(paramSubj) + ' — <a href="library.html">إلغاء التصفية</a>' : ''}</p>
+  <p class="sub">مصادر حقيقية بنوعي تحقق موضحين على كل بطاقة: «تحقق مباشر» فُتح الرابط وطابق العنوان، و«تحقق عبر الفهارس» أكدته فهارس البحث لأن الرابط محمي ضد الروبوتات. ${paramSubj ? 'مصفاة على: ' + subjName(paramSubj) + ' — <a href="library.html">إلغاء التصفية</a>' : ''}</p>
   <div class="grid c2" id="list">
     ${list.map(r => `
       <div class="card">
         <div class="between" style="margin-bottom:8px">
           <span class="chip info">${r.type}</span>
-          <span class="chip ok small"><i data-lucide="badge-check"></i> تحقق ${r.verified_at}</span>
+          <span class="chip ${r.verified === 'fetched' ? 'ok' : 'info'} small"><i data-lucide="badge-check"></i> ${r.verified === 'fetched' ? 'تحقق مباشر' : 'تحقق عبر الفهارس'} ${r.verified_at}</span>
         </div>
         <h3 style="font-size:17px;margin-bottom:6px">${r.title}</h3>
         <p class="muted small" style="margin-bottom:10px">${r.description}</p>
