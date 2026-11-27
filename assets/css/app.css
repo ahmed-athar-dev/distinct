@@ -127,7 +127,7 @@ h1,h2,h3,h4{line-height:1.35;font-weight:800}
 [data-theme="dark"] .bottomnav a.active{color:var(--cyan-400)}
 .bottomnav .lucide{width:22px;height:22px}
 @media(min-width:900px){.bottomnav{display:none}}
-body{padding-bottom:76px}
+body{padding-bottom:96px}
 @media(min-width:900px){body{padding-bottom:0}}
 
 /* ---------- sidebar layout ---------- */
@@ -177,6 +177,10 @@ body{padding-bottom:76px}
 .field label{font-weight:700;font-size:14px}
 .field select,.field input,.field textarea{font-family:var(--font-ar);font-size:15px;color:var(--text);
   background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-btn);padding:11px 14px;outline:none;width:100%}
+form.stack input:not([type=checkbox]),form.stack select,form.stack textarea{font-family:var(--font-ar);font-size:15px;color:var(--text);
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-btn);padding:11px 14px;outline:none}
+form.stack input:focus,form.stack select:focus{border-color:var(--indigo-500)}
+[data-theme="dark"] input[type="date"]{color-scheme:dark}
 .field select:focus,.field input:focus{border-color:var(--indigo-500)}
 
 /* ---------- misc ---------- */
