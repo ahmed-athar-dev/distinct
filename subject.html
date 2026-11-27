@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المادة — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
+import { getCurriculum, getQuizzes, findSubject } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('subjects.html');
+const cur = await getCurriculum();
+const qz = await getQuizzes();
+const id = new URLSearchParams(location.search).get('subject');
+const found = id && findSubject(cur, id);
+const app = document.getElementById('app');
+
+if (!found) {
+  app.innerHTML = emptyState('circle-alert', 'المادة غير موجودة', 'تحقق من الرابط أو عد لصفحة المواد.') +
+    `<div style="text-align:center"><a class="btn ghost" href="subjects.html">كل المواد</a></div>`;
+} else {
+  const { stage, track, subject } = found;
+  const mastery = store.getMastery();
+  const placement = qz.quizzes.find(q => q.subjectId === subject.id && q.placement);
+  const statusChip = t => {
+    const m = mastery[t.id];
+    if (!m) return '<span class="chip">لم يُقيَّم</span>';
+    return m.status === 'mastered' ? `<span class="chip ok">متقن ${m.pct}%</span>`
+         : m.status === 'review' ? `<span class="chip warn">يحتاج مراجعة ${m.pct}%</span>`
+         : `<span class="chip info">قيد التعلم ${m.pct}%</span>`;
+  };
+  app.innerHTML = `
+    <div class="row" style="margin-bottom:8px">
+      <span class="subject-icon" style="background:linear-gradient(135deg,${subject.color},${subject.color2})"><i data-lucide="${subject.icon}"></i></span>
+      <div>
+        <h2>${subject.name}</h2>
+        <p class="muted small">${stage.name} · ${track.name}</p>
+      </div>
+    </div>
+    <div class="row" style="margin-bottom:24px;flex-wrap:wrap">
+      ${placement ? `<a class="btn sm teal" href="quiz.html?quiz=${placement.id}"><i data-lucide="target"></i> اختبار تحديد المستوى</a>` : ''}
+      <a class="btn sm ghost" href="map.html?subject=${subject.id}"><i data-lucide="git-fork"></i> خريطة المعرفة</a>
+      <a class="btn sm ghost" href="library.html?subject=${subject.id}"><i data-lucide="library"></i> مصادر المادة</a>
+    </div>
+    ${(subject.topics || []).map(t => `
+      <div class="card" style="margin-bottom:16px">
+        <div class="between" style="margin-bottom:12px">
+          <h3 style="font-size:18px">${t.name}</h3>${statusChip(t)}
+        </div>
+        <div class="stack">
+          ${(t.lessons || []).map(l => {
+            const quiz = qz.quizzes.find(q => q.lessonId === l.id);
+            return `<div class="between" style="padding:12px 14px;border:1px solid var(--border);border-radius:12px">
+              <div>
+                <a href="lesson.html?lesson=${l.id}" style="color:var(--text);font-weight:700">${l.title}</a>
+                <div class="muted small">${l.minutes} دقيقة${l.requires?.length ? ' · يتطلب دروسًا سابقة' : ''}</div>
+              </div>
+              <div class="row">
+                ${quiz ? `<a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبار</a>` : ''}
+                <a class="btn sm" href="lesson.html?lesson=${l.id}">ادرس</a>
+              </div>
+            </div>`;
+          }).join('')}
+        </div>
+      </div>`).join('')}`;
+}
+refreshIcons();
+</script>
+</body>
+</html>
