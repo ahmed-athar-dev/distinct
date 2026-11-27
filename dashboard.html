@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحتي — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, subjectCard } from './assets/js/ui.js';
+import { getCurriculum, findSubject, findLesson } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('dashboard.html');
+const cur = await getCurriculum();
+const profile = store.getProfile();
+const results = store.getResults();
+const mastery = store.getMastery();
+const plan = store.getPlanner();
+const favs = store.getFavs();
+const app = document.getElementById('app');
+
+const stage = cur.stages.find(s => s.id === profile?.stageId);
+const track = stage?.tracks.find(t => t.id === profile?.trackId);
+const mySubjects = (track?.subjects || []).filter(s => profile?.subjects?.includes(s.id));
+const mastered = Object.values(mastery).filter(m => m.status === 'mastered').length;
+const reviewed = Object.values(mastery).filter(m => m.status === 'review').length;
+const nextExam = [...plan.exams].filter(e => new Date(e.date) >= new Date()).sort((a, b) => new Date(a.date) - new Date(b.date))[0];
+const daysLeft = iso => Math.ceil((new Date(iso) - Date.now()) / 86400000);
+const todaySessions = plan.sessions.filter(s => s.weekday === new Date().getDay());
+
+// توصية: أضعف موضوع يحتاج مراجعة ثم أول درس غير مختبر
+let rec = null;
+const weak = Object.entries(mastery).filter(([, m]) => m.status === 'review').sort((a, b) => a[1].pct - b[1].pct)[0];
+if (weak) {
+  for (const s of cur.stages) for (const t of s.tracks) for (const sub of t.subjects)
+    for (const tp of sub.topics || []) if (tp.id === weak[0])
+      rec = { title: 'راجع وحدة «' + tp.name + '»', href: 'subject.html?subject=' + sub.id, why: 'نسبتك فيها ' + weak[1].pct + '%' };
+} else if (mySubjects.length) {
+  outer: for (const sub of mySubjects) for (const tp of sub.topics || []) for (const l of tp.lessons || [])
+    if (!results.some(r => r.lessonId === l.id)) { rec = { title: 'ابدأ درس «' + l.title + '»', href: 'lesson.html?lesson=' + l.id, why: sub.name + ' — لم تختبره بعد' }; break outer; }
+}
+
+app.innerHTML = `
+  <div class="between" style="margin-bottom:6px">
+    <h2>أهلًا ${profile?.name ? 'بك يا ' + profile.name : 'بك'} في لوحتك</h2>
+  </div>
+  <p class="sub">${stage ? stage.name + (track ? ' · ' + track.name : '') : ''}${profile?.goal ? ' · الهدف: ' + profile.goal : ''}</p>
+
+  <div class="grid c4" style="margin-bottom:20px">
+    <div class="card" style="text-align:center"><div class="stat-v">${results.length}</div><div class="muted small">اختبارًا مكتملًا</div></div>
+    <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--success)">${mastered}</div><div class="muted small">موضوعًا متقنًا</div></div>
+    <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--warning)">${reviewed}</div><div class="muted small">يحتاج مراجعة</div></div>
+    <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--cyan-500)">${nextExam ? daysLeft(nextExam.date) : '—'}</div><div class="muted small">${nextExam ? 'يومًا على ' + nextExam.title : 'لا امتحانات قادمة'}</div></div>
+  </div>
+
+  ${rec ? `<div class="notice" style="margin-bottom:20px;border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.07)"><i data-lucide="compass" style="color:var(--cyan-500)"></i><div><strong>توصيتك الآن:</strong> <a href="${rec.href}">${rec.title}</a> <span class="muted">(${rec.why})</span></div></div>` : ''}
+
+  <div class="grid c2" style="align-items:start">
+    <div>
+      <h3 style="margin-bottom:12px">موادك</h3>
+      <div class="grid" style="grid-template-columns:1fr;gap:12px">
+        ${mySubjects.length ? mySubjects.map(s => subjectCard(s)).join('') : '<p class="muted small">لم تختر مواد — <a href="onboarding.html">عدّل مسارك</a></p>'}
+      </div>
+      <h3 style="margin:20px 0 12px">جلسات اليوم</h3>
+      ${todaySessions.length ? todaySessions.map(s => `<div class="card row" style="margin-bottom:8px"><i data-lucide="${s.done ? 'check-circle-2' : 'circle'}"></i><span style="${s.done ? 'text-decoration:line-through;opacity:.6' : ''}">${s.title} (${s.mins} دقيقة)</span></div>`).join('') : '<p class="muted small">لا جلسات اليوم — <a href="planner.html">نظم أسبوعك</a></p>'}
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px">المفضلة</h3>
+      ${favs.length ? favs.map(f => `<a class="card hover row" style="margin-bottom:8px;color:var(--text)" href="${f.kind === 'lesson' ? 'lesson.html?lesson=' + f.id : '#'}"><i data-lucide="bookmark-check"></i><span><strong>${f.title}</strong> <span class="muted small">· ${f.subject || ''}</span></span></a>`).join('') : '<p class="muted small">احفظ دروسًا بنجمة المفضلة من صفحة الدرس.</p>'}
+      <h3 style="margin:20px 0 12px">اختصارات</h3>
+      <div class="grid" style="grid-template-columns:1fr 1fr;gap:10px">
+        <a class="btn ghost sm" href="quiz.html"><i data-lucide="clipboard-check"></i> اختبار</a>
+        <a class="btn ghost sm" href="results.html"><i data-lucide="chart-no-axes-combined"></i> تحليلي</a>
+        <a class="btn ghost sm" href="map.html"><i data-lucide="git-fork"></i> خريطة المعرفة</a>
+        <a class="btn ghost sm" href="library.html"><i data-lucide="library"></i> المكتبة</a>
+        <a class="btn ghost sm" href="teachers.html"><i data-lucide="users"></i> المدرسون</a>
+        <a class="btn ghost sm" href="settings.html"><i data-lucide="settings"></i> الإعدادات</a>
+      </div>
+    </div>
+  </div>`;
+refreshIcons();
+</script>
+</body>
+</html>
