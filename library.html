@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المكتبة — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState, toast } from './assets/js/ui.js';
+import { getResources, getCurriculum, findSubject } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('library.html');
+const res = await getResources();
+const cur = await getCurriculum();
+const app = document.getElementById('app');
+const paramSubj = new URLSearchParams(location.search).get('subject');
+
+const subjName = id => findSubject(cur, id)?.subject.name || id;
+let list = paramSubj ? res.resources.filter(r => r.subjects.includes(paramSubj)) : res.resources;
+
+app.innerHTML = `
+  <h2>المكتبة الذكية</h2>
+  <p class="sub">مصادر حقيقية متحقق من روابطها بتاريخ مسجل. ${paramSubj ? 'مصفاة على: ' + subjName(paramSubj) + ' — <a href="library.html">إلغاء التصفية</a>' : ''}</p>
+  <div class="grid c2" id="list">
+    ${list.map(r => `
+      <div class="card">
+        <div class="between" style="margin-bottom:8px">
+          <span class="chip info">${r.type}</span>
+          <span class="chip ok small"><i data-lucide="badge-check"></i> تحقق ${r.verified_at}</span>
+        </div>
+        <h3 style="font-size:17px;margin-bottom:6px">${r.title}</h3>
+        <p class="muted small" style="margin-bottom:10px">${r.description}</p>
+        <p class="small" style="margin-bottom:12px"><strong>الجهة:</strong> ${r.org} · <strong>اللغة:</strong> ${r.language} · <strong>الموثوقية:</strong> ${r.reliability}</p>
+        <div class="row">
+          <a class="btn sm" href="${r.url}" target="_blank" rel="noopener"><i data-lucide="external-link"></i> فتح المصدر</a>
+          <button class="btn sm ghost" data-report="${r.id}"><i data-lucide="flag"></i> إبلاغ عن رابط</button>
+        </div>
+      </div>`).join('') || emptyState('library', 'لا مصادر لهذه التصفية بعد', '')}
+  </div>
+  <div class="card" style="margin-top:22px">
+    <h3 style="margin-bottom:8px"><i data-lucide="inbox"></i> بلاغاتك المسجلة</h3>
+    <div id="reports">${renderReports()}</div>
+    <p class="muted small" style="margin-top:8px">تُحفظ البلاغات على جهازك الآن، وتُرفع للمراجعة عند تفعيل لوحة الإدارة (خطة المراحل).</p>
+  </div>`;
+
+function renderReports() {
+  const reps = store.getReports();
+  if (!reps.length) return '<p class="muted small">لا بلاغات.</p>';
+  return reps.map(r => `<div class="between small" style="padding:8px;border:1px solid var(--border);border-radius:10px;margin-bottom:6px">
+    <span>${r.title}</span><span class="chip warn">${r.status}</span></div>`).join('');
+}
+
+document.querySelectorAll('[data-report]').forEach(b => b.addEventListener('click', () => {
+  const r = res.resources.find(x => x.id === b.dataset.report);
+  store.addReport({ resourceId: r.id, title: r.title, url: r.url });
+  toast('سُجل البلاغ للمراجعة — شكرًا');
+  document.getElementById('reports').innerHTML = renderReports();
+}));
+refreshIcons();
+</script>
+</body>
+</html>
