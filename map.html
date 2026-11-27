@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خريطة المعرفة — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
+import { getCurriculum } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('subjects.html');
+const cur = await getCurriculum();
+const app = document.getElementById('app');
+const mastery = store.getMastery();
+const paramSubj = new URLSearchParams(location.search).get('subject');
+
+const subjects = [];
+for (const s of cur.stages) for (const t of s.tracks) for (const sub of t.subjects)
+  if ((sub.topics || []).some(tp => (tp.lessons || []).length)) subjects.push(sub);
+
+const subj = subjects.find(s => s.id === paramSubj) || subjects[0];
+
+function topicStatus(topic) {
+  // حالة الموضوع من دروسه: الأقوى بين دروسه بحسب نتائج الموضوع
+  const m = mastery[topic.id];
+  return m ? m.status : 'locked';
+}
+const label = { mastered: 'أتقنته', current: 'تتعلمه الآن', review: 'يحتاج مراجعة', locked: 'لم يُقيَّم بعد' };
+
+app.innerHTML = `
+  <h2>خريطة المعرفة</h2>
+  <p class="sub">العلاقة بين الدروس وحالتك فيها — تُبنى من نتائج اختباراتك الفعلية.</p>
+  <div class="row" style="margin-bottom:18px;flex-wrap:wrap">
+    ${subjects.map(s => `<a class="chip ${s.id === subj.id ? 'info' : ''}" style="padding:8px 16px" href="map.html?subject=${s.id}">${s.name}</a>`).join('')}
+  </div>
+  <div class="row" style="margin-bottom:18px;flex-wrap:wrap;gap:14px">
+    ${Object.entries(label).map(([k, v]) => `<span class="small muted"><span class="knode ${k}" style="display:inline-block;padding:2px 10px;font-size:12px;cursor:default"></span> ${v}</span>`).join('')}
+  </div>
+  <div class="stack">
+    ${(subj.topics || []).map(t => `
+      <div class="card">
+        <div class="between" style="margin-bottom:10px">
+          <h3 style="font-size:17px">${t.name}</h3>
+          <span class="chip ${topicStatus(t) === 'mastered' ? 'ok' : topicStatus(t) === 'review' ? 'warn' : topicStatus(t) === 'current' ? 'info' : ''}">${label[topicStatus(t)]}</span>
+        </div>
+        <div class="kmap">
+          ${(t.lessons || []).map((l, i) => {
+            const m = mastery[t.id];
+            const cls = m ? m.status : 'locked';
+            const reqNames = (l.requires || []).length ? ` title="يتطلب دروسًا سابقة"` : '';
+            return `${i ? '<span class="karrow">←</span>' : ''}<a class="knode ${cls}"${reqNames} href="lesson.html?lesson=${l.id}">${l.title}</a>`;
+          }).join('')}
+        </div>
+      </div>`).join('')}
+  </div>
+  <p class="muted small" style="margin-top:14px">الحالة تتحدث تلقائيًا من نتائجك. موضوع بلا اختبارات يظهر «لم يُقيَّم» — <a href="quiz.html">خذ اختبارًا</a> لتحديث الخريطة.</p>`;
+refreshIcons();
+</script>
+</body>
+</html>
