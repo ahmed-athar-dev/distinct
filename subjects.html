@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المواد — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section">
+  <h2 id="title">المواد</h2>
+  <p class="sub" id="subtitle"></p>
+  <div class="grid c3" id="list"></div>
+</main>
+<script type="module">
+import { boot, refreshIcons, subjectCard, emptyState } from './assets/js/ui.js';
+import { getCurriculum } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('subjects.html');
+const cur = await getCurriculum();
+const params = new URLSearchParams(location.search);
+const profile = store.getProfile();
+const stageId = params.get('stage') || profile?.stageId;
+
+const stage = cur.stages.find(s => s.id === stageId) || cur.stages[0];
+document.getElementById('title').textContent = 'مواد: ' + stage.name;
+document.getElementById('subtitle').textContent = `${stage.country} · ${stage.curriculum}`;
+
+const subs = stage.tracks.flatMap(t => t.subjects.map(s => ({...s, trackName: t.name})));
+document.getElementById('list').innerHTML = subs.length
+  ? subs.map(s => subjectCard(s, `<span class="chip" style="margin-top:10px">${s.trackName}</span>`)).join('')
+  : emptyState('book-open', 'مواد هذه المرحلة قيد الإضافة', 'جرّب مرحلة التوجيهي أو التعليم الجامعي حيث يتوفر محتوى الآن.');
+refreshIcons();
+</script>
+</body>
+</html>
