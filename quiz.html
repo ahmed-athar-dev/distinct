@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الاختبارات — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" style="max-width:720px" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState, md } from './assets/js/ui.js';
+import { getQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('quiz.html');
+const qz = await getQuizzes();
+const cur = await getCurriculum();
+const app = document.getElementById('app');
+const quizId = new URLSearchParams(location.search).get('quiz');
+
+function subjName(id) { return findSubject(cur, id)?.subject.name || id; }
+
+if (!quizId) {
+  // قائمة الاختبارات المتاحة
+  const groups = {};
+  for (const q of qz.quizzes) (groups[q.subjectId] ||= []).push(q);
+  app.innerHTML = `<h2>الاختبارات</h2><p class="sub">تصحيح فوري مع شرح لكل سؤال — النتائج تغذي تحليل مستواك.</p>` +
+    Object.entries(groups).map(([sid, qs]) => `
+      <h3 style="margin:18px 0 10px">${subjName(sid)}</h3>
+      <div class="stack">${qs.map(q => `
+        <a class="card hover between" href="quiz.html?quiz=${q.id}">
+          <div><strong>${q.title}</strong><div class="muted small">${q.questions.length} أسئلة${q.placement ? ' · تحديد مستوى' : ''}</div></div>
+          <span class="btn sm">ابدأ</span>
+        </a>`).join('')}</div>`).join('');
+  refreshIcons();
+} else {
+  const quiz = qz.quizzes.find(q => q.id === quizId);
+  if (!quiz) { app.innerHTML = emptyState('circle-alert', 'الاختبار غير موجود', ''); refreshIcons(); }
+  else runQuiz(quiz);
+}
+
+function runQuiz(quiz) {
+  let i = 0, picked = null, answered = false;
+  const answers = [];
+
+  function render() {
+    const q = quiz.questions[i];
+    const choices = q.type === 'tf' ? ['صح', 'خطأ'] : q.choices;
+    app.innerHTML = `
+      <div class="between" style="margin-bottom:14px">
+        <h2 style="font-size:20px">${quiz.title}</h2>
+        <span class="chip info">سؤال ${i + 1} / ${quiz.questions.length}</span>
+      </div>
+      <div class="progress" style="margin-bottom:20px"><span style="width:${(i / quiz.questions.length) * 100}%"></span></div>
+      <div class="card">
+        <p style="font-size:17px;font-weight:700;margin-bottom:18px">${md(q.body)}</p>
+        <div class="stack" id="choices">
+          ${choices.map((c, k) => `<button class="choice" data-k="${k}"><span class="dot"></span><span>${md(c)}</span></button>`).join('')}
+        </div>
+        <div id="explain" style="margin-top:14px"></div>
+        <div class="between" style="margin-top:18px">
+          <span class="muted small">${subjName(quiz.subjectId)}</span>
+          <button class="btn" id="next" disabled>${i + 1 === quiz.questions.length ? 'إنهاء وعرض النتيجة' : 'التالي'}</button>
+        </div>
+      </div>`;
+    refreshIcons();
+
+    document.querySelectorAll('.choice').forEach(btn => btn.addEventListener('click', () => {
+      if (answered) return;
+      answered = true;
+      picked = +btn.dataset.k;
+      const q = quiz.questions[i];
+      const correctIdx = q.type === 'tf' ? (q.answer ? 0 : 1) : q.answer;
+      const ok = picked === correctIdx;
+      answers.push({ qId: q.id, correct: ok });
+      document.querySelectorAll('.choice').forEach(b => {
+        const k = +b.dataset.k;
+        if (k === correctIdx) { b.classList.add('correct'); b.querySelector('.dot').innerHTML = '<i data-lucide="check"></i>'; }
+        else if (k === picked) { b.classList.add('wrong'); b.querySelector('.dot').innerHTML = '<i data-lucide="x"></i>'; }
+      });
+      document.getElementById('explain').innerHTML =
+        `<div class="explain"><strong>${ok ? 'إجابة صحيحة.' : 'الإجابة الصحيحة: ' + choices[correctIdx] + '.'}</strong> ${md(q.explain)}</div>`;
+      document.getElementById('next').disabled = false;
+      refreshIcons();
+    }));
+
+    document.getElementById('next').addEventListener('click', () => {
+      if (i + 1 < quiz.questions.length) { i++; answered = false; render(); }
+      else finish();
+    });
+  }
+
+  function finish() {
+    const score = answers.filter(a => a.correct).length;
+    const total = answers.length;
+    const pct = Math.round((score / total) * 100);
+    // حفظ النتيجة — لاختبار تحديد المستوى نحفظ نتيجة لكل موضوع
+    if (quiz.placement) {
+      const byTopic = {};
+      quiz.questions.forEach((q, k) => {
+        const t = byTopic[q.topicId] ||= { score: 0, total: 0 };
+        t.total++; if (answers[k].correct) t.score++;
+      });
+      for (const [topicId, t] of Object.entries(byTopic))
+        store.addResult({ quizId: quiz.id, lessonId: null, topicId, subjectId: quiz.subjectId, score: t.score, total: t.total, answers: [] });
+    } else {
+      store.addResult({ quizId: quiz.id, lessonId: quiz.lessonId, topicId: quiz.topicId, subjectId: quiz.subjectId, score, total, answers });
+    }
+    const verdict = pct >= 80 ? 'ممتاز — مستوى قوي' : pct >= 60 ? 'جيد — راجع النقاط المشروحة' : 'يحتاج مراجعة — ابدأ بالدرس ثم أعد المحاولة';
+    const lessonLink = quiz.lessonId ? findLesson(cur, quiz.lessonId) : null;
+    app.innerHTML = `
+      <div class="card" style="text-align:center;padding:36px 20px">
+        <span class="subject-icon" style="margin:0 auto 16px;background:linear-gradient(135deg,${pct >= 60 ? 'var(--teal-400),var(--cyan-500)' : 'var(--warning),var(--danger)'})"><i data-lucide="${pct >= 60 ? 'trophy' : 'rotate-ccw'}"></i></span>
+        <h2 style="font-size:30px">${score} / ${total} <span class="muted" style="font-size:18px">(${pct}%)</span></h2>
+        <p style="font-weight:700;margin:8px 0 20px">${verdict}</p>
+        <p class="muted small" style="margin-bottom:20px">حُفظت النتيجة في تحليل مستواك (STUDY DNA) على جهازك.</p>
+        <div class="hero-actions">
+          ${lessonLink ? `<a class="btn ghost" href="lesson.html?lesson=${lessonLink.lesson.id}"><i data-lucide="book-open"></i> راجع الدرس</a>` : ''}
+          <a class="btn ghost" href="results.html"><i data-lucide="chart-no-axes-combined"></i> تحليل مستواي</a>
+          <a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="rotate-ccw"></i> إعادة الاختبار</a>
+        </div>
+      </div>`;
+    refreshIcons();
+  }
+  render();
+}
+</script>
+</body>
+</html>
