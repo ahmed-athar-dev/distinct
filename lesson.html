@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الدرس — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" style="max-width:760px" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState, toast, md } from './assets/js/ui.js';
+import { getCurriculum, getQuizzes, getResources, findLesson } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('subjects.html');
+const cur = await getCurriculum();
+const id = new URLSearchParams(location.search).get('lesson');
+const found = id && findLesson(cur, id);
+const app = document.getElementById('app');
+
+if (!found) {
+  app.innerHTML = emptyState('circle-alert', 'الدرس غير موجود', '') ;
+} else {
+  const { stage, track, subject, topic, lesson } = found;
+  const qz = await getQuizzes();
+  const res = await getResources();
+  const quiz = qz.quizzes.find(q => q.lessonId === lesson.id);
+  const srcs = res.resources.filter(r => r.subjects.includes(subject.id));
+  const reqs = (lesson.requires || []).map(rid => findLesson(cur, rid)).filter(Boolean);
+  const favs = store.getFavs();
+  const isFav = favs.some(f => f.id === lesson.id && f.kind === 'lesson');
+
+  app.innerHTML = `
+    <p class="muted small" style="margin-bottom:8px"><a href="subjects.html">المواد</a> ← <a href="subject.html?subject=${subject.id}">${subject.name}</a> ← ${topic.name}</p>
+    <div class="between" style="margin-bottom:16px">
+      <h2 style="font-size:26px">${lesson.title}</h2>
+      <button class="icon-btn" id="fav" aria-label="حفظ في المفضلة" title="مفضلة"><i data-lucide="${isFav ? 'bookmark-check' : 'bookmark'}"></i></button>
+    </div>
+    <div class="row" style="margin-bottom:20px;flex-wrap:wrap">
+      <span class="chip"><i data-lucide="clock"></i> ${lesson.minutes} دقيقة</span>
+      <span class="chip info">${stage.name} · ${track.name}</span>
+    </div>
+    ${reqs.length ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="git-fork"></i><div>قبل هذا الدرس يُفترض إتقان: ${reqs.map(r => `<a href="lesson.html?lesson=${r.lesson.id}">${md(r.lesson.title)}</a>`).join('، ')}</div></div>` : ''}
+    <div class="card" style="margin-bottom:16px">
+      <h3 style="margin-bottom:10px"><i data-lucide="book-open"></i> الخلاصة</h3>
+      <p>${md(lesson.summary)}</p>
+    </div>
+    <div class="card" style="margin-bottom:20px">
+      <h3 style="margin-bottom:12px"><i data-lucide="list-checks"></i> النقاط الأساسية</h3>
+      <ul class="clean">${(lesson.points || []).map(p => `<li class="tick"><i data-lucide="check-circle-2"></i><span>${md(p)}</span></li>`).join('')}</ul>
+    </div>
+    <div class="row" style="flex-wrap:wrap;margin-bottom:24px">
+      ${quiz ? `<a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبر نفسك في هذا الدرس</a>` : ''}
+      <a class="btn ghost" href="tutor.html"><i data-lucide="brain-circuit"></i> اسأل المدرس الذكي</a>
+    </div>
+    ${srcs.length ? `<h3 style="margin-bottom:12px">مصادر موثوقة للتعمق</h3>
+    <div class="grid c2">${srcs.map(r => `
+      <a class="card hover" href="${r.url}" target="_blank" rel="noopener">
+        <div class="between"><strong>${r.title}</strong><span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${r.verified_at}</span></div>
+        <p class="muted small">${r.description}</p>
+      </a>`).join('')}</div>` : ''}`;
+  document.getElementById('fav').addEventListener('click', () => {
+    const added = store.toggleFav({ kind: 'lesson', id: lesson.id, title: lesson.title, subject: subject.name });
+    toast(added ? 'أُضيف إلى مفضلتك' : 'أُزيل من المفضلة');
+    document.getElementById('fav').innerHTML = `<i data-lucide="${added ? 'bookmark-check' : 'bookmark'}"></i>`;
+    refreshIcons();
+  });
+}
+refreshIcons();
+</script>
+</body>
+</html>
