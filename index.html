@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Distinct — افهم أكثر، تعلم أذكى</title>
+<meta name="description" content="منصة Distinct التعليمية الذكية: مصادر موثوقة، اختبارات حقيقية، تحليل مستوى، ومنظم دراسة — من المدرسة إلى الجامعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+
+<main id="app">
+  <section class="hero">
+    <div class="container">
+      <span class="chip info badge"><i data-lucide="sparkles"></i> نظام بيئي تعليمي ذكي</span>
+      <h1>افهم أكثر، تعلم <span class="grad">أذكى</span>،<br>واصنع مستقبلك.</h1>
+      <p class="lead">Distinct يجمع أفضل المصادر الموثوقة، واختبارات حقيقية بتصحيح وشرح، وتحليلًا صادقًا لمستواك، ومنظم دراسة — من التوجيهي إلى الجامعة.</p>
+      <form class="searchbar" id="search-form" role="search">
+        <i data-lucide="search"></i>
+        <input id="search-input" type="search" placeholder="ابحث عن درس أو مادة أو مصدر…" aria-label="بحث تعليمي">
+        <button class="btn sm" type="submit">بحث</button>
+      </form>
+      <div id="search-results" class="container" style="max-width:640px;text-align:start"></div>
+      <div class="hero-actions">
+        <a class="btn" href="tutor.html"><i data-lucide="brain-circuit"></i> المدرس الذكي (قيد التفعيل)</a>
+        <a class="btn ghost" href="onboarding.html"><i data-lucide="route"></i> حدّد مسارك التعليمي</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>المراحل التعليمية</h2>
+      <p class="sub">اختر مرحلتك وابدأ — البنية تقبل إضافة دول ومناهج جديدة.</p>
+      <div class="grid c4" id="stages"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>أبرز المواد المتاحة الآن</h2>
+      <p class="sub">محتوى حقيقي قابل للتعلم والاختبار اليوم، وينمو باستمرار.</p>
+      <div class="grid c3" id="featured-subjects"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>لماذا Distinct مختلف؟</h2>
+      <p class="sub">ليس مكتبة فيديوهات ولا دردشة — بل رحلة تعلم متكاملة.</p>
+      <div class="grid c3" id="features"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="card" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+        <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--purple-400))"><i data-lucide="brain-circuit"></i></span>
+        <div style="flex:1;min-width:240px">
+          <h3 style="margin-bottom:6px">مدرس الذكاء الاصطناعي</h3>
+          <p class="muted" style="font-size:14.5px">مصمم بأنماط تدريس سبعة (من التبسيط إلى السقراطي). يُفعَّل بعد استكمال فحص شروط مزوّد الخدمة وحماية بيانات الطلاب — <a href="tutor.html">التفاصيل والحالة</a>.</p>
+        </div>
+        <a class="btn ghost" href="tutor.html">صفحة المدرس الذكي</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script type="module">
+import { boot, refreshIcons, subjectCard, emptyState } from './assets/js/ui.js';
+import { getCurriculum } from './assets/js/data.js';
+import { runSearch, renderResults } from './assets/js/search.js';
+
+boot('index.html');
+
+const cur = await getCurriculum();
+
+// المراحل
+document.getElementById('stages').innerHTML = cur.stages.map(s => {
+  const subj = s.tracks.reduce((n,t)=>n+t.subjects.length,0);
+  return `<a class="card hover" href="subjects.html?stage=${s.id}">
+    <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--cyan-500));margin-bottom:12px"><i data-lucide="${s.icon}"></i></span>
+    <h3 style="font-size:17px">${s.name}</h3>
+    <p class="muted small">${s.country} · ${subj > 0 ? subj + ' مادة متاحة' : 'المحتوى قيد الإضافة'}</p>
+  </a>`;
+}).join('');
+
+// مواد بارزة = المواد التي لها دروس فعلًا
+const featured = [];
+for (const s of cur.stages) for (const t of s.tracks) for (const sub of t.subjects) {
+  if ((sub.topics||[]).some(tp => (tp.lessons||[]).length)) featured.push(sub);
+}
+document.getElementById('featured-subjects').innerHTML =
+  featured.length ? featured.map(sub => subjectCard(sub)).join('')
+  : emptyState('book-open','لا مواد منشورة بعد','سيُضاف المحتوى تباعًا.');
+
+// الميزات
+const FEATURES = [
+  { icon:'library', t:'مكتبة موثوقة', d:'مصادر حقيقية متحقق من روابطها بتاريخ مسجل، بلا روابط مختلقة.' },
+  { icon:'clipboard-check', t:'اختبارات حقيقية', d:'تصحيح فوري مع شرح لكل سؤال وتوصية مراجعة بعد كل اختبار.' },
+  { icon:'chart-no-axes-combined', t:'STUDY DNA', d:'تحليل مستوى من أدائك الفعلي فقط — لا أحكام قطعية بلا بيانات.' },
+  { icon:'git-fork', t:'خريطة المعرفة', d:'تظهر ما أتقنته وما يحتاج مراجعة والدرس التالي المنطقي.' },
+  { icon:'calendar-days', t:'منظم دراسة', d:'جدول مرن، مواعيد امتحانات بعدّاد، ومعالجة للدروس المتراكمة.' },
+  { icon:'wifi-off', t:'يعمل بلا إنترنت', d:'تطبيق ويب تقدمي يعمل بعد أول زيارة، وبياناتك على جهازك فقط.' },
+];
+document.getElementById('features').innerHTML = FEATURES.map(f => `
+  <div class="card"><span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--indigo-500),var(--cyan-400));margin-bottom:12px"><i data-lucide="${f.icon}"></i></span>
+  <h3 style="font-size:16.5px;margin-bottom:6px">${f.t}</h3><p class="muted small">${f.d}</p></div>`).join('');
+
+// البحث
+document.getElementById('search-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const q = document.getElementById('search-input').value.trim();
+  const box = document.getElementById('search-results');
+  if (!q) { box.innerHTML = ''; return; }
+  box.innerHTML = await renderResults(q);
+  refreshIcons();
+});
+
+refreshIcons();
+</script>
+</body>
+</html>
