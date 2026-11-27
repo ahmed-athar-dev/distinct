@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منظم الدراسة — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, toast } from './assets/js/ui.js';
+import { store } from './assets/js/store.js';
+
+boot('planner.html');
+const DAYS = ['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
+const app = document.getElementById('app');
+let plan = store.getPlanner();
+
+function save() { store.savePlanner(plan); render(); }
+function daysLeft(iso) { return Math.ceil((new Date(iso) - Date.now()) / 86400000); }
+
+function render() {
+  const exams = [...plan.exams].sort((a, b) => new Date(a.date) - new Date(b.date));
+  const missed = plan.sessions.filter(s => !s.done && s.weekday < new Date().getDay());
+  app.innerHTML = `
+    <h2>منظم الدراسة</h2>
+    <p class="sub">جدول مرن، امتحانات بعدّاد، وأهداف أسبوعية — محفوظ على جهازك.</p>
+
+    <div class="grid c2" style="align-items:start">
+      <div class="card">
+        <h3 style="margin-bottom:12px"><i data-lucide="calendar-days"></i> جلسات الأسبوع</h3>
+        <form id="add-session" class="stack" style="margin-bottom:14px">
+          <input id="s-title" required placeholder="مثال: مراجعة التفاضل" maxlength="60">
+          <div class="row">
+            <select id="s-day">${DAYS.map((d, i) => `<option value="${i}">${d}</option>`).join('')}</select>
+            <input id="s-mins" type="number" min="10" max="600" value="45" style="width:90px" title="الدقائق">
+          </div>
+          <button class="btn sm" type="submit"><i data-lucide="plus"></i> إضافة جلسة</button>
+        </form>
+        <div class="stack">
+          ${DAYS.map((d, i) => {
+            const ss = plan.sessions.filter(s => s.weekday === i);
+            if (!ss.length) return '';
+            return `<div><strong class="small muted">${d}</strong>${ss.map(s => `
+              <div class="between" style="padding:8px 10px;border:1px solid var(--border);border-radius:10px;margin-top:6px">
+                <label class="row" style="font-size:14px"><input type="checkbox" data-done="${s.id}" ${s.done ? 'checked' : ''}> <span style="${s.done ? 'text-decoration:line-through;opacity:.6' : ''}">${s.title} (${s.mins}د)</span></label>
+                <button class="icon-btn" style="width:30px;height:30px" data-del-s="${s.id}" aria-label="حذف"><i data-lucide="trash-2"></i></button>
+              </div>`).join('')}</div>`;
+          }).join('') || '<p class="muted small">لا جلسات بعد — أضف أول جلسة.</p>'}
+        </div>
+        ${missed.length ? `<div class="notice" style="margin-top:14px"><i data-lucide="alarm-clock"></i><div>لديك ${missed.length} جلسة فائتة هذا الأسبوع. <button class="btn sm ghost" id="reshuffle">أعد ترتيبها لأيام قادمة</button></div></div>` : ''}
+      </div>
+
+      <div class="stack">
+        <div class="card">
+          <h3 style="margin-bottom:12px"><i data-lucide="timer"></i> الامتحانات</h3>
+          <form id="add-exam" class="stack" style="margin-bottom:12px">
+            <input id="e-title" required placeholder="اسم الامتحان" maxlength="60">
+            <input id="e-date" type="date" required>
+            <button class="btn sm teal" type="submit"><i data-lucide="plus"></i> إضافة امتحان</button>
+          </form>
+          ${exams.map(e => { const d = daysLeft(e.date); return `
+            <div class="between" style="padding:10px;border:1px solid var(--border);border-radius:10px;margin-bottom:8px">
+              <span><strong>${e.title}</strong> <span class="muted small">${e.date}</span></span>
+              <span class="row"><span class="chip ${d <= 3 ? 'warn' : 'info'}">${d < 0 ? 'انقضى' : d === 0 ? 'اليوم!' : 'بعد ' + d + ' يوم'}</span>
+              <button class="icon-btn" style="width:30px;height:30px" data-del-e="${e.id}" aria-label="حذف"><i data-lucide="trash-2"></i></button></span>
+            </div>`; }).join('') || '<p class="muted small">لا امتحانات مسجلة.</p>'}
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom:12px"><i data-lucide="target"></i> أهداف الأسبوع</h3>
+          <form id="add-goal" class="row" style="margin-bottom:12px">
+            <input id="g-title" required placeholder="هدف جديد" maxlength="60" style="flex:1">
+            <button class="btn sm" type="submit"><i data-lucide="plus"></i></button>
+          </form>
+          ${plan.goals.map(g => `
+            <div class="between" style="padding:8px 10px;border:1px solid var(--border);border-radius:10px;margin-bottom:6px">
+              <label class="row" style="font-size:14px"><input type="checkbox" data-goal="${g.id}" ${g.done ? 'checked' : ''}> <span style="${g.done ? 'text-decoration:line-through;opacity:.6' : ''}">${g.title}</span></label>
+              <button class="icon-btn" style="width:30px;height:30px" data-del-g="${g.id}" aria-label="حذف"><i data-lucide="trash-2"></i></button>
+            </div>`).join('') || '<p class="muted small">حدد هدفًا لهذا الأسبوع.</p>'}
+        </div>
+      </div>
+    </div>`;
+  refreshIcons();
+
+  document.getElementById('add-session').addEventListener('submit', e => {
+    e.preventDefault();
+    plan.sessions.push({ id: 's' + Date.now(), title: document.getElementById('s-title').value.trim(), weekday: +document.getElementById('s-day').value, mins: +document.getElementById('s-mins').value, done: false });
+    save(); toast('أُضيفت الجلسة');
+  });
+  document.getElementById('add-exam').addEventListener('submit', e => {
+    e.preventDefault();
+    plan.exams.push({ id: 'e' + Date.now(), title: document.getElementById('e-title').value.trim(), date: document.getElementById('e-date').value });
+    save(); toast('سُجل الامتحان');
+  });
+  document.getElementById('add-goal').addEventListener('submit', e => {
+    e.preventDefault();
+    plan.goals.push({ id: 'g' + Date.now(), title: document.getElementById('g-title').value.trim(), done: false });
+    save(); toast('أُضيف الهدف');
+  });
+  document.querySelectorAll('[data-done]').forEach(c => c.addEventListener('change', () => { plan.sessions.find(s => s.id === c.dataset.done).done = c.checked; save(); }));
+  document.querySelectorAll('[data-goal]').forEach(c => c.addEventListener('change', () => { plan.goals.find(g => g.id === c.dataset.goal).done = c.checked; save(); }));
+  document.querySelectorAll('[data-del-s]').forEach(b => b.addEventListener('click', () => { plan.sessions = plan.sessions.filter(s => s.id !== b.dataset.delS); save(); }));
+  document.querySelectorAll('[data-del-e]').forEach(b => b.addEventListener('click', () => { plan.exams = plan.exams.filter(x => x.id !== b.dataset.delE); save(); }));
+  document.querySelectorAll('[data-del-g]').forEach(b => b.addEventListener('click', () => { plan.goals = plan.goals.filter(x => x.id !== b.dataset.delG); save(); }));
+  const rs = document.getElementById('reshuffle');
+  if (rs) rs.addEventListener('click', () => {
+    const today = new Date().getDay();
+    let day = today;
+    for (const s of plan.sessions.filter(s => !s.done && s.weekday < today)) { s.weekday = day; day = (day + 1) % 7; }
+    save(); toast('أُعيد ترتيب الجلسات الفائتة');
+  });
+}
+render();
+</script>
+</body>
+</html>
