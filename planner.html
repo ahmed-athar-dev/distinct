@@ -22,7 +22,12 @@ const app = document.getElementById('app');
 let plan = store.getPlanner();
 
 function save() { store.savePlanner(plan); render(); }
-function daysLeft(iso) { return Math.ceil((new Date(iso) - Date.now()) / 86400000); }
+function daysLeft(iso) {
+  const [y, m, d] = String(iso).split('-').map(Number);
+  const target = new Date(y, m - 1, d);
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  return Math.round((target - today) / 86400000);
+}
 
 function render() {
   const exams = [...plan.exams].sort((a, b) => new Date(a.date) - new Date(b.date));
