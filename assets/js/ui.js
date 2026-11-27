@@ -101,7 +101,7 @@ export function md(text) {
   // 1ب) ضمّ بقايا المعادلة اللاحقة غير العربية (مثل "] / h") داخل آخر مقطع
   t = t.replace(/\`([^\`]*)\`([^\`\u0600-\u06FF]{1,10})(?=\s*[\u0600-\u06FF]|\s*[،.:؛!؟)]|\s*$)/g, '\`$1$2\`');
   // 2) تغليف المعادلة كاملة ككتلة LTR معزولة عن اتجاه RTL
-  return t.replace(/\`([^\`]+)\`/g, '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;white-space:nowrap">$1</code>');
+  return t.replace(/\`([^\`]+)\`/g, '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;white-space:normal;overflow-wrap:anywhere">$1</code>');
 }
 
 export function toast(msg) {
