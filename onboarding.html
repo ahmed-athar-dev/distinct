@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مسارك التعليمي — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" style="max-width:640px">
+  <div class="card">
+    <div class="row" style="margin-bottom:16px">
+      <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--cyan-500))"><i data-lucide="route"></i></span>
+      <div><h2 style="font-size:22px">مسارك التعليمي</h2><p class="muted small">يُحفظ على جهازك فقط، ويوجّه المحتوى المعروض لك. يمكنك تعديله لاحقًا من الإعدادات.</p></div>
+    </div>
+    <form id="form">
+      <div class="field"><label for="f-name">اسمك (اختياري)</label><input id="f-name" type="text" placeholder="مثال: أحمد" maxlength="40"></div>
+      <div class="field"><label for="f-country">الدولة</label><select id="f-country"></select></div>
+      <div class="field"><label for="f-stage">المرحلة التعليمية</label><select id="f-stage"></select></div>
+      <div class="field"><label for="f-track">الفرع / التخصص</label><select id="f-track"></select></div>
+      <div class="field"><label>موادك الدراسية</label><div id="f-subjects" class="stack"></div></div>
+      <div class="field"><label for="f-goal">هدفك التعليمي (اختياري)</label><input id="f-goal" type="text" placeholder="مثال: تفوق في التوجيهي 2027" maxlength="80"></div>
+      <button class="btn" type="submit" style="width:100%"><i data-lucide="check"></i> حفظ وبدء التعلم</button>
+    </form>
+  </div>
+</main>
+<script type="module">
+import { boot, refreshIcons, toast } from './assets/js/ui.js';
+import { getCurriculum } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('onboarding.html');
+const cur = await getCurriculum();
+const old = store.getProfile();
+
+const $ = id => document.getElementById(id);
+$('f-country').innerHTML = cur.countries.map(c => `<option>${c}</option>`).join('');
+$('f-stage').innerHTML = cur.stages.map(s => `<option value="${s.id}">${s.name}</option>`).join('');
+
+function fillTracks() {
+  const st = cur.stages.find(s => s.id === $('f-stage').value);
+  $('f-track').innerHTML = st.tracks.map(t => `<option value="${t.id}">${t.name}</option>`).join('');
+  fillSubjects();
+}
+function fillSubjects() {
+  const st = cur.stages.find(s => s.id === $('f-stage').value);
+  const tr = st.tracks.find(t => t.id === $('f-track').value);
+  $('f-subjects').innerHTML = tr.subjects.length
+    ? tr.subjects.map(s => `<label class="row" style="font-weight:600;font-size:14.5px"><input type="checkbox" value="${s.id}" ${old?.subjects?.includes(s.id)?'checked':''}> ${s.name}</label>`).join('')
+    : `<p class="muted small">مواد هذا الفرع قيد الإضافة — احفظ مسارك وسنُعلم المحتوى فور توفره.</p>`;
+}
+$('f-stage').addEventListener('change', fillTracks);
+$('f-track').addEventListener('change', fillSubjects);
+
+if (old) {
+  $('f-name').value = old.name || ''; $('f-goal').value = old.goal || '';
+  if (old.stageId) { $('f-stage').value = old.stageId; fillTracks(); }
+  if (old.trackId) { $('f-track').value = old.trackId; fillSubjects(); }
+} else fillTracks();
+
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const subjects = [...document.querySelectorAll('#f-subjects input:checked')].map(c => c.value);
+  store.saveProfile({
+    name: $('f-name').value.trim(), country: $('f-country').value,
+    stageId: $('f-stage').value, trackId: $('f-track').value,
+    subjects, goal: $('f-goal').value.trim(),
+  });
+  toast('حُفظ مسارك التعليمي');
+  const next = new URLSearchParams(location.search).get('next');
+  setTimeout(() => location.href = next || 'dashboard.html', 500);
+});
+refreshIcons();
+</script>
+</body>
+</html>
