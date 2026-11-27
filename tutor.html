@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المدرس الذكي — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" style="max-width:820px">
+  <div class="row" style="margin-bottom:6px">
+    <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--purple-400))"><i data-lucide="brain-circuit"></i></span>
+    <div><h2 style="font-size:24px">المدرس الذكي</h2><p class="muted small">مدرس شخصي بأنماط تدريس سبعة</p></div>
+  </div>
+
+  <div class="row" style="flex-wrap:wrap;gap:8px;margin:14px 0" id="modes">
+    <button class="chip mode-pill active" data-mode="simple">مبسط جدًا</button>
+    <button class="chip mode-pill" data-mode="beginner">من الصفر</button>
+    <button class="chip mode-pill" data-mode="professor">أكاديمي</button>
+    <button class="chip mode-pill" data-mode="practice">تدريب</button>
+    <button class="chip mode-pill" data-mode="exam">محاكاة امتحان</button>
+    <button class="chip mode-pill" data-mode="review">مراجعة وتلخيص</button>
+    <button class="chip mode-pill" data-mode="socratic">سقراطي (تلميحات بلا حل)</button>
+  </div>
+
+  <div class="card chat" id="chat">
+    <div class="msg ai">أهلًا! أنا مدرسك الذكي في Distinct. عند التفعيل ستعمل أنماط الشرح والتدريب الموضحة أعلاه ضمن المحتوى المتاح، مع الإجابة بصدق عندما لا تكفي المعطيات.</div>
+  </div>
+
+  <form class="searchbar" id="ask" style="margin-top:14px;max-width:none">
+    <button class="icon-btn" type="button" aria-label="رفع ملف أو صورة" title="رفع ملف (يتفعل مع الخدمة)" disabled><i data-lucide="paperclip"></i></button>
+    <input id="q" type="text" placeholder="اكتب سؤالك التعليمي…" aria-label="سؤالك" disabled>
+    <button class="btn sm" type="submit" disabled><i data-lucide="send"></i></button>
+  </form>
+
+  <div class="notice" style="margin-top:18px">
+    <i data-lucide="shield-alert"></i>
+    <div>
+      <strong>المدرس الذكي قيد التفعيل — بحالة صادقة، لا محاكاة.</strong><br>
+      السبب: نطاق Distinct يشمل طلاب مدارس دون سن 18، وشروط مزوّد الذكاء الاصطناعي الأشهر (Google Gemini API) تحظر صراحة استخدامه في خدمة موجّهة للقاصرين، وتجيز طبقته المجانية استخدام المحتوى في التطوير. الفريق اعتمد بديلًا تنطبق شروطه على الجمهور المدرسي (Groq — يسمح صراحة بالتطبيقات التعليمية للقاصرين) وسيُفعَّل عبر وسيط خادم آمن يخفي المفتاح ويحمي خصوصية الطلاب، فور اكتمال اشتراطات الحساب. لن نعرض محادثة وهمية بردود مسجلة على أنها ذكاء اصطناعي.
+      <div class="row" style="margin-top:8px;flex-wrap:wrap">
+        <a class="chip" href="docs/06-TECH-STACK-COSTS.md" target="_blank" rel="noopener">تفاصيل التحقق التقني</a>
+        <a class="chip" href="docs/07-ROADMAP.md" target="_blank" rel="noopener">خطة التفعيل</a>
+      </div>
+    </div>
+  </div>
+</main>
+<script type="module">
+import { boot, refreshIcons, toast } from './assets/js/ui.js';
+boot('tutor.html');
+document.querySelectorAll('.mode-pill').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.mode-pill').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  toast('سيُستخدم نمط «' + b.textContent.trim() + '» عند التفعيل');
+}));
+refreshIcons();
+</script>
+</body>
+</html>
