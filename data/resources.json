@@ -9,7 +9,10 @@
       "language": "العربية",
       "url": "https://ar.khanacademy.org/",
       "description": "شروحات فيديو وتمارين تفاعلية مجانية في الرياضيات والعلوم بمستويات متدرجة، مترجمة للعربية.",
-      "subjects": ["subj-math", "subj-physics"],
+      "subjects": [
+        "subj-math",
+        "subj-physics"
+      ],
       "reliability": "عالية — مؤسسة تعليمية عالمية غير ربحية",
       "verified": "index-confirmed",
       "verified_at": "2026-11-28"
@@ -22,7 +25,9 @@
       "language": "العربية",
       "url": "https://ar.khanacademy.org/math",
       "description": "دروس رياضيات مرتبة من الأساسيات حتى التفاضل والتكامل، مع تمارين مصحوبة بتلميحات.",
-      "subjects": ["subj-math"],
+      "subjects": [
+        "subj-math"
+      ],
       "reliability": "عالية",
       "verified": "index-confirmed",
       "verified_at": "2026-11-28"
@@ -35,7 +40,10 @@
       "language": "العربية",
       "url": "https://www.moe.edu.ps/",
       "description": "الموقع الرسمي للوزارة: المناهج الفلسطينية، الأدلة، والإعلانات الرسمية الخاصة بالتوجيهي والمدارس.",
-      "subjects": ["subj-math", "subj-physics"],
+      "subjects": [
+        "subj-math",
+        "subj-physics"
+      ],
       "reliability": "رسمية",
       "verified": "fetched",
       "verified_at": "2026-11-28"
@@ -48,7 +56,9 @@
       "language": "العربية",
       "url": "https://academy.hsoub.com/",
       "description": "مقالات ودورات عربية متخصصة في البرمجة وعلوم الحاسوب، بما فيها مسارات بايثون للمبتدئين.",
-      "subjects": ["subj-prog"],
+      "subjects": [
+        "subj-prog"
+      ],
       "reliability": "عالية — منصة عربية متخصصة معروفة",
       "verified": "fetched",
       "verified_at": "2026-11-28"
@@ -61,9 +71,88 @@
       "language": "العربية",
       "url": "https://elzero.org/",
       "description": "مسارات عربية عملية في تطوير الويب والبرمجة مع تكليفات تطبيقية لكل درس.",
-      "subjects": ["subj-prog"],
+      "subjects": [
+        "subj-prog"
+      ],
       "reliability": "عالية — محتوى عربي معروف في تعليم البرمجة",
       "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-edraak-k12",
+      "title": "إدراك — التعلم المدرسي",
+      "org": "إدراك (مؤسسة الملكة رانيا)",
+      "type": "منصة دروس مدرسية بالفيديو",
+      "language": "العربية",
+      "url": "https://www.edraak.org/k12/",
+      "description": "دروس مدرسية عربية مجانية بالفيديو لمراحل التعليم العام (ابتدائي وإعدادي وثانوي) في الرياضيات والعلوم وغيرها.",
+      "subjects": [
+        "subj-math",
+        "subj-physics"
+      ],
+      "reliability": "عالية — مؤسسة تعليمية غير ربحية معروفة",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-yt",
+      "title": "أكاديمية التحرير — قناة يوتيوب",
+      "org": "أكاديمية التحرير",
+      "type": "قناة فيديوهات تعليمية",
+      "language": "العربية",
+      "url": "https://www.youtube.com/@tahriracademy",
+      "description": "شروحات فيديو عربية مجانية في المواد العلمية للمرحلة الثانوية: رياضيات وفيزياء وكيمياء وأحياء، بأسلوب مبسط.",
+      "subjects": [
+        "subj-math",
+        "subj-physics"
+      ],
+      "reliability": "عالية — قناة تعليمية عربية معروفة",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-edraak",
+      "title": "إدراك — دورات جامعية ومهنية",
+      "org": "إدراك (مؤسسة الملكة رانيا)",
+      "type": "منصة دورات",
+      "language": "العربية",
+      "url": "https://www.edraak.org/",
+      "description": "دورات عربية مجانية عبر الإنترنت بمستوى جامعي ومهني، تشمل البرمجة وعلوم الحاسوب والمهارات.",
+      "subjects": [
+        "subj-prog"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-rwaq",
+      "title": "رواق — المنصة العربية للتعليم المفتوح",
+      "org": "رواق",
+      "type": "منصة دورات",
+      "language": "العربية",
+      "url": "https://www.rwaq.org/",
+      "description": "مساقات عربية مفتوحة بمستوى جامعي في علوم الحاسوب والعلوم والإنسانيات، مجانية الحضور.",
+      "subjects": [
+        "subj-prog"
+      ],
+      "reliability": "عالية — منصة عربية أكاديمية معروفة",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-khan-ar-science",
+      "title": "خان أكاديمي عربي — قسم العلوم",
+      "org": "Khan Academy",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://ar.khanacademy.org/science",
+      "description": "دروس فيديو عربية في الفيزياء والكيمياء والأحياء بمستويات مدرسية متدرجة مع تمارين.",
+      "subjects": [
+        "subj-physics"
+      ],
+      "reliability": "عالية",
+      "verified": "index-confirmed",
       "verified_at": "2026-11-28"
     }
   ]
