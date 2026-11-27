@@ -84,7 +84,7 @@ function runQuiz(quiz) {
         else if (k === picked) { b.classList.add('wrong'); b.querySelector('.dot').innerHTML = '<i data-lucide="x"></i>'; }
       });
       document.getElementById('explain').innerHTML =
-        `<div class="explain"><strong>${ok ? 'إجابة صحيحة.' : 'الإجابة الصحيحة: ' + choices[correctIdx] + '.'}</strong> ${md(q.explain)}</div>`;
+        `<div class="explain"><p style="margin:0 0 6px"><strong>${ok ? 'إجابة صحيحة.' : 'الإجابة الصحيحة: ' + choices[correctIdx] + '.'}</strong></p><p style="margin:0">${md(q.explain)}</p></div>`;
       document.getElementById('next').disabled = false;
       refreshIcons();
     }));
