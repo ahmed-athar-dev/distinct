@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المدرسون — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons } from './assets/js/ui.js';
+import { getTeachers, getCurriculum, findSubject } from './assets/js/data.js';
+
+boot('library.html');
+const data = await getTeachers();
+const cur = await getCurriculum();
+const app = document.getElementById('app');
+const subjName = id => findSubject(cur, id)?.subject.name || id;
+
+app.innerHTML = `
+  <h2>المدرسون والجهات</h2>
+  <p class="sub">جهات حقيقية بروابط رسمية متحقق منها فقط — بلا ترتيب ولا تقييمات مختلقة. القائمة تنمو بعد تحقق كل إضافة.</p>
+  <div class="grid c2">
+    ${data.teachers.map(t => `
+      <div class="card">
+        <div class="between" style="margin-bottom:8px">
+          <h3 style="font-size:17px">${t.name}</h3>
+          <span class="chip">${t.kind}</span>
+        </div>
+        <p class="muted small" style="margin-bottom:10px">${t.bio}</p>
+        <p class="small"><strong>أسلوب الشرح:</strong> ${t.style} · <strong>اللغة:</strong> ${t.language}</p>
+        <p class="small" style="margin:8px 0"><strong>المواد:</strong> ${t.subjects.map(subjName).join('، ')}</p>
+        <div class="row" style="flex-wrap:wrap">
+          ${t.links.map(l => `<a class="btn sm ghost" href="${l.url}" target="_blank" rel="noopener"><i data-lucide="external-link"></i> ${l.kind}</a>`).join('')}
+          <span class="chip ok small"><i data-lucide="badge-check"></i> تحقق ${t.verified_at}</span>
+        </div>
+      </div>`).join('')}
+  </div>`;
+refreshIcons();
+</script>
+</body>
+</html>
