@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الإعدادات — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" style="max-width:640px" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, toast, applyTheme } from './assets/js/ui.js';
+import { store } from './assets/js/store.js';
+import { APP } from './assets/js/config.js';
+
+boot('settings.html');
+const p = store.getProfile();
+const app = document.getElementById('app');
+app.innerHTML = `
+  <h2>الإعدادات</h2>
+  <p class="sub"></p>
+  <div class="stack">
+    <div class="card between">
+      <div><strong>المسار التعليمي</strong><div class="muted small">${p ? 'محفوظ — عدّله متى شئت' : 'لم يُحدد بعد'}</div></div>
+      <a class="btn sm ghost" href="onboarding.html"><i data-lucide="route"></i> تعديل</a>
+    </div>
+    <div class="card between">
+      <div><strong>المظهر</strong><div class="muted small">يُحفظ اختيارك على هذا الجهاز</div></div>
+      <div class="row">
+        <button class="btn sm ghost" id="dark"><i data-lucide="moon"></i> ليلي</button>
+        <button class="btn sm ghost" id="light"><i data-lucide="sun"></i> نهاري</button>
+      </div>
+    </div>
+    <div class="card">
+      <strong>خصوصيتك</strong>
+      <p class="muted small" style="margin-top:6px">ملفك ونتائجك وخطتك محفوظة على جهازك فقط ولا تُرسل لأي خادم. تُجلب الخطوط والأيقونات من خدمات CDN عامة. عند تفعيل الحسابات لاحقًا ستُعرض سياسة خصوصية كاملة قبل أي مزامنة.</p>
+    </div>
+    <div class="card">
+      <strong>عن Distinct</strong>
+      <p class="muted small" style="margin-top:6px">${APP.name} — «${APP.slogan}»<br>الإصدار ${APP.version} · إعداد وتطوير ${APP.owner}</p>
+    </div>
+    <div class="card between">
+      <div><strong style="color:var(--danger)">مسح جميع بياناتي</strong><div class="muted small">يحذف الملف والنتائج والخطة من هذا الجهاز نهائيًا</div></div>
+      <button class="btn sm ghost" id="wipe" style="color:var(--danger);border-color:var(--danger)"><i data-lucide="trash-2"></i> مسح</button>
+    </div>
+  </div>`;
+document.getElementById('dark').addEventListener('click', () => applyTheme('dark'));
+document.getElementById('light').addEventListener('click', () => applyTheme('light'));
+document.getElementById('wipe').addEventListener('click', () => {
+  if (confirm('سيُحذف كل شيء نهائيًا من هذا الجهاز. متأكد؟')) { store.resetAll(); toast('حُذفت بياناتك'); setTimeout(() => location.href = 'index.html', 700); }
+});
+refreshIcons();
+</script>
+</body>
+</html>
