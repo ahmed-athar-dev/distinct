@@ -1,5 +1,5 @@
 // Distinct — Service Worker: تخزين مسبق للصفحات الأساسية وعمل دون اتصال
-const CACHE = 'distinct-v3';
+const CACHE = 'distinct-v4';
 const PRECACHE = [
   './', 'index.html', 'onboarding.html', 'dashboard.html', 'subjects.html',
   'subject.html', 'lesson.html', 'quiz.html', 'results.html', 'map.html',
@@ -20,13 +20,13 @@ self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET') return;
   if (url.pathname.includes('/data/')) {
-    e.respondWith(fetch(e.request).then(r => {
+    e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => {
       const clone = r.clone(); caches.open(CACHE).then(c => c.put(e.request, clone)); return r;
     }).catch(() => caches.match(e.request)));
   } else if (url.origin === location.origin) {
     // stale-while-revalidate: قدّم الكاش فورًا وحدّثه في الخلفية ليصل أي نشر جديد للزائر المتكرر
     e.respondWith(caches.match(e.request).then(hit => {
-      const fresh = fetch(e.request).then(r => {
+      const fresh = fetch(e.request, { cache: 'no-cache' }).then(r => {
         if (r.ok) { const clone = r.clone(); caches.open(CACHE).then(c => c.put(e.request, clone)); }
         return r;
       }).catch(() => hit);
