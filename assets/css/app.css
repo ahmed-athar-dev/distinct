@@ -177,9 +177,9 @@ body{padding-bottom:96px}
 .field label{font-weight:700;font-size:14px}
 .field select,.field input,.field textarea{font-family:var(--font-ar);font-size:15px;color:var(--text);
   background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-btn);padding:11px 14px;outline:none;width:100%}
-form.stack input:not([type=checkbox]),form.stack select,form.stack textarea{font-family:var(--font-ar);font-size:15px;color:var(--text);
+form input:not([type=checkbox]):not([type=radio]),form select,form textarea{font-family:var(--font-ar);font-size:15px;color:var(--text);
   background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-btn);padding:11px 14px;outline:none}
-form.stack input:focus,form.stack select:focus{border-color:var(--indigo-500)}
+form input:focus,form select:focus{border-color:var(--indigo-500)}
 [data-theme="dark"] input[type="date"]{color-scheme:dark}
 .field select:focus,.field input:focus{border-color:var(--indigo-500)}
 
