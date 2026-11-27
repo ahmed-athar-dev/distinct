@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحليل مستواي — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
+import { getCurriculum } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+
+boot('quiz.html');
+const cur = await getCurriculum();
+const app = document.getElementById('app');
+const results = store.getResults();
+const mastery = store.getMastery();
+
+const topicName = {};
+for (const s of cur.stages) for (const t of s.tracks) for (const sub of t.subjects)
+  for (const tp of sub.topics || []) topicName[tp.id] = { name: tp.name, subject: sub.name, subjectId: sub.id };
+
+if (!results.length) {
+  app.innerHTML = `<h2>تحليل مستواي — STUDY DNA</h2><p class="sub">لا أحكام بلا بيانات: التحليل يُبنى من نتائج اختباراتك الفعلية فقط.</p>` +
+    emptyState('chart-no-axes-combined', 'لا نتائج اختبارات بعد', 'خذ اختبار تحديد المستوى أو اختبار أي درس ليبدأ التحليل.') +
+    `<div style="text-align:center"><a class="btn" href="quiz.html"><i data-lucide="clipboard-check"></i> ابدأ أول اختبار</a></div>`;
+} else {
+  const totalScore = results.reduce((n, r) => n + r.score, 0);
+  const totalQ = results.reduce((n, r) => n + r.total, 0);
+  const avg = totalQ ? Math.round((totalScore / totalQ) * 100) : 0;
+  const topicRows = Object.entries(mastery).map(([tid, m]) => {
+    const t = topicName[tid] || { name: tid, subject: '' };
+    const color = m.status === 'mastered' ? 'var(--success)' : m.status === 'review' ? 'var(--warning)' : 'var(--cyan-500)';
+    const label = m.status === 'mastered' ? 'متقن' : m.status === 'review' ? 'يحتاج مراجعة' : 'قيد التعلم';
+    return `<div class="card" style="margin-bottom:12px">
+      <div class="between" style="margin-bottom:8px">
+        <div><strong>${t.name}</strong> <span class="muted small">· ${t.subject}</span></div>
+        <span class="chip" style="color:${color}">${label}</span>
+      </div>
+      <div class="progress" style="margin-bottom:8px"><span style="width:${m.pct}%;background:${color}"></span></div>
+      <div class="muted small">${m.pct}% · ${m.attempts} محاولة · درجة الثقة: ${m.confidence}</div>
+    </div>`;
+  }).join('');
+
+  // توصية: الموضوع الأضعف الذي له محاولات
+  const weakest = Object.entries(mastery).filter(([, m]) => m.status === 'review')
+    .sort((a, b) => a[1].pct - b[1].pct)[0];
+
+  app.innerHTML = `
+    <h2>تحليل مستواي — STUDY DNA</h2>
+    <p class="sub">مبني على ${results.length} اختبارًا و ${totalQ} إجابة مسجلة على جهازك.</p>
+    <div class="grid c4" style="margin-bottom:22px">
+      <div class="card" style="text-align:center"><div class="stat-v">${results.length}</div><div class="muted small">اختبارًا مكتملًا</div></div>
+      <div class="card" style="text-align:center"><div class="stat-v">${avg}%</div><div class="muted small">متوسط الأداء</div></div>
+      <div class="card" style="text-align:center"><div class="stat-v">${Object.values(mastery).filter(m=>m.status==='mastered').length}</div><div class="muted small">موضوعًا متقنًا</div></div>
+      <div class="card" style="text-align:center"><div class="stat-v">${Object.values(mastery).filter(m=>m.status==='review').length}</div><div class="muted small">يحتاج مراجعة</div></div>
+    </div>
+    ${weakest ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="compass"></i><div>
+      <strong>التوصية الحالية:</strong> راجع موضوع «${topicName[weakest[0]]?.name || weakest[0]}» (${weakest[1].pct}%) ثم أعد اختباره —
+      ${topicName[weakest[0]] ? `<a href="subject.html?subject=${topicName[weakest[0]].subjectId}">افتح المادة</a>` : ''}
+      أو <a href="map.html">راجع خريطة المعرفة</a> لترى المتطلبات السابقة.
+    </div></div>` : ''}
+    <h3 style="margin-bottom:14px">خريطة الإتقان حسب الموضوع</h3>
+    ${topicRows}
+    <p class="muted small" style="margin-top:14px">ملاحظة: تصنيف «متقن» يتطلب محاولتين على الأقل بنسبة ≥80%. النتائج القليلة تعرض ثقة منخفضة بدل حكم قطعي.</p>`;
+}
+refreshIcons();
+</script>
+</body>
+</html>
