@@ -6,9 +6,9 @@
 <title>الاختبارات — Distinct</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/app.css">
-<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+<script src="assets/vendor/lucide.min.js" defer></script>
 </head>
 <body>
 <main class="container section" style="max-width:720px" id="app"></main>
@@ -41,12 +41,29 @@ if (!quizId) {
 } else {
   const quiz = qz.quizzes.find(q => q.id === quizId);
   if (!quiz) { app.innerHTML = emptyState('circle-alert', 'الاختبار غير موجود', ''); refreshIcons(); }
-  else runQuiz(quiz);
+  else {
+    const saved = store.getQuizProgress(quiz.id);
+    if (saved && Array.isArray(saved.answers) && saved.i > 0 && saved.i < quiz.questions.length) {
+      app.innerHTML = `
+        <div class="card" style="text-align:center;padding:32px 20px">
+          <h2 style="font-size:20px;margin-bottom:8px">${quiz.title}</h2>
+          <p class="muted" style="margin-bottom:20px">لديك محاولة غير مكتملة: وصلت إلى السؤال ${saved.i + 1} من ${quiz.questions.length}.</p>
+          <div class="hero-actions">
+            <button class="btn" id="resume"><i data-lucide="play"></i> أكمل من حيث توقفت</button>
+            <button class="btn ghost" id="restart"><i data-lucide="rotate-ccw"></i> ابدأ من جديد</button>
+          </div>
+        </div>`;
+      refreshIcons();
+      document.getElementById('resume').addEventListener('click', () => runQuiz(quiz, saved));
+      document.getElementById('restart').addEventListener('click', () => { store.clearQuizProgress(quiz.id); runQuiz(quiz); });
+    } else runQuiz(quiz);
+  }
 }
 
-function runQuiz(quiz) {
-  let i = 0, picked = null, answered = false;
-  const answers = [];
+function runQuiz(quiz, resume) {
+  let i = resume?.i || 0, picked = null, answered = false;
+  const answers = resume?.answers || [];
+  const attemptId = resume?.attemptId || ('attempt-' + Date.now());
 
   function render() {
     const q = quiz.questions[i];
@@ -90,12 +107,17 @@ function runQuiz(quiz) {
     }));
 
     document.getElementById('next').addEventListener('click', () => {
-      if (i + 1 < quiz.questions.length) { i++; answered = false; render(); }
+      if (i + 1 < quiz.questions.length) {
+        i++; answered = false;
+        store.saveQuizProgress(quiz.id, { i, answers, attemptId });
+        render();
+      }
       else finish();
     });
   }
 
   function finish() {
+    store.clearQuizProgress(quiz.id);
     const score = answers.filter(a => a.correct).length;
     const total = answers.length;
     const pct = Math.round((score / total) * 100);
@@ -107,9 +129,9 @@ function runQuiz(quiz) {
         t.total++; if (answers[k].correct) t.score++;
       });
       for (const [topicId, t] of Object.entries(byTopic))
-        store.addResult({ quizId: quiz.id, lessonId: null, topicId, subjectId: quiz.subjectId, score: t.score, total: t.total, answers: [] });
+        store.addResult({ quizId: quiz.id, attemptId, lessonId: null, topicId, subjectId: quiz.subjectId, score: t.score, total: t.total, answers: [] });
     } else {
-      store.addResult({ quizId: quiz.id, lessonId: quiz.lessonId, topicId: quiz.topicId, subjectId: quiz.subjectId, score, total, answers });
+      store.addResult({ quizId: quiz.id, attemptId, lessonId: quiz.lessonId, topicId: quiz.topicId, subjectId: quiz.subjectId, score, total, answers });
     }
     const verdict = pct >= 80 ? 'ممتاز — مستوى قوي' : pct >= 60 ? 'جيد — راجع النقاط المشروحة' : 'يحتاج مراجعة — ابدأ بالدرس ثم أعد المحاولة';
     const lessonLink = quiz.lessonId ? findLesson(cur, quiz.lessonId) : null;

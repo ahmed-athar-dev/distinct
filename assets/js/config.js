@@ -14,4 +14,5 @@ export const LS = {
   theme:   'nabiq.theme',
   apiBase: '',                // رابط خادم API — يُضبط عند النشر (فارغ = وضع محلي كامل)
   favs:    'nabiq.favs',
+  quizProgress: 'nabiq.quizprog.',  // بادئة: + quizId لكل اختبار
 };
