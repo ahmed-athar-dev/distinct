@@ -225,13 +225,175 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "subj-chem",
+              "name": "الكيمياء",
+              "icon": "shapes",
+              "color": "#8B5CF6",
+              "color2": "#22D3EE",
+              "topics": [
+                {
+                  "id": "top-chem-atomic",
+                  "name": "البناء الإلكتروني للذرة",
+                  "lessons": [
+                    {
+                      "id": "les-chem-quantum",
+                      "title": "نظرية الميكانيك الموجي وأعداد الكم",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "يُوصف الإلكترون في الذرة بدالة موجية تحدد الفلك (احتمال وجوده)، وتصف أعداد الكم الأربعة حالة كل إلكترون: مستوى الطاقة، شكل الفلك، اتجاهه، وغزله.",
+                      "points": [
+                        "للإلكترون خاصية مزدوجة (جسيمية وموجية)، والفلك هو منطقة الفراغ التي يزداد فيها احتمال وجوده.",
+                        "يحتوي المستوى الرئيسي n على n من المستويات الفرعية، والسعة القصوى لكل مستوى فرعي: s بإلكترونين، وp بستة إلكترونات، وd بعشرة، وf بأربعة عشر.",
+                        "العدد الكمي الثانوي l يحدد شكل الفلك: s عندما l=0، و p عندما l=1، و d عندما l=2، و f عندما l=3.",
+                        "العدد الكمي المغناطيسي m يحدد اتجاه الفلك في الفراغ، والعدد الكمي المغزلي ms قيمته +½ أو −½."
+                      ]
+                    },
+                    {
+                      "id": "les-chem-config",
+                      "title": "قواعد التركيب الإلكتروني",
+                      "minutes": 45,
+                      "requires": [
+                        "les-chem-quantum"
+                      ],
+                      "summary": "يُبنى التوزيع الإلكتروني وفق مبدأ أوفباو (ملء الأفلاك الأقل طاقة أولًا)، ومبدأ استبعاد باولي، وقاعدة هوند، مع حالات استقرار خاصة للأفلاك النصف ممتلئة والممتلئة.",
+                      "points": [
+                        "مبدأ أوفباو: تُملأ الأفلاك بترتيب تصاعدي للطاقة: 1s ثم 2s ثم 2p ثم 3s ثم 3p ثم 4s ثم 3d ثم 4p.",
+                        "مبدأ استبعاد باولي: لا يشترك إلكترونان في الذرة نفسها في أعداد الكم الأربعة؛ سعة الفلك الواحد إلكترونان بغزل متعاكس.",
+                        "قاعدة هوند: تتوزع الإلكترونات في أفلاك المستوى الفرعي الواحد منفردة وبغزل متوازٍ قبل أن تتزاوج.",
+                        "حالة استقرار خاصة: النحاس 29Cu توزيعه [Ar] 4s¹ 3d¹⁰ (المستوى d ممتلئ) بدلًا من [Ar] 4s² 3d⁹.",
+                        "مثال محلول: الكلور 17Cl توزيعه 1s² 2s² 2p⁶ 3s² 3p⁵."
+                      ],
+                      "tier": "pro"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "subj-bio",
+              "name": "العلوم الحياتية",
+              "icon": "sun",
+              "color": "#10B981",
+              "color2": "#22D3EE",
+              "topics": [
+                {
+                  "id": "top-bio-energy",
+                  "name": "تدفق الطاقة",
+                  "lessons": [
+                    {
+                      "id": "les-bio-photosynthesis",
+                      "title": "البناء الضوئي",
+                      "minutes": 45,
+                      "requires": [],
+                      "summary": "البناء الضوئي عملية تحويل الطاقة الضوئية إلى طاقة كيميائية مخزنة في سكر الغلوكوز، وتتم في البلاستيدات الخضراء على مرحلتين: التفاعلات الضوئية والتفاعلات اللاضوئية (حلقة كالفن).",
+                      "points": [
+                        "المعادلة العامة بطاقة ضوئية وكلوروفيل: `6CO2 + 12H2O → C6H12O6 + 6O2 + 6H2O`",
+                        "الأكسجين الناتج مصدره الماء، وزيادة كتلة النبات مصدرها ثاني أكسيد الكربون.",
+                        "التفاعلات الضوئية: تنشطر جزيئات الماء بالطاقة الضوئية إلى إلكترونات وأيونات هيدروجين وأكسجين يتصاعد، وتُخزَّن الطاقة في `ATP` و`NADPH`.",
+                        "التفاعلات اللاضوئية (حلقة كالفن): تثبيت `CO2` باستخدام نواتج التفاعلات الضوئية لإنتاج سكر غليسرألديهايد أحادي الفوسفات `G3P`، وتحدث في ستروما البلاستيدة الخضراء."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "subj-arabic-twj",
+              "name": "اللغة العربية",
+              "icon": "book-open",
+              "color": "#6366F1",
+              "color2": "#A78BFA",
+              "topics": []
+            },
+            {
+              "id": "subj-english-twj",
+              "name": "اللغة الإنجليزية",
+              "icon": "graduation-cap",
+              "color": "#06B6D4",
+              "color2": "#6366F1",
+              "topics": []
+            },
+            {
+              "id": "subj-tech-twj",
+              "name": "التكنولوجيا",
+              "icon": "brain-circuit",
+              "color": "#4F46E5",
+              "color2": "#A78BFA",
+              "topics": []
+            },
+            {
+              "id": "subj-islamic-twj",
+              "name": "التربية الإسلامية",
+              "icon": "moon",
+              "color": "#14B8A6",
+              "color2": "#4ADE80",
+              "topics": []
             }
           ]
         },
         {
           "id": "track-lit",
           "name": "الفرع الأدبي",
-          "subjects": []
+          "subjects": [
+            {
+              "id": "subj-adab",
+              "name": "الأدب والبلاغة",
+              "icon": "library",
+              "color": "#8B5CF6",
+              "color2": "#6366F1",
+              "topics": []
+            },
+            {
+              "id": "subj-math-lit",
+              "name": "الرياضيات (أدبي)",
+              "icon": "sigma",
+              "color": "#4F46E5",
+              "color2": "#22D3EE",
+              "topics": []
+            },
+            {
+              "id": "subj-history",
+              "name": "الدراسات التاريخية",
+              "icon": "clock",
+              "color": "#A78BFA",
+              "color2": "#6366F1",
+              "topics": []
+            },
+            {
+              "id": "subj-geo",
+              "name": "الدراسات الجغرافية",
+              "icon": "compass",
+              "color": "#22D3EE",
+              "color2": "#10B981",
+              "topics": []
+            },
+            {
+              "id": "subj-sci-culture",
+              "name": "الثقافة العلمية",
+              "icon": "atom",
+              "color": "#06B6D4",
+              "color2": "#8B5CF6",
+              "topics": []
+            },
+            {
+              "id": "subj-islamic-lit",
+              "name": "التربية الإسلامية",
+              "icon": "moon",
+              "color": "#14B8A6",
+              "color2": "#4ADE80",
+              "topics": []
+            },
+            {
+              "id": "subj-english-lit",
+              "name": "اللغة الإنجليزية",
+              "icon": "graduation-cap",
+              "color": "#06B6D4",
+              "color2": "#6366F1",
+              "topics": []
+            }
+          ]
         }
       ]
     },
@@ -245,7 +407,88 @@
         {
           "id": "track-sec-gen",
           "name": "الصفوف 10-11",
-          "subjects": []
+          "subjects": [
+            {
+              "id": "subj-sec-math",
+              "name": "الرياضيات",
+              "icon": "sigma",
+              "color": "#4F46E5",
+              "color2": "#22D3EE",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-physics",
+              "name": "الفيزياء",
+              "icon": "atom",
+              "color": "#06B6D4",
+              "color2": "#2DD4BF",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-chem",
+              "name": "الكيمياء",
+              "icon": "shapes",
+              "color": "#8B5CF6",
+              "color2": "#22D3EE",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-bio",
+              "name": "العلوم الحياتية",
+              "icon": "sun",
+              "color": "#10B981",
+              "color2": "#22D3EE",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-arabic",
+              "name": "اللغة العربية",
+              "icon": "book-open",
+              "color": "#6366F1",
+              "color2": "#A78BFA",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-english",
+              "name": "اللغة الإنجليزية",
+              "icon": "graduation-cap",
+              "color": "#06B6D4",
+              "color2": "#6366F1",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-tech",
+              "name": "التكنولوجيا",
+              "icon": "brain-circuit",
+              "color": "#4F46E5",
+              "color2": "#A78BFA",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-history",
+              "name": "الدراسات التاريخية",
+              "icon": "clock",
+              "color": "#A78BFA",
+              "color2": "#6366F1",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-geo",
+              "name": "الدراسات الجغرافية",
+              "icon": "compass",
+              "color": "#22D3EE",
+              "color2": "#10B981",
+              "topics": []
+            },
+            {
+              "id": "subj-sec-islamic",
+              "name": "التربية الإسلامية",
+              "icon": "moon",
+              "color": "#14B8A6",
+              "color2": "#4ADE80",
+              "topics": []
+            }
+          ]
         }
       ]
     },
@@ -259,7 +502,64 @@
         {
           "id": "track-prep-gen",
           "name": "الصفوف 7-9",
-          "subjects": []
+          "subjects": [
+            {
+              "id": "subj-prep-math",
+              "name": "الرياضيات",
+              "icon": "sigma",
+              "color": "#4F46E5",
+              "color2": "#22D3EE",
+              "topics": []
+            },
+            {
+              "id": "subj-prep-science",
+              "name": "العلوم والحياة",
+              "icon": "atom",
+              "color": "#06B6D4",
+              "color2": "#2DD4BF",
+              "topics": []
+            },
+            {
+              "id": "subj-prep-arabic",
+              "name": "اللغة العربية",
+              "icon": "book-open",
+              "color": "#6366F1",
+              "color2": "#A78BFA",
+              "topics": []
+            },
+            {
+              "id": "subj-prep-english",
+              "name": "اللغة الإنجليزية",
+              "icon": "graduation-cap",
+              "color": "#06B6D4",
+              "color2": "#6366F1",
+              "topics": []
+            },
+            {
+              "id": "subj-prep-tech",
+              "name": "التكنولوجيا",
+              "icon": "brain-circuit",
+              "color": "#4F46E5",
+              "color2": "#A78BFA",
+              "topics": []
+            },
+            {
+              "id": "subj-prep-social",
+              "name": "الدراسات الاجتماعية",
+              "icon": "compass",
+              "color": "#22D3EE",
+              "color2": "#10B981",
+              "topics": []
+            },
+            {
+              "id": "subj-prep-islamic",
+              "name": "التربية الإسلامية",
+              "icon": "moon",
+              "color": "#14B8A6",
+              "color2": "#4ADE80",
+              "topics": []
+            }
+          ]
         }
       ]
     },
@@ -273,7 +573,56 @@
         {
           "id": "track-prim-gen",
           "name": "الصفوف 1-6",
-          "subjects": []
+          "subjects": [
+            {
+              "id": "subj-prim-math",
+              "name": "الرياضيات",
+              "icon": "sigma",
+              "color": "#4F46E5",
+              "color2": "#22D3EE",
+              "topics": []
+            },
+            {
+              "id": "subj-prim-arabic",
+              "name": "لغتنا الجميلة",
+              "icon": "book-open",
+              "color": "#6366F1",
+              "color2": "#A78BFA",
+              "topics": []
+            },
+            {
+              "id": "subj-prim-english",
+              "name": "اللغة الإنجليزية",
+              "icon": "graduation-cap",
+              "color": "#06B6D4",
+              "color2": "#6366F1",
+              "topics": []
+            },
+            {
+              "id": "subj-prim-science",
+              "name": "العلوم والحياة",
+              "icon": "sun",
+              "color": "#10B981",
+              "color2": "#22D3EE",
+              "topics": []
+            },
+            {
+              "id": "subj-prim-islamic",
+              "name": "التربية الإسلامية",
+              "icon": "moon",
+              "color": "#14B8A6",
+              "color2": "#4ADE80",
+              "topics": []
+            },
+            {
+              "id": "subj-prim-national",
+              "name": "التنشئة الوطنية والاجتماعية",
+              "icon": "flag",
+              "color": "#22D3EE",
+              "color2": "#10B981",
+              "topics": []
+            }
+          ]
         }
       ]
     },
@@ -360,6 +709,30 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "subj-calculus",
+              "name": "التفاضل والتكامل",
+              "icon": "sigma",
+              "color": "#4F46E5",
+              "color2": "#22D3EE",
+              "topics": []
+            },
+            {
+              "id": "subj-data-structures",
+              "name": "هياكل البيانات",
+              "icon": "code-2",
+              "color": "#A78BFA",
+              "color2": "#6366F1",
+              "topics": []
+            },
+            {
+              "id": "subj-databases",
+              "name": "قواعد البيانات",
+              "icon": "cloud",
+              "color": "#06B6D4",
+              "color2": "#8B5CF6",
+              "topics": []
             }
           ]
         }
