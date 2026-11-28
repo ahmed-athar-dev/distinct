@@ -6,9 +6,9 @@
 <title>لوحتي — Distinct</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/app.css">
-<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+<script src="assets/vendor/lucide.min.js" defer></script>
 </head>
 <body>
 <main class="container section" id="app"></main>
@@ -54,7 +54,7 @@ app.innerHTML = `
   <p class="sub">${stage ? stage.name + (track ? ' · ' + track.name : '') : ''}${profile?.goal ? ' · الهدف: ' + profile.goal : ''}</p>
 
   <div class="grid c4" style="margin-bottom:20px">
-    <div class="card" style="text-align:center"><div class="stat-v">${results.length}</div><div class="muted small">اختبارًا مكتملًا</div></div>
+    <div class="card" style="text-align:center"><div class="stat-v">${store.countAttempts(results)}</div><div class="muted small">اختبارًا مكتملًا</div></div>
     <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--success)">${mastered}</div><div class="muted small">موضوعًا متقنًا</div></div>
     <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--warning)">${reviewed}</div><div class="muted small">يحتاج مراجعة</div></div>
     <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--cyan-500)">${nextExam ? daysLeft(nextExam.date) : '—'}</div><div class="muted small">${nextExam ? 'يومًا على ' + nextExam.title : 'لا امتحانات قادمة'}</div></div>
