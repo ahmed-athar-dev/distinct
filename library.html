@@ -16,9 +16,19 @@
 import { boot, refreshIcons, emptyState, toast } from './assets/js/ui.js';
 import { getResources, getCurriculum, findSubject } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
+import { api } from './assets/js/api.js';
 
 boot('library.html');
 const res = await getResources();
+// دمج مصادر أضافتها الإدارة عبر الخادم (عند توفره) — تُوسم بمصدرها بوضوح
+if (api.configured()) {
+  try {
+    const sr = await api.serverResources();
+    if (sr.status === 200 && Array.isArray(sr.data?.resources))
+      for (const r of sr.data.resources)
+        res.resources.push({ ...r, type: r.type || 'مصدر', verified: 'owner', verified_at: r.verified_at || '' });
+  } catch { /* الخادم غير متاح — القائمة المحلية تكفي */ }
+}
 const cur = await getCurriculum();
 const app = document.getElementById('app');
 const paramSubj = new URLSearchParams(location.search).get('subject');
@@ -34,7 +44,7 @@ app.innerHTML = `
       <div class="card">
         <div class="between" style="margin-bottom:8px">
           <span class="chip info">${r.type}</span>
-          <span class="chip ${r.verified === 'fetched' ? 'ok' : 'info'} small"><i data-lucide="badge-check"></i> ${r.verified === 'fetched' ? 'تحقق مباشر' : 'تحقق عبر الفهارس'} ${r.verified_at}</span>
+          <span class="chip ${r.verified === 'fetched' ? 'ok' : 'info'} small"><i data-lucide="badge-check"></i> ${r.verified === 'fetched' ? 'تحقق مباشر' : r.verified === 'owner' ? 'أضافته الإدارة' : 'تحقق عبر الفهارس'} ${r.verified_at}</span>
         </div>
         <h3 style="font-size:17px;margin-bottom:6px">${r.title}</h3>
         <p class="muted small" style="margin-bottom:10px">${r.description}</p>
