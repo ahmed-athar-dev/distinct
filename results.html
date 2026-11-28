@@ -6,9 +6,9 @@
 <title>تحليل مستواي — Distinct</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/app.css">
-<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+<script src="assets/vendor/lucide.min.js" defer></script>
 </head>
 <body>
 <main class="container section" id="app"></main>
@@ -26,6 +26,8 @@ const mastery = store.getMastery();
 const topicName = {};
 for (const s of cur.stages) for (const t of s.tracks) for (const sub of t.subjects)
   for (const tp of sub.topics || []) topicName[tp.id] = { name: tp.name, subject: sub.name, subjectId: sub.id };
+
+const attemptCount = store.countAttempts(results);
 
 if (!results.length) {
   app.innerHTML = `<h2>تحليل مستواي — STUDY DNA</h2><p class="sub">لا أحكام بلا بيانات: التحليل يُبنى من نتائج اختباراتك الفعلية فقط.</p>` +
@@ -55,9 +57,9 @@ if (!results.length) {
 
   app.innerHTML = `
     <h2>تحليل مستواي — STUDY DNA</h2>
-    <p class="sub">مبني على ${results.length} اختبارًا و ${totalQ} إجابة مسجلة على جهازك.</p>
+    <p class="sub">مبني على ${attemptCount} اختبارًا و ${totalQ} إجابة مسجلة على جهازك.</p>
     <div class="grid c4" style="margin-bottom:22px">
-      <div class="card" style="text-align:center"><div class="stat-v">${results.length}</div><div class="muted small">اختبارًا مكتملًا</div></div>
+      <div class="card" style="text-align:center"><div class="stat-v">${attemptCount}</div><div class="muted small">اختبارًا مكتملًا</div></div>
       <div class="card" style="text-align:center"><div class="stat-v">${avg}%</div><div class="muted small">متوسط الأداء</div></div>
       <div class="card" style="text-align:center"><div class="stat-v">${Object.values(mastery).filter(m=>m.status==='mastered').length}</div><div class="muted small">موضوعًا متقنًا</div></div>
       <div class="card" style="text-align:center"><div class="stat-v">${Object.values(mastery).filter(m=>m.status==='review').length}</div><div class="muted small">يحتاج مراجعة</div></div>
