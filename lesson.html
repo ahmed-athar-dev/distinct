@@ -44,6 +44,7 @@ if (!found) {
     <div class="row" style="margin-bottom:20px;flex-wrap:wrap">
       <span class="chip"><i data-lucide="clock"></i> ${lesson.minutes} دقيقة</span>
       <span class="chip info">${stage.name} · ${track.name}</span>
+      ${lesson.tier === 'pro' ? `<span class="chip warn">درس متعمّق · ضمن خطة PRO</span>` : ''}
     </div>
     ${reqs.length ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="git-fork"></i><div>قبل هذا الدرس يُفترض إتقان: ${reqs.map(r => `<a href="lesson.html?lesson=${r.lesson.id}">${md(r.lesson.title)}</a>`).join('، ')}</div></div>` : ''}
     <div class="card" style="margin-bottom:16px">
