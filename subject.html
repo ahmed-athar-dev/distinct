@@ -51,6 +51,7 @@ if (!found) {
       <a class="btn sm ghost" href="map.html?subject=${subject.id}"><i data-lucide="git-fork"></i> خريطة المعرفة</a>
       <a class="btn sm ghost" href="library.html?subject=${subject.id}"><i data-lucide="library"></i> مصادر المادة</a>
     </div>
+    ${(subject.topics || []).length === 0 ? `<div class="card" style="text-align:center;padding:28px"><h3>محتوى هذه المادة قيد الإعداد</h3><p class="muted small">نعمل على إعداد دروس واختبارات هذه المادة ضمن خطة إضافة المواد، وستظهر هنا فور جاهزيتها.</p></div>` : ''}
     ${(subject.topics || []).map(t => `
       <div class="card" style="margin-bottom:16px">
         <div class="between" style="margin-bottom:12px">
@@ -62,7 +63,7 @@ if (!found) {
             return `<div class="between" style="padding:12px 14px;border:1px solid var(--border);border-radius:12px">
               <div>
                 <a href="lesson.html?lesson=${l.id}" style="color:var(--text);font-weight:700">${l.title}</a>
-                <div class="muted small">${l.minutes} دقيقة${l.requires?.length ? ' · يتطلب دروسًا سابقة' : ''}</div>
+                <div class="muted small">${l.minutes} دقيقة${l.requires?.length ? ' · يتطلب دروسًا سابقة' : ''}${l.tier === 'pro' ? ' · <span class="chip warn" style="padding:1px 8px;font-size:11px">PRO</span>' : ''}</div>
               </div>
               <div class="row">
                 ${quiz ? `<a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبار</a>` : ''}
