@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حسابي — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:560px"></main>
+<script type="module">
+import { boot, refreshIcons, toast } from './assets/js/ui.js';
+import { api, pullAndMerge } from './assets/js/api.js';
+import { store } from './assets/js/store.js';
+
+boot('account.html');
+const app = document.getElementById('app');
+
+function renderOffline() {
+  app.innerHTML = `
+    <h2>حسابي</h2>
+    <div class="card">
+      <div class="notice" style="margin:0">
+        <i data-lucide="cloud-off"></i>
+        <div><strong>الحسابات السحابية لم تُفعَّل بعد على هذا النشر.</strong><br>
+        بياناتك (ملفك التعليمي، نتائجك، منظّمك) محفوظة على جهازك وتعمل كاملًا دون حساب.
+        عند تفعيل خادم Distinct ستظهر هنا شاشتا التسجيل والدخول لمزامنة تقدمك بين أجهزتك ولتشغيل المدرس الذكي.</div>
+      </div>
+    </div>`;
+  refreshIcons();
+}
+
+function renderAuth() {
+  app.innerHTML = `
+    <h2>حسابي</h2>
+    <div class="row" style="gap:8px;margin-bottom:14px">
+      <button class="chip active" id="tab-login">دخول</button>
+      <button class="chip" id="tab-register">حساب جديد</button>
+    </div>
+    <div class="card" id="form-card"></div>
+    <p class="muted small" style="margin-top:10px">الحساب يزامن تقدمك بين أجهزتك ويفعّل المدرس الذكي. التطبيق يعمل محليًا دون حساب.</p>`;
+  let mode = 'login';
+  const draw = () => {
+    document.getElementById('tab-login').classList.toggle('active', mode === 'login');
+    document.getElementById('tab-register').classList.toggle('active', mode === 'register');
+    document.getElementById('form-card').innerHTML = `
+      <form id="f" class="form">
+        ${mode === 'register' ? '<label>الاسم<input id="name" type="text" required minlength="2" maxlength="80" autocomplete="name"></label>' : ''}
+        <label>البريد الإلكتروني<input id="email" type="email" required maxlength="254" autocomplete="email"></label>
+        <label>كلمة السر<input id="pass" type="password" required minlength="8" maxlength="200" autocomplete="${mode === 'login' ? 'current-password' : 'new-password'}"></label>
+        <div id="err" class="small" style="color:var(--danger,#e05252);min-height:18px"></div>
+        <button class="btn" type="submit" id="go">${mode === 'login' ? 'دخول' : 'إنشاء الحساب'}</button>
+      </form>`;
+    document.getElementById('f').addEventListener('submit', async e => {
+      e.preventDefault();
+      const btn = document.getElementById('go'); btn.disabled = true;
+      const email = document.getElementById('email').value.trim();
+      const pass = document.getElementById('pass').value;
+      const r = mode === 'login'
+        ? await api.login(email, pass)
+        : await api.register(email, pass, document.getElementById('name').value.trim());
+      if (r.status === 200 && r.data?.token) {
+        api.setAuth(r.data.token, r.data.user);
+        await pullAndMerge(store);
+        toast(mode === 'login' ? 'تم الدخول — زُامن تقدمك' : 'أُنشئ الحساب — زُامن تقدمك');
+        renderMe();
+      } else {
+        btn.disabled = false;
+        document.getElementById('err').textContent = r.data?.error || 'تعذر الاتصال بالخادم';
+      }
+    });
+  };
+  document.getElementById('tab-login').onclick = () => { mode = 'login'; draw(); };
+  document.getElementById('tab-register').onclick = () => { mode = 'register'; draw(); };
+  draw();
+}
+
+function renderMe() {
+  const u = api.user();
+  app.innerHTML = `
+    <h2>حسابي</h2>
+    <div class="card">
+      <div class="row" style="margin-bottom:10px">
+        <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--indigo-500))"><i data-lucide="user-round"></i></span>
+        <div><h3 style="font-size:18px">${u?.name || ''}</h3><p class="muted small">${u?.email || ''}</p></div>
+      </div>
+      <p class="small"><span class="chip ok"><i data-lucide="cloud"></i> متصل بالخادم — تقدمك يُزامَن تلقائيًا</span></p>
+      ${u?.role === 'admin' ? '<p style="margin-top:10px"><a class="btn sm ghost" href="admin.html"><i data-lucide="shield"></i> لوحة الإدارة</a></p>' : ''}
+      <div class="row" style="margin-top:14px;flex-wrap:wrap">
+        <button class="btn sm" id="sync"><i data-lucide="refresh-cw"></i> مزامنة الآن</button>
+        <button class="btn sm ghost" id="out"><i data-lucide="log-out"></i> خروج</button>
+      </div>
+    </div>`;
+  document.getElementById('sync').onclick = async () => {
+    const r = await pullAndMerge(store);
+    toast(r.ok ? 'اكتملت المزامنة' : 'تعذرت المزامنة — تحقق من الاتصال');
+  };
+  document.getElementById('out').onclick = async () => { await api.logout(); toast('تم الخروج'); renderAuth(); };
+  refreshIcons();
+}
+
+if (!api.configured()) renderOffline();
+else if (api.loggedIn()) {
+  const r = await api.me();
+  if (r.status === 200) renderMe(); else renderAuth();
+} else renderAuth();
+refreshIcons();
+</script>
+</body>
+</html>
