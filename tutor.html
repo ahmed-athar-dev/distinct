@@ -37,27 +37,89 @@
     <button class="btn sm" type="submit" disabled><i data-lucide="send"></i></button>
   </form>
 
-  <div class="notice" style="margin-top:18px">
-    <i data-lucide="shield-alert"></i>
-    <div>
-      <strong>المدرس الذكي قيد التفعيل — بحالة صادقة، لا محاكاة.</strong><br>
-      السبب: نطاق Distinct يشمل طلاب مدارس دون سن 18، وشروط مزوّد الذكاء الاصطناعي الأشهر (Google Gemini API) تحظر صراحة استخدامه في خدمة موجّهة للقاصرين، وتجيز طبقته المجانية استخدام المحتوى في التطوير. الفريق اعتمد بديلًا تنطبق شروطه على الجمهور المدرسي (Groq — يسمح صراحة بالتطبيقات التعليمية للقاصرين) وسيُفعَّل عبر وسيط خادم آمن يخفي المفتاح ويحمي خصوصية الطلاب، فور اكتمال اشتراطات الحساب. لن نعرض محادثة وهمية بردود مسجلة على أنها ذكاء اصطناعي.
-      <div class="row" style="margin-top:8px;flex-wrap:wrap">
-        <a class="chip" href="docs/06-TECH-STACK-COSTS.md" target="_blank" rel="noopener">تفاصيل التحقق التقني</a>
-        <a class="chip" href="docs/07-ROADMAP.md" target="_blank" rel="noopener">خطة التفعيل</a>
-      </div>
-    </div>
-  </div>
+  <div class="notice" id="tutor-notice" style="margin-top:18px"></div>
 </main>
 <script type="module">
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
+import { api } from './assets/js/api.js';
 boot('tutor.html');
+
+const MODES = {
+  simple: 'اشرح بأبسط أسلوب ممكن وبجمل قصيرة جدًا.',
+  beginner: 'اشرح من الصفر تمامًا كأن السائل لا يعرف أي مقدمات.',
+  professor: 'اشرح بأسلوب أكاديمي دقيق مع المصطلحات العلمية.',
+  practice: 'أعط تدريبات وأسئلة تطبيقية على الموضوع مع الحلول.',
+  exam: 'حاكي أسلوب أسئلة الامتحان على هذا الموضوع مع إجابات نموذجية.',
+  review: 'لخّص الموضوع في نقاط مركزة للمراجعة السريعة.',
+  socratic: 'لا تعط الإجابة مباشرة؛ وجّه السائل بتلميحات وأسئلة تقوده للحل.',
+};
+let mode = 'simple';
 document.querySelectorAll('.mode-pill').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('.mode-pill').forEach(x => x.classList.remove('active'));
   b.classList.add('active');
-  toast('سيُستخدم نمط «' + b.textContent.trim() + '» عند التفعيل');
+  mode = b.dataset.mode;
+  if (api.loggedIn()) toast('نمط «' + b.textContent.trim() + '»');
+  else toast('سيُستخدم نمط «' + b.textContent.trim() + '» عند تسجيل الدخول');
 }));
+
+const chat = document.getElementById('chat');
+const form = document.getElementById('ask');
+const input = document.getElementById('q');
+
+function addMsg(text, who) {
+  const d = document.createElement('div');
+  d.className = 'msg ' + who;
+  d.textContent = text;
+  chat.appendChild(d);
+  d.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  return d;
+}
+
+async function enableLive() {
+  // إخفاء إشعار «قيد التفعيل» عندما تتوفر الخدمة فعلًا
+  const notice = document.querySelector('.notice');
+  if (notice) notice.remove();
+  input.disabled = false;
+  form.querySelector('button[type="submit"]').disabled = false;
+  input.placeholder = 'اكتب سؤالك التعليمي…';
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const q = input.value.trim();
+    if (!q) return;
+    if (q.length > 2000) { toast('السؤال أطول من 2000 حرف'); return; }
+    input.value = '';
+    addMsg(q, 'user');
+    const pending = addMsg('يكتب المدرس…', 'ai');
+    const r = await api.tutor(q, MODES[mode]);
+    if (r.status === 200 && r.data?.answer) pending.textContent = r.data.answer;
+    else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
+    else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
+  });
+}
+
+const notice = document.getElementById('tutor-notice');
+if (!api.configured()) {
+  notice.innerHTML = `<i data-lucide="shield-alert"></i>
+    <div><strong>المدرس الذكي جاهز تقنيًا، وينتظر نشر الخادم.</strong><br>
+    بنية المدرس مكتملة ومختبرة (وسيط خادم يحمي الخصوصية ويحد الاستهلاك)، ويعمل فور نشر خادم Distinct.
+    لن نعرض محادثة وهمية بردود مسجلة على أنها ذكاء اصطناعي.
+    <div class="row" style="margin-top:8px;flex-wrap:wrap">
+      <a class="chip" href="docs/06-TECH-STACK-COSTS.md" target="_blank" rel="noopener">تفاصيل التحقق التقني</a>
+      <a class="chip" href="docs/07-ROADMAP.md" target="_blank" rel="noopener">خطة التفعيل</a>
+    </div></div>`;
+} else if (!api.loggedIn()) {
+  notice.innerHTML = `<i data-lucide="log-in"></i>
+    <div><strong>المدرس الذكي يعمل الآن — سجّل الدخول لاستخدامه.</strong><br>
+    الحساب مجاني ويحمي خصوصيتك بحد يومي عادل لكل مستخدم.
+    <div class="row" style="margin-top:8px"><a class="chip" href="account.html">الدخول أو إنشاء حساب</a></div></div>`;
+} else {
+  const r = await api.me();
+  if (r.status === 200) { await enableLive(); }
+  else {
+    notice.innerHTML = `<i data-lucide="log-in"></i><div><strong>انتهت الجلسة.</strong> <a href="account.html">سجّل الدخول مجددًا</a>.</div>`;
+  }
+}
 refreshIcons();
 </script>
-</body>
+</body></body>
 </html>
