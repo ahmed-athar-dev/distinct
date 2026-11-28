@@ -14,8 +14,10 @@
 <main class="container section" id="app"></main>
 <script type="module">
 import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
-import { getCurriculum } from './assets/js/data.js';
+import { getCurriculum, getQuizzes } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
+import { api } from './assets/js/api.js';
+import { LS } from './assets/js/config.js';
 
 boot('quiz.html');
 const cur = await getCurriculum();
@@ -72,6 +74,94 @@ if (!results.length) {
     <h3 style="margin-bottom:14px">خريطة الإتقان حسب الموضوع</h3>
     ${topicRows}
     <p class="muted small" style="margin-top:14px">ملاحظة: تصنيف «متقن» يتطلب محاولتين على الأقل بنسبة ≥80%. النتائج القليلة تعرض ثقة منخفضة بدل حكم قطعي.</p>`;
+}
+
+// ---------- تقرير PRO المتقدم (تقسيم مقترح): بوابة معاينة محلية، ليست حماية محتوى ----------
+const localMode = !(LS.apiBase || '').trim();
+const tier = api.user()?.tier || 'free';
+const proAllowed = localMode || tier === 'pro' || tier === 'max';
+if (results.length) {
+  if (!proAllowed) {
+    app.innerHTML += `
+      <div class="card" style="text-align:center;padding:28px 20px;margin-top:18px">
+        <span class="chip info" style="margin-bottom:10px"><i data-lucide="sparkles"></i> PRO — قيد التطوير</span>
+        <h3 style="margin:0 0 6px">التقارير المتقدمة ضمن خطة PRO</h3>
+        <p class="muted small">تقسيم المزايا مقترح وبانتظار الاعتماد، ولم يُفعَّل أي اشتراك بعد.</p>
+      </div>`;
+  } else {
+    const qz = await getQuizzes();
+    const quizTitle = { __custom__: 'اختبار مخصص' };
+    const qDiff = {};
+    for (const q of qz.quizzes) {
+      quizTitle[q.id] = q.title;
+      for (const question of q.questions) { qDiff[question.id] = question.difficulty || 2; }
+    }
+    const pct = (x) => x.total ? Math.round((x.score / x.total) * 100) : 0;
+    const sorted = results.slice().sort((a, b) => (a.at || '').localeCompare(b.at || ''));
+
+    // تفصيل حسب المادة
+    const bySubj = {};
+    for (const x of results) {
+      const s = bySubj[x.subjectId] ||= { score: 0, total: 0, rows: 0, best: 0, last: '' };
+      s.score += x.score; s.total += x.total; s.rows++;
+      s.best = Math.max(s.best, pct(x));
+      if ((x.at || '') > s.last) s.last = x.at || '';
+    }
+    const subjName = (id) => { for (const st of cur.stages) for (const tr of st.tracks) for (const sb of tr.subjects) if (sb.id === id) return sb.name; return id; };
+    const subjRows = Object.entries(bySubj).map(([sid, s]) => `
+      <div class="between" style="padding:10px 0;border-bottom:1px solid var(--border)">
+        <div><strong>${subjName(sid)}</strong><div class="muted small">${s.rows} سجلًا · أفضل نتيجة ${s.best}%</div></div>
+        <span class="stat-v" style="font-size:22px">${s.total ? Math.round((s.score / s.total) * 100) : 0}%</span>
+      </div>`).join('');
+
+    // الاتجاه الزمني: آخر 10 سجلات
+    const last10 = sorted.slice(-10);
+    const trendRows = last10.map(x => {
+      const p = pct(x);
+      const color = p >= 80 ? 'var(--success)' : p >= 60 ? 'var(--cyan-500)' : 'var(--warning)';
+      return `<div style="margin-bottom:10px">
+        <div class="between small" style="margin-bottom:4px"><span>${quizTitle[x.quizId] || x.quizId}</span><span class="muted">${p}% · ${(x.at || '').slice(0, 10)}</span></div>
+        <div class="progress"><span style="width:${p}%;background:${color}"></span></div>
+      </div>`;
+    }).join('');
+
+    // الدقة حسب الصعوبة (من إجابات الأسئلة المسجلة)
+    const DIFFS = { 1: 'سهل', 2: 'متوسط', 3: 'صعب' };
+    const byDiff = {};
+    for (const x of results) for (const a of (x.answers || [])) {
+      const d = qDiff[String(a.qId).replace(/^custom-/, '')];
+      if (!d) continue;
+      const slot = byDiff[d] ||= { ok: 0, n: 0 };
+      slot.n++; if (a.correct) slot.ok++;
+    }
+    const diffRows = Object.entries(byDiff).map(([d, s]) => `
+      <div class="between" style="padding:8px 0;border-bottom:1px solid var(--border)">
+        <span>${DIFFS[d]}</span><span class="muted">${s.ok}/${s.n} · ${Math.round((s.ok / s.n) * 100)}%</span>
+      </div>`).join('');
+
+    // إشارة التحسن: آخر 3 مقابل السابقة 3
+    let deltaHtml = '';
+    if (sorted.length >= 6) {
+      const recent = sorted.slice(-3), prev = sorted.slice(-6, -3);
+      const avgOf = (arr) => arr.reduce((n, x) => n + pct(x), 0) / arr.length;
+      const d = Math.round(avgOf(recent) - avgOf(prev));
+      const signal = d > 0 ? `تحسن بمقدار ${d} نقطة مئوية` : d < 0 ? `تراجع بمقدار ${Math.abs(d)} نقطة مئوية` : 'أداء ثابت دون تغيير';
+      deltaHtml = `<div class="notice" style="margin-bottom:16px"><i data-lucide="chart-no-axes-combined"></i><div>
+        <strong>إشارة التحسن:</strong> ${signal} في آخر 3 سجلات مقارنة بالثلاثة السابقة.
+      </div></div>`;
+    }
+
+    app.innerHTML += `
+      <div style="margin-top:26px">
+        <span class="chip info" style="margin-bottom:10px"><i data-lucide="sparkles"></i> PRO — تقرير متقدم${localMode ? ' (معاينة وضع الاختبار المحلي)' : ''}</span>
+        <h3 style="margin:0 0 14px">التقرير المتقدم</h3>
+        ${deltaHtml}
+        <div class="card" style="margin-bottom:14px"><h4 style="margin:0 0 6px">الأداء حسب المادة</h4>${subjRows || '<p class="muted small">لا بيانات.</p>'}</div>
+        <div class="card" style="margin-bottom:14px"><h4 style="margin:0 0 12px">الاتجاه الزمني — آخر ${last10.length} سجلات</h4>${trendRows}</div>
+        ${diffRows ? `<div class="card"><h4 style="margin:0 0 6px">الدقة حسب مستوى الصعوبة</h4>${diffRows}</div>` : ''}
+        <p class="muted small" style="margin-top:12px">التقسيم مقترح بانتظار الاعتماد. البوابة هنا للمعاينة فقط: بياناتك على جهازك ولا يحميها فحص الواجهة؛ الحماية الفعلية للمزايا المدفوعة تتطلب تقديمها من الخادم حسب الخطة.</p>
+      </div>`;
+  }
 }
 refreshIcons();
 </script>
