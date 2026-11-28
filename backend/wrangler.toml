@@ -1,1 +1,15 @@
+name = "distinct-api"
+main = "src/worker.js"
+compatibility_date = "2026-11-28"
 
+[[d1_databases]]
+binding = "DB"
+database_name = "distinct-db"
+database_id = "REPLACE_AFTER_D1_CREATE"
+
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGIN = "https://ahmed-athar-dev.github.io"
+SESSION_TTL_DAYS = "30"
