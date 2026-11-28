@@ -26,37 +26,71 @@
       </form>
       <div id="search-results" class="container" style="max-width:640px;text-align:start"></div>
       <div class="hero-actions">
-        <a class="btn" href="tutor.html"><i data-lucide="brain-circuit"></i> المدرس الذكي (قيد التفعيل)</a>
+        <a class="btn" href="subjects.html"><i data-lucide="play"></i> ابدأ التعلم</a>
+        <a class="btn ghost" href="tutor.html"><i data-lucide="brain-circuit"></i> المدرس الذكي <span class="chip warn" style="font-size:11px">قيد التفعيل</span></a>
         <a class="btn ghost" href="onboarding.html"><i data-lucide="route"></i> حدّد مسارك التعليمي</a>
       </div>
+      <div class="stat-strip" id="stats"></div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="continue-section" hidden>
     <div class="container">
-      <h2>المراحل التعليمية</h2>
+      <div class="section-head"><h2>أكمل من حيث توقفت</h2></div>
+      <p class="sub">آخر نشاطك على هذا الجهاز.</p>
+      <div class="grid c3" id="continue"></div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <div class="section-head"><h2>دروس متاحة الآن</h2><a class="section-more" href="subjects.html">كل المواد</a></div>
+      <p class="sub">كل درس بملخص ونقاط واختبار حقيقي.</p>
+      <div class="hscroll" id="lessons"></div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <div class="section-head"><h2>المراحل التعليمية</h2></div>
       <p class="sub">اختر مرحلتك وابدأ — البنية تقبل إضافة دول ومناهج جديدة.</p>
       <div class="grid c4" id="stages"></div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section reveal">
     <div class="container">
-      <h2>أبرز المواد المتاحة الآن</h2>
-      <p class="sub">محتوى حقيقي قابل للتعلم والاختبار اليوم، وينمو باستمرار.</p>
+      <div class="section-head"><h2 id="subjects-title">أبرز المواد المتاحة الآن</h2></div>
+      <p class="sub" id="subjects-sub">محتوى حقيقي قابل للتعلم والاختبار اليوم، وينمو باستمرار.</p>
       <div class="grid c3" id="featured-subjects"></div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section reveal">
     <div class="container">
-      <h2>لماذا Distinct مختلف؟</h2>
+      <div class="section-head"><h2>الاختبارات المتاحة</h2><a class="section-more" href="quiz.html">كل الاختبارات</a></div>
+      <p class="sub">تصحيح فوري وشرح لكل سؤال، وتُحفظ نتيجتك على جهازك.</p>
+      <div class="hscroll" id="quizzes"></div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <div class="section-head"><h2>مصادر مجانية موثوقة</h2><a class="section-more" href="library.html">كل المكتبة</a></div>
+      <p class="sub">روابط متحقق منها بتاريخ مسجل — بلا روابط مختلقة.</p>
+      <div class="grid c3" id="resources"></div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <div class="section-head"><h2>لماذا Distinct مختلف؟</h2></div>
       <p class="sub">ليس مكتبة فيديوهات ولا دردشة — بل رحلة تعلم متكاملة.</p>
       <div class="grid c3" id="features"></div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section reveal">
     <div class="container">
       <div class="card" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
         <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--purple-400))"><i data-lucide="brain-circuit"></i></span>
@@ -68,35 +102,138 @@
       </div>
     </div>
   </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <div class="pro-card"><div>
+        <span class="chip info"><i data-lucide="sparkles"></i> خطط PRO وMAX — قيد التطوير</span>
+        <h2 style="margin-bottom:8px">مستوى أعمق من التعلم، قريبًا</h2>
+        <p class="muted" style="max-width:640px;margin-bottom:18px">نعمل على خطتي اشتراك اختياريتين بجانب النسخة المجانية: PRO وMAX، بمزايا إضافية مثل تحليل أعمق لأدائك وخطة مراجعة تكيفية ومزايا مدرس ذكي موسّعة. لم تُحدَّد الميزات النهائية ولا الأسعار بعد، ولن يُفعَّل أي اشتراك قبل الإعلان الواضح وموافقتك. كل المحتوى المتاح اليوم يبقى مجانيًا.</p>
+        <div class="row" style="gap:10px;flex-wrap:wrap"><a class="btn teal" href="plans.html">قارن الخطط</a><a class="btn ghost" href="dashboard.html">لوحة التحكم الحالية</a></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container" style="max-width:760px">
+      <div class="section-head"><h2>الأسئلة الشائعة</h2></div>
+      <p class="sub">إجابات صريحة بلا وعود مبالغ فيها.</p>
+      <div class="stack faq" id="faq">
+        <details><summary>هل المنصة مجانية؟<i data-lucide="plus"></i></summary><p>كل المحتوى المتاح حاليًا مجاني بالكامل. خطتا PRO وMAX قيد التطوير، وسيُعلن عنهما بوضوح قبل أي تفعيل، ولن يُطلب أي دفع دون موافقتك.</p></details>
+        <details><summary>أين تُحفظ بياناتي ونتائجي؟<i data-lucide="plus"></i></summary><p>على جهازك فقط (التخزين المحلي للمتصفح). لا تُجمع بياناتك ولا تُستخدم لأي تدريب نماذج.</p></details>
+        <details><summary>هل تعمل المنصة دون إنترنت؟<i data-lucide="plus"></i></summary><p>نعم، بعد أول زيارة تعمل الصفحات والدروس والاختبارات دون اتصال، بما فيها الخط والأيقونات.</p></details>
+        <details><summary>ما حالة المدرس الذكي؟<i data-lucide="plus"></i></summary><p>قيد التفعيل: لن يُطلق للطلاب قبل استكمال فحص شروط مزود الخدمة وضوابط حماية بيانات الطلاب والموافقات اللازمة.</p></details>
+        <details><summary>كيف أبدأ؟<i data-lucide="plus"></i></summary><p>من «حدّد مسارك التعليمي» تنشئ ملفك التعليمي في دقيقة، ثم تظهر لك الدروس والاختبارات المناسبة لمرحلتك.</p></details>
+      </div>
+    </div>
+  </section>
 </main>
 
 <script type="module">
-import { boot, refreshIcons, subjectCard, emptyState } from './assets/js/ui.js';
-import { getCurriculum } from './assets/js/data.js';
+import { boot, refreshIcons, subjectCard, emptyState, initReveal } from './assets/js/ui.js';
+import { getCurriculum, getResources, getQuizzes, findSubject, allLessons } from './assets/js/data.js';
 import { runSearch, renderResults } from './assets/js/search.js';
+import { store } from './assets/js/store.js';
 
 boot('index.html');
 
 const cur = await getCurriculum();
 
+// شريط الأرقام — من البيانات الفعلية فقط
+const lessons = allLessons(cur);
+const quizzesData = await getQuizzes();
+const resourcesData = await getResources();
+const withContent = cur.stages.reduce((n, s) => n + s.tracks.reduce((m, t) => m + t.subjects.filter(sub => (sub.topics||[]).some(tp => (tp.lessons||[]).length)).length, 0), 0);
+document.getElementById('stats').innerHTML = [
+  { n: lessons.length, t: 'درسًا متاحًا' },
+  { n: quizzesData.quizzes.length, t: 'اختبارًا حقيقيًا' },
+  { n: resourcesData.resources.length, t: 'مصدرًا موثقًا' },
+  { n: withContent, t: 'مواد بمحتوى فعلي' },
+].map(s => `<div class="stat"><b>${s.n}</b><span>${s.t}</span></div>`).join('');
+
+// متابعة التعلم — من نتائج هذا الجهاز فقط
+const results = store.getResults();
+if (results.length) {
+  const last = [...results].sort((a, b) => (b.at || '').localeCompare(a.at || ''))[0];
+  const cards = [];
+  if (last && last.lessonId) {
+    const found = lessons.find(x => x.lesson.id === last.lessonId);
+    if (found) cards.push(`<a class="card hover" href="lesson.html?lesson=${found.lesson.id}">
+      <span class="chip info" style="margin-bottom:10px"><i data-lucide="rotate-ccw"></i> آخر اختبار</span>
+      <h3 style="font-size:16.5px">${found.lesson.title}</h3>
+      <p class="muted small">${found.subject.name} · نتيجتك ${last.score}/${last.total}</p></a>`);
+  }
+  // الدرس التالي غير المُتقن في أول مادة نشطة
+  if (last && last.subjectId) {
+    const found = findSubject(cur, last.subjectId);
+    if (found) {
+      const next = (found.subject.topics || []).flatMap(t => t.lessons || [])
+        .find(l => !results.some(r => r.lessonId === l.id && r.total && r.score / r.total >= 0.8));
+      if (next) cards.push(`<a class="card hover" href="lesson.html?lesson=${next.id}">
+        <span class="chip ok" style="margin-bottom:10px"><i data-lucide="target"></i> الدرس التالي</span>
+        <h3 style="font-size:16.5px">${next.title}</h3>
+        <p class="muted small">${found.subject.name} · ${next.minutes} دقيقة</p></a>`);
+    }
+  }
+  if (cards.length) {
+    document.getElementById('continue').innerHTML = cards.join('');
+    document.getElementById('continue-section').hidden = false;
+  }
+}
+
+// الدروس المتاحة الآن — بلا ادعاء جِدّة زمنية (لا تواريخ إضافة في البيانات)
+document.getElementById('lessons').innerHTML = lessons.map(x => `
+  <a class="card hover" href="lesson.html?lesson=${x.lesson.id}">
+    <span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--indigo-500),var(--purple-400));margin-bottom:12px"><i data-lucide="book-open"></i></span>
+    <h3 style="font-size:16px;margin-bottom:4px">${x.lesson.title}</h3>
+    <p class="muted small">${x.subject.name} · ${x.lesson.minutes} دقيقة · ${x.lesson.points.length} نقاط أساسية</p></a>`).join('');
+
 // المراحل
 document.getElementById('stages').innerHTML = cur.stages.map(s => {
-  const subj = s.tracks.reduce((n,t)=>n+t.subjects.length,0);
+  const subjAll = s.tracks.reduce((n,t)=>n+t.subjects.length,0);
+    const subj = s.tracks.reduce((n,t)=>n+t.subjects.filter(x=>(x.topics||[]).some(tp=>(tp.lessons||[]).length)).length,0);
   return `<a class="card hover" href="subjects.html?stage=${s.id}">
     <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--cyan-500));margin-bottom:12px"><i data-lucide="${s.icon}"></i></span>
     <h3 style="font-size:17px">${s.name}</h3>
-    <p class="muted small">${s.country} · ${subj > 0 ? subj + ' مادة متاحة' : 'المحتوى قيد الإضافة'}</p>
+    <p class="muted small">${s.country} · ${subj > 0 ? subj + ' مادة متاحة' + (subjAll > subj ? ' · ' + (subjAll - subj) + ' قيد الإعداد' : '') : 'المحتوى قيد الإضافة'}</p>
   </a>`;
 }).join('');
 
-// مواد بارزة = المواد التي لها دروس فعلًا
-const featured = [];
+// المواد: الأكثر استخدامًا على هذا الجهاز إن وُجد نشاط، وإلا أبرز المتاح
+const withLessons = [];
 for (const s of cur.stages) for (const t of s.tracks) for (const sub of t.subjects) {
-  if ((sub.topics||[]).some(tp => (tp.lessons||[]).length)) featured.push(sub);
+  if ((sub.topics||[]).some(tp => (tp.lessons||[]).length)) withLessons.push(sub);
+}
+let ordered = withLessons;
+if (results.length) {
+  const use = {};
+  for (const r of results) if (r.subjectId) use[r.subjectId] = (use[r.subjectId] || 0) + 1;
+  if (Object.keys(use).length) {
+    ordered = [...withLessons].sort((a, b) => (use[b.id] || 0) - (use[a.id] || 0));
+    document.getElementById('subjects-title').textContent = 'الأكثر استخدامًا على جهازك';
+    document.getElementById('subjects-sub').textContent = 'مرتبة حسب نشاطك الفعلي على هذا الجهاز.';
+  }
 }
 document.getElementById('featured-subjects').innerHTML =
-  featured.length ? featured.map(sub => subjectCard(sub)).join('')
+  ordered.length ? ordered.map(sub => subjectCard(sub)).join('')
   : emptyState('book-open','لا مواد منشورة بعد','سيُضاف المحتوى تباعًا.');
+
+// الاختبارات المتاحة
+document.getElementById('quizzes').innerHTML = quizzesData.quizzes.map(q => {
+  const found = q.subjectId ? findSubject(cur, q.subjectId) : null;
+  return `<a class="card hover" href="quiz.html?quiz=${q.id}">
+    <span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--cyan-500),var(--teal-400));margin-bottom:12px"><i data-lucide="clipboard-check"></i></span>
+    <h3 style="font-size:16px;margin-bottom:4px">${q.title}</h3>
+    <p class="muted small">${found ? found.subject.name + ' · ' : ''}${q.questions.length} أسئلة</p></a>`;
+}).join('');
+
+// المصادر المجانية (أحدث 3 متحقق منها)
+const res = [...resourcesData.resources].filter(r => r.verified).slice(0, 3);
+document.getElementById('resources').innerHTML = res.map(r => `
+  <a class="card hover" href="${r.url}" target="_blank" rel="noopener">
+    <span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--indigo-500),var(--purple-400));margin-bottom:12px"><i data-lucide="library"></i></span>
+    <h3 style="font-size:16px;margin-bottom:4px">${r.title}</h3>
+    <p class="muted small">${r.org} · ${r.type}</p></a>`).join('');
 
 // الميزات
 const FEATURES = [
@@ -122,6 +259,7 @@ document.getElementById('search-form').addEventListener('submit', async e => {
 });
 
 refreshIcons();
+initReveal();
 </script>
 </body>
 </html>
