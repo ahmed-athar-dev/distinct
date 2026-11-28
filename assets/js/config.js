@@ -12,5 +12,6 @@ export const LS = {
   planner: 'nabiq.planner',     // {sessions:[], exams:[], goals:[]}
   reports: 'nabiq.reports',     // بلاغات الروابط
   theme:   'nabiq.theme',
+  apiBase: '',                // رابط خادم API — يُضبط عند النشر (فارغ = وضع محلي كامل)
   favs:    'nabiq.favs',
 };
