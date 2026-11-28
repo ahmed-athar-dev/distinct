@@ -48,3 +48,30 @@ CREATE TABLE IF NOT EXISTS login_attempts (
   fails INTEGER NOT NULL DEFAULT 0,
   locked_until TEXT
 );
+CREATE TABLE IF NOT EXISTS resources (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL,
+  org TEXT DEFAULT '',
+  type TEXT DEFAULT '',
+  language TEXT DEFAULT 'العربية',
+  url TEXT NOT NULL,
+  description TEXT DEFAULT '',
+  subjects TEXT DEFAULT '[]',
+  reliability TEXT DEFAULT '',
+  verified TEXT DEFAULT 'owner-added',
+  verified_at TEXT DEFAULT '',
+  active INTEGER NOT NULL DEFAULT 1
+);
+CREATE TABLE IF NOT EXISTS ai_daily (
+  day TEXT PRIMARY KEY,
+  calls INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS reg_daily (
+  day TEXT PRIMARY KEY,
+  count INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS reg_ip (
+  ip_hash TEXT PRIMARY KEY,
+  count INTEGER NOT NULL DEFAULT 0,
+  window_start TEXT
+);
