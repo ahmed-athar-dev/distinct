@@ -21,13 +21,30 @@ export const store = {
   getResults() { return read(LS.results, []); },
   addResult(r) {
     const all = read(LS.results, []);
-    all.push({ ...r, id: 'att-' + Date.now(), at: new Date().toISOString() });
+    all.push({ ...r, id: 'att-' + Date.now() + '-' + all.length, attemptId: r.attemptId || null, at: new Date().toISOString() });
     write(LS.results, all);
     const saved = all[all.length - 1];
     if (saved.quizId && Number.isInteger(saved.score) && Number.isInteger(saved.total))
       pushSilently({ result: { ...saved, quiz_id: saved.quizId } });
     return saved;
   },
+
+  // عدّ المحاولات الفعلية: سجلات المحاولة الواحدة (attemptId مشترك) تُعدّ محاولة واحدة؛
+  // السجلات القديمة بلا attemptId تُعدّ كلٌّ على حدة (لا دمج بالتخمين).
+  countAttempts(results) {
+    const seen = new Set();
+    let n = 0;
+    for (const r of results) {
+      if (r.attemptId) { if (!seen.has(r.attemptId)) { seen.add(r.attemptId); n++; } }
+      else n++;
+    }
+    return n;
+  },
+
+  // تقدّم اختبار غير مكتمل — مفتاح مستقل لكل اختبار
+  saveQuizProgress(quizId, state) { write(LS.quizProgress + quizId, { ...state, at: new Date().toISOString() }); },
+  getQuizProgress(quizId) { return read(LS.quizProgress + quizId, null); },
+  clearQuizProgress(quizId) { try { localStorage.removeItem(LS.quizProgress + quizId); } catch {} },
 
   // إتقان الموضوعات المحسوب من النتائج: {topicId: {pct, attempts, lastAt}}
   getMastery() {
