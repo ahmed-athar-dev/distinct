@@ -1,10 +1,10 @@
 // Distinct — Service Worker: تخزين مسبق للصفحات الأساسية وعمل دون اتصال
-const CACHE = 'distinct-v6';
+const CACHE = 'distinct-v11';
 const PRECACHE = [
   './', 'index.html', 'onboarding.html', 'dashboard.html', 'subjects.html',
   'subject.html', 'lesson.html', 'quiz.html', 'results.html', 'map.html',
   'planner.html', 'library.html', 'teachers.html', 'tutor.html', 'settings.html',
-  'account.html', 'admin.html',
+  'account.html', 'admin.html', 'plans.html', 'custom-quiz.html',
   'assets/css/app.css', 'assets/img/logo.svg',
   'assets/fonts/cairo.css', 'assets/vendor/lucide.min.js',
   'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/ui.js', 'assets/js/search.js', 'assets/js/api.js',
@@ -21,6 +21,7 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET') return;
+  if (url.pathname.startsWith('/api/')) return; // بيانات الخادم دائمًا طازجة — لا كاش أبدًا
   if (url.pathname.includes('/data/')) {
     e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => {
       const clone = r.clone(); caches.open(CACHE).then(c => c.put(e.request, clone)); return r;
