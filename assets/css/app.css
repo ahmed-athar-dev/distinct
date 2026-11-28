@@ -122,7 +122,7 @@ a.btn{color:#fff}
 /* ---------- bottom nav (mobile) ---------- */
 .bottomnav{position:fixed;bottom:0;inset-inline:0;z-index:50;display:flex;justify-content:space-around;
   background:var(--surface-solid);border-top:1px solid var(--border);padding:6px 4px}
-.bottomnav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;
+.bottomnav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:700;white-space:nowrap;
   color:var(--muted);padding:6px 10px;border-radius:12px;min-width:56px}
 .bottomnav a.active{color:var(--cyan-500)}
 [data-theme="dark"] .bottomnav a.active{color:var(--cyan-400)}
