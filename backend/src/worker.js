@@ -86,6 +86,7 @@ async function registrationAllowed(request, env) {
 // حد AI ذرّي: إدراج الاستخدام بشرط العدد في نفس العبارة — لا check-then-act قابل للتسابق
 async function consumeAiQuota(env, userId) {
   const day = new Date().toISOString().slice(0, 10);
+  // سقف طلبات يومي (لا سقف عملة): عدم الإنفاق مضمون إجرائيًا بخطة Free بلا دفع/ترقية
   const budget = parseInt(env.DAILY_AI_BUDGET || '300', 10);
   const g = await env.DB.prepare(
     `INSERT INTO ai_daily (day, calls) VALUES (?, 1)
