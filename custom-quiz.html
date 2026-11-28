@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اختبار مخصص — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:720px"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState, toast } from './assets/js/ui.js';
+import { getQuizzes, getCurriculum, findSubject } from './assets/js/data.js';
+import { api } from './assets/js/api.js';
+import { LS } from './assets/js/config.js';
+boot('quiz.html');
+
+const app = document.getElementById('app');
+const cur = await getCurriculum();
+const qz = await getQuizzes();
+const subjName = (id) => findSubject(cur, id)?.subject.name || id;
+
+// بوّابة الخطة: MAX حسب التقسيم المقترح. وضع الاختبار المحلي (بدون خادم) يسمح بالمعاينة.
+const localMode = !(LS.apiBase || '').trim();
+const tier = api.user()?.tier || 'free';
+const allowed = localMode || tier === 'max';
+
+if (!allowed) {
+  app.innerHTML = `
+    <div class="card" style="text-align:center;padding:36px 20px">
+      <span class="chip info" style="margin-bottom:12px"><i data-lucide="sparkles"></i> MAX — قيد التطوير</span>
+      <h2 style="font-size:20px;margin-bottom:8px">الاختبارات المخصصة ضمن خطة MAX</h2>
+      <p class="muted">تقسيم المزايا مقترح وبانتظار الاعتماد، ولم يُفعَّل أي اشتراك بعد.</p>
+      <a class="btn ghost" href="plans.html" style="margin-top:14px">قارن الخطط</a>
+    </div>`;
+  refreshIcons();
+} else {
+  // تجميع بنك الأسئلة: كل أسئلة الاختبارات الموجودة، مع مادة وموضوع وصعوبة كل سؤال
+  const pool = [];
+  for (const q of qz.quizzes)
+    for (const question of q.questions)
+      pool.push({ ...question, subjectId: q.subjectId, topicId: q.topicId || question.topicId });
+  const subjects = [...new Set(pool.map(p => p.subjectId))];
+  const DIFFS = { 1: 'سهل', 2: 'متوسط', 3: 'صعب' };
+
+  app.innerHTML = `
+    <span class="chip info" style="margin-bottom:12px"><i data-lucide="sparkles"></i> MAX — معاينة${localMode ? ' وضع الاختبار المحلي' : ''}</span>
+    <h1 style="font-size:24px;margin-bottom:6px">اختبار مخصص</h1>
+    <p class="muted" style="margin-bottom:18px">ركّب اختبارك من بنك أسئلة المنصة الحقيقي (${pool.length} سؤالًا): اختر المادة والصعوبة وعدد الأسئلة.</p>
+    <form id="f" class="card stack" style="gap:14px">
+      <label>المادة
+        <select id="subject">${subjects.map(s => `<option value="${s}">${subjName(s)}</option>`).join('')}</select>
+      </label>
+      <label>الصعوبة
+        <select id="diff">
+          <option value="all">كل المستويات</option>
+          ${Object.entries(DIFFS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}
+        </select>
+      </label>
+      <label>عدد الأسئلة
+        <select id="count">
+          <option value="5">5</option>
+          <option value="10">10</option>
+          <option value="15">15</option>
+        </select>
+      </label>
+      <p class="small muted" id="avail"></p>
+      <button class="btn teal" type="submit"><i data-lucide="sparkles"></i> ركّب الاختبار وابدأ</button>
+    </form>`;
+  refreshIcons();
+
+  const $ = (id) => document.getElementById(id);
+  const available = () => {
+    const s = $('subject').value, d = $('diff').value;
+    return pool.filter(p => p.subjectId === s && (d === 'all' || String(p.difficulty || 2) === d));
+  };
+  const updateAvail = () => {
+    const n = available().length;
+    $('avail').textContent = n ? `المتاح من البنك لهذا الاختيار: ${n} سؤالًا.` : 'لا أسئلة مطابقة في البنك لهذا الاختيار — غيّر المادة أو الصعوبة.';
+  };
+  $('subject').addEventListener('change', updateAvail);
+  $('diff').addEventListener('change', updateAvail);
+  updateAvail();
+
+  $('f').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const s = $('subject').value;
+    const n = parseInt($('count').value, 10);
+    const qs = available();
+    if (!qs.length) { toast('لا أسئلة مطابقة في البنك — غيّر المادة أو الصعوبة'); return; }
+    if (qs.length < n) toast(`المتاح لهذا الاختيار ${qs.length} سؤالًا فقط — رُكّب الاختبار بكل المتاح`);
+    // خلط عشوائي ثم اختيار N (أو كل المتاح إن كان أقل)
+    const shuffled = qs.slice().sort(() => Math.random() - 0.5).slice(0, n);
+    const quiz = {
+      id: '__custom__',
+      title: `اختبار مخصص — ${subjName(s)}`,
+      subjectId: s,
+      lessonId: null,
+      topicId: shuffled[0].topicId || null,
+      questions: shuffled.map(q => ({ ...q, id: 'custom-' + q.id })),
+    };
+    sessionStorage.setItem('distinct.customQuiz', JSON.stringify(quiz));
+    location.href = 'quiz.html?quiz=__custom__';
+  });
+}
+</script>
+</body>
+</html>
