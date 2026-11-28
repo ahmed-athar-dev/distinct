@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الخطط والاشتراك — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.plan-grid{display:grid;gap:16px}
+@media(min-width:768px){.plan-grid{grid-template-columns:repeat(3,1fr)}}
+.plan-card{border-radius:var(--radius-card);border:1px solid var(--border);background:var(--surface-solid);padding:22px;display:flex;flex-direction:column;gap:12px}
+.plan-card.featured{border-color:var(--cyan-500);box-shadow:0 8px 30px rgba(34,211,238,.12)}
+.plan-card h3{margin:0;font-size:20px}
+.plan-price{font-size:14px;color:var(--muted)}
+.plan-card ul{margin:0;padding-inline-start:18px;line-height:2;font-size:14.5px}
+.plan-card ul li::marker{color:var(--cyan-500)}
+.plan-foot{margin-top:auto;padding-top:8px}
+</style>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:980px">
+
+  <div class="section-head"><h1 style="font-size:26px;margin:0">الخطط والاشتراك</h1></div>
+  <p class="muted" style="max-width:640px;margin-bottom:20px">المنصة اليوم مجانية بالكامل. خطتا PRO وMAX قيد التطوير: لم تُحدَّد الأسعار بعد، ولن يُفعَّل أي اشتراك أو يُطلب أي دفع قبل الإعلان الواضح وموافقتك.</p>
+
+  <div class="notice" style="margin-bottom:22px">
+    <i data-lucide="shield"></i>
+    <div><strong>حالة اشتراكك: <span id="tierName">مجاني</span></strong><br>
+    <span class="small muted">كل المحتوى المتاح حاليًا ضمن خطتك. سيظهر سجل الفواتير هنا فقط عند توفر بوابة دفع حقيقية معتمدة — لا تُجمع أي مدفوعات الآن.</span></div>
+  </div>
+
+  <div class="plan-grid">
+    <div class="plan-card">
+      <div class="row" style="justify-content:space-between"><h3>مجاني</h3><span class="chip ok">خطتك الحالية</span></div>
+      <div class="plan-price">0₪ — دائمًا</div>
+      <ul>
+        <li>تصفح المصادر الموثوقة</li>
+        <li>الدروس المجانية</li>
+        <li>اختبارات أساسية</li>
+        <li>لوحة تقدم أساسية</li>
+        <li>استخدام محدود ومدروس للميزات الذكية</li>
+      </ul>
+      <div class="plan-foot"><a class="btn ghost" href="dashboard.html">لوحة التحكم</a></div>
+    </div>
+
+    <div class="plan-card featured">
+      <div class="row" style="justify-content:space-between"><h3>PRO</h3><span class="chip info">قيد التطوير</span></div>
+      <div class="chip warn" style="align-self:flex-start">تقسيم المزايا مقترح — بانتظار الاعتماد</div>
+      <div class="plan-price">السعر: يُعلن قبل التفعيل</div>
+      <ul>
+        <li>كل ما في الخطة المجانية</li>
+        <li>الدروس المتعمّقة والمحتوى الإضافي في المواد — <span class="small" style="color:var(--success)">تقسيم مؤكد منك</span></li>
+        <li>حدود استخدام أعلى للمدرس الذكي</li>
+        <li>تحليل أوسع للملفات</li>
+        <li>تقارير تقدم متقدمة</li>
+        <li>خطط دراسة أكثر تخصيصًا</li>
+      </ul>
+      <div class="plan-foot"><button class="btn" disabled style="opacity:.55;cursor:not-allowed">قريبًا — لم يُفعَّل الاشتراك بعد</button></div>
+    </div>
+
+    <div class="plan-card">
+      <div class="row" style="justify-content:space-between"><h3>MAX</h3><span class="chip info">قيد التطوير</span></div>
+      <div class="chip warn" style="align-self:flex-start">تقسيم المزايا مقترح — بانتظار الاعتماد</div>
+      <div class="plan-price">السعر: يُعلن قبل التفعيل</div>
+      <ul>
+        <li>كل ما في PRO</li>
+        <li>اختبارات مخصصة إضافية — <span class="small" style="color:var(--success)">معاينة مفعّلة في نسخة الاختبار</span></li>
+        <li>أدوات تلخيص وتنظيم متقدمة</li>
+        <li>مزايا حفظ ومراجعة إضافية</li>
+        <li>أعلى حدود استخدام</li>
+      </ul>
+      <div class="plan-foot"><button class="btn" disabled style="opacity:.55;cursor:not-allowed">قريبًا — لم يُفعَّل الاشتراك بعد</button></div>
+    </div>
+  </div>
+
+  <p class="small muted" style="margin-top:22px">المفعَّل فعليًا اليوم: حدود المدرس الذكي اليومية حسب الخطة (مجرّبة ومحفوظة). بقية المزايا المذكورة في البطاقات مخططة وستظهر حالتها هنا أولًا بأول.<br>عند اعتماد مزوّد دفع حقيقي واستكمال متطلبات الأمان والامتثال سيُعلن عن الأسعار والتفعيل بوضوح هنا أولًا. لا تُخزَّن أي بيانات بطاقات بنكية.</p>
+</main>
+<script type="module">
+import { boot } from './assets/js/ui.js';
+import { api } from './assets/js/api.js';
+boot();
+const NAMES = { free: 'مجاني', pro: 'PRO', max: 'MAX' };
+const tier = api.user()?.tier;
+if (tier && NAMES[tier]) document.getElementById('tierName').textContent = NAMES[tier];
+</script>
+</body>
+</html>
