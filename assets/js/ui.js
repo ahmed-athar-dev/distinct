@@ -10,6 +10,7 @@ const NAV = [
   { href: 'quiz.html',      icon: 'clipboard-check',  label: 'الاختبارات' },
   { href: 'planner.html',   icon: 'calendar-days',    label: 'المنظم' },
   { href: 'tutor.html',     icon: 'brain-circuit',    label: 'المدرس الذكي' },
+  { href: 'account.html',   icon: 'user-round',       label: 'حسابي' },
 ];
 const BOTTOM = NAV.filter(n => ['index.html','subjects.html','quiz.html','tutor.html','dashboard.html'].includes(n.href));
 
