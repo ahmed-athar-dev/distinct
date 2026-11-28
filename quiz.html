@@ -29,7 +29,11 @@ if (!quizId) {
   // قائمة الاختبارات المتاحة
   const groups = {};
   for (const q of qz.quizzes) (groups[q.subjectId] ||= []).push(q);
-  app.innerHTML = `<h2>الاختبارات</h2><p class="sub">تصحيح فوري مع شرح لكل سؤال — النتائج تغذي تحليل مستواك.</p>` +
+  app.innerHTML = `<h2>الاختبارات</h2><p class="sub">تصحيح فوري مع شرح لكل سؤال — النتائج تغذي تحليل مستواك.</p>
+    <a class="card hover between" href="custom-quiz.html" style="border-color:var(--cyan-500)">
+      <div><strong><i data-lucide="sparkles" style="width:18px;height:18px;vertical-align:-3px"></i> اختبار مخصص</strong><div class="muted small">ركّب اختبارك من بنك الأسئلة — MAX (تقسيم مقترح)</div></div>
+      <span class="btn sm">ركّب</span>
+    </a>` +
     Object.entries(groups).map(([sid, qs]) => `
       <h3 style="margin:18px 0 10px">${subjName(sid)}</h3>
       <div class="stack">${qs.map(q => `
@@ -38,6 +42,13 @@ if (!quizId) {
           <span class="btn sm">ابدأ</span>
         </a>`).join('')}</div>`).join('');
   refreshIcons();
+} else if (quizId === '__custom__') {
+  let quiz = null;
+  try { quiz = JSON.parse(sessionStorage.getItem('distinct.customQuiz') || 'null'); } catch {}
+  if (!quiz || !Array.isArray(quiz.questions) || !quiz.questions.length) {
+    app.innerHTML = emptyState('circle-alert', 'لا يوجد اختبار مخصص جاهز', 'ركّب اختبارك أولًا من صفحة الاختبار المخصص.');
+    refreshIcons();
+  } else runQuiz(quiz);
 } else {
   const quiz = qz.quizzes.find(q => q.id === quizId);
   if (!quiz) { app.innerHTML = emptyState('circle-alert', 'الاختبار غير موجود', ''); refreshIcons(); }
@@ -71,13 +82,13 @@ function runQuiz(quiz, resume) {
     app.innerHTML = `
       <div class="between" style="margin-bottom:14px">
         <h2 style="font-size:20px">${quiz.title}</h2>
-        <span class="chip info">سؤال ${i + 1} / ${quiz.questions.length}</span>
+        <span class="chip info">سؤال <bdi>${i + 1} / ${quiz.questions.length}</bdi></span>
       </div>
       <div class="progress" style="margin-bottom:20px"><span style="width:${(i / quiz.questions.length) * 100}%"></span></div>
       <div class="card">
         <p style="font-size:17px;font-weight:700;margin-bottom:18px">${md(q.body)}</p>
         <div class="stack" id="choices">
-          ${choices.map((c, k) => `<button class="choice" data-k="${k}"><span class="dot"></span><span>${md(c)}</span></button>`).join('')}
+          ${choices.map((c, k) => `<button class="choice" data-k="${k}"><span class="dot"></span><span dir="rtl"><span style="unicode-bidi:isolate">${md(c)}</span></span></button>`).join('')}
         </div>
         <div id="explain" style="margin-top:14px"></div>
         <div class="between" style="margin-top:18px">
@@ -134,11 +145,34 @@ function runQuiz(quiz, resume) {
       store.addResult({ quizId: quiz.id, attemptId, lessonId: quiz.lessonId, topicId: quiz.topicId, subjectId: quiz.subjectId, score, total, answers });
     }
     const verdict = pct >= 80 ? 'ممتاز — مستوى قوي' : pct >= 60 ? 'جيد — راجع النقاط المشروحة' : 'يحتاج مراجعة — ابدأ بالدرس ثم أعد المحاولة';
+    // لوحة نقاط الضعف: تربط نتيجة المحاولة بالدروس المناسبة وخطة المراجعة
+    const topicById = {};
+    for (const st of cur.stages) for (const tr of st.tracks || []) for (const s of tr.subjects || []) for (const tp of s.topics || []) topicById[tp.id] = tp;
+    const wrongByTopic = {};
+    answers.forEach((a, k) => {
+      if (a.correct) return;
+      const tid = quiz.questions[k].topicId || quiz.topicId;
+      (wrongByTopic[tid] ||= []).push(quiz.questions[k]);
+    });
+    const weakEntries = Object.entries(wrongByTopic);
+    const weakHtml = weakEntries.length ? `
+      <div class="card" style="margin-top:16px">
+        <h3 style="font-size:17px;margin-bottom:10px">ركّز على هذه النقاط قبل إعادة الاختبار</h3>
+        ${weakEntries.map(([tid, qs]) => {
+          const tp = topicById[tid];
+          const lessons = tp ? (tp.lessons || []) : [];
+          return `<div style="padding:10px 0;border-top:1px solid var(--border)">
+            <div style="font-weight:700">${tp ? tp.name : 'موضوع يحتاج مراجعة'} <span class="muted small">(${qs.length === 1 ? 'سؤال واحد خاطئ' : qs.length + ' أسئلة خاطئة'})</span></div>
+            ${lessons.map(l => `<a href="lesson.html?lesson=${l.id}" style="display:block;margin-top:6px;color:var(--indigo-400);font-size:14px">ادرس: ${l.title}</a>`).join('')}
+          </div>`;
+        }).join('')}
+        <a class="btn sm ghost" href="planner.html" style="margin-top:12px"><i data-lucide="calendar-days"></i> ولّد خطة مراجعة من نتائجي</a>
+      </div>` : '';
     const lessonLink = quiz.lessonId ? findLesson(cur, quiz.lessonId) : null;
     app.innerHTML = `
       <div class="card" style="text-align:center;padding:36px 20px">
-        <span class="subject-icon" style="margin:0 auto 16px;background:linear-gradient(135deg,${pct >= 60 ? 'var(--teal-400),var(--cyan-500)' : 'var(--warning),var(--danger)'})"><i data-lucide="${pct >= 60 ? 'trophy' : 'rotate-ccw'}"></i></span>
-        <h2 style="font-size:30px">${score} / ${total} <span class="muted" style="font-size:18px">(${pct}%)</span></h2>
+        <span class="subject-icon" style="margin:0 auto 16px;background:linear-gradient(135deg,${pct >= 60 ? 'var(--teal-400),var(--cyan-500)' : 'var(--warning),var(--danger)'})"><i data-lucide="${pct >= 60 ? 'target' : 'rotate-ccw'}"></i></span>
+        <h2 style="font-size:30px">${score} من ${total} <span class="muted" style="font-size:18px">(${pct}%)</span></h2>
         <p style="font-weight:700;margin:8px 0 20px">${verdict}</p>
         <p class="muted small" style="margin-bottom:20px">حُفظت النتيجة في تحليل مستواك (STUDY DNA) على جهازك.</p>
         <div class="hero-actions">
@@ -146,7 +180,7 @@ function runQuiz(quiz, resume) {
           <a class="btn ghost" href="results.html"><i data-lucide="chart-no-axes-combined"></i> تحليل مستواي</a>
           <a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="rotate-ccw"></i> إعادة الاختبار</a>
         </div>
-      </div>`;
+      </div>${weakHtml}`;
     refreshIcons();
   }
   render();
