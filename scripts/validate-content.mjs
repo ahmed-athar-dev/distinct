@@ -38,6 +38,8 @@ for (const z of qz.quizzes) {
     if (q.type === 'mcq') t(`${z.id}/${q.id}: mcq answer index valid`, Array.isArray(q.choices) && q.choices.length >= 2 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length);
     if (q.type === 'tf') t(`${z.id}/${q.id}: tf answer boolean`, typeof q.answer === 'boolean');
     t(`${z.id}/${q.id}: type known`, ['mcq', 'tf'].includes(q.type));
+    t(`${z.id}/${q.id}: difficulty 1-3`, [1, 2, 3].includes(q.difficulty));
+    if (q.type === 'mcq') t(`${z.id}/${q.id}: choices unique`, new Set(q.choices).size === q.choices.length);
   }
 }
 
