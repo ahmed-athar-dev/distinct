@@ -1,5 +1,5 @@
 // Distinct — Service Worker: تخزين مسبق للصفحات الأساسية وعمل دون اتصال
-const CACHE = 'distinct-v12';
+const CACHE = 'distinct-v13';
 const PRECACHE = [
   './', 'index.html', 'onboarding.html', 'dashboard.html', 'subjects.html',
   'subject.html', 'lesson.html', 'quiz.html', 'results.html', 'map.html',
