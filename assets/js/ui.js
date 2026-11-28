@@ -83,12 +83,56 @@ export function mountChrome(active) {
 
 export function footer() {
   const f = document.createElement('footer');
-  f.className = 'footer';
-  f.innerHTML = `<div class="container between">
-    <span>Distinct — ${APP.slogan}</span>
-    <span class="credit-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> إعداد وتطوير ${APP.owner} · الإصدار ${APP.version}</span>
+  f.className = 'footer2';
+  f.innerHTML = `<div class="container">
+    <div class="cols">
+      <div>
+        <h4><span class="brand-en">Distinct</span></h4>
+        <p class="muted small">${APP.slogan}</p>
+      </div>
+      <div>
+        <h4>المنصة</h4>
+        <ul>
+          <li><a href="subjects.html">المواد</a></li>
+          <li><a href="library.html">المكتبة</a></li>
+          <li><a href="quiz.html">الاختبارات</a></li>
+          <li><a href="planner.html">منظم الدراسة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>حسابك</h4>
+        <ul>
+          <li><a href="dashboard.html">لوحة التحكم</a></li>
+          <li><a href="account.html">حسابي</a></li>
+          <li><a href="map.html">خريطة المعرفة</a></li>
+          <li><a href="settings.html">الإعدادات</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>عن المنصة</h4>
+        <ul>
+          <li><a href="teachers.html">للمعلمين</a></li>
+          <li><a href="tutor.html">المدرس الذكي</a></li>
+          <li><a href="onboarding.html">ابدأ رحلتك</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>Distinct — ${APP.slogan}</span>
+      <span class="credit-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> إعداد وتطوير ${APP.owner} · الإصدار ${APP.version}</span>
+    </div>
   </div>`;
   document.body.appendChild(f);
+}
+
+// إظهار العناصر عند التمرير (يُحترم تقليل الحركة)
+export function initReveal() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('main .section:not(.reveal)').forEach(el => el.classList.add('reveal'));
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 }
 
 export function md(text) {
@@ -123,7 +167,7 @@ export function subjectCard(sub, extra = '') {
   return `<a class="card hover" href="subject.html?subject=${sub.id}">
     <div class="row" style="margin-bottom:12px">
       <span class="subject-icon" style="background:linear-gradient(135deg,${sub.color || '#4F46E5'},${sub.color2 || '#22D3EE'})"><i data-lucide="${sub.icon || 'book-open'}"></i></span>
-      <div><h3 style="font-size:17px">${sub.name}</h3><span class="muted small">${lessons} درسًا · ${(sub.topics || []).length} وحدة</span></div>
+      <div><h3 style="font-size:17px">${sub.name}</h3><span class="muted small">${lessons > 0 ? lessons + ' درسًا · ' + (sub.topics || []).length + ' وحدة' : 'قيد الإعداد'}</span></div>
     </div>${extra}</a>`;
 }
 
@@ -132,10 +176,11 @@ export function boot(active) {
   neuralBg();
   mountChrome(active);
   footer();
+  initReveal();
   refreshIcons();
   // إن لم يوجد ملف تعليمي ولسنا في صفحة الإعداد أو الرئيسية، وجّه لإنشائه
   const page = location.pathname.split('/').pop();
-  if (!store.getProfile() && !['onboarding.html', 'index.html', 'settings.html'].includes(page)) {
+  if (!store.getProfile() && !['onboarding.html', 'index.html', 'settings.html', 'plans.html'].includes(page)) {
     location.href = 'onboarding.html?next=' + encodeURIComponent(page);
   }
 }
