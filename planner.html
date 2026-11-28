@@ -15,6 +15,9 @@
 <script type="module">
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
 import { store } from './assets/js/store.js';
+import { getCurriculum } from './assets/js/data.js';
+import { api } from './assets/js/api.js';
+import { LS } from './assets/js/config.js';
 
 boot('planner.html');
 const DAYS = ['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
@@ -31,10 +34,27 @@ function daysLeft(iso) {
 
 function render() {
   const exams = [...plan.exams].sort((a, b) => new Date(a.date) - new Date(b.date));
-  const missed = plan.sessions.filter(s => !s.done && s.weekday < new Date().getDay());
+  const nowP = window.__todayOverride ? new Date(window.__todayOverride + 'T12:00:00') : new Date();
+  const todayIdx = (nowP.getDay() + 1) % 7; // مؤشر أيام المنظّم: السبت=0
+  const todayISO = nowP.toISOString().slice(0, 10);
+  const missed = plan.sessions.filter(s => !s.done && (s.forDate ? s.forDate < todayISO : s.weekday < todayIdx));
+  const localMode = !(LS.apiBase || '').trim();
+  const tier = api.user()?.tier || 'free';
+  const proAllowed = localMode || tier === 'pro' || tier === 'max';
   app.innerHTML = `
     <h2>منظم الدراسة</h2>
     <p class="sub">جدول مرن، امتحانات بعدّاد، وأهداف أسبوعية — محفوظ على جهازك.</p>
+
+    ${proAllowed ? `
+    <div class="card" style="margin-bottom:16px;border-color:var(--cyan-500)">
+      <span class="chip info" style="margin-bottom:8px"><i data-lucide="sparkles"></i> PRO — خطة مراجعة ذكية${localMode ? ' (معاينة وضع الاختبار المحلي)' : ''}</span>
+      <p class="muted small" style="margin:0 0 12px">توليد جلسات مراجعة لهذا الأسبوع من مواضع الضعف المسجلة فعليًا في نتائجك — الأضعف أولًا. لا تُولَّد خطة بلا بيانات.</p>
+      <button class="btn teal sm" id="gen-plan"><i data-lucide="sparkles"></i> ولّد خطة هذا الأسبوع</button>
+    </div>` : `
+    <div class="card" style="margin-bottom:16px">
+      <span class="chip info" style="margin-bottom:8px"><i data-lucide="sparkles"></i> PRO — قيد التطوير</span>
+      <p class="muted small" style="margin:0">خطة المراجعة الذكية ضمن خطة PRO. التقسيم مقترح بانتظار الاعتماد ولم يُفعَّل أي اشتراك.</p>
+    </div>`}
 
     <div class="grid c2" style="align-items:start">
       <div class="card">
@@ -122,6 +142,46 @@ function render() {
   });
 }
 render();
+// مولّد خطة المراجعة الذكية (PRO — تقسيم مقترح)
+document.addEventListener('click', async (e) => {
+  if (!e.target.closest('#gen-plan')) return;
+  const cur = await getCurriculum();
+  const topicName = {};
+  const subjName = {};
+  for (const s of cur.stages) for (const t of s.tracks) for (const sub of t.subjects) {
+    subjName[sub.id] = sub.name;
+    for (const tp of sub.topics || []) topicName[tp.id] = tp.name;
+  }
+  const mastery0 = store.getMastery();
+  const topicSubject = {};
+  for (const r of store.getResults()) if (r.topicId) topicSubject[r.topicId] = r.subjectId;
+  const mastery = mastery0;
+  const weak = Object.entries(mastery)
+    .filter(([, m]) => m.status === 'review' || m.status === 'current')
+    .sort((a, b) => (a[1].status === b[1].status ? a[1].pct - b[1].pct : a[1].status === 'review' ? -1 : 1))
+    .slice(0, 5);
+  if (!weak.length) { toast('لا مواضع ضعف مسجلة بعد — خذ اختبارات أولًا ليُبنى التحليل'); return; }
+  // ابدأ من الغد بتواريخ فعلية (تحمي من التفاف الأسبوع)؛ weekday يبقى بمؤشر المنظّم (السبت=0)
+  const base = window.__todayOverride ? new Date(window.__todayOverride + 'T12:00:00') : new Date();
+  let added = 0;
+  for (const [topicId, m] of weak) {
+    const name = topicName[topicId] || ('موضوع يحتاج مراجعة ضمن ' + (subjName[topicSubject[topicId]] || 'المادة'));
+    const title = m.status === 'review' ? `مراجعة «${name}» وإعادة اختباره` : `تثبيت «${name}»`;
+    const mins = m.status === 'review' ? 40 : 25;
+    const d = new Date(base); d.setDate(d.getDate() + 1 + added);
+    const weekday = (d.getDay() + 1) % 7;
+    const forDate = d.toISOString().slice(0, 10);
+    if (!plan.sessions.some(s => s.title === title && s.forDate === forDate && !s.done)) {
+      plan.sessions.push({ id: 's' + Date.now() + added, title, weekday, mins, done: false, forDate });
+      added++;
+    }
+  }
+  if (!added) { toast('الخطة المقترحة موجودة مسبقًا في جلساتك'); return; }
+  save();
+  const plural = added === 1 ? 'جلسة مراجعة واحدة' : added === 2 ? 'جلستا مراجعة' : added <= 10 ? `${added} جلسات مراجعة` : `${added} جلسة مراجعة`;
+  toast(`أُضيفت ${plural} — الأضعف أولًا`);
+});
+
 </script>
 </body>
 </html>
