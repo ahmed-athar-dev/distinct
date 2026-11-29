@@ -83,13 +83,14 @@ export function mountChrome(active) {
       <nav class="nav-links" aria-label="التنقل الرئيسي">
         ${NAV.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}">${n.label}</a>`).join('')}
       </nav>
-      <button class="icon-btn" id="bg-toggle" aria-label="اختيار الخلفية" style="margin-inline-start:auto"><i data-lucide="shapes"></i></button>
+      <button class="icon-btn" id="about-open-top" aria-label="عن التطبيق" title="عن التطبيق" style="margin-inline-start:auto"><i data-lucide="user-round"></i></button>
+      <button class="icon-btn" id="bg-toggle" aria-label="اختيار الخلفية"><i data-lucide="shapes"></i></button>
       <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري"><i data-lucide="moon"></i></button>
     </div>`;
   document.body.prepend(header);
   // في الشاشات الصغيرة يبقى زر الثيم بجانب الشعار
   const nav = header.querySelector('.nav-links');
-  if (matchMedia('(min-width:900px)').matches) header.querySelector('#bg-toggle').style.marginInlineStart = '0';
+  if (matchMedia('(min-width:900px)').matches) header.querySelector('#about-open-top').style.marginInlineStart = '0';
   else nav.style.marginInlineStart = '0';
 
   // منتقي الخلفية
@@ -246,6 +247,7 @@ function initAboutModal() {
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   };
   document.getElementById('about-open').addEventListener('click', open);
+  document.getElementById('about-open-top').addEventListener('click', open);
   closeBtn.addEventListener('click', close);
   bd.addEventListener('click', e => { if (e.target === bd) close(); });
   document.addEventListener('keydown', e => {
