@@ -3298,6 +3298,141 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-calc-def",
+      "lessonId": "les-calc-def",
+      "topicId": "top-calc-deriv-intro",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: المشتقة من التعريف",
+      "questions": [
+        {
+          "id": "qcd1",
+          "type": "mcq",
+          "body": "ما المشتقة الهندسية للدالة عند نقطة؟",
+          "choices": [
+            "مساحة تحت المنحنى",
+            "ميل المماس عند النقطة",
+            "قيمة الدالة عند النقطة",
+            "طول المنحنى"
+          ],
+          "answer": 1,
+          "explain": "المشتقة عند نقطة هي ميل المماس لمنحنى الدالة عندها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcd2",
+          "type": "mcq",
+          "body": "ما مشتقة f(x) = x² من التعريف؟",
+          "choices": [
+            "x",
+            "2x",
+            "x²",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "[(x+h)² - x²]/h = 2x + h، وعندما h تقترب من 0 تصبح 2x.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcd3",
+          "type": "tf",
+          "body": "ميل المماس لمنحنى f(x) = x² عند x = 3 يساوي 6.",
+          "answer": true,
+          "explain": "المشتقة 2x، وعند x = 3 تساوي 6.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-calc-power",
+      "lessonId": "les-calc-power",
+      "topicId": "top-calc-deriv-intro",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: قاعدتا القوة والمجموع",
+      "questions": [
+        {
+          "id": "qcp1",
+          "type": "mcq",
+          "body": "ما مشتقة x⁵؟",
+          "choices": [
+            "5x⁴",
+            "x⁴",
+            "5x⁵",
+            "4x⁵"
+          ],
+          "answer": 0,
+          "explain": "قاعدة القوة: n·x^(n-1) مع n = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcp2",
+          "type": "mcq",
+          "body": "ما مشتقة الدالة 2x³ + x؟",
+          "choices": [
+            "6x² + 1",
+            "6x² + x",
+            "2x² + 1",
+            "3x² + 1"
+          ],
+          "answer": 0,
+          "explain": "مشتقة 2x³ هي 6x²، ومشتقة x هي 1، فالمجموع 6x² + 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcp3",
+          "type": "tf",
+          "body": "مشتقة العدد الثابت تساوي صفرًا.",
+          "answer": true,
+          "explain": "الثابت لا يتغير، فمعدل تغيره صفر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-calc-product",
+      "lessonId": "les-calc-product",
+      "topicId": "top-calc-deriv-intro",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: قاعدة الضرب",
+      "questions": [
+        {
+          "id": "qcm1",
+          "type": "mcq",
+          "body": "ما صيغة قاعدة الضرب؟",
+          "choices": [
+            "f'·g'",
+            "f'·g + f·g'",
+            "f·g'",
+            "f' + g'"
+          ],
+          "answer": 1,
+          "explain": "(f·g)' = f'·g + f·g'.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcm2",
+          "type": "mcq",
+          "body": "ما مشتقة x·(x² + 1)؟",
+          "choices": [
+            "2x",
+            "3x² + 1",
+            "x² + 1",
+            "2x² + 1"
+          ],
+          "answer": 1,
+          "explain": "1·(x²+1) + x·2x = 3x² + 1، وهي نفسها مشتقة x³ + x.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcm3",
+          "type": "tf",
+          "body": "مشتقة حاصل ضرب دالتين تساوي حاصل ضرب مشتقتيهما.",
+          "answer": false,
+          "explain": "الصيغة الصحيحة f'·g + f·g'، وليست f'·g'.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
     }
