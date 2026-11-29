@@ -14,7 +14,7 @@
 <main class="container section" style="max-width:760px" id="app"></main>
 <script type="module">
 import { boot, refreshIcons, emptyState, toast, md } from './assets/js/ui.js';
-import { getCurriculum, getQuizzes, getResources, findLesson } from './assets/js/data.js';
+import { getCurriculum, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 
 boot('subjects.html');
@@ -29,11 +29,14 @@ if (!found) {
   const { stage, track, subject, topic, lesson } = found;
   const qz = await getQuizzes();
   const res = await getResources();
+  const vids = videosForLesson(await getVideos(), lesson.id);
+  const mainVid = vids.find(o => o.video.kind === 'شرح') || vids[0];
   const quiz = qz.quizzes.find(q => q.lessonId === lesson.id);
   const srcs = res.resources.filter(r => r.subjects.includes(subject.id));
   const reqs = (lesson.requires || []).map(rid => findLesson(cur, rid)).filter(Boolean);
   const favs = store.getFavs();
   const isFav = favs.some(f => f.id === lesson.id && f.kind === 'lesson');
+  store.logActivity({ kind: 'lesson', id: lesson.id, title: lesson.title, subject: subject.name });
 
   app.innerHTML = `
     <p class="muted small" style="margin-bottom:8px"><a href="subjects.html">المواد</a> ← <a href="subject.html?subject=${subject.id}">${subject.name}</a> ← ${topic.name}</p>
@@ -55,8 +58,17 @@ if (!found) {
       <h3 style="margin-bottom:12px"><i data-lucide="list-checks"></i> النقاط الأساسية</h3>
       <ul class="clean">${(lesson.points || []).map(p => `<li class="tick"><i data-lucide="check-circle-2"></i><span>${md(p)}</span></li>`).join('')}</ul>
     </div>
+    ${(lesson.terms || []).length ? `<div class="card" style="margin-bottom:20px">
+      <h3 style="margin-bottom:12px"><i data-lucide="shapes"></i> المصطلحات المهمة</h3>
+      <div class="stack" style="gap:10px">${lesson.terms.map(t => `<div><strong>${md(t.t)}</strong> <span class="muted">— ${md(t.d)}</span></div>`).join('')}</div>
+    </div>` : ''}
+    ${(lesson.examples || []).length ? `<div class="card" style="margin-bottom:24px">
+      <h3 style="margin-bottom:12px"><i data-lucide="target"></i> أمثلة محلولة</h3>
+      <div class="stack" style="gap:10px">${lesson.examples.map(e => `<div class="explain" style="margin:0"><p style="margin:0">${md(e)}</p></div>`).join('')}</div>
+    </div>` : ''}
     <div class="row" style="flex-wrap:wrap;margin-bottom:24px">
       ${quiz ? `<a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبر نفسك في هذا الدرس</a>` : ''}
+      ${mainVid ? `<a class="btn teal" href="${videoUrl(mainVid.video)}"><i data-lucide="play"></i> شاهد شرح الفيديو</a>` : ''}
       <a class="btn ghost" href="tutor.html"><i data-lucide="brain-circuit"></i> اسأل المدرس الذكي</a>
     </div>
     ${srcs.length ? `<h3 style="margin-bottom:12px">مصادر موثوقة للتعمق</h3>
