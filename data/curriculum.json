@@ -2648,6 +2648,153 @@
                       "reviewStatus": "original-intro"
                     }
                   ]
+                },
+                {
+                  "id": "top-db-agg-join",
+                  "name": "التجميع والربط في SQL",
+                  "lessons": [
+                    {
+                      "id": "les-db-aggregate",
+                      "title": "الدوال التجميعية",
+                      "minutes": 35,
+                      "requires": [
+                        "les-db-where"
+                      ],
+                      "summary": "الدالة التجميعية تأخذ مجموعة صفوف وتعيد قيمة واحدة. أشهرها `COUNT` و `SUM` و `AVG` و `MIN` و `MAX`. إذا لم نكتب `GROUP BY` فالاستعلام كله يعيد صفًا واحدًا.",
+                      "points": [
+                        "`COUNT(*)` يعد كل الصفوف في المجموعة.",
+                        "`COUNT(mark)` يعد الصفوف التي قيمة العمود فيها ليست `NULL` فقط.",
+                        "`SUM` و `AVG` و `MIN` و `MAX` تتجاهل القيم `NULL`.",
+                        "`AVG` تعيد عددًا عشريًا، مثل `77.0`.",
+                        "الاستعلام التجميعي دون `GROUP BY` يعيد صفًا واحدًا دائمًا."
+                      ],
+                      "terms": [
+                        {
+                          "t": "الدالة التجميعية",
+                          "d": "دالة تحسب قيمة واحدة من مجموعة صفوف"
+                        },
+                        {
+                          "t": "COUNT",
+                          "d": "عدد الصفوف أو القيم غير `NULL`"
+                        },
+                        {
+                          "t": "SUM",
+                          "d": "مجموع القيم"
+                        },
+                        {
+                          "t": "AVG",
+                          "d": "المتوسط الحسابي"
+                        },
+                        {
+                          "t": "MIN و MAX",
+                          "d": "أصغر قيمة وأكبر قيمة"
+                        }
+                      ],
+                      "examples": [
+                        "جدول `results`: الأعمدة `student_id` و `subject` و `mark`",
+                        "الصفوف الخمسة:",
+                        "`1, Math, 90`",
+                        "`1, Physics, 80`",
+                        "`2, Math, 70`",
+                        "`2, Physics, 60`",
+                        "`3, Math, 85`",
+                        "`SELECT COUNT(*) FROM results`",
+                        "النتيجة: `5`",
+                        "`SELECT SUM(mark) FROM results`",
+                        "النتيجة: `385`",
+                        "`SELECT AVG(mark) FROM results`",
+                        "النتيجة: `77.0`",
+                        "`SELECT MIN(mark), MAX(mark) FROM results`",
+                        "النتيجة: `60, 90`"
+                      ],
+                      "reviewStatus": "original-intro"
+                    },
+                    {
+                      "id": "les-db-groupby",
+                      "title": "التجميع بالجملة GROUP BY",
+                      "minutes": 35,
+                      "requires": [
+                        "les-db-aggregate"
+                      ],
+                      "summary": "الجملة `GROUP BY` تقسّم الصفوف إلى مجموعات، كل مجموعة لها القيمة نفسها في العمود المذكور. ثم تُحسب الدالة التجميعية لكل مجموعة، فيعيد الاستعلام صفًا واحدًا لكل مجموعة. الجملة `HAVING` تحذف المجموعات التي لا يتحقق فيها الشرط.",
+                      "points": [
+                        "عدد صفوف النتيجة يساوي عدد المجموعات.",
+                        "الصفوف التي لها القيمة نفسها تذهب إلى المجموعة نفسها.",
+                        "`WHERE` تصفّي الصفوف قبل التجميع.",
+                        "`HAVING` تصفّي المجموعات بعد التجميع.",
+                        "ترتيب المجموعات في النتيجة غير مضمون دون `ORDER BY`."
+                      ],
+                      "terms": [
+                        {
+                          "t": "GROUP BY",
+                          "d": "تقسيم الصفوف إلى مجموعات"
+                        },
+                        {
+                          "t": "HAVING",
+                          "d": "شرط على المجموعات بعد التجميع"
+                        },
+                        {
+                          "t": "المجموعة",
+                          "d": "صفوف لها القيمة نفسها في عمود التجميع"
+                        }
+                      ],
+                      "examples": [
+                        "جدول `results`: الأعمدة `student_id` و `subject` و `mark`",
+                        "الصفوف الخمسة:",
+                        "`1, Math, 90`",
+                        "`1, Physics, 80`",
+                        "`2, Math, 70`",
+                        "`2, Physics, 60`",
+                        "`3, Math, 85`",
+                        "`SELECT subject, COUNT(*), SUM(mark) FROM results GROUP BY subject ORDER BY subject`",
+                        "المجموعة `Math`: `3` صفوف ومجموعها `245`",
+                        "المجموعة `Physics`: `2` صفان ومجموعها `140`",
+                        "`SELECT subject, COUNT(*) FROM results GROUP BY subject HAVING COUNT(*) > 2`",
+                        "النتيجة: صف واحد هو `Math, 3`"
+                      ],
+                      "reviewStatus": "original-intro"
+                    },
+                    {
+                      "id": "les-db-join",
+                      "title": "ربط الجداول JOIN",
+                      "minutes": 40,
+                      "requires": [
+                        "les-db-groupby"
+                      ],
+                      "summary": "عندما تتوزع المعلومات على جدولين نربط بينهما بالجملة `JOIN` مع `ON`. يُبنى الربط على حاصل الضرب الديكارتي للجدولين، أي كل صف من الأول مع كل صف من الثاني، ثم تُبقي `ON` الصفوف التي يتحقق فيها شرط التطابق فقط. في الربط الداخلي لا تظهر الصفوف التي بلا مطابق.",
+                      "points": [
+                        "الشرط المعتاد يطابق مفتاحًا مع عموده المرتبط به، مثل `students.id = results.student_id`.",
+                        "دون `ON` يعيد الربط حاصل الضرب الديكارتي كله.",
+                        "نكتب اسم الجدول قبل العمود، مثل `students.id`، عندما يتكرر اسم العمود.",
+                        "بعد الربط يمكن استعمال `WHERE` و `GROUP BY` كالمعتاد."
+                      ],
+                      "terms": [
+                        {
+                          "t": "JOIN",
+                          "d": "ربط صفوف جدولين"
+                        },
+                        {
+                          "t": "ON",
+                          "d": "شرط تطابق الصفوف المربوطة"
+                        },
+                        {
+                          "t": "الضرب الديكارتي",
+                          "d": "كل صف من الجدول الأول مع كل صف من الثاني"
+                        }
+                      ],
+                      "examples": [
+                        "جدول `students`: الصفوف `1, Sara, 90` و `2, Omar, 75` و `3, Lina, 82`",
+                        "جدول `results`: الصفوف الخمسة نفسها في الدرس السابق",
+                        "`SELECT name, subject, mark FROM students JOIN results ON students.id = results.student_id`",
+                        "النتيجة خمسة صفوف، منها: `Sara, Math, 90`",
+                        "`SELECT COUNT(*) FROM students, results`",
+                        "النتيجة: `15` لأن `3 × 5 = 15`",
+                        "`SELECT name, mark FROM students JOIN results ON students.id = results.student_id WHERE mark >= 80 ORDER BY name, mark`",
+                        "النتيجة ثلاثة صفوف: `Lina, 85` ثم `Sara, 80` ثم `Sara, 90`"
+                      ],
+                      "reviewStatus": "original-intro"
+                    }
+                  ]
                 }
               ]
             }
