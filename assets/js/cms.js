@@ -142,6 +142,77 @@ export function mergeCandidate(cur, quizzes, cand) {
   return { errs: [], merged: { curriculum: c2, quizzes: q2 }, ok: v.ok };
 }
 
+
+// ---------- رزمة تعديلات على دروس موجودة (غير منشورة) ----------
+// تعديل حقول محددة فقط وترتيب دروس الوحدة. لا تغيير للمعرّفات ولا حذف ولا إضافة ولا تغيير للحالة أو الخطة.
+const PATCH_KEYS = ['format', 'version', 'published', 'note', 'edits', 'order'];
+const SET_KEYS = ['title', 'minutes', 'summary'];
+
+export function patchTemplate() {
+  return { format: 'distinct-content-patch', version: 1, published: false, note: 'رزمة غير منشورة. اكتب سبب التعديل هنا.', edits: [], order: [] };
+}
+
+export function validatePatch(cur, patch) {
+  const errs = [], e = m => errs.push(m);
+  if (!patch || typeof patch !== 'object' || Array.isArray(patch)) return ['الملف ليس رزمة تعديلات بالصيغة المطلوبة'];
+  if (patch.format !== 'distinct-content-patch') e('ليست رزمة تعديلات من Distinct');
+  if (patch.version !== 1) e('إصدار الرزمة غير معروف');
+  if (patch.published !== false) e('الحقل published يجب أن يكون false: هذه الرزمة لا تنشر نفسها');
+  for (const k of Object.keys(patch)) if (!PATCH_KEYS.includes(k)) e(`حقل غير مسموح في الرزمة: ${k}`);
+  if (patch.note != null && (typeof patch.note !== 'string' || patch.note.length > 500)) e('الملاحظة يجب أن تكون نصًا حتى 500 حرف');
+  const edits = patch.edits ?? [], order = patch.order ?? [];
+  if (!Array.isArray(edits) || !Array.isArray(order)) { e('edits وorder يجب أن تكون قوائم'); return errs; }
+  if (!edits.length && !order.length) e('لا تعديلات في الرزمة');
+  const lessons = new Map(), topics = new Map();
+  for (const s of flatten(cur)) for (const t of s.topics) { topics.set(t.id, t); for (const l of t.lessons || []) lessons.set(l.id, { l, topic: t.id }); }
+  const seen = new Set();
+  for (const it of edits) {
+    if (!it || typeof it !== 'object') { e('عنصر تعديل غير صالح'); continue; }
+    for (const k of Object.keys(it)) if (!['lessonId', 'set'].includes(k)) e(`تعديل ${it.lessonId}: حقل غير مسموح ${k}`);
+    if (!lessons.has(it.lessonId)) { e(`تعديل: الدرس ${it.lessonId} غير موجود`); continue; }
+    if (seen.has(it.lessonId)) e(`تعديل ${it.lessonId}: مكرر`);
+    seen.add(it.lessonId);
+    const set = it.set;
+    if (!set || typeof set !== 'object' || Array.isArray(set) || !Object.keys(set).length) { e(`تعديل ${it.lessonId}: لا حقول`); continue; }
+    for (const [k, v] of Object.entries(set)) {
+      if (!SET_KEYS.includes(k)) e(`تعديل ${it.lessonId}: الحقل ${k} غير مسموح (المسموح: ${SET_KEYS.join('، ')})`);
+      else if (k === 'title' && (typeof v !== 'string' || v.trim().length < 3 || v.length > 120)) e(`تعديل ${it.lessonId}: العنوان من 3 إلى 120 حرفًا`);
+      else if (k === 'minutes' && (!Number.isInteger(v) || v < 1 || v > 240)) e(`تعديل ${it.lessonId}: المدة عدد صحيح من 1 إلى 240`);
+      else if (k === 'summary' && (typeof v !== 'string' || v.length < 40 || /http:\/\//i.test(v))) e(`تعديل ${it.lessonId}: الملخص 40 حرفًا على الأقل ودون رابط http`);
+    }
+  }
+  const seenT = new Set();
+  for (const it of order) {
+    if (!it || typeof it !== 'object') { e('عنصر ترتيب غير صالح'); continue; }
+    for (const k of Object.keys(it)) if (!['topicId', 'lessonIds'].includes(k)) e(`ترتيب ${it.topicId}: حقل غير مسموح ${k}`);
+    const t = topics.get(it.topicId);
+    if (!t) { e(`ترتيب: الوحدة ${it.topicId} غير موجودة`); continue; }
+    if (seenT.has(it.topicId)) e(`ترتيب ${it.topicId}: مكرر`);
+    seenT.add(it.topicId);
+    const cur_ids = (t.lessons || []).map(l => l.id), ids = it.lessonIds;
+    if (!Array.isArray(ids) || ids.length !== cur_ids.length || new Set(ids).size !== ids.length || !ids.every(i => cur_ids.includes(i))) {
+      e(`ترتيب ${it.topicId}: يجب أن تكون القائمة إعادة ترتيب للدروس الحالية نفسها دون إضافة أو حذف`); continue;
+    }
+    const pos = new Map(ids.map((i, n) => [i, n]));
+    for (const l of t.lessons) for (const r of l.requires || []) if (pos.has(r) && pos.get(r) > pos.get(l.id)) e(`ترتيب ${it.topicId}: ${l.id} قبل متطلبه ${r}`);
+  }
+  return errs;
+}
+
+// يرجع نسخة جديدة ولا يغيّر المدخل. يتحقق بعد التطبيق من ثبات المعرّفات وعدد الدروس.
+export function applyPatch(cur, patch) {
+  const errs = validatePatch(cur, patch);
+  if (errs.length) return { errs, result: null };
+  const c2 = JSON.parse(JSON.stringify(cur));
+  const L = new Map(), T = new Map();
+  for (const s of flatten(c2)) for (const t of s.topics) { T.set(t.id, t); for (const l of t.lessons || []) L.set(l.id, l); }
+  for (const it of patch.edits || []) Object.assign(L.get(it.lessonId), it.set);
+  for (const it of patch.order || []) { const t = T.get(it.topicId); const m = new Map(t.lessons.map(l => [l.id, l])); t.lessons = it.lessonIds.map(i => m.get(i)); }
+  const allIds = c => flatten(c).flatMap(s => s.lessons.map(l => l.id)).sort().join(',');
+  if (allIds(cur) !== allIds(c2)) return { errs: ['فشل فحص ثبات المعرّفات بعد التطبيق'], result: null };
+  return { errs: [], result: c2 };
+}
+
 // ---------- الواجهة ----------
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -183,6 +254,13 @@ export async function renderContentTab(el, { toast = () => {}, fetchJson } = {})
       <p class="muted small">اختر ملف JSON بصيغة المحتوى الجديد (وحدات ودروس واختبارات). يُفحص الملف فقط: لا يُستبدل معرّف موجود، ولا يُحذف شيء، ولا يُكتب شيء على الموقع. إن كان الملف صالحًا يمكنك تنزيل النسخة المدمجة لنشرها بتحديث ملفات المستودع.</p>
       <input type="file" id="cms-file" accept="application/json,.json">
       <div id="cms-import" style="margin-top:10px"></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3 style="margin-bottom:8px">رزمة تعديلات على دروس موجودة (غير منشورة)</h3>
+      <p class="muted small">للتحضير خارج الموقع فقط. تعدّل عنوان الدرس أو مدته التقديرية أو ملخصه، أو ترتّب دروس الوحدة نفسها. لا تغيّر المعرّفات ولا الحالة ولا الخطة، ولا تحذف ولا تضيف. الناتج ملف للتنزيل فقط وعليه علامة «غير منشور». لا يتغير الموقع إلا بنشر الملفات يدويًا بعد المراجعة.</p>
+      <button class="btn sm ghost" id="cms-ptpl">تنزيل قالب رزمة فارغ</button>
+      <div style="margin-top:10px"><input type="file" id="cms-pfile" accept="application/json,.json"></div>
+      <div id="cms-pout" style="margin-top:10px"></div>
     </div>`;
   const q = el.querySelector('#cms-q'), out = el.querySelector('#cms-res');
   q.oninput = () => {
@@ -202,5 +280,15 @@ export async function renderContentTab(el, { toast = () => {}, fetchJson } = {})
     if (m.errs.length) { box.innerHTML = `<p style="color:var(--danger,#e05252)">مرفوض: ${m.errs.length} خطأ. لم يُغيَّر شيء.</p><ul class="small">${m.errs.slice(0, 20).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; return; }
     box.innerHTML = `<p>صالح: ${m.ok.topics} وحدة · ${m.ok.lessons} درسًا · ${m.ok.quizzes} اختبارًا · ${m.ok.questions} سؤالًا. لم يُكتب شيء على الموقع.</p><button class="btn sm" id="cms-dl">تنزيل النسخة المدمجة</button>`;
     box.querySelector('#cms-dl').onclick = () => download('distinct-merged-content.json', m.merged);
+  };
+  el.querySelector('#cms-ptpl').onclick = () => download('distinct-patch-template-NOT-PUBLISHED.json', patchTemplate());
+  el.querySelector('#cms-pfile').onchange = async e => {
+    const box = el.querySelector('#cms-pout'); const f = e.target.files[0]; if (!f) return;
+    let patch;
+    try { patch = JSON.parse(await f.text()); } catch { box.innerHTML = '<p style="color:var(--danger,#e05252)">الملف ليس JSON صالحًا. لم يُغيَّر شيء.</p>'; return; }
+    const r = applyPatch(cur, patch);
+    if (r.errs.length) { box.innerHTML = `<p style="color:var(--danger,#e05252)">مرفوضة: ${r.errs.length} خطأ. لم يُغيَّر شيء.</p><ul class="small">${r.errs.slice(0, 20).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; return; }
+    box.innerHTML = `<p>صالحة: ${(patch.edits || []).length} تعديل حقول · ${(patch.order || []).length} ترتيب وحدة. <strong>غير منشورة:</strong> لم يُكتب شيء على الموقع، وعدد الدروس والمعرّفات كما هي.</p><button class="btn sm" id="cms-pdl">تنزيل المنهاج المعدّل (غير منشور)</button>`;
+    box.querySelector('#cms-pdl').onclick = () => download('distinct-curriculum-PATCHED-NOT-PUBLISHED.json', { published: false, notice: 'نسخة غير منشورة للمراجعة فقط. لا تغيّر الموقع.', curriculum: r.result });
   };
 }
