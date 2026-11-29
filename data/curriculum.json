@@ -2439,7 +2439,11 @@
                         }
                       ],
                       "examples": [
-                        "جدول `students` فيه الأعمدة `id` و`name` و`grade`، والصفوف: (1, Sara, 90) و(2, Omar, 75) و(3, Lina, 82). إدخال صف ثانٍ بالمعرّف 1 يفشل لأن المفتاح الأساسي لا يتكرر."
+                        "جدول `students` فيه الأعمدة `id` و `name` و `grade`",
+                        "الصف الأول: `1, Sara, 90`",
+                        "الصف الثاني: `2, Omar, 75`",
+                        "الصف الثالث: `3, Lina, 82`",
+                        "إدخال صف ثانٍ بالمعرّف `1` يفشل لأن المفتاح الأساسي لا يتكرر."
                       ],
                       "reviewStatus": "original-intro"
                     },
@@ -2450,7 +2454,7 @@
                       "requires": [
                         "les-db-tables"
                       ],
-                      "summary": "الأمر SELECT يقرأ البيانات من جدول دون تغييرها. نكتب بعده الأعمدة المطلوبة ثم FROM واسم الجدول. العلامة * تعني كل الأعمدة.",
+                      "summary": "الأمر `SELECT` يقرأ البيانات من جدول دون تغييرها. نكتب بعده الأعمدة المطلوبة ثم `FROM` واسم الجدول. العلامة `*` تعني كل الأعمدة.",
                       "points": [
                         "الصيغة: `SELECT الأعمدة FROM الجدول`",
                         "`SELECT name FROM students` يعيد عمود الاسم فقط.",
@@ -2472,7 +2476,12 @@
                         }
                       ],
                       "examples": [
-                        "جدول `students` فيه الأعمدة `id` و`name` و`grade`، والصفوف: (1, Sara, 90) و(2, Omar, 75) و(3, Lina, 82). الاستعلام `SELECT name FROM students` يعيد: Sara ثم Omar ثم Lina."
+                        "جدول `students` فيه الأعمدة `id` و `name` و `grade`",
+                        "الصف الأول: `1, Sara, 90`",
+                        "الصف الثاني: `2, Omar, 75`",
+                        "الصف الثالث: `3, Lina, 82`",
+                        "الاستعلام: `SELECT name FROM students`",
+                        "يعيد الأسماء بهذا الترتيب: `Sara` ثم `Omar` ثم `Lina`"
                       ],
                       "reviewStatus": "original-intro"
                     },
@@ -2483,7 +2492,7 @@
                       "requires": [
                         "les-db-select"
                       ],
-                      "summary": "الجملة WHERE تُبقي الصفوف التي يتحقق فيها الشرط فقط. والجملة ORDER BY ترتب النتيجة بحسب عمود، تصاعديًا افتراضيًا، وتنازليًا مع DESC.",
+                      "summary": "الجملة `WHERE` تُبقي الصفوف التي يتحقق فيها الشرط فقط. والجملة `ORDER BY` ترتب النتيجة بحسب عمود، تصاعديًا افتراضيًا، وتنازليًا مع `DESC`.",
                       "points": [
                         "`WHERE grade > 80` تُبقي الصفوف التي علامتها أكبر من 80.",
                         "الصف الذي لا يتحقق فيه الشرط يُستبعد من النتيجة.",
@@ -2505,7 +2514,14 @@
                         }
                       ],
                       "examples": [
-                        "جدول `students` فيه الأعمدة `id` و`name` و`grade`، والصفوف: (1, Sara, 90) و(2, Omar, 75) و(3, Lina, 82). الاستعلام `SELECT * FROM students WHERE grade > 80` يعيد صفَّي Sara وLina؛ و`SELECT name FROM students ORDER BY grade DESC` يعيد Sara ثم Lina ثم Omar."
+                        "جدول `students` فيه الأعمدة `id` و `name` و `grade`",
+                        "الصف الأول: `1, Sara, 90`",
+                        "الصف الثاني: `2, Omar, 75`",
+                        "الصف الثالث: `3, Lina, 82`",
+                        "الاستعلام: `SELECT * FROM students WHERE grade > 80`",
+                        "يعيد صفَّي `Sara` و `Lina` فقط.",
+                        "الاستعلام: `SELECT name FROM students ORDER BY grade DESC`",
+                        "يعيد الأسماء بهذا الترتيب: `Sara` ثم `Lina` ثم `Omar`"
                       ],
                       "reviewStatus": "original-intro"
                     }
