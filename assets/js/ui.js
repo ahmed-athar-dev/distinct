@@ -159,6 +159,7 @@ export function footer() {
         <h4>عن المنصة</h4>
         <ul>
           <li><a href="teachers.html">للمعلمين</a></li>
+          <li><a href="about.html">عن المنصة</a></li>
           <li><a href="tutor.html">المدرس الذكي</a></li>
           <li><a href="onboarding.html">ابدأ رحلتك</a></li>
         </ul>
@@ -269,7 +270,7 @@ export function boot(active) {
   refreshIcons();
   // إن لم يوجد ملف تعليمي ولسنا في صفحة الإعداد أو الرئيسية، وجّه لإنشائه
   const page = location.pathname.split('/').pop();
-  if (!store.getProfile() && !['onboarding.html', 'index.html', 'settings.html', 'plans.html'].includes(page)) {
+  if (!store.getProfile() && !['onboarding.html', 'index.html', 'settings.html', 'plans.html', 'about.html'].includes(page)) {
     location.href = 'onboarding.html?next=' + encodeURIComponent(page);
   }
 }
