@@ -3973,6 +3973,169 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-phys-momentum",
+      "lessonId": "les-phys-momentum",
+      "topicId": "top-phys-momentum",
+      "subjectId": "subj-physics",
+      "title": "اختبار: كمية الحركة",
+      "questions": [
+        {
+          "id": "qpmo1",
+          "type": "mcq",
+          "body": "كم تبلغ كمية حركة جسم كتلته `3 kg` وسرعته `4 m/s`؟",
+          "choices": [
+            "`12 kg·m/s`",
+            "`7 kg·m/s`",
+            "`0.75 kg·m/s`",
+            "`1.33 kg·m/s`"
+          ],
+          "answer": 0,
+          "explain": "`p = m v = 3 × 4 = 12 kg·m/s`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpmo2",
+          "type": "mcq",
+          "body": "كرة كتلتها `0.5 kg` تتحرك بسرعة `−4 m/s`. ما كمية حركتها؟",
+          "choices": [
+            "`−2 kg·m/s`",
+            "`2 kg·m/s`",
+            "`−8 kg·m/s`",
+            "`8 kg·m/s`"
+          ],
+          "answer": 0,
+          "explain": "`p = 0.5 × (−4) = −2 kg·m/s`، والإشارة السالبة تدل على الاتجاه المعاكس للموجب.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpmo3",
+          "type": "mcq",
+          "body": "كرة كتلتها `0.2 kg` ارتدت من `+5 m/s` إلى `−5 m/s`. ما التغير في كمية حركتها؟",
+          "choices": [
+            "`−2 kg·m/s`",
+            "`0`",
+            "`2 kg·m/s`",
+            "`−1 kg·m/s`"
+          ],
+          "answer": 0,
+          "explain": "`Δp = 0.2 × (−5 − 5) = −2 kg·m/s`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpmo4",
+          "type": "tf",
+          "body": "كمية الحركة كمية قياسية لا اتجاه لها.",
+          "answer": false,
+          "explain": "كمية الحركة متجهة لأن السرعة متجهة، فاتجاهها اتجاه السرعة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phys-impulse",
+      "lessonId": "les-phys-impulse",
+      "topicId": "top-phys-momentum",
+      "subjectId": "subj-physics",
+      "title": "اختبار: الدفع",
+      "questions": [
+        {
+          "id": "qpim1",
+          "type": "mcq",
+          "body": "قوة متوسطة `50 N` تؤثر مدة `0.2 s`. كم يبلغ الدفع؟",
+          "choices": [
+            "`10 N·s`",
+            "`250 N·s`",
+            "`0.004 N·s`",
+            "`49.8 N·s`"
+          ],
+          "answer": 0,
+          "explain": "`J = F Δt = 50 × 0.2 = 10 N·s`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpim2",
+          "type": "mcq",
+          "body": "جسم كتلته `2 kg` ساكن تلقى دفعًا `10 N·s`. ما سرعته بعد الدفع؟",
+          "choices": [
+            "`5 m/s`",
+            "`20 m/s`",
+            "`0.2 m/s`",
+            "`12 m/s`"
+          ],
+          "answer": 0,
+          "explain": "`J = Δp = m v` فتكون `v = 10 / 2 = 5 m/s`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpim3",
+          "type": "mcq",
+          "body": "كرة كتلتها `0.15 kg` وسرعتها `20 m/s` أُوقفت خلال `0.05 s`. ما مقدار القوة المتوسطة؟",
+          "choices": [
+            "`60 N`",
+            "`3 N`",
+            "`150 N`",
+            "`0.15 N`"
+          ],
+          "answer": 0,
+          "explain": "`Δp = 0 − 0.15 × 20 = −3 kg·m/s` فمقدار القوة `3 / 0.05 = 60 N`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpim4",
+          "type": "tf",
+          "body": "إذا كان التغير في كمية الحركة نفسه فإن إطالة زمن التصادم تقلل القوة المتوسطة.",
+          "answer": true,
+          "explain": "من `F = Δp / Δt` تقل `F` عندما يزداد `Δt` مع ثبات `Δp`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-phys-momentum-conservation",
+      "lessonId": "les-phys-momentum-conservation",
+      "topicId": "top-phys-momentum",
+      "subjectId": "subj-physics",
+      "title": "اختبار: حفظ كمية الحركة",
+      "questions": [
+        {
+          "id": "qpcs1",
+          "type": "mcq",
+          "body": "عربة `2 kg` بسرعة `3 m/s` تصطدم بعربة `1 kg` ساكنة وتلتصقان. ما سرعتهما بعد التصادم؟",
+          "choices": [
+            "`2 m/s`",
+            "`3 m/s`",
+            "`1 m/s`",
+            "`6 m/s`"
+          ],
+          "answer": 0,
+          "explain": "`2 × 3 = (2 + 1) v` فتكون `v = 2 m/s`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpcs2",
+          "type": "mcq",
+          "body": "شخص كتلته `60 kg` ساكن على جليد أملس قذف كرة `3 kg` بسرعة `4 m/s`. ما سرعة الشخص؟",
+          "choices": [
+            "`0.2 m/s` عكس اتجاه الكرة",
+            "`0.2 m/s` في اتجاه الكرة",
+            "`4 m/s` عكس اتجاه الكرة",
+            "`0` فهو لا يتحرك"
+          ],
+          "answer": 0,
+          "explain": "`0 = 3 × 4 + 60 v` فتكون `v = −0.2 m/s`.",
+          "difficulty": 3
+        },
+        {
+          "id": "qpcs3",
+          "type": "tf",
+          "body": "تبقى كمية حركة النظام ثابتة حتى لو أثرت عليه قوة خارجية محصلة غير صفرية.",
+          "answer": false,
+          "explain": "شرط الحفظ أن تكون القوة الخارجية المحصلة صفرًا.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
         }
