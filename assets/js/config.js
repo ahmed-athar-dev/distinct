@@ -13,6 +13,8 @@ export const LS = {
   reports: 'nabiq.reports',     // بلاغات الروابط
   theme:   'nabiq.theme',
   apiBase: '',                // رابط خادم API — يُضبط عند النشر (فارغ = وضع محلي كامل)
+  moderatorWhatsApp: '', // واتساب المشرف — قرار المستخدم المثبَّت في سجل محادثة واتساب 2026-11-28 (المرجع هناك، ليس هذا الملف)؛ فارغ = إخفاء الزر
   favs:    'nabiq.favs',
+  activity:'nabiq.activity',  // سجل التعلم: [{kind,id,title,subject,at}] — مفتاح مستقل جديد
   quizProgress: 'nabiq.quizprog.',  // بادئة: + quizId لكل اختبار
 };
