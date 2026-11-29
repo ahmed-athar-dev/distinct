@@ -6,6 +6,7 @@ CREATE TABLE IF NOT EXISTS users (
   salt TEXT NOT NULL,
   name TEXT NOT NULL,
   role TEXT NOT NULL DEFAULT 'student',
+  tier TEXT NOT NULL DEFAULT 'free',
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE TABLE IF NOT EXISTS sessions (
@@ -75,3 +76,40 @@ CREATE TABLE IF NOT EXISTS reg_ip (
   count INTEGER NOT NULL DEFAULT 0,
   window_start TEXT
 );
+CREATE TABLE IF NOT EXISTS discussion_groups (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL,
+  subject TEXT DEFAULT '',
+  description TEXT DEFAULT '',
+  visibility TEXT NOT NULL DEFAULT 'open',
+  created_by TEXT REFERENCES users(id) ON DELETE SET NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS group_members (
+  group_id TEXT NOT NULL REFERENCES discussion_groups(id) ON DELETE CASCADE,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  joined_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (group_id, user_id)
+);
+CREATE TABLE IF NOT EXISTS group_messages (
+  id TEXT PRIMARY KEY,
+  group_id TEXT NOT NULL REFERENCES discussion_groups(id) ON DELETE CASCADE,
+  user_id TEXT REFERENCES users(id) ON DELETE SET NULL,
+  body TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  deleted_at TEXT,
+  deleted_by TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_gmsg_group ON group_messages(group_id);
+CREATE TABLE IF NOT EXISTS message_reports (
+  id TEXT PRIMARY KEY,
+  message_id TEXT NOT NULL REFERENCES group_messages(id) ON DELETE CASCADE,
+  reporter_id TEXT REFERENCES users(id) ON DELETE SET NULL,
+  reason TEXT NOT NULL DEFAULT '',
+  status TEXT NOT NULL DEFAULT 'pending',
+  resolution TEXT,
+  resolved_by TEXT,
+  resolved_at TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_msgreports_status ON message_reports(status);
