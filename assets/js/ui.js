@@ -187,17 +187,21 @@ export function initReveal() {
 }
 
 export function md(text) {
-  // 1) دمج المقاطع المتجاورة المغلّفة بـ ` (تفصلها رموز/مسافات لا عربية) في معادلة واحدة
-  let t = String(text);
-  let prev;
-  do {
-    prev = t;
-    t = t.replace(/\`([^\`]*)\`([^\`\u0600-\u06FF]{0,8})\`([^\`]*)\`/g, '\`$1$2$3\`');
-  } while (t !== prev);
-  // 1ب) ضمّ بقايا المعادلة اللاحقة غير العربية (مثل "] / h") داخل آخر مقطع
-  t = t.replace(/\`([^\`]*)\`([^\`\u0600-\u06FF]{1,10})(?=\s*[\u0600-\u06FF]|\s*[،.:؛!؟)]|\s*$)/g, '\`$1$2\`');
-  // 2) تغليف المعادلة كاملة ككتلة LTR معزولة عن اتجاه RTL — تلتف على الأسطر الضيقة بدل أن تُقتطع (لا محتوى مخفي خلف تمرير)
-  return t.replace(/\`([^\`]+)\`/g, '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">$1</code>');
+  // تقطيع صريح بالأزواج: الأجزاء الفردية بعد الفصل بـ ` هي مقاطع معادلات/شيفرة، وتُعزل ككتل LTR.
+  // تُدمج المقاطع المتجاورة فقط إن فصلها نص قصير بلا أحرف عربية ولا حروف لاتينية (مثل " = " أو " + ").
+  const parts = String(text).split('\u0060');
+  if (parts.length % 2 === 0) return String(text); // أقواس غير متزنة: لا تغيير
+  const toks = [];
+  for (let k = 0; k < parts.length; k++) {
+    const code = k % 2 === 1;
+    if (code && toks.length >= 2 && toks[toks.length - 2].code && /^[^\u0600-\u06FFA-Za-z0-9]{1,4}$/.test(toks[toks.length - 1].s) && /\S/.test(toks[toks.length - 1].s)) {
+      const sep = toks.pop(); const prev = toks.pop();
+      toks.push({ code: true, s: prev.s + sep.s + parts[k] });
+    } else toks.push({ code, s: parts[k] });
+  }
+  return toks.map(t => t.code
+    ? (t.s ? '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + t.s + '</code>' : '')
+    : t.s).join('');
 }
 
 export function toast(msg) {
