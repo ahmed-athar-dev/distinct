@@ -1,18 +1,27 @@
 // تشغيل تجريبي لاستيراد محتوى جديد دون كتابة أي ملف.
 // الاستخدام: node scripts/import-dryrun.mjs candidate.json
-// الصيغة: { "lessons":[{"topicId":"top-x","lesson":{id,title,minutes,requires,summary}}],
+// الصيغة: { "topics":[{"subjectId":"subj-x","topic":{id,name}}],
+//            "lessons":[{"topicId":"top-x","lesson":{id,title,minutes,requires,summary}}],
 //           "quizzes":[{id,lessonId,title,questions:[...]}] }
 // القواعد: لا يُستبدل معرّف موجود، لا حذف، الأسئلة تتبع قواعد validate-content، ولا روابط غير https.
 import fs from 'node:fs';
 const rd = f => JSON.parse(fs.readFileSync(new URL('../data/' + f, import.meta.url), 'utf8'));
 const cur = rd('curriculum.json'), qz = rd('quizzes.json').quizzes;
 const cand = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
-const lessonIds = new Set(), topicIds = new Set();
-for (const st of cur.stages) for (const tr of st.tracks || []) for (const s of tr.subjects || []) for (const t of s.topics || []) { topicIds.add(t.id); for (const l of t.lessons || []) lessonIds.add(l.id); }
+const lessonIds = new Set(), topicIds = new Set(), subjIds = new Set();
+for (const st of cur.stages) for (const tr of st.tracks || []) for (const s of tr.subjects || []) for (const t of (subjIds.add(s.id), s.topics || [])) { topicIds.add(t.id); for (const l of t.lessons || []) lessonIds.add(l.id); }
 const quizIds = new Set(qz.map(z => z.id)), qIds = new Set(qz.flatMap(z => z.questions.map(q => q.id)));
-const errs = [], ok = { lessons: 0, quizzes: 0, questions: 0 };
+const errs = [], ok = { topics: 0, lessons: 0, quizzes: 0, questions: 0 };
 const e = m => errs.push(m);
 const newLessons = new Set();
+for (const it of cand.topics || []) {
+  const t = it.topic || {};
+  if (!subjIds.has(it.subjectId)) e(`topic ${t.id}: المادة ${it.subjectId} غير موجودة`);
+  if (!/^[a-z0-9-]+$/.test(t.id || '')) e(`topic ${t.id}: معرّف غير صالح`);
+  else if (topicIds.has(t.id)) e(`topic ${t.id}: المعرّف موجود (لا استبدال)`);
+  if (typeof t.name !== 'string' || t.name.length < 3) e(`topic ${t.id}: اسم ناقص`);
+  topicIds.add(t.id); ok.topics++;
+}
 const hasBadUrl = s => /https?:\/\//i.test(s) && /http:\/\//i.test(s);
 for (const it of cand.lessons || []) {
   const l = it.lesson || {};
@@ -43,5 +52,5 @@ for (const z of cand.quizzes || []) {
   ok.quizzes++;
 }
 console.log(errs.length ? errs.map(x => 'خطأ: ' + x).join('\n') : 'لا أخطاء');
-console.log(`النتيجة: ${errs.length ? 'مرفوض' : 'صالح'} | دروس ${ok.lessons} | اختبارات ${ok.quizzes} | أسئلة ${ok.questions} | لم يُكتب أي ملف`);
+console.log(`النتيجة: ${errs.length ? 'مرفوض' : 'صالح'} | وحدات ${ok.topics} | دروس ${ok.lessons} | اختبارات ${ok.quizzes} | أسئلة ${ok.questions} | لم يُكتب أي ملف`);
 process.exit(errs.length ? 1 : 0);
