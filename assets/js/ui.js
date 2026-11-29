@@ -15,7 +15,7 @@ const NAV = [
   { href: 'plans.html',     icon: 'sparkles',         label: 'الخطط' },
   { href: 'account.html',   icon: 'user-round',       label: 'حسابي' },
 ];
-const BOTTOM = NAV.filter(n => ['index.html','subjects.html','quiz.html','tutor.html','plans.html','dashboard.html'].includes(n.href));
+const BOTTOM = NAV.filter(n => ['index.html','subjects.html','quiz.html','tutor.html','groups.html','plans.html','dashboard.html'].includes(n.href));
 
 export function neuralBg() {
   const nodes = [];
