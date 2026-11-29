@@ -20,6 +20,7 @@ export function makeEnv({ aiImpl } = {}) {
   return {
     DB: shim,
     AI: { calls: 0, async run(model, opts) { this.calls++; return (aiImpl || (() => ({ response: 'إجابة تجريبية' })))(model, opts); } },
+    STUDENT_AI: '1', // الاختبارات القديمة تفترض مدرسًا مفتوحًا؛ القفل الافتراضي يُختبر في run-lock.mjs
     ALLOWED_ORIGIN: 'https://ahmed-athar-dev.github.io',
     SESSION_TTL_DAYS: '30',
   };
