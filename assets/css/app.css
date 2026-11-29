@@ -182,6 +182,9 @@ form input:not([type=checkbox]):not([type=radio]),form select,form textarea{font
   background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-btn);padding:11px 14px;outline:none}
 form input:focus,form select:focus{border-color:var(--indigo-500)}
 [data-theme="dark"] input[type="date"]{color-scheme:dark}
+.timer-sel{font-family:var(--font-ar);font-size:13px;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-btn);padding:7px 10px;outline:none;max-width:110px}
+.timer-sel:focus{border-color:var(--indigo-500)}
+#qtimer.warn{background:color-mix(in srgb,var(--warning) 18%,transparent);border-color:var(--warning);color:var(--warning)}
 .field select:focus,.field input:focus{border-color:var(--indigo-500)}
 
 /* ---------- misc ---------- */
@@ -308,3 +311,49 @@ li.tick .lucide{color:var(--teal-400);flex:none;margin-top:4px;width:18px;height
 [data-theme="light"] .bottomnav a.active{color:#0E7490}
 [data-theme="light"] .footer2 ul a{color:var(--text-2)}
 [data-theme="light"] .footer2 ul a:hover{color:var(--text)}
+
+/* نظام الخلفيات القابلة للاختيار */
+.bg-picker[hidden]{display:none}
+.bg-picker{position:fixed;top:60px;inset-inline-end:12px;z-index:60;background:var(--surface-solid);border:1px solid var(--border);
+  border-radius:var(--radius-card);padding:8px;display:flex;flex-direction:column;gap:2px;min-width:170px;
+  box-shadow:0 14px 40px -12px rgba(15,23,42,.25)}
+.bg-opt{display:flex;align-items:center;gap:9px;padding:9px 12px;border:0;border-radius:10px;background:transparent;
+  color:var(--text);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;text-align:start}
+.bg-opt:hover{background:var(--surface-2)}
+.bg-opt .lucide{width:17px;height:17px;color:var(--indigo-500)}
+
+/* طبقة خلفية بديلة (تدرّج / نمط) — تبقى الخلفية الافتراضية (شبكة المعرفة) كما هي */
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:0;transition:opacity .35s}
+html[data-bg="mesh"] body::before{opacity:1;background:
+  radial-gradient(at 18% 22%, rgba(79,70,229,.16), transparent 52%),
+  radial-gradient(at 82% 12%, rgba(34,211,238,.13), transparent 50%),
+  radial-gradient(at 62% 84%, rgba(124,58,237,.11), transparent 55%)}
+html[data-bg="geo"] body::before{opacity:1;background-repeat:repeat;background-size:120px 120px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%234F46E5' stroke-opacity='0.07'%3E%3Cpath d='M60 8 L76 44 L112 60 L76 76 L60 112 L44 76 L8 60 L44 44 Z'/%3E%3Ccircle cx='60' cy='60' r='16'/%3E%3Cpath d='M0 0 L22 22 M120 0 L98 22 M0 120 L22 98 M120 120 L98 98'/%3E%3C/g%3E%3C/svg%3E")}
+html[data-theme="dark"][data-bg="mesh"] body::before{background:
+  radial-gradient(at 18% 22%, rgba(79,70,229,.22), transparent 52%),
+  radial-gradient(at 82% 12%, rgba(34,211,238,.15), transparent 50%),
+  radial-gradient(at 62% 84%, rgba(124,58,237,.16), transparent 55%)}
+
+/* احترام تفضيل تقليل الحركة */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+/* === البحث الذكي === */
+.suggest-box{position:relative;margin:0 auto;max-width:640px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:var(--shadow);overflow:hidden;z-index:30;margin-top:-8px}
+.suggest-row{display:flex;align-items:center;gap:10px;padding:11px 16px;color:var(--text);text-decoration:none;border-bottom:1px solid var(--border);transition:background .15s}
+.suggest-row:last-child{border-bottom:none}
+.suggest-row:hover{background:rgba(139,92,246,.08)}
+.suggest-row svg{width:17px;height:17px;color:var(--indigo-500);flex-shrink:0}
+.suggest-title{flex:1;font-size:14px;font-weight:600;text-align:start;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip.sm{font-size:11px;padding:2px 8px}
+.search-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.filter-chip{cursor:pointer;background:var(--surface);border:1px solid var(--border);color:var(--text);font-family:inherit;transition:all .15s}
+.filter-chip:hover{border-color:var(--indigo-500)}
+.filter-chip.active{background:linear-gradient(135deg,var(--indigo-500),var(--cyan-500));color:#fff;border-color:transparent}
+
+/* نتائج البحث على الجوال: تكديس عمودي ليأخذ العنوان كامل العرض */
+@media (max-width:640px){
+  #search-results .card.row{flex-direction:column;align-items:stretch;gap:7px}
+  #search-results .card.row .chip{align-self:flex-start}
+}
