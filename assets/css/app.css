@@ -376,3 +376,6 @@ html[data-theme="dark"][data-bg="mesh"] body::before{background:
   #mod-open-top{width:auto;padding:0 10px;gap:5px;font-size:12.5px;font-weight:700;white-space:nowrap}
   #mod-open-top .about-lbl{display:inline}
 }
+
+/* مؤشر تركيز واضح لحقول الإدخال عند التنقل بلوحة المفاتيح */
+.field select:focus-visible,.field input:focus-visible,.field textarea:focus-visible,form input:not([type=checkbox]):not([type=radio]):focus-visible,form select:focus-visible,form textarea:focus-visible,.searchbar input:focus-visible,.timer-sel:focus-visible,input:not([type=checkbox]):not([type=radio]):focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--cyan-500);outline-offset:2px}
