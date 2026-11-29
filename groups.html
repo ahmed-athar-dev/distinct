@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مجموعات النقاش — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:900px"><div class="skeleton" style="height:150px;margin-bottom:14px"></div><div class="skeleton" style="height:150px"></div></main>
+<script type="module">
+import { boot, refreshIcons, toast } from './assets/js/ui.js';
+import { api } from './assets/js/api.js';
+import { LS } from './assets/js/config.js';
+
+boot('groups.html');
+const app = document.getElementById('app');
+let view = { name: 'list', group: null };
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function renderOffline() {
+  app.innerHTML = `
+    <h2>مجموعات النقاش</h2>
+    <div class="card">
+      <div class="notice" style="margin:0">
+        <i data-lucide="cloud-off"></i>
+        <div><strong>مجموعات النقاش لم تُفعَّل بعد على هذا النشر.</strong><br>
+        تعتمد المجموعات على خادم Distinct (حسابات وصلاحيات وحفظ مركزي). عند تفعيل الخادم ستظهر هنا مجموعاتك ونقاشاتك.</div>
+      </div>
+    </div>`;
+  refreshIcons();
+}
+
+function renderGate() {
+  app.innerHTML = `
+    <h2>مجموعات النقاش</h2>
+    <div class="card">
+      <div class="notice" style="margin:0 0 12px"><i data-lucide="shield"></i>
+        <div><strong>هذه البيئة تجريبية ومقيدة الوصول.</strong><br>أدخل مفتاح الوصول. يُحفظ مؤقتًا في هذا التبويب فقط ويُمسح بإغلاقه، ويُطلب من جديد في كل جلسة.</div>
+      </div>
+      <form id="gf" class="form">
+        <label>مفتاح الوصول<input id="gkey" type="password" required autocomplete="off"></label>
+        <button class="btn" type="submit">دخول</button>
+      </form>
+    </div>`;
+  refreshIcons();
+  document.getElementById('gf').addEventListener('submit', e => {
+    e.preventDefault();
+    api.setGateKey(document.getElementById('gkey').value.trim());
+    render();
+  });
+}
+
+function renderAuth() {
+  app.innerHTML = `
+    <h2>مجموعات النقاش</h2>
+    <p class="muted">النقاشات تتطلب حسابًا حتى تُحفظ المشاركات وتُنفَّذ صلاحيات الإشراف.</p>
+    <div class="card">
+      <form id="f" class="form">
+        <label>البريد الإلكتروني<input id="email" type="email" required maxlength="254" autocomplete="email"></label>
+        <label>كلمة السر<input id="pass" type="password" required minlength="8" maxlength="200" autocomplete="current-password"></label>
+        <div id="err" class="small" style="color:var(--danger,#e05252);min-height:18px"></div>
+        <button class="btn" type="submit">دخول</button>
+      </form>
+    </div>`;
+  document.getElementById('f').addEventListener('submit', async e => {
+    e.preventDefault();
+    const r = await api.login(document.getElementById('email').value.trim(), document.getElementById('pass').value);
+    if (r.status === 200) { api.setAuth(r.data.token, r.data.user); render(); }
+    else if (r.status === 403 && r.data?.gate) renderGate();
+    else document.getElementById('err').textContent = r.data?.error || 'تعذر الدخول';
+  });
+}
+
+async function renderList() {
+  const r = await api.groups.list();
+  if (r.status === 403 && r.data?.gate) return renderGate();
+  if (r.status !== 200) { app.innerHTML = `<div class="card"><p class="muted">${esc(r.data?.error || 'تعذر تحميل المجموعات')}</p></div>`; return; }
+  const me = api.user();
+  app.innerHTML = `
+    <h2>مجموعات النقاش</h2>
+    ${me?.role === 'admin' ? '<button class="chip" id="mod-panel"><i data-lucide="shield"></i> لوحة الإشراف</button>' : ''}
+    <div id="list" class="grid" style="margin-top:12px"></div>`;
+  const list = document.getElementById('list');
+  if (!r.data.groups.length) { list.innerHTML = '<div class="card"><p class="muted">لا مجموعات بعد.</p></div>'; }
+  for (const g of r.data.groups) {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.innerHTML = `
+      <h3 style="margin:0 0 6px">${esc(g.title)}</h3>
+      <p class="muted small" style="margin:0 0 10px">${esc(g.subject || '')} ${g.visibility === 'closed' ? '· مجموعة مغلقة' : ''}</p>
+      <p class="muted small">${g.member_count} أعضاء · ${g.message_count} رسائل</p>
+      <div class="row" style="gap:8px;margin-top:10px">
+        ${g.is_member
+          ? `<button class="btn" data-open="${g.id}">فتح النقاش</button><button class="btn ghost" data-leave="${g.id}">مغادرة</button>`
+          : (g.visibility === 'open' ? `<button class="btn" data-join="${g.id}">انضمام</button>` : '<span class="muted small">الانضمام بدعوة المشرف</span>')}
+        ${g.is_member || g.visibility === 'open' ? `<button class="btn ghost" data-open="${g.id}">معاينة</button>` : ''}
+      </div>`;
+    list.appendChild(card);
+  }
+  refreshIcons();
+  list.addEventListener('click', async e => {
+    const j = e.target.closest('[data-join]'), l = e.target.closest('[data-leave]'), o = e.target.closest('[data-open]');
+    if (j) { const x = await api.groups.join(j.dataset.join); if (x.status === 200) { toast('انضممت للمجموعة'); renderList(); } else toast(x.data?.error || 'تعذر الانضمام'); }
+    if (l) { await api.groups.leave(l.dataset.leave); renderList(); }
+    if (o) { view = { name: 'group', group: o.dataset.open }; renderGroup(); }
+  });
+  if (me?.role === 'admin') document.getElementById('mod-panel')?.addEventListener('click', renderMod);
+}
+
+async function renderGroup() {
+  const r = await api.groups.messages(view.group);
+  if (r.status !== 200) {
+    app.innerHTML = `<button class="btn ghost" id="back">→ رجوع</button><div class="card" style="margin-top:10px"><p class="muted">${esc(r.data?.error || 'تعذر الفتح')}</p></div>`;
+    document.getElementById('back').addEventListener('click', () => { view = { name: 'list' }; renderList(); });
+    return;
+  }
+  const me = api.user();
+  app.innerHTML = `
+    <button class="btn ghost" id="back">→ رجوع</button>
+    <h2 style="margin-top:10px">${esc(r.data.group.title)}</h2>
+    <div class="notice" style="margin:0 0 14px">
+      <i data-lucide="list-checks"></i>
+      <div><strong>تعليمات المجموعة</strong>
+      <ul style="margin:6px 0 0;padding-inline-start:18px;line-height:1.9" class="small">
+        <li>احترام متبادل بين الجميع.</li>
+        <li>ممنوع التنمر أو الإساءة الشخصية.</li>
+        <li>لا تشارك معلومات شخصية (أرقام، عناوين، حسابات).</li>
+        <li>النقاش في موضوع المجموعة التعليمي.</li>
+        <li>احترم حقوق المصادر والمواد عند النقل أو المشاركة.</li>
+      </ul>
+      المخالفات تُراجع من المشرف وقد تُحذف.
+      <div id="modContactWrap" hidden style="margin-top:12px">
+        <a id="modContactBtn" class="btn ghost sm" href="#" target="_blank" rel="noopener"><i data-lucide="send"></i> مراسلة المشرف عبر واتساب</a>
+      </div></div>
+    </div>
+    <div id="msgs" style="min-height:300px"></div>
+    ${r.data.is_member ? `
+      <form id="composer" class="row" style="gap:10px;margin-top:14px;align-items:stretch">
+        <textarea id="msg" maxlength="1000" required placeholder="اكتب رسالتك…" rows="3" style="flex:1;resize:vertical;min-height:64px"></textarea>
+        <button class="btn" type="submit" style="align-self:flex-end"><i data-lucide="send"></i> إرسال</button>
+      </form>` : '<p class="muted small" style="margin-top:12px">انضم للمجموعة لتشارك في النقاش.</p>'}
+    <p class="muted small" id="stat"></p>`;
+  const msgs = document.getElementById('msgs');
+  const drawMsgs = () => {
+    msgs.innerHTML = '';
+    for (const m of r.data.messages) {
+      const d = document.createElement('div');
+      d.className = 'card';
+      d.style.cssText = 'padding:16px 18px;margin-bottom:12px;font-size:15.5px;line-height:1.8';
+      d.innerHTML = `
+        <div class="row" style="justify-content:space-between">
+          <strong class="small">${esc(m.author)}${m.mine ? ' (أنت)' : ''}</strong>
+          <span class="row" style="gap:6px">
+            <span class="muted small">${esc(m.created_at)}</span>
+            ${!m.mine && r.data.is_member ? `<button class="btn ghost" style="padding:4px 8px" data-report="${m.id}" title="إبلاغ" aria-label="إبلاغ"><i data-lucide="flag"></i></button>` : ''}
+          </span>
+        </div>
+        <p style="margin:6px 0 0">${esc(m.body)}</p>`;
+      msgs.appendChild(d);
+    }
+    if (!r.data.messages.length) msgs.innerHTML = '<div class="card"><p class="muted">لا رسائل بعد — ابدأ النقاش.</p></div>';
+    refreshIcons();
+  };
+  drawMsgs();
+  (function(){
+    const num = String(LS.moderatorWhatsApp || '').replace(/[^0-9]/g,'');
+    if (num.length >= 8) {
+      const wrap = document.getElementById('modContactWrap');
+      const btn = document.getElementById('modContactBtn');
+      if (wrap && btn) {
+        btn.href = 'https://wa.me/' + num;
+        wrap.hidden = false;
+        refreshIcons();
+      }
+    }
+  })();
+  msgs.addEventListener('click', async e => {
+    const b = e.target.closest('[data-report]');
+    if (!b) return;
+    const x = await api.groups.report(b.dataset.report, 'بلاغ من واجهة المجموعة');
+    toast(x.status === 200 ? 'أُرسل البلاغ للمشرف' : (x.data?.error || 'تعذر الإبلاغ'));
+  });
+  document.getElementById('back').addEventListener('click', () => { view = { name: 'list' }; renderList(); });
+  document.getElementById('composer')?.addEventListener('submit', async e => {
+    e.preventDefault();
+    const inp = document.getElementById('msg');
+    const x = await api.groups.post(view.group, inp.value);
+    if (x.status === 200) { inp.value = ''; const rr = await api.groups.messages(view.group); if (rr.status === 200) { r.data.messages = rr.data.messages; drawMsgs(); } }
+    else toast(x.data?.error || 'تعذر النشر');
+  });
+}
+
+async function renderMod() {
+  const r = await api.admin.groupReports();
+  const gl = await api.groups.list();
+  const gopts = (gl.data?.groups || []).map(g => `<option value="${esc(g.id)}">${esc(g.title)}</option>`).join('');
+  app.innerHTML = `
+    <button class="btn ghost" id="back">→ رجوع</button>
+    <h2 style="margin-top:10px">لوحة الإشراف</h2>
+    <div class="card" style="margin-bottom:14px">
+      <strong>إنشاء مجموعة</strong>
+      <form id="cg" class="form" style="margin-top:8px">
+        <div class="field"><label for="cg-title">العنوان</label><input id="cg-title" required minlength="3" maxlength="80"></div>
+        <div class="field"><label for="cg-subject">المبحث</label><input id="cg-subject" maxlength="80"></div>
+        <div class="field"><label for="cg-vis">النوع</label><select id="cg-vis"><option value="open">مفتوحة</option><option value="closed">مغلقة (بدعوة المشرف)</option></select></div>
+        <button class="btn" type="submit">إنشاء</button>
+      </form>
+    </div>
+    <div class="card" style="margin-bottom:14px">
+      <strong>إضافة عضو إلى مجموعة</strong>
+      <form id="am" class="form" style="margin-top:8px">
+        <div class="field"><label for="am-g">المجموعة</label><select id="am-g" required>${gopts}</select></div>
+        <div class="field"><label for="am-e">بريد الطالب (مسجل في المنصة)</label><input id="am-e" type="email" required maxlength="254" dir="ltr"></div>
+        <button class="btn" type="submit">إضافة</button>
+      </form>
+    </div>
+    <div id="reps"></div>`;
+  document.getElementById('am').addEventListener('submit', async e => {
+    e.preventDefault();
+    const x = await api.admin.addGroupMember(document.getElementById('am-g').value, document.getElementById('am-e').value.trim());
+    toast(x.status === 200 ? 'أُضيف العضو' : (x.data?.error || 'تعذرت الإضافة'));
+  });
+  document.getElementById('cg').addEventListener('submit', async e => {
+    e.preventDefault();
+    const x = await api.groups.create({ title: document.getElementById('cg-title').value.trim(), subject: document.getElementById('cg-subject').value.trim(), visibility: document.getElementById('cg-vis').value });
+    if (x.status === 200) { toast('أُنشئت المجموعة'); view = { name: 'list' }; renderList(); }
+    else toast(x.data?.error || 'تعذر الإنشاء');
+  });
+  const reps = document.getElementById('reps');
+  const pending = (r.data?.reports || []).filter(x => x.status === 'pending');
+  if (!pending.length) reps.innerHTML = '<div class="card"><p class="muted">لا بلاغات معلقة.</p></div>';
+  for (const x of pending) {
+    const d = document.createElement('div');
+    d.className = 'card';
+    d.innerHTML = `
+      <p class="small" style="margin:0 0 4px"><strong>بلاغ</strong> في «${esc(x.group_title)}» من ${esc(x.reporter_name || 'مجهول')}</p>
+      <p style="margin:6px 0" class="muted">${esc(x.message_body)}</p>
+      <p class="muted small">الكاتب: ${esc(x.author_name || 'مجهول')} · السبب: ${esc(x.reason)}</p>
+      <div class="row" style="gap:8px;margin-top:8px">
+        <button class="btn" data-del="${x.id}">حذف الرسالة</button>
+        <button class="btn ghost" data-dis="${x.id}">تجاهل البلاغ</button>
+      </div>`;
+    reps.appendChild(d);
+  }
+  reps.addEventListener('click', async e => {
+    const del = e.target.closest('[data-del]'), dis = e.target.closest('[data-dis]');
+    const id = del?.dataset.del || dis?.dataset.dis;
+    if (!id) return;
+    const x = await api.admin.resolveGroupReport(id, del ? 'delete' : 'dismiss');
+    if (x.status === 200) { toast(del ? 'حُذفت الرسالة' : 'تم تجاهل البلاغ'); renderMod(); }
+    else toast(x.data?.error || 'تعذر الإجراء');
+  });
+  document.getElementById('back').addEventListener('click', () => { view = { name: 'list' }; renderList(); });
+}
+
+function render() {
+  if (!api.configured()) return renderOffline();
+  if (!api.loggedIn()) return renderAuth();
+  if (view.name === 'group') return renderGroup();
+  return renderList();
+}
+render();
+</script>
+</body>
+</html>
