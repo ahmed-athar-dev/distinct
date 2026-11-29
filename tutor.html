@@ -36,9 +36,20 @@
     <button class="btn sm" type="submit" disabled aria-label="إرسال"><i data-lucide="send"></i></button>
   </form>
 
+  <div class="card" id="file-box" style="margin-top:14px;display:none">
+    <strong>سؤال عن ملف</strong>
+    <p class="muted" style="margin:6px 0 10px;font-size:.92rem">يُقبل DOCX أو TXT أو CSV حتى 3 ميغابايت. يُقرأ الملف على جهازك ولا يُرفع. يُرسل إلى المدرس مقطع نصي واحد فقط (حتى 1200 حرف) هو الأقرب لكلمات سؤالك، ويظهر لك المقطع المرسل. PDF غير مدعوم حاليًا.</p>
+    <div class="row" style="flex-wrap:wrap;gap:8px">
+      <input id="f" type="file" accept=".docx,.txt,.csv" aria-label="الملف">
+      <input id="fq" type="text" placeholder="سؤالك عن الملف…" aria-label="سؤالك عن الملف" style="flex:1;min-width:180px;padding:10px 14px;border:1px solid var(--border,#cbd5e1);border-radius:999px;background:var(--card,#fff);color:inherit;font:inherit">
+      <div id="fstat" class="muted" role="status" style="flex-basis:100%;font-size:.88rem"></div>
+      <button class="btn sm" id="fsend" type="button">إرسال المقطع</button>
+    </div>
+  </div>
   <div class="notice" id="tutor-notice" style="margin-top:18px"></div>
   <div class="notice" id="tutor-warning" style="margin-top:12px"><i data-lucide="shield-alert"></i><div><strong>تنبيه:</strong> المدرس الذكي برنامج ذكاء اصطناعي وقد يخطئ في أي مادة، في الحساب والعلوم واللغة والوقائع. لا تعتمد على إجابته وحدها؛ تحقق منها في الكتاب المدرسي أو من مصدر رسمي.</div></div>
 </main>
+<script src="assets/js/extract.js"></script>
 <script type="module">
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
 import { api } from './assets/js/api.js';
@@ -93,6 +104,41 @@ async function enableLive() {
     const r = await api.tutor(q, MODES[mode]);
     if (r.status === 200 && r.data?.answer) pending.textContent = r.data.answer;
     else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
+    else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
+  });
+
+  document.getElementById('file-box').style.display = '';
+  let extracted = null;
+  const fstat = document.getElementById('fstat');
+  document.getElementById('f').addEventListener('change', async ev => {
+    extracted = null; fstat.textContent = '';
+    const f = ev.target.files[0]; if (!f) return;
+    fstat.textContent = 'تُقرأ محتويات الملف على جهازك…';
+    try {
+      const r = await Extract.run(f);
+      extracted = { name: f.name, ...r };
+      fstat.textContent = 'قُرئ ' + r.total_chars + ' حرفًا من الملف على جهازك.' + (r.total_chars > r.kept_chars ? ' حُفظ منها ' + r.kept_chars + ' فقط للبحث.' : '');
+    } catch (e) { fstat.textContent = (e && e.code) ? e.message : 'تعذر قراءة الملف'; }
+  });
+  document.getElementById('fsend').addEventListener('click', async () => {
+    const fq = document.getElementById('fq').value.trim();
+    if (!extracted) { toast('اختر ملفًا صالحًا أولًا'); return; }
+    if (!fq) { toast('اكتب سؤالك عن الملف'); return; }
+    if (fq.length > 500) { toast('السؤال أطول من 500 حرف'); return; }
+    const ex = Extract.pickExcerpt(extracted.text, fq, 1200);
+    const q = 'بالاعتماد على المقطع التالي من ملف الطالب، أجب عن السؤال. إن لم يكن الجواب في المقطع فقل ذلك.\nالمقطع: «' + ex.excerpt + '»\nالسؤال: ' + fq;
+    if (q.length > 2000) { toast('المقطع والسؤال أطول من الحد'); return; }
+    addMsg('ملف: ' + extracted.name + ' — ' + fq, 'user');
+    const prev = ex.excerpt.replace(/\s+/g, ' ');
+    addMsg((ex.whole ? 'أُرسل نص الملف كاملًا (' + ex.excerpt.length + ' حرفًا).' : 'أُرسل مقطع واحد فقط (' + ex.excerpt.length + ' من ' + extracted.total_chars + ' حرفًا) اختير بمطابقة كلمات السؤال حرفيًا، وقد لا يكون فيه الجواب.') + ' بداية المقطع المرسل: «' + prev.slice(0, 160) + (prev.length > 160 ? '…' : '') + '»', 'ai').style.fontSize = '.88rem';
+    const pending = addMsg('يكتب المدرس…', 'ai');
+    const r = await api.tutor(q, MODES[mode]);
+    if (r.status === 200 && r.data?.answer) {
+      pending.textContent = r.data.answer;
+      const c = document.createElement('div'); c.className = 'muted'; c.style.cssText = 'margin-top:8px;font-size:.85rem';
+      c.textContent = 'لا يوجد تحقق من أن الجواب مأخوذ من المقطع. قارنه بالمقطع المرسل وبالكتاب.';
+      pending.appendChild(c);
+    } else if (r.status === 401) pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.';
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
   });
 }
