@@ -163,6 +163,7 @@ export function footer() {
     </div>
     <div class="base">
       <span>Distinct — ${APP.slogan}</span>
+      <button class="btn ghost sm" id="about-open">عن التطبيق</button>
       <span class="credit-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> إعداد وتطوير ${APP.owner} · الإصدار ${APP.version}</span>
     </div>
   </div>`;
@@ -215,11 +216,51 @@ export function subjectCard(sub, extra = '') {
     </div>${extra}</a>`;
 }
 
+
+// نافذة «عن التطبيق»: تعريف موجز بالمنصة والمطوّر — تُغلق بالزر أو الخلفية أو Escape
+function initAboutModal() {
+  const bd = document.createElement('div');
+  bd.className = 'about-backdrop';
+  bd.innerHTML = `<div class="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title">
+    <h2 id="about-title">Distinct <span class="muted" style="font-size:13px;font-weight:400">(الإصدار ${APP.version})</span></h2>
+    <p class="muted" style="font-size:14px;line-height:1.9;margin:0 0 14px">${APP.slogan} منصة تعليمية عربية للتوجيهي: دروس واختبارات وتنظيم دراسة، تعمل من المتصفح وتحفظ تقدمك على جهازك.</p>
+    <p style="font-size:14.5px;font-weight:700;margin:0 0 4px">إعداد وتطوير ${APP.owner}</p>
+    <p class="muted" style="font-size:14px;margin:0 0 14px">ادعوا لأحمد بتمام الشفاء</p>
+    <hr style="border:none;border-top:1px solid var(--border);margin:0 0 14px">
+    <p class="muted small" style="margin:0 0 16px">جميع الحقوق محفوظة © 2026</p>
+    <button class="btn" id="about-close">إغلاق</button>
+  </div>`;
+  document.body.appendChild(bd);
+  const closeBtn = bd.querySelector('#about-close');
+  let lastFocus = null;
+  const open = () => {
+    lastFocus = document.activeElement;
+    bd.classList.add('open');
+    // الخلفية خاملـة أثناء فتح النافذة: لا تبويب ولا تفاعل خارجها
+    [...document.body.children].forEach(el => { if (el !== bd) el.inert = true; });
+    closeBtn.focus();
+  };
+  const close = () => {
+    bd.classList.remove('open');
+    [...document.body.children].forEach(el => { if (el !== bd) el.inert = false; });
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  };
+  document.getElementById('about-open').addEventListener('click', open);
+  closeBtn.addEventListener('click', close);
+  bd.addEventListener('click', e => { if (e.target === bd) close(); });
+  document.addEventListener('keydown', e => {
+    if (!bd.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'Tab') { e.preventDefault(); closeBtn.focus(); } // عنصر واحد: الحبس = إبقاء التركيز عليه
+  });
+}
+
 export function boot(active) {
   initTheme();
   initBg();
   mountChrome(active);
   footer();
+  initAboutModal();
   initReveal();
   refreshIcons();
   // إن لم يوجد ملف تعليمي ولسنا في صفحة الإعداد أو الرئيسية، وجّه لإنشائه
