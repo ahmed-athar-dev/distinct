@@ -32,7 +32,9 @@ if (!found) {
   const vids = videosForLesson(await getVideos(), lesson.id);
   const mainVid = vids.find(o => o.video.kind === 'شرح') || vids[0];
   const quiz = qz.quizzes.find(q => q.lessonId === lesson.id);
-  const srcs = res.resources.filter(r => r.subjects.includes(subject.id));
+  const refIds = Array.isArray(lesson.refs) ? lesson.refs : [];
+  const grounded = refIds.map(rid => res.resources.find(r => r.id === rid)).filter(Boolean);
+  const srcs = res.resources.filter(r => r.subjects.includes(subject.id) && !refIds.includes(r.id));
   const reqs = (lesson.requires || []).map(rid => findLesson(cur, rid)).filter(Boolean);
   const favs = store.getFavs();
   const isFav = favs.some(f => f.id === lesson.id && f.kind === 'lesson');
@@ -68,12 +70,20 @@ if (!found) {
       <h3 style="margin-bottom:12px"><i data-lucide="target"></i> أمثلة محلولة</h3>
       <div class="stack" style="gap:10px">${lesson.examples.map(e => `<div class="explain" style="margin:0"><p style="margin:0">${md(e)}</p></div>`).join('')}</div>
     </div>` : ''}
+    ${grounded.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--teal,#14b8a6)">
+      <h3 style="margin-bottom:8px"><i data-lucide="badge-check"></i> المرجع الذي قورن به هذا الدرس</h3>
+      <p class="muted small" style="margin-bottom:10px">هذه المراجع هي التي قورنت بها مادة هذا الدرس تحديدًا. الشرح هنا بصياغة أصلية، وليس نسخة منها، ولا يعني المرجع مطابقة الدرس لمنهاج التوجيهي أو مراجعة معلم له.</p>
+      <div class="stack" style="gap:10px">${grounded.map(r => `<a class="card hover" href="${r.url}" target="_blank" rel="noopener">
+        <div class="between"><strong>${r.title}</strong><span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${r.verified_at}</span></div>
+        <p class="muted small">${r.description}</p></a>`).join('')}</div>
+    </div>` : ''}
     <div class="row" style="flex-wrap:wrap;margin-bottom:24px">
       ${quiz ? `<a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبر نفسك في هذا الدرس</a>` : ''}
       ${mainVid ? `<a class="btn teal" href="${videoUrl(mainVid.video)}"><i data-lucide="play"></i> شاهد شرح الفيديو</a>` : ''}
       <a class="btn ghost" href="tutor.html"><i data-lucide="brain-circuit"></i> اسأل المدرس الذكي</a>
     </div>
-    ${srcs.length ? `<h3 style="margin-bottom:12px">مصادر موثوقة للتعمق</h3>
+    ${srcs.length ? `<h3 style="margin-bottom:6px">مصادر عامة للتعمق في المادة</h3>
+    <p class="muted small" style="margin-bottom:12px">قائمة عامة للمادة كلها. وجودها هنا لا يعني أنها قورنت بنص هذا الدرس.</p>
     <div class="grid c2">${srcs.map(r => `
       <a class="card hover" href="${r.url}" target="_blank" rel="noopener">
         <div class="between"><strong>${r.title}</strong><span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${r.verified_at}</span></div>
