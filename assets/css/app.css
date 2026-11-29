@@ -58,7 +58,7 @@ h1,h2,h3,h4{line-height:1.35;font-weight:800}
 .brand img{width:34px;height:34px}
 .brand small{display:block;font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.4px}
 .nav-links{display:none;gap:4px;margin-inline-start:auto}
-.nav-links a{color:var(--text-2);font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:var(--radius-pill);transition:var(--tr)}
+.nav-links a{white-space:nowrap;color:var(--text-2);font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:var(--radius-pill);transition:var(--tr)}
 .nav-links a:hover,.nav-links a.active{color:var(--text);background:var(--surface-2)}
 .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;
   border:1px solid var(--border);background:var(--surface);color:var(--text-2);cursor:pointer;transition:var(--tr)}
@@ -364,3 +364,14 @@ html[data-theme="dark"][data-bg="mesh"] body::before{background:
 .about-modal{background:var(--surface-solid);border:1px solid var(--border);border-radius:18px;max-width:420px;width:100%;padding:28px 22px;text-align:center;box-shadow:0 18px 50px rgba(10,15,26,.22)}
 .about-modal h2{font-size:19px;margin:0 0 10px;color:var(--indigo-500)}
 .about-modal .btn{width:100%}
+
+/* أزرار الرأس: «عن التطبيق» و«المشرف». التسمية تظهر حيث تتسع الشاشة */
+.about-lbl{display:none}
+@media (min-width:430px) and (max-width:899px){
+  #about-open-top{width:auto;padding:0 12px;gap:6px;font-size:13px;font-weight:700;white-space:nowrap}
+  #about-open-top .about-lbl{display:inline}
+}
+@media (min-width:560px) and (max-width:899px){
+  #mod-open-top{width:auto;padding:0 10px;gap:5px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  #mod-open-top .about-lbl{display:inline}
+}
