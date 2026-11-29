@@ -24,6 +24,7 @@
         <input id="search-input" type="search" placeholder="ابحث عن درس أو مادة أو مصدر…" aria-label="بحث تعليمي">
         <button class="btn sm" type="submit">بحث</button>
       </form>
+      <div id="suggest-box" class="suggest-box" hidden></div>
       <div id="search-results" class="container" style="max-width:640px;text-align:start"></div>
       <div class="hero-actions">
         <a class="btn" href="subjects.html"><i data-lucide="play"></i> ابدأ التعلم</a>
@@ -47,6 +48,17 @@
       <div class="section-head"><h2>دروس متاحة الآن</h2><a class="section-more" href="subjects.html">كل المواد</a></div>
       <p class="sub">كل درس بملخص ونقاط واختبار حقيقي.</p>
       <div class="hscroll" id="lessons"></div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <div class="section-head"><h2>المكتبة التعليمية الذكية</h2><a class="section-more" href="videos.html">كل الفيديوهات</a></div>
+      <p class="sub">فيديوهات من قنوات تعليمية موثّقة، مرتبطة بالمادة والدرس، تُعرض عبر التضمين الرسمي مع ذكر المصدر — بلا روابط مختلقة.</p>
+      <div class="card hover" style="display:flex;align-items:center;gap:14px" onclick="location.href='videos.html'">
+        <i data-lucide="play" style="width:30px;height:30px;color:var(--indigo-500)"></i>
+        <span><strong>شاهد شرح الدروس بالفيديو</strong><br><span class="muted small">التوجيهي متاح الآن — الكيمياء والأحياء، وتُضاف المواد والمراحل تباعًا.</span></span>
+      </div>
     </div>
   </section>
 
@@ -132,7 +144,7 @@
 <script type="module">
 import { boot, refreshIcons, subjectCard, emptyState, initReveal } from './assets/js/ui.js';
 import { getCurriculum, getResources, getQuizzes, findSubject, allLessons } from './assets/js/data.js';
-import { runSearch, renderResults } from './assets/js/search.js';
+import { runSearch, renderResults, suggest, SEARCH_FILTERS } from './assets/js/search.js';
 import { store } from './assets/js/store.js';
 
 boot('index.html');
@@ -248,14 +260,49 @@ document.getElementById('features').innerHTML = FEATURES.map(f => `
   <div class="card"><span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--indigo-500),var(--cyan-400));margin-bottom:12px"><i data-lucide="${f.icon}"></i></span>
   <h3 style="font-size:16.5px;margin-bottom:6px">${f.t}</h3><p class="muted small">${f.d}</p></div>`).join('');
 
-// البحث
+// البحث الذكي: اقتراحات أثناء الكتابة + مرشحات على النتائج
+const sInput = document.getElementById('search-input');
+const sBox = document.getElementById('suggest-box');
+const rBox = document.getElementById('search-results');
+let sTimer = 0;
+const TYPE_ICON = { subject: 'school', lesson: 'book-open', quiz: 'clipboard-check', video: 'play', resource: 'external-link' };
+const TYPE_LABEL = { subject: 'مادة', lesson: 'درس', quiz: 'اختبار', video: 'فيديو', resource: 'مصدر' };
+
+function hideSuggest() { sBox.hidden = true; sBox.innerHTML = ''; }
+
+async function refreshSuggest() {
+  const q = sInput.value.trim();
+  if (q.length < 2) { hideSuggest(); return; }
+  const items = await suggest(q);
+  if (!items.length || document.activeElement !== sInput) { hideSuggest(); return; }
+  sBox.innerHTML = items.map(it =>
+    `<a class="suggest-row" href="${it.href}" ${it.external ? 'target="_blank" rel="noopener"' : ''}><i data-lucide="${TYPE_ICON[it.type]}"></i><span class="suggest-title">${it.title}</span><span class="chip sm">${TYPE_LABEL[it.type]}</span></a>`).join('');
+  sBox.hidden = false;
+  refreshIcons();
+}
+
+sInput.addEventListener('input', () => { clearTimeout(sTimer); sTimer = setTimeout(refreshSuggest, 160); });
+sInput.addEventListener('focus', () => { if (sInput.value.trim().length >= 2) refreshSuggest(); });
+document.addEventListener('click', e => { if (!e.target.closest('#suggest-box') && e.target !== sInput) hideSuggest(); });
+
+async function runFull(q, filter = 'all') {
+  const chips = `<div class="search-filters">` + SEARCH_FILTERS.map(([k, label]) =>
+    `<button class="chip filter-chip ${k === filter ? 'active' : ''}" data-filter="${k}">${label}</button>`).join('') + `</div>`;
+  rBox.innerHTML = chips + await renderResults(q, filter);
+  refreshIcons();
+}
+
+rBox.addEventListener('click', e => {
+  const chip = e.target.closest('.filter-chip');
+  if (chip) runFull(sInput.value.trim(), chip.dataset.filter);
+});
+
 document.getElementById('search-form').addEventListener('submit', async e => {
   e.preventDefault();
-  const q = document.getElementById('search-input').value.trim();
-  const box = document.getElementById('search-results');
-  if (!q) { box.innerHTML = ''; return; }
-  box.innerHTML = await renderResults(q);
-  refreshIcons();
+  hideSuggest();
+  const q = sInput.value.trim();
+  if (!q) { rBox.innerHTML = ''; return; }
+  await runFull(q);
 });
 
 refreshIcons();
