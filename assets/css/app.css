@@ -357,3 +357,10 @@ html[data-theme="dark"][data-bg="mesh"] body::before{background:
   #search-results .card.row{flex-direction:column;align-items:stretch;gap:7px}
   #search-results .card.row .chip{align-self:flex-start}
 }
+
+/* نافذة «عن التطبيق» */
+.about-backdrop{position:fixed;inset:0;background:rgba(13,20,36,.48);display:none;align-items:center;justify-content:center;z-index:95;padding:20px}
+.about-backdrop.open{display:flex}
+.about-modal{background:var(--surface-solid);border:1px solid var(--border);border-radius:18px;max-width:420px;width:100%;padding:28px 22px;text-align:center;box-shadow:0 18px 50px rgba(10,15,26,.22)}
+.about-modal h2{font-size:19px;margin:0 0 10px;color:var(--indigo-500)}
+.about-modal .btn{width:100%}
