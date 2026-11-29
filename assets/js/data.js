@@ -11,6 +11,26 @@ export const getCurriculum = () => load('curriculum');
 export const getResources  = () => load('resources');
 export const getQuizzes    = () => load('quizzes');
 export const getTeachers   = () => load('teachers');
+export const getVideos     = () => load('videos');
+
+// مساعدات مكتبة الفيديو
+export function allVideos(vid) {
+  const out = [];
+  for (const stage of vid.stages || [])
+    for (const sub of stage.subjects || [])
+      for (const unit of sub.units || [])
+        for (const v of unit.videos || [])
+          out.push({ stage, subject: sub, unit, video: v });
+  return out;
+}
+export function findVideo(vid, videoId) {
+  return allVideos(vid).find(x => x.video.id === videoId) || null;
+}
+export function videosForLesson(vid, lessonId) {
+  return allVideos(vid).filter(x => (x.video.lessons || []).includes(lessonId));
+}
+export function videoUrl(v) { return 'video.html?v=' + encodeURIComponent(v.id); }
+export function ytWatchUrl(v) { return 'https://www.youtube.com/watch?v=' + v.yt; }
 
 // مساعدات بحث في الهيكل
 export function findSubject(cur, subjectId) {
