@@ -1,0 +1,25 @@
+// قفل المدرس الذكي على الطلاب افتراضيًا
+import worker from '../src/worker.js';
+import { makeEnv, call } from './harness.mjs';
+let pass = 0, fail = 0;
+const t = (n, c) => { c ? pass++ : fail++; console.log(`${c ? 'PASS' : 'FAIL'}  ${n}`); };
+const env = makeEnv(); delete env.STUDENT_AI;
+const reg = await call(worker, env, 'POST', '/api/auth/register', { body: { email: 's@test.ps', password: 'password123', name: 'طالب' } });
+t('student registers when gate off', reg.status === 200 && reg.data.user.role === 'student');
+let r = await call(worker, env, 'POST', '/api/ai/tutor', { token: reg.data.token, body: { question: 'سؤال' } });
+t('student tutor locked 403 + student_locked', r.status === 403 && r.data.student_locked === true);
+t('provider never called, no quota spent', env.AI.calls === 0 && !env.DB._db.prepare('select 1 from ai_daily').get());
+r = await call(worker, env, 'POST', '/api/ai/tutor', { body: { question: 'سؤال' } });
+t('anonymous still 401', r.status === 401);
+await env.DB.prepare("UPDATE users SET role='admin' WHERE email='s@test.ps'").run();
+r = await call(worker, env, 'POST', '/api/ai/tutor', { token: reg.data.token, body: { question: 'سؤال' } });
+t('admin tutor works while locked for students', r.status === 200 && env.AI.calls === 1);
+await env.DB.prepare("UPDATE users SET role='student' WHERE email='s@test.ps'").run();
+env.STUDENT_AI = '1';
+r = await call(worker, env, 'POST', '/api/ai/tutor', { token: reg.data.token, body: { question: 'سؤال' } });
+t('explicit STUDENT_AI=1 opens it', r.status === 200);
+const e2 = makeEnv(); e2.STUDENT_AI = 'true';
+const g = await call(worker, e2, 'POST', '/api/auth/register', { body: { email: 'q@test.ps', password: 'password123', name: 'طالب' } });
+r = await call(worker, e2, 'POST', '/api/ai/tutor', { token: g.data.token, body: { question: 'س' } });
+t('only exact "1" opens (fail closed)', r.status === 403);
+console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
