@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:760px">
+  <div class="section-head"><h1 style="font-size:26px;margin:0">سياسة الخصوصية</h1></div>
+  <p class="muted" style="margin-bottom:22px">آخر تحديث: 29-11-2026. تصف ما يفعله النظام فعليًا.</p>
+  <div class="stack">
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:8px">ما الذي نخزّنه عند إنشاء حساب</h2>
+      <p class="muted" style="margin:0;font-size:14.5px;line-height:1.9">الاسم والبريد الإلكتروني وكلمة السر. كلمة السر لا تُخزَّن كما كُتبت، بل ناتج تشفير أحادي الاتجاه (PBKDF2-SHA256 مع ملح خاص بكل حساب). كما تُخزَّن بيانات المزامنة التي تنتجها أنت: الملف التعليمي والخطة ونتائج الاختبارات، ورمز جلسة الدخول مجزّأً. عند إنشاء الحساب نخزّن أيضًا مجزّأً أحاديًا لعنوان الاتصال (IP) لتحديد عدد مرات التسجيل في الساعة، دون حفظ العنوان نفسه.</p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:8px">أين تُحفظ</h2>
+      <p class="muted" style="margin:0;font-size:14.5px;line-height:1.9">في قاعدة بيانات Cloudflare D1 على حساب صاحب المنصة. بياناتك التعليمية تبقى أيضًا في متصفحك، وتعمل المنصة دون حساب.</p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:8px">المدرس الذكي</h2>
+      <p class="muted" style="margin:0;font-size:14.5px;line-height:1.9">غير متاح للطلاب في هذه المرحلة. إن فُتح لاحقًا فسيُعلن ذلك في الموقع، وسيُرسل نص السؤال فقط إلى خدمة Cloudflare Workers AI دون الاسم أو البريد، ولا يُحفظ نص الأسئلة ولا الإجابات عندنا. وقد يخطئ المدرس في أي مادة.</p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:8px">من يرى بياناتك</h2>
+      <p class="muted" style="margin:0;font-size:14.5px;line-height:1.9">صاحب المنصة بصفته مشرفًا يرى قائمة الحسابات (الاسم والبريد والصلاحية والخطة) ولا يرى كلمات السر. لا نبيع البيانات ولا نشاركها لأغراض إعلانية، ولا نستخدم ملفات تعريف ارتباط إعلانية.</p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:8px">مجموعات النقاش</h2>
+      <p class="muted" style="margin:0;font-size:14.5px;line-height:1.9">إن انضممت إلى مجموعة يرى أعضاؤها اسمك مع رسائلك فيها. يمكن لأي عضو الإبلاغ عن رسالة، ويراجع المشرف البلاغات ويحذف المخالف.</p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:8px">حدود نعلنها بصدق</h2>
+      <p class="muted" style="margin:0;font-size:14.5px;line-height:1.9">لا يوجد حاليًا التحقق من البريد الإلكتروني ولا استعادة كلمة السر؛ احتفظ بكلمة سرك. لا توجد حاليًا صفحة حذف ذاتي للحساب، ولا استعادة تلقائية لكلمة السر. المساعدة في الدخول وطلبات الحذف والخصوصية تتم يدويًا عبر واتساب صاحب المنصة على الرقم +972567640452 ، ونراجع كل طلب ونتحقق من أن صاحب الحساب هو من يطلبه قبل أي إجراء، ولا نعدك باستعادة كلمة السر. هذه السياسة نص تعريفي بما يفعله النظام فعليًا وليست استشارة قانونية.</p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:8px">الأقل من 18 سنة</h2>
+      <p class="muted" style="margin:0;font-size:14.5px;line-height:1.9">قاعدة استخدام في المنصة: إن كان عمرك أقل من 18 سنة فأخبر وليّ أمرك قبل إنشاء الحساب.</p>
+    </div>
+    <a class="btn ghost" href="account.html"><i data-lucide="arrow-right"></i> العودة إلى حسابي</a>
+  </div>
+</main>
+
+<script type="module">
+import { boot } from './assets/js/ui.js';
+boot('privacy.html');
+</script>
+</body>
+</html>
