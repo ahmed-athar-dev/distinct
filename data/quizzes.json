@@ -3163,6 +3163,141 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-db-tables",
+      "lessonId": "les-db-tables",
+      "topicId": "top-db-sql-intro",
+      "subjectId": "subj-databases",
+      "title": "اختبار: الجدول والمفتاح الأساسي",
+      "questions": [
+        {
+          "id": "qdbt1",
+          "type": "mcq",
+          "body": "ما الذي يمثله الصف الواحد في الجدول؟",
+          "choices": [
+            "نوعًا من المعلومات",
+            "سجلًا واحدًا كاملًا",
+            "اسم الجدول",
+            "اسم قاعدة البيانات"
+          ],
+          "answer": 1,
+          "explain": "الصف يمثل سجلًا واحدًا، مثل بيانات طالب واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbt2",
+          "type": "mcq",
+          "body": "ما وظيفة المفتاح الأساسي؟",
+          "choices": [
+            "تشفير الجدول",
+            "تمييز كل صف عن غيره",
+            "ترتيب الأعمدة",
+            "حذف الصفوف"
+          ],
+          "answer": 1,
+          "explain": "المفتاح الأساسي قيمة تميّز كل صف ولا تتكرر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbt3",
+          "type": "tf",
+          "body": "يمكن إدخال صفين بالمفتاح الأساسي نفسه في الجدول.",
+          "answer": false,
+          "explain": "المفتاح الأساسي لا يتكرر، ومحاولة تكراره تُرفض.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-db-select",
+      "lessonId": "les-db-select",
+      "topicId": "top-db-sql-intro",
+      "subjectId": "subj-databases",
+      "title": "اختبار: الاستعلام SELECT",
+      "questions": [
+        {
+          "id": "qdbs1",
+          "type": "mcq",
+          "body": "أي استعلام يعيد عمود الاسم فقط من جدول students؟",
+          "choices": [
+            "SELECT * FROM students",
+            "SELECT name FROM students",
+            "FROM students SELECT",
+            "DELETE name FROM students"
+          ],
+          "answer": 1,
+          "explain": "نكتب اسم العمود بعد SELECT ثم FROM واسم الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbs2",
+          "type": "mcq",
+          "body": "ماذا تعني العلامة * في SELECT؟",
+          "choices": [
+            "صفًا واحدًا",
+            "كل الأعمدة",
+            "الصف الأول",
+            "المفتاح الأساسي"
+          ],
+          "answer": 1,
+          "explain": "العلامة * تعني كل أعمدة الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbs3",
+          "type": "tf",
+          "body": "الأمر SELECT يغيّر بيانات الجدول.",
+          "answer": false,
+          "explain": "SELECT يقرأ البيانات فقط ولا يغيّرها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-db-where",
+      "lessonId": "les-db-where",
+      "topicId": "top-db-sql-intro",
+      "subjectId": "subj-databases",
+      "title": "اختبار: WHERE وORDER BY",
+      "questions": [
+        {
+          "id": "qdbw1",
+          "type": "mcq",
+          "body": "في جدول students (Sara 90، Omar 75، Lina 82)، أي أسماء يعيدها `SELECT name FROM students WHERE grade > 80`؟",
+          "choices": [
+            "Omar فقط",
+            "Sara وLina",
+            "الثلاثة",
+            "لا أحد"
+          ],
+          "answer": 1,
+          "explain": "علامتا Sara (90) وLina (82) أكبر من 80، وعلامة Omar (75) ليست كذلك.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdbw2",
+          "type": "mcq",
+          "body": "ما ترتيب الأسماء في `SELECT name FROM students ORDER BY grade DESC` للجدول نفسه؟",
+          "choices": [
+            "Omar ثم Lina ثم Sara",
+            "Sara ثم Lina ثم Omar",
+            "Sara ثم Omar ثم Lina",
+            "Lina ثم Sara ثم Omar"
+          ],
+          "answer": 1,
+          "explain": "الترتيب التنازلي بالعلامة: 90 ثم 82 ثم 75، أي Sara ثم Lina ثم Omar.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdbw3",
+          "type": "tf",
+          "body": "WHERE تستبعد الصفوف التي لا يتحقق فيها الشرط.",
+          "answer": true,
+          "explain": "الصفوف التي لا يتحقق فيها الشرط لا تظهر في النتيجة.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
-        }
+    }
