@@ -83,6 +83,14 @@ export const store = {
   },
 
   // المفضلة (دروس/مصادر)
+  // سجل التعلم: أحداث مشاهدة/اختبار/فيديو بترتيب زمني — يغذي «آخر نشاط» و«سجل التعلم» في اللوحة
+  getActivity() { return read(LS.activity, []); },
+  logActivity(a) {
+    const all = read(LS.activity, []);
+    all.push({ ...a, at: new Date().toISOString() });
+    write(LS.activity, all.slice(-300));
+  },
+
   getFavs() { return read(LS.favs, []); },
   toggleFav(item) {
     let all = read(LS.favs, []);
