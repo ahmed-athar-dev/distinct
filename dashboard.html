@@ -24,6 +24,7 @@ const results = store.getResults();
 const mastery = store.getMastery();
 const plan = store.getPlanner();
 const favs = store.getFavs();
+const activity = store.getActivity();
 const app = document.getElementById('app');
 
 const stage = cur.stages.find(s => s.id === profile?.stageId);
@@ -34,6 +35,24 @@ const reviewed = Object.values(mastery).filter(m => m.status === 'review').lengt
 const nextExam = [...plan.exams].filter(e => new Date(e.date) >= new Date()).sort((a, b) => new Date(a.date) - new Date(b.date))[0];
 const daysLeft = iso => Math.ceil((new Date(iso) - Date.now()) / 86400000);
 const todaySessions = plan.sessions.filter(s => s.weekday === new Date().getDay());
+// نسبة الإنجاز: دروس موادي التي لها نتيجة اختبار مسجلة، من أصل كل دروس موادي
+const myLessons = mySubjects.flatMap(s => (s.topics || []).flatMap(tp => tp.lessons || []));
+const testedIds = new Set(results.map(r => r.lessonId).filter(Boolean));
+const testedCount = myLessons.filter(l => testedIds.has(l.id)).length;
+const completionPct = myLessons.length ? Math.round(100 * testedCount / myLessons.length) : 0;
+const viewedCount = new Set(activity.filter(a => a.kind === 'lesson').map(a => a.id)).size;
+const relTime = iso => {
+  const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+  if (m < 1) return 'الآن';
+  if (m < 60) return 'منذ ' + m + ' دقيقة';
+  const h = Math.floor(m / 60);
+  if (h < 24) return 'منذ ' + h + (h === 1 ? ' ساعة' : h === 2 ? ' ساعتين' : ' ساعات');
+  const d = Math.floor(h / 24);
+  return 'منذ ' + d + (d === 1 ? ' يوم' : d === 2 ? ' يومين' : ' أيام');
+};
+const kindIcon = { lesson: 'book-open', quiz: 'clipboard-check', video: 'play' };
+const kindLabel = { lesson: 'شاهدت درس', quiz: 'أنهيت اختبار', video: 'شاهدت فيديو' };
+const lastAct = activity[activity.length - 1];
 
 // توصية: أضعف موضوع يحتاج مراجعة ثم أول درس غير مختبر
 let rec = null;
@@ -60,6 +79,12 @@ app.innerHTML = `
     <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--cyan-500)">${nextExam ? daysLeft(nextExam.date) : '—'}</div><div class="muted small">${nextExam ? 'يومًا على ' + nextExam.title : 'لا امتحانات قادمة'}</div></div>
   </div>
 
+  ${myLessons.length ? `<div class="card" style="margin-bottom:20px">
+    <div class="between" style="margin-bottom:8px"><strong>نسبة إنجاز الدروس المختبرة في موادك</strong><span class="chip info">${completionPct}%</span></div>
+    <div class="progress" style="margin-bottom:8px"><span style="width:${completionPct}%"></span></div>
+    <p class="muted small" style="margin:0">${testedCount} من ${myLessons.length} درسًا لها نتيجة اختبار مسجلة — فتح الدرس للمشاهدة لا يُحسب إنجازًا ولا إتقانًا · ${viewedCount === 1 ? 'شاهدت درسًا واحدًا' : viewedCount === 2 ? 'شاهدت درسين' : 'شاهدت ' + viewedCount + ' دروس'} (مشاهدة فقط)</p>
+  </div>` : ''}
+  ${lastAct ? `<p class="muted small" style="margin-bottom:16px">آخر نشاط: ${kindLabel[lastAct.kind] || lastAct.kind} «${lastAct.title}» ${relTime(lastAct.at)}</p>` : ''}
   ${rec ? `<div class="notice" style="margin-bottom:20px;border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.07)"><i data-lucide="compass" style="color:var(--cyan-500)"></i><div><strong>توصيتك الآن:</strong> <a href="${rec.href}">${rec.title}</a> <span class="muted">(${rec.why})</span></div></div>` : ''}
 
   <div class="grid c2" style="align-items:start">
@@ -85,6 +110,14 @@ app.innerHTML = `
       </div>
     </div>
   </div>`;
+app.insertAdjacentHTML('beforeend', activity.length ? `
+  <h3 style="margin:20px 0 12px">سجل التعلم</h3>
+  <div class="stack">${activity.slice(-8).reverse().map(a => `
+    <div class="card row" style="gap:10px">
+      <i data-lucide="${kindIcon[a.kind] || 'circle'}"></i>
+      <span style="flex:1"><strong>${a.title}</strong> <span class="muted small">· ${kindLabel[a.kind] || a.kind}${a.subject ? ' · ' + a.subject : ''}${a.kind === 'quiz' ? ' · ' + a.pct + '%' : ''}</span></span>
+      <span class="muted small">${relTime(a.at)}</span>
+    </div>`).join('')}</div>` : '');
 refreshIcons();
 </script>
 </body>
