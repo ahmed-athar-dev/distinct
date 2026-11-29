@@ -3433,6 +3433,141 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-calc-antider",
+      "lessonId": "les-calc-antider",
+      "topicId": "top-calc-integral-intro",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: المشتقة العكسية",
+      "questions": [
+        {
+          "id": "qca1",
+          "type": "mcq",
+          "body": "ما التكامل غير المحدد `∫2x dx`؟",
+          "choices": [
+            "`x² + c`",
+            "`2x² + c`",
+            "`x + c`",
+            "`2 + c`"
+          ],
+          "answer": 0,
+          "explain": "مشتقة `x²` هي `2x`، فالمشتقة العكسية `x²` ونضيف `c`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qca2",
+          "type": "mcq",
+          "body": "أي دالة هي مشتقة عكسية للدالة `4x³`؟",
+          "choices": [
+            "`x⁴`",
+            "`12x²`",
+            "`4x⁴`",
+            "`x³`"
+          ],
+          "answer": 0,
+          "explain": "مشتقة `x⁴` تساوي `4x³`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qca3",
+          "type": "tf",
+          "body": "يجوز حذف `dx` من نهاية التكامل لأن الناتج لا يتغير.",
+          "answer": false,
+          "explain": "كتابة `dx` واجبة، فهي تبين متغير التكامل ومكان انتهاء الدالة المكملة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-calc-intrules",
+      "lessonId": "les-calc-intrules",
+      "topicId": "top-calc-integral-intro",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: قواعد التكامل",
+      "questions": [
+        {
+          "id": "qcr1",
+          "type": "mcq",
+          "body": "ما قيمة `∫x⁵dx`؟",
+          "choices": [
+            "`x⁶/6 + c`",
+            "`5x⁴ + c`",
+            "`x⁶ + c`",
+            "`x⁵/5 + c`"
+          ],
+          "answer": 0,
+          "explain": "نزيد الأس واحدًا فيصير `6` ثم نقسم عليه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcr2",
+          "type": "mcq",
+          "body": "ما قيمة `∫(3x² + 4x - 5)dx`؟",
+          "choices": [
+            "`x³ + 2x² - 5x + c`",
+            "`6x + 4 + c`",
+            "`x³ + 4x² - 5x + c`",
+            "`x³ + 2x² - 5 + c`"
+          ],
+          "answer": 0,
+          "explain": "`∫3x²dx = x³` و `∫4x dx = 2x²` و `∫5 dx = 5x`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcr3",
+          "type": "tf",
+          "body": "قاعدة القوة للتكامل تصلح عندما `n = -1`.",
+          "answer": false,
+          "explain": "عند `n = -1` يصير المقام `0`، فالقاعدة لا تنطبق.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-calc-defint",
+      "lessonId": "les-calc-defint",
+      "topicId": "top-calc-integral-intro",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: التكامل المحدد",
+      "questions": [
+        {
+          "id": "qci1",
+          "type": "mcq",
+          "body": "ما قيمة `∫[1,3] 2x dx`؟",
+          "choices": [
+            "`8`",
+            "`9`",
+            "`6`",
+            "`4`"
+          ],
+          "answer": 0,
+          "explain": "`F(x) = x²` ثم `9 - 1 = 8`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qci2",
+          "type": "mcq",
+          "body": "ما قيمة `∫[0,2] (3x² + 1)dx`؟",
+          "choices": [
+            "`10`",
+            "`8`",
+            "`9`",
+            "`12`"
+          ],
+          "answer": 0,
+          "explain": "`F(x) = x³ + x` ثم `(8 + 2) - 0 = 10`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qci3",
+          "type": "tf",
+          "body": "ناتج التكامل المحدد لدالة متصلة هو عدد.",
+          "answer": true,
+          "explain": "التعويض بالحدين ثم الطرح يعطي عددًا، ولا يبقى ثابت التكامل.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
-            }
+        }
