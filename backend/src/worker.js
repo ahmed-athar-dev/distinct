@@ -1,15 +1,17 @@
 // Distinct API — Cloudflare Worker
 // حسابات (PBKDF2 WebCrypto) + جلسات + مزامنة + AI بحدود ذرّية + إدارة مالك كاملة
-const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' };
+const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' };
 const MAX_BODY = 65536;          // حد أقصى لجسم الطلب قبل أي parsing
 const MAX_FIELD = 20000;         // حد حمولة profile/plan
-const AI_DAILY_PER_USER = 30;
+// حدود المدرس الذكي اليومية لكل خطة — قيم مقترحة بانتظار اعتماد المستخدم لتقسيم PRO/MAX
+const TIER_LIMITS = { free: 30, pro: 120, max: 300 };
+const TIERS = Object.keys(TIER_LIMITS);
 
 function cors(env, extra = {}) {
   return {
     'access-control-allow-origin': env.ALLOWED_ORIGIN,
     'access-control-allow-methods': 'GET,POST,PUT,DELETE,OPTIONS',
-    'access-control-allow-headers': 'content-type,authorization',
+    'access-control-allow-headers': 'content-type,authorization,x-access-key',
     'vary': 'Origin',
     ...extra,
   };
@@ -27,6 +29,8 @@ async function hashPassword(password, saltB64) {
   return b64(bits);
 }
 async function sha256(text) { return b64(await crypto.subtle.digest('SHA-256', enc.encode(text))); }
+// مقارنة آمنة زمنيًا: تجزئة الطرفين ثم مقارنة مخرجات ثابتة الطول
+async function sameSecret(a, b) { return (await sha256(a)) === (await sha256(b)); }
 const uuid = () => crypto.randomUUID();
 
 // تحقق صارم: يجب أن تكون سلسلة نصية بالطول المطلوب — لا coercion ولا 500
@@ -50,7 +54,7 @@ async function getUser(request, env) {
   if (!token || token.length > 200) return null;
   const th = await sha256(token);
   return await env.DB.prepare(
-    `SELECT u.id, u.email, u.name, u.role FROM sessions s JOIN users u ON u.id = s.user_id
+    `SELECT u.id, u.email, u.name, u.role, u.tier FROM sessions s JOIN users u ON u.id = s.user_id
      WHERE s.token_hash = ? AND s.expires_at > datetime('now')`).bind(th).first() || null;
 }
 
@@ -84,7 +88,7 @@ async function registrationAllowed(request, env) {
 }
 
 // حد AI ذرّي: إدراج الاستخدام بشرط العدد في نفس العبارة — لا check-then-act قابل للتسابق
-async function consumeAiQuota(env, userId) {
+async function consumeAiQuota(env, userId, perUserLimit) {
   const day = new Date().toISOString().slice(0, 10);
   // سقف طلبات يومي (لا سقف عملة): عدم الإنفاق مضمون إجرائيًا بخطة Free بلا دفع/ترقية
   const budget = parseInt(env.DAILY_AI_BUDGET || '300', 10);
@@ -98,7 +102,7 @@ async function consumeAiQuota(env, userId) {
     `INSERT INTO results (id, user_id, quiz_id, score, total)
      SELECT ?, ?, '__ai__', 0, 0
      WHERE (SELECT COUNT(*) FROM results WHERE user_id = ? AND quiz_id = '__ai__' AND created_at >= ?) < ?
-     RETURNING id`).bind(uuid(), userId, userId, day, AI_DAILY_PER_USER).first().catch(() => null);
+     RETURNING id`).bind(uuid(), userId, userId, day, perUserLimit).first().catch(() => null);
   return u ? 'ok' : 'user';
 }
 
@@ -206,20 +210,22 @@ const routes = {
     if (!question) return json(env, { error: 'سؤال غير صالح' }, 400);
     const context = asStr(body.context || '', 1000);
     // الحد يُستهلك ذرّيًا قبل نداء المزود: فشل المزود لا يعيد الرصيد (فشل مغلق مقصود)
-    const quota = await consumeAiQuota(env, u.id);
-    if (quota === 'user') return json(env, { error: `وصلت للحد اليومي (${AI_DAILY_PER_USER} سؤالًا)` }, 429);
+    const limit = TIER_LIMITS[u.tier] || TIER_LIMITS.free;
+    const quota = await consumeAiQuota(env, u.id, limit);
+    if (quota === 'user') return json(env, { error: `وصلت للحد اليومي (${limit} سؤالًا)`, tier_limit: true }, 429);
     if (quota === 'global') return json(env, { error: 'خدمة المدرس متوقفة مؤقتًا (حد المشروع اليومي)' }, 503);
     try {
-      const resp = await env.AI.run('@cf/meta/llama-3.1-8b-instruct', {
+      const resp = await env.AI.run('@cf/meta/llama-4-scout-17b-16e-instruct', {
         messages: [
-          { role: 'system', content: 'أنت مدرس عربي مساعد في منصة Distinct التعليمية. أجب بدقة واختصار بالعربية الفصحى المبسطة، واشرح خطوة بخطوة. إن لم تعرف قل لا أعرف. لا تختلق مصادر.' },
+          { role: 'system', content: 'أنت مدرس عربي مساعد في منصة Distinct التعليمية. أجب بدقة واختصار بالعربية الفصحى المبسطة، واشرح خطوة بخطوة. إن لم تعرف قل لا أعرف. لا تختلق مصادر. دقق في المصطلحات النحوية والعلمية ولا تبسط إلى حد الخطأ؛ مثلًا نائب الفاعل هو الاسم الذي يسند إليه الفعل المبني للمجهول بعد حذف فاعله.' },
           ...(context ? [{ role: 'user', content: 'سياق الدرس: ' + context }] : []),
           { role: 'user', content: question },
         ],
         max_tokens: 600,
       });
       return json(env, { answer: resp.response || '' });
-    } catch {
+    } catch (e) {
+      console.error('ai_run_failed', String(e && e.message || e).slice(0, 300));
       return json(env, { error: 'خدمة المدرس غير متاحة الآن — جرّب لاحقًا' }, 502);
     }
   },
@@ -275,11 +281,24 @@ const routes = {
     const u = await getUser(request, env);
     if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);
     const rows = await env.DB.prepare(
-      `SELECT u.id, u.email, u.name, u.role, u.created_at,
+      `SELECT u.id, u.email, u.name, u.role, u.tier, u.created_at,
         (SELECT COUNT(*) FROM results r WHERE r.user_id = u.id AND r.quiz_id NOT LIKE '\\_\\_%' ESCAPE '\\') AS results_count,
         (SELECT COUNT(*) FROM results r WHERE r.user_id = u.id AND r.quiz_id = '__ai__') AS ai_count
        FROM users u ORDER BY u.created_at DESC LIMIT 500`).all();
     return json(env, { users: rows.results || [] });
+  },
+  'POST /api/admin/users/tier': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const rawEmail = asStr(body.email, 254);
+    const tier = asStr(body.tier, 20);
+    if (!rawEmail || !TIERS.includes(tier)) return json(env, { error: 'غير صالح' }, 400);
+    const email = rawEmail.toLowerCase();
+    const exists = await env.DB.prepare('SELECT id FROM users WHERE email = ?').bind(email).first();
+    if (!exists) return json(env, { error: 'مستخدم غير موجود' }, 404);
+    await env.DB.prepare('UPDATE users SET tier = ? WHERE email = ?').bind(tier, email).run();
+    return json(env, { ok: true });
   },
   'POST /api/admin/users/role': async (request, env) => {
     const u = await getUser(request, env);
@@ -316,17 +335,181 @@ const routes = {
     await env.DB.prepare('UPDATE reports SET status=? WHERE id=?').bind(status, id).run();
     return json(env, { ok: true });
   },
+  // ---------- مجموعات النقاش (المالك مشرف عام على الكل) ----------
+  'GET /api/groups': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const rows = await env.DB.prepare(
+      `SELECT g.id, g.title, g.subject, g.description, g.visibility, g.created_at,
+        (SELECT COUNT(*) FROM group_members m WHERE m.group_id = g.id) AS member_count,
+        (SELECT COUNT(*) FROM group_messages x WHERE x.group_id = g.id AND x.deleted_at IS NULL) AS message_count,
+        EXISTS(SELECT 1 FROM group_members m WHERE m.group_id = g.id AND m.user_id = ?) AS is_member
+       FROM discussion_groups g ORDER BY g.created_at DESC LIMIT 100`).bind(u.id).all();
+    return json(env, { groups: (rows.results || []).map(g => ({ ...g, is_member: !!g.is_member })) });
+  },
+  'POST /api/groups': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    if (u.role !== 'admin') return json(env, { error: 'إنشاء المجموعات للمشرف فقط' }, 403);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const title = asStr(body.title, 100), visibility = asStr(body.visibility || 'open', 10);
+    if (!title || title.trim().length < 2) return json(env, { error: 'عنوان المجموعة مطلوب' }, 400);
+    if (!['open', 'closed'].includes(visibility)) return json(env, { error: 'نوع المجموعة غير صالح' }, 400);
+    const id = 'grp-' + uuid().slice(0, 8);
+    await env.DB.prepare('INSERT INTO discussion_groups (id, title, subject, description, visibility, created_by) VALUES (?,?,?,?,?,?)')
+      .bind(id, title.trim(), asStr(body.subject, 100) || '', asStr(body.description, 500) || '', visibility, u.id).run();
+    return json(env, { ok: true, id });
+  },
+  'POST /api/groups/messages/report': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const mid = asStr(body.message_id, 100), reason = asStr(body.reason || '', 500);
+    if (!mid) return json(env, { error: 'بلاغ غير صالح' }, 400);
+    const msg = await env.DB.prepare('SELECT id, group_id, deleted_at FROM group_messages WHERE id = ?').bind(mid).first();
+    if (!msg || msg.deleted_at) return json(env, { error: 'الرسالة غير موجودة' }, 404);
+    const member = await env.DB.prepare('SELECT 1 FROM group_members WHERE group_id = ? AND user_id = ?').bind(msg.group_id, u.id).first();
+    if (!member && u.role !== 'admin') return json(env, { error: 'الإبلاغ لأعضاء المجموعة فقط' }, 403);
+    const ins = await env.DB.prepare(
+      `INSERT INTO message_reports (id, message_id, reporter_id, reason)
+       SELECT ?, ?, ?, ?
+       WHERE NOT EXISTS (SELECT 1 FROM message_reports WHERE message_id = ? AND reporter_id = ? AND status = 'pending')
+       RETURNING id`).bind(uuid(), mid, u.id, reason || 'بلا سبب', mid, u.id).first();
+    if (!ins) return json(env, { error: 'لديك بلاغ معلق على هذه الرسالة' }, 409);
+    return json(env, { ok: true, id: ins.id });
+  },
+  'GET /api/admin/group-reports': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);
+    const rows = await env.DB.prepare(
+      `SELECT r.id, r.reason, r.status, r.resolution, r.created_at, r.resolved_at,
+        m.id AS message_id, m.body AS message_body, m.deleted_at,
+        g.id AS group_id, g.title AS group_title,
+        ru.name AS reporter_name, mu.name AS author_name
+       FROM message_reports r
+       JOIN group_messages m ON m.id = r.message_id
+       JOIN discussion_groups g ON g.id = m.group_id
+       LEFT JOIN users ru ON ru.id = r.reporter_id
+       LEFT JOIN users mu ON mu.id = m.user_id
+       ORDER BY r.status = 'pending' DESC, r.created_at DESC LIMIT 200`).bind().all();
+    return json(env, { reports: rows.results || [] });
+  },
 };
+
+// مسارات بمقاطع متغيرة :id — مطابقة صارمة مقطعًا مقطعًا
+const paramRoutes = [
+  ['POST', '/api/groups/:id/join', async (request, env, p) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const g = await env.DB.prepare('SELECT id, visibility FROM discussion_groups WHERE id = ?').bind(p.id).first();
+    if (!g) return json(env, { error: 'المجموعة غير موجودة' }, 404);
+    if (g.visibility !== 'open') return json(env, { error: 'مجموعة مغلقة — الانضمام بدعوة المشرف' }, 403);
+    await env.DB.prepare('INSERT OR IGNORE INTO group_members (group_id, user_id) VALUES (?,?)').bind(g.id, u.id).run();
+    return json(env, { ok: true });
+  }],
+  ['POST', '/api/groups/:id/leave', async (request, env, p) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    await env.DB.prepare('DELETE FROM group_members WHERE group_id = ? AND user_id = ?').bind(p.id, u.id).run();
+    return json(env, { ok: true });
+  }],
+  ['GET', '/api/groups/:id/messages', async (request, env, p) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const g = await env.DB.prepare('SELECT id, title, visibility FROM discussion_groups WHERE id = ?').bind(p.id).first();
+    if (!g) return json(env, { error: 'المجموعة غير موجودة' }, 404);
+    const member = await env.DB.prepare('SELECT 1 FROM group_members WHERE group_id = ? AND user_id = ?').bind(g.id, u.id).first();
+    if (g.visibility === 'closed' && !member && u.role !== 'admin') return json(env, { error: 'مجموعة مغلقة — للأعضاء فقط' }, 403);
+    const rows = await env.DB.prepare(
+      `SELECT m.id, m.body, m.created_at, m.user_id, u.name AS author
+       FROM group_messages m LEFT JOIN users u ON u.id = m.user_id
+       WHERE m.group_id = ? AND m.deleted_at IS NULL ORDER BY m.created_at, m.rowid LIMIT 500`).bind(g.id).all();
+    return json(env, {
+      group: { id: g.id, title: g.title, visibility: g.visibility },
+      is_member: !!member,
+      messages: (rows.results || []).map(m => ({ id: m.id, body: m.body, created_at: m.created_at, author: m.author || 'مستخدم محذوف', mine: m.user_id === u.id })),
+    });
+  }],
+  ['POST', '/api/groups/:id/messages', async (request, env, p) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const g = await env.DB.prepare('SELECT id FROM discussion_groups WHERE id = ?').bind(p.id).first();
+    if (!g) return json(env, { error: 'المجموعة غير موجودة' }, 404);
+    const member = await env.DB.prepare('SELECT 1 FROM group_members WHERE group_id = ? AND user_id = ?').bind(g.id, u.id).first();
+    if (!member) return json(env, { error: 'النشر لأعضاء المجموعة فقط' }, 403);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const text = asStr(body.body, 1000);
+    if (!text || !text.trim()) return json(env, { error: 'الرسالة فارغة' }, 400);
+    const id = 'msg-' + uuid().slice(0, 8);
+    await env.DB.prepare('INSERT INTO group_messages (id, group_id, user_id, body) VALUES (?,?,?,?)').bind(id, g.id, u.id, text.trim()).run();
+    return json(env, { ok: true, id });
+  }],
+  ['POST', '/api/admin/group-reports/:id/resolve', async (request, env, p) => {
+    const u = await getUser(request, env);
+    if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const action = asStr(body.action, 10);
+    if (!['dismiss', 'delete'].includes(action)) return json(env, { error: 'إجراء غير صالح' }, 400);
+    const rep = await env.DB.prepare(`SELECT id, status, message_id FROM message_reports WHERE id = ?`).bind(p.id).first();
+    if (!rep) return json(env, { error: 'البلاغ غير موجود' }, 404);
+    if (rep.status !== 'pending') return json(env, { error: 'البلاغ محسوم مسبقًا' }, 409);
+    if (action === 'delete')
+      await env.DB.prepare(`UPDATE group_messages SET deleted_at = datetime('now'), deleted_by = ? WHERE id = ?`).bind(u.id, rep.message_id).run();
+    await env.DB.prepare(`UPDATE message_reports SET status = ?, resolution = ?, resolved_by = ?, resolved_at = datetime('now') WHERE id = ?`)
+      .bind(action === 'delete' ? 'deleted' : 'dismissed', action, u.id, rep.id).run();
+    return json(env, { ok: true });
+  }],
+  ['POST', '/api/admin/groups/:id/members', async (request, env, p) => {
+    const u = await getUser(request, env);
+    if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const email = asStr(body.email, 254);
+    if (!email) return json(env, { error: 'بريد مطلوب' }, 400);
+    const g = await env.DB.prepare('SELECT id FROM discussion_groups WHERE id = ?').bind(p.id).first();
+    if (!g) return json(env, { error: 'المجموعة غير موجودة' }, 404);
+    const target = await env.DB.prepare('SELECT id FROM users WHERE email = ?').bind(email.toLowerCase()).first();
+    if (!target) return json(env, { error: 'المستخدم غير موجود' }, 404);
+    await env.DB.prepare('INSERT OR IGNORE INTO group_members (group_id, user_id) VALUES (?,?)').bind(g.id, target.id).run();
+    return json(env, { ok: true });
+  }],
+];
+
+function matchParamRoute(method, pathname) {
+  const parts = pathname.split('/');
+  for (const [m, pattern, handler] of paramRoutes) {
+    if (m !== method) continue;
+    const pp = pattern.split('/');
+    if (pp.length !== parts.length) continue;
+    const params = {};
+    let ok = true;
+    for (let i = 0; i < pp.length; i++) {
+      if (pp[i].startsWith(':')) params[pp[i].slice(1)] = decodeURIComponent(parts[i]);
+      else if (pp[i] !== parts[i]) { ok = false; break; }
+    }
+    if (ok) return { handler, params };
+  }
+  return null;
+}
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(env) });
     if (url.pathname === '/api/health') return json(env, { ok: true, service: 'distinct-api' });
+    // فشل مغلق على تهيئة ناقصة: لا خدمة بلا أصل مسموح معلن
+    if (!env.ALLOWED_ORIGIN) return json(env, { error: 'الخدمة غير مهيأة' }, 503);
+    // بوابة الاختبار الخاصة: سر يُدخل لكل جلسة، لا يُنشر في أي أصل عام، وفشل التهيئة يغلق لا يفتح
+    if (env.TEST_GATE === '1') {
+      if (!env.GATE_SECRET) return json(env, { error: 'الخدمة غير مهيأة' }, 503);
+      const key = request.headers.get('x-access-key') || '';
+      if (!(await sameSecret(key, env.GATE_SECRET))) return json(env, { error: 'وصول غير مصرح', gate: true }, 403);
+      if (url.pathname === '/api/auth/register') return json(env, { error: 'التسجيل مغلق في هذه المرحلة' }, 403);
+    }
     const handler = routes[`${request.method} ${url.pathname}`];
-    if (!handler) return json(env, { error: 'غير موجود' }, 404);
+    const param = handler ? null : matchParamRoute(request.method, url.pathname);
+    if (!handler && !param) return json(env, { error: 'غير موجود' }, 404);
     try {
-      return await handler(request, env);
+      return handler ? await handler(request, env) : await param.handler(request, env, param.params);
     } catch {
       return json(env, { error: 'خطأ داخلي' }, 500);
     }
