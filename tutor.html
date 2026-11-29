@@ -28,13 +28,13 @@
   </div>
 
   <div class="card chat" id="chat">
-    <div class="msg ai">أهلًا! أنا مدرسك الذكي في Distinct. عند التفعيل ستعمل أنماط الشرح والتدريب الموضحة أعلاه ضمن المحتوى المتاح، مع الإجابة بصدق عندما لا تكفي المعطيات.</div>
+    <div class="msg ai">أهلًا، أنا مدرسك الذكي في Distinct. أجيب بالعربية ضمن ما أعرفه، وأقول لا أعرف عندما لا تكفي المعطيات.</div>
   </div>
 
   <form class="searchbar" id="ask" style="margin-top:14px;max-width:none">
     <button class="icon-btn" type="button" aria-label="رفع ملف أو صورة" title="رفع ملف (يتفعل مع الخدمة)" disabled><i data-lucide="paperclip"></i></button>
     <input id="q" type="text" placeholder="اكتب سؤالك التعليمي…" aria-label="سؤالك" disabled>
-    <button class="btn sm" type="submit" disabled><i data-lucide="send"></i></button>
+    <button class="btn sm" type="submit" disabled aria-label="إرسال"><i data-lucide="send"></i></button>
   </form>
 
   <div class="notice" id="tutor-notice" style="margin-top:18px"></div>
@@ -107,6 +107,19 @@ if (!api.configured()) {
       <a class="chip" href="docs/06-TECH-STACK-COSTS.md" target="_blank" rel="noopener">تفاصيل التحقق التقني</a>
       <a class="chip" href="docs/07-ROADMAP.md" target="_blank" rel="noopener">خطة التفعيل</a>
     </div></div>`;
+} else if (!api.gateKey() && (await api.req('GET', '/api/me')).data?.gate) {
+  notice.innerHTML = `<i data-lucide="shield-alert"></i>
+    <div><strong>المدرس الذكي في تجربة مغلقة حاليًا لصاحب المشروع فقط.</strong><br>
+    الخدمة تعمل وتم اختبارها، ولن تفتح للطلاب قبل ضبط حدود الاستخدام المجاني والتحقق منها.
+    <form id="gate-form" class="row" style="margin-top:8px;flex-wrap:wrap;gap:8px">
+      <input id="gate-key" type="password" autocomplete="off" placeholder="مفتاح الوصول (لصاحب المشروع)" aria-label="مفتاح الوصول" style="flex:1;min-width:180px">
+      <button class="btn sm" type="submit">دخول التجربة</button>
+    </form></div>`;
+  document.getElementById('gate-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const k = document.getElementById('gate-key').value.trim();
+    if (k) { api.setGateKey(k); location.reload(); }
+  });
 } else if (!api.loggedIn()) {
   notice.innerHTML = `<i data-lucide="log-in"></i>
     <div><strong>المدرس الذكي يعمل الآن — سجّل الدخول لاستخدامه.</strong><br>
