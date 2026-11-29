@@ -83,14 +83,16 @@ export function mountChrome(active) {
       <nav class="nav-links" aria-label="التنقل الرئيسي">
         ${NAV.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}">${n.label}</a>`).join('')}
       </nav>
-      <button class="icon-btn" id="about-open-top" aria-label="عن التطبيق" title="عن التطبيق" style="margin-inline-start:auto"><i data-lucide="user-round"></i></button>
+      ${(() => { const n = String(LS.moderatorWhatsApp || '').replace(/[^0-9]/g, ''); return n.length >= 8 ? `<a class="icon-btn" id="mod-open-top" href="https://wa.me/${n}" target="_blank" rel="noopener" aria-label="مراسلة المشرف عبر واتساب" title="مراسلة المشرف عبر واتساب"><i data-lucide="send"></i><span class="about-lbl">المشرف</span></a>` : ''; })()}
+      <button class="icon-btn" id="about-open-top" aria-label="عن التطبيق" title="عن التطبيق"><i data-lucide="user-round"></i></button>
       <button class="icon-btn" id="bg-toggle" aria-label="اختيار الخلفية"><i data-lucide="shapes"></i></button>
       <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري"><i data-lucide="moon"></i></button>
     </div>`;
   document.body.prepend(header);
   // في الشاشات الصغيرة يبقى زر الثيم بجانب الشعار
   const nav = header.querySelector('.nav-links');
-  if (matchMedia('(min-width:900px)').matches) header.querySelector('#about-open-top').style.marginInlineStart = '0';
+  const firstBtn = header.querySelector('#mod-open-top') || header.querySelector('#about-open-top');
+  if (matchMedia('(min-width:900px)').matches) firstBtn.style.marginInlineStart = 'auto';
   else nav.style.marginInlineStart = '0';
 
   // منتقي الخلفية
