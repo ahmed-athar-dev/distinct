@@ -39,6 +39,11 @@ if (!results.length) {
   const totalScore = results.reduce((n, r) => n + r.score, 0);
   const totalQ = results.reduce((n, r) => n + r.total, 0);
   const avg = totalQ ? Math.round((totalScore / totalQ) * 100) : 0;
+  // مجموع وقت الحل الفعلي — فقط للنتائج التي سُجلت مدتها (المحاولات بعد إضافة القياس)
+  const totalDur = results.reduce((n, r) => n + (r.durationSec || 0), 0);
+  const durCount = results.filter(r => r.durationSec).length;
+  const fmtDur = s => { const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60; return h ? `${h} س ${m} د` : m ? `${m} د ${r} ث` : `${r} ث`; };
+  const durLine = durCount ? ` مجموع وقت الحل الفعلي المسجل (${durCount === 1 ? 'محاولة واحدة' : durCount + ' محاولات'}): ${fmtDur(totalDur)}.` : '';
   const topicRows = Object.entries(mastery).map(([tid, m]) => {
     const t = topicName[tid] || { name: tid, subject: '' };
     const color = m.status === 'mastered' ? 'var(--success)' : m.status === 'review' ? 'var(--warning)' : 'var(--cyan-500)';
@@ -59,7 +64,7 @@ if (!results.length) {
 
   app.innerHTML = `
     <h2>تحليل مستواي — STUDY DNA</h2>
-    <p class="sub">مبني على ${attemptCount} اختبارًا و ${totalQ} إجابة مسجلة على جهازك.</p>
+    <p class="sub">مبني على ${attemptCount} اختبارًا و ${totalQ} إجابة مسجلة على جهازك.${durLine}</p>
     <div class="grid c4" style="margin-bottom:22px">
       <div class="card" style="text-align:center"><div class="stat-v">${attemptCount}</div><div class="muted small">اختبارًا مكتملًا</div></div>
       <div class="card" style="text-align:center"><div class="stat-v">${avg}%</div><div class="muted small">متوسط الأداء</div></div>
