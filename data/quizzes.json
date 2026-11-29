@@ -3227,7 +3227,7 @@
             "`DELETE name FROM students`"
           ],
           "answer": 1,
-          "explain": "نكتب اسم العمود بعد SELECT ثم FROM واسم الجدول.",
+          "explain": "نكتب اسم العمود بعد `SELECT` ثم `FROM` واسم الجدول.",
           "difficulty": 1
         },
         {
@@ -3259,34 +3259,34 @@
       "lessonId": "les-db-where",
       "topicId": "top-db-sql-intro",
       "subjectId": "subj-databases",
-      "title": "اختبار: WHERE وORDER BY",
+      "title": "اختبار: WHERE و ORDER BY",
       "questions": [
         {
           "id": "qdbw1",
           "type": "mcq",
-          "body": "في جدول `students` (Sara 90، Omar 75، Lina 82)، أي أسماء يعيدها `SELECT name FROM students WHERE grade > 80`؟",
+          "body": "في جدول `students` الصفوف: `Sara, 90` و `Omar, 75` و `Lina, 82`. أي أسماء يعيدها هذا الاستعلام: `SELECT name FROM students WHERE grade > 80`؟",
           "choices": [
-            "Omar فقط",
-            "Sara وLina",
+            "`Omar` فقط",
+            "`Sara` و `Lina`",
             "الثلاثة",
             "لا أحد"
           ],
           "answer": 1,
-          "explain": "علامتا Sara (90) وLina (82) أكبر من 80، وعلامة Omar (75) ليست كذلك.",
+          "explain": "علامة `Sara` هي `90` وعلامة `Lina` هي `82`، وكلتاهما أكبر من `80`. أما علامة `Omar` فهي `75` وليست أكبر من `80`.",
           "difficulty": 2
         },
         {
           "id": "qdbw2",
           "type": "mcq",
-          "body": "ما ترتيب الأسماء في `SELECT name FROM students ORDER BY grade DESC` للجدول نفسه؟",
+          "body": "ما ترتيب الأسماء في هذا الاستعلام للجدول نفسه: `SELECT name FROM students ORDER BY grade DESC`؟",
           "choices": [
-            "Omar ثم Lina ثم Sara",
-            "Sara ثم Lina ثم Omar",
-            "Sara ثم Omar ثم Lina",
-            "Lina ثم Sara ثم Omar"
+            "`Omar` ثم `Lina` ثم `Sara`",
+            "`Sara` ثم `Lina` ثم `Omar`",
+            "`Sara` ثم `Omar` ثم `Lina`",
+            "`Lina` ثم `Sara` ثم `Omar`"
           ],
           "answer": 1,
-          "explain": "الترتيب التنازلي بالعلامة: 90 ثم 82 ثم 75، أي Sara ثم Lina ثم Omar.",
+          "explain": "الترتيب التنازلي بالعلامة: `90` ثم `82` ثم `75`، أي `Sara` ثم `Lina` ثم `Omar`.",
           "difficulty": 2
         },
         {
