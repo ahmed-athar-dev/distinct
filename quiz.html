@@ -22,26 +22,83 @@ const qz = await getQuizzes();
 const cur = await getCurriculum();
 const app = document.getElementById('app');
 const quizId = new URLSearchParams(location.search).get('quiz');
+// مؤقت اختياري بالدقائق عبر timer=N — يُحسب من وقت الحائط ويستمر عند مغادرة الصفحة (منطق الامتحان المؤقت)
+const timerMin = Math.min(120, Math.max(0, parseInt(new URLSearchParams(location.search).get('timer') || '0', 10) || 0));
 
 function subjName(id) { return findSubject(cur, id)?.subject.name || id; }
+// الصعوبة من بيانات الأسئلة الحقيقية (1/2/3)
+const DIFF = { 1: ['سهل', 'ok'], 2: ['متوسط', 'info'], 3: ['صعب', 'warn'] };
+const diffChip = d => { const m = DIFF[d]; return m ? `<span class="chip ${m[1]}">${m[0]}</span>` : ''; };
+const diffRange = qs => {
+  const ds = [...new Set(qs.map(q => q.difficulty).filter(d => DIFF[d]))].sort();
+  if (!ds.length) return '';
+  return ds.length === 1 ? ` · الصعوبة: ${DIFF[ds[0]][0]}` : ` · الصعوبة: ${DIFF[ds[0]][0]} إلى ${DIFF[ds[ds.length - 1]][0]}`;
+};
 
 if (!quizId) {
   // قائمة الاختبارات المتاحة
   const groups = {};
   for (const q of qz.quizzes) (groups[q.subjectId] ||= []).push(q);
+  // أفضل نتيجة وعدد المحاولات لكل اختبار من نتائج المستخدم المحلية
+  const best = {};
+  for (const r of store.getResults()) {
+    if (!r.total) continue;
+    const pct = Math.round(100 * r.score / r.total);
+    const b = best[r.quizId] || (best[r.quizId] = { pct: 0, n: 0 });
+    b.n++; if (pct > b.pct) b.pct = pct;
+  }
+  const bestLine = id => {
+    const b = best[id];
+    if (!b) return '';
+    return ` · أفضل نتيجة ${b.pct}% (${b.n === 1 ? 'محاولة واحدة' : b.n + ' محاولات'})`;
+  };
+  // مراجعة الأخطاء — أسئلة أخطأ فيها المستخدم في أحدث محاولة محفوظة لكل اختبار
+  const latest = {};
+  for (const r of store.getResults()) latest[r.quizId] = r;
+  const wrong = [];
+  for (const [qid, r] of Object.entries(latest)) {
+    const quiz = qz.quizzes.find(q => q.id === qid);
+    if (!quiz || !Array.isArray(r.answers) || !r.answers.length) continue;
+    for (const a of r.answers) {
+      if (a.correct) continue;
+      const q = quiz.questions.find(x => x.id === a.qId);
+      if (q) wrong.push({ quiz, q });
+    }
+  }
   app.innerHTML = `<h2>الاختبارات</h2><p class="sub">تصحيح فوري مع شرح لكل سؤال — النتائج تغذي تحليل مستواك.</p>
     <a class="card hover between" href="custom-quiz.html" style="border-color:var(--cyan-500)">
       <div><strong><i data-lucide="sparkles" style="width:18px;height:18px;vertical-align:-3px"></i> اختبار مخصص</strong><div class="muted small">ركّب اختبارك من بنك الأسئلة — MAX (تقسيم مقترح)</div></div>
       <span class="btn sm">ركّب</span>
     </a>` +
+    (wrong.length ? `
+      <h3 style="margin:18px 0 10px">مراجعة أخطائي <span class="chip warn">${wrong.length} ${wrong.length === 1 ? 'سؤال' : wrong.length === 2 ? 'سؤالان' : 'أسئلة'}</span></h3>
+      <p class="muted small" style="margin-bottom:10px">من أحدث محاولة لكل اختبار — راجع الإجابة الصحيحة والشرح ثم أعد المحاولة.</p>
+      <div class="stack">${wrong.map(({ quiz, q }) => `
+        <div class="card">
+          <div class="row" style="justify-content:space-between;margin-bottom:8px">
+            <span class="chip">${quiz.title.replace(/^اختبار:\s*/, '')}</span> ${diffChip(q.difficulty)}
+            <a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}">أعد الاختبار</a>
+          </div>
+          <p style="margin:0 0 8px"><strong>${md(q.body)}</strong></p>
+          <p style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : q.choices[q.answer])}</p>
+          <p class="muted small" style="margin:0">${md(q.explain)}</p>
+        </div>`).join('')}</div>` : '') +
     Object.entries(groups).map(([sid, qs]) => `
       <h3 style="margin:18px 0 10px">${subjName(sid)}</h3>
       <div class="stack">${qs.map(q => `
-        <a class="card hover between" href="quiz.html?quiz=${q.id}">
-          <div><strong>${q.title}</strong><div class="muted small">${q.questions.length} أسئلة${q.placement ? ' · تحديد مستوى' : ''}</div></div>
-          <span class="btn sm">ابدأ</span>
-        </a>`).join('')}</div>`).join('');
+        <div class="card hover between">
+          <div><strong>${q.title}</strong><div class="muted small">${q.questions.length} أسئلة${q.placement ? ' · تحديد مستوى' : ''}${diffRange(q.questions)}${bestLine(q.id)}</div></div>
+          <div class="row" style="gap:8px;align-items:center">
+            <select class="timer-sel" data-quiz="${q.id}" title="مؤقت اختياري — الأسئلة غير المجابة عند انتهاء الوقت تُحسب خاطئة">
+              <option value="">بلا مؤقت</option><option value="5">مؤقت 5 د</option><option value="10">مؤقت 10 د</option><option value="15">مؤقت 15 د</option><option value="20">مؤقت 20 د</option>
+            </select>
+            <a class="btn sm" href="quiz.html?quiz=${q.id}">ابدأ</a>
+          </div>
+        </div>`).join('')}</div>`).join('');
   refreshIcons();
+  document.querySelectorAll('.timer-sel').forEach(s => s.addEventListener('change', () => {
+    if (s.value) location.href = 'quiz.html?quiz=' + s.dataset.quiz + '&timer=' + s.value;
+  }));
 } else if (quizId === '__custom__') {
   let quiz = null;
   try { quiz = JSON.parse(sessionStorage.getItem('distinct.customQuiz') || 'null'); } catch {}
@@ -75,6 +132,17 @@ function runQuiz(quiz, resume) {
   let i = resume?.i || 0, picked = null, answered = false;
   const answers = resume?.answers || [];
   const attemptId = resume?.attemptId || ('attempt-' + Date.now());
+  // المؤقت الاختياري: الموعد النهائي يُحفظ مع المحاولة فيستمر العدّ بشكل صحيح عند الاستئناف
+  const deadline = resume?.deadline || (timerMin ? Date.now() + timerMin * 60000 : null);
+  let timerIv = null, done = false;
+  // مدة المحاولة الفعلية: وقت نشط فقط — يستثني إغلاق الصفحة وعلامات التبويب الخلفية
+  let activeMs = resume?.activeMs || 0;
+  let lastTick = Date.now();
+  const bankTime = () => { const now = Date.now(); activeMs += now - lastTick; lastTick = now; };
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) bankTime(); else lastTick = Date.now();
+  });
+  const fmtDur = s => { const m = Math.floor(s / 60), r = s % 60; return m ? `${m} د ${r} ث` : `${r} ث`; };
 
   function render() {
     const q = quiz.questions[i];
@@ -82,14 +150,26 @@ function runQuiz(quiz, resume) {
     app.innerHTML = `
       <div class="between" style="margin-bottom:14px">
         <h2 style="font-size:20px">${quiz.title}</h2>
-        <span class="chip info">سؤال <bdi>${i + 1} / ${quiz.questions.length}</bdi></span>
+        <span class="chip info">سؤال <bdi>${i + 1} / ${quiz.questions.length}</bdi></span> ${diffChip(q.difficulty)}
+        ${deadline ? '<span class="chip" id="qtimer" title="المؤقت يستمر حتى لو غادرت الصفحة">--:--</span>' : ''}
       </div>
       <div class="progress" style="margin-bottom:20px"><span style="width:${(i / quiz.questions.length) * 100}%"></span></div>
       <div class="card">
         <p style="font-size:17px;font-weight:700;margin-bottom:18px">${md(q.body)}</p>
+        ${q.type === 'written' ? `
+        <div class="field"><textarea id="wa" rows="4" placeholder="اكتب إجابتك هنا بأسلوبك، ثم اعرض الإجابة النموذجية وقارن"></textarea></div>
+        <button class="btn ghost sm" id="wa-compare" style="margin-top:12px"><i data-lucide="eye"></i> اعرض الإجابة النموذجية وقارن</button>
+        <div id="wa-model" style="margin-top:12px"></div>
+        <div id="wa-mark" style="display:none;margin-top:12px">
+          <p class="muted small" style="margin:0 0 8px">قيّم إجابتك بصدق — تقييمك الذاتي هو ما يُحفظ في تحليل مستواك.</p>
+          <div class="row" style="gap:8px">
+            <button class="btn sm" id="wa-ok"><i data-lucide="check"></i> إجابتي صحيحة</button>
+            <button class="btn sm ghost" id="wa-no"><i data-lucide="x"></i> إجابتي خاطئة</button>
+          </div>
+        </div>` : `
         <div class="stack" id="choices">
           ${choices.map((c, k) => `<button class="choice" data-k="${k}"><span class="dot"></span><span dir="rtl"><span style="unicode-bidi:isolate">${md(c)}</span></span></button>`).join('')}
-        </div>
+        </div>`}
         <div id="explain" style="margin-top:14px"></div>
         <div class="between" style="margin-top:18px">
           <span class="muted small">${subjName(quiz.subjectId)}</span>
@@ -97,6 +177,26 @@ function runQuiz(quiz, resume) {
         </div>
       </div>`;
     refreshIcons();
+
+    if (q.type === 'written') {
+      // سؤال كتابي: لا تصحيح آلي للنص الحر — الطالب يقارن بالإجابة النموذجية ويقيّم نفسه
+      document.getElementById('wa-compare').addEventListener('click', () => {
+        document.getElementById('wa-model').innerHTML = `<div class="explain"><p style="margin:0 0 6px"><strong>الإجابة النموذجية:</strong></p><p style="margin:0">${md(q.modelAnswer)}</p></div>`;
+        document.getElementById('wa-mark').style.display = 'block';
+        document.getElementById('wa-compare').style.display = 'none';
+        refreshIcons();
+      });
+      const mark = ok => {
+        if (answered) return;
+        answered = true;
+        answers.push({ qId: q.id, correct: ok });
+        document.getElementById('next').disabled = false;
+        document.getElementById('wa-ok').disabled = true;
+        document.getElementById('wa-no').disabled = true;
+      };
+      document.getElementById('wa-ok').addEventListener('click', () => mark(true));
+      document.getElementById('wa-no').addEventListener('click', () => mark(false));
+    }
 
     document.querySelectorAll('.choice').forEach(btn => btn.addEventListener('click', () => {
       if (answered) return;
@@ -120,18 +220,25 @@ function runQuiz(quiz, resume) {
     document.getElementById('next').addEventListener('click', () => {
       if (i + 1 < quiz.questions.length) {
         i++; answered = false;
-        store.saveQuizProgress(quiz.id, { i, answers, attemptId });
+        bankTime();
+        store.saveQuizProgress(quiz.id, { i, answers, attemptId, activeMs, deadline });
         render();
       }
       else finish();
     });
   }
 
-  function finish() {
+  function finish(timedOut) {
+    if (done) return; done = true;
+    if (timerIv) clearInterval(timerIv);
     store.clearQuizProgress(quiz.id);
+    // عند انتهاء الوقت تُحسب الأسئلة غير المجابة خاطئة وتُصرَّح بذلك في شاشة النتيجة
+    if (timedOut) for (let k = answers.length; k < quiz.questions.length; k++) answers.push({ qId: quiz.questions[k].id, correct: false });
     const score = answers.filter(a => a.correct).length;
     const total = answers.length;
     const pct = Math.round((score / total) * 100);
+    bankTime();
+    const durationSec = Math.max(1, Math.round(activeMs / 1000));
     // حفظ النتيجة — لاختبار تحديد المستوى نحفظ نتيجة لكل موضوع
     if (quiz.placement) {
       const byTopic = {};
@@ -140,10 +247,11 @@ function runQuiz(quiz, resume) {
         t.total++; if (answers[k].correct) t.score++;
       });
       for (const [topicId, t] of Object.entries(byTopic))
-        store.addResult({ quizId: quiz.id, attemptId, lessonId: null, topicId, subjectId: quiz.subjectId, score: t.score, total: t.total, answers: [] });
+        store.addResult({ quizId: quiz.id, attemptId, lessonId: null, topicId, subjectId: quiz.subjectId, score: t.score, total: t.total, answers: [], durationSec });
     } else {
-      store.addResult({ quizId: quiz.id, attemptId, lessonId: quiz.lessonId, topicId: quiz.topicId, subjectId: quiz.subjectId, score, total, answers });
+      store.addResult({ quizId: quiz.id, attemptId, lessonId: quiz.lessonId, topicId: quiz.topicId, subjectId: quiz.subjectId, score, total, answers, durationSec });
     }
+    store.logActivity({ kind: 'quiz', id: quiz.id, title: quiz.title, subject: subjName(quiz.subjectId), score, total, pct });
     const verdict = pct >= 80 ? 'ممتاز — مستوى قوي' : pct >= 60 ? 'جيد — راجع النقاط المشروحة' : 'يحتاج مراجعة — ابدأ بالدرس ثم أعد المحاولة';
     // لوحة نقاط الضعف: تربط نتيجة المحاولة بالدروس المناسبة وخطة المراجعة
     const topicById = {};
@@ -174,7 +282,7 @@ function runQuiz(quiz, resume) {
         <span class="subject-icon" style="margin:0 auto 16px;background:linear-gradient(135deg,${pct >= 60 ? 'var(--teal-400),var(--cyan-500)' : 'var(--warning),var(--danger)'})"><i data-lucide="${pct >= 60 ? 'target' : 'rotate-ccw'}"></i></span>
         <h2 style="font-size:30px">${score} من ${total} <span class="muted" style="font-size:18px">(${pct}%)</span></h2>
         <p style="font-weight:700;margin:8px 0 20px">${verdict}</p>
-        <p class="muted small" style="margin-bottom:20px">حُفظت النتيجة في تحليل مستواك (STUDY DNA) على جهازك.</p>
+        <p class="muted small" style="margin-bottom:20px">${timedOut ? 'انتهى الوقت — حُسبت الأسئلة غير المجابة خاطئة. ' : ''}وقت الحل الفعلي: ${fmtDur(durationSec)} — حُفظت النتيجة في تحليل مستواك (STUDY DNA) على جهازك.</p>
         <div class="hero-actions">
           ${lessonLink ? `<a class="btn ghost" href="lesson.html?lesson=${lessonLink.lesson.id}"><i data-lucide="book-open"></i> راجع الدرس</a>` : ''}
           <a class="btn ghost" href="results.html"><i data-lucide="chart-no-axes-combined"></i> تحليل مستواي</a>
@@ -183,7 +291,21 @@ function runQuiz(quiz, resume) {
       </div>${weakHtml}`;
     refreshIcons();
   }
-  render();
+  if (deadline) {
+    const tick = () => {
+      const remain = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      const el = document.getElementById('qtimer');
+      if (el) {
+        el.textContent = '⏱ ' + Math.floor(remain / 60) + ':' + String(remain % 60).padStart(2, '0');
+        el.classList.toggle('warn', remain <= 60);
+      }
+      if (remain <= 0) finish(true);
+    };
+    timerIv = setInterval(tick, 1000);
+    tick();
+  }
+  // إن أنهى المؤقتُ المحاولةَ فورًا (موعد نهائي منقضٍ عند الاستئناف) لا نعيد رسم شاشة الأسئلة فوق النتيجة
+  if (!done) render();
 }
 </script>
 </body>
