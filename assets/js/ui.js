@@ -200,7 +200,7 @@ export function md(text) {
     } else toks.push({ code, s: parts[k] });
   }
   return toks.map(t => t.code
-    ? (t.s ? '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + t.s + '</code>' : '')
+    ? (t.s ? '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px 1px ' + (/^\u222b/.test(t.s) ? '12px' : '7px') + ';border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + t.s + '</code>' : '')
     : t.s).join('');
 }
 
