@@ -122,12 +122,17 @@ if (!api.configured()) {
   });
 } else if (!api.loggedIn()) {
   notice.innerHTML = `<i data-lucide="log-in"></i>
-    <div><strong>المدرس الذكي في تجربة مغلقة — سجّل الدخول بحساب صاحب المشروع.</strong><br>
-    تسجيل الطلاب مغلق حاليًا، ولن يُفتح قبل التحقق من حدود الاستخدام المجاني.
+    <div><strong>سجّل الدخول لاستخدام حسابك.</strong><br>
+    المدرس الذكي غير متاح للطلاب في هذه المرحلة، ويمكنك إنشاء حساب لمزامنة تقدمك والدروس والاختبارات.
     <div class="row" style="margin-top:8px"><a class="chip" href="account.html">تسجيل الدخول</a></div></div>`;
 } else {
   const r = await api.me();
-  if (r.status === 200) { await enableLive(); }
+  if (r.status === 200 && r.data?.user?.role !== 'admin') {
+    document.querySelector('#chat .msg.ai').textContent = 'المدرس الذكي غير متاح للطلاب في هذه المرحلة. المحتوى الموجود حاليًا في المنصة متاح لك، ومواد المنهاج ما زالت قيد التطوير.';
+    notice.innerHTML = `<i data-lucide="lock"></i>
+    <div><strong>المدرس الذكي غير متاح للطلاب في هذه المرحلة.</strong><br>
+    حسابك يزامن تقدمك ويتيح لك المحتوى الموجود حاليًا، وهو غير مكتمل لكل المواد. لن يُفتح المدرس الذكي للطلاب قبل قرار صاحب المنصة بعد التحقق من حدود الاستخدام المجاني، وسنعلن ذلك هنا عند حدوثه.</div>`;
+  } else if (r.status === 200) { await enableLive(); }
   else {
     notice.innerHTML = `<i data-lucide="log-in"></i><div><strong>انتهت الجلسة.</strong> <a href="account.html">سجّل الدخول مجددًا</a>.</div>`;
   }
