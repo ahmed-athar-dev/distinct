@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المكتبة التعليمية الذكية — Distinct</title>
+<meta name="description" content="فيديوهات تعليمية موثّقة ومنظمة حسب المرحلة والمادة والوحدة والدرس، تُعرض عبر التضمين الرسمي مع ذكر المصدر.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.vlib-hero{position:relative;overflow:hidden;border-radius:var(--radius-card);padding:26px 22px;margin-bottom:20px;
+  background:linear-gradient(135deg,rgba(79,70,229,.22),rgba(34,211,238,.10) 60%,transparent),var(--surface);
+  border:1px solid var(--border)}
+.vlib-hero h1{font-size:22px;margin-bottom:6px}
+.vlib-hero .sub{margin-bottom:0;max-width:640px}
+.vlib-count{display:inline-flex;margin-bottom:10px}
+@media(min-width:640px){.vlib-count{position:absolute;top:18px;inset-inline-end:18px;margin-bottom:0}}
+.stage-chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 6px}
+.stage-chips .chip{padding:8px 14px;font-size:13px;border-radius:var(--radius-pill)}
+.stage-chips .chip.on{background:linear-gradient(135deg,var(--indigo-500),var(--cyan-500));color:#fff;border-color:transparent;font-weight:800}
+.vgrid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:640px){.vgrid{grid-template-columns:1fr 1fr}}
+.vcard{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.vthumb{position:relative;display:block;background:var(--surface-2)}
+.vthumb img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;transition:transform .35s}
+.vcard:hover .vthumb img{transform:scale(1.04)}
+.vdur{position:absolute;bottom:8px;inset-inline-start:8px;background:rgba(0,0,0,.78);color:#fff;font-size:11.5px;font-weight:800;padding:3px 8px;border-radius:8px}
+.vkind{position:absolute;top:8px;inset-inline-start:8px;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:var(--radius-pill);backdrop-filter:blur(6px)}
+.vkind.k-exp{background:rgba(16,185,129,.85);color:#fff}
+.vkind.k-prac{background:rgba(245,158,11,.88);color:#1a1200}
+.vkind.k-rev{background:rgba(34,211,238,.85);color:#08303a}
+.vplay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;
+  background:rgba(12,14,30,.55);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;color:#fff;
+  opacity:0;transition:opacity .25s}
+.vcard:hover .vplay{opacity:1}
+.vbody{padding:13px 15px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+.vbody strong{font-size:14.5px;line-height:1.65;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vchan{font-size:12.5px;color:var(--muted);display:flex;align-items:center;gap:5px}
+.vtags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.vsubj-head{display:flex;align-items:center;justify-content:space-between;margin:26px 0 12px;padding:12px 16px;border-radius:var(--radius-card);
+  background:var(--surface);border:1px solid var(--border)}
+.vunit-title{margin:20px 4px 12px;font-size:14px;color:var(--muted);font-weight:800;display:flex;align-items:center;gap:8px}
+.resume-card{display:flex;align-items:center;gap:14px;margin-top:14px;border:1px solid rgba(34,211,238,.35)!important;
+  background:linear-gradient(135deg,rgba(34,211,238,.10),transparent),var(--surface)!important}
+.resume-card .ric{width:44px;height:44px;flex:0 0 auto;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--indigo-500),var(--cyan-500));color:#fff}
+</style>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
+import { getCurriculum, getVideos, allVideos, findVideo, videoUrl, findSubject } from './assets/js/data.js';
+boot('videos.html');
+
+const app = document.getElementById('app');
+const VKEY = 'nabiq.videos'; // مفتاح جديد مستقل: {favs:[], later:[], watched:[], last:{v,at}} — لا يغيّر أي بنية تخزين قائمة
+const saved = (() => { try { return JSON.parse(localStorage.getItem(VKEY)) || {}; } catch { return {}; } })();
+
+const [cur, vid] = await Promise.all([getCurriculum(), getVideos()]);
+const all = allVideos(vid);
+
+// المراحل الثماني من خطة التطوير — يظهر المتوفر فعليًا فقط، والباقي موسوم بصدق
+const STAGES = [
+  { id: 'stage-primary',     label: 'الابتدائية' },
+  { id: 'stage-prep',        label: 'الإعدادية' },
+  { id: 'stage-secondary',   label: 'الثانوية' },
+  { id: 'stage-tawjihi',     label: 'التوجيهي' },
+  { id: 'stage-diploma',     label: 'الدبلوم والكليات' },
+  { id: 'stage-university',  label: 'الجامعية' },
+  { id: 'stage-courses',     label: 'دورات عامة' },
+  { id: 'stage-skills',      label: 'مهارات وتكنولوجيا' },
+];
+const populated = new Set((vid.stages || []).map(s => s.id));
+
+const KINDCLS = { 'شرح': 'k-exp', 'تدريب': 'k-prac', 'مراجعة': 'k-rev' };
+const vcard = (x) => {
+  const sub = findSubject(cur, x.subject.id);
+  const subName = sub ? sub.subject.name : x.subject.id;
+  return `<a class="card hover vcard" href="${videoUrl(x.video)}">
+    <span class="vthumb">
+      <img loading="lazy" src="https://i.ytimg.com/vi/${x.video.yt}/hqdefault.jpg" alt="">
+      <span class="vkind ${KINDCLS[x.video.kind] || 'k-exp'}">${x.video.kind}</span>
+      <span class="vdur">${x.video.dur}</span>
+      <span class="vplay"><i data-lucide="play"></i></span>
+    </span>
+    <span class="vbody">
+      <strong>${x.video.title}</strong>
+      <span class="vchan"><i data-lucide="graduation-cap" style="width:14px;height:14px"></i> ${x.video.channel}</span>
+      <span class="vtags"><span class="chip small">${subName}</span><span class="chip small"><i data-lucide="check"></i> مصدر متحقق ${x.video.verifiedAt}</span></span>
+    </span>
+  </a>`;
+};
+
+let html = `<div class="vlib-hero">
+  <span class="chip ok vlib-count"><i data-lucide="check"></i> ${all.length} فيديو بمصادر متحقق منها</span>
+  <h1>المكتبة التعليمية الذكية</h1>
+  <p class="sub">فيديوهات من قنوات تعليمية موثّقة، مرتبطة بالمرحلة والمادة والدرس، وتُعرض عبر التضمين الرسمي مع ذكر المصدر دائمًا. تحققنا من المصدر والبيانات لكل فيديو بتاريخ 2026-11-28. التشغيل الفعلي داخل المنصة لم يُتحقق منه بعد؛ عند تعذّره يظهر ذلك بوضوح مع رابط المشاهدة على يوتيوب.</p>
+</div>`;
+
+// أكمل من حيث توقفت
+if (saved.last?.v) {
+  const x = findVideo(vid, saved.last.v);
+  if (x) html += `<a class="card hover resume-card" href="${videoUrl(x.video)}">
+    <span class="ric"><i data-lucide="play"></i></span>
+    <span><strong>أكمل من حيث توقفت</strong><br><span class="muted small">${x.video.title} — ${x.video.channel}</span></span>
+  </a>`;
+}
+
+html += `<div class="stage-chips">${STAGES.map(s => populated.has(s.id)
+  ? `<span class="chip on">${s.label}</span>`
+  : `<span class="chip" style="opacity:.55">${s.label} · قيد الإعداد</span>`).join('')}</div>`;
+
+if (!all.length) {
+  html += emptyState('play', 'المكتبة قيد الإعداد', 'ستُضاف فيديوهات متحقق منها قريبًا.');
+} else {
+  for (const stage of vid.stages) {
+    for (const sub of stage.subjects || []) {
+      const srec = findSubject(cur, sub.id);
+      const subName = srec ? srec.subject.name : sub.id;
+      const count = (sub.units || []).reduce((n, u) => n + (u.videos || []).length, 0);
+      html += `<div class="vsubj-head"><strong><i data-lucide="book-open" style="color:var(--indigo-500)"></i> ${subName}</strong><span class="chip small">${count} فيديو</span></div>`;
+      for (const unit of sub.units || []) {
+        const unitName = srec ? (srec.subject.topics || []).find(t => t.id === unit.id)?.title || '' : '';
+        if (unitName) html += `<div class="vunit-title"><i data-lucide="shapes" style="width:15px;height:15px"></i> ${unitName}</div>`;
+        html += `<div class="vgrid">${(unit.videos || []).map(v => vcard({ stage, subject: sub, unit, video: v })).join('')}</div>`;
+      }
+    }
+  }
+  html += `<p class="muted small" style="margin-top:24px;text-align:center">مواد ومراحل أخرى قيد الإعداد — لا نعرض روابط لم نتحقق منها.</p>`;
+}
+
+app.innerHTML = html;
+refreshIcons();
+</script>
+</body>
+</html>
