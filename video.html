@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مشاهدة درس — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.player{position:relative;border-radius:var(--radius-card);overflow:hidden;background:#000;aspect-ratio:16/9;margin-bottom:16px;
+  border:1px solid var(--border);box-shadow:0 18px 50px -18px rgba(79,70,229,.45)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player-facade{position:absolute;inset:0;width:100%;height:100%;border:0;cursor:pointer;background:#000;display:block;padding:0}
+.player-facade img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.player-facade .pbtn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;
+  background:linear-gradient(135deg,var(--indigo-500),var(--cyan-500));display:flex;align-items:center;justify-content:center;color:#fff;
+  box-shadow:0 10px 30px -8px rgba(79,70,229,.8);transition:transform .25s}
+.player-facade:hover .pbtn{transform:translate(-50%,-50%) scale(1.08)}
+.player-err{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;text-align:center;padding:20px;background:var(--surface-solid);color:var(--text)}
+.pl-item{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;border:1px solid var(--border);margin-bottom:8px;text-decoration:none;color:inherit}
+.pl-item.current{border-color:var(--indigo-500);background:var(--surface-2)}
+.pl-item img{width:86px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.act-row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 20px}
+</style>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:860px"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState, toast } from './assets/js/ui.js';
+import { getCurriculum, getVideos, getQuizzes, findVideo, videosForLesson, videoUrl, ytWatchUrl, findSubject, findLesson } from './assets/js/data.js';
+boot('videos.html');
+
+const app = document.getElementById('app');
+const VKEY = 'nabiq.videos'; // مفتاح جديد مستقل — لا يغيّر أي بنية تخزين قائمة
+const vstore = {
+  read() { try { return JSON.parse(localStorage.getItem(VKEY)) || {}; } catch { return {}; } },
+  write(d) { localStorage.setItem(VKEY, JSON.stringify(d)); },
+  toggle(key, id) {
+    const d = this.read(); d[key] = d[key] || [];
+    const i = d[key].indexOf(id);
+    if (i >= 0) d[key].splice(i, 1); else d[key].push(id);
+    this.write(d); return i < 0;
+  },
+  setLast(id) { const d = this.read(); d.last = { v: id, at: new Date().toISOString() }; this.write(d); },
+};
+
+const id = new URLSearchParams(location.search).get('v');
+const [cur, vid, qz] = await Promise.all([getCurriculum(), getVideos(), getQuizzes()]);
+const x = id ? findVideo(vid, id) : null;
+
+if (!x) {
+  app.innerHTML = emptyState('play', 'الفيديو غير موجود', 'تحقق من الرابط أو تصفح المكتبة.') +
+    `<div style="text-align:center;margin-top:14px"><a class="btn" href="videos.html"><i data-lucide="play"></i> المكتبة التعليمية</a></div>`;
+  refreshIcons();
+  throw new Error('video not found');
+}
+store.logActivity({ kind: 'video', id: x.video.id, title: x.video.title, subject: findSubject(cur, x.subject.id)?.subject.name || x.subject.id });
+
+const { video: v, subject, unit } = x;
+document.title = `${v.title} — Distinct`;
+vstore.setLast(v.id);
+const saved = vstore.read();
+
+const srec = findSubject(cur, subject.id);
+const subName = srec ? srec.subject.name : subject.id;
+const unitName = srec ? (srec.subject.topics || []).find(t => t.id === unit.id)?.title || '' : '';
+const playlist = (unit.videos || []);
+const idx = playlist.findIndex(p => p.id === v.id);
+const prev = idx > 0 ? playlist[idx - 1] : null;
+const next = idx >= 0 && idx < playlist.length - 1 ? playlist[idx + 1] : null;
+
+// الدروس المرتبطة بالمنهاج
+const linked = (v.lessons || []).map(lid => {
+  const r = findLesson(cur, lid);
+  const more = videosForLesson(vid, lid).filter(o => o.video.id !== v.id);
+  const quiz = r ? qz.quizzes.find(q => q.lessonId === lid) : null;
+  return r ? { ...r, more, quiz } : null;
+}).filter(Boolean);
+
+const isFav = (saved.favs || []).includes(v.id);
+const isLater = (saved.later || []).includes(v.id);
+const isWatched = (saved.watched || []).includes(v.id);
+
+app.innerHTML = `
+  <p class="muted small" style="margin-bottom:8px"><a href="videos.html">المكتبة التعليمية</a> ← ${subName}${unitName ? ' ← ' + unitName : ''}</p>
+  <h2 style="margin-bottom:8px">${v.title}</h2>
+  <div class="row" style="gap:6px;flex-wrap:wrap;margin-bottom:14px">
+    <span class="chip ok small">${v.kind}</span>
+    <span class="chip small">${subName}</span>
+    ${unitName ? `<span class="chip small">${unitName}</span>` : ''}
+    <span class="chip small">${v.dur}</span>
+    <span class="chip small"><i data-lucide="check"></i> مصدر متحقق ${v.verifiedAt}</span>
+  </div>
+
+  <div class="player" id="player">
+    <button class="player-facade" id="facade" aria-label="تشغيل الفيديو">
+      <img src="https://i.ytimg.com/vi/${v.yt}/hqdefault.jpg" alt="">
+      <span class="pbtn"><i data-lucide="play" style="width:30px;height:30px"></i></span>
+    </button>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <div class="between" style="flex-wrap:wrap;gap:8px">
+      <span><i data-lucide="graduation-cap"></i> <strong>${v.channel}</strong></span>
+      <a class="chip teal" href="${ytWatchUrl(v)}" target="_blank" rel="noopener"><i data-lucide="external-link"></i> المصدر على YouTube</a>
+    </div>
+    <p class="muted small" style="margin-top:8px">محتوى من قناة خارجية موثّقة يُعرض عبر التضمين الرسمي دون تنزيل أو إعادة نشر، وتعود ملكيته لقناته. تحققنا من المصدر والبيانات بتاريخ ${v.verifiedAt}، ولم نتحقق بعد من أن التشغيل يعمل فعليًا داخل المنصة؛ إن تعذّر التشغيل سنُظهر ذلك بوضوح ولن نعرضه كأنه يعمل.</p>
+  </div>
+
+  <div class="act-row">
+    <button class="btn ${isFav ? 'teal' : 'ghost'}" id="act-fav"><i data-lucide="bookmark"></i> ${isFav ? 'في المفضلة' : 'مفضلة'}</button>
+    <button class="btn ${isLater ? 'teal' : 'ghost'}" id="act-later"><i data-lucide="clock"></i> ${isLater ? 'في قائمة لاحقًا' : 'مشاهدة لاحقًا'}</button>
+    <button class="btn ${isWatched ? 'teal' : 'ghost'}" id="act-watched"><i data-lucide="check"></i> ${isWatched ? 'شاهدته' : 'وضع كمشاهَد'}</button>
+  </div>
+
+  ${linked.length ? `<div class="card" style="margin-bottom:16px">
+    <h3 style="margin-bottom:10px"><i data-lucide="git-fork"></i> الدروس المرتبطة</h3>
+    ${linked.map(l => `<div class="row" style="gap:8px;flex-wrap:wrap;margin-bottom:8px">
+      <a class="btn ghost" href="lesson.html?lesson=${l.lesson.id}"><i data-lucide="book-open"></i> ${l.lesson.title}</a>
+      ${l.quiz ? `<a class="btn ghost" href="quiz.html?quiz=${l.quiz.id}"><i data-lucide="clipboard-check"></i> اختبر نفسك</a>` : ''}
+      ${l.more.map(o => `<a class="btn ghost" href="${videoUrl(o.video)}"><i data-lucide="play"></i> ${o.video.kind} آخر</a>`).join('')}
+    </div>`).join('')}
+  </div>` : ''}
+
+  <div class="card">
+    <div class="between" style="margin-bottom:10px"><h3 style="margin:0"><i data-lucide="list-checks"></i> قائمة الوحدة</h3>
+      <span class="row" style="gap:8px">
+        ${prev ? `<a class="btn ghost" href="${videoUrl(prev)}">السابق</a>` : ''}
+        ${next ? `<a class="btn ghost" href="${videoUrl(next)}">التالي</a>` : ''}
+      </span>
+    </div>
+    ${playlist.map(p => `<a class="pl-item ${p.id === v.id ? 'current' : ''}" href="${videoUrl(p)}">
+      <img loading="lazy" src="https://i.ytimg.com/vi/${p.yt}/default.jpg" alt="">
+      <span style="min-width:0"><strong style="font-size:13.5px;display:block;line-height:1.5">${p.title}</strong>
+      <span class="muted small">${p.channel} · ${p.kind} · ${p.dur}</span></span>
+    </a>`).join('')}
+  </div>`;
+
+refreshIcons();
+
+// أزرار الإجراءات
+const bind = (elId, key, on, off, labelOn, labelOff, icon) => {
+  const el = document.getElementById(elId);
+  el.addEventListener('click', () => {
+    const added = vstore.toggle(key, v.id);
+    el.className = 'btn ' + (added ? 'teal' : 'ghost');
+    el.innerHTML = `<i data-lucide="${icon}"></i> ` + (added ? labelOn : labelOff);
+    refreshIcons();
+    toast(added ? on : off);
+  });
+};
+bind('act-fav', 'favs', 'أُضيف إلى مفضلتك', 'أُزيل من المفضلة', 'في المفضلة', 'مفضلة', 'bookmark');
+bind('act-later', 'later', 'أُضيف إلى قائمة لاحقًا', 'أُزيل من قائمة لاحقًا', 'في قائمة لاحقًا', 'مشاهدة لاحقًا', 'clock');
+bind('act-watched', 'watched', 'سُجّل كمشاهَد', 'أُلغي تسجيل المشاهدة', 'شاهدته', 'وضع كمشاهَد', 'check');
+
+// المشغّل: واجهة مصغّرة أولًا (تحميل كسول)، ثم تضمين رسمي عند الضغط
+document.getElementById('facade').addEventListener('click', () => {
+  const holder = document.getElementById('player');
+  holder.innerHTML = '<div id="ytp"></div>';
+  const start = () => {
+    new YT.Player('ytp', {
+      videoId: v.yt,
+      host: 'https://www.youtube-nocookie.com',
+      width: '100%', height: '100%',
+      playerVars: { rel: 0, modestbranding: 1, autoplay: 1, origin: location.origin },
+      events: {
+        onError: () => {
+          holder.innerHTML = `<div class="player-err">
+            <i data-lucide="circle-alert" style="width:34px;height:34px;color:var(--warn)"></i>
+            <strong>تعذّر تشغيل هذا الفيديو داخل المنصة حاليًا</strong>
+            <p class="muted small">قد يكون المصدر أوقف التضمين أو حُذف الفيديو. لن نعرضه كأنه يعمل.</p>
+            <a class="btn" href="${ytWatchUrl(v)}" target="_blank" rel="noopener"><i data-lucide="external-link"></i> مشاهدة على المصدر</a>
+          </div>`;
+          refreshIcons();
+        }
+      }
+    });
+  };
+  const fallback = () => {
+    holder.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.yt}?rel=0&modestbranding=1&autoplay=1" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${v.title}"></iframe>`;
+  };
+  if (window.YT && YT.Player) start();
+  else {
+    const tag = document.createElement('script');
+    tag.src = 'https://www.youtube.com/iframe_api';
+    tag.onerror = fallback;
+    document.head.appendChild(tag);
+    window.onYouTubeIframeAPIReady = start;
+    setTimeout(() => { if (!document.querySelector('#player iframe')) fallback(); }, 8000);
+  }
+});
+</script>
+</body>
+</html>
