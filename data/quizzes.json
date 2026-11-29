@@ -3703,6 +3703,141 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-py-lists",
+      "lessonId": "les-py-lists",
+      "topicId": "top-py-collections",
+      "subjectId": "subj-prog",
+      "title": "اختبار: القوائم",
+      "questions": [
+        {
+          "id": "qpyl1",
+          "type": "mcq",
+          "body": "إذا كانت `marks = [70, 85, 60, 90]` فما قيمة `marks[-1]`؟",
+          "choices": [
+            "`90`",
+            "`70`",
+            "`60`",
+            "`85`"
+          ],
+          "answer": 0,
+          "explain": "الموضع `-1` يعطي العنصر الأخير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyl2",
+          "type": "mcq",
+          "body": "إذا كانت `marks = [70, 85, 60]` فما القائمة بعد `marks.append(90)`؟",
+          "choices": [
+            "`[70, 85, 60, 90]`",
+            "`[90, 70, 85, 60]`",
+            "`[70, 85, 90]`",
+            "`[90]`"
+          ],
+          "answer": 0,
+          "explain": "`append` تضيف العنصر في نهاية القائمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyl3",
+          "type": "tf",
+          "body": "الطريقة `sort()` تعيد قائمة جديدة وتترك الأصلية دون تغيير.",
+          "answer": false,
+          "explain": "`sort()` ترتب القائمة نفسها. أما `sorted()` فتعيد قائمة جديدة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-py-dicts",
+      "lessonId": "les-py-dicts",
+      "topicId": "top-py-collections",
+      "subjectId": "subj-prog",
+      "title": "اختبار: القواميس",
+      "questions": [
+        {
+          "id": "qpyd1",
+          "type": "mcq",
+          "body": "إذا كان `grades = {'Sara': 90, 'Omar': 75}` فما نتيجة `grades.get('Ali', 0)`؟",
+          "choices": [
+            "`0`",
+            "`None`",
+            "`KeyError`",
+            "`90`"
+          ],
+          "answer": 0,
+          "explain": "المفتاح `'Ali'` غير موجود، فتعيد `get` القيمة الافتراضية `0`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpyd2",
+          "type": "mcq",
+          "body": "ماذا يحدث عند تنفيذ `grades['Ali']` والمفتاح غير موجود؟",
+          "choices": [
+            "يحدث الخطأ `KeyError`",
+            "تعاد القيمة `None`",
+            "تعاد القيمة `0`",
+            "يُضاف المفتاح تلقائيًا"
+          ],
+          "answer": 0,
+          "explain": "الوصول بالأقواس المربعة إلى مفتاح غائب يسبب `KeyError`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpyd3",
+          "type": "tf",
+          "body": "إذا خزّنا قيمة جديدة بمفتاح موجود فالقيمة القديمة تُنسى.",
+          "answer": true,
+          "explain": "المفاتيح لا تتكرر، فالقيمة الجديدة تحل محل القديمة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-py-loop-collections",
+      "lessonId": "les-py-loop-collections",
+      "topicId": "top-py-collections",
+      "subjectId": "subj-prog",
+      "title": "اختبار: المرور على القوائم والقواميس",
+      "questions": [
+        {
+          "id": "qpyc1",
+          "type": "mcq",
+          "body": "ماذا تعطي `enumerate(['Sara', 'Omar'])` في الحلقة؟",
+          "choices": [
+            "الموضع والعنصر معًا",
+            "العناصر فقط",
+            "المواضع فقط",
+            "المفاتيح والقيم"
+          ],
+          "answer": 0,
+          "explain": "`enumerate` تعطي زوجًا من الموضع والعنصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyc2",
+          "type": "mcq",
+          "body": "ما الطريقة التي تعطي المفتاح والقيمة معًا في قاموس؟",
+          "choices": [
+            "`items()`",
+            "`get()`",
+            "`pop()`",
+            "`sort()`"
+          ],
+          "answer": 0,
+          "explain": "الطريقة `items()` تعطي أزواج المفتاح والقيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyc3",
+          "type": "tf",
+          "body": "`sorted(grades)` تعطي مفاتيح القاموس مرتبة.",
+          "answer": true,
+          "explain": "`sorted` على قاموس ترتب مفاتيحه وتعيد قائمة جديدة.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
         }
