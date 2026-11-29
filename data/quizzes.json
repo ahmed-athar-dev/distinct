@@ -2744,6 +2744,141 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-ds-stack",
+      "lessonId": "les-ds-stack",
+      "title": "اختبار: المكدس",
+      "questions": [
+        {
+          "id": "qdss1",
+          "type": "mcq",
+          "body": "ما العنصر الذي يخرج أولًا من المكدس؟",
+          "choices": [
+            "أول عنصر أُضيف",
+            "آخر عنصر أُضيف",
+            "أكبر عنصر",
+            "أصغر عنصر"
+          ],
+          "answer": 1,
+          "explain": "المكدس يعمل بنظام آخر داخل أول خارج، فيخرج آخر عنصر أُضيف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdss2",
+          "type": "mcq",
+          "body": "أي دالة تضيف عنصرًا إلى قمة مكدس مبني على قائمة في بايثون؟",
+          "choices": [
+            "`pop()`",
+            "`append()`",
+            "`sort()`",
+            "`len()`"
+          ],
+          "answer": 1,
+          "explain": "`append()` تضيف العنصر إلى نهاية القائمة، وهي قمة المكدس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdss3",
+          "type": "tf",
+          "body": "في مكدس يحوي 1 ثم 2 ثم 3 بهذا الترتيب، تعيد `pop()` القيمة 1.",
+          "answer": false,
+          "explain": "تعيد `pop()` آخر عنصر أُضيف وهو 3.",
+          "difficulty": 2
+        }
+      ],
+      "topicId": "top-ds-linear",
+      "subjectId": "subj-data-structures"
+    },
+    {
+      "id": "q-ds-queue",
+      "lessonId": "les-ds-queue",
+      "title": "اختبار: الطابور",
+      "questions": [
+        {
+          "id": "qdsq1",
+          "type": "mcq",
+          "body": "ما معنى FIFO؟",
+          "choices": [
+            "آخر داخل أول خارج",
+            "أول داخل أول خارج",
+            "أول داخل آخر خارج",
+            "آخر داخل آخر خارج"
+          ],
+          "answer": 1,
+          "explain": "FIFO اختصار أول داخل أول خارج، وهو ترتيب الطابور.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdsq2",
+          "type": "mcq",
+          "body": "أي دالة تسحب أول عنصر من `deque`؟",
+          "choices": [
+            "`pop()`",
+            "`popleft()`",
+            "`remove()`",
+            "`clear()`"
+          ],
+          "answer": 1,
+          "explain": "`popleft()` تسحب العنصر الأول من الطرف الأيسر في `deque`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdsq3",
+          "type": "tf",
+          "body": "في الطابور يخرج العنصر الذي أُضيف أخيرًا قبل غيره.",
+          "answer": false,
+          "explain": "في الطابور يخرج أقدم عنصر أُضيف أولًا.",
+          "difficulty": 1
+        }
+      ],
+      "topicId": "top-ds-linear",
+      "subjectId": "subj-data-structures"
+    },
+    {
+      "id": "q-ds-list-vs-deque",
+      "lessonId": "les-ds-list-vs-deque",
+      "title": "اختبار: القائمة أم deque",
+      "questions": [
+        {
+          "id": "qdsl1",
+          "type": "mcq",
+          "body": "لماذا يكون السحب من بداية قائمة طويلة بطيئًا؟",
+          "choices": [
+            "لأن القائمة مقفلة",
+            "لأن بقية العناصر تنتقل موضعًا واحدًا",
+            "لأن بايثون تمنعه",
+            "لأن القائمة تُرتَّب أولًا"
+          ],
+          "answer": 1,
+          "explain": "بعد سحب العنصر الأول تنتقل بقية العناصر موضعًا واحدًا، فتزداد الكلفة مع طول القائمة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdsl2",
+          "type": "mcq",
+          "body": "أي بنية تناسب الطابور في بايثون؟",
+          "choices": [
+            "`set`",
+            "`dict`",
+            "`collections.deque`",
+            "`tuple`"
+          ],
+          "answer": 2,
+          "explain": "`collections.deque` مصممة لإضافة وسحب سريعين من الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdsl3",
+          "type": "tf",
+          "body": "تصلح القائمة العادية مكدسًا لأن الإضافة والسحب من نهايتها سريعان.",
+          "answer": true,
+          "explain": "`append()` و`pop()` من نهاية القائمة سريعان، فهي مناسبة للمكدس.",
+          "difficulty": 2
+        }
+      ],
+      "topicId": "top-ds-linear",
+      "subjectId": "subj-data-structures"
     }
   ]
 }
