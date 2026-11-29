@@ -15,6 +15,7 @@
 <script type="module">
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
 import { api } from './assets/js/api.js';
+import { renderContentTab } from './assets/js/cms.js';
 
 boot('admin.html');
 const app = document.getElementById('app');
@@ -43,12 +44,13 @@ async function renderPanel(me) {
       <button class="chip active" data-tab="users">المستخدمون</button>
       <button class="chip" data-tab="resources">مصادر المكتبة</button>
       <button class="chip" data-tab="reports">البلاغات</button>
+      <button class="chip" data-tab="content">المحتوى والنسخ الاحتياطي</button>
     </div>
     <div id="panel"></div>`;
   document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
     document.querySelectorAll('[data-tab]').forEach(x => x.classList.remove('active'));
     b.classList.add('active');
-    ({ users: tabUsers, resources: tabResources, reports: tabReports })[b.dataset.tab]();
+    ({ users: tabUsers, resources: tabResources, reports: tabReports, content: () => renderContentTab(document.getElementById('panel'), { toast }) })[b.dataset.tab]();
   });
   tabUsers();
 }
