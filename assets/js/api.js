@@ -22,9 +22,14 @@ export const api = {
     localStorage.removeItem(USER_KEY);
   },
 
+  // مفتاح بوابة الاختبار: يُدخل يدويًا لكل جلسة ولا يُحفظ إلا في sessionStorage — لا يدخل أي ملف منشور
+  gateKey() { try { return sessionStorage.getItem('distinct.gate') || ''; } catch { return ''; } },
+  setGateKey(k) { try { k ? sessionStorage.setItem('distinct.gate', k) : sessionStorage.removeItem('distinct.gate'); } catch {} },
+
   async req(method, path, body) {
     const headers = { 'content-type': 'application/json' };
     if (this.token()) headers.authorization = 'Bearer ' + this.token();
+    if (this.gateKey()) headers['x-access-key'] = this.gateKey();
     let res;
     try {
       res = await fetch(this.base() + path, {
@@ -58,13 +63,28 @@ export const api = {
   // مصادر المكتبة المضافة من الإدارة
   serverResources() { return this.req('GET', '/api/resources'); },
 
+  // مجموعات النقاش
+  groups: {
+    list() { return api.req('GET', '/api/groups'); },
+    join(id) { return api.req('POST', `/api/groups/${id}/join`); },
+    leave(id) { return api.req('POST', `/api/groups/${id}/leave`); },
+    messages(id) { return api.req('GET', `/api/groups/${id}/messages`); },
+    post(id, body) { return api.req('POST', `/api/groups/${id}/messages`, { body }); },
+    report(messageId, reason) { return api.req('POST', '/api/groups/messages/report', { message_id: messageId, reason }); },
+    create(g) { return api.req('POST', '/api/groups', g); },
+  },
+
   // إدارة المالك
   admin: {
     users() { return api.req('GET', '/api/admin/users'); },
     setRole(email, role) { return api.req('POST', '/api/admin/users/role', { email, role }); },
+    setTier(email, tier) { return api.req('POST', '/api/admin/users/tier', { email, tier }); },
     deleteUser(email) { return api.req('DELETE', '/api/admin/users', { email }); },
     reports() { return api.req('GET', '/api/admin/reports'); },
     setReportStatus(id, status) { return api.req('POST', '/api/admin/reports/status', { id, status }); },
+    groupReports() { return api.req('GET', '/api/admin/group-reports'); },
+    resolveGroupReport(id, action) { return api.req('POST', `/api/admin/group-reports/${id}/resolve`, { action }); },
+    addGroupMember(groupId, email) { return api.req('POST', `/api/admin/groups/${groupId}/members`, { email }); },
     addResource(r) { return api.req('POST', '/api/admin/resources', r); },
     updateResource(r) { return api.req('PUT', '/api/admin/resources', r); },
     deleteResource(id) { return api.req('DELETE', '/api/admin/resources', { id }); },
