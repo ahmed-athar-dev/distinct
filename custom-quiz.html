@@ -68,6 +68,15 @@ if (!allowed) {
           <option value="15">15</option>
         </select>
       </label>
+      <label>مؤقت اختياري <span class="muted small">(الأسئلة غير المجابة عند انتهاء الوقت تُحسب خاطئة)</span>
+        <select id="timer">
+          <option value="">بلا مؤقت</option>
+          <option value="5">5 دقائق</option>
+          <option value="10">10 دقائق</option>
+          <option value="15">15 دقيقة</option>
+          <option value="20">20 دقيقة</option>
+        </select>
+      </label>
       <p class="small muted" id="avail"></p>
       <button class="btn teal" type="submit"><i data-lucide="sparkles"></i> ركّب الاختبار وابدأ</button>
     </form>`;
@@ -104,7 +113,8 @@ if (!allowed) {
       questions: shuffled.map(q => ({ ...q, id: 'custom-' + q.id })),
     };
     sessionStorage.setItem('distinct.customQuiz', JSON.stringify(quiz));
-    location.href = 'quiz.html?quiz=__custom__';
+    const t = parseInt($('timer').value || '0', 10) || 0;
+    location.href = 'quiz.html?quiz=__custom__' + (t ? '&timer=' + t : '');
   });
 }
 </script>
