@@ -48,7 +48,7 @@ app.innerHTML = `
         </div>
         <h3 style="font-size:17px;margin-bottom:6px">${r.title}</h3>
         <p class="muted small" style="margin-bottom:10px">${r.description}</p>
-        <p class="small" style="margin-bottom:12px"><strong>الجهة:</strong> ${r.org} · <strong>اللغة:</strong> ${r.language} · <strong>الموثوقية:</strong> ${r.reliability}</p>
+        <p class="small" style="margin-bottom:12px"><strong>الجهة:</strong> ${r.org} · <strong>اللغة:</strong> ${r.language} · <strong>الموثوقية:</strong> ${r.reliability}${r.license ? ` · <strong>الترخيص:</strong> ${r.license}` : ''}</p>
         <div class="row">
           <a class="btn sm" href="${r.url}" target="_blank" rel="noopener"><i data-lucide="external-link"></i> فتح المصدر</a>
           <button class="btn sm ghost" data-report="${r.id}"><i data-lucide="flag"></i> إبلاغ عن رابط</button>
