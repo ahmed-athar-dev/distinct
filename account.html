@@ -9,6 +9,7 @@
 <link href="assets/fonts/cairo.css" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/app.css">
 <script src="assets/vendor/lucide.min.js" defer></script>
+<style>#form-card .form{display:flex;flex-direction:column;gap:12px}#form-card .form label{display:flex;flex-direction:column;gap:6px;font-weight:600}#form-card .form input{width:100%;box-sizing:border-box;min-height:44px}</style>
 </head>
 <body>
 <main class="container section" id="app" style="max-width:560px"></main>
@@ -34,7 +35,8 @@ function renderOffline() {
   refreshIcons();
 }
 
-function renderAuth() {
+async function renderAuth() {
+  if (!api.gateKey()) { const pr = await api.req('GET', '/api/me'); if (pr.data?.gate) window.__gate = true; }
   app.innerHTML = `
     <h2>حسابي</h2>
     <div class="row" style="gap:8px;margin-bottom:14px">
@@ -44,6 +46,7 @@ function renderAuth() {
     <div class="card" id="form-card"></div>
     <p class="muted small" style="margin-top:10px">الحساب يزامن تقدمك بين أجهزتك ويفعّل المدرس الذكي. التطبيق يعمل محليًا دون حساب.</p>`;
   let mode = 'login';
+  let gateNeeded = !!api.gateKey() ? false : (window.__gate === true);
   const draw = () => {
     document.getElementById('tab-login').classList.toggle('active', mode === 'login');
     document.getElementById('tab-register').classList.toggle('active', mode === 'register');
@@ -52,12 +55,14 @@ function renderAuth() {
         ${mode === 'register' ? '<label>الاسم<input id="name" type="text" required minlength="2" maxlength="80" autocomplete="name"></label>' : ''}
         <label>البريد الإلكتروني<input id="email" type="email" required maxlength="254" autocomplete="email"></label>
         <label>كلمة السر<input id="pass" type="password" required minlength="8" maxlength="200" autocomplete="${mode === 'login' ? 'current-password' : 'new-password'}"></label>
+        ${gateNeeded ? '<label>مفتاح الوصول (التجربة مغلقة لصاحب المشروع)<input id="gatekey" type="password" autocomplete="off" required maxlength="200"></label>' : ''}
         <div id="err" class="small" style="color:var(--danger,#e05252);min-height:18px"></div>
         <button class="btn" type="submit" id="go">${mode === 'login' ? 'دخول' : 'إنشاء الحساب'}</button>
       </form>`;
     document.getElementById('f').addEventListener('submit', async e => {
       e.preventDefault();
       const btn = document.getElementById('go'); btn.disabled = true;
+      const gk = document.getElementById('gatekey'); if (gk && gk.value.trim()) api.setGateKey(gk.value.trim());
       const email = document.getElementById('email').value.trim();
       const pass = document.getElementById('pass').value;
       const r = mode === 'login'
@@ -70,6 +75,7 @@ function renderAuth() {
         renderMe();
       } else {
         btn.disabled = false;
+        if (r.data?.gate) { window.__gate = true; api.setGateKey(''); const had = !!document.getElementById('gatekey'); gateNeeded = true; const em = document.getElementById('email').value, wasMode = mode; draw(); document.getElementById('email').value = em; document.getElementById('err').textContent = had ? 'مفتاح الوصول غير صحيح' : 'التجربة مغلقة: أدخل مفتاح الوصول ثم أعد المحاولة'; return; }
         document.getElementById('err').textContent = r.data?.error || 'تعذر الاتصال بالخادم';
       }
     });
