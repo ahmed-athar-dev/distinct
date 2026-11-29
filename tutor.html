@@ -32,12 +32,12 @@
   </div>
 
   <form class="searchbar" id="ask" style="margin-top:14px;max-width:none">
-    <button class="icon-btn" type="button" aria-label="رفع ملف أو صورة" title="رفع ملف (يتفعل مع الخدمة)" disabled><i data-lucide="paperclip"></i></button>
     <input id="q" type="text" placeholder="اكتب سؤالك التعليمي…" aria-label="سؤالك" disabled>
     <button class="btn sm" type="submit" disabled aria-label="إرسال"><i data-lucide="send"></i></button>
   </form>
 
   <div class="notice" id="tutor-notice" style="margin-top:18px"></div>
+  <div class="notice" id="tutor-warning" style="margin-top:12px"><i data-lucide="shield-alert"></i><div><strong>تنبيه:</strong> المدرس الذكي برنامج ذكاء اصطناعي وقد يخطئ في أي مادة، في الحساب والعلوم واللغة والوقائع. لا تعتمد على إجابته وحدها؛ تحقق منها في الكتاب المدرسي أو من مصدر رسمي.</div></div>
 </main>
 <script type="module">
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
@@ -77,7 +77,7 @@ function addMsg(text, who) {
 
 async function enableLive() {
   // إخفاء إشعار «قيد التفعيل» عندما تتوفر الخدمة فعلًا
-  const notice = document.querySelector('.notice');
+  const notice = document.getElementById('tutor-notice');
   if (notice) notice.remove();
   input.disabled = false;
   form.querySelector('button[type="submit"]').disabled = false;
@@ -122,9 +122,9 @@ if (!api.configured()) {
   });
 } else if (!api.loggedIn()) {
   notice.innerHTML = `<i data-lucide="log-in"></i>
-    <div><strong>المدرس الذكي يعمل الآن — سجّل الدخول لاستخدامه.</strong><br>
-    الحساب مجاني ويحمي خصوصيتك بحد يومي عادل لكل مستخدم.
-    <div class="row" style="margin-top:8px"><a class="chip" href="account.html">الدخول أو إنشاء حساب</a></div></div>`;
+    <div><strong>المدرس الذكي في تجربة مغلقة — سجّل الدخول بحساب صاحب المشروع.</strong><br>
+    تسجيل الطلاب مغلق حاليًا، ولن يُفتح قبل التحقق من حدود الاستخدام المجاني.
+    <div class="row" style="margin-top:8px"><a class="chip" href="account.html">تسجيل الدخول</a></div></div>`;
 } else {
   const r = await api.me();
   if (r.status === 200) { await enableLive(); }
