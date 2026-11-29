@@ -44,6 +44,7 @@ async function renderAuth() {
       <button class="chip" id="tab-register">حساب جديد</button>
     </div>
     <div class="card" id="form-card"></div>
+    <p class="muted small" style="margin-top:10px">تعذر الدخول أو تريد حذف حسابك؟ راسل صاحب المنصة على واتساب: <a href="https://wa.me/972567640452" target="_blank" rel="noopener" dir="ltr">+972567640452</a>. لا توجد استعادة تلقائية لكلمة السر، فاحتفظ بكلمة سرك. · <a href="privacy.html">سياسة الخصوصية</a></p>
     <p class="muted small" style="margin-top:10px">الحساب يزامن تقدمك بين أجهزتك ويفعّل المدرس الذكي. التطبيق يعمل محليًا دون حساب.</p>`;
   let mode = 'login';
   let gateNeeded = !!api.gateKey() ? false : (window.__gate === true);
@@ -55,6 +56,7 @@ async function renderAuth() {
         ${mode === 'register' ? '<label>الاسم<input id="name" type="text" required minlength="2" maxlength="80" autocomplete="name"></label>' : ''}
         <label>البريد الإلكتروني<input id="email" type="email" required maxlength="254" autocomplete="email"></label>
         <label>كلمة السر<input id="pass" type="password" required minlength="8" maxlength="200" autocomplete="${mode === 'login' ? 'current-password' : 'new-password'}"></label>
+        ${mode === 'register' ? '<label style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-size:14px;line-height:1.7;font-weight:400"><input id="consent" type="checkbox" required style="margin:4px 0 0;width:20px;height:20px;flex:none;padding:0"><span>قرأت <a href="privacy.html" target="_blank" rel="noopener">سياسة الخصوصية</a> وأوافق عليها. وإن كان عمري أقل من 18 سنة فقد أخبرت وليّ أمري.</span></label>' : ''}
         ${gateNeeded ? '<label>مفتاح الوصول (التجربة مغلقة لصاحب المشروع)<input id="gatekey" type="password" autocomplete="off" required maxlength="200"></label>' : ''}
         <div id="err" class="small" style="color:var(--danger,#e05252);min-height:18px"></div>
         <button class="btn" type="submit" id="go">${mode === 'login' ? 'دخول' : 'إنشاء الحساب'}</button>
@@ -62,6 +64,7 @@ async function renderAuth() {
     document.getElementById('f').addEventListener('submit', async e => {
       e.preventDefault();
       const btn = document.getElementById('go'); btn.disabled = true;
+      if (mode === 'register' && !document.getElementById('consent')?.checked) { document.getElementById('err').textContent = 'يلزم الموافقة على سياسة الخصوصية'; btn.disabled = false; return; }
       const gk = document.getElementById('gatekey'); if (gk && gk.value.trim()) api.setGateKey(gk.value.trim());
       const email = document.getElementById('email').value.trim();
       const pass = document.getElementById('pass').value;
@@ -100,7 +103,8 @@ function renderMe() {
         <button class="btn sm" id="sync"><i data-lucide="refresh-cw"></i> مزامنة الآن</button>
         <button class="btn sm ghost" id="out"><i data-lucide="log-out"></i> خروج</button>
       </div>
-    </div>`;
+    </div>
+    <p class="muted small" style="margin-top:10px">للمساعدة في حسابك أو طلب حذفه: واتساب صاحب المنصة <a href="https://wa.me/972567640452" target="_blank" rel="noopener" dir="ltr">+972567640452</a> · <a href="privacy.html">سياسة الخصوصية</a></p>`;
   document.getElementById('sync').onclick = async () => {
     const r = await pullAndMerge(store);
     toast(r.ok ? 'اكتملت المزامنة' : 'تعذرت المزامنة — تحقق من الاتصال');
