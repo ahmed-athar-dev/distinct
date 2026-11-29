@@ -2439,7 +2439,7 @@
                         }
                       ],
                       "examples": [
-                        "جدول `students` فيه الأعمدة `id` و `name` و `grade`",
+                        "جدول `students` فيه الأعمدة: `id`، `name`، `grade`",
                         "الصف الأول: `1, Sara, 90`",
                         "الصف الثاني: `2, Omar, 75`",
                         "الصف الثالث: `3, Lina, 82`",
@@ -2476,12 +2476,13 @@
                         }
                       ],
                       "examples": [
-                        "جدول `students` فيه الأعمدة `id` و `name` و `grade`",
+                        "جدول `students` فيه الأعمدة: `id`، `name`، `grade`",
                         "الصف الأول: `1, Sara, 90`",
                         "الصف الثاني: `2, Omar, 75`",
                         "الصف الثالث: `3, Lina, 82`",
                         "الاستعلام: `SELECT name FROM students`",
-                        "يعيد الأسماء بهذا الترتيب: `Sara` ثم `Omar` ثم `Lina`"
+                        "يعيد عمود الأسماء: `Sara`، `Omar`، `Lina`",
+                        "ترتيب الصفوف في النتيجة غير مضمون دون `ORDER BY`."
                       ],
                       "reviewStatus": "original-intro"
                     },
@@ -2514,12 +2515,12 @@
                         }
                       ],
                       "examples": [
-                        "جدول `students` فيه الأعمدة `id` و `name` و `grade`",
+                        "جدول `students` فيه الأعمدة: `id`، `name`، `grade`",
                         "الصف الأول: `1, Sara, 90`",
                         "الصف الثاني: `2, Omar, 75`",
                         "الصف الثالث: `3, Lina, 82`",
                         "الاستعلام: `SELECT * FROM students WHERE grade > 80`",
-                        "يعيد صفَّي `Sara` و `Lina` فقط.",
+                        "يعيد صفَّي `Sara` مع `Lina` فقط.",
                         "الاستعلام: `SELECT name FROM students ORDER BY grade DESC`",
                         "يعيد الأسماء بهذا الترتيب: `Sara` ثم `Lina` ثم `Omar`"
                       ],
