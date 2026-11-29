@@ -3219,12 +3219,12 @@
         {
           "id": "qdbs1",
           "type": "mcq",
-          "body": "أي استعلام يعيد عمود الاسم فقط من جدول students؟",
+          "body": "أي استعلام يعيد عمود الاسم فقط من جدول `students`؟",
           "choices": [
-            "SELECT * FROM students",
-            "SELECT name FROM students",
-            "FROM students SELECT",
-            "DELETE name FROM students"
+            "`SELECT * FROM students`",
+            "`SELECT name FROM students`",
+            "`FROM students SELECT`",
+            "`DELETE name FROM students`"
           ],
           "answer": 1,
           "explain": "نكتب اسم العمود بعد SELECT ثم FROM واسم الجدول.",
@@ -3233,7 +3233,7 @@
         {
           "id": "qdbs2",
           "type": "mcq",
-          "body": "ماذا تعني العلامة * في SELECT؟",
+          "body": "ماذا تعني العلامة `*` في `SELECT`؟",
           "choices": [
             "صفًا واحدًا",
             "كل الأعمدة",
@@ -3241,15 +3241,15 @@
             "المفتاح الأساسي"
           ],
           "answer": 1,
-          "explain": "العلامة * تعني كل أعمدة الجدول.",
+          "explain": "العلامة `*` تعني كل أعمدة الجدول.",
           "difficulty": 1
         },
         {
           "id": "qdbs3",
           "type": "tf",
-          "body": "الأمر SELECT يغيّر بيانات الجدول.",
+          "body": "الأمر `SELECT` يغيّر بيانات الجدول.",
           "answer": false,
-          "explain": "SELECT يقرأ البيانات فقط ولا يغيّرها.",
+          "explain": "`SELECT` يقرأ البيانات فقط ولا يغيّرها.",
           "difficulty": 1
         }
       ]
@@ -3264,7 +3264,7 @@
         {
           "id": "qdbw1",
           "type": "mcq",
-          "body": "في جدول students (Sara 90، Omar 75، Lina 82)، أي أسماء يعيدها `SELECT name FROM students WHERE grade > 80`؟",
+          "body": "في جدول `students` (Sara 90، Omar 75، Lina 82)، أي أسماء يعيدها `SELECT name FROM students WHERE grade > 80`؟",
           "choices": [
             "Omar فقط",
             "Sara وLina",
@@ -3292,7 +3292,7 @@
         {
           "id": "qdbw3",
           "type": "tf",
-          "body": "WHERE تستبعد الصفوف التي لا يتحقق فيها الشرط.",
+          "body": "`WHERE` تستبعد الصفوف التي لا يتحقق فيها الشرط.",
           "answer": true,
           "explain": "الصفوف التي لا يتحقق فيها الشرط لا تظهر في النتيجة.",
           "difficulty": 1
@@ -3323,23 +3323,23 @@
         {
           "id": "qcd2",
           "type": "mcq",
-          "body": "ما مشتقة f(x) = x² من التعريف؟",
+          "body": "ما مشتقة `f(x) = x²` من التعريف؟",
           "choices": [
-            "x",
-            "2x",
-            "x²",
-            "2"
+            "`x`",
+            "`2x`",
+            "`x²`",
+            "`2`"
           ],
           "answer": 1,
-          "explain": "[(x+h)² - x²]/h = 2x + h، وعندما h تقترب من 0 تصبح 2x.",
+          "explain": "`((x+h)² - x²) / h = 2x + h`، وعندما تقترب `h` من `0` تصبح `2x`.",
           "difficulty": 2
         },
         {
           "id": "qcd3",
           "type": "tf",
-          "body": "ميل المماس لمنحنى f(x) = x² عند x = 3 يساوي 6.",
+          "body": "ميل المماس لمنحنى `f(x) = x²` عند `x = 3` يساوي `6`.",
           "answer": true,
-          "explain": "المشتقة 2x، وعند x = 3 تساوي 6.",
+          "explain": "المشتقة `2x`، وعند `x = 3` تساوي `6`.",
           "difficulty": 2
         }
       ]
@@ -3354,29 +3354,29 @@
         {
           "id": "qcp1",
           "type": "mcq",
-          "body": "ما مشتقة x⁵؟",
+          "body": "ما مشتقة `x⁵`؟",
           "choices": [
-            "5x⁴",
-            "x⁴",
-            "5x⁵",
-            "4x⁵"
+            "`5x⁴`",
+            "`x⁴`",
+            "`5x⁵`",
+            "`4x⁵`"
           ],
           "answer": 0,
-          "explain": "قاعدة القوة: n·x^(n-1) مع n = 5.",
+          "explain": "قاعدة القوة: `n·x^(n-1)` مع `n = 5`.",
           "difficulty": 1
         },
         {
           "id": "qcp2",
           "type": "mcq",
-          "body": "ما مشتقة الدالة 2x³ + x؟",
+          "body": "ما مشتقة الدالة `2x³ + x`؟",
           "choices": [
-            "6x² + 1",
-            "6x² + x",
-            "2x² + 1",
-            "3x² + 1"
+            "`6x² + 1`",
+            "`6x² + x`",
+            "`2x² + 1`",
+            "`3x² + 1`"
           ],
           "answer": 0,
-          "explain": "مشتقة 2x³ هي 6x²، ومشتقة x هي 1، فالمجموع 6x² + 1.",
+          "explain": "مشتقة `2x³` هي `6x²`، ومشتقة `x` هي `1`، فالمجموع `6x² + 1`.",
           "difficulty": 2
         },
         {
@@ -3401,27 +3401,27 @@
           "type": "mcq",
           "body": "ما صيغة قاعدة الضرب؟",
           "choices": [
-            "f'·g'",
-            "f'·g + f·g'",
-            "f·g'",
-            "f' + g'"
+            "`f'·g'`",
+            "`f'·g + f·g'`",
+            "`f·g'`",
+            "`f' + g'`"
           ],
           "answer": 1,
-          "explain": "(f·g)' = f'·g + f·g'.",
+          "explain": "القاعدة: `(f·g)' = f'·g + f·g'`.",
           "difficulty": 1
         },
         {
           "id": "qcm2",
           "type": "mcq",
-          "body": "ما مشتقة x·(x² + 1)؟",
+          "body": "ما مشتقة `x·(x² + 1)`؟",
           "choices": [
-            "2x",
-            "3x² + 1",
-            "x² + 1",
-            "2x² + 1"
+            "`2x`",
+            "`3x² + 1`",
+            "`x² + 1`",
+            "`2x² + 1`"
           ],
           "answer": 1,
-          "explain": "1·(x²+1) + x·2x = 3x² + 1، وهي نفسها مشتقة x³ + x.",
+          "explain": "`1·(x² + 1) + x·2x = 3x² + 1`، وهي نفسها مشتقة `x³ + x`.",
           "difficulty": 2
         },
         {
@@ -3429,7 +3429,7 @@
           "type": "tf",
           "body": "مشتقة حاصل ضرب دالتين تساوي حاصل ضرب مشتقتيهما.",
           "answer": false,
-          "explain": "الصيغة الصحيحة f'·g + f·g'، وليست f'·g'.",
+          "explain": "الصيغة الصحيحة `f'·g + f·g'`، وليست `f'·g'`.",
           "difficulty": 1
         }
       ]
