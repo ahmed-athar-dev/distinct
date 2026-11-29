@@ -63,7 +63,7 @@ if (!found) {
             return `<div class="between" style="padding:12px 14px;border:1px solid var(--border);border-radius:12px">
               <div>
                 <a href="lesson.html?lesson=${l.id}" style="color:var(--text);font-weight:700">${l.title}</a>
-                <div class="muted small">${l.minutes} دقيقة${l.requires?.length ? ' · يتطلب دروسًا سابقة' : ''}${l.tier === 'pro' ? ' · <span class="chip warn" style="padding:1px 8px;font-size:11px">PRO</span>' : ''}</div>
+                <div class="muted small">نحو ${l.minutes} دقيقة (تقدير)${l.reviewStatus === 'original-intro' ? ' · تمهيدي أصلي، لم يُراجع بعد' : ''}${l.requires?.length ? ' · يتطلب دروسًا سابقة' : ''}${l.tier === 'pro' ? ' · <span class="chip warn" style="padding:1px 8px;font-size:11px">PRO</span>' : ''}</div>
               </div>
               <div class="row">
                 ${quiz ? `<a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبار</a>` : ''}
