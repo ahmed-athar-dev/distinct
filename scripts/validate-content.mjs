@@ -37,7 +37,8 @@ for (const z of qz.quizzes) {
     t(`${z.id}/${q.id}: explain present`, typeof q.explain === 'string' && q.explain.length >= 10);
     if (q.type === 'mcq') t(`${z.id}/${q.id}: mcq answer index valid`, Array.isArray(q.choices) && q.choices.length >= 2 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length);
     if (q.type === 'tf') t(`${z.id}/${q.id}: tf answer boolean`, typeof q.answer === 'boolean');
-    t(`${z.id}/${q.id}: type known`, ['mcq', 'tf'].includes(q.type));
+    if (q.type === 'written') t(`${z.id}/${q.id}: written has body and modelAnswer`, typeof q.body === 'string' && q.body.length >= 5 && typeof q.modelAnswer === 'string' && q.modelAnswer.length >= 10);
+    t(`${z.id}/${q.id}: type known`, ['mcq', 'tf', 'written'].includes(q.type));
     t(`${z.id}/${q.id}: difficulty 1-3`, [1, 2, 3].includes(q.difficulty));
     if (q.type === 'mcq') t(`${z.id}/${q.id}: choices unique`, new Set(q.choices).size === q.choices.length);
   }
