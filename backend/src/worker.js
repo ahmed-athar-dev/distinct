@@ -205,6 +205,8 @@ const routes = {
   'POST /api/ai/tutor': async (request, env) => {
     const u = await getUser(request, env);
     if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    // المدرس الذكي مغلق على الطلاب افتراضيًا: لا يُفتح إلا بقرار صريح (STUDENT_AI = "1")؛ المشرف يستخدمه دائمًا
+    if (u.role !== 'admin' && env.STUDENT_AI !== '1') return json(env, { error: 'المدرس الذكي غير متاح للطلاب في هذه المرحلة', student_locked: true }, 403);
     const { body, error } = await readBody(request, env); if (error) return error;
     const question = asStr(body.question, 2000);
     if (!question) return json(env, { error: 'سؤال غير صالح' }, 400);
