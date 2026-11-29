@@ -3259,15 +3259,15 @@
       "lessonId": "les-db-where",
       "topicId": "top-db-sql-intro",
       "subjectId": "subj-databases",
-      "title": "اختبار: WHERE و ORDER BY",
+      "title": "اختبار: التصفية والترتيب",
       "questions": [
         {
           "id": "qdbw1",
           "type": "mcq",
-          "body": "في جدول `students` الصفوف: `Sara, 90` و `Omar, 75` و `Lina, 82`. أي أسماء يعيدها هذا الاستعلام: `SELECT name FROM students WHERE grade > 80`؟",
+          "body": "في جدول `students` الصفوف: `Sara, 90`؛ `Omar, 75`؛ `Lina, 82`. أي أسماء يعيدها هذا الاستعلام: `SELECT name FROM students WHERE grade > 80`؟",
           "choices": [
             "`Omar` فقط",
-            "`Sara` و `Lina`",
+            "`Sara` مع `Lina`",
             "الثلاثة",
             "لا أحد"
           ],
