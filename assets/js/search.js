@@ -6,6 +6,7 @@ import { emptyState } from './ui.js';
 // تطبيع: إزالة التشكيل والتطويل، توحيد الألف والهمزات والتاء المربوطة والياء
 export function norm(s) {
   return (s || '')
+    .replace(/[\u2060\u2066\u2069]/g, '')
     .replace(/[ً-ْٰـ]/g, '')
     .replace(/[أإآٱ]/g, 'ا')
     .replace(/ة/g, 'ه')
