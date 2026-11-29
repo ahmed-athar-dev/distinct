@@ -6,6 +6,7 @@ const NAV = [
   { href: 'index.html',     icon: 'home',            label: 'الرئيسية' },
   { href: 'dashboard.html', icon: 'layout-dashboard', label: 'لوحتي' },
   { href: 'subjects.html',  icon: 'book-open',        label: 'المواد' },
+  { href: 'videos.html',    icon: 'play',             label: 'فيديوهات' },
   { href: 'library.html',   icon: 'library',          label: 'المكتبة' },
   { href: 'quiz.html',      icon: 'clipboard-check',  label: 'الاختبارات' },
   { href: 'planner.html',   icon: 'calendar-days',    label: 'المنظم' },
@@ -31,6 +32,27 @@ export function neuralBg() {
   el.className = 'bg-neural';
   el.innerHTML = `<svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" style="color:var(--indigo-500)">${nodes.join('')}${circles}</svg>`;
   document.body.prepend(el);
+}
+
+// نظام خلفيات قابل للاختيار — يُحفظ بمفتاح مستقل جديد nabiq.bg ولا يغيّر أي بنية تخزين قائمة
+const BG_KEY = 'nabiq.bg';
+export const BG_OPTIONS = [
+  { id: 'neural', label: 'شبكة المعرفة', icon: 'git-fork' },
+  { id: 'mesh',   label: 'تدرّج هادئ',   icon: 'sun' },
+  { id: 'geo',    label: 'نمط هندسي',    icon: 'shapes' },
+  { id: 'plain',  label: 'بسيطة',        icon: 'moon' },
+];
+export function applyBg(id) {
+  document.documentElement.dataset.bg = id;
+  localStorage.setItem(BG_KEY, id);
+  const old = document.querySelector('.bg-neural');
+  if (old) old.remove();
+  if (id === 'neural') neuralBg();
+}
+export function initBg() {
+  const saved = localStorage.getItem(BG_KEY) || 'neural';
+  if (!BG_OPTIONS.some(o => o.id === saved)) return applyBg('neural');
+  applyBg(saved);
 }
 
 export function applyTheme(t) {
@@ -61,13 +83,34 @@ export function mountChrome(active) {
       <nav class="nav-links" aria-label="التنقل الرئيسي">
         ${NAV.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}">${n.label}</a>`).join('')}
       </nav>
-      <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري" style="margin-inline-start:auto"></button>
+      <button class="icon-btn" id="bg-toggle" aria-label="اختيار الخلفية" style="margin-inline-start:auto"><i data-lucide="shapes"></i></button>
+      <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري"><i data-lucide="moon"></i></button>
     </div>`;
   document.body.prepend(header);
   // في الشاشات الصغيرة يبقى زر الثيم بجانب الشعار
   const nav = header.querySelector('.nav-links');
-  if (matchMedia('(min-width:900px)').matches) header.querySelector('#theme-toggle').style.marginInlineStart = '0';
+  if (matchMedia('(min-width:900px)').matches) header.querySelector('#bg-toggle').style.marginInlineStart = '0';
   else nav.style.marginInlineStart = '0';
+
+  // منتقي الخلفية
+  const panel = document.createElement('div');
+  panel.className = 'bg-picker';
+  panel.hidden = true;
+  panel.innerHTML = BG_OPTIONS.map(o => `<button class="bg-opt" data-bg-id="${o.id}"><i data-lucide="${o.icon}"></i> ${o.label}</button>`).join('');
+  document.body.appendChild(panel);
+  document.getElementById('bg-toggle').addEventListener('click', (e) => {
+    e.stopPropagation();
+    panel.hidden = !panel.hidden;
+    refreshIcons();
+  });
+  document.addEventListener('click', (e) => { if (!panel.hidden && !panel.contains(e.target)) panel.hidden = true; });
+  panel.addEventListener('click', (e) => {
+    const b = e.target.closest('.bg-opt');
+    if (!b) return;
+    applyBg(b.dataset.bgId);
+    panel.hidden = true;
+    toast('غيّرت الخلفية إلى: ' + b.textContent.trim());
+  });
 
   const bottom = document.createElement('nav');
   bottom.className = 'bottomnav';
@@ -146,8 +189,8 @@ export function md(text) {
   } while (t !== prev);
   // 1ب) ضمّ بقايا المعادلة اللاحقة غير العربية (مثل "] / h") داخل آخر مقطع
   t = t.replace(/\`([^\`]*)\`([^\`\u0600-\u06FF]{1,10})(?=\s*[\u0600-\u06FF]|\s*[،.:؛!؟)]|\s*$)/g, '\`$1$2\`');
-  // 2) تغليف المعادلة كاملة ككتلة LTR معزولة عن اتجاه RTL
-  return t.replace(/\`([^\`]+)\`/g, '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:nowrap;max-width:100%;overflow-x:auto;vertical-align:bottom">$1</code>');
+  // 2) تغليف المعادلة كاملة ككتلة LTR معزولة عن اتجاه RTL — تلتف على الأسطر الضيقة بدل أن تُقتطع (لا محتوى مخفي خلف تمرير)
+  return t.replace(/\`([^\`]+)\`/g, '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">$1</code>');
 }
 
 export function toast(msg) {
@@ -174,7 +217,7 @@ export function subjectCard(sub, extra = '') {
 
 export function boot(active) {
   initTheme();
-  neuralBg();
+  initBg();
   mountChrome(active);
   footer();
   initReveal();
