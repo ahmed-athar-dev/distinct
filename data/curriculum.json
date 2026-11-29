@@ -454,7 +454,10 @@
                         "كرة كتلتها `0.5 kg` تتحرك بسرعة `−4 m/s`: `p = −2 kg·m/s`.",
                         "كرة كتلتها `0.2 kg` ارتدت من `+5 m/s` إلى `−5 m/s`: `Δp = 0.2 × (−5 − 5) = −2 kg·m/s`."
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-openstax-up1-9"
+                      ]
                     },
                     {
                       "id": "les-phys-impulse",
@@ -491,7 +494,10 @@
                         "كرة كتلتها `0.15 kg` سرعتها `20 m/s` أُوقفت خلال `0.05 s`: `Δp = −3 kg·m/s` فالقوة المتوسطة `F = −3 / 0.05 = −60 N` أي مقدارها `60 N`.",
                         "الكرة نفسها أُوقفت خلال `0.15 s`: مقدار القوة `3 / 0.15 = 20 N`."
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-openstax-up1-9"
+                      ]
                     },
                     {
                       "id": "les-phys-momentum-conservation",
@@ -526,7 +532,10 @@
                         "عربة `2 kg` بسرعة `3 m/s` تصطدم بعربة `1 kg` ساكنة وتلتصقان: `2 × 3 = 3 v` فتكون `v = 2 m/s`.",
                         "شخص كتلته `60 kg` على جليد أملس يقذف كرة `3 kg` بسرعة `4 m/s`: `0 = 3 × 4 + 60 v` فتكون `v = −0.2 m/s`، أي يتحرك بسرعة `0.2 m/s` عكس اتجاه الكرة."
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-openstax-up1-9"
+                      ]
                     }
                   ]
                 }
@@ -2330,7 +2339,10 @@
                         "`marks.remove(70)` فتصبح `[50, 60, 85, 90]`",
                         "`marks.pop()` تعيد `90` وتبقى `[50, 60, 85]`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-3"
+                      ]
                     },
                     {
                       "id": "les-py-dicts",
@@ -2372,7 +2384,10 @@
                         "`grades['Sara'] = 95` تبدّل القيمة القديمة `90`",
                         "`del grades['Omar']` فيبقى `{'Sara': 95, 'Lina': 82}`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-3"
+                      ]
                     },
                     {
                       "id": "les-py-loop-collections",
@@ -2413,7 +2428,10 @@
                         "`list(grades)` تعطي `['Sara', 'Lina']`",
                         "`sorted(grades)` تعطي `['Lina', 'Sara']`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-3"
+                      ]
                     }
                   ]
                 }
@@ -2575,7 +2593,10 @@
                         "`∫2x dx = x² + c`",
                         "`∫2t dx = 2tx + c`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-lamar-calc-5-1"
+                      ]
                     },
                     {
                       "id": "les-calc-intrules",
@@ -2612,7 +2633,10 @@
                         "`∫(3x² + 4x - 5)dx = x³ + 2x² - 5x + c`",
                         "`(x³ + 2x² - 5x)' = 3x² + 4x - 5`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-lamar-calc-5-2"
+                      ]
                     },
                     {
                       "id": "les-calc-defint",
@@ -2648,7 +2672,10 @@
                         "`∫[0,2] (3x² + 1)dx = (8 + 2) - 0 = 10`",
                         "`∫[1,2] 4x³ dx = 2⁴ - 1⁴ = 15`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-lamar-calc-5-7"
+                      ]
                     }
                   ]
                 }
@@ -2696,7 +2723,10 @@
                       "examples": [
                         "`s = [1, 2]` ثم `s.append(3)` فتصبح `[1, 2, 3]`؛ و`s.pop()` تعيد `3` وتبقى `[1, 2]`."
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-ds"
+                      ]
                     },
                     {
                       "id": "les-ds-queue",
@@ -2729,7 +2759,10 @@
                       "examples": [
                         "`from collections import deque` ثم `q = deque([\"أ\", \"ب\"])` و`q.append(\"ج\")`؛ و`q.popleft()` تعيد `\"أ\"` وهو أول من دخل."
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-ds"
+                      ]
                     },
                     {
                       "id": "les-ds-list-vs-deque",
@@ -2758,7 +2791,10 @@
                       "examples": [
                         "لمعالجة طلبات بحسب أسبقية الوصول نستعمل `deque` ونسحب بـ `popleft()`؛ ولتتبع خطوات التراجع نستعمل قائمة كمكدس."
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-ds"
+                      ]
                     }
                   ]
                 },
@@ -2804,7 +2840,10 @@
                         "`(7,)` صف فيه عنصر واحد، و `len((7,))` تعطي `1`",
                         "`(7)` ليست صفًا بل عدد صحيح"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-4"
+                      ]
                     },
                     {
                       "id": "les-ds-set",
@@ -2844,7 +2883,10 @@
                         "`type({})` تعطي `dict`",
                         "`sorted(set([3, 1, 3, 2, 1]))` تعطي `[1, 2, 3]`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-4"
+                      ]
                     },
                     {
                       "id": "les-ds-set-ops",
@@ -2888,7 +2930,10 @@
                         "`sorted(b - a)` تعطي `[5]`",
                         "`sorted(a ^ b)` تعطي `[1, 2, 5]`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-4"
+                      ]
                     }
                   ]
                 }
@@ -3083,7 +3128,10 @@
                         "`SELECT MIN(mark), MAX(mark) FROM results`",
                         "النتيجة: `60, 90`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-3"
+                      ]
                     },
                     {
                       "id": "les-db-groupby",
@@ -3128,7 +3176,10 @@
                         "`SELECT subject, COUNT(*) FROM results GROUP BY subject HAVING COUNT(*) > 2`",
                         "النتيجة: صف واحد هو `Math, 3`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-4"
+                      ]
                     },
                     {
                       "id": "les-db-join",
@@ -3168,7 +3219,10 @@
                         "`SELECT name, mark FROM students JOIN results ON students.id = results.student_id WHERE mark >= 80 ORDER BY name, mark`",
                         "النتيجة ثلاثة صفوف: `Lina, 85` ثم `Sara, 80` ثم `Sara, 90`"
                       ],
-                      "reviewStatus": "original-intro"
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-4"
+                      ]
                     }
                   ]
                 }
@@ -3179,4 +3233,4 @@
       ]
     }
   ]
-                }
+                    }
