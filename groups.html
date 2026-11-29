@@ -81,13 +81,19 @@ async function renderList() {
   const r = await api.groups.list();
   if (r.status === 403 && r.data?.gate) return renderGate();
   if (r.status !== 200) { app.innerHTML = `<div class="card"><p class="muted">${esc(r.data?.error || 'تعذر تحميل المجموعات')}</p></div>`; return; }
+  // تحديث الدور من الخادم: لو تغيّرت الصلاحية بعد تسجيل الدخول لا يلزم خروج ودخول
+  try {
+    const mr = await api.me();
+    if (mr.status === 200 && mr.data?.user) localStorage.setItem('nabiq.user', JSON.stringify({ ...(api.user() || {}), ...mr.data.user }));
+  } catch {}
   const me = api.user();
+  const isAdmin = me?.role === 'admin';
   app.innerHTML = `
     <h2>مجموعات النقاش</h2>
-    ${me?.role === 'admin' ? '<button class="chip" id="mod-panel"><i data-lucide="shield"></i> لوحة الإشراف</button>' : ''}
+    ${isAdmin ? '<div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0"><button class="btn" id="mod-create"><i data-lucide="users"></i> إنشاء مجموعة</button><button class="chip" id="mod-panel"><i data-lucide="shield"></i> لوحة الإشراف</button></div>' : ''}
     <div id="list" class="grid" style="margin-top:12px"></div>`;
   const list = document.getElementById('list');
-  if (!r.data.groups.length) { list.innerHTML = '<div class="card"><p class="muted">لا مجموعات بعد.</p></div>'; }
+  if (!r.data.groups.length) { list.innerHTML = `<div class="card"><p class="muted">لا مجموعات بعد.${isAdmin ? ' اضغط «إنشاء مجموعة» لبدء أول مجموعة.' : ''}</p></div>`; }
   for (const g of r.data.groups) {
     const card = document.createElement('div');
     card.className = 'card';
@@ -110,7 +116,7 @@ async function renderList() {
     if (l) { await api.groups.leave(l.dataset.leave); renderList(); }
     if (o) { view = { name: 'group', group: o.dataset.open }; renderGroup(); }
   });
-  if (me?.role === 'admin') document.getElementById('mod-panel')?.addEventListener('click', renderMod);
+  if (isAdmin) { document.getElementById('mod-panel')?.addEventListener('click', renderMod); document.getElementById('mod-create')?.addEventListener('click', renderMod); }
 }
 
 async function renderGroup() {
