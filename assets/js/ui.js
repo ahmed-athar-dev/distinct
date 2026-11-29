@@ -11,6 +11,7 @@ const NAV = [
   { href: 'quiz.html',      icon: 'clipboard-check',  label: 'الاختبارات' },
   { href: 'planner.html',   icon: 'calendar-days',    label: 'المنظم' },
   { href: 'tutor.html',     icon: 'brain-circuit',    label: 'المدرس الذكي' },
+  { href: 'groups.html',    icon: 'users',            label: 'المجموعات' },
   { href: 'plans.html',     icon: 'sparkles',         label: 'الخطط' },
   { href: 'account.html',   icon: 'user-round',       label: 'حسابي' },
 ];
