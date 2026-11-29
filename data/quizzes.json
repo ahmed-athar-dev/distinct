@@ -3838,6 +3838,141 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-ds-tuple",
+      "lessonId": "les-ds-tuple",
+      "topicId": "top-ds-tuple-set",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: الصف",
+      "questions": [
+        {
+          "id": "qdtp1",
+          "type": "mcq",
+          "body": "إذا كان `t = (10, 20, 30)` فماذا يحدث عند تنفيذ `t[0] = 5`؟",
+          "choices": [
+            "يحدث الخطأ `TypeError`",
+            "تصبح `t` تساوي `(5, 20, 30)`",
+            "يُضاف العنصر `5` في النهاية",
+            "تُحذف القيمة `10` فقط"
+          ],
+          "answer": 0,
+          "explain": "الصف لا يقبل تبديل عناصره.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdtp2",
+          "type": "mcq",
+          "body": "أي تعبير ينشئ صفًا فيه عنصر واحد؟",
+          "choices": [
+            "`(7,)`",
+            "`(7)`",
+            "`[7]`",
+            "`{7}`"
+          ],
+          "answer": 0,
+          "explain": "الفاصلة بعد القيمة هي التي تجعل التعبير صفًا. أما `(7)` فهي عدد صحيح.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdtp3",
+          "type": "tf",
+          "body": "إذا كان `t = (10, 20, 30)` فإن `x, y, z = t` تجعل `x` تساوي `10`.",
+          "answer": true,
+          "explain": "فك الصف يسند العناصر إلى المتغيرات بالترتيب.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ds-set",
+      "lessonId": "les-ds-set",
+      "topicId": "top-ds-tuple-set",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: المجموعة",
+      "questions": [
+        {
+          "id": "qdst1",
+          "type": "mcq",
+          "body": "كم تساوي `len({1, 2, 2, 3})`؟",
+          "choices": [
+            "`3`",
+            "`4`",
+            "`2`",
+            "`1`"
+          ],
+          "answer": 0,
+          "explain": "العنصر المكرر `2` يُحفظ مرة واحدة، فالعناصر `1` و `2` و `3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdst2",
+          "type": "mcq",
+          "body": "كيف ننشئ مجموعة فارغة؟",
+          "choices": [
+            "`set()`",
+            "`{}`",
+            "`[]`",
+            "`()`"
+          ],
+          "answer": 0,
+          "explain": "التعبير `{}` ينشئ قاموسًا، فالمجموعة الفارغة تُنشأ بـ `set()`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdst3",
+          "type": "tf",
+          "body": "ترتيب عناصر المجموعة عند الطباعة مضمون ويطابق ترتيب إدخالها.",
+          "answer": false,
+          "explain": "المجموعة بلا ترتيب مضمون، وقد تظهر العناصر بترتيب مختلف.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-ds-set-ops",
+      "lessonId": "les-ds-set-ops",
+      "topicId": "top-ds-tuple-set",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: عمليات المجموعات",
+      "questions": [
+        {
+          "id": "qdso1",
+          "type": "mcq",
+          "body": "إذا كانت `a = {1, 2, 3, 4}` و `b = {3, 4, 5}` فما `sorted(a & b)`؟",
+          "choices": [
+            "`[3, 4]`",
+            "`[1, 2, 3, 4, 5]`",
+            "`[1, 2]`",
+            "`[5]`"
+          ],
+          "answer": 0,
+          "explain": "التقاطع يبقي العناصر الموجودة في المجموعتين: `3` و `4`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdso2",
+          "type": "mcq",
+          "body": "في المجموعتين نفسيهما، ما `sorted(a ^ b)`؟",
+          "choices": [
+            "`[1, 2, 5]`",
+            "`[3, 4]`",
+            "`[1, 2]`",
+            "`[1, 2, 3, 4, 5]`"
+          ],
+          "answer": 0,
+          "explain": "الفرق المتماثل يبقي العناصر الموجودة في إحداهما فقط: `1` و `2` من `a`، و `5` من `b`.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdso3",
+          "type": "tf",
+          "body": "نتيجة `a - b` تساوي دائمًا نتيجة `b - a`.",
+          "answer": false,
+          "explain": "في المثال `a - b` تعطي `1` و `2`، بينما `b - a` تعطي `5`.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
         }
