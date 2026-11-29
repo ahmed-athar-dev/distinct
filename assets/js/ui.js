@@ -145,6 +145,7 @@ export function footer() {
           <li><a href="library.html">المكتبة</a></li>
           <li><a href="quiz.html">الاختبارات</a></li>
           <li><a href="planner.html">منظم الدراسة</a></li>
+          <li><a href="groups.html">مجموعات النقاش</a></li>
         </ul>
       </div>
       <div>
