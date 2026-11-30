@@ -34,6 +34,8 @@ if (!found) {
   const quiz = qz.quizzes.find(q => q.lessonId === lesson.id);
   const refIds = Array.isArray(lesson.refs) ? lesson.refs : [];
   const grounded = refIds.map(rid => res.resources.find(r => r.id === rid)).filter(Boolean);
+  const placement = grounded.filter(r => r.role === 'placement');
+  const contentRefs = grounded.filter(r => r.role !== 'placement');
   const srcs = res.resources.filter(r => r.subjects.includes(subject.id) && !refIds.includes(r.id));
   const reqs = (lesson.requires || []).map(rid => findLesson(cur, rid)).filter(Boolean);
   const favs = store.getFavs();
@@ -70,11 +72,18 @@ if (!found) {
       <h3 style="margin-bottom:12px"><i data-lucide="target"></i> أمثلة محلولة</h3>
       <div class="stack" style="gap:10px">${lesson.examples.map(e => `<div class="explain" style="margin:0"><p style="margin:0">${md(e)}</p></div>`).join('')}</div>
     </div>` : ''}
-    ${grounded.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--teal,#14b8a6)">
+    ${contentRefs.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--teal,#14b8a6)">
       <h3 style="margin-bottom:8px"><i data-lucide="badge-check"></i> المرجع الذي قورن به هذا الدرس</h3>
       <p class="muted small" style="margin-bottom:10px">هذه المراجع هي التي قورنت بها مادة هذا الدرس تحديدًا. الشرح هنا بصياغة أصلية، وليس نسخة منها، ولا يعني المرجع مطابقة الدرس لمنهاج التوجيهي أو مراجعة معلم له.</p>
-      <div class="stack" style="gap:10px">${grounded.map(r => `<a class="card hover" href="${r.url}" target="_blank" rel="noopener">
+      <div class="stack" style="gap:10px">${contentRefs.map(r => `<a class="card hover" href="${r.url}" target="_blank" rel="noopener">
         <div class="between"><strong>${r.title}</strong><span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${r.verified_at}</span></div>
+        <p class="muted small">${r.description}</p></a>`).join('')}</div>
+    </div>` : ''}
+    ${placement.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--amber,#f59e0b)">
+      <h3 style="margin-bottom:8px"><i data-lucide="map-pin"></i> مرجع لتحديد موضع الدرس في المنهاج</h3>
+      <p class="muted small" style="margin-bottom:10px">هذا المرجع يُستعمل لمعرفة موضع الموضوع في منهاج الوزارة فقط. لم يُستخدم للتحقق من صحة الشرح أو الأمثلة أو الأسئلة، ولا يعني مطابقة الدرس للكتاب المدرسي أو مراجعة معلم له.</p>
+      <div class="stack" style="gap:10px">${placement.map(r => `<a class="card hover" href="${r.url}" target="_blank" rel="noopener">
+        <div class="between"><strong>${r.title}</strong><span class="chip small"><i data-lucide="map-pin"></i> فحص الفهرس فقط ${r.verified_at}</span></div>
         <p class="muted small">${r.description}</p></a>`).join('')}</div>
     </div>` : ''}
     <div class="row" style="flex-wrap:wrap;margin-bottom:24px">
