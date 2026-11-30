@@ -77,8 +77,8 @@ export function validateBackup(b) {
 }
 
 // تحقق من ملف مرشح بالصيغة نفسها لسكربت scripts/import-dryrun.mjs. لا يغيّر المدخلات.
-export function validateCandidate(cur, quizzes, cand) {
-  const errs = [], ok = { topics: 0, lessons: 0, quizzes: 0, questions: 0 };
+export function validateCandidate(cur, quizzes, cand, resources) {
+  const errs = [], ok = { topics: 0, lessons: 0, quizzes: 0, questions: 0, resources: 0 };
   const e = m => errs.push(m);
   if (!cand || typeof cand !== 'object' || Array.isArray(cand)) return { errs: ['الملف ليس كائن JSON بالصيغة المطلوبة'], ok };
   const subjIds = new Set(), topicIds = new Set(), lessonIds = new Set();
@@ -86,6 +86,20 @@ export function validateCandidate(cur, quizzes, cand) {
   const qz = quizzes.quizzes || [];
   const quizIds = new Set(qz.map(z => z.id)), qIds = new Set(qz.flatMap(z => z.questions.map(q => q.id)));
   const newLessons = new Set();
+  // المصادر: لا استبدال، رابط https، ترخيص مذكور، وتحقق مسجل. المرجع في الدرس يجب أن يشير إلى مصدر موجود أو مضاف هنا.
+  const resIds = new Set(((resources && resources.resources) || []).map(r => r.id));
+  for (const r of cand.resources || []) {
+    const id = r && r.id;
+    if (!r || typeof r !== 'object') { e('مصدر غير صالح'); continue; }
+    if (!ID_RE.test(id || '')) e(`مصدر ${id}: معرّف غير صالح`);
+    else if (resIds.has(id)) e(`مصدر ${id}: المعرّف موجود (لا استبدال)`);
+    for (const k of ['title', 'org', 'type', 'language', 'description', 'license']) if (typeof r[k] !== 'string' || r[k].trim().length < 3) e(`مصدر ${id}: الحقل ${k} ناقص`);
+    if (typeof r.url !== 'string' || !/^https:\/\/[^\s/]+\.[^\s/]+/.test(r.url)) e(`مصدر ${id}: الرابط يجب أن يكون https صالحًا`);
+    if (!['fetched', 'index-confirmed'].includes(r.verified)) e(`مصدر ${id}: حالة التحقق يجب أن تكون fetched أو index-confirmed بعد فتح الرابط فعلًا`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(r.verified_at || '')) e(`مصدر ${id}: تاريخ التحقق مطلوب بصيغة YYYY-MM-DD`);
+    if (!Array.isArray(r.subjects) || !r.subjects.length || r.subjects.some(x => !subjIds.has(x))) e(`مصدر ${id}: المواد غير موجودة`);
+    resIds.add(id); ok.resources++;
+  }
   for (const it of cand.topics || []) {
     const t = it.topic || {};
     if (!subjIds.has(it.subjectId)) e(`وحدة ${t.id}: المادة ${it.subjectId} غير موجودة`);
@@ -103,6 +117,9 @@ export function validateCandidate(cur, quizzes, cand) {
     if (!Number.isInteger(l.minutes) || l.minutes < 1 || l.minutes > 240) e(`درس ${l.id}: المدة غير صالحة`);
     if (typeof l.summary !== 'string' || l.summary.length < 40) e(`درس ${l.id}: الملخص أقصر من 40 حرفًا`);
     if (/http:\/\//i.test(JSON.stringify(l))) e(`درس ${l.id}: رابط http غير آمن`);
+    if (l.reviewStatus !== 'original-intro') e(`درس ${l.id}: الحالة تبقى original-intro (لا تمنح حالة مراجعة دون دليل)`);
+    for (const r of l.refs || []) if (!resIds.has(r)) e(`درس ${l.id}: المرجع ${r} غير موجود`);
+    for (const r of l.requires || []) if (!lessonIds.has(r) && !newLessons.has(r) && !(cand.lessons || []).some(x => x.lesson && x.lesson.id === r)) e(`درس ${l.id}: المتطلب ${r} غير موجود`);
     newLessons.add(l.id); ok.lessons++;
   }
   for (const z of cand.quizzes || []) {
@@ -127,8 +144,8 @@ export function validateCandidate(cur, quizzes, cand) {
 }
 
 // دمج إضافي فقط في نسخة جديدة. يرفض إن وُجد أي خطأ، ولا يحذف ولا يستبدل شيئًا.
-export function mergeCandidate(cur, quizzes, cand) {
-  const v = validateCandidate(cur, quizzes, cand);
+export function mergeCandidate(cur, quizzes, cand, resources) {
+  const v = validateCandidate(cur, quizzes, cand, resources);
   if (v.errs.length) return { errs: v.errs, merged: null, ok: v.ok };
   const c2 = JSON.parse(JSON.stringify(cur)), q2 = JSON.parse(JSON.stringify(quizzes));
   const byTopic = new Map();
@@ -139,7 +156,9 @@ export function mergeCandidate(cur, quizzes, cand) {
   }
   for (const it of cand.lessons || []) { const t = byTopic.get(it.topicId); t.lessons = t.lessons || []; t.lessons.push(it.lesson); }
   q2.quizzes.push(...(cand.quizzes || []));
-  return { errs: [], merged: { curriculum: c2, quizzes: q2 }, ok: v.ok };
+  const merged = { curriculum: c2, quizzes: q2 };
+  if (resources) { const r2 = JSON.parse(JSON.stringify(resources)); r2.resources.push(...(cand.resources || [])); merged.resources = r2; }
+  return { errs: [], merged, ok: v.ok };
 }
 
 
@@ -223,6 +242,102 @@ function download(name, obj) {
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
+
+// ---------- نموذج محتوى جديد (غير منشور) ----------
+// يبني ملف مرشح بالصيغة نفسها ويفحصه بالقواعد نفسها. لا يكتب على الموقع، والناتج ملف للتنزيل فقط.
+const lines = t => String(t || '').split('\n').map(x => x.trim()).filter(Boolean);
+
+export function buildCandidateFromForm(f) {
+  const cand = { format: 'distinct-content-candidate', published: false, note: 'ملف غير منشور أنشأه نموذج المحتوى. لا يغيّر الموقع قبل نشر الملفات يدويًا بعد المراجعة.', topics: [], lessons: [], quizzes: [], resources: [] };
+  if (f.newTopic && f.newTopic.id) cand.topics.push({ subjectId: f.subjectId, topic: { id: f.newTopic.id.trim(), name: (f.newTopic.name || '').trim() } });
+  const topicId = f.newTopic && f.newTopic.id ? f.newTopic.id.trim() : f.topicId;
+  const L = f.lesson || {};
+  if (L.id) {
+    const lesson = { id: L.id.trim(), title: (L.title || '').trim(), minutes: parseInt(L.minutes, 10), requires: lines(L.requires), summary: (L.summary || '').trim(),
+      points: lines(L.points), terms: lines(L.terms).map(x => { const [t, ...d] = x.split('|'); return { t: t.trim(), d: d.join('|').trim() }; }),
+      examples: lines(L.examples), reviewStatus: 'original-intro', refs: lines(L.refs) };
+    cand.lessons.push({ topicId, lesson });
+  }
+  const Z = f.quiz || {};
+  if (Z.id) cand.quizzes.push({ id: Z.id.trim(), lessonId: L.id ? L.id.trim() : (Z.lessonId || null), topicId, subjectId: f.subjectId, title: (Z.title || '').trim(), questions: (Z.questions || []).map(q => {
+    const o = { id: (q.id || '').trim(), type: q.type, body: (q.body || '').trim(), explain: (q.explain || '').trim(), difficulty: parseInt(q.difficulty, 10) };
+    if (q.type === 'mcq') { o.choices = lines(q.choices); o.answer = parseInt(q.answer, 10) - 1; }
+    else if (q.type === 'tf') o.answer = q.answer === 'true';
+    else if (q.type === 'written') o.modelAnswer = (q.modelAnswer || '').trim();
+    return o;
+  }) });
+  if (f.resource && f.resource.id) cand.resources.push({ id: f.resource.id.trim(), title: f.resource.title, org: f.resource.org, type: f.resource.type, language: f.resource.language, url: (f.resource.url || '').trim(), description: f.resource.description, subjects: [f.subjectId], license: f.resource.license, verified: f.resource.verified, verified_at: f.resource.verified_at });
+  return cand;
+}
+
+function candidateFormHtml(cur) {
+  const subs = flatten(cur);
+  const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
+  const tr = subs.map(s => `<optgroup label="${esc(s.name)}">${s.topics.map(t => opt(s.id + '|' + t.id, t.name)).join('')}</optgroup>`).join('');
+  const fld = (id, label, extra = '', tag = 'input') => `<label class="small" style="display:block;margin-top:8px">${label}${tag === 'textarea' ? `<textarea id="${id}" class="input" rows="3" style="width:100%" ${extra}></textarea>` : `<input id="${id}" class="input" style="width:100%" ${extra}>`}</label>`;
+  return `<div class="card" style="margin-top:14px" id="cms-form-card">
+    <h3 style="margin-bottom:8px">نموذج محتوى جديد (غير منشور)</h3>
+    <p class="muted small">يبني ملفًا للتنزيل فقط ويفحصه بقواعد الاستيراد نفسها. لا يكتب على الموقع. الدرس الجديد يحمل دائمًا الحالة «تمهيدي أصلي بلا مراجعة معلم». لا تضف مرجعًا إلا بعد فتح الرابط فعلًا، واكتب بصياغتك الخاصة.</p>
+    <label class="small" style="display:block">الوحدة${''}<select id="cf-topic" class="input" style="width:100%"><option value="">وحدة جديدة (املأ الحقلين التاليين)</option>${tr}</select></label>
+    <div id="cf-newtopic">${fld('cf-ntid', 'معرّف الوحدة الجديدة (أحرف لاتينية صغيرة وأرقام وشرطات)', 'dir="ltr"')}${fld('cf-ntname', 'اسم الوحدة الجديدة')}
+      <label class="small" style="display:block;margin-top:8px">مادة الوحدة الجديدة<select id="cf-subj" class="input" style="width:100%">${subs.map(s => opt(s.id, s.name)).join('')}</select></label></div>
+    <h4 style="margin:14px 0 0">الدرس</h4>
+    ${fld('cf-lid', 'معرّف الدرس', 'dir="ltr"')}${fld('cf-ltitle', 'العنوان')}${fld('cf-lmin', 'المدة التقديرية بالدقائق', 'type="number" min="1" max="240" value="30"')}
+    ${fld('cf-lsum', 'الملخص (40 حرفًا على الأقل)', '', 'textarea')}${fld('cf-lpts', 'النقاط (سطر لكل نقطة)', '', 'textarea')}${fld('cf-lterms', 'المصطلحات (سطر لكل مصطلح بصيغة: المصطلح | تعريفه)', '', 'textarea')}
+    ${fld('cf-lex', 'أمثلة (سطر لكل مثال، والصيغ بين علامتي اقتباس مائلتين)', '', 'textarea')}${fld('cf-lreq', 'دروس متطلبة (معرّف في كل سطر)', 'dir="ltr"', 'textarea')}${fld('cf-lrefs', 'معرّفات المصادر المرجعية (معرّف في كل سطر)', 'dir="ltr"', 'textarea')}
+    <h4 style="margin:14px 0 0">الاختبار</h4>
+    ${fld('cf-qid', 'معرّف الاختبار', 'dir="ltr"')}${fld('cf-qtitle', 'عنوان الاختبار')}
+    <p class="muted small" style="margin-top:8px">معرّفات الأسئلة الجديدة يجب ألا تتكرر في أي اختبار قائم. وجود تكرار قديم بين اختبارين لا يمنع الاستيراد ولا يُعدَّل.</p>
+    <div id="cf-qs"></div><button class="btn sm ghost" type="button" id="cf-addq" style="margin-top:8px">إضافة سؤال</button>
+    <h4 style="margin:14px 0 0">مصدر جديد (اختياري)</h4>
+    ${fld('cf-rid', 'معرّف المصدر', 'dir="ltr"')}${fld('cf-rtitle', 'العنوان')}${fld('cf-rorg', 'الجهة')}${fld('cf-rtype', 'النوع')}${fld('cf-rlang', 'اللغة')}${fld('cf-rurl', 'الرابط (https فقط)', 'dir="ltr"')}${fld('cf-rdesc', 'الوصف', '', 'textarea')}${fld('cf-rlic', 'الترخيص وشروط الاستخدام كما قرأتها من موقع الجهة', '', 'textarea')}
+    <label class="small" style="display:block;margin-top:8px">حالة التحقق<select id="cf-rver" class="input" style="width:100%"><option value="fetched">fetched: فُتح الرابط وطابق العنوان</option><option value="index-confirmed">index-confirmed: أكدته فهارس البحث</option></select></label>${fld('cf-rdate', 'تاريخ التحقق (YYYY-MM-DD)', 'dir="ltr" placeholder="2026-11-30"')}
+    <div style="margin-top:14px"><button class="btn sm" type="button" id="cf-check">فحص النموذج</button> <button class="btn sm ghost" type="button" id="cf-dl" disabled>تنزيل الملف (غير منشور)</button></div>
+    <div id="cf-out" style="margin-top:10px" aria-live="polite"></div></div>`;
+}
+
+function questionHtml(n) {
+  return `<div class="card cf-q" style="margin-top:8px;padding:12px"><strong class="small">سؤال ${n}</strong>
+    <label class="small" style="display:block;margin-top:6px">المعرّف<input class="input cf-id" dir="ltr" style="width:100%"></label>
+    <label class="small" style="display:block;margin-top:6px">النوع<select class="input cf-type" style="width:100%"><option value="mcq">اختيار من متعدد</option><option value="tf">صح وخطأ</option><option value="written">مقالي</option></select></label>
+    <label class="small" style="display:block;margin-top:6px">نص السؤال<textarea class="input cf-body" rows="2" style="width:100%"></textarea></label>
+    <div class="cf-mcq"><label class="small" style="display:block;margin-top:6px">الخيارات (سطر لكل خيار)<textarea class="input cf-choices" rows="4" style="width:100%"></textarea></label>
+      <label class="small" style="display:block;margin-top:6px">رقم الخيار الصحيح (يبدأ من 1)<input class="input cf-ans" type="number" min="1" style="width:100%"></label></div>
+    <div class="cf-tf" hidden><label class="small" style="display:block;margin-top:6px">الإجابة<select class="input cf-tfans" style="width:100%"><option value="true">صح</option><option value="false">خطأ</option></select></label></div>
+    <div class="cf-wr" hidden><label class="small" style="display:block;margin-top:6px">الإجابة النموذجية<textarea class="input cf-model" rows="2" style="width:100%"></textarea></label></div>
+    <label class="small" style="display:block;margin-top:6px">الشرح<textarea class="input cf-exp" rows="2" style="width:100%"></textarea></label>
+    <label class="small" style="display:block;margin-top:6px">الصعوبة<select class="input cf-diff" style="width:100%"><option value="1">سهل</option><option value="2" selected>متوسط</option><option value="3">صعب</option></select></label></div>`;
+}
+
+function mountCandidateForm(el, cur, qz, res) {
+  const g = id => el.querySelector('#' + id).value;
+  const qs = el.querySelector('#cf-qs'); const dl = el.querySelector('#cf-dl'); const out = el.querySelector('#cf-out');
+  let last = null;
+  const addQ = () => { qs.insertAdjacentHTML('beforeend', questionHtml(qs.children.length + 1)); const c = qs.lastElementChild; c.querySelector('.cf-type').onchange = e => { c.querySelector('.cf-mcq').hidden = e.target.value !== 'mcq'; c.querySelector('.cf-tf').hidden = e.target.value !== 'tf'; c.querySelector('.cf-wr').hidden = e.target.value !== 'written'; }; };
+  addQ();
+  el.querySelector('#cf-addq').onclick = addQ;
+  const topicSel = el.querySelector('#cf-topic');
+  topicSel.onchange = () => { el.querySelector('#cf-newtopic').hidden = !!topicSel.value; };
+  const collect = () => {
+    const [sid, tid] = topicSel.value ? topicSel.value.split('|') : [g('cf-subj'), ''];
+    return {
+      subjectId: sid, topicId: tid, newTopic: topicSel.value ? null : { id: g('cf-ntid'), name: g('cf-ntname') },
+      lesson: { id: g('cf-lid'), title: g('cf-ltitle'), minutes: g('cf-lmin'), summary: g('cf-lsum'), points: g('cf-lpts'), terms: g('cf-lterms'), examples: g('cf-lex'), requires: g('cf-lreq'), refs: g('cf-lrefs') },
+      quiz: { id: g('cf-qid'), title: g('cf-qtitle'), questions: [...qs.children].map(c => ({ id: c.querySelector('.cf-id').value, type: c.querySelector('.cf-type').value, body: c.querySelector('.cf-body').value, choices: c.querySelector('.cf-choices').value, answer: c.querySelector('.cf-type').value === 'tf' ? c.querySelector('.cf-tfans').value : c.querySelector('.cf-ans').value, modelAnswer: c.querySelector('.cf-model').value, explain: c.querySelector('.cf-exp').value, difficulty: c.querySelector('.cf-diff').value })) },
+      resource: { id: g('cf-rid'), title: g('cf-rtitle'), org: g('cf-rorg'), type: g('cf-rtype'), language: g('cf-rlang'), url: g('cf-rurl'), description: g('cf-rdesc'), license: g('cf-rlic'), verified: g('cf-rver'), verified_at: g('cf-rdate') },
+    };
+  };
+  el.querySelector('#cf-check').onclick = () => {
+    const cand = buildCandidateFromForm(collect());
+    if (!cand.topics.length && !cand.lessons.length && !cand.quizzes.length && !cand.resources.length) { out.innerHTML = '<p style="color:var(--danger,#e05252)">النموذج فارغ.</p>'; dl.disabled = true; last = null; return; }
+    const m = mergeCandidate(cur, qz, cand, res);
+    if (m.errs.length) { out.innerHTML = `<p style="color:var(--danger,#e05252)">مرفوض: ${m.errs.length} خطأ. لم يُغيَّر شيء.</p><ul class="small">${m.errs.slice(0, 30).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; dl.disabled = true; last = null; return; }
+    last = cand; dl.disabled = false;
+    out.innerHTML = `<p>صالح: ${m.ok.topics} وحدة · ${m.ok.lessons} درسًا · ${m.ok.quizzes} اختبارًا · ${m.ok.questions} سؤالًا · ${m.ok.resources} مصدرًا. غير منشور: لم يُكتب شيء على الموقع.</p>`;
+  };
+  dl.onclick = () => { if (last) download('distinct-new-content-NOT-PUBLISHED.json', last); };
+}
+
 export async function renderContentTab(el, { toast = () => {}, fetchJson } = {}) {
   const get = fetchJson || (async n => (await fetch(`data/${n}.json`, { cache: 'no-store' })).json());
   el.innerHTML = '<div class="card"><p class="muted">يُحمَّل…</p></div>';
@@ -249,6 +364,7 @@ export async function renderContentTab(el, { toast = () => {}, fetchJson } = {})
       <p class="muted small">تنزل ملفًا يحوي المنهاج والاختبارات والمصادر الحالية. لا يشمل بيانات الطلاب، ولا يغيّر شيئًا على الموقع.</p>
       <button class="btn sm" id="cms-export">تنزيل نسخة احتياطية</button>
     </div>
+    ${candidateFormHtml(cur)}
     <div class="card" style="margin-top:14px">
       <h3 style="margin-bottom:8px">فحص محتوى جديد قبل نشره</h3>
       <p class="muted small">اختر ملف JSON بصيغة المحتوى الجديد (وحدات ودروس واختبارات). يُفحص الملف فقط: لا يُستبدل معرّف موجود، ولا يُحذف شيء، ولا يُكتب شيء على الموقع. إن كان الملف صالحًا يمكنك تنزيل النسخة المدمجة لنشرها بتحديث ملفات المستودع.</p>
@@ -262,6 +378,7 @@ export async function renderContentTab(el, { toast = () => {}, fetchJson } = {})
       <div style="margin-top:10px"><input type="file" id="cms-pfile" accept="application/json,.json"></div>
       <div id="cms-pout" style="margin-top:10px"></div>
     </div>`;
+  mountCandidateForm(el, cur, qz, res);
   const q = el.querySelector('#cms-q'), out = el.querySelector('#cms-res');
   q.oninput = () => {
     const r = search(cur, q.value);
@@ -276,9 +393,9 @@ export async function renderContentTab(el, { toast = () => {}, fetchJson } = {})
     const box = el.querySelector('#cms-import'); const f = e.target.files[0]; if (!f) return;
     let cand;
     try { cand = JSON.parse(await f.text()); } catch { box.innerHTML = '<p style="color:var(--danger,#e05252)">الملف ليس JSON صالحًا. لم يُغيَّر شيء.</p>'; return; }
-    const m = mergeCandidate(cur, qz, cand);
+    const m = mergeCandidate(cur, qz, cand, res);
     if (m.errs.length) { box.innerHTML = `<p style="color:var(--danger,#e05252)">مرفوض: ${m.errs.length} خطأ. لم يُغيَّر شيء.</p><ul class="small">${m.errs.slice(0, 20).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; return; }
-    box.innerHTML = `<p>صالح: ${m.ok.topics} وحدة · ${m.ok.lessons} درسًا · ${m.ok.quizzes} اختبارًا · ${m.ok.questions} سؤالًا. لم يُكتب شيء على الموقع.</p><button class="btn sm" id="cms-dl">تنزيل النسخة المدمجة</button>`;
+    box.innerHTML = `<p>صالح: ${m.ok.topics} وحدة · ${m.ok.lessons} درسًا · ${m.ok.quizzes} اختبارًا · ${m.ok.questions} سؤالًا · ${m.ok.resources || 0} مصدرًا. لم يُكتب شيء على الموقع.</p><button class="btn sm" id="cms-dl">تنزيل النسخة المدمجة</button>`;
     box.querySelector('#cms-dl').onclick = () => download('distinct-merged-content.json', m.merged);
   };
   el.querySelector('#cms-ptpl').onclick = () => download('distinct-patch-template-NOT-PUBLISHED.json', patchTemplate());
@@ -291,4 +408,4 @@ export async function renderContentTab(el, { toast = () => {}, fetchJson } = {})
     box.innerHTML = `<p>صالحة: ${(patch.edits || []).length} تعديل حقول · ${(patch.order || []).length} ترتيب وحدة. <strong>غير منشورة:</strong> لم يُكتب شيء على الموقع، وعدد الدروس والمعرّفات كما هي.</p><button class="btn sm" id="cms-pdl">تنزيل المنهاج المعدّل (غير منشور)</button>`;
     box.querySelector('#cms-pdl').onclick = () => download('distinct-curriculum-PATCHED-NOT-PUBLISHED.json', { published: false, notice: 'نسخة غير منشورة للمراجعة فقط. لا تغيّر الموقع.', curriculum: r.result });
   };
-}
+               }
