@@ -271,6 +271,27 @@ export function buildCandidateFromForm(f) {
   return cand;
 }
 
+// طابور الإضافة: يجمع عناصر صالحة في ملف مرشح واحد. الفحص يشمل ما سبق، ورفض عنصر لا يمس ما أُضيف قبله.
+export function createCandidateQueue(cur, qz, res) {
+  let acc = null, pending = null;
+  const empty = c => !c.topics.length && !c.lessons.length && !c.quizzes.length && !c.resources.length;
+  const join = (a, b) => ({ ...b, topics: [...(a ? a.topics : []), ...b.topics], lessons: [...(a ? a.lessons : []), ...b.lessons], quizzes: [...(a ? a.quizzes : []), ...b.quizzes], resources: [...(a ? a.resources : []), ...b.resources] });
+  return {
+    check(part) {
+      pending = null;
+      if (empty(part)) return { errs: ['النموذج فارغ'], ok: null };
+      const cand = join(acc, part);
+      const m = mergeCandidate(cur, qz, cand, res);
+      if (m.errs.length) return { errs: m.errs, ok: null };
+      pending = cand; return { errs: [], ok: m.ok };
+    },
+    add() { if (!pending) return false; acc = pending; pending = null; return true; },
+    get file() { return acc; },
+    get canAdd() { return !!pending; },
+    get topics() { return acc ? acc.topics : []; },
+  };
+}
+
 function candidateFormHtml(cur) {
   const subs = flatten(cur);
   const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
@@ -330,29 +351,26 @@ function mountCandidateForm(el, cur, qz, res) {
     };
   };
   const add = el.querySelector('#cf-add'), accEl = el.querySelector('#cf-acc');
-  let acc = null;
-  const join = (a, b) => ({ ...b, topics: [...(a ? a.topics : []), ...b.topics], lessons: [...(a ? a.lessons : []), ...b.lessons], quizzes: [...(a ? a.quizzes : []), ...b.quizzes], resources: [...(a ? a.resources : []), ...b.resources] });
+  const queue = createCandidateQueue(cur, qz, res);
   const counts = c => `${c.topics.length} وحدة · ${c.lessons.length} درسًا · ${c.quizzes.length} اختبارًا · ${c.resources.length} مصدرًا`;
-  const refreshAcc = () => { accEl.textContent = acc ? `في الملف الآن: ${counts(acc)}. غير منشور.` : 'الملف فارغ. بعد فحص صالح اضغط «أضف إلى الملف» لإضافة هذا الدرس واختباره، ثم املأ درسًا آخر. الفحص يشمل ما أُضيف سابقًا.'; dl.disabled = !acc; };
+  const refreshAcc = () => { accEl.textContent = queue.file ? `في الملف الآن: ${counts(queue.file)}. غير منشور.` : 'الملف فارغ. بعد فحص صالح اضغط «أضف إلى الملف» لإضافة هذا الدرس واختباره، ثم املأ درسًا آخر. الفحص يشمل ما أُضيف سابقًا.'; dl.disabled = !queue.file; };
   el.querySelector('#cf-check').onclick = () => {
     const part = buildCandidateFromForm(collect());
-    last = null; add.disabled = true;
-    if (!part.topics.length && !part.lessons.length && !part.quizzes.length && !part.resources.length) { out.innerHTML = '<p style="color:var(--danger,#e05252)">النموذج فارغ.</p>'; return; }
-    const cand = join(acc, part);
-    const m = mergeCandidate(cur, qz, cand, res);
-    if (m.errs.length) { out.innerHTML = `<p style="color:var(--danger,#e05252)">مرفوض: ${m.errs.length} خطأ. لم يُغيَّر شيء.</p><ul class="small">${m.errs.slice(0, 30).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; return; }
-    last = cand; add.disabled = false;
-    out.innerHTML = `<p>صالح مع ما أُضيف سابقًا: ${m.ok.topics} وحدة · ${m.ok.lessons} درسًا · ${m.ok.quizzes} اختبارًا · ${m.ok.questions} سؤالًا · ${m.ok.resources} مصدرًا. غير منشور: لم يُكتب شيء على الموقع. اضغط «أضف إلى الملف» لتثبيته في الملف.</p>`;
+    add.disabled = true;
+    const r = queue.check(part);
+    if (r.errs.length) { out.innerHTML = r.errs[0] === 'النموذج فارغ' ? '<p style="color:var(--danger,#e05252)">النموذج فارغ.</p>' : `<p style="color:var(--danger,#e05252)">مرفوض: ${r.errs.length} خطأ. لم يُغيَّر شيء، وما أُضيف سابقًا باقٍ كما هو.</p><ul class="small">${r.errs.slice(0, 30).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; return; }
+    add.disabled = false;
+    out.innerHTML = `<p>صالح مع ما أُضيف سابقًا: ${r.ok.topics} وحدة · ${r.ok.lessons} درسًا · ${r.ok.quizzes} اختبارًا · ${r.ok.questions} سؤالًا · ${r.ok.resources} مصدرًا. غير منشور: لم يُكتب شيء على الموقع. اضغط «أضف إلى الملف» لتثبيته في الملف.</p>`;
   };
   const resetFields = () => {
     for (const id of ['cf-ntid', 'cf-ntname', 'cf-lid', 'cf-ltitle', 'cf-lsum', 'cf-lpts', 'cf-lterms', 'cf-lex', 'cf-lreq', 'cf-lrefs', 'cf-qid', 'cf-qtitle', 'cf-rid', 'cf-rtitle', 'cf-rorg', 'cf-rtype', 'cf-rlang', 'cf-rurl', 'cf-rdesc', 'cf-rlic', 'cf-rdate']) el.querySelector('#' + id).value = '';
     qs.innerHTML = ''; addQ();
     // وحدات أُضيفت إلى الملف تظهر خيارًا للدرس التالي
     let og = el.querySelector('#cf-accopts'); if (!og) { og = document.createElement('optgroup'); og.id = 'cf-accopts'; og.label = 'وحدات أُضيفت إلى الملف'; topicSel.appendChild(og); }
-    og.innerHTML = acc.topics.map(t => `<option value="${esc(t.subjectId + '|' + t.topic.id)}">${esc(t.topic.name)}</option>`).join('');
+    og.innerHTML = queue.topics.map(t => `<option value="${esc(t.subjectId + '|' + t.topic.id)}">${esc(t.topic.name)}</option>`).join('');
   };
-  add.onclick = () => { if (!last) return; acc = last; last = null; add.disabled = true; refreshAcc(); resetFields(); out.innerHTML = '<p>أُضيف إلى الملف. يمكنك ملء درس آخر أو تنزيل الملف.</p>'; };
-  dl.onclick = () => { if (acc) download('distinct-new-content-NOT-PUBLISHED.json', acc); };
+  add.onclick = () => { if (!queue.add()) return; add.disabled = true; refreshAcc(); resetFields(); out.innerHTML = '<p>أُضيف إلى الملف. يمكنك ملء درس آخر أو تنزيل الملف.</p>'; };
+  dl.onclick = () => { if (queue.file) download('distinct-new-content-NOT-PUBLISHED.json', queue.file); };
 }
 
 export async function renderContentTab(el, { toast = () => {}, fetchJson } = {}) {
