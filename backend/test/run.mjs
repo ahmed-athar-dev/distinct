@@ -35,7 +35,7 @@ const t = (name, cond, extra = '') => { cond ? pass++ : fail++; console.log(`${c
   r = await call(worker, env, 'POST', '/api/auth/login', { body: { email: 'a@test.ps', password: 'password123' } });
   t('5 fails lock out even correct password (429)', r.status === 429);
   // lift lock manually (simulate time passing)
-  await env.DB.prepare('DELETE FROM login_attempts WHERE email=?').bind('a@test.ps').run();
+  await env.DB.prepare('DELETE FROM login_throttle').run();
   r = await call(worker, env, 'POST', '/api/auth/login', { body: { email: 'a@test.ps', password: 'password123' } });
   t('login ok after lock cleared', r.status === 200 && r.data.token);
   const token = r.data.token;
@@ -206,7 +206,7 @@ const t = (name, cond, extra = '') => { cond ? pass++ : fail++; console.log(`${c
 
 // ---------- admin: users management ----------
 {
-  const env = makeEnv();
+  const env = makeEnv(); env.OWNER_EMAIL = 'owner@test.ps';
   const ra = await call(worker, env, 'POST', '/api/auth/register', { body: { email: 'owner@test.ps', password: 'password123', name: 'المالك' } });
   const rb = await call(worker, env, 'POST', '/api/auth/register', { body: { email: 's@test.ps', password: 'password123', name: 'طالب' } });
   let r;
@@ -217,8 +217,10 @@ const t = (name, cond, extra = '') => { cond ? pass++ : fail++; console.log(`${c
   t('admin lists users without hashes', r.status === 200 && r.data.users.length === 2 && !JSON.stringify(r.data).includes('pass_hash') && !JSON.stringify(r.data).includes('salt'));
   r = await call(worker, env, 'POST', '/api/admin/users/role', { token: ra.data.token, body: { email: 's@test.ps', role: 'admin' } });
   t('grant admin works', r.status === 200);
-  r = await call(worker, env, 'GET', '/api/admin/users', { token: rb.data.token });
-  t('newly admin user reaches admin route', r.status === 200);
+  t('role change revokes target sessions', (await call(worker, env, 'GET', '/api/me', { token: rb.data.token })).status === 401);
+  const rb2 = await call(worker, env, 'POST', '/api/auth/login', { body: { email: 's@test.ps', password: 'password123' } });
+  r = await call(worker, env, 'GET', '/api/admin/users', { token: rb2.data.token });
+  t('newly admin user reaches admin route after re-login', r.status === 200);
   r = await call(worker, env, 'POST', '/api/admin/users/role', { token: ra.data.token, body: { email: 'owner@test.ps', role: 'student' } });
   t('self role change refused 400', r.status === 400);
   r = await call(worker, env, 'POST', '/api/admin/users/role', { token: ra.data.token, body: { email: 's@test.ps', role: 'superadmin' } });
