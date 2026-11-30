@@ -93,7 +93,8 @@ export function validateCandidate(cur, quizzes, cand, resources) {
     if (!r || typeof r !== 'object') { e('مصدر غير صالح'); continue; }
     if (!ID_RE.test(id || '')) e(`مصدر ${id}: معرّف غير صالح`);
     else if (resIds.has(id)) e(`مصدر ${id}: المعرّف موجود (لا استبدال)`);
-    for (const k of ['title', 'org', 'type', 'language', 'description', 'license']) if (typeof r[k] !== 'string' || r[k].trim().length < 3) e(`مصدر ${id}: الحقل ${k} ناقص`);
+    const RF = { title: 'العنوان', org: 'الجهة', type: 'النوع', language: 'اللغة', description: 'الوصف', license: 'الترخيص' };
+    for (const k of Object.keys(RF)) if (typeof r[k] !== 'string' || r[k].trim().length < 3) e(`مصدر ${id}: حقل ${RF[k]} ناقص`);
     if (typeof r.url !== 'string' || !/^https:\/\/[^\s/]+\.[^\s/]+/.test(r.url)) e(`مصدر ${id}: الرابط يجب أن يكون https صالحًا`);
     if (!['fetched', 'index-confirmed'].includes(r.verified)) e(`مصدر ${id}: حالة التحقق يجب أن تكون fetched أو index-confirmed بعد فتح الرابط فعلًا`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(r.verified_at || '')) e(`مصدر ${id}: تاريخ التحقق مطلوب بصيغة YYYY-MM-DD`);
@@ -408,4 +409,4 @@ export async function renderContentTab(el, { toast = () => {}, fetchJson } = {})
     box.innerHTML = `<p>صالحة: ${(patch.edits || []).length} تعديل حقول · ${(patch.order || []).length} ترتيب وحدة. <strong>غير منشورة:</strong> لم يُكتب شيء على الموقع، وعدد الدروس والمعرّفات كما هي.</p><button class="btn sm" id="cms-pdl">تنزيل المنهاج المعدّل (غير منشور)</button>`;
     box.querySelector('#cms-pdl').onclick = () => download('distinct-curriculum-PATCHED-NOT-PUBLISHED.json', { published: false, notice: 'نسخة غير منشورة للمراجعة فقط. لا تغيّر الموقع.', curriculum: r.result });
   };
-               }
+}
