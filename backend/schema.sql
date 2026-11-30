@@ -113,3 +113,19 @@ CREATE TABLE IF NOT EXISTS message_reports (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_msgreports_status ON message_reports(status);
+
+-- security-v1 (additive): أقفال الدخول لكل (IP, بريد) ولكل IP، وسجل تدقيق الإدارة
+CREATE TABLE IF NOT EXISTS login_throttle (
+  k TEXT PRIMARY KEY,
+  fails INTEGER NOT NULL DEFAULT 0,
+  locked_until TEXT
+);
+CREATE TABLE IF NOT EXISTS admin_audit (
+  id TEXT PRIMARY KEY,
+  actor_id TEXT,
+  actor_email TEXT NOT NULL,
+  action TEXT NOT NULL,
+  target_email TEXT NOT NULL DEFAULT '',
+  detail TEXT NOT NULL DEFAULT '',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
