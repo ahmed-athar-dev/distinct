@@ -96,11 +96,18 @@ if (results.length) {
   } else {
     const qz = await getQuizzes();
     const quizTitle = { __custom__: 'اختبار مخصص' };
-    const qDiff = {};
+    // الصعوبة تُحسب بنطاق الاختبار نفسه: بعض معرّفات الأسئلة القديمة مشتركة بين اختبارين بصعوبتين مختلفتين.
+    const qDiffByQuiz = {}, qDiffAll = {};
     for (const q of qz.quizzes) {
       quizTitle[q.id] = q.title;
-      for (const question of q.questions) { qDiff[question.id] = question.difficulty || 2; }
+      const m = qDiffByQuiz[q.id] = {};
+      for (const question of q.questions) {
+        const d = question.difficulty || 2;
+        m[question.id] = d;
+        (qDiffAll[question.id] ||= new Set()).add(d);
+      }
     }
+    let unclassified = 0;
     const pct = (x) => x.total ? Math.round((x.score / x.total) * 100) : 0;
     const sorted = results.slice().sort((a, b) => (a.at || '').localeCompare(b.at || ''));
 
@@ -134,7 +141,13 @@ if (results.length) {
     const DIFFS = { 1: 'سهل', 2: 'متوسط', 3: 'صعب' };
     const byDiff = {};
     for (const x of results) for (const a of (x.answers || [])) {
-      const d = qDiff[String(a.qId).replace(/^custom-/, '')];
+      let d = (qDiffByQuiz[x.quizId] || {})[a.qId];
+      if (!d) {
+        // محاولة اختبار مخصص: المعرّف بادئته custom-. يُصنَّف فقط إن كان لمعرّفه صعوبة واحدة في كل البنك.
+        const base = String(a.qId).replace(/^custom-/, ''), set = qDiffAll[base];
+        if (set && set.size === 1) d = [...set][0];
+        else if (set && set.size > 1) { unclassified++; continue; }
+      }
       if (!d) continue;
       const slot = byDiff[d] ||= { ok: 0, n: 0 };
       slot.n++; if (a.correct) slot.ok++;
@@ -143,6 +156,7 @@ if (results.length) {
       <div class="between" style="padding:8px 0;border-bottom:1px solid var(--border)">
         <span>${DIFFS[d]}</span><span class="muted">${s.ok}/${s.n} · ${Math.round((s.ok / s.n) * 100)}%</span>
       </div>`).join('');
+    const unclassifiedNote = unclassified ? `<p class="muted small" id="diff-unclassified" style="margin-top:8px">لم تُصنَّف ${unclassified} إجابة حسب الصعوبة لأنها من اختبار مخصص ومعرّف سؤالها مشترك بين سؤالين بصعوبتين مختلفتين.</p>` : '';
 
     // إشارة التحسن: آخر 3 مقابل السابقة 3
     let deltaHtml = '';
@@ -163,7 +177,7 @@ if (results.length) {
         ${deltaHtml}
         <div class="card" style="margin-bottom:14px"><h4 style="margin:0 0 6px">الأداء حسب المادة</h4>${subjRows || '<p class="muted small">لا بيانات.</p>'}</div>
         <div class="card" style="margin-bottom:14px"><h4 style="margin:0 0 12px">الاتجاه الزمني — آخر ${last10.length} سجلات</h4>${trendRows}</div>
-        ${diffRows ? `<div class="card"><h4 style="margin:0 0 6px">الدقة حسب مستوى الصعوبة</h4>${diffRows}</div>` : ''}
+        ${diffRows ? `<div class="card"><h4 style="margin:0 0 6px">الدقة حسب مستوى الصعوبة</h4>${diffRows}${unclassifiedNote}</div>` : ''}
         <p class="muted small" style="margin-top:12px">التقسيم مقترح بانتظار الاعتماد. البوابة هنا للمعاينة فقط: بياناتك على جهازك ولا يحميها فحص الواجهة؛ الحماية الفعلية للمزايا المدفوعة تتطلب تقديمها من الخادم حسب الخطة.</p>
       </div>`;
   }
