@@ -86,6 +86,30 @@ function addMsg(text, who) {
   return d;
 }
 
+// مصادر الجواب: دروس Distinct الفعلية فقط كما أعادها الخادم، أو بيان صريح بأن الجواب عام وغير موثّق من المنهاج
+function addSources(el, d) {
+  const box = document.createElement('div');
+  box.className = 'muted';
+  box.style.cssText = 'margin-top:8px;font-size:.88rem';
+  if (d.grounded && Array.isArray(d.sources) && d.sources.length) {
+    box.appendChild(document.createTextNode('دروس Distinct المستخدمة في الجواب: '));
+    d.sources.forEach((s, i) => {
+      if (i) box.appendChild(document.createTextNode('، '));
+      const a = document.createElement('a');
+      a.href = 'lesson.html?lesson=' + encodeURIComponent(s.id);
+      a.textContent = s.title;
+      box.appendChild(a);
+    });
+    box.appendChild(document.createElement('br'));
+    box.appendChild(document.createTextNode('قارن الجواب بنص الدرس. المدرس قد يخطئ.'));
+  } else {
+    box.textContent = d.retrieval === false
+      ? 'تعذر البحث في دروس Distinct الآن، فهذا جواب عام غير موثّق من المنهاج.'
+      : 'لا يوجد درس مطابق في Distinct، فهذا جواب عام غير موثّق من المنهاج. تحقق منه من كتابك.';
+  }
+  el.appendChild(box);
+}
+
 async function enableLive() {
   // إخفاء إشعار «قيد التفعيل» عندما تتوفر الخدمة فعلًا
   const notice = document.getElementById('tutor-notice');
@@ -102,7 +126,7 @@ async function enableLive() {
     addMsg(q, 'user');
     const pending = addMsg('يكتب المدرس…', 'ai');
     const r = await api.tutor(q, MODES[mode]);
-    if (r.status === 200 && r.data?.answer) pending.textContent = r.data.answer;
+    if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; addSources(pending, r.data); }
     else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
   });
