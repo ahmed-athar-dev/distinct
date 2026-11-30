@@ -1101,7 +1101,322 @@
        "icon": "graduation-cap",
        "color": "#06B6D4",
        "color2": "#6366F1",
-       "topics": []
+       "topics": [
+        {
+         "id": "top-en12-grammar",
+         "name": "قواعد اللغة حسب وحدات كتاب الطالب",
+         "lessons": [
+          {
+           "id": "les-en12-u1",
+           "title": "الوحدة 1: الأزمنة الحاضرة والأفعال الساكنة",
+           "minutes": 25,
+           "requires": [],
+           "summary": "نستعمل المضارع البسيط للأفعال المتكررة والحقائق العامة، والمضارع المستمر لما يجري الآن أو لتغير لم ينتهِ بعد. بعض الأفعال تصف حالة لا فعلًا، مثل know وlike وwant، فلا تأتي عادة في الزمن المستمر. والمضارع التام يربط الماضي بالحاضر، والتام المستمر يركز على نشاط بدأ في الماضي ويستمر حتى الآن.",
+           "points": [
+            "المضارع البسيط: عادات وأفعال متكررة وحقائق عامة، مثل `Water boils at 100 degrees Celsius.`",
+            "المضارع المستمر: فعل جارٍ الآن أو تغير مستمر، مثل `Prices are getting higher.`",
+            "الأفعال الساكنة (stative) مثل know وlike وwant وbelieve لا تأتي عادة في الزمن المستمر.",
+            "think وhave وlook تغيّر معناها: إن كانت حالة فهي ساكنة، وإن كانت فعلًا جاز المستمر.",
+            "المضارع التام `have/has + past participle` لتجربة أو نتيجة مهمة الآن، والتام المستمر `have/has been + -ing` لنشاط بدأ ولم ينتهِ."
+           ],
+           "terms": [
+            {
+             "t": "stative verb",
+             "d": "فعل يصف حالة لا نشاطًا، ولا يأتي عادة في الزمن المستمر"
+            },
+            {
+             "t": "present perfect continuous",
+             "d": "زمن يركز على نشاط بدأ في الماضي واستمر إلى وقت الكلام"
+            },
+            {
+             "t": "frequency adverb",
+             "d": "ظرف تكرار مثل often وusually"
+            }
+           ],
+           "examples": [
+            "`I know the answer.` صحيحة، أما `I am knowing the answer.` فخطأ لأن know فعل حالة.",
+            "`She has been learning English for three years.` النشاط بدأ قبل ثلاث سنوات ولم ينتهِ.",
+            "`I am having lunch now.` فعل have هنا بمعنى يتناول، فجاز المستمر. `I have a bike.` بمعنى أملك، فلا يأتي مستمرًا."
+           ],
+           "reviewStatus": "original-intro",
+           "refs": [
+            "res-moe-g12-english"
+           ]
+          },
+          {
+           "id": "les-en12-u2",
+           "title": "الوحدة 2: المصدر مع to وصيغة -ing",
+           "minutes": 25,
+           "requires": [
+            "les-en12-u1"
+           ],
+           "summary": "بعض الأفعال تُتبع بمصدر مع to مثل advise وwant وask وtell، ويقع المفعول به بين الفعل والمصدر. ونستعمل المصدر مع to للتعبير عن الغرض. وبعض الأفعال تُتبع بصيغة -ing مثل enjoy وlike. وبعد حروف الجر مثل in وby نستعمل صيغة -ing دائمًا.",
+           "points": [
+            "بعد advise وwant وask وtell: مفعول به ثم `to + verb`، مثل `She told us to wait.`",
+            "الغرض يُعبَّر عنه بـ `to + verb`، مثل `I saved money to buy a laptop.`",
+            "بعد enjoy وlike نستعمل صيغة -ing.",
+            "بعد حرف الجر نستعمل -ing دائمًا، مثل `by studying` و`in learning`."
+           ],
+           "terms": [
+            {
+             "t": "infinitive",
+             "d": "صيغة الفعل مع to، مثل to study"
+            },
+            {
+             "t": "-ing form",
+             "d": "صيغة الفعل المنتهية بـ ing، مثل studying"
+            },
+            {
+             "t": "object",
+             "d": "المفعول به، يأتي هنا بين الفعل والمصدر"
+            }
+           ],
+           "examples": [
+            "`The teacher advised us to revise.` المفعول us بين advise والمصدر.",
+            "`He passed by working hard.` بعد by جاءت working.",
+            "`They enjoy playing chess.` بعد enjoy جاءت playing."
+           ],
+           "reviewStatus": "original-intro",
+           "refs": [
+            "res-moe-g12-english"
+           ]
+          },
+          {
+           "id": "les-en12-u3",
+           "title": "الوحدة 3: الأزمنة الماضية معًا",
+           "minutes": 25,
+           "requires": [
+            "les-en12-u2"
+           ],
+           "summary": "في القصص نستعمل أكثر من زمن ماضٍ لنبيّن العلاقة بين الأحداث. الماضي البسيط يحكي الأحداث الرئيسية. الماضي المستمر يصف فعلًا كان جاريًا عندما وقع حدث آخر. والماضي التام يدل على فعل اكتمل قبل حدث ماضٍ آخر.",
+           "points": [
+            "الماضي البسيط `arrived` و`went`: أحداث مكتملة تحكي القصة.",
+            "الماضي المستمر `was/were + -ing`: فعل كان جاريًا وقت حدث آخر.",
+            "الماضي التام `had + past participle`: فعل اكتمل قبل فعل ماضٍ آخر.",
+            "في الجمل الطويلة يقوم الماضي البسيط بالدور الرئيسي، وتعطي الأزمنة الأخرى خلفية للحدث."
+           ],
+           "terms": [
+            {
+             "t": "past simple",
+             "d": "زمن للأحداث المكتملة في الماضي"
+            },
+            {
+             "t": "past continuous",
+             "d": "زمن لفعل كان جاريًا في الماضي"
+            },
+            {
+             "t": "past perfect",
+             "d": "زمن لفعل اكتمل قبل فعل ماضٍ آخر"
+            }
+           ],
+           "examples": [
+            "`The lights went out while we were watching a film.` المشاهدة كانت جارية، وانقطاع الضوء هو الحدث الذي وقع.",
+            "`When Lina called, I was cooking.` الطبخ كان جاريًا وقت الاتصال.",
+            "`He had left before I arrived.` المغادرة اكتملت أولًا."
+           ],
+           "reviewStatus": "original-intro",
+           "refs": [
+            "res-moe-g12-english"
+           ]
+          },
+          {
+           "id": "les-en12-u4",
+           "title": "الوحدة 4: الأفعال الناقصة للاحتمال والمستقبل",
+           "minutes": 25,
+           "requires": [
+            "les-en12-u3"
+           ],
+           "summary": "نستعمل might وmay وcould للدلالة على أن الشيء ممكن، ونستعمل will وwon't عندما نكون متأكدين من حدث مستقبلي. إضافة probably تجعل will أقل يقينًا، وإضافة well تجعل could وmight وmay أقوى. ولا نستعمل couldn't في النفي عن الاحتمال لأن معناها الآخر هو لم يستطع. وللمستقبل أشكال أخرى: المضارع المستمر لما هو مرتب بالتأكيد، وgoing to عند وجود دليل أو نية.",
+           "points": [
+            "might وmay وcould: شيء ممكن، مثل `We might be late.`",
+            "will وwon't: تنبؤ واثق بحدث مستقبلي.",
+            "probably مع will تجعل المعنى أقل يقينًا.",
+            "لا نستعمل couldn't لنفي الاحتمال، ونستعمل might not أو may not.",
+            "المضارع المستمر لمواعيد مرتبة، وgoing to عند وجود دليل أو نية."
+           ],
+           "terms": [
+            {
+             "t": "modal verb",
+             "d": "فعل ناقص مثل might وmay وcould وwill"
+            },
+            {
+             "t": "probability",
+             "d": "درجة احتمال وقوع الشيء"
+            },
+            {
+             "t": "arrangement",
+             "d": "ترتيب مسبق لحدث مستقبلي"
+            }
+           ],
+           "examples": [
+            "`The traffic might delay us.` احتمال لا يقين فيه.",
+            "`I'm meeting my tutor on Friday at four.` موعد مرتب.",
+            "`Look at those dark clouds. It's going to rain.` توقع بسبب دليل."
+           ],
+           "reviewStatus": "original-intro",
+           "refs": [
+            "res-moe-g12-english"
+           ]
+          },
+          {
+           "id": "les-en12-u5",
+           "title": "الوحدة 5: الأسئلة المباشرة وغير المباشرة والذيول",
+           "minutes": 25,
+           "requires": [
+            "les-en12-u4"
+           ],
+           "summary": "في السؤال المباشر يأتي الفاعل بعد الفعل المساعد. وعند نقل السؤال يأتي الفاعل قبل الفعل كما في الجملة العادية، ولا نضع علامة استفهام. وإذا لم يكن في السؤال الأصلي كلمة استفهام نستعمل if أو whether. وفي ذيل السؤال يكون الذيل منفيًا بعد جملة مثبتة ومثبتًا بعد جملة منفية. والأسئلة المنفية تعبّر عادة عن شك أو غضب أو مفاجأة.",
+           "points": [
+            "سؤال مباشر: `Where is the library?` والفاعل بعد الفعل.",
+            "سؤال منقول: `She asked where the library was.` الفاعل قبل الفعل وبلا علامة استفهام.",
+            "سؤال بلا كلمة استفهام يُنقل بـ if أو whether.",
+            "ذيل السؤال: جملة مثبتة يتبعها ذيل منفي، وجملة منفية يتبعها ذيل مثبت.",
+            "مع be والأفعال المساعدة والناقصة نكرر الفعل نفسه في الذيل، وغير ذلك نستعمل do أو does أو did."
+           ],
+           "terms": [
+            {
+             "t": "direct question",
+             "d": "سؤال مباشر يبدأ بفعل مساعد أو كلمة استفهام"
+            },
+            {
+             "t": "reported question",
+             "d": "سؤال منقول داخل جملة خبرية"
+            },
+            {
+             "t": "question tag",
+             "d": "سؤال قصير في نهاية الجملة لطلب التأكيد"
+            }
+           ],
+           "examples": [
+            "`He plays football, doesn't he?` الجملة مثبتة فالذيل منفي.",
+            "`You haven't finished, have you?` الجملة منفية فالذيل مثبت.",
+            "`They asked if I had enjoyed the trip.` سؤال بلا كلمة استفهام فاستُعملت if."
+           ],
+           "reviewStatus": "original-intro",
+           "refs": [
+            "res-moe-g12-english"
+           ]
+          },
+          {
+           "id": "les-en12-u6",
+           "title": "الوحدة 6: نقل النصائح والأوامر والجمل السببية",
+           "minutes": 25,
+           "requires": [
+            "les-en12-u5"
+           ],
+           "summary": "ننقل الأوامر والتعليمات بالفعل tell، وننقل النصيحة السلبية بالفعل warn. بعد tell وadvise وwarn يأتي مفعول به ثم مصدر مع to، وتوضع not بين المفعول والمصدر. وبعد advise وwarn يمكن استعمال against مع صيغة -ing. أما التركيب السببي `have/get + object + past participle` فيدل على عمل يقوم به شخص آخر من أجلنا.",
+           "points": [
+            "tell وadvise وwarn تُتبع بمفعول به ثم `to + verb`.",
+            "النفي: `told us not to touch`، فـ not بين المفعول والمصدر.",
+            "بعد advise وwarn يمكن قول `against + -ing`، مثل `warned me against driving fast.`",
+            "الجملة السببية: `have/get + something + past participle`، مثل `I had my car repaired.`",
+            "في الجملة السببية ننسب العمل لشخص آخر يقوم به لأجلنا."
+           ],
+           "terms": [
+            {
+             "t": "reported speech",
+             "d": "نقل كلام شخص دون ذكر عبارته الحرفية"
+            },
+            {
+             "t": "causative",
+             "d": "تركيب يدل على أن شخصًا آخر ينفّذ العمل لأجلنا"
+            },
+            {
+             "t": "past participle",
+             "d": "التصريف الثالث للفعل، مثل repaired وwritten"
+            }
+           ],
+           "examples": [
+            "`The electrician warned us not to touch the wires.`",
+            "`She advised him against spending all his savings.`",
+            "`We had the house painted.` لم نقم نحن بالدهان."
+           ],
+           "reviewStatus": "original-intro",
+           "refs": [
+            "res-moe-g12-english"
+           ]
+          },
+          {
+           "id": "les-en12-u7",
+           "title": "الوحدة 7: الأمنيات والندم في الماضي",
+           "minutes": 25,
+           "requires": [
+            "les-en12-u6"
+           ],
+           "summary": "للتعبير عن أمنية لشيء فعلناه خطأ نستعمل wish مع الماضي التام. ونستعمل regret مع صيغة -ing للمعنى نفسه، ونضع not قبل صيغة -ing في النفي. ولانتقاد فعل ماضٍ نستعمل `should/shouldn't have + past participle`.",
+           "points": [
+            "`wish + past perfect`: `I wish I had studied harder.`",
+            "`regret + -ing`: `He regrets refusing the offer.`",
+            "النفي: `She regrets not spending more time with her family.`",
+            "`should have + past participle`: كان عليك أن تفعل ولم تفعل.",
+            "`shouldn't have + past participle`: فعلت شيئًا ما كان ينبغي فعله."
+           ],
+           "terms": [
+            {
+             "t": "regret",
+             "d": "يندم، وتتبعها صيغة -ing للتعبير عن ندم على فعل ماضٍ"
+            },
+            {
+             "t": "wish",
+             "d": "يتمنى، ومع الماضي التام تعبّر عن أمنية بشأن الماضي"
+            },
+            {
+             "t": "criticise",
+             "d": "ينتقد"
+            }
+           ],
+           "examples": [
+            "`I wish I had listened to my coach.`",
+            "`He regrets leaving school early.`",
+            "`You shouldn't have shouted at him.` فيها انتقاد لما حدث."
+           ],
+           "reviewStatus": "original-intro",
+           "refs": [
+            "res-moe-g12-english"
+           ]
+          },
+          {
+           "id": "les-en12-u8",
+           "title": "الوحدة 8: الأفعال وحروف الجر والأفعال الناقصة في الماضي",
+           "minutes": 25,
+           "requires": [
+            "les-en12-u7"
+           ],
+           "summary": "بعض الأفعال تُتبع دائمًا بحرف جر ثابت مثل insist on وobject to وlook forward to. وبعد حرف الجر نستعمل صيغة -ing. وبعض أدوات الربط تحتوي حرف جر أو تعمل مثله فتتبعها -ing أيضًا. وللإشارة إلى الماضي مع الأفعال الناقصة نضيف `have + past participle`، فتدل must have على استنتاج منطقي، وcould have على إمكان لم يحدث، وshould have على أمر مهم لم نفعله.",
+           "points": [
+            "`insist on` وobject to وlook forward to: فعل مع حرف جر ثابت.",
+            "بعد حرف الجر نستعمل -ing، مثل `looking forward to seeing you`.",
+            "أدوات ربط مثل apart from وdespite تتبعها -ing أيضًا.",
+            "`must have + past participle`: استنتاج منطقي عن الماضي.",
+            "`could have` إمكان لم يحدث، وshould have أمر مهم لم نفعله."
+           ],
+           "terms": [
+            {
+             "t": "preposition",
+             "d": "حرف جر مثل on وto وfrom"
+            },
+            {
+             "t": "linking word",
+             "d": "أداة ربط بين جملتين أو فكرتين"
+            },
+            {
+             "t": "past modal",
+             "d": "فعل ناقص + have + اسم المفعول للإشارة إلى الماضي"
+            }
+           ],
+           "examples": [
+            "`They insisted on paying for dinner.`",
+            "`Apart from being a bit cold, the room was fine.`",
+            "`He wasn't at school. He must have been ill.` استنتاج عن الماضي."
+           ],
+           "reviewStatus": "original-intro",
+           "refs": [
+            "res-moe-g12-english"
+           ]
+          }
+         ]
+        }
+       ]
       },
       {
        "id": "subj-tech-twj",
@@ -3408,8 +3723,7 @@
            "points": [
             "الإضافة تتم من النهاية والسحب من البداية.",
             "العنصر المسحوب هو أقدم عنصر في الطابور.",
-            "مثال من الحياة: الانتظار أمام شباك، يُخدم أول الواصلين أولًا.",
-            "`deque` مصممة لإضافة وسحب سريعين من الطرفين."
+            "مثال من الحياة: الانتظار أمام شباك، يُخدم أول الواصلين أولًا.",            "`deque` مصممة لإضافة وسحب سريعين من الطرفين."
            ],
            "terms": [
             {
