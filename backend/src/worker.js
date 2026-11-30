@@ -33,6 +33,32 @@ async function sha256(text) { return b64(await crypto.subtle.digest('SHA-256', e
 async function sameSecret(a, b) { return (await sha256(a)) === (await sha256(b)); }
 const uuid = () => crypto.randomUUID();
 
+// HMAC-SHA256 (سر IP_SALT يُضبط كسرّ في Cloudflare؛ عند غيابه نستعمل وسمًا ثابتًا أضعف لكنه يعمل)
+async function hmacB64(secret, text) {
+  const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return b64(await crypto.subtle.sign('HMAC', key, enc.encode(text)));
+}
+async function ipKey(request, env) {
+  return hmacB64(env.IP_SALT || 'distinct-ip-v1', request.headers.get('cf-connecting-ip') || 'unknown');
+}
+// حساب المالك يُحدد بمتغير OWNER_EMAIL فقط. عند غيابه تُغلق عمليات تغيير/حذف المشرفين (فشل مغلق).
+const ownerEmail = env => (env.OWNER_EMAIL || '').trim().toLowerCase();
+const isOwner = (u, env) => !!ownerEmail(env) && u.email === ownerEmail(env);
+async function audit(env, actor, action, target, detail = '') {
+  await env.DB.prepare('INSERT INTO admin_audit (id, actor_id, actor_email, action, target_email, detail) VALUES (?,?,?,?,?,?)')
+    .bind(uuid(), actor.id, actor.email, action, target || '', String(detail).slice(0, 300)).run();
+}
+const DUMMY_SALT = 'AAAAAAAAAAAAAAAAAAAAAA==';
+const LOGIN_PAIR_MAX = 5, LOGIN_IP_MAX = 20, LOGIN_LOCK_MIN = 15;
+async function throttleRow(env, k) { return env.DB.prepare('SELECT fails, locked_until FROM login_throttle WHERE k = ?').bind(k).first(); }
+async function throttleFail(env, k, max) {
+  const att = await throttleRow(env, k);
+  const fails = (att?.fails || 0) + 1;
+  const lock = fails >= max ? new Date(Date.now() + LOGIN_LOCK_MIN * 60000).toISOString() : null;
+  await env.DB.prepare(`INSERT INTO login_throttle (k, fails, locked_until) VALUES (?,?,?)
+    ON CONFLICT(k) DO UPDATE SET fails=excluded.fails, locked_until=excluded.locked_until`).bind(k, fails, lock).run();
+}
+
 // تحقق صارم: يجب أن تكون سلسلة نصية بالطول المطلوب — لا coercion ولا 500
 const asStr = (v, max) => (typeof v === 'string' && v.length >= 1 && v.length <= max) ? v : null;
 
@@ -66,17 +92,13 @@ async function issueSession(env, user) {
   return { token, user: { id: user.id, email: user.email, name: user.name, role: user.role } };
 }
 
-// حد تسجيل الحسابات: لكل IP (مجزأ) 5/ساعة، وللمشروع كله 50/يوم — يفشل مغلقًا
+// حد تسجيل الحسابات: لكل IP (HMAC) 5 محاولات/ساعة. السقف اليومي العام (50) يُحسب على التسجيلات الناجحة فقط،
+// فلا يستطيع طرف واحد استنفاده بمحاولات فاشلة. يفشل مغلقًا.
 async function registrationAllowed(request, env) {
-  const ip = request.headers.get('cf-connecting-ip') || 'unknown';
-  const ih = await sha256(ip);
+  const ih = await ipKey(request, env);
   const day = new Date().toISOString().slice(0, 10);
-  const g = await env.DB.prepare(
-    `INSERT INTO reg_daily (day, count) VALUES (?, 1)
-     ON CONFLICT(day) DO UPDATE SET count = count + 1
-     WHERE (SELECT count FROM reg_daily WHERE day = ?) < 50
-     RETURNING count`).bind(day, day).first().catch(() => null);
-  if (!g) return false;
+  const g = await env.DB.prepare('SELECT count FROM reg_daily WHERE day = ?').bind(day).first().catch(() => ({ count: 1e9 }));
+  if ((g?.count || 0) >= 50) return false;
   const w = await env.DB.prepare(
     `INSERT INTO reg_ip (ip_hash, count, window_start) VALUES (?, 1, datetime('now'))
      ON CONFLICT(ip_hash) DO UPDATE SET
@@ -85,6 +107,10 @@ async function registrationAllowed(request, env) {
      WHERE window_start <= datetime('now','-1 hour') OR count < 5
      RETURNING count`).bind(ih).first().catch(() => null);
   return !!w;
+}
+async function countRegistration(env) {
+  const day = new Date().toISOString().slice(0, 10);
+  await env.DB.prepare(`INSERT INTO reg_daily (day, count) VALUES (?, 1) ON CONFLICT(day) DO UPDATE SET count = count + 1`).bind(day).run();
 }
 
 // حد AI ذرّي: إدراج الاستخدام بشرط العدد في نفس العبارة — لا check-then-act قابل للتسابق
@@ -120,6 +146,7 @@ const routes = {
       await env.DB.prepare('INSERT INTO users (id, email, pass_hash, salt, name) VALUES (?,?,?,?,?)')
         .bind(uuid(), email.toLowerCase(), pass_hash, salt, name.trim()).run();
     } catch { return json(env, { error: 'هذا البريد مسجل مسبقًا' }, 409); }
+    await countRegistration(env);
     const user = await env.DB.prepare('SELECT * FROM users WHERE email = ?').bind(email.toLowerCase()).first();
     return json(env, await issueSession(env, user));
   },
@@ -128,20 +155,52 @@ const routes = {
     const email = asStr(body.email, 254), password = asStr(body.password, 200);
     if (!email || !password) return json(env, { error: 'بيانات الدخول غير صحيحة' }, 401);
     const em = email.toLowerCase();
-    const att = await env.DB.prepare('SELECT fails, locked_until FROM login_attempts WHERE email = ?').bind(em).first();
-    if (att?.locked_until && att.locked_until > new Date().toISOString())
+    const ih = await ipKey(request, env);
+    const kPair = `p:${ih}:${em}`, kIp = `i:${ih}`;
+    const now = new Date().toISOString();
+    const [aPair, aIp] = await Promise.all([throttleRow(env, kPair), throttleRow(env, kIp)]);
+    if ((aPair?.locked_until && aPair.locked_until > now) || (aIp?.locked_until && aIp.locked_until > now))
       return json(env, { error: 'محاولات كثيرة — أعد المحاولة بعد 15 دقيقة' }, 429);
     const user = await env.DB.prepare('SELECT * FROM users WHERE email = ?').bind(em).first();
-    const pass_hash = user ? await hashPassword(password, user.salt) : '';
+    const pass_hash = await hashPassword(password, user ? user.salt : DUMMY_SALT);
     if (!user || pass_hash !== user.pass_hash) {
-      const fails = (att?.fails || 0) + 1;
-      const lock = fails >= 5 ? new Date(Date.now() + 15 * 60000).toISOString() : null;
-      await env.DB.prepare(`INSERT INTO login_attempts (email, fails, locked_until) VALUES (?,?,?)
-        ON CONFLICT(email) DO UPDATE SET fails=excluded.fails, locked_until=excluded.locked_until`).bind(em, fails, lock).run();
+      await throttleFail(env, kPair, LOGIN_PAIR_MAX);
+      await throttleFail(env, kIp, LOGIN_IP_MAX);
       return json(env, { error: 'بيانات الدخول غير صحيحة' }, 401);
     }
-    await env.DB.prepare('DELETE FROM login_attempts WHERE email = ?').bind(em).run();
+    await env.DB.prepare('DELETE FROM login_throttle WHERE k = ?').bind(kPair).run();
+    await env.DB.prepare(`DELETE FROM sessions WHERE user_id = ? AND expires_at <= datetime('now')`).bind(user.id).run();
     return json(env, await issueSession(env, user));
+  },
+  'POST /api/auth/logout-all': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    await env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(u.id).run();
+    return json(env, { ok: true });
+  },
+  'POST /api/auth/password': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const cur = asStr(body.current, 200), next = asStr(body.next, 200);
+    if (!cur || !next || next.length < 8) return json(env, { error: 'كلمة السر الجديدة 8 أحرف على الأقل' }, 400);
+    const row = await env.DB.prepare('SELECT * FROM users WHERE id = ?').bind(u.id).first();
+    if (!row || (await hashPassword(cur, row.salt)) !== row.pass_hash) return json(env, { error: 'كلمة السر الحالية غير صحيحة' }, 403);
+    const salt = b64(crypto.getRandomValues(new Uint8Array(16)));
+    await env.DB.prepare('UPDATE users SET pass_hash = ?, salt = ? WHERE id = ?').bind(await hashPassword(next, salt), salt, u.id).run();
+    await env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(u.id).run();
+    return json(env, await issueSession(env, { ...row, ...u }));
+  },
+  'DELETE /api/me': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    if (u.role === 'admin') return json(env, { error: 'حساب الإدارة لا يُحذف ذاتيًا' }, 403);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const pw = asStr(body.password, 200);
+    const row = await env.DB.prepare('SELECT * FROM users WHERE id = ?').bind(u.id).first();
+    if (!pw || !row || (await hashPassword(pw, row.salt)) !== row.pass_hash) return json(env, { error: 'كلمة السر غير صحيحة' }, 403);
+    await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(u.id).run();
+    return json(env, { ok: true });
   },
   'POST /api/auth/logout': async (request, env) => {
     const auth = request.headers.get('authorization') || '';
@@ -300,6 +359,7 @@ const routes = {
     const exists = await env.DB.prepare('SELECT id FROM users WHERE email = ?').bind(email).first();
     if (!exists) return json(env, { error: 'مستخدم غير موجود' }, 404);
     await env.DB.prepare('UPDATE users SET tier = ? WHERE email = ?').bind(tier, email).run();
+    await audit(env, u, 'tier', email, tier);
     return json(env, { ok: true });
   },
   'POST /api/admin/users/role': async (request, env) => {
@@ -309,7 +369,17 @@ const routes = {
     const email = asStr(body.email, 254), role = asStr(body.role, 20);
     if (!email || !['student', 'admin'].includes(role)) return json(env, { error: 'غير صالح' }, 400);
     if (email.toLowerCase() === u.email) return json(env, { error: 'لا يمكن تغيير دورك بنفسك' }, 400);
-    await env.DB.prepare('UPDATE users SET role = ? WHERE email = ?').bind(role, email.toLowerCase()).run();
+    const target = await env.DB.prepare('SELECT id, email, role FROM users WHERE email = ?').bind(email.toLowerCase()).first();
+    if (!target) return json(env, { error: 'مستخدم غير موجود' }, 404);
+    // تغيير أي دور من/إلى admin للمالك وحده؛ المالك نفسه محمي؛ عند غياب OWNER_EMAIL يُغلق المسار
+    if (role === 'admin' || target.role === 'admin') {
+      if (!ownerEmail(env)) return json(env, { error: 'حساب المالك غير مهيأ' }, 503);
+      if (!isOwner(u, env)) return json(env, { error: 'للمالك فقط' }, 403);
+    }
+    if (target.email === ownerEmail(env)) return json(env, { error: 'حساب المالك محمي' }, 403);
+    await env.DB.prepare('UPDATE users SET role = ? WHERE id = ?').bind(role, target.id).run();
+    await env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(target.id).run();
+    await audit(env, u, 'role', target.email, role);
     return json(env, { ok: true });
   },
   'DELETE /api/admin/users': async (request, env) => {
@@ -319,7 +389,15 @@ const routes = {
     const email = asStr(body.email, 254);
     if (!email) return json(env, { error: 'غير صالح' }, 400);
     if (email.toLowerCase() === u.email) return json(env, { error: 'لا يمكن حذف حسابك بنفسك' }, 400);
-    await env.DB.prepare('DELETE FROM users WHERE email = ?').bind(email.toLowerCase()).run();
+    const target = await env.DB.prepare('SELECT id, email, role FROM users WHERE email = ?').bind(email.toLowerCase()).first();
+    if (!target) return json(env, { error: 'مستخدم غير موجود' }, 404);
+    if (target.role === 'admin') {
+      if (!ownerEmail(env)) return json(env, { error: 'حساب المالك غير مهيأ' }, 503);
+      if (!isOwner(u, env)) return json(env, { error: 'للمالك فقط' }, 403);
+    }
+    if (target.email === ownerEmail(env)) return json(env, { error: 'حساب المالك محمي' }, 403);
+    await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(target.id).run();
+    await audit(env, u, 'delete', target.email, target.role);
     return json(env, { ok: true });
   },
   'GET /api/admin/reports': async (request, env) => {
