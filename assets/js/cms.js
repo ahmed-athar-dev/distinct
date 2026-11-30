@@ -293,7 +293,8 @@ function candidateFormHtml(cur) {
     <h4 style="margin:14px 0 0">مصدر جديد (اختياري)</h4>
     ${fld('cf-rid', 'معرّف المصدر', 'dir="ltr"')}${fld('cf-rtitle', 'العنوان')}${fld('cf-rorg', 'الجهة')}${fld('cf-rtype', 'النوع')}${fld('cf-rlang', 'اللغة')}${fld('cf-rurl', 'الرابط (https فقط)', 'dir="ltr"')}${fld('cf-rdesc', 'الوصف', '', 'textarea')}${fld('cf-rlic', 'الترخيص وشروط الاستخدام كما قرأتها من موقع الجهة', '', 'textarea')}
     <label class="small" style="display:block;margin-top:8px">حالة التحقق<select id="cf-rver" class="input" style="width:100%"><option value="fetched">fetched: فُتح الرابط وطابق العنوان</option><option value="index-confirmed">index-confirmed: أكدته فهارس البحث</option></select></label>${fld('cf-rdate', 'تاريخ التحقق (YYYY-MM-DD)', 'dir="ltr" placeholder="2026-11-30"')}
-    <div style="margin-top:14px"><button class="btn sm" type="button" id="cf-check">فحص النموذج</button> <button class="btn sm ghost" type="button" id="cf-dl" disabled>تنزيل الملف (غير منشور)</button></div>
+    <div style="margin-top:14px"><button class="btn sm" type="button" id="cf-check">فحص النموذج</button> <button class="btn sm ghost" type="button" id="cf-add" disabled>أضف إلى الملف</button> <button class="btn sm ghost" type="button" id="cf-dl" disabled>تنزيل الملف (غير منشور)</button></div>
+    <p class="muted small" id="cf-acc" style="margin-top:8px">الملف فارغ. بعد فحص صالح اضغط «أضف إلى الملف» لإضافة هذا الدرس واختباره، ثم املأ درسًا آخر. الفحص يشمل ما أُضيف سابقًا.</p>
     <div id="cf-out" style="margin-top:10px" aria-live="polite"></div></div>`;
 }
 
@@ -328,15 +329,30 @@ function mountCandidateForm(el, cur, qz, res) {
       resource: { id: g('cf-rid'), title: g('cf-rtitle'), org: g('cf-rorg'), type: g('cf-rtype'), language: g('cf-rlang'), url: g('cf-rurl'), description: g('cf-rdesc'), license: g('cf-rlic'), verified: g('cf-rver'), verified_at: g('cf-rdate') },
     };
   };
+  const add = el.querySelector('#cf-add'), accEl = el.querySelector('#cf-acc');
+  let acc = null;
+  const join = (a, b) => ({ ...b, topics: [...(a ? a.topics : []), ...b.topics], lessons: [...(a ? a.lessons : []), ...b.lessons], quizzes: [...(a ? a.quizzes : []), ...b.quizzes], resources: [...(a ? a.resources : []), ...b.resources] });
+  const counts = c => `${c.topics.length} وحدة · ${c.lessons.length} درسًا · ${c.quizzes.length} اختبارًا · ${c.resources.length} مصدرًا`;
+  const refreshAcc = () => { accEl.textContent = acc ? `في الملف الآن: ${counts(acc)}. غير منشور.` : 'الملف فارغ. بعد فحص صالح اضغط «أضف إلى الملف» لإضافة هذا الدرس واختباره، ثم املأ درسًا آخر. الفحص يشمل ما أُضيف سابقًا.'; dl.disabled = !acc; };
   el.querySelector('#cf-check').onclick = () => {
-    const cand = buildCandidateFromForm(collect());
-    if (!cand.topics.length && !cand.lessons.length && !cand.quizzes.length && !cand.resources.length) { out.innerHTML = '<p style="color:var(--danger,#e05252)">النموذج فارغ.</p>'; dl.disabled = true; last = null; return; }
+    const part = buildCandidateFromForm(collect());
+    last = null; add.disabled = true;
+    if (!part.topics.length && !part.lessons.length && !part.quizzes.length && !part.resources.length) { out.innerHTML = '<p style="color:var(--danger,#e05252)">النموذج فارغ.</p>'; return; }
+    const cand = join(acc, part);
     const m = mergeCandidate(cur, qz, cand, res);
-    if (m.errs.length) { out.innerHTML = `<p style="color:var(--danger,#e05252)">مرفوض: ${m.errs.length} خطأ. لم يُغيَّر شيء.</p><ul class="small">${m.errs.slice(0, 30).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; dl.disabled = true; last = null; return; }
-    last = cand; dl.disabled = false;
-    out.innerHTML = `<p>صالح: ${m.ok.topics} وحدة · ${m.ok.lessons} درسًا · ${m.ok.quizzes} اختبارًا · ${m.ok.questions} سؤالًا · ${m.ok.resources} مصدرًا. غير منشور: لم يُكتب شيء على الموقع.</p>`;
+    if (m.errs.length) { out.innerHTML = `<p style="color:var(--danger,#e05252)">مرفوض: ${m.errs.length} خطأ. لم يُغيَّر شيء.</p><ul class="small">${m.errs.slice(0, 30).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; return; }
+    last = cand; add.disabled = false;
+    out.innerHTML = `<p>صالح مع ما أُضيف سابقًا: ${m.ok.topics} وحدة · ${m.ok.lessons} درسًا · ${m.ok.quizzes} اختبارًا · ${m.ok.questions} سؤالًا · ${m.ok.resources} مصدرًا. غير منشور: لم يُكتب شيء على الموقع. اضغط «أضف إلى الملف» لتثبيته في الملف.</p>`;
   };
-  dl.onclick = () => { if (last) download('distinct-new-content-NOT-PUBLISHED.json', last); };
+  const resetFields = () => {
+    for (const id of ['cf-ntid', 'cf-ntname', 'cf-lid', 'cf-ltitle', 'cf-lsum', 'cf-lpts', 'cf-lterms', 'cf-lex', 'cf-lreq', 'cf-lrefs', 'cf-qid', 'cf-qtitle', 'cf-rid', 'cf-rtitle', 'cf-rorg', 'cf-rtype', 'cf-rlang', 'cf-rurl', 'cf-rdesc', 'cf-rlic', 'cf-rdate']) el.querySelector('#' + id).value = '';
+    qs.innerHTML = ''; addQ();
+    // وحدات أُضيفت إلى الملف تظهر خيارًا للدرس التالي
+    let og = el.querySelector('#cf-accopts'); if (!og) { og = document.createElement('optgroup'); og.id = 'cf-accopts'; og.label = 'وحدات أُضيفت إلى الملف'; topicSel.appendChild(og); }
+    og.innerHTML = acc.topics.map(t => `<option value="${esc(t.subjectId + '|' + t.topic.id)}">${esc(t.topic.name)}</option>`).join('');
+  };
+  add.onclick = () => { if (!last) return; acc = last; last = null; add.disabled = true; refreshAcc(); resetFields(); out.innerHTML = '<p>أُضيف إلى الملف. يمكنك ملء درس آخر أو تنزيل الملف.</p>'; };
+  dl.onclick = () => { if (acc) download('distinct-new-content-NOT-PUBLISHED.json', acc); };
 }
 
 export async function renderContentTab(el, { toast = () => {}, fetchJson } = {}) {
