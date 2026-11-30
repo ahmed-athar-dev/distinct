@@ -32,18 +32,19 @@ else if (!api.loggedIn()) gate('<strong>هذه الصفحة لمالك المن�
 else {
   const me = await api.me();
   if (me.status !== 200) gate('انتهت الجلسة. <a href="account.html">سجّل الدخول مجددًا</a>.');
-  else if (me.data.user.role !== 'admin') gate('هذا الحساب ليس حساب إدارة.', 'lock');
+  else if (!['admin', 'editor'].includes(me.data.user.role)) gate('هذا الحساب ليس حساب إدارة.', 'lock');
   else renderPanel(me.data.user);
 }
 
 async function renderPanel(me) {
+  const isAdmin = me.role === 'admin';
   app.innerHTML = `
     <h2>لوحة الإدارة</h2>
-    <p class="sub">${esc(me.name)} — صلاحيات المالك</p>
+    <p class="sub">${esc(me.name)} — ${isAdmin ? 'صلاحيات المالك' : 'محرر محتوى: مصادر المكتبة وأدوات المحتوى فقط'}</p>
     <div class="row" style="gap:8px;margin-bottom:14px;flex-wrap:wrap">
-      <button class="chip active" data-tab="users">المستخدمون</button>
-      <button class="chip" data-tab="resources">مصادر المكتبة</button>
-      <button class="chip" data-tab="reports">البلاغات</button>
+      ${isAdmin ? '<button class="chip active" data-tab="users">المستخدمون</button>' : ''}
+      <button class="chip ${isAdmin ? '' : 'active'}" data-tab="resources">مصادر المكتبة</button>
+      ${isAdmin ? '<button class="chip" data-tab="reports">البلاغات</button>' : ''}
       <button class="chip" data-tab="content">المحتوى والنسخ الاحتياطي</button>
     </div>
     <div id="panel"></div>`;
@@ -52,7 +53,7 @@ async function renderPanel(me) {
     b.classList.add('active');
     ({ users: tabUsers, resources: tabResources, reports: tabReports, content: () => renderContentTab(document.getElementById('panel'), { toast }) })[b.dataset.tab]();
   });
-  tabUsers();
+  if (isAdmin) tabUsers(); else tabResources();
 }
 
 // ---------- المستخدمون ----------
@@ -68,8 +69,9 @@ async function tabUsers() {
         <div><strong>${esc(u.name)}</strong> <span class="muted small">${esc(u.email)}</span><br>
           <span class="muted small">نتائج: ${u.results_count} · أسئلة مدرس: ${u.ai_count} · منذ ${esc(String(u.created_at).slice(0, 10))}</span></div>
         <div class="row" style="gap:6px">
-          <span class="chip ${u.role === 'admin' ? 'ok' : 'info'} small">${u.role === 'admin' ? 'إدارة' : 'طالب'}</span>
-          <button class="btn sm ghost" data-role="${esc(u.email)}" data-to="${u.role === 'admin' ? 'student' : 'admin'}">${u.role === 'admin' ? 'إزالة الإدارة' : 'منح إدارة'}</button>
+          <span class="chip ${u.role === 'admin' ? 'ok' : 'info'} small">${u.role === 'admin' ? 'إدارة' : u.role === 'editor' ? 'محرر محتوى' : 'طالب'}</span>
+          ${u.role === 'student' ? `<button class="btn sm ghost" data-role="${esc(u.email)}" data-to="editor">منح محرر محتوى</button>
+          <button class="btn sm ghost" data-role="${esc(u.email)}" data-to="admin">منح إدارة</button>` : `<button class="btn sm ghost" data-role="${esc(u.email)}" data-to="student">${u.role === 'admin' ? 'إزالة الإدارة' : 'إزالة محرر المحتوى'}</button>`}
           <button class="btn sm ghost" data-del="${esc(u.email)}" style="color:var(--danger,#e05252)">حذف</button>
         </div>
       </div>`).join('')}
