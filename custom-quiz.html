@@ -50,7 +50,7 @@ if (!allowed) {
   app.innerHTML = `
     <span class="chip info" style="margin-bottom:12px"><i data-lucide="sparkles"></i> MAX — معاينة${localMode ? ' وضع الاختبار المحلي' : ''}</span>
     <h1 style="font-size:24px;margin-bottom:6px">اختبار مخصص</h1>
-    <p class="muted" style="margin-bottom:18px">ركّب اختبارك من بنك أسئلة المنصة الحقيقي (${pool.length} سؤالًا): اختر المادة والصعوبة وعدد الأسئلة.</p>
+    <p class="muted" style="margin-bottom:18px">ركّب اختبارك من بنك أسئلة المنصة الحقيقي (${new Set(pool.map(p => p.id)).size} سؤالًا): اختر المادة والصعوبة وعدد الأسئلة.</p>
     <form id="f" class="card stack" style="gap:14px">
       <label>المادة
         <select id="subject">${subjects.map(s => `<option value="${s}">${subjName(s)}</option>`).join('')}</select>
@@ -87,8 +87,10 @@ if (!allowed) {
     const s = $('subject').value, d = $('diff').value;
     return pool.filter(p => p.subjectId === s && (d === 'all' || String(p.difficulty || 2) === d));
   };
+  // العدد المتاح الفعلي: معرّف واحد لكل سؤال، لأن بعض المعرّفات القديمة مشتركة بين اختبارين ولا يدخل منها إلا سؤال واحد.
+  const availableUnique = () => new Set(available().map(p => p.id)).size;
   const updateAvail = () => {
-    const n = available().length;
+    const n = availableUnique();
     $('avail').textContent = n ? `المتاح من البنك لهذا الاختيار: ${n} سؤالًا.` : 'لا أسئلة مطابقة في البنك لهذا الاختيار — غيّر المادة أو الصعوبة.';
   };
   $('subject').addEventListener('change', updateAvail);
