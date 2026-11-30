@@ -36,6 +36,12 @@
     <button class="btn sm" type="submit" disabled aria-label="إرسال"><i data-lucide="send"></i></button>
   </form>
 
+  <div id="hist-box" class="muted" style="margin-top:10px;font-size:.9rem;display:none">
+    تُحفظ أسئلتك وأجوبة المدرس على الخادم وتُربط بحسابك وحده.
+    <button class="btn sm" id="hist-del" type="button" style="margin-inline-start:8px">حذف سجل محادثاتي</button>
+    <span id="hist-stat" role="status"></span>
+  </div>
+
   <div class="card" id="file-box" style="margin-top:14px;display:none">
     <strong>سؤال عن ملف</strong>
     <p class="muted" style="margin:6px 0 10px;font-size:.92rem">يُقبل DOCX أو TXT أو CSV حتى 3 ميغابايت. يُقرأ الملف على جهازك ولا يُرفع. يُرسل إلى المدرس مقطع نصي واحد فقط (حتى 1200 حرف) هو الأقرب لكلمات سؤالك، ويظهر لك المقطع المرسل. PDF غير مدعوم حاليًا.</p>
@@ -86,6 +92,43 @@ function addMsg(text, who) {
   return d;
 }
 
+// حالة الانتظار: الجواب قد يستغرق حتى دقيقة أو أكثر، فنعرض الوقت المنقضي ونمنع الإرسال المكرر
+function startWaiting(el) {
+  const t0 = Date.now();
+  input.disabled = true;
+  const tick = () => {
+    const s = Math.round((Date.now() - t0) / 1000);
+    el.textContent = 'يكتب المدرس… (' + s + ' ثانية)' + (s > 20 ? ' — قد يستغرق الجواب حتى دقيقتين، انتظر من فضلك.' : '');
+  };
+  tick();
+  const iv = setInterval(tick, 1000);
+  return () => { clearInterval(iv); input.disabled = false; };
+}
+
+// مصادر الجواب: دروس Distinct الفعلية فقط كما أعادها الخادم، أو بيان صريح بأن الجواب عام وغير موثّق من المنهاج
+function addSources(el, d) {
+  const box = document.createElement('div');
+  box.className = 'muted';
+  box.style.cssText = 'margin-top:8px;font-size:.88rem';
+  if (d.grounded && Array.isArray(d.sources) && d.sources.length) {
+    box.appendChild(document.createTextNode('دروس Distinct المستخدمة في الجواب: '));
+    d.sources.forEach((s, i) => {
+      if (i) box.appendChild(document.createTextNode('، '));
+      const a = document.createElement('a');
+      a.href = 'lesson.html?lesson=' + encodeURIComponent(s.id);
+      a.textContent = s.title;
+      box.appendChild(a);
+    });
+    box.appendChild(document.createElement('br'));
+    box.appendChild(document.createTextNode('قارن الجواب بنص الدرس. المدرس قد يخطئ.'));
+  } else {
+    box.textContent = d.retrieval === false
+      ? 'تعذر البحث في دروس Distinct الآن، فهذا جواب عام غير موثّق من المنهاج.'
+      : 'لا يوجد درس مطابق في Distinct، فهذا جواب عام غير موثّق من المنهاج. تحقق منه من كتابك.';
+  }
+  el.appendChild(box);
+}
+
 async function enableLive() {
   // إخفاء إشعار «قيد التفعيل» عندما تتوفر الخدمة فعلًا
   const notice = document.getElementById('tutor-notice');
@@ -101,12 +144,20 @@ async function enableLive() {
     input.value = '';
     addMsg(q, 'user');
     const pending = addMsg('يكتب المدرس…', 'ai');
+    const stopWaiting = startWaiting(pending);
     const r = await api.tutor(q, MODES[mode]);
-    if (r.status === 200 && r.data?.answer) pending.textContent = r.data.answer;
+    stopWaiting();
+    if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; addSources(pending, r.data); document.getElementById('hist-box').style.display = ''; }
     else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
   });
 
+  document.getElementById('hist-del').addEventListener('click', async () => {
+    if (!confirm('سيُحذف سجل محادثاتك مع المدرس نهائيًا من الخادم. هل تريد المتابعة؟')) return;
+    const st = document.getElementById('hist-stat');
+    const r = await api.req('DELETE', '/api/ai/history');
+    st.textContent = r.status === 200 ? ' تم حذف السجل.' : (r.data?.error || ' تعذر الحذف الآن.');
+  });
   document.getElementById('file-box').style.display = '';
   let extracted = null;
   const fstat = document.getElementById('fstat');
@@ -132,7 +183,9 @@ async function enableLive() {
     const prev = ex.excerpt.replace(/\s+/g, ' ');
     addMsg((ex.whole ? 'أُرسل نص الملف كاملًا (' + ex.excerpt.length + ' حرفًا).' : 'أُرسل مقطع واحد فقط (' + ex.excerpt.length + ' من ' + extracted.total_chars + ' حرفًا) اختير بمطابقة كلمات السؤال حرفيًا، وقد لا يكون فيه الجواب.') + ' بداية المقطع المرسل: «' + prev.slice(0, 160) + (prev.length > 160 ? '…' : '') + '»', 'ai').style.fontSize = '.88rem';
     const pending = addMsg('يكتب المدرس…', 'ai');
+    const stopWaiting = startWaiting(pending);
     const r = await api.tutor(q, MODES[mode]);
+    stopWaiting();
     if (r.status === 200 && r.data?.answer) {
       pending.textContent = r.data.answer;
       const c = document.createElement('div'); c.className = 'muted'; c.style.cssText = 'margin-top:8px;font-size:.85rem';
