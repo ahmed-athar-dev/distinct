@@ -86,4 +86,22 @@ t('old "context" mode string still passed through', (await ask(env, tk, { questi
   t('model-declared no-match: grounded=false and no sources', r.status === 200 && r.data.grounded === false && r.data.sources.length === 0);
 }
 
+
+// سياق المتابعة: آخر أسئلة المستخدم نفسه فقط تدخل في الرسائل
+{
+  const cap = [];
+  const e3 = makeEnv({ aiImpl: (m, o) => { cap.push(o.messages); return { response: 'جواب ' + cap.length }; } });
+  e3.LESSONS_LOADER = async () => curr;
+  const A = (await call(worker, e3, 'POST', '/api/auth/register', { body: { email: 'p@test.ps', password: 'password123', name: 'طالب' } })).data.token;
+  const B = (await call(worker, e3, 'POST', '/api/auth/register', { body: { email: 'q@test.ps', password: 'password123', name: 'طالب' } })).data.token;
+  await ask(e3, A, { question: 'كم مساحة السودان؟' });
+  await ask(e3, A, { question: 'ليش' });
+  const second = cap[1].map(x => x.content).join('\n');
+  t('follow-up includes the same user previous question and answer', second.includes('كم مساحة السودان') && second.includes('جواب 1'));
+  await ask(e3, B, { question: 'ليش' });
+  const other = cap[2].map(x => x.content).join('\n');
+  t("another user's history is not included", !other.includes('السودان') && !other.includes('جواب 1'));
+  t('system prompt allows labelled general answers for any well-known question', cap[0][0].content.includes('إجابة عامة صحيحة') && cap[0][0].content.includes('أي سؤال معرفة عامة'));
+}
+
 console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
