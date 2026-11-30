@@ -123,8 +123,8 @@ function addSources(el, d) {
     box.appendChild(document.createTextNode('قارن الجواب بنص الدرس. المدرس قد يخطئ.'));
   } else {
     box.textContent = d.retrieval === false
-      ? 'تعذر البحث في دروس Distinct الآن، فهذا جواب عام غير موثّق من المنهاج.'
-      : 'لا يوجد درس مطابق في Distinct، فهذا جواب عام غير موثّق من المنهاج. تحقق منه من كتابك.';
+      ? 'تعذر البحث في دروس Distinct الآن، فهذا جواب عام غير موثّق من المنهاج. وإن تضمن الجواب أسماء أو تواريخ أو أرقامًا فتحقق منها من مصدر موثوق قبل الاعتماد عليها.'
+      : 'لا يوجد درس مطابق في Distinct، فهذا جواب عام غير موثّق من المنهاج. تحقق منه من كتابك. وإن تضمن الجواب أسماء أو تواريخ أو أرقامًا فتحقق منها من مصدر موثوق قبل الاعتماد عليها.';
   }
   el.appendChild(box);
 }
@@ -147,12 +147,11 @@ async function enableLive() {
     const stopWaiting = startWaiting(pending);
     const r = await api.tutor(q, MODES[mode]);
     stopWaiting();
-    if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; addSources(pending, r.data); }
+    if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; addSources(pending, r.data); document.getElementById('hist-box').style.display = ''; }
     else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
   });
 
-  document.getElementById('hist-box').style.display = '';
   document.getElementById('hist-del').addEventListener('click', async () => {
     if (!confirm('سيُحذف سجل محادثاتك مع المدرس نهائيًا من الخادم. هل تريد المتابعة؟')) return;
     const st = document.getElementById('hist-stat');
