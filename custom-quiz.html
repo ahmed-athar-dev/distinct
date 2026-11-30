@@ -101,9 +101,10 @@ if (!allowed) {
     const n = parseInt($('count').value, 10);
     const qs = available();
     if (!qs.length) { toast('لا أسئلة مطابقة في البنك — غيّر المادة أو الصعوبة'); return; }
-    if (qs.length < n) toast(`المتاح لهذا الاختيار ${qs.length} سؤالًا فقط — رُكّب الاختبار بكل المتاح`);
     // خلط عشوائي ثم اختيار N (أو كل المتاح إن كان أقل)
-    const shuffled = qs.slice().sort(() => Math.random() - 0.5).slice(0, n);
+    // بعض المعرّفات القديمة مشتركة بين سؤالين في اختبارين: لا يدخل اختبارًا مخصصًا إلا سؤال واحد لكل معرّف.
+    const seenIds = new Set();
+    const shuffled = qs.slice().sort(() => Math.random() - 0.5).filter(q => !seenIds.has(q.id) && seenIds.add(q.id)).slice(0, n);
     const quiz = {
       id: '__custom__',
       title: `اختبار مخصص — ${subjName(s)}`,
@@ -112,6 +113,7 @@ if (!allowed) {
       topicId: shuffled[0].topicId || null,
       questions: shuffled.map(q => ({ ...q, id: 'custom-' + q.id })),
     };
+    if (shuffled.length < n) toast(`المتاح لهذا الاختيار ${shuffled.length} سؤالًا فقط — رُكّب الاختبار بكل المتاح`);
     sessionStorage.setItem('distinct.customQuiz', JSON.stringify(quiz));
     const t = parseInt($('timer').value || '0', 10) || 0;
     location.href = 'quiz.html?quiz=__custom__' + (t ? '&timer=' + t : '');
