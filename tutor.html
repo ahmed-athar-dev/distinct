@@ -86,6 +86,19 @@ function addMsg(text, who) {
   return d;
 }
 
+// حالة الانتظار: الجواب قد يستغرق حتى دقيقة أو أكثر، فنعرض الوقت المنقضي ونمنع الإرسال المكرر
+function startWaiting(el) {
+  const t0 = Date.now();
+  input.disabled = true;
+  const tick = () => {
+    const s = Math.round((Date.now() - t0) / 1000);
+    el.textContent = 'يكتب المدرس… (' + s + ' ثانية)' + (s > 20 ? ' — قد يستغرق الجواب حتى دقيقتين، انتظر من فضلك.' : '');
+  };
+  tick();
+  const iv = setInterval(tick, 1000);
+  return () => { clearInterval(iv); input.disabled = false; };
+}
+
 // مصادر الجواب: دروس Distinct الفعلية فقط كما أعادها الخادم، أو بيان صريح بأن الجواب عام وغير موثّق من المنهاج
 function addSources(el, d) {
   const box = document.createElement('div');
@@ -125,7 +138,9 @@ async function enableLive() {
     input.value = '';
     addMsg(q, 'user');
     const pending = addMsg('يكتب المدرس…', 'ai');
+    const stopWaiting = startWaiting(pending);
     const r = await api.tutor(q, MODES[mode]);
+    stopWaiting();
     if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; addSources(pending, r.data); }
     else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
@@ -156,7 +171,9 @@ async function enableLive() {
     const prev = ex.excerpt.replace(/\s+/g, ' ');
     addMsg((ex.whole ? 'أُرسل نص الملف كاملًا (' + ex.excerpt.length + ' حرفًا).' : 'أُرسل مقطع واحد فقط (' + ex.excerpt.length + ' من ' + extracted.total_chars + ' حرفًا) اختير بمطابقة كلمات السؤال حرفيًا، وقد لا يكون فيه الجواب.') + ' بداية المقطع المرسل: «' + prev.slice(0, 160) + (prev.length > 160 ? '…' : '') + '»', 'ai').style.fontSize = '.88rem';
     const pending = addMsg('يكتب المدرس…', 'ai');
+    const stopWaiting = startWaiting(pending);
     const r = await api.tutor(q, MODES[mode]);
+    stopWaiting();
     if (r.status === 200 && r.data?.answer) {
       pending.textContent = r.data.answer;
       const c = document.createElement('div'); c.className = 'muted'; c.style.cssText = 'margin-top:8px;font-size:.85rem';
