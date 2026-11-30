@@ -76,4 +76,14 @@ t('no token -> 401', r.status === 401);
 r = await ask(env, tk, { question: '' });
 t('empty question -> 400', r.status === 400);
 t('old "context" mode string still passed through', (await ask(env, tk, { question: 'ما هي قوانين نيوتن؟', context: 'اشرح بأبسط أسلوب' }), sysAll(captured[captured.length - 1]).includes('اشرح بأبسط أسلوب')));
+
+// النموذج يعلن أن الدروس المسترجعة لا تطابق: لا مصادر ولا grounded
+{
+  const env2 = makeEnv({ aiImpl: () => ({ response: 'لا يوجد درس مطابق في Distinct، وهذا شرح عام غير مأخوذ من المنهاج. شرح.' }) });
+  env2.LESSONS_LOADER = async () => curr;
+  const tk2 = (await call(worker, env2, 'POST', '/api/auth/register', { body: { email: 'n@test.ps', password: 'password123', name: 'طالب' } })).data.token;
+  const r = await ask(env2, tk2, { question: 'ما هي قوانين نيوتن للحركة؟' });
+  t('model-declared no-match: grounded=false and no sources', r.status === 200 && r.data.grounded === false && r.data.sources.length === 0);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
