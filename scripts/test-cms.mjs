@@ -39,7 +39,7 @@ rej('lesson ref to missing resource', c => { c.lessons[0].lesson.refs = ['res-no
 rej('reviewStatus other than original-intro', c => { c.lessons[0].lesson.reviewStatus = 'teacher-reviewed'; }, 'original-intro');
 rej('missing reviewStatus', c => { delete c.lessons[0].lesson.reviewStatus; }, 'original-intro');
 rej('resource http url', c => { c.resources[0].url = 'http://example.org/'; }, 'https');
-rej('resource without license', c => { c.resources[0].license = ''; }, 'license');
+rej('resource without license', c => { c.resources[0].license = ''; }, 'ترخيص');
 rej('resource unverified', c => { c.resources[0].verified = 'maybe'; }, 'fetched');
 rej('resource without date', c => { delete c.resources[0].verified_at; }, 'تاريخ');
 rej('resource id exists', c => { c.resources[0].id = 'res-medlineplus-dna'; c.lessons[0].lesson.refs = ['res-medlineplus-dna']; }, 'المعرّف موجود');
