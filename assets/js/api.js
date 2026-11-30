@@ -52,6 +52,21 @@ export const api = {
     this.clearAuth();
   },
   me() { return this.req('GET', '/api/me'); },
+  async changePassword(current, next) {
+    const r = await this.req('POST', '/api/auth/password', { current, next });
+    if (r.status === 200 && r.data?.token) this.setAuth(r.data.token, r.data.user || this.user());
+    return r;
+  },
+  async logoutAll() {
+    const r = await this.req('POST', '/api/auth/logout-all');
+    if (r.status === 200) this.clearAuth();
+    return r;
+  },
+  async deleteMe(password) {
+    const r = await this.req('DELETE', '/api/me', { password });
+    if (r.status === 200) this.clearAuth();
+    return r;
+  },
 
   // مزامنة (الملف التعليمي + المنظم + نتيجة/بلاغ فردي)
   pull() { return this.req('GET', '/api/sync'); },
