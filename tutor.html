@@ -36,6 +36,12 @@
     <button class="btn sm" type="submit" disabled aria-label="إرسال"><i data-lucide="send"></i></button>
   </form>
 
+  <div id="hist-box" class="muted" style="margin-top:10px;font-size:.9rem;display:none">
+    تُحفظ أسئلتك وأجوبة المدرس على الخادم وتُربط بحسابك وحده.
+    <button class="btn sm" id="hist-del" type="button" style="margin-inline-start:8px">حذف سجل محادثاتي</button>
+    <span id="hist-stat" role="status"></span>
+  </div>
+
   <div class="card" id="file-box" style="margin-top:14px;display:none">
     <strong>سؤال عن ملف</strong>
     <p class="muted" style="margin:6px 0 10px;font-size:.92rem">يُقبل DOCX أو TXT أو CSV حتى 3 ميغابايت. يُقرأ الملف على جهازك ولا يُرفع. يُرسل إلى المدرس مقطع نصي واحد فقط (حتى 1200 حرف) هو الأقرب لكلمات سؤالك، ويظهر لك المقطع المرسل. PDF غير مدعوم حاليًا.</p>
@@ -146,6 +152,13 @@ async function enableLive() {
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
   });
 
+  document.getElementById('hist-box').style.display = '';
+  document.getElementById('hist-del').addEventListener('click', async () => {
+    if (!confirm('سيُحذف سجل محادثاتك مع المدرس نهائيًا من الخادم. هل تريد المتابعة؟')) return;
+    const st = document.getElementById('hist-stat');
+    const r = await api.req('DELETE', '/api/ai/history');
+    st.textContent = r.status === 200 ? ' تم حذف السجل.' : (r.data?.error || ' تعذر الحذف الآن.');
+  });
   document.getElementById('file-box').style.display = '';
   let extracted = null;
   const fstat = document.getElementById('fstat');
