@@ -129,3 +129,15 @@ CREATE TABLE IF NOT EXISTS admin_audit (
   detail TEXT NOT NULL DEFAULT '',
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
+
+-- ai-tutor-v1 (additive): سجل محادثات المدرس لكل مستخدم؛ يُحذف مع الحساب
+CREATE TABLE IF NOT EXISTS tutor_history (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  question TEXT NOT NULL,
+  answer TEXT NOT NULL,
+  grounded INTEGER NOT NULL DEFAULT 0,
+  sources TEXT NOT NULL DEFAULT '[]',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_tutor_history_user ON tutor_history(user_id, created_at);
