@@ -104,11 +104,49 @@ function renderMe() {
         <button class="btn sm ghost" id="out"><i data-lucide="log-out"></i> خروج</button>
       </div>
     </div>
+    <div class="card" style="margin-top:14px">
+      <h3 style="font-size:16px;margin-bottom:8px">أمان الحساب</h3>
+      <form id="pw-form" class="form">
+        <label style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px;font-weight:700;font-size:14px">كلمة السر الحالية<input style="width:100%;padding:10px 12px;border:1px solid var(--border,#cbd5e1);border-radius:10px;font-family:inherit;font-size:15px;background:var(--surface,transparent);color:inherit" id="pw-cur" type="password" required maxlength="200" autocomplete="current-password"></label>
+        <label style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px;font-weight:700;font-size:14px">كلمة السر الجديدة (8 أحرف على الأقل)<input style="width:100%;padding:10px 12px;border:1px solid var(--border,#cbd5e1);border-radius:10px;font-family:inherit;font-size:15px;background:var(--surface,transparent);color:inherit" id="pw-new" type="password" required minlength="8" maxlength="200" autocomplete="new-password"></label>
+        <div id="pw-msg" class="small" style="min-height:18px"></div>
+        <button class="btn sm" type="submit">تغيير كلمة السر</button>
+      </form>
+      <p class="muted small" style="margin-top:8px">تغيير كلمة السر يُنهي جلسات الحساب على الأجهزة الأخرى.</p>
+      <div class="row" style="margin-top:12px;flex-wrap:wrap">
+        <button class="btn sm ghost" id="out-all"><i data-lucide="log-out"></i> الخروج من كل الأجهزة</button>
+      </div>
+      <hr style="margin:14px 0;border:0;border-top:1px solid var(--border,#ddd)">
+      <h3 style="font-size:16px;margin-bottom:8px">حذف الحساب</h3>
+      ${u?.role === 'admin' ? '<p class="muted small">حسابات الإدارة لا تُحذف من هنا.</p>' : `<form id="del-form" class="form">
+        <label style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px;font-weight:700;font-size:14px">أدخل كلمة السر لتأكيد الحذف النهائي<input style="width:100%;padding:10px 12px;border:1px solid var(--border,#cbd5e1);border-radius:10px;font-family:inherit;font-size:15px;background:var(--surface,transparent);color:inherit" id="del-pw" type="password" required maxlength="200" autocomplete="current-password"></label>
+        <div id="del-msg" class="small" style="min-height:18px"></div>
+        <button class="btn sm ghost" type="submit">حذف حسابي نهائيًا</button>
+      </form>`}
+    </div>
     <p class="muted small" style="margin-top:10px">للمساعدة في حسابك أو طلب حذفه: واتساب صاحب المنصة <a href="https://wa.me/972567640452" target="_blank" rel="noopener" dir="ltr">+972567640452</a> · <a href="privacy.html">سياسة الخصوصية</a></p>`;
   document.getElementById('sync').onclick = async () => {
     const r = await pullAndMerge(store);
     toast(r.ok ? 'اكتملت المزامنة' : 'تعذرت المزامنة — تحقق من الاتصال');
   };
+  const setMsg = (id, t, ok) => { const el = document.getElementById(id); if (el) { el.textContent = t; el.style.color = ok ? 'var(--ok,#2e7d32)' : 'var(--danger,#e05252)'; } };
+  document.getElementById('pw-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const r = await api.changePassword(document.getElementById('pw-cur').value, document.getElementById('pw-new').value);
+    if (r.status === 200) { e.target.reset(); setMsg('pw-msg', 'تم تغيير كلمة السر', true); }
+    else setMsg('pw-msg', r.data?.error || 'تعذر تغيير كلمة السر', false);
+  });
+  document.getElementById('out-all').onclick = async () => {
+    const r = await api.logoutAll();
+    if (r.status === 200) { toast('تم الخروج من كل الأجهزة'); renderAuth(); } else toast(r.data?.error || 'تعذر تنفيذ الطلب');
+  };
+  const df = document.getElementById('del-form');
+  if (df) df.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!confirm('سيُحذف حسابك وبياناتك المزامنة نهائيًا ولا يمكن التراجع. هل تريد المتابعة؟')) return;
+    const r = await api.deleteMe(document.getElementById('del-pw').value);
+    if (r.status === 200) { toast('حُذف الحساب'); renderAuth(); } else setMsg('del-msg', r.data?.error || 'تعذر حذف الحساب', false);
+  });
   document.getElementById('out').onclick = async () => { await api.logout(); toast('تم الخروج'); renderAuth(); };
   refreshIcons();
 }
