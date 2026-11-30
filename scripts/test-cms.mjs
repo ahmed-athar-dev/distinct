@@ -1,6 +1,6 @@
 // اختبارات أدوات المحتوى: تشغيل: node scripts/test-cms.mjs
 import { readFileSync } from 'node:fs';
-import { validateCandidate, mergeCandidate, buildCandidateFromForm } from '../assets/js/cms.js';
+import { validateCandidate, mergeCandidate, buildCandidateFromForm, createCandidateQueue } from '../assets/js/cms.js';
 const rd = n => JSON.parse(readFileSync(new URL(`../data/${n}.json`, import.meta.url), 'utf8'));
 const cur = rd('curriculum'), qz = rd('quizzes'), res = rd('resources');
 let pass = 0, fail = 0;
@@ -57,5 +57,49 @@ rej('mcq duplicate choices', c => { c.quizzes[0].questions[0] = { id: 'qtn1', ty
   t('form output valid', m.errs.length === 0); if (m.errs.length) console.log(m.errs); t('form output unpublished flag', c.published === false);
   t('form mcq answer is zero-based', c.quizzes[0].questions[0].answer === 1);
   t('form lesson always original-intro', c.lessons[0].lesson.reviewStatus === 'original-intro'); }
+// 7) طابور الإضافة: إضافة وإعادة ضبط، رفض عنصر لا يمس الطابور، حل التبعيات، التنزيل وإعادة الاستيراد
+{
+  const mk = (o) => buildCandidateFromForm({ subjectId: subj, topicId: o.topicId || '', newTopic: o.ntid ? { id: o.ntid, name: 'وحدة طابور' } : null,
+    lesson: { id: o.lid, title: 'درس طابور', minutes: '20', summary: 'ملخص تجريبي أطول من أربعين حرفًا ليمر فحص الطول المطلوب.', points: 'نقطة', terms: '', examples: '', requires: o.req || '', refs: o.refs || '' },
+    quiz: { id: o.qid, title: 'اختبار', questions: [{ id: o.q, type: 'tf', body: 'عبارة.', answer: 'true', explain: 'شرح كاف للسؤال.', difficulty: '1' }] }, resource: o.resource || {} });
+  const Q = createCandidateQueue(cur, qz, res);
+  t('queue starts empty', Q.file === null && !Q.canAdd && Q.topics.length === 0);
+  t('add without check does nothing', Q.add() === false && Q.file === null);
+  t('empty form rejected', Q.check(mk({ lid: '', qid: '' })).errs.length > 0);
+  const r1 = Q.check(mk({ ntid: 'top-q-a', lid: 'les-q-1', qid: 'q-q-1', q: 'qqq1' }));
+  t('first item valid', r1.errs.length === 0 && r1.ok.lessons === 1);
+  t('check alone does not queue', Q.file === null && Q.canAdd);
+  t('add queues item', Q.add() === true && Q.file.lessons.length === 1 && !Q.canAdd);
+  const snap = JSON.stringify(Q.file);
+  // رفض: معرّف سؤال مكرر مع ما في الطابور. الطابور كما هو.
+  const bad = Q.check(mk({ topicId: 'top-q-a', lid: 'les-q-2', qid: 'q-q-2', q: 'qqq1' }));
+  t('duplicate question id vs queue rejected', bad.errs.length > 0 && !Q.canAdd);
+  t('rejected item leaves queue untouched', JSON.stringify(Q.file) === snap && Q.add() === false && JSON.stringify(Q.file) === snap);
+  // رفض: معرّف درس مكرر مع الطابور
+  t('duplicate lesson id vs queue rejected', Q.check(mk({ topicId: 'top-q-a', lid: 'les-q-1', qid: 'q-q-9', q: 'qqq9' })).errs.length > 0);
+  // رفض: مرجع مفقود، ثم لا يُفقد شيء
+  t('missing ref rejected', Q.check(mk({ topicId: 'top-q-a', lid: 'les-q-2', qid: 'q-q-2', q: 'qqq2', refs: 'res-nope' })).errs.length > 0 && JSON.stringify(Q.file) === snap);
+  // حل التبعيات: درس يتطلب درسًا في الطابور، ووحدة من الطابور
+  const r2 = Q.check(mk({ topicId: 'top-q-a', lid: 'les-q-2', qid: 'q-q-2', q: 'qqq2', req: 'les-q-1' }));
+  t('dependency on queued lesson and unit resolves', r2.errs.length === 0 && r2.ok.lessons === 2 && r2.ok.topics === 1);
+  t('second add', Q.add() && Q.file.lessons.length === 2 && Q.topics.length === 1);
+  // مصدر جديد في الطابور ثم درس يشير إليه
+  const rs = { id: 'res-q-1', title: 'مصدر', org: 'جهة', type: 'مرجع', language: 'العربية', url: 'https://example.org/q', description: 'وصف المصدر', license: 'ترخيص مقروء', verified: 'fetched', verified_at: '2026-11-30' };
+  const r3 = Q.check(mk({ topicId: 'top-q-a', lid: 'les-q-3', qid: 'q-q-3', q: 'qqq3', refs: 'res-q-1', resource: rs }));
+  t('resource and ref in same item resolves', r3.errs.length === 0 && r3.ok.resources === 1); Q.add();
+  const r4 = Q.check(mk({ topicId: 'top-q-a', lid: 'les-q-4', qid: 'q-q-4', q: 'qqq4', refs: 'res-q-1' }));
+  t('ref to queued resource from later item resolves', r4.errs.length === 0); Q.add();
+  t('queued resource id cannot repeat', Q.check(mk({ topicId: 'top-q-a', lid: 'les-q-5', qid: 'q-q-5', q: 'qqq5', resource: rs })).errs.length > 0);
+  // التنزيل وإعادة الاستيراد: الملف المحفوظ يمر في استيراد الملف كما هو
+  const file = JSON.parse(JSON.stringify(Q.file));
+  const re = mergeCandidate(cur, qz, file, res);
+  t('downloaded file re-imports', re.errs.length === 0 && re.ok.lessons === 4 && re.ok.quizzes === 4 && re.ok.resources === 1 && re.ok.topics === 1);
+  t('file is flagged unpublished', file.published === false);
+  t('re-import keeps legacy data untouched', JSON.stringify(re.merged.quizzes.quizzes.slice(0, qz.quizzes.length)) === JSON.stringify(qz.quizzes));
+  t('queue never mutates inputs', JSON.stringify(cur) === JSON.stringify(rd('curriculum')) && JSON.stringify(qz) === JSON.stringify(rd('quizzes')) && JSON.stringify(res) === JSON.stringify(rd('resources')));
+  // إعادة الضبط = طابور جديد فارغ لا يتأثر بالسابق
+  const Q2 = createCandidateQueue(cur, qz, res);
+  t('new queue after reset is independent', Q2.file === null && Q2.check(mk({ ntid: 'top-q-a', lid: 'les-q-1', qid: 'q-q-1', q: 'qqq1' })).errs.length === 0);
+}
 console.log(`test-cms: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
