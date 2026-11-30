@@ -389,3 +389,8 @@ html[data-theme="dark"][data-bg="mesh"] body::before{background:
   .topbar .icon-btn{width:36px;height:36px;border-radius:10px;flex:0 0 auto}
   .topbar .icon-btn .lucide{width:18px;height:18px}
 }
+
+/* الشاشات بلا قائمة علوية: أزرار الرأس إلى الطرف البعيد عن الشعار */
+@media(max-width:899px){
+  .nav-links+.icon-btn{margin-inline-start:auto}
+}
