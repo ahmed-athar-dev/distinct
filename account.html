@@ -98,7 +98,7 @@ function renderMe() {
         <div><h3 style="font-size:18px">${u?.name || ''}</h3><p class="muted small">${u?.email || ''}</p></div>
       </div>
       <p class="small"><span class="chip ok"><i data-lucide="cloud"></i> متصل بالخادم — تقدمك يُزامَن تلقائيًا</span></p>
-      ${u?.role === 'admin' ? '<p style="margin-top:10px"><a class="btn sm ghost" href="admin.html"><i data-lucide="shield"></i> لوحة الإدارة</a></p>' : ''}
+      ${['admin', 'editor'].includes(u?.role) ? '<p style="margin-top:10px"><a class="btn sm ghost" href="admin.html"><i data-lucide="shield"></i> لوحة الإدارة</a></p>' : ''}
       <div class="row" style="margin-top:14px;flex-wrap:wrap">
         <button class="btn sm" id="sync"><i data-lucide="refresh-cw"></i> مزامنة الآن</button>
         <button class="btn sm ghost" id="out"><i data-lucide="log-out"></i> خروج</button>
