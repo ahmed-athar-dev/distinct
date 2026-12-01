@@ -5,6 +5,7 @@ CREATE TABLE IF NOT EXISTS users (
   pass_hash TEXT NOT NULL,
   salt TEXT NOT NULL,
   name TEXT NOT NULL,
+  phone TEXT,
   role TEXT NOT NULL DEFAULT 'student',
   tier TEXT NOT NULL DEFAULT 'free',
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
@@ -113,3 +114,31 @@ CREATE TABLE IF NOT EXISTS message_reports (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_msgreports_status ON message_reports(status);
+
+-- security-v1 (additive): أقفال الدخول لكل (IP, بريد) ولكل IP، وسجل تدقيق الإدارة
+CREATE TABLE IF NOT EXISTS login_throttle (
+  k TEXT PRIMARY KEY,
+  fails INTEGER NOT NULL DEFAULT 0,
+  locked_until TEXT
+);
+CREATE TABLE IF NOT EXISTS admin_audit (
+  id TEXT PRIMARY KEY,
+  actor_id TEXT,
+  actor_email TEXT NOT NULL,
+  action TEXT NOT NULL,
+  target_email TEXT NOT NULL DEFAULT '',
+  detail TEXT NOT NULL DEFAULT '',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- ai-tutor-v1 (additive): سجل محادثات المدرس لكل مستخدم؛ يُحذف مع الحساب
+CREATE TABLE IF NOT EXISTS tutor_history (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  question TEXT NOT NULL,
+  answer TEXT NOT NULL,
+  grounded INTEGER NOT NULL DEFAULT 0,
+  sources TEXT NOT NULL DEFAULT '[]',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_tutor_history_user ON tutor_history(user_id, created_at);

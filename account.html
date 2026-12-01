@@ -54,6 +54,7 @@ async function renderAuth() {
     document.getElementById('form-card').innerHTML = `
       <form id="f" class="form">
         ${mode === 'register' ? '<label>الاسم<input id="name" type="text" required minlength="2" maxlength="80" autocomplete="name"></label>' : ''}
+        ${mode === 'register' ? '<label>رقم واتساب (اختياري)<input id="phone" type="tel" dir="ltr" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="+9725xxxxxxxx"></label><p class="muted small" style="margin:-6px 0 0">تسجيل رقمك يتيح لمشرفي المجموعات إضافتك إلى مجموعاتها برقمك.</p>' : ''}
         <label>البريد الإلكتروني<input id="email" type="email" required maxlength="254" autocomplete="email"></label>
         <label>كلمة السر<input id="pass" type="password" required minlength="8" maxlength="200" autocomplete="${mode === 'login' ? 'current-password' : 'new-password'}"></label>
         ${mode === 'register' ? '<label style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-size:14px;line-height:1.7;font-weight:400"><input id="consent" type="checkbox" required style="margin:4px 0 0;width:20px;height:20px;flex:none;padding:0"><span>قرأت <a href="privacy.html" target="_blank" rel="noopener">سياسة الخصوصية</a> وأوافق عليها. وإن كان عمري أقل من 18 سنة فقد أخبرت وليّ أمري.</span></label>' : ''}
@@ -70,7 +71,7 @@ async function renderAuth() {
       const pass = document.getElementById('pass').value;
       const r = mode === 'login'
         ? await api.login(email, pass)
-        : await api.register(email, pass, document.getElementById('name').value.trim());
+        : await api.register(email, pass, document.getElementById('name').value.trim(), (document.getElementById('phone')?.value || '').trim() || undefined);
       if (r.status === 200 && r.data?.token) {
         api.setAuth(r.data.token, r.data.user);
         await pullAndMerge(store);
@@ -103,6 +104,14 @@ function renderMe() {
         <button class="btn sm" id="sync"><i data-lucide="refresh-cw"></i> مزامنة الآن</button>
         <button class="btn sm ghost" id="out"><i data-lucide="log-out"></i> خروج</button>
       </div>
+      <hr style="margin:14px 0;border:0;border-top:1px solid var(--border,#ddd)">
+      <h3 style="font-size:16px;margin-bottom:8px">رقم واتساب</h3>
+      <p class="muted small" style="margin:0 0 8px">يُستخدم فقط ليتمكن مشرفو مجموعات النقاش من إضافتك إلى مجموعاتهم برقمك. الرقم الحالي: <strong dir="ltr">${u?.phone || 'غير مسجل'}</strong></p>
+      <form id="ph-form" class="row" style="gap:8px;align-items:stretch">
+        <input id="ph-num" type="tel" dir="ltr" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="+9725xxxxxxxx" style="flex:1;min-width:0">
+        <button class="btn sm" type="submit">حفظ الرقم</button>
+      </form>
+      <div id="ph-msg" class="small" style="min-height:18px;margin-top:4px"></div>
     </div>
     <div class="card" style="margin-top:14px">
       <h3 style="font-size:16px;margin-bottom:8px">أمان الحساب</h3>
@@ -148,6 +157,12 @@ function renderMe() {
     if (r.status === 200) { toast('حُذف الحساب'); renderAuth(); } else setMsg('del-msg', r.data?.error || 'تعذر حذف الحساب', false);
   });
   document.getElementById('out').onclick = async () => { await api.logout(); toast('تم الخروج'); renderAuth(); };
+  document.getElementById('ph-form')?.addEventListener('submit', async e => {
+    e.preventDefault();
+    const r = await api.setPhone(document.getElementById('ph-num').value.trim());
+    if (r.status === 200 && r.data?.user) { api.setAuth(api.token(), r.data.user); setMsg('ph-msg', 'حُفظ الرقم', true); renderMe(); }
+    else setMsg('ph-msg', r.data?.error || 'تعذر حفظ الرقم', false);
+  });
   refreshIcons();
 }
 

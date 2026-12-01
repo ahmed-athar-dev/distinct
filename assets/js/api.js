@@ -45,13 +45,14 @@ export const api = {
   },
 
   // حسابات
-  register(email, password, name) { return this.req('POST', '/api/auth/register', { email, password, name }); },
+  register(email, password, name, phone) { return this.req('POST', '/api/auth/register', phone ? { email, password, name, phone } : { email, password, name }); },
   login(email, password) { return this.req('POST', '/api/auth/login', { email, password }); },
   async logout() {
     if (this.token()) await this.req('POST', '/api/auth/logout');
     this.clearAuth();
   },
   me() { return this.req('GET', '/api/me'); },
+  setPhone(phone) { return this.req('POST', '/api/me/phone', { phone }); },
   async changePassword(current, next) {
     const r = await this.req('POST', '/api/auth/password', { current, next });
     if (r.status === 200 && r.data?.token) this.setAuth(r.data.token, r.data.user || this.user());
@@ -99,7 +100,7 @@ export const api = {
     setReportStatus(id, status) { return api.req('POST', '/api/admin/reports/status', { id, status }); },
     groupReports() { return api.req('GET', '/api/admin/group-reports'); },
     resolveGroupReport(id, action) { return api.req('POST', `/api/admin/group-reports/${id}/resolve`, { action }); },
-    addGroupMember(groupId, email) { return api.req('POST', `/api/admin/groups/${groupId}/members`, { email }); },
+    addGroupMember(groupId, phone) { return api.req('POST', `/api/admin/groups/${groupId}/members`, { phone }); },
     addResource(r) { return api.req('POST', '/api/admin/resources', r); },
     updateResource(r) { return api.req('PUT', '/api/admin/resources', r); },
     deleteResource(id) { return api.req('DELETE', '/api/admin/resources', { id }); },
