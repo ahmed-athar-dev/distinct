@@ -13,7 +13,7 @@
 <body>
 <main class="container section" style="max-width:820px">
   <div class="row" style="margin-bottom:6px">
-    <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--purple-400))"><i data-lucide="bot"></i></span>
+    <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--purple-400))"><i data-lucide="brain-circuit"></i></span>
     <div><h2 style="font-size:24px">المدرس الذكي</h2><p class="muted small">مدرس شخصي بأنماط تدريس سبعة</p></div>
   </div>
 
@@ -36,7 +36,7 @@
     <button class="btn sm" type="submit" disabled aria-label="إرسال"><i data-lucide="send"></i></button>
   </form>
 
-  <div id="hist-box" class="muted" style="display:block;margin-top:10px;font-size:.9rem;display:block">
+  <div id="hist-box" class="muted" style="margin-top:10px;font-size:.9rem;display:none">
     تُحفظ أسئلتك وأجوبة المدرس على الخادم وتُربط بحسابك وحده.
     <button class="btn sm" id="hist-del" type="button" style="margin-inline-start:8px">حذف سجل محادثاتي</button>
     <span id="hist-stat" role="status"></span>
@@ -54,6 +54,7 @@
   </div>
   <div class="notice" id="tutor-notice" style="margin-top:18px"></div>
   <div class="notice" id="tutor-warning" style="margin-top:12px"><i data-lucide="shield-alert"></i><div><strong>تنبيه:</strong> المدرس الذكي برنامج ذكاء اصطناعي وقد يخطئ في أي مادة، في الحساب والعلوم واللغة والوقائع. لا تعتمد على إجابته وحدها؛ تحقق منها في الكتاب المدرسي أو من مصدر رسمي.</div></div>
+  <div class="notice" id="tutor-limits" style="margin-top:12px"><i data-lucide="info"></i><div><strong>مرحلة تجريبية وحدود الاستخدام:</strong> 10 أسئلة في اليوم لكل طالب. قد تتوقف الخدمة مؤقتًا لبقية اليوم إذا اكتمل الحد اليومي للمشروع كله، وتعود تلقائيًا في اليوم التالي. إذا لاحظت إجابة خاطئة أخبر صاحب المنصة على واتساب: <a href="https://wa.me/972567640452" target="_blank" rel="noopener" dir="ltr">+972567640452</a>.</div></div>
 </main>
 <script src="assets/js/extract.js"></script>
 <script type="module">
@@ -123,8 +124,8 @@ function addSources(el, d) {
     box.appendChild(document.createTextNode('قارن الجواب بنص الدرس. المدرس قد يخطئ.'));
   } else {
     box.textContent = d.retrieval === false
-      ? 'تعذر البحث في دروس Distinct الآن، فهذا جواب عام غير موثّق من المنهاج.'
-      : 'لا يوجد درس مطابق في Distinct، فهذا جواب عام غير موثّق من المنهاج. تحقق منه من كتابك.';
+      ? 'تعذر البحث في دروس Distinct الآن، فهذا جواب عام غير موثّق من المنهاج. وإن تضمن الجواب أسماء أو تواريخ أو أرقامًا فتحقق منها من مصدر موثوق قبل الاعتماد عليها.'
+      : 'لا يوجد درس مطابق في Distinct، فهذا جواب عام غير موثّق من المنهاج. تحقق منه من كتابك. وإن تضمن الجواب أسماء أو تواريخ أو أرقامًا فتحقق منها من مصدر موثوق قبل الاعتماد عليها.';
   }
   el.appendChild(box);
 }
@@ -222,16 +223,11 @@ if (!api.configured()) {
 } else if (!api.loggedIn()) {
   notice.innerHTML = `<i data-lucide="log-in"></i>
     <div><strong>سجّل الدخول لاستخدام حسابك.</strong><br>
-    المدرس الذكي غير متاح للطلاب في هذه المرحلة، ويمكنك إنشاء حساب لمزامنة تقدمك والدروس والاختبارات.
+    المدرس الذكي متاح للطلاب مجانًا في مرحلة تجريبية: 10 أسئلة في اليوم لكل طالب. سجّل الدخول أو أنشئ حسابًا لاستخدامه، ولمزامنة تقدمك والدروس والاختبارات.
     <div class="row" style="margin-top:8px"><a class="chip" href="account.html">تسجيل الدخول</a></div></div>`;
 } else {
   const r = await api.me();
-  if (r.status === 200 && r.data?.user?.role !== 'admin') {
-    document.querySelector('#chat .msg.ai').textContent = 'المدرس الذكي غير متاح للطلاب في هذه المرحلة. المحتوى الموجود حاليًا في المنصة متاح لك، ومواد المنهاج ما زالت قيد التطوير.';
-    notice.innerHTML = `<i data-lucide="lock"></i>
-    <div><strong>المدرس الذكي غير متاح للطلاب في هذه المرحلة.</strong><br>
-    حسابك يزامن تقدمك ويتيح لك المحتوى الموجود حاليًا، وهو غير مكتمل لكل المواد. لن يُفتح المدرس الذكي للطلاب قبل قرار صاحب المنصة بعد التحقق من حدود الاستخدام المجاني، وسنعلن ذلك هنا عند حدوثه.</div>`;
-  } else if (r.status === 200) { await enableLive(); }
+  if (r.status === 200) { await enableLive(); }
   else {
     notice.innerHTML = `<i data-lucide="log-in"></i><div><strong>انتهت الجلسة.</strong> <a href="account.html">سجّل الدخول مجددًا</a>.</div>`;
   }
