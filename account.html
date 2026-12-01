@@ -40,6 +40,10 @@ async function renderAuth() {
   if (!api.gateKey()) { const pr = await api.req('GET', '/api/me'); if (pr.data?.gate) window.__gate = true; }
   app.innerHTML = `
     <h2>حسابي</h2>
+    <div class="card" style="margin-bottom:14px">
+      <strong>احفظ تقدمك بحساب مجاني.</strong>
+      <p class="muted small" style="margin:6px 0 0">الحساب يحفظ دروسك ونتائج اختباراتك ويزامنها بين أجهزتك، ويفعّل المدرس الذكي. التطبيق يعمل محليًا دون حساب.</p>
+    </div>
     <div class="row" style="gap:8px;margin-bottom:14px">
       <button class="chip active" id="tab-login">دخول</button>
       <button class="chip" id="tab-register">حساب جديد</button>
@@ -50,7 +54,7 @@ async function renderAuth() {
     </div>
     <div class="card" id="form-card"></div>
     <p class="muted small" style="margin-top:10px">تعذر الدخول أو تريد حذف حسابك؟ راسل صاحب المنصة على واتساب: <a href="https://wa.me/972567640452" target="_blank" rel="noopener" dir="ltr">+972567640452</a>. لا توجد استعادة تلقائية لكلمة السر، فاحتفظ بكلمة سرك. · <a href="privacy.html">سياسة الخصوصية</a></p>
-    <p class="muted small" style="margin-top:10px">الحساب يزامن تقدمك بين أجهزتك ويفعّل المدرس الذكي. التطبيق يعمل محليًا دون حساب.</p>`;
+`;
   let mode = 'login';
   let gateNeeded = !!api.gateKey() ? false : (window.__gate === true);
   const draw = () => {
