@@ -17320,6 +17320,435 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-mlit-matrix-basics",
+      "lessonId": "les-mlit-matrix-basics",
+      "topicId": "top-mlit-matrices",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المصفوفات 1: المصفوفة ورتبتها وأنواعها",
+      "questions": [
+        {
+          "id": "qmmb1",
+          "type": "mcq",
+          "body": "رتبة المصفوفة `[[2, -1, 5], [0, 3, 4]]` هي:",
+          "choices": [
+            "`2 × 3`",
+            "`3 × 2`",
+            "`6`",
+            "`2 × 2`"
+          ],
+          "answer": 0,
+          "explain": "صفان وثلاثة أعمدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmb2",
+          "type": "mcq",
+          "body": "في المصفوفة `[[2, -1, 5], [0, 3, 4]]` قيمة المدخلة `a_23` هي:",
+          "choices": [
+            "`3`",
+            "`4`",
+            "`5`",
+            "`0`"
+          ],
+          "answer": 1,
+          "explain": "الصف الثاني والعمود الثالث.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmb3",
+          "type": "mcq",
+          "body": "عدد مدخلات مصفوفة رتبتها `3 × 4` هو:",
+          "choices": [
+            "`7`",
+            "`9`",
+            "`12`",
+            "`16`"
+          ],
+          "answer": 2,
+          "explain": "`3 × 4 = 12`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmb4",
+          "type": "tf",
+          "body": "المصفوفة من الرتبة `1 × 4` هي مصفوفة عمود.",
+          "answer": false,
+          "explain": "لها صف واحد فهي مصفوفة صف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmb5",
+          "type": "mcq",
+          "body": "إذا كان `[[x + 1, 2], [3, 2y]] = [[4, 2], [3, 10]]` فإن `x + y` تساوي:",
+          "choices": [
+            "`13`",
+            "`5`",
+            "`3`",
+            "`8`"
+          ],
+          "answer": 3,
+          "explain": "`x = 3` و`y = 5`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmb6",
+          "type": "mcq",
+          "body": "المصفوفة التي كل مدخلاتها أصفار تسمى:",
+          "choices": [
+            "صفرية",
+            "مربعة",
+            "صف",
+            "عمود"
+          ],
+          "answer": 0,
+          "explain": "هذا تعريف المصفوفة الصفرية.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-matrix-operations",
+      "lessonId": "les-mlit-matrix-operations",
+      "topicId": "top-mlit-matrices",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المصفوفات 2: الجمع والطرح والضرب بعدد",
+      "questions": [
+        {
+          "id": "qmmo1",
+          "type": "mcq",
+          "body": "إذا كانت `A = [[1, 2], [3, 4]]` و`B = [[5, 0], [-1, 2]]` فإن مدخلة الصف الثاني والعمود الأول في `A + B` هي:",
+          "choices": [
+            "`4`",
+            "`2`",
+            "`-4`",
+            "`6`"
+          ],
+          "answer": 1,
+          "explain": "`3 + (-1) = 2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmo2",
+          "type": "mcq",
+          "body": "مدخلة الصف الأول والعمود الأول في `A - B` هي:",
+          "choices": [
+            "`6`",
+            "`4`",
+            "`-4`",
+            "`-6`"
+          ],
+          "answer": 2,
+          "explain": "`1 - 5 = -4`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmo3",
+          "type": "mcq",
+          "body": "مدخلة الصف الثاني والعمود الثاني في `3A` هي:",
+          "choices": [
+            "`7`",
+            "`4`",
+            "`9`",
+            "`12`"
+          ],
+          "answer": 3,
+          "explain": "`3 × 4 = 12`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmo4",
+          "type": "mcq",
+          "body": "مدخلة الصف الثاني والعمود الأول في `2A - B` هي:",
+          "choices": [
+            "`7`",
+            "`5`",
+            "`6`",
+            "`-1`"
+          ],
+          "answer": 0,
+          "explain": "`2 × 3 - (-1) = 7`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmo5",
+          "type": "tf",
+          "body": "يمكن جمع مصفوفة رتبتها `2 × 3` مع مصفوفة رتبتها `3 × 2`.",
+          "answer": false,
+          "explain": "الجمع يتطلب الرتبة نفسها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmo6",
+          "type": "tf",
+          "body": "إذا جمعنا المصفوفة الصفرية إلى `A` من الرتبة نفسها حصلنا على `A`.",
+          "answer": true,
+          "explain": "المصفوفة الصفرية محايد جمعي.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-matrix-multiplication",
+      "lessonId": "les-mlit-matrix-multiplication",
+      "topicId": "top-mlit-matrices",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المصفوفات 3: ضرب المصفوفات",
+      "questions": [
+        {
+          "id": "qmmm1",
+          "type": "mcq",
+          "body": "رتبة ناتج ضرب مصفوفة `2 × 3` في مصفوفة `3 × 4` هي:",
+          "choices": [
+            "`3 × 3`",
+            "`2 × 4`",
+            "`2 × 3`",
+            "`4 × 2`"
+          ],
+          "answer": 1,
+          "explain": "صفوف الأولى في أعمدة الثانية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmm2",
+          "type": "mcq",
+          "body": "مدخلة الصف الأول والعمود الأول في `AB` هي:",
+          "choices": [
+            "`5`",
+            "`4`",
+            "`3`",
+            "`7`"
+          ],
+          "answer": 2,
+          "explain": "`1×5 + 2×(-1) = 3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmm3",
+          "type": "mcq",
+          "body": "مدخلة الصف الثاني والعمود الأول في `AB` هي:",
+          "choices": [
+            "`15`",
+            "`8`",
+            "`-1`",
+            "`11`"
+          ],
+          "answer": 3,
+          "explain": "`3×5 + 4×(-1) = 11`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmm4",
+          "type": "mcq",
+          "body": "مدخلة الصف الأول والعمود الثاني في `BA` هي:",
+          "choices": [
+            "`10`",
+            "`4`",
+            "`0`",
+            "`6`"
+          ],
+          "answer": 0,
+          "explain": "`5×2 + 0×4 = 10`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmm5",
+          "type": "tf",
+          "body": "في العموم يكون `AB = BA` لأي مصفوفتين مربعتين.",
+          "answer": false,
+          "explain": "الضرب لا يتبادل في العموم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmm6",
+          "type": "mcq",
+          "body": "الناتج `C v` في المثال هو المصفوفة العمود:",
+          "choices": [
+            "`[[3], [10]]`",
+            "`[[10], [3]]`",
+            "`[[4], [3]]`",
+            "`[[10], [6]]`"
+          ],
+          "answer": 1,
+          "explain": "`1×2 + 0×1 + 2×4 = 10` و`3×2 + 1×1 - 1×4 = 3`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-matrix-inverse",
+      "lessonId": "les-mlit-matrix-inverse",
+      "topicId": "top-mlit-matrices",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المصفوفات 4: المحدد والنظير الضربي",
+      "questions": [
+        {
+          "id": "qmmi1",
+          "type": "mcq",
+          "body": "محدد المصفوفة `[[1, 2], [3, 4]]` يساوي:",
+          "choices": [
+            "`2`",
+            "`10`",
+            "`-2`",
+            "`-10`"
+          ],
+          "answer": 2,
+          "explain": "`1×4 - 2×3 = -2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmi2",
+          "type": "mcq",
+          "body": "محدد المصفوفة `[[3, 1], [5, 2]]` يساوي:",
+          "choices": [
+            "`11`",
+            "`-1`",
+            "`6`",
+            "`1`"
+          ],
+          "answer": 3,
+          "explain": "`3×2 - 1×5 = 1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmi3",
+          "type": "mcq",
+          "body": "في نظير `[[3, 1], [5, 2]]` تكون مدخلة الصف الأول والعمود الثاني:",
+          "choices": [
+            "`-1`",
+            "`1`",
+            "`2`",
+            "`-5`"
+          ],
+          "answer": 0,
+          "explain": "النظير `[[2, -1], [-5, 3]]`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmi4",
+          "type": "tf",
+          "body": "للمصفوفة `[[2, 4], [1, 2]]` نظير ضربي.",
+          "answer": false,
+          "explain": "محددها صفر فهي منفردة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmi5",
+          "type": "mcq",
+          "body": "تكون `[[k, 2], [3, 4]]` منفردة عندما `k` تساوي:",
+          "choices": [
+            "`2/3`",
+            "`3/2`",
+            "`6`",
+            "`-3/2`"
+          ],
+          "answer": 1,
+          "explain": "`4k - 6 = 0`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmi6",
+          "type": "mcq",
+          "body": "في نظير `[[1, 2], [3, 4]]` مدخلة الصف الثاني والعمود الأول هي:",
+          "choices": [
+            "`-3/2`",
+            "`2`",
+            "`3/2`",
+            "`-2`"
+          ],
+          "answer": 2,
+          "explain": "النظير `[[-2, 1], [3/2, -1/2]]`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-cramer-rule",
+      "lessonId": "les-mlit-cramer-rule",
+      "topicId": "top-mlit-matrices",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المصفوفات 5: حل نظام معادلتين بقاعدة كريمر",
+      "questions": [
+        {
+          "id": "qmmc1",
+          "type": "mcq",
+          "body": "في النظام `2x + y = 7` و`x - y = -1` قيمة `D` هي:",
+          "choices": [
+            "`3`",
+            "`-1`",
+            "`1`",
+            "`-3`"
+          ],
+          "answer": 3,
+          "explain": "`2×(-1) - 1×1 = -3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmc2",
+          "type": "mcq",
+          "body": "قيمة `x` في النظام نفسه هي:",
+          "choices": [
+            "`2`",
+            "`3`",
+            "`-2`",
+            "`7`"
+          ],
+          "answer": 0,
+          "explain": "`Dx / D = -6 / -3 = 2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmc3",
+          "type": "mcq",
+          "body": "قيمة `y` في النظام نفسه هي:",
+          "choices": [
+            "`2`",
+            "`3`",
+            "`-3`",
+            "`1`"
+          ],
+          "answer": 1,
+          "explain": "`Dy / D = -9 / -3 = 3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmc4",
+          "type": "mcq",
+          "body": "في النظام `3x + 2y = 12` و`x - 4y = -10` قيمة `D` هي:",
+          "choices": [
+            "`-10`",
+            "`14`",
+            "`-14`",
+            "`10`"
+          ],
+          "answer": 2,
+          "explain": "`3×(-4) - 2×1 = -14`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmc5",
+          "type": "mcq",
+          "body": "حل النظام `3x + 2y = 12` و`x - 4y = -10` هو:",
+          "choices": [
+            "`x = 3` و`y = 2`",
+            "`x = 4` و`y = 0`",
+            "`x = 0` و`y = 6`",
+            "`x = 2` و`y = 3`"
+          ],
+          "answer": 3,
+          "explain": "`x = -28 / -14 = 2` و`y = -42 / -14 = 3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmmc6",
+          "type": "tf",
+          "body": "عندما يكون `D = 0` نستخدم قاعدة كريمر مباشرة لإيجاد الحل الوحيد.",
+          "answer": false,
+          "explain": "القاعدة تحتاج `D ≠ 0`.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
