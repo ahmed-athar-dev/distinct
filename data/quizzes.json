@@ -16636,6 +16636,261 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-mlit-rate-of-change",
+      "lessonId": "les-mlit-rate-of-change",
+      "topicId": "top-mlit-diff",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: التفاضل 1: التغير ومتوسط التغير",
+      "questions": [
+        {
+          "id": "qmlr1",
+          "type": "mcq",
+          "body": "متوسط التغير للاقتران `f(x) = 3x^2 - 1` على `[1, 4]` يساوي:",
+          "choices": [
+            "`15`",
+            "`45`",
+            "`5`",
+            "`13`"
+          ],
+          "answer": 0,
+          "explain": "`(47 - 2) / (4 - 1) = 15`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlr2",
+          "type": "mcq",
+          "body": "التغير في `x` عندما تنتقل من `2` إلى `7` يساوي:",
+          "choices": [
+            "`9`",
+            "`5`",
+            "`14`",
+            "`-5`"
+          ],
+          "answer": 1,
+          "explain": "`7 - 2 = 5`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlr3",
+          "type": "mcq",
+          "body": "ميل القاطع المار بالنقطتين `(1, 3)` و`(4, 12)` يساوي:",
+          "choices": [
+            "`9`",
+            "`1/3`",
+            "`3`",
+            "`15`"
+          ],
+          "answer": 2,
+          "explain": "`(12 - 3) / (4 - 1) = 3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlr4",
+          "type": "tf",
+          "body": "متوسط التغير للاقتران `f(x) = 4x - 7` يساوي `4` في أي فترة.",
+          "answer": true,
+          "explain": "ميل الاقتران الخطي ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlr5",
+          "type": "mcq",
+          "body": "إذا كان متوسط تغير `f` على `[2, 4]` يساوي `5` و`g(x) = 3f(x) - 2` فمتوسط تغير `g` على الفترة نفسها:",
+          "choices": [
+            "`13`",
+            "`5`",
+            "`3`",
+            "`15`"
+          ],
+          "answer": 3,
+          "explain": "`3 × 5 = 15` ولا يؤثر الطرح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlr6",
+          "type": "mcq",
+          "body": "متوسط التغير للاقتران `f(x) = x^2 + 2x` على `[1, 3]` يساوي:",
+          "choices": [
+            "`6`",
+            "`12`",
+            "`15`",
+            "`3`"
+          ],
+          "answer": 0,
+          "explain": "`(15 - 3) / 2 = 6`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-first-derivative",
+      "lessonId": "les-mlit-first-derivative",
+      "topicId": "top-mlit-diff",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: التفاضل 2: المشتقة الأولى وقواعدها الأساسية",
+      "questions": [
+        {
+          "id": "qmlf1",
+          "type": "mcq",
+          "body": "مشتقة الاقتران الثابت `f(x) = 98` تساوي:",
+          "choices": [
+            "`98`",
+            "`0`",
+            "`1`",
+            "`-98`"
+          ],
+          "answer": 1,
+          "explain": "مشتقة الثابت صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlf2",
+          "type": "mcq",
+          "body": "مشتقة `y = 5x - 9` تساوي:",
+          "choices": [
+            "`-9`",
+            "`5x`",
+            "`5`",
+            "`0`"
+          ],
+          "answer": 2,
+          "explain": "مشتقة `ax + b` هي `a`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlf3",
+          "type": "mcq",
+          "body": "إذا كان `f(x) = x^4` فإن `f'(3)` تساوي:",
+          "choices": [
+            "`81`",
+            "`12`",
+            "`27`",
+            "`108`"
+          ],
+          "answer": 3,
+          "explain": "`4 × 3^3 = 108`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlf4",
+          "type": "mcq",
+          "body": "إذا كان `h(x) = 4f(x)` و`f'(2) = 3` فإن `h'(2)` تساوي:",
+          "choices": [
+            "`12`",
+            "`7`",
+            "`3`",
+            "`1`"
+          ],
+          "answer": 0,
+          "explain": "`4 × 3 = 12`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlf5",
+          "type": "tf",
+          "body": "مشتقة `x^3` هي `3x^2`.",
+          "answer": true,
+          "explain": "حسب قاعدة القوة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlf6",
+          "type": "mcq",
+          "body": "إذا كان `f(x) = √x` فإن `f'(4)` تساوي:",
+          "choices": [
+            "`2`",
+            "`1/4`",
+            "`1/2`",
+            "`4`"
+          ],
+          "answer": 1,
+          "explain": "`f'(x) = 1 / (2√x)` فتصبح `1/4`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-derivative-rules",
+      "lessonId": "les-mlit-derivative-rules",
+      "topicId": "top-mlit-diff",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: التفاضل 3: قواعد الاشتقاق، المجموع والفرق والضرب",
+      "questions": [
+        {
+          "id": "qmld1",
+          "type": "mcq",
+          "body": "مشتقة `3x^4 + 2x^2` تساوي:",
+          "choices": [
+            "`12x^3 + 2x`",
+            "`3x^3 + 4x`",
+            "`12x^3 + 4x`",
+            "`12x + 4`"
+          ],
+          "answer": 2,
+          "explain": "نشتق كل حد على حدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld2",
+          "type": "mcq",
+          "body": "إذا كان `f(x) = 2x^3 - 5x + 4` فإن `f'(-1)` تساوي:",
+          "choices": [
+            "`-11`",
+            "`11`",
+            "`-1`",
+            "`1`"
+          ],
+          "answer": 3,
+          "explain": "`6(-1)^2 - 5 = 1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld3",
+          "type": "mcq",
+          "body": "إذا كان `f(x) = (x + 1)(x^2 - 3)` فإن `f'(2)` تساوي:",
+          "choices": [
+            "`13`",
+            "`12`",
+            "`6`",
+            "`15`"
+          ],
+          "answer": 0,
+          "explain": "`3x^2 + 2x - 3` عند `2` تساوي `13`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld4",
+          "type": "tf",
+          "body": "مشتقة حاصل ضرب اقترانين تساوي حاصل ضرب مشتقتيهما.",
+          "answer": false,
+          "explain": "القاعدة الصحيحة `f g' + g f'`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld5",
+          "type": "tf",
+          "body": "مشتقة الفرق `f - g` تساوي `f' - g'`.",
+          "answer": true,
+          "explain": "قاعدة الفرق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld6",
+          "type": "mcq",
+          "body": "إذا كان `f(x) = x^2 (x - 1)` فإن `f'(3)` تساوي:",
+          "choices": [
+            "`18`",
+            "`21`",
+            "`12`",
+            "`6`"
+          ],
+          "answer": 1,
+          "explain": "`f(x) = x^3 - x^2` و`f'(x) = 3x^2 - 2x` فتصبح `21`.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
