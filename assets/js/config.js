@@ -13,6 +13,7 @@ export const LS = {
   reports: 'nabiq.reports',     // بلاغات الروابط
   theme:   'nabiq.theme',
   apiBase: 'https://distinct-api.amadi18.workers.dev',                // رابط خادم API — يُضبط عند النشر (فارغ = وضع محلي كامل)
+  googleClientId: '108799776756-8t2crs06j0g9qo52a6cmki66dq37b3be.apps.googleusercontent.com', // معرف عميل غوغل العلني للدخول بحساب غوغل (ليس سرًا)
   moderatorWhatsApp: '972567640452', // واتساب المشرف — قرار المستخدم المثبَّت في سجل محادثة واتساب 2026-11-28 (المرجع هناك، ليس هذا الملف)؛ فارغ = إخفاء الزر
   favs:    'nabiq.favs',
   activity:'nabiq.activity',  // سجل التعلم: [{kind,id,title,subject,at}] — مفتاح مستقل جديد

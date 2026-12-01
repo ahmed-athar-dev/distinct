@@ -15,6 +15,7 @@
 <main class="container section" id="app" style="max-width:560px"></main>
 <script type="module">
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
+import { LS } from './assets/js/config.js';
 import { api, pullAndMerge } from './assets/js/api.js';
 import { store } from './assets/js/store.js';
 
@@ -46,6 +47,10 @@ async function renderAuth() {
     <div class="row" style="gap:8px;margin-bottom:14px">
       <button class="chip active" id="tab-login">دخول</button>
       <button class="chip" id="tab-register">حساب جديد</button>
+    </div>
+    <div class="card" style="margin-bottom:14px;display:flex;flex-direction:column;gap:8px;align-items:center" id="g-card">
+      <div id="g-btn"></div>
+      <p class="muted small" style="margin:0">الدخول بحساب غوغل يحفظ تقدمك ويزامنه بين أجهزتك، دون كلمة سر جديدة.</p>
     </div>
     <div class="card" id="form-card"></div>
     <p class="muted small" style="margin-top:10px">تعذر الدخول أو تريد حذف حسابك؟ راسل صاحب المنصة على واتساب: <a href="https://wa.me/972567640452" target="_blank" rel="noopener" dir="ltr">+972567640452</a>. لا توجد استعادة تلقائية لكلمة السر، فاحتفظ بكلمة سرك. · <a href="privacy.html">سياسة الخصوصية</a></p>
@@ -91,6 +96,70 @@ async function renderAuth() {
   document.getElementById('tab-login').onclick = () => { mode = 'login'; draw(); };
   document.getElementById('tab-register').onclick = () => { mode = 'register'; draw(); };
   draw();
+  mountGoogleButton();
+}
+
+// الدخول بحساب غوغل: تُحمّل مكتبة غوغل عند فتح الصفحة دون اتصال فقط، والرمز يُرسل للخادم ليتحقق منه وينشئ الجلسة
+let gsiPromise = null;
+function loadGsi() {
+  if (!gsiPromise) gsiPromise = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = 'https://accounts.google.com/gsi/client'; s.async = true; s.defer = true;
+    s.onload = res; s.onerror = rej;
+    document.head.appendChild(s);
+  });
+  return gsiPromise;
+}
+async function mountGoogleButton() {
+  const el = document.getElementById('g-btn');
+  const card = document.getElementById('g-card');
+  if (!el || !card) return;
+  if (!LS.googleClientId || !api.configured()) { card.style.display = 'none'; return; }
+  try {
+    await loadGsi();
+    google.accounts.id.initialize({
+      client_id: LS.googleClientId,
+      callback: async resp => {
+        try {
+          const r = await api.req('POST', '/api/auth/google', { credential: resp.credential });
+          if (r.status === 200 && r.data?.token) {
+            api.setAuth(r.data.token, r.data.user);
+            await pullAndMerge(store);
+            toast('تم الدخول بحساب غوغل، وزُامن تقدمك');
+            renderMe();
+          } else {
+            toast(r.data?.error || 'تعذر الدخول بحساب غوغل');
+          }
+        } catch { toast('تعذر الاتصال بالخادم'); }
+      },
+    });
+    google.accounts.id.renderButton(el, { type: 'standard', theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill', locale: 'ar', width: 280 });
+  } catch { card.style.display = 'none'; }
+}
+
+// ربط حساب غوغل بحساب مسجل: يتطلب كلمة السر الحالية، والخادم يعيد التحقق منها قبل أي ربط
+async function mountGoogleLinkButton() {
+  const card = document.getElementById('g-link-card');
+  const el = document.getElementById('g-link-btn');
+  if (!card || !el) return;
+  if (!LS.googleClientId || !api.configured()) { card.style.display = 'none'; return; }
+  const setM = (t, ok) => { const m = document.getElementById('g-link-msg'); if (m) { m.textContent = t; m.style.color = ok ? 'var(--ok,#2e7d32)' : 'var(--danger,#e05252)'; } };
+  try {
+    await loadGsi();
+    google.accounts.id.initialize({
+      client_id: LS.googleClientId,
+      callback: async resp => {
+        const pw = document.getElementById('g-link-pw')?.value || '';
+        if (!pw) { setM('أدخل كلمة السر الحالية أولًا', false); return; }
+        try {
+          const r = await api.req('POST', '/api/auth/google/link', { credential: resp.credential, password: pw });
+          if (r.status === 200) { document.getElementById('g-link-pw').value = ''; setM('تم ربط حساب غوغل. يمكنك الآن الدخول بزر غوغل.', true); }
+          else setM(r.data?.error || 'تعذر الربط', false);
+        } catch { setM('تعذر الاتصال بالخادم', false); }
+      },
+    });
+    google.accounts.id.renderButton(el, { type: 'standard', theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill', locale: 'ar', width: 280 });
+  } catch { card.style.display = 'none'; }
 }
 
 function renderMe() {
@@ -116,6 +185,13 @@ function renderMe() {
         <button class="btn sm" type="submit">حفظ الرقم</button>
       </form>
       <div id="ph-msg" class="small" style="min-height:18px;margin-top:4px"></div>
+    </div>
+    <div class="card" style="margin-top:14px" id="g-link-card">
+      <h3 style="font-size:16px;margin-bottom:8px">ربط حساب غوغل</h3>
+      <p class="muted small" style="margin:0 0 10px">بعد الربط تدخل بزر غوغل دون كلمة سر. للتأكيد: أدخل كلمة السر الحالية ثم اضغط زر غوغل.</p>
+      <label style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px;font-weight:700;font-size:14px">كلمة السر الحالية<input style="width:100%;padding:10px 12px;border:1px solid var(--border,#cbd5e1);border-radius:10px;font-family:inherit;font-size:15px;background:var(--surface,transparent);color:inherit" id="g-link-pw" type="password" maxlength="200" autocomplete="current-password"></label>
+      <div id="g-link-btn" style="display:flex;justify-content:center"></div>
+      <div id="g-link-msg" class="small" style="min-height:18px;margin-top:6px"></div>
     </div>
     <div class="card" style="margin-top:14px">
       <h3 style="font-size:16px;margin-bottom:8px">أمان الحساب</h3>
@@ -161,6 +237,7 @@ function renderMe() {
     if (r.status === 200) { toast('حُذف الحساب'); renderAuth(); } else setMsg('del-msg', r.data?.error || 'تعذر حذف الحساب', false);
   });
   document.getElementById('out').onclick = async () => { await api.logout(); toast('تم الخروج'); renderAuth(); };
+  mountGoogleLinkButton();
   document.getElementById('ph-form')?.addEventListener('submit', async e => {
     e.preventDefault();
     const r = await api.setPhone(document.getElementById('ph-num').value.trim());

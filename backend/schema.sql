@@ -6,6 +6,7 @@ CREATE TABLE IF NOT EXISTS users (
   salt TEXT NOT NULL,
   name TEXT NOT NULL,
   phone TEXT,
+  google_sub TEXT,
   role TEXT NOT NULL DEFAULT 'student',
   tier TEXT NOT NULL DEFAULT 'free',
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
