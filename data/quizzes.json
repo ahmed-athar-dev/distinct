@@ -16891,6 +16891,261 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-mlit-increasing-decreasing",
+      "lessonId": "les-mlit-increasing-decreasing",
+      "topicId": "top-mlit-diff",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: التفاضل 4: الاقتران المتزايد والمتناقص",
+      "questions": [
+        {
+          "id": "qmli1",
+          "type": "mcq",
+          "body": "الاقتران `f(x) = x^2 - 6x + 5` متناقص على الفترة:",
+          "choices": [
+            "`(-∞, 3]`",
+            "`[3, ∞)`",
+            "`(-∞, 5]`",
+            "`[-6, 5]`"
+          ],
+          "answer": 0,
+          "explain": "`f'(x) = 2x - 6` سالبة عندما `x < 3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmli2",
+          "type": "tf",
+          "body": "إذا كانت `f'(x) > 0` على فترة فالاقتران متزايد عليها.",
+          "answer": true,
+          "explain": "هذه قاعدة إشارة المشتقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmli3",
+          "type": "mcq",
+          "body": "الاقتران `f(x) = x^3 - 12x` متزايد على:",
+          "choices": [
+            "`[-2, 2]` فقط",
+            "`(-∞, -2]` وعلى `[2, ∞)`",
+            "`(-∞, 2]` فقط",
+            "`[0, ∞)` فقط"
+          ],
+          "answer": 1,
+          "explain": "`f'(x) = 3(x - 2)(x + 2)` موجبة خارج الجذرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmli4",
+          "type": "tf",
+          "body": "الاقتران `f(x) = 5 - 2x` متناقص على مجموعة الأعداد الحقيقية.",
+          "answer": true,
+          "explain": "`f'(x) = -2` سالبة دائمًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmli5",
+          "type": "mcq",
+          "body": "إذا كانت `f'(x) = 0` لكل `x` في فترة فالاقتران على الفترة:",
+          "choices": [
+            "متزايد",
+            "متناقص",
+            "ثابت",
+            "غير معرف"
+          ],
+          "answer": 2,
+          "explain": "المشتقة الصفرية تعني قيمة ثابتة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmli6",
+          "type": "mcq",
+          "body": "قيمة `f'(0)` للاقتران `f(x) = x^3 - 12x` تساوي:",
+          "choices": [
+            "`12`",
+            "`0`",
+            "`-2`",
+            "`-12`"
+          ],
+          "answer": 3,
+          "explain": "`f'(x) = 3x^2 - 12` فتصبح `-12` وهي سالبة فالاقتران متناقص حول الصفر.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-local-extrema",
+      "lessonId": "les-mlit-local-extrema",
+      "topicId": "top-mlit-diff",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: التفاضل 5: القيم القصوى المحلية",
+      "questions": [
+        {
+          "id": "qmle1",
+          "type": "mcq",
+          "body": "النقاط التي تساوي فيها مشتقة `f(x) = x^3 - 12x` صفرًا هي:",
+          "choices": [
+            "`x = -2` و`x = 2`",
+            "`x = 0` فقط",
+            "`x = 12`",
+            "`x = -12` و`x = 12`"
+          ],
+          "answer": 0,
+          "explain": "`3x^2 - 12 = 0` تعطي `x = ±2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle2",
+          "type": "mcq",
+          "body": "القيمة العظمى المحلية للاقتران `f(x) = x^3 - 12x` تساوي:",
+          "choices": [
+            "`-16`",
+            "`16`",
+            "`2`",
+            "`0`"
+          ],
+          "answer": 1,
+          "explain": "`f(-2) = -8 + 24 = 16`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle3",
+          "type": "mcq",
+          "body": "القيمة الصغرى المحلية للاقتران `f(x) = x^3 - 12x` تساوي:",
+          "choices": [
+            "`16`",
+            "`-2`",
+            "`-16`",
+            "`12`"
+          ],
+          "answer": 2,
+          "explain": "`f(2) = 8 - 24 = -16`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle4",
+          "type": "tf",
+          "body": "للاقتران `f(x) = x^3` قيمة قصوى محلية عند `x = 0`.",
+          "answer": false,
+          "explain": "المشتقة صفر هناك لكن إشارتها لا تتغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle5",
+          "type": "mcq",
+          "body": "القيمة الصغرى المحلية للاقتران `f(x) = x^2 - 6x + 5` تساوي:",
+          "choices": [
+            "`4`",
+            "`5`",
+            "`3`",
+            "`-4`"
+          ],
+          "answer": 3,
+          "explain": "`f(3) = 9 - 18 + 5 = -4`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle6",
+          "type": "mcq",
+          "body": "للاقتران `f(x) = x^2 + kx` صغرى محلية عند `x = 3` عندما تكون `k` تساوي:",
+          "choices": [
+            "`-6`",
+            "`6`",
+            "`3`",
+            "`-3`"
+          ],
+          "answer": 0,
+          "explain": "`f'(3) = 6 + k = 0`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-indefinite-integral",
+      "lessonId": "les-mlit-indefinite-integral",
+      "topicId": "top-mlit-diff",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: التكامل 1: التكامل غير المحدود وقواعده",
+      "questions": [
+        {
+          "id": "qmii1",
+          "type": "mcq",
+          "body": "ناتج `∫ (3x^2 + 4x) dx` هو:",
+          "choices": [
+            "`6x + 4 + C`",
+            "`x^3 + 2x^2 + C`",
+            "`x^3 + 4x^2 + C`",
+            "`3x^3 + 2x^2 + C`"
+          ],
+          "answer": 1,
+          "explain": "نكامل كل حد على حدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmii2",
+          "type": "mcq",
+          "body": "ناتج `∫ 8 dx` هو:",
+          "choices": [
+            "`8 + C`",
+            "`x + C`",
+            "`8x + C`",
+            "`0`"
+          ],
+          "answer": 2,
+          "explain": "`∫ a dx = ax + C`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmii3",
+          "type": "mcq",
+          "body": "ناتج `∫ x^4 dx` هو:",
+          "choices": [
+            "`4x^3 + C`",
+            "`x^5 + C`",
+            "`5x^5 + C`",
+            "`x^5 / 5 + C`"
+          ],
+          "answer": 3,
+          "explain": "`x^(4+1) / (4+1) + C`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmii4",
+          "type": "tf",
+          "body": "التكامل غير المحدود للاقتران جواب وحيد دون ثابت.",
+          "answer": false,
+          "explain": "يشمل ثابت التكامل `C`، فله عدد لا نهائي من الإجابات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmii5",
+          "type": "mcq",
+          "body": "إذا كان `f'(x) = 4x - 3` و`f(1) = 5` فإن `f(0)` تساوي:",
+          "choices": [
+            "`6`",
+            "`5`",
+            "`0`",
+            "`-3`"
+          ],
+          "answer": 0,
+          "explain": "`f(x) = 2x^2 - 3x + 6` فتصبح `f(0) = 6`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmii6",
+          "type": "mcq",
+          "body": "ناتج `∫ 6x^2 dx` هو:",
+          "choices": [
+            "`12x + C`",
+            "`2x^3 + C`",
+            "`6x^3 + C`",
+            "`3x^3 + C`"
+          ],
+          "answer": 1,
+          "explain": "`6 × x^3 / 3 = 2x^3`.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
