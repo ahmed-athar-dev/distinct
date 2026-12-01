@@ -13621,6 +13621,528 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-math-avg-rate",
+      "lessonId": "les-math-avg-rate",
+      "topicId": "top-math-diff-ext",
+      "subjectId": "subj-math",
+      "title": "اختبار: حساب التفاضل 1: متوسط التغير",
+      "questions": [
+        {
+          "id": "qmar1",
+          "type": "mcq",
+          "body": "متوسط التغير للاقتران `f(x) = x^2` في الفترة `[1, 3]` يساوي:",
+          "choices": [
+            "`4`",
+            "`8`",
+            "`2`",
+            "`9`"
+          ],
+          "answer": 0,
+          "explain": "`(9 - 1) / (3 - 1) = 4`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmar2",
+          "type": "mcq",
+          "body": "متوسط التغير في `[a, b]` هو ميل:",
+          "choices": [
+            "المماس عند `a`",
+            "القاطع المار بالنقطتين",
+            "المستقيم الرأسي",
+            "العمودي عند `b`"
+          ],
+          "answer": 1,
+          "explain": "هو التغير في `f` مقسومًا على التغير في `x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmar3",
+          "type": "mcq",
+          "body": "`s(t) = t^2 + 2t`، السرعة المتوسطة في `[0, 3]` تساوي:",
+          "choices": [
+            "`15`",
+            "`3`",
+            "`5`",
+            "`9`"
+          ],
+          "answer": 2,
+          "explain": "`s(3) = 15` و`s(0) = 0` و`15 / 3 = 5`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmar4",
+          "type": "tf",
+          "body": "متوسط التغير ثابت لأي فترة نختارها للاقتران.",
+          "answer": false,
+          "explain": "يختلف باختلاف الفترة ما لم يكن الاقتران خطيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmar5",
+          "type": "mcq",
+          "body": "`f(x) = 2x + 5`، متوسط التغير في أي فترة يساوي:",
+          "choices": [
+            "`5`",
+            "`7`",
+            "`0`",
+            "`2`"
+          ],
+          "answer": 3,
+          "explain": "الاقتران الخطي ميله ثابت `2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmar6",
+          "type": "mcq",
+          "body": "`f(x) = x^2 + 3x`، متوسط التغير في `[2, 6]` يساوي:",
+          "choices": [
+            "`11`",
+            "`8`",
+            "`14`",
+            "`4`"
+          ],
+          "answer": 0,
+          "explain": "`a(p + q) + b = 8 + 3 = 11`، والتحقق `(54 - 10) / 4 = 11`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-trig-deriv",
+      "lessonId": "les-math-trig-deriv",
+      "topicId": "top-math-diff-ext",
+      "subjectId": "subj-math",
+      "title": "اختبار: حساب التفاضل 2: مشتقات الاقترانات المثلثية",
+      "questions": [
+        {
+          "id": "qmtd1",
+          "type": "mcq",
+          "body": "مشتقة `cos x` هي:",
+          "choices": [
+            "`sin x`",
+            "`-sin x`",
+            "`-cos x`",
+            "`sec^2 x`"
+          ],
+          "answer": 1,
+          "explain": "`(cos x)' = -sin x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtd2",
+          "type": "mcq",
+          "body": "مشتقة `tan x` هي:",
+          "choices": [
+            "`-csc^2 x`",
+            "`sec x tan x`",
+            "`sec^2 x`",
+            "`cos^2 x`"
+          ],
+          "answer": 2,
+          "explain": "هذه قاعدة مشتقة الظل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtd3",
+          "type": "mcq",
+          "body": "إذا كان `f(x) = 3 sin x - 2 cos x` فإن `f'(x)` تساوي:",
+          "choices": [
+            "`3 cos x - 2 sin x`",
+            "`-3 cos x + 2 sin x`",
+            "`3 sin x + 2 cos x`",
+            "`3 cos x + 2 sin x`"
+          ],
+          "answer": 3,
+          "explain": "مشتقة `-2 cos x` هي `+2 sin x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtd4",
+          "type": "mcq",
+          "body": "مشتقة `x sin x` هي:",
+          "choices": [
+            "`sin x + x cos x`",
+            "`cos x`",
+            "`x cos x`",
+            "`sin x - x cos x`"
+          ],
+          "answer": 0,
+          "explain": "قاعدة الضرب `f'g + fg'`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtd5",
+          "type": "tf",
+          "body": "مشتقة `sin x` هي `-cos x`.",
+          "answer": false,
+          "explain": "مشتقة الجيب هي `cos x` فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtd6",
+          "type": "mcq",
+          "body": "إذا كان `f(x) = tan x` فإن `f'(π/4)` تساوي:",
+          "choices": [
+            "`1`",
+            "`2`",
+            "`0`",
+            "`1/2`"
+          ],
+          "answer": 1,
+          "explain": "`sec^2(π/4) = 1 / cos^2(π/4) = 2`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-exp-log-lhopital",
+      "lessonId": "les-math-exp-log-lhopital",
+      "topicId": "top-math-diff-ext",
+      "subjectId": "subj-math",
+      "title": "اختبار: حساب التفاضل 3: مشتقة الأسي واللوغاريتمي وقاعدة لوبيتال",
+      "questions": [
+        {
+          "id": "qmel1",
+          "type": "mcq",
+          "body": "مشتقة `ln x` هي:",
+          "choices": [
+            "`x`",
+            "`e^x`",
+            "`1/x`",
+            "`ln x`"
+          ],
+          "answer": 2,
+          "explain": "`(ln x)' = 1/x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmel2",
+          "type": "mcq",
+          "body": "مشتقة `3^x` هي:",
+          "choices": [
+            "`3^x`",
+            "`x 3^(x-1)`",
+            "`ln 3`",
+            "`3^x ln 3`"
+          ],
+          "answer": 3,
+          "explain": "`(a^x)' = a^x ln a`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmel3",
+          "type": "mcq",
+          "body": "`lim (sin x)/x` عندما `x → 0` تساوي:",
+          "choices": [
+            "`1`",
+            "`0`",
+            "`∞`",
+            "`-1`"
+          ],
+          "answer": 0,
+          "explain": "بلوبيتال `cos 0 / 1 = 1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmel4",
+          "type": "mcq",
+          "body": "`lim (e^(2x) - 1)/x` عندما `x → 0` تساوي:",
+          "choices": [
+            "`1`",
+            "`2`",
+            "`0`",
+            "`e`"
+          ],
+          "answer": 1,
+          "explain": "`2e^(2x)/1` عند `0` تساوي `2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmel5",
+          "type": "tf",
+          "body": "تطبق قاعدة لوبيتال على أي نهاية نسبية دون النظر إلى شكلها.",
+          "answer": false,
+          "explain": "تطبق عندما يكون الشكل `0/0` أو `∞/∞`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmel6",
+          "type": "mcq",
+          "body": "مشتقة `log_2 x` هي:",
+          "choices": [
+            "`1/x`",
+            "`ln 2 / x`",
+            "`1 / (x ln 2)`",
+            "`x ln 2`"
+          ],
+          "answer": 2,
+          "explain": "`(log_a x)' = 1 / (x ln a)`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-chain-rule",
+      "lessonId": "les-math-chain-rule",
+      "topicId": "top-math-diff-ext",
+      "subjectId": "subj-math",
+      "title": "اختبار: حساب التفاضل 4: قاعدة السلسلة",
+      "questions": [
+        {
+          "id": "qmcr1",
+          "type": "mcq",
+          "body": "مشتقة `(3x + 1)^5` هي:",
+          "choices": [
+            "`5 (3x + 1)^4`",
+            "`3 (3x + 1)^5`",
+            "`(3x + 1)^4`",
+            "`15 (3x + 1)^4`"
+          ],
+          "answer": 3,
+          "explain": "نضرب بمشتقة الداخلي `3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmcr2",
+          "type": "mcq",
+          "body": "مشتقة `sin(x^2)` هي:",
+          "choices": [
+            "`2x cos(x^2)`",
+            "`cos(x^2)`",
+            "`2x sin(x^2)`",
+            "`-2x cos(x^2)`"
+          ],
+          "answer": 0,
+          "explain": "الداخلي `x^2` ومشتقته `2x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmcr3",
+          "type": "mcq",
+          "body": "مشتقة `e^(3x)` هي:",
+          "choices": [
+            "`e^(3x)`",
+            "`3e^(3x)`",
+            "`3x e^(3x-1)`",
+            "`e^3`"
+          ],
+          "answer": 1,
+          "explain": "نضرب بمشتقة `3x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmcr4",
+          "type": "mcq",
+          "body": "مشتقة `ln(x^2 + 1)` هي:",
+          "choices": [
+            "`1 / (x^2 + 1)`",
+            "`2x`",
+            "`2x / (x^2 + 1)`",
+            "`ln 2x`"
+          ],
+          "answer": 2,
+          "explain": "`g' / g` مع `g = x^2 + 1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmcr5",
+          "type": "tf",
+          "body": "عند اشتقاق `(2x + 7)^3` يكفي كتابة `3 (2x + 7)^2` دون ضرب بمشتقة الداخلي.",
+          "answer": false,
+          "explain": "تنقص مشتقة الداخلي `2` فتكون `6 (2x + 7)^2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmcr6",
+          "type": "mcq",
+          "body": "إذا كان `y = (x^2 + 1)^4` فإن `y'` عند `x = 1` تساوي:",
+          "choices": [
+            "`32`",
+            "`16`",
+            "`8`",
+            "`64`"
+          ],
+          "answer": 3,
+          "explain": "`4 (x^2 + 1)^3 · 2x = 4 × 8 × 2 = 64`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-implicit",
+      "lessonId": "les-math-implicit",
+      "topicId": "top-math-diff-ext",
+      "subjectId": "subj-math",
+      "title": "اختبار: حساب التفاضل 5: الاشتقاق الضمني",
+      "questions": [
+        {
+          "id": "qmim1",
+          "type": "mcq",
+          "body": "إذا كان `x^2 + y^2 = 25` فإن `y'` تساوي:",
+          "choices": [
+            "`-x / y`",
+            "`x / y`",
+            "`-y / x`",
+            "`2x`"
+          ],
+          "answer": 0,
+          "explain": "`2x + 2y y' = 0`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmim2",
+          "type": "mcq",
+          "body": "ميل المماس للدائرة `x^2 + y^2 = 25` عند `(3, 4)`:",
+          "choices": [
+            "`3/4`",
+            "`-3/4`",
+            "`-4/3`",
+            "`4/3`"
+          ],
+          "answer": 1,
+          "explain": "`-x/y = -3/4`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmim3",
+          "type": "mcq",
+          "body": "مشتقة الحد `y^2` بالنسبة إلى `x` هي:",
+          "choices": [
+            "`2y`",
+            "`y'`",
+            "`2y y'`",
+            "`2x`"
+          ],
+          "answer": 2,
+          "explain": "قاعدة السلسلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmim4",
+          "type": "mcq",
+          "body": "مشتقة الحد `xy` بالنسبة إلى `x` هي:",
+          "choices": [
+            "`y'`",
+            "`xy'`",
+            "`1`",
+            "`y + x y'`"
+          ],
+          "answer": 3,
+          "explain": "قاعدة الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmim5",
+          "type": "tf",
+          "body": "في الاشتقاق الضمني نهمل `y'` عند اشتقاق حدود فيها `y`.",
+          "answer": false,
+          "explain": "ضرب `y'` ضروري بسبب قاعدة السلسلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmim6",
+          "type": "mcq",
+          "body": "في `x^2 + xy + y^2 = 7` يكون الميل عند `(1, 2)`:",
+          "choices": [
+            "`-4/5`",
+            "`4/5`",
+            "`-5/4`",
+            "`5/4`"
+          ],
+          "answer": 0,
+          "explain": "`-(2x + y)/(x + 2y) = -4/5`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-tangent-motion",
+      "lessonId": "les-math-tangent-motion",
+      "topicId": "top-math-diff-ext",
+      "subjectId": "subj-math",
+      "title": "اختبار: حساب التفاضل 6: تطبيقات هندسية وفيزيائية",
+      "questions": [
+        {
+          "id": "qmtm1",
+          "type": "mcq",
+          "body": "ميل مماس `f(x) = x^3 - 3x` عند `x = 2` يساوي:",
+          "choices": [
+            "`3`",
+            "`9`",
+            "`2`",
+            "`-9`"
+          ],
+          "answer": 1,
+          "explain": "`f'(2) = 3 × 4 - 3 = 9`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtm2",
+          "type": "mcq",
+          "body": "معادلة المماس لـ `f(x) = x^3 - 3x` عند `x = 2` هي:",
+          "choices": [
+            "`y = 9x + 2`",
+            "`y = 3x - 4`",
+            "`y = 9x - 16`",
+            "`y = 2x + 9`"
+          ],
+          "answer": 2,
+          "explain": "`y - 2 = 9(x - 2)`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtm3",
+          "type": "mcq",
+          "body": "إذا كان `s(t) = t^3 - 6t^2 + 9t` فسرعة الجسم عند `t = 1` تساوي:",
+          "choices": [
+            "`4`",
+            "`-6`",
+            "`6`",
+            "`0`"
+          ],
+          "answer": 3,
+          "explain": "`v(1) = 3 - 12 + 9 = 0`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtm4",
+          "type": "mcq",
+          "body": "تسارع الجسم السابق عند `t = 3` يساوي:",
+          "choices": [
+            "`6`",
+            "`0`",
+            "`-6`",
+            "`9`"
+          ],
+          "answer": 0,
+          "explain": "`a(3) = 18 - 12 = 6`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtm5",
+          "type": "tf",
+          "body": "التسارع هو مشتقة الموضع مباشرة.",
+          "answer": false,
+          "explain": "هو مشتقة السرعة، أي المشتقة الثانية للموضع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmtm6",
+          "type": "mcq",
+          "body": "`A = π r^2` و`r = 5` و`dr/dt = 2`، قيمة `dA/dt` تساوي:",
+          "choices": [
+            "`10π`",
+            "`20π`",
+            "`50π`",
+            "`5π`"
+          ],
+          "answer": 1,
+          "explain": "`2π × 5 × 2 = 20π`.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
