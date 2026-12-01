@@ -15349,6 +15349,441 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-math-riemann-sum",
+      "lessonId": "les-math-riemann-sum",
+      "topicId": "top-math-definite",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل المحدود 1: التجزئة ومجموع ريمان",
+      "questions": [
+        {
+          "id": "qrsm1",
+          "type": "mcq",
+          "body": "عرض كل فترة عند تجزئة `[0, 2]` إلى `4` فترات متساوية يساوي:",
+          "choices": [
+            "`0.5`",
+            "`2`",
+            "`4`",
+            "`1`"
+          ],
+          "answer": 0,
+          "explain": "`(2 - 0) / 4 = 0.5`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrsm2",
+          "type": "mcq",
+          "body": "المجموع اليميني لـ `x^2` على `[0, 2]` مع `n = 4` يساوي:",
+          "choices": [
+            "`1.75`",
+            "`3.75`",
+            "`2.67`",
+            "`4`"
+          ],
+          "answer": 1,
+          "explain": "`(0.25 + 1 + 2.25 + 4) × 0.5 = 3.75`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrsm3",
+          "type": "mcq",
+          "body": "المجموع اليساري لـ `x^2` على `[0, 2]` مع `n = 4` يساوي:",
+          "choices": [
+            "`3.75`",
+            "`2.5`",
+            "`1.75`",
+            "`0`"
+          ],
+          "answer": 2,
+          "explain": "`(0 + 0.25 + 1 + 2.25) × 0.5 = 1.75`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrsm4",
+          "type": "tf",
+          "body": "في اقتران متزايد يكون المجموع اليميني أكبر من المساحة الحقيقية.",
+          "answer": true,
+          "explain": "الارتفاع عند الطرف الأيمن هو الأكبر في كل فترة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrsm5",
+          "type": "mcq",
+          "body": "عندما يزداد عدد الفترات `n` فإن مجموع ريمان:",
+          "choices": [
+            "يبتعد عنها",
+            "يصبح صفرًا",
+            "يتضاعف",
+            "يقترب من المساحة"
+          ],
+          "answer": 3,
+          "explain": "يقل الخطأ وتقترب القيمة من التكامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrsm6",
+          "type": "mcq",
+          "body": "المجموع اليميني لـ `f(x) = x` على `[0, 4]` مع `n = 4` يساوي:",
+          "choices": [
+            "`10`",
+            "`8`",
+            "`6`",
+            "`4`"
+          ],
+          "answer": 0,
+          "explain": "`1 + 2 + 3 + 4 = 10` و`Δx = 1`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-definite-integral",
+      "lessonId": "les-math-definite-integral",
+      "topicId": "top-math-definite",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل المحدود 2: حساب التكامل المحدود",
+      "questions": [
+        {
+          "id": "qdfi1",
+          "type": "mcq",
+          "body": "قيمة التكامل المحدود لـ `3x^2` من `0` إلى `2` هي:",
+          "choices": [
+            "`6`",
+            "`8`",
+            "`12`",
+            "`4`"
+          ],
+          "answer": 1,
+          "explain": "`F = x^3` و`8 - 0`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdfi2",
+          "type": "mcq",
+          "body": "قيمة التكامل المحدود لـ `2x + 1` من `1` إلى `3` هي:",
+          "choices": [
+            "`8`",
+            "`12`",
+            "`10`",
+            "`6`"
+          ],
+          "answer": 2,
+          "explain": "`12 - 2 = 10`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdfi3",
+          "type": "mcq",
+          "body": "قيمة التكامل المحدود لـ `sin x` من `0` إلى `π` هي:",
+          "choices": [
+            "`0`",
+            "`1`",
+            "`-2`",
+            "`2`"
+          ],
+          "answer": 3,
+          "explain": "`-cos π + cos 0 = 2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdfi4",
+          "type": "tf",
+          "body": "في التكامل المحدود نضيف ثابت التكامل `C` إلى الناتج.",
+          "answer": false,
+          "explain": "الثابت يختفي عند طرح `F(a)` من `F(b)`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdfi5",
+          "type": "mcq",
+          "body": "قيمة التكامل المحدود لـ `1/x` من `1` إلى `e` هي:",
+          "choices": [
+            "`1`",
+            "`e`",
+            "`0`",
+            "`e - 1`"
+          ],
+          "answer": 0,
+          "explain": "`ln e - ln 1 = 1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdfi6",
+          "type": "mcq",
+          "body": "عند حساب `F(b) - F(a)` نعوض أولًا:",
+          "choices": [
+            "الحد الأدنى `a` فقط",
+            "الحد الأعلى `b`",
+            "الصفر",
+            "ثابت التكامل"
+          ],
+          "answer": 1,
+          "explain": "نحسب `F(b)` ثم نطرح `F(a)`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-ftc-relation",
+      "lessonId": "les-math-ftc-relation",
+      "topicId": "top-math-definite",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل المحدود 3: العلاقة بين التفاضل والتكامل",
+      "questions": [
+        {
+          "id": "qftr1",
+          "type": "mcq",
+          "body": "إذا كان `G(x)` تكامل `t^2 + 1` من `1` إلى `x` فإن `G'(x)` تساوي:",
+          "choices": [
+            "`x^3 / 3 + x`",
+            "`2x`",
+            "`x^2 + 1`",
+            "`t^2 + 1`"
+          ],
+          "answer": 2,
+          "explain": "المشتقة تعيد الاقتران عند `x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qftr2",
+          "type": "mcq",
+          "body": "`G'(2)` في المثال السابق تساوي:",
+          "choices": [
+            "`4`",
+            "`2`",
+            "`3`",
+            "`5`"
+          ],
+          "answer": 3,
+          "explain": "`2^2 + 1 = 5`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qftr3",
+          "type": "mcq",
+          "body": "مشتقة تكامل `cos t` من `0` إلى `x^2` هي:",
+          "choices": [
+            "`2x cos(x^2)`",
+            "`cos(x^2)`",
+            "`-sin(x^2)`",
+            "`2x cos x`"
+          ],
+          "answer": 0,
+          "explain": "نضرب في مشتقة الحد الأعلى `2x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qftr4",
+          "type": "tf",
+          "body": "مشتقة التكامل المحدود بالنسبة لحده الأعلى `x` تساوي الاقتران داخل التكامل مقيمًا عند `x`.",
+          "answer": true,
+          "explain": "هذه العلاقة بين التفاضل والتكامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qftr5",
+          "type": "mcq",
+          "body": "إذا كان الحد الأعلى `g(x)` فإننا نضرب الناتج في:",
+          "choices": [
+            "`g(x)`",
+            "`g'(x)`",
+            "`1`",
+            "`f(x)`"
+          ],
+          "answer": 1,
+          "explain": "بقاعدة السلسلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qftr6",
+          "type": "mcq",
+          "body": "العمليتان التفاضل والتكامل:",
+          "choices": [
+            "متطابقتان",
+            "غير مرتبطتين",
+            "متعاكستان",
+            "تعطيان الناتج نفسه دائمًا"
+          ],
+          "answer": 2,
+          "explain": "كل منهما تعيد الاقتران الأصلي للأخرى.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-integral-properties",
+      "lessonId": "les-math-integral-properties",
+      "topicId": "top-math-definite",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل المحدود 4: خصائص التكامل المحدود",
+      "questions": [
+        {
+          "id": "qpri1",
+          "type": "mcq",
+          "body": "إذا كان تكامل `f` من `0` إلى `2` يساوي `5` فإن تكاملها من `2` إلى `0` يساوي:",
+          "choices": [
+            "`5`",
+            "`0`",
+            "`10`",
+            "`-5`"
+          ],
+          "answer": 3,
+          "explain": "عكس الحدين يغير الإشارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpri2",
+          "type": "mcq",
+          "body": "تكامل `x^3` من `-2` إلى `2` يساوي:",
+          "choices": [
+            "`0`",
+            "`4`",
+            "`8`",
+            "`16`"
+          ],
+          "answer": 0,
+          "explain": "اقتران فردي على فترة متماثلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpri3",
+          "type": "mcq",
+          "body": "تكامل `x^2` من `-1` إلى `1` يساوي:",
+          "choices": [
+            "`0`",
+            "`2/3`",
+            "`1/3`",
+            "`2`"
+          ],
+          "answer": 1,
+          "explain": "`1/3 - (-1/3) = 2/3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpri4",
+          "type": "tf",
+          "body": "تكامل `x^2` من `0` إلى `3` يساوي مجموع تكاملها من `0` إلى `1` ومن `1` إلى `3`.",
+          "answer": true,
+          "explain": "`1/3 + 26/3 = 9`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpri5",
+          "type": "mcq",
+          "body": "تكامل `3x^2` من `0` إلى `2` يساوي `3` أمثال تكامل `x^2` من `0` إلى `2`، أي:",
+          "choices": [
+            "`9`",
+            "`24`",
+            "`8`",
+            "`6`"
+          ],
+          "answer": 2,
+          "explain": "`3 × 8/3 = 8`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpri6",
+          "type": "mcq",
+          "body": "تكامل أي اقتران من `a` إلى `a` يساوي:",
+          "choices": [
+            "`1`",
+            "`a`",
+            "`f(a)`",
+            "`0`"
+          ],
+          "answer": 3,
+          "explain": "طول الفترة صفر.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-area-volume",
+      "lessonId": "les-math-area-volume",
+      "topicId": "top-math-definite",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل المحدود 5: تطبيقات المساحة والحجم",
+      "questions": [
+        {
+          "id": "qarv1",
+          "type": "mcq",
+          "body": "المساحة المحصورة بين `y = x` و`y = x^2` في الفترة `[0, 1]` هي:",
+          "choices": [
+            "`1/6`",
+            "`1/3`",
+            "`1/2`",
+            "`1`"
+          ],
+          "answer": 0,
+          "explain": "`1/2 - 1/3 = 1/6`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qarv2",
+          "type": "mcq",
+          "body": "المساحة المحصورة بين `y = x^2 - 4` والمحور `x` هي:",
+          "choices": [
+            "`-32/3`",
+            "`32/3`",
+            "`16`",
+            "`8`"
+          ],
+          "answer": 1,
+          "explain": "تكامل القيمة المطلقة بين `-2` و`2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qarv3",
+          "type": "mcq",
+          "body": "حجم دوران `y = x` على `[0, 2]` حول المحور `x` هو:",
+          "choices": [
+            "`4π`",
+            "`2π`",
+            "`8π/3`",
+            "`8π`"
+          ],
+          "answer": 2,
+          "explain": "`π` في تكامل `x^2` وهو `8/3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qarv4",
+          "type": "tf",
+          "body": "المساحة بين منحنيين هي تكامل الاقتران الأدنى ناقص الأعلى.",
+          "answer": false,
+          "explain": "نطرح الأدنى من الأعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qarv5",
+          "type": "mcq",
+          "body": "حجم دوران `y = x^2` على `[0, 1]` حول المحور `x` هو:",
+          "choices": [
+            "`π/3`",
+            "`π`",
+            "`2π/5`",
+            "`π/5`"
+          ],
+          "answer": 3,
+          "explain": "تكامل `x^4` هو `1/5`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qarv6",
+          "type": "mcq",
+          "body": "المساحة تحت `y = x^2` من `0` إلى `3` هي:",
+          "choices": [
+            "`9`",
+            "`27`",
+            "`3`",
+            "`6`"
+          ],
+          "answer": 0,
+          "explain": "`27/3 = 9`.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
