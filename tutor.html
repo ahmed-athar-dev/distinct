@@ -13,7 +13,7 @@
 <body>
 <main class="container section" style="max-width:820px">
   <div class="row" style="margin-bottom:6px">
-    <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--purple-400))"><i data-lucide="brain-circuit"></i></span>
+    <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--purple-400))"><i data-lucide="bot"></i></span>
     <div><h2 style="font-size:24px">المدرس الذكي</h2><p class="muted small">مدرس شخصي بأنماط تدريس سبعة</p></div>
   </div>
 
@@ -36,7 +36,7 @@
     <button class="btn sm" type="submit" disabled aria-label="إرسال"><i data-lucide="send"></i></button>
   </form>
 
-  <div id="hist-box" class="muted" style="margin-top:10px;font-size:.9rem;display:none">
+  <div id="hist-box" class="muted" style="display:block;margin-top:10px;font-size:.9rem;display:block">
     تُحفظ أسئلتك وأجوبة المدرس على الخادم وتُربط بحسابك وحده.
     <button class="btn sm" id="hist-del" type="button" style="margin-inline-start:8px">حذف سجل محادثاتي</button>
     <span id="hist-stat" role="status"></span>
@@ -123,8 +123,8 @@ function addSources(el, d) {
     box.appendChild(document.createTextNode('قارن الجواب بنص الدرس. المدرس قد يخطئ.'));
   } else {
     box.textContent = d.retrieval === false
-      ? 'تعذر البحث في دروس Distinct الآن، فهذا جواب عام غير موثّق من المنهاج. وإن تضمن الجواب أسماء أو تواريخ أو أرقامًا فتحقق منها من مصدر موثوق قبل الاعتماد عليها.'
-      : 'لا يوجد درس مطابق في Distinct، فهذا جواب عام غير موثّق من المنهاج. تحقق منه من كتابك. وإن تضمن الجواب أسماء أو تواريخ أو أرقامًا فتحقق منها من مصدر موثوق قبل الاعتماد عليها.';
+      ? 'تعذر البحث في دروس Distinct الآن، فهذا جواب عام غير موثّق من المنهاج.'
+      : 'لا يوجد درس مطابق في Distinct، فهذا جواب عام غير موثّق من المنهاج. تحقق منه من كتابك.';
   }
   el.appendChild(box);
 }
