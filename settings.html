@@ -13,7 +13,7 @@
 <body>
 <main class="container section" style="max-width:640px" id="app"></main>
 <script type="module">
-import { boot, refreshIcons, toast, applyTheme } from './assets/js/ui.js';
+import { boot, refreshIcons, toast, applyTheme, applyBg, BG_OPTIONS } from './assets/js/ui.js';
 import { store } from './assets/js/store.js';
 import { APP } from './assets/js/config.js';
 
@@ -36,6 +36,12 @@ app.innerHTML = `
       </div>
     </div>
     <div class="card">
+      <strong>الخلفية</strong>
+      <div class="row" style="margin-top:8px;flex-wrap:wrap" id="bg-row">
+        ${BG_OPTIONS.map(o => `<button class="btn sm ghost" data-bg="${o.id}"><i data-lucide="${o.icon}"></i> ${o.label}</button>`).join('')}
+      </div>
+    </div>
+    <div class="card">
       <strong>خصوصيتك</strong>
       <p class="muted small" style="margin-top:6px">ملفك ونتائجك وخطتك محفوظة على جهازك فقط ولا تُرسل لأي خادم. الخط والأيقونات محفوظان داخل التطبيق نفسه ولا يُحمَّلان من أي خدمة خارجية. عند إنشاء حساب تُعرض سياسة الخصوصية الكاملة وتلزم الموافقة عليها قبل أي مزامنة: <a href="privacy.html">سياسة الخصوصية</a>.</p>
     </div>
@@ -48,6 +54,10 @@ app.innerHTML = `
       <button class="btn sm ghost" id="wipe" style="color:var(--danger);border-color:var(--danger)"><i data-lucide="trash-2"></i> مسح</button>
     </div>
   </div>`;
+document.getElementById('bg-row').addEventListener('click', e => {
+  const b = e.target.closest('[data-bg]'); if (!b) return;
+  applyBg(b.dataset.bg); toast('غيّرت الخلفية إلى: ' + b.textContent.trim());
+});
 document.getElementById('dark').addEventListener('click', () => applyTheme('dark'));
 document.getElementById('light').addEventListener('click', () => applyTheme('light'));
 document.getElementById('wipe').addEventListener('click', () => {
