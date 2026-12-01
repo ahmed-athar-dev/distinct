@@ -39,17 +39,17 @@ async function renderAuth() {
   if (!api.gateKey()) { const pr = await api.req('GET', '/api/me'); if (pr.data?.gate) window.__gate = true; }
   app.innerHTML = `
     <h2>حسابي</h2>
-    <div class="card" style="margin-bottom:14px">
-      <strong>احفظ تقدمك بحساب مجاني.</strong>
-      <p class="muted small" style="margin:6px 0 0">الحساب يحفظ دروسك ونتائج اختباراتك ويزامنها بين أجهزتك، ويفعّل المدرس الذكي. التطبيق يعمل محليًا دون حساب.</p>
-    </div>
     <div class="row" style="gap:8px;margin-bottom:14px">
       <button class="chip active" id="tab-login">دخول</button>
       <button class="chip" id="tab-register">حساب جديد</button>
     </div>
+    <div class="card" style="margin-bottom:14px;display:flex;flex-direction:column;gap:8px;align-items:center" id="g-card">
+      <div id="g-btn"></div>
+      <p class="muted small" style="margin:0">الدخول بحساب غوغل يحفظ تقدمك ويزامنه بين أجهزتك، دون كلمة سر جديدة.</p>
+    </div>
     <div class="card" id="form-card"></div>
     <p class="muted small" style="margin-top:10px">تعذر الدخول أو تريد حذف حسابك؟ راسل صاحب المنصة على واتساب: <a href="https://wa.me/972567640452" target="_blank" rel="noopener" dir="ltr">+972567640452</a>. لا توجد استعادة تلقائية لكلمة السر، فاحتفظ بكلمة سرك. · <a href="privacy.html">سياسة الخصوصية</a></p>
-`;
+    <p class="muted small" style="margin-top:10px">الحساب يزامن تقدمك بين أجهزتك ويفعّل المدرس الذكي. التطبيق يعمل محليًا دون حساب.</p>`;
   let mode = 'login';
   let gateNeeded = !!api.gateKey() ? false : (window.__gate === true);
   const draw = () => {
@@ -91,6 +91,45 @@ async function renderAuth() {
   document.getElementById('tab-login').onclick = () => { mode = 'login'; draw(); };
   document.getElementById('tab-register').onclick = () => { mode = 'register'; draw(); };
   draw();
+  mountGoogleButton();
+}
+
+// الدخول بحساب غوغل: تُحمّل مكتبة غوغل عند فتح الصفحة دون اتصال فقط، والرمز يُرسل للخادم ليتحقق منه وينشئ الجلسة
+let gsiPromise = null;
+function loadGsi() {
+  if (!gsiPromise) gsiPromise = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = 'https://accounts.google.com/gsi/client'; s.async = true; s.defer = true;
+    s.onload = res; s.onerror = rej;
+    document.head.appendChild(s);
+  });
+  return gsiPromise;
+}
+async function mountGoogleButton() {
+  const el = document.getElementById('g-btn');
+  const card = document.getElementById('g-card');
+  if (!el || !card) return;
+  if (!LS.googleClientId || !api.configured()) { card.style.display = 'none'; return; }
+  try {
+    await loadGsi();
+    google.accounts.id.initialize({
+      client_id: LS.googleClientId,
+      callback: async resp => {
+        try {
+          const r = await api.req('POST', '/api/auth/google', { credential: resp.credential });
+          if (r.status === 200 && r.data?.token) {
+            api.setAuth(r.data.token, r.data.user);
+            await pullAndMerge(store);
+            toast('تم الدخول بحساب غوغل، وزُامن تقدمك');
+            renderMe();
+          } else {
+            toast(r.data?.error || 'تعذر الدخول بحساب غوغل');
+          }
+        } catch { toast('تعذر الاتصال بالخادم'); }
+      },
+    });
+    google.accounts.id.renderButton(el, { type: 'standard', theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill', locale: 'ar', width: 280 });
+  } catch { card.style.display = 'none'; }
 }
 
 function renderMe() {
