@@ -14914,6 +14914,441 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-math-int-rules",
+      "lessonId": "les-math-int-rules",
+      "topicId": "top-math-integration",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل 1: قواعد التكامل غير المحدود",
+      "questions": [
+        {
+          "id": "qmir1",
+          "type": "mcq",
+          "body": "تكامل `3x^2 + 4x - 5` هو:",
+          "choices": [
+            "`x^3 + 2x^2 - 5x + C`",
+            "`6x + 4 + C`",
+            "`x^3 + 4x^2 - 5x + C`",
+            "`3x^3 + 2x^2 - 5x + C`"
+          ],
+          "answer": 0,
+          "explain": "نكامل كل حد بقاعدة القوى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmir2",
+          "type": "mcq",
+          "body": "تكامل `1/x` للقيم `x > 0` هو:",
+          "choices": [
+            "`x^(-1) + C`",
+            "`ln x + C`",
+            "`-1/x^2 + C`",
+            "`e^x + C`"
+          ],
+          "answer": 1,
+          "explain": "قاعدة `1/x` تعطي اللوغاريتم الطبيعي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmir3",
+          "type": "mcq",
+          "body": "تكامل `sec^2 x` هو:",
+          "choices": [
+            "`sec x + C`",
+            "`-cot x + C`",
+            "`tan x + C`",
+            "`sin x + C`"
+          ],
+          "answer": 2,
+          "explain": "مشتقة `tan x` هي `sec^2 x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmir4",
+          "type": "tf",
+          "body": "قاعدة القوى `x^(n+1) / (n+1)` تصلح عندما `n = -1`.",
+          "answer": false,
+          "explain": "عندما `n = -1` يصبح المقام صفرًا، والتكامل `ln|x|`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmir5",
+          "type": "mcq",
+          "body": "تكامل `sin x - 2 cos x` هو:",
+          "choices": [
+            "`cos x + 2 sin x + C`",
+            "`-cos x + 2 sin x + C`",
+            "`cos x - 2 sin x + C`",
+            "`-cos x - 2 sin x + C`"
+          ],
+          "answer": 3,
+          "explain": "تكامل `sin x` هو `-cos x`، وتكامل `-2 cos x` هو `-2 sin x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmir6",
+          "type": "mcq",
+          "body": "تكامل `(x^3 - 4) / x^2` هو:",
+          "choices": [
+            "`x^2/2 + 4/x + C`",
+            "`x^2/2 - 4/x + C`",
+            "`x^2 + 4/x + C`",
+            "`x^2/2 + 4x + C`"
+          ],
+          "answer": 0,
+          "explain": "الناتج `x^2/2 + 4/x`، ومشتقته `x - 4/x^2`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-int-applications",
+      "lessonId": "les-math-int-applications",
+      "topicId": "top-math-integration",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل 2: تطبيقات على التكامل غير المحدود",
+      "questions": [
+        {
+          "id": "qmia1",
+          "type": "mcq",
+          "body": "منحنى ميله `2x - 3` ويمر بالنقطة `(1, 4)` فاقترانه:",
+          "choices": [
+            "`x^2 - 3x + 4`",
+            "`x^2 - 3x + 6`",
+            "`x^2 - 3x - 6`",
+            "`2 + 4`"
+          ],
+          "answer": 1,
+          "explain": "`f(1) = 1 - 3 + C = 4` فتكون `C = 6`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmia2",
+          "type": "mcq",
+          "body": "إذا كانت `v(t) = 6t - 2` و`s(1) = 5` فإن `s(t)` تساوي:",
+          "choices": [
+            "`3t^2 - 2t + 5`",
+            "`6t^2 - 2t + 4`",
+            "`3t^2 - 2t + 4`",
+            "`3t^2 - 2t - 4`"
+          ],
+          "answer": 2,
+          "explain": "`3 - 2 + C = 5` فتكون `C = 4`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmia3",
+          "type": "mcq",
+          "body": "في المثال السابق قيمة `s(2)` تساوي:",
+          "choices": [
+            "`10`",
+            "`14`",
+            "`8`",
+            "`12`"
+          ],
+          "answer": 3,
+          "explain": "`3 × 4 - 4 + 4 = 12`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmia4",
+          "type": "tf",
+          "body": "نجد ثابت التكامل بدون أي شرط معطى.",
+          "answer": false,
+          "explain": "نحتاج شرطًا ابتدائيًا لتعيين `C`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmia5",
+          "type": "mcq",
+          "body": "عند أقصى ارتفاع لجسم مقذوف إلى الأعلى تكون:",
+          "choices": [
+            "السرعة صفرًا",
+            "التسارع صفرًا",
+            "الموضع صفرًا",
+            "السرعة أكبر ما يمكن"
+          ],
+          "answer": 0,
+          "explain": "يتوقف الجسم لحظة قبل الهبوط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmia6",
+          "type": "mcq",
+          "body": "أقصى ارتفاع في مسألة القذف `v(t) = 20 - 10t` و`s(0) = 0` هو:",
+          "choices": [
+            "`40`",
+            "`20`",
+            "`10`",
+            "`5`"
+          ],
+          "answer": 1,
+          "explain": "`s(2) = 40 - 20 = 20`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-int-substitution",
+      "lessonId": "les-math-int-substitution",
+      "topicId": "top-math-integration",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل 3: التكامل بالتعويض",
+      "questions": [
+        {
+          "id": "qmis1",
+          "type": "mcq",
+          "body": "تكامل `2x (x^2 + 1)^3` هو:",
+          "choices": [
+            "`(x^2 + 1)^4 + C`",
+            "`2x (x^2 + 1)^4 / 4 + C`",
+            "`(x^2 + 1)^4 / 4 + C`",
+            "`(x^2 + 1)^3 / 3 + C`"
+          ],
+          "answer": 2,
+          "explain": "بوضع `u = x^2 + 1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmis2",
+          "type": "mcq",
+          "body": "تكامل `x e^(x^2)` هو:",
+          "choices": [
+            "`e^(x^2) + C`",
+            "`2e^(x^2) + C`",
+            "`x e^(x^2) / 2 + C`",
+            "`e^(x^2) / 2 + C`"
+          ],
+          "answer": 3,
+          "explain": "`du = 2x dx` فيبقى نصف `e^u`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmis3",
+          "type": "mcq",
+          "body": "تكامل `cos(3x)` هو:",
+          "choices": [
+            "`sin(3x) / 3 + C`",
+            "`3 sin(3x) + C`",
+            "`-sin(3x) / 3 + C`",
+            "`sin(3x) + C`"
+          ],
+          "answer": 0,
+          "explain": "نقسم على معامل `x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmis4",
+          "type": "tf",
+          "body": "في التعويض نترك الناتج النهائي بدلالة `u` دون العودة إلى `x`.",
+          "answer": false,
+          "explain": "نعيد `u` إلى دلالة `x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmis5",
+          "type": "mcq",
+          "body": "تكامل `2x / (x^2 + 1)` هو:",
+          "choices": [
+            "`2 ln x + C`",
+            "`ln(x^2 + 1) + C`",
+            "`1 / (x^2 + 1) + C`",
+            "`arctan x + C`"
+          ],
+          "answer": 1,
+          "explain": "بسطه مشتقة مقامه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmis6",
+          "type": "mcq",
+          "body": "في تكامل `x e^(x^2)` نختار:",
+          "choices": [
+            "`u = x`",
+            "`u = e`",
+            "`u = x^2`",
+            "`u = 2`"
+          ],
+          "answer": 2,
+          "explain": "مشتقتها `2x` موجودة في التكامل.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-int-by-parts",
+      "lessonId": "les-math-int-by-parts",
+      "topicId": "top-math-integration",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل 4: التكامل بالتجزئة",
+      "questions": [
+        {
+          "id": "qmip1",
+          "type": "mcq",
+          "body": "تكامل `x e^x` هو:",
+          "choices": [
+            "`(x + 1) e^x + C`",
+            "`x e^x + C`",
+            "`e^x / 2 + C`",
+            "`(x - 1) e^x + C`"
+          ],
+          "answer": 3,
+          "explain": "`x e^x - e^x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmip2",
+          "type": "mcq",
+          "body": "تكامل `x cos x` هو:",
+          "choices": [
+            "`x sin x + cos x + C`",
+            "`x sin x - cos x + C`",
+            "`-x sin x + cos x + C`",
+            "`x cos x + sin x + C`"
+          ],
+          "answer": 0,
+          "explain": "`x sin x - ∫ sin x dx`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmip3",
+          "type": "mcq",
+          "body": "تكامل `ln x` هو:",
+          "choices": [
+            "`1/x + C`",
+            "`x ln x - x + C`",
+            "`x ln x + C`",
+            "`ln x - x + C`"
+          ],
+          "answer": 1,
+          "explain": "بالتجزئة `u = ln x`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmip4",
+          "type": "tf",
+          "body": "قاعدة التجزئة هي `∫ u dv = uv + ∫ v du`.",
+          "answer": false,
+          "explain": "الإشارة سالبة: `uv - ∫ v du`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmip5",
+          "type": "mcq",
+          "body": "في تكامل `x e^x` نختار `u` تساوي:",
+          "choices": [
+            "`e^x`",
+            "`x e^x`",
+            "`x`",
+            "`1`"
+          ],
+          "answer": 2,
+          "explain": "فهي تبسط باشتقاقها إلى `1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmip6",
+          "type": "mcq",
+          "body": "مشتقة الناتج `x sin x + cos x` تساوي:",
+          "choices": [
+            "`x sin x`",
+            "`cos x`",
+            "`sin x - x cos x`",
+            "`x cos x`"
+          ],
+          "answer": 3,
+          "explain": "`sin x + x cos x - sin x = x cos x`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-math-int-partial-fractions",
+      "lessonId": "les-math-int-partial-fractions",
+      "topicId": "top-math-integration",
+      "subjectId": "subj-math",
+      "title": "اختبار: التكامل 5: التكامل بالكسور الجزئية",
+      "questions": [
+        {
+          "id": "qmpf1",
+          "type": "mcq",
+          "body": "في تحليل `1 / ((x - 1)(x + 2))` تكون قيمة `A` (بسط `x - 1`) هي:",
+          "choices": [
+            "`1/3`",
+            "`-1/3`",
+            "`1`",
+            "`3`"
+          ],
+          "answer": 0,
+          "explain": "عند `x = 1` يكون `A = 1 / (1 + 2) = 1/3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmpf2",
+          "type": "mcq",
+          "body": "تكامل `1 / (x - a)` هو:",
+          "choices": [
+            "`1 / (x - a)^2 + C`",
+            "`ln|x - a| + C`",
+            "`(x - a) + C`",
+            "`-1 / (x - a)^2 + C`"
+          ],
+          "answer": 1,
+          "explain": "هذه قاعدة اللوغاريتم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmpf3",
+          "type": "mcq",
+          "body": "تكامل `(3x + 5) / ((x + 1)(x + 3))` هو:",
+          "choices": [
+            "`2 ln|x + 1| + ln|x + 3| + C`",
+            "`ln|x + 1| - 2 ln|x + 3| + C`",
+            "`ln|x + 1| + 2 ln|x + 3| + C`",
+            "`3 ln|x + 1| + C`"
+          ],
+          "answer": 2,
+          "explain": "`A = 1` و`B = 2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmpf4",
+          "type": "tf",
+          "body": "تطبق طريقة الكسور الجزئية هنا عندما تكون درجة البسط أقل من درجة المقام.",
+          "answer": true,
+          "explain": "هذا شرط الطريقة البسيطة في هذا الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmpf5",
+          "type": "mcq",
+          "body": "في تحليل `(3x + 5) / ((x + 1)(x + 3))` قيمة `B` (بسط `x + 3`) هي:",
+          "choices": [
+            "`1`",
+            "`3`",
+            "`5`",
+            "`2`"
+          ],
+          "answer": 3,
+          "explain": "عند `x = -3` يكون `B = (-9 + 5) / (-3 + 1) = 2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmpf6",
+          "type": "mcq",
+          "body": "مجموع `A + B` في المثال `1 / ((x - 1)(x + 2))` يساوي:",
+          "choices": [
+            "`0`",
+            "`1/3`",
+            "`2/3`",
+            "`1`"
+          ],
+          "answer": 0,
+          "explain": "`1/3 - 1/3 = 0` لأن البسط ثابت.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
