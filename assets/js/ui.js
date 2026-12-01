@@ -10,12 +10,12 @@ const NAV = [
   { href: 'library.html',   icon: 'library',          label: 'المكتبة' },
   { href: 'quiz.html',      icon: 'clipboard-check',  label: 'الاختبارات' },
   { href: 'planner.html',   icon: 'calendar-days',    label: 'المنظم' },
-  { href: 'tutor.html',     icon: 'brain-circuit',    label: 'المدرس الذكي' },
+  { href: 'tutor.html',     icon: 'bot',             label: 'المدرس الذكي' },
   { href: 'groups.html',    icon: 'users',            label: 'المجموعات' },
   { href: 'plans.html',     icon: 'sparkles',         label: 'الخطط' },
   { href: 'account.html',   icon: 'user-round',       label: 'حسابي' },
 ];
-const BOTTOM = NAV.filter(n => ['index.html','subjects.html','quiz.html','tutor.html','groups.html','plans.html','dashboard.html'].includes(n.href));
+const BOTTOM = NAV.filter(n => ['index.html','subjects.html','quiz.html','tutor.html','groups.html'].includes(n.href));
 
 export function neuralBg() {
   const nodes = [];
@@ -85,14 +85,13 @@ export function mountChrome(active) {
         ${NAV.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}">${n.label}</a>`).join('')}
       </nav>
       ${(() => { const n = String(LS.moderatorWhatsApp || '').replace(/[^0-9]/g, ''); return n.length >= 8 ? `<a class="icon-btn" id="mod-open-top" href="https://wa.me/${n}" target="_blank" rel="noopener" aria-label="مراسلة المشرف عبر واتساب" title="مراسلة المشرف عبر واتساب"><i data-lucide="send"></i><span class="about-lbl">المشرف</span></a>` : ''; })()}
-      <button class="icon-btn" id="about-open-top" aria-label="عن التطبيق" title="عن التطبيق"><i data-lucide="user-round"></i></button>
-      <button class="icon-btn" id="bg-toggle" aria-label="اختيار الخلفية"><i data-lucide="shapes"></i></button>
+      <a class="icon-btn" href="account.html" aria-label="حسابي" title="حسابي"><i data-lucide="user-round"></i></a>
       <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري"><i data-lucide="moon"></i></button>
     </div>`;
   document.body.prepend(header);
   // في الشاشات الصغيرة يبقى زر الثيم بجانب الشعار
   const nav = header.querySelector('.nav-links');
-  const firstBtn = header.querySelector('#mod-open-top') || header.querySelector('#about-open-top');
+  const firstBtn = header.querySelector('#mod-open-top') || header.querySelector('a[href="account.html"]');
   if (matchMedia('(min-width:900px)').matches) firstBtn.style.marginInlineStart = 'auto';
   else nav.style.marginInlineStart = '0';
 
@@ -102,7 +101,7 @@ export function mountChrome(active) {
   panel.hidden = true;
   panel.innerHTML = BG_OPTIONS.map(o => `<button class="bg-opt" data-bg-id="${o.id}"><i data-lucide="${o.icon}"></i> ${o.label}</button>`).join('');
   document.body.appendChild(panel);
-  document.getElementById('bg-toggle').addEventListener('click', (e) => {
+  document.getElementById('bg-toggle')?.addEventListener('click', (e) => {
     e.stopPropagation();
     panel.hidden = !panel.hidden;
     refreshIcons();
@@ -255,8 +254,8 @@ function initAboutModal() {
     [...document.body.children].forEach(el => { if (el !== bd) el.inert = false; });
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   };
-  document.getElementById('about-open').addEventListener('click', open);
-  document.getElementById('about-open-top').addEventListener('click', open);
+  document.getElementById('about-open')?.addEventListener('click', open);
+  document.getElementById('about-open-top')?.addEventListener('click', open);
   closeBtn.addEventListener('click', close);
   bd.addEventListener('click', e => { if (e.target === bd) close(); });
   document.addEventListener('keydown', e => {
