@@ -17146,6 +17146,180 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-mlit-definite-integral",
+      "lessonId": "les-mlit-definite-integral",
+      "topicId": "top-mlit-diff",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: التكامل 2: التكامل المحدود",
+      "questions": [
+        {
+          "id": "qmld21",
+          "type": "mcq",
+          "body": "قيمة `∫_1^3 (2x + 1) dx` تساوي:",
+          "choices": [
+            "`10`",
+            "`12`",
+            "`8`",
+            "`6`"
+          ],
+          "answer": 0,
+          "explain": "`(x^2 + x)` من `1` إلى `3` تعطي `12 - 2 = 10`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld22",
+          "type": "mcq",
+          "body": "قيمة `∫_(-1)^2 (x^2 + 2) dx` تساوي:",
+          "choices": [
+            "`6`",
+            "`9`",
+            "`12`",
+            "`3`"
+          ],
+          "answer": 1,
+          "explain": "`(8/3 + 4) - (-1/3 - 2) = 9`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld23",
+          "type": "mcq",
+          "body": "إذا كان `∫_0^b (2x + 3) dx = 10` و`b > 0` فإن `b` تساوي:",
+          "choices": [
+            "`5`",
+            "`-5`",
+            "`2`",
+            "`10`"
+          ],
+          "answer": 2,
+          "explain": "`b^2 + 3b = 10` فتكون `b = 2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld24",
+          "type": "mcq",
+          "body": "إذا كان `F(1) = 3` و`F(4) = 11` فإن `∫_1^4 F'(x) dx` تساوي:",
+          "choices": [
+            "`14`",
+            "`3`",
+            "`33`",
+            "`8`"
+          ],
+          "answer": 3,
+          "explain": "`F(4) - F(1) = 8`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld25",
+          "type": "tf",
+          "body": "ثابت التكامل `C` لا يؤثر في قيمة التكامل المحدود.",
+          "answer": true,
+          "explain": "يظهر في `F(b)` و`F(a)` ويطرح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmld26",
+          "type": "mcq",
+          "body": "قيمة `∫_0^3 x^2 dx` تساوي:",
+          "choices": [
+            "`9`",
+            "`27`",
+            "`3`",
+            "`6`"
+          ],
+          "answer": 0,
+          "explain": "`x^3/3` من `0` إلى `3` تعطي `9`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-definite-properties",
+      "lessonId": "les-mlit-definite-properties",
+      "topicId": "top-mlit-diff",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: التكامل 3: خصائص التكامل المحدود",
+      "questions": [
+        {
+          "id": "qmlp1",
+          "type": "mcq",
+          "body": "قيمة `∫_3^3 x^5 dx` تساوي:",
+          "choices": [
+            "`3`",
+            "`0`",
+            "`243`",
+            "`1`"
+          ],
+          "answer": 1,
+          "explain": "الحدان متساويان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlp2",
+          "type": "mcq",
+          "body": "قيمة `∫_0^2 x^2 dx` تساوي:",
+          "choices": [
+            "`8`",
+            "`4`",
+            "`8/3`",
+            "`2/3`"
+          ],
+          "answer": 2,
+          "explain": "`x^3/3` من `0` إلى `2` تعطي `8/3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlp3",
+          "type": "mcq",
+          "body": "قيمة `∫_2^0 x^2 dx` تساوي:",
+          "choices": [
+            "`8/3`",
+            "`0`",
+            "`-8`",
+            "`-8/3`"
+          ],
+          "answer": 3,
+          "explain": "عكس الحدين يغير الإشارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlp4",
+          "type": "mcq",
+          "body": "إذا كان `∫_1^4 f dx = 7` و`∫_4^6 f dx = 5` فإن `∫_1^6 f dx` تساوي:",
+          "choices": [
+            "`12`",
+            "`2`",
+            "`35`",
+            "`7`"
+          ],
+          "answer": 0,
+          "explain": "نجمع التكاملين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlp5",
+          "type": "tf",
+          "body": "تبديل الحدين في التكامل المحدود لا يغير قيمته.",
+          "answer": false,
+          "explain": "يغير الإشارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlp6",
+          "type": "mcq",
+          "body": "إذا كان `∫_1^4 f dx = 7` فإن `∫_1^4 (3f + 2) dx` تساوي:",
+          "choices": [
+            "`23`",
+            "`27`",
+            "`21`",
+            "`9`"
+          ],
+          "answer": 1,
+          "explain": "`3 × 7 + 2 × 3 = 27`.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
