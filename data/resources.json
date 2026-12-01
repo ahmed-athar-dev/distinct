@@ -1,798 +1,810 @@
 {
- "note": "مصادر حقيقية فقط. verified: fetched = فُتح الرابط وطابق العنوان؛ index-confirmed = أكدته فهارس البحث والرابط المباشر محمي ضد الروبوتات. لا تُضاف مصادر دون تحقق.",
- "resources": [
-  {
-   "id": "res-khan-ar",
-   "title": "خان أكاديمي — النسخة العربية",
-   "org": "Khan Academy",
-   "type": "منصة فيديوهات وتمارين",
-   "language": "العربية",
-   "url": "https://ar.khanacademy.org/",
-   "description": "شروحات فيديو وتمارين تفاعلية مجانية في الرياضيات والعلوم بمستويات متدرجة، مترجمة للعربية.",
-   "subjects": [
-    "subj-math",
-    "subj-physics"
-   ],
-   "reliability": "عالية — مؤسسة تعليمية عالمية غير ربحية",
-   "verified": "index-confirmed",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-khan-ar-math",
-   "title": "خان أكاديمي عربي — قسم الرياضيات",
-   "org": "Khan Academy",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://ar.khanacademy.org/math",
-   "description": "دروس رياضيات مرتبة من الأساسيات حتى التفاضل والتكامل، مع تمارين مصحوبة بتلميحات.",
-   "subjects": [
-    "subj-math"
-   ],
-   "reliability": "عالية",
-   "verified": "index-confirmed",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-moe-ps",
-   "title": "وزارة التربية والتعليم العالي — فلسطين",
-   "org": "وزارة التربية والتعليم العالي الفلسطينية",
-   "type": "موقع رسمي",
-   "language": "العربية",
-   "url": "https://www.moe.edu.ps/",
-   "description": "الموقع الرسمي للوزارة: المناهج الفلسطينية، الأدلة، والإعلانات الرسمية الخاصة بالتوجيهي والمدارس.",
-   "subjects": [
-    "subj-math",
-    "subj-physics"
-   ],
-   "reliability": "رسمية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-hsoub",
-   "title": "أكاديمية حسوب — تعلم البرمجة بالعربية",
-   "org": "حسوب",
-   "type": "مقالات ودورات",
-   "language": "العربية",
-   "url": "https://academy.hsoub.com/",
-   "description": "مقالات ودورات عربية متخصصة في البرمجة وعلوم الحاسوب، بما فيها مسارات بايثون للمبتدئين.",
-   "subjects": [
-    "subj-prog"
-   ],
-   "reliability": "عالية — منصة عربية متخصصة معروفة",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-elzero",
-   "title": "Elzero Academy — أكاديمية الزيرو",
-   "org": "Elzero Web School",
-   "type": "منصة تعليم برمجة",
-   "language": "العربية",
-   "url": "https://elzero.org/",
-   "description": "مسارات عربية عملية في تطوير الويب والبرمجة مع تكليفات تطبيقية لكل درس.",
-   "subjects": [
-    "subj-prog"
-   ],
-   "reliability": "عالية — محتوى عربي معروف في تعليم البرمجة",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-edraak-k12",
-   "title": "إدراك — التعلم المدرسي",
-   "org": "إدراك (مؤسسة الملكة رانيا)",
-   "type": "منصة دروس مدرسية بالفيديو",
-   "language": "العربية",
-   "url": "https://www.edraak.org/k12/",
-   "description": "دروس مدرسية عربية مجانية بالفيديو لمراحل التعليم العام (ابتدائي وإعدادي وثانوي) في الرياضيات والعلوم وغيرها.",
-   "subjects": [
-    "subj-math",
-    "subj-physics"
-   ],
-   "reliability": "عالية — مؤسسة تعليمية غير ربحية معروفة",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-yt",
-   "title": "أكاديمية التحرير — قناة يوتيوب",
-   "org": "أكاديمية التحرير",
-   "type": "قناة فيديوهات تعليمية",
-   "language": "العربية",
-   "url": "https://www.youtube.com/@tahriracademy",
-   "description": "شروحات فيديو عربية مجانية في المواد العلمية للمرحلة الثانوية: رياضيات وفيزياء وكيمياء وأحياء، بأسلوب مبسط.",
-   "subjects": [
-    "subj-math",
-    "subj-physics"
-   ],
-   "reliability": "عالية — قناة تعليمية عربية معروفة",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-edraak",
-   "title": "إدراك — دورات جامعية ومهنية",
-   "org": "إدراك (مؤسسة الملكة رانيا)",
-   "type": "منصة دورات",
-   "language": "العربية",
-   "url": "https://www.edraak.org/",
-   "description": "دورات عربية مجانية عبر الإنترنت بمستوى جامعي ومهني، تشمل البرمجة وعلوم الحاسوب والمهارات.",
-   "subjects": [
-    "subj-prog"
-   ],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-rwaq",
-   "title": "رواق — المنصة العربية للتعليم المفتوح",
-   "org": "رواق",
-   "type": "منصة دورات",
-   "language": "العربية",
-   "url": "https://www.rwaq.org/",
-   "description": "مساقات عربية مفتوحة بمستوى جامعي في علوم الحاسوب والعلوم والإنسانيات، مجانية الحضور.",
-   "subjects": [
-    "subj-prog"
-   ],
-   "reliability": "عالية — منصة عربية أكاديمية معروفة",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-khan-ar-science",
-   "title": "خان أكاديمي عربي — قسم العلوم",
-   "org": "Khan Academy",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://ar.khanacademy.org/science",
-   "description": "دروس فيديو عربية في الفيزياء والكيمياء والأحياء بمستويات مدرسية متدرجة مع تمارين.",
-   "subjects": [
-    "subj-physics"
-   ],
-   "reliability": "عالية",
-   "verified": "index-confirmed",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-math-prim",
-   "title": "أساسيات الرياضيات من ابتدائي — التحرير",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV_OqK78_30A6C5yaZ1t7XZK",
-   "description": "قائمة «يعني إيه مجموعة رياضية؟» — أساسيات الرياضيات لطلبة المرحلة الابتدائية بأسلوب مبسط (منهج مصري عام).",
-   "subjects": [
-    "subj-math"
-   ],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-sci-prep1",
-   "title": "التركيب الذري للمادة — علوم أولى إعدادي",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV-KHZncbby0Fjd1Ib2SuNtF",
-   "description": "دروس فيديو في التركيب الذري للمادة لطلبة الصف الأول الإعدادي (منهج مصري، المفاهيم عامة).",
-   "subjects": [
-    "subj-physics"
-   ],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-phys-prep3",
-   "title": "العدسات — علوم ثالثة إعدادي",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV-J7OIw0HTRFLAVvkLM0uY4",
-   "description": "وحدة العدسات كاملة بالفيديو لطلبة الصف الثالث الإعدادي — بصريات عملية مبسطة.",
-   "subjects": [
-    "subj-physics"
-   ],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-math-sec2",
-   "title": "كورس التمثيل الرياضي 2 — ثانوي",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV-TRoFBrYhconX7tUPhZV6n",
-   "description": "كورس فيديو متكامل في التمثيل الرياضي (الجزء الثاني) لطلبة المرحلة الثانوية.",
-   "subjects": [
-    "subj-math"
-   ],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-math-sec3",
-   "title": "كورس التمثيل الرياضي 3 — ثانوي",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV8lrqd0k6H-WLMQwPUjtfxw",
-   "description": "الجزء الثالث من كورس التمثيل الرياضي لطلبة المرحلة الثانوية — تابع للجزء الثاني.",
-   "subjects": [
-    "subj-math"
-   ],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-phys-heat",
-   "title": "كورس الحرارة وقياسها — فيزياء ثانوي",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV84gwH175cC72KzUA-ou5tY",
-   "description": "كورس فيديو في الحرارة وقياسها ضمن الفيزياء للمرحلة الثانوية.",
-   "subjects": [
-    "subj-physics"
-   ],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-chem-sec",
-   "title": "كورس كيميا من أول السطر — ثانوي",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV-4TAV_l9Libg5uCsjdlDG6",
-   "description": "كورس كيمياء تأسيسي من الصفر للمرحلة الثانوية (المادة غير مضافة لمواد التطبيق بعد — تظهر في المكتبة العامة).",
-   "subjects": [],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-bio-genes",
-   "title": "الجينات لما تحكم — علوم طبيعية ثانوي",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV_57WNH28iMw0esLol3iZw-",
-   "description": "سلسلة فيديوهات في الجينات والوراثة للعلوم الطبيعية (أحياء) للمرحلة الثانوية.",
-   "subjects": [],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-tahrir-cs-anatomy",
-   "title": "كورس تشريح الكمبيوتر",
-   "org": "أكاديمية التحرير",
-   "type": "قائمة دروس فيديو",
-   "language": "العربية",
-   "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV9e2U7K2cYPNyTf8sa5xxf4",
-   "description": "كورس فيديو يشرح مكونات الحاسوب وعملها — مدخل عملي لعلوم الحاسوب لكل المراحل فوق الإعدادي.",
-   "subjects": [
-    "subj-prog"
-   ],
-   "reliability": "عالية",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-openstax-calculus",
-   "title": "OpenStax Calculus Volume 1",
-   "org": "OpenStax — جامعة رايس",
-   "type": "كتاب مرجعي مفتوح الترخيص",
-   "language": "الإنجليزية",
-   "url": "https://openstax.org/details/books/calculus-volume-1",
-   "description": "كتاب جامعي في التفاضل والتكامل (نهايات، مشتقات، تكاملات) — رابط للنسخة الرسمية على موقع الناشر، لا نسخة منسوخة.",
-   "subjects": [
-    "subj-math"
-   ],
-   "reliability": "عالية — كتاب جامعي محكّم",
-   "license": "CC BY-NC-SA 4.0 (غير تجاري، مع النسبة ورخصة مماثلة)",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-openstax-physics",
-   "title": "OpenStax University Physics Volume 1",
-   "org": "OpenStax — جامعة رايس",
-   "type": "كتاب مرجعي مفتوح الترخيص",
-   "language": "الإنجليزية",
-   "url": "https://openstax.org/details/books/university-physics-volume-1",
-   "description": "كتاب جامعي في الميكانيكا (حركة، قوانين نيوتن، شغل وطاقة) — رابط للنسخة الرسمية على موقع الناشر.",
-   "subjects": [
-    "subj-physics"
-   ],
-   "reliability": "عالية — كتاب جامعي محكّم",
-   "license": "CC BY-NC-SA 4.0 (غير تجاري، مع النسبة ورخصة مماثلة)",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-openstax-chemistry",
-   "title": "OpenStax Chemistry 2e",
-   "org": "OpenStax — جامعة رايس",
-   "type": "كتاب مرجعي مفتوح الترخيص",
-   "language": "الإنجليزية",
-   "url": "https://openstax.org/details/books/chemistry-2e",
-   "description": "كتاب جامعي في الكيمياء العامة (بنية الذرة، التركيب الإلكتروني وأكثر) — رابط للنسخة الرسمية على موقع الناشر.",
-   "subjects": [
-    "subj-chem"
-   ],
-   "reliability": "عالية — كتاب جامعي محكّم",
-   "license": "CC BY-NC-SA 4.0 (غير تجاري، مع النسبة ورخصة مماثلة)",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-openstax-biology",
-   "title": "OpenStax Biology 2e",
-   "org": "OpenStax — جامعة رايس",
-   "type": "كتاب مرجعي مفتوح الترخيص",
-   "language": "الإنجليزية",
-   "url": "https://openstax.org/details/books/biology-2e",
-   "description": "كتاب جامعي في الأحياء (بناء ضوئي، تنفس خلوي وأكثر) — رابط للنسخة الرسمية على موقع الناشر.",
-   "subjects": [
-    "subj-bio"
-   ],
-   "reliability": "عالية — كتاب جامعي محكّم",
-   "license": "CC BY-NC-SA 4.0 (غير تجاري، مع النسبة ورخصة مماثلة)",
-   "verified": "fetched",
-   "verified_at": "2026-11-28"
-  },
-  {
-   "id": "res-pydocs-ds",
-   "title": "توثيق بايثون الرسمي: القوائم كمكدس وكطابور وdeque (القسمان 5.1.1 و5.1.2)",
-   "org": "Python Software Foundation",
-   "type": "توثيق رسمي",
-   "language": "الإنجليزية",
-   "url": "https://docs.python.org/3/tutorial/datastructures.html",
-   "description": "الصفحة الرسمية المعتمدة للتحقق من دروس المكدس والطابور وdeque فقط (القسمان 5.1.1 و5.1.2). دروس الصفوف والمجموعات لها مرجع مستقل بقسميها 5.3 و5.4. الدروس شرح أصلي وليست نسخًا من الصفحة.",
-   "subjects": [
-    "subj-data-structures"
-   ],
-   "reliability": "عالية — التوثيق الرسمي للغة",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-elearn-g1-math",
-   "title": "البوابة التعليمية الفلسطينية: الرياضيات، الصف الأول، الفصل الأول (فهرس الدروس)",
-   "org": "وزارة التربية والتعليم العالي الفلسطينية",
-   "type": "فهرس دروس رسمي",
-   "language": "العربية",
-   "url": "https://elearn.edu.ps/c1/ma1-p1/",
-   "description": "الصفحة الرسمية التي اعتُمد منها ترتيب دروس رياضيات الصف الأول (الأعداد 1-9، المقارنة والترتيب، الصفر والمكونات، الجمع والطرح ضمن 9، الأعداد 10-20، قياس الطول والزمن). شرح الدروس في المنصة أصلي ولم يُنسخ من الكتاب.",
-   "subjects": [
-    "subj-prim-math"
-   ],
-   "reliability": "عالية — بوابة رسمية للوزارة",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-sqlite-1",
-   "title": "توثيق SQLite الرسمي: جملة SELECT (WHERE وORDER BY)",
-   "org": "SQLite",
-   "type": "توثيق رسمي",
-   "language": "الإنجليزية",
-   "url": "https://www.sqlite.org/lang_select.html",
-   "description": "الصفحة الرسمية المعتمدة لشرح SELECT وتصفية الصفوف بـ WHERE. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على SQLite.",
-   "subjects": [
-    "subj-databases"
-   ],
-   "reliability": "عالية — التوثيق الرسمي للمشروع",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-sqlite-2",
-   "title": "توثيق SQLite الرسمي: CREATE TABLE (المفتاح الأساسي)",
-   "org": "SQLite",
-   "type": "توثيق رسمي",
-   "language": "الإنجليزية",
-   "url": "https://www.sqlite.org/lang_createtable.html",
-   "description": "الصفحة الرسمية المعتمدة لتعريف الجداول والمفتاح الأساسي PRIMARY KEY.",
-   "subjects": [
-    "subj-databases"
-   ],
-   "reliability": "عالية — التوثيق الرسمي للمشروع",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-mit-ocw-1801sc",
-   "title": "MIT OpenCourseWare: حساب التفاضل والتكامل لمتغير واحد (18.01SC)",
-   "org": "MIT OpenCourseWare",
-   "type": "مقرر جامعي مفتوح",
-   "language": "الإنجليزية",
-   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
-   "description": "مقرر جامعي مفتوح في حساب التفاضل والتكامل لمتغير واحد، أُدرج مرجعًا للاستزادة. فُتحت الصفحة وتأكد أنها مقرر جامعي في الرياضيات (حساب التفاضل والتكامل). لم يُتحقق من تطابق ترتيب دروس المنصة مع ترتيبه، وشرح الدروس هنا أصلي. شروط إعادة الاستعمال لم تُفحص، فلا يُنسخ منه شيء.",
-   "subjects": [
-    "subj-calculus"
-   ],
-   "reliability": "عالية — مؤسسة جامعية",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-lamar-calc-3-1",
-   "title": "Paul's Online Math Notes: تعريف المشتقة (القسم 3.1)",
-   "org": "Paul's Online Math Notes (جامعة ليمار)",
-   "type": "شرح جامعي مكتوب",
-   "language": "الإنجليزية",
-   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDerivative.aspx",
-   "description": "مرجع للتحقق من قاعدة التعريف بالنهاية والمعنى الهندسي للمشتقة (ميل المماس). فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
-   "subjects": [
-    "subj-calculus"
-   ],
-   "reliability": "عالية — موقع جامعي",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-lamar-calc-3-3",
-   "title": "Paul's Online Math Notes: صيغ الاشتقاق (القسم 3.3)",
-   "org": "Paul's Online Math Notes (جامعة ليمار)",
-   "type": "شرح جامعي مكتوب",
-   "language": "الإنجليزية",
-   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DiffFormulas.aspx",
-   "description": "مرجع للتحقق من قاعدة القوة وقاعدتي المجموع والعامل الثابت ومشتقة الثابت. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
-   "subjects": [
-    "subj-calculus"
-   ],
-   "reliability": "عالية — موقع جامعي",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-lamar-calc-3-4",
-   "title": "Paul's Online Math Notes: قاعدتا الضرب والقسمة (القسم 3.4)",
-   "org": "Paul's Online Math Notes (جامعة ليمار)",
-   "type": "شرح جامعي مكتوب",
-   "language": "الإنجليزية",
-   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/ProductQuotientRule.aspx",
-   "description": "مرجع للتحقق من قاعدة الضرب، ومن أن مشتقة الضرب ليست حاصل ضرب المشتقتين. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
-   "subjects": [
-    "subj-calculus"
-   ],
-   "reliability": "عالية — موقع جامعي",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-lamar-calc-5-1",
-   "title": "Paul's Online Math Notes: التكاملات غير المحددة (القسم 5.1)",
-   "org": "Paul's Online Math Notes (جامعة ليمار)",
-   "type": "شرح جامعي مكتوب",
-   "language": "الإنجليزية",
-   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/IndefiniteIntegrals.aspx",
-   "description": "مرجع للتحقق من: المشتقة العكسية والتكامل غير المحدد وخصائصه وأهمية كتابة dx. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
-   "subjects": [
-    "subj-calculus"
-   ],
-   "reliability": "عالية — موقع جامعي",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-lamar-calc-5-2",
-   "title": "Paul's Online Math Notes: حساب التكاملات غير المحددة (القسم 5.2)",
-   "org": "Paul's Online Math Notes (جامعة ليمار)",
-   "type": "شرح جامعي مكتوب",
-   "language": "الإنجليزية",
-   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/ComputingIndefiniteIntegrals.aspx",
-   "description": "مرجع للتحقق من: قاعدة القوة وتكامل الثابت. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
-   "subjects": [
-    "subj-calculus"
-   ],
-   "reliability": "عالية — موقع جامعي",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-lamar-calc-5-7",
-   "title": "Paul's Online Math Notes: حساب التكاملات المحددة (القسم 5.7)",
-   "org": "Paul's Online Math Notes (جامعة ليمار)",
-   "type": "شرح جامعي مكتوب",
-   "language": "الإنجليزية",
-   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/ComputingDefiniteIntegrals.aspx",
-   "description": "مرجع للتحقق من: النظرية الأساسية الجزء الثاني. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
-   "subjects": [
-    "subj-calculus"
-   ],
-   "reliability": "عالية — موقع جامعي",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-sqlite-3",
-   "title": "توثيق SQLite الرسمي: الدوال التجميعية",
-   "org": "SQLite",
-   "type": "توثيق رسمي",
-   "language": "الإنجليزية",
-   "url": "https://www.sqlite.org/lang_aggfunc.html",
-   "description": "الصفحة الرسمية المعتمدة للتحقق من: COUNT وSUM وAVG وMIN وMAX وتجاهل NULL. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على SQLite.",
-   "subjects": [
-    "subj-databases"
-   ],
-   "reliability": "عالية — التوثيق الرسمي للمشروع",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-sqlite-4",
-   "title": "توثيق SQLite الرسمي: SELECT (JOIN وGROUP BY وHAVING)",
-   "org": "SQLite",
-   "type": "توثيق رسمي",
-   "language": "الإنجليزية",
-   "url": "https://www.sqlite.org/lang_select.html",
-   "description": "الصفحة الرسمية المعتمدة للتحقق من: الربط عبر الضرب الديكارتي وON وتقسيم المجموعات وHAVING. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على SQLite.",
-   "subjects": [
-    "subj-databases"
-   ],
-   "reliability": "عالية — التوثيق الرسمي للمشروع",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-pydocs-3",
-   "title": "توثيق بايثون الرسمي: القوائم والقواميس وأساليب التكرار",
-   "org": "Python Software Foundation",
-   "type": "توثيق رسمي",
-   "language": "الإنجليزية",
-   "url": "https://docs.python.org/3/tutorial/datastructures.html",
-   "description": "الصفحة الرسمية المعتمدة للتحقق من: طرق القوائم، والقواميس (get وin وdel وKeyError)، والمرور بـ enumerate وitems. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على بايثون.",
-   "subjects": [
-    "subj-prog"
-   ],
-   "reliability": "عالية — التوثيق الرسمي للغة",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-pydocs-4",
-   "title": "توثيق بايثون الرسمي: الصفوف والمجموعات (القسمان 5.3 و5.4)",
-   "org": "Python Software Foundation",
-   "type": "توثيق رسمي",
-   "language": "الإنجليزية",
-   "url": "https://docs.python.org/3/tutorial/datastructures.html",
-   "description": "الصفحة الرسمية المعتمدة للتحقق من: ثبات الصف وفكه والصف ذي العنصر الواحد، والمجموعات (عدم التكرار وعدم الترتيب والفارغة set()) وعملياتها. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على بايثون.",
-   "subjects": [
-    "subj-data-structures"
-   ],
-   "reliability": "عالية — التوثيق الرسمي للغة",
-   "verified": "fetched",
-   "verified_at": "2026-11-29"
-  },
-  {
-   "id": "res-openstax-up1-9",
-   "title": "OpenStax فيزياء جامعية، المجلد الأول: كمية الحركة والدفع (الأقسام 9.1 إلى 9.3)",
-   "org": "OpenStax — جامعة رايس",
-   "type": "كتاب مرجعي مفتوح الترخيص",
-   "language": "الإنجليزية",
-   "url": "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum",
-   "description": "صفحات الناشر الرسمية للتحقق من: تعريف كمية الحركة، والدفع ونظرية الدفع وكمية الحركة، وحفظ كمية الحركة في النظام المغلق. الدروس شرح أصلي بمستوى تمهيدي ولا تنسخ نص الكتاب، ولم تُطابَق مع منهاج التوجيهي الفلسطيني بمراجعة معلم.",
-   "subjects": [
-    "subj-physics"
-   ],
-   "reliability": "عالية — كتاب جامعي محكّم",
-   "verified": "fetched",
-   "verified_at": "2026-11-30",
-   "license": "CC BY-NC-SA (غير تجاري، مع النسبة ورخصة مماثلة)، كما في صفحة الاستشهاد بالكتاب"
-  },
-  {
-   "id": "res-openstax-chem2e-6-5",
-   "title": "OpenStax الكيمياء الطبعة الثانية: التغيرات الدورية في خصائص العناصر (القسم 6.5)",
-   "org": "OpenStax — جامعة رايس",
-   "type": "كتاب مرجعي مفتوح الترخيص",
-   "language": "الإنجليزية",
-   "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
-   "description": "صفحة الناشر الرسمية للتحقق من: اتجاهات نصف القطر الذري والأيوني، والجسيمات المتساوية الإلكترونات، وطاقة التأين وطاقاتها المتتابعة واستثناءاتها. الدروس شرح أصلي بمستوى تمهيدي ولا تنسخ نص الكتاب، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولا راجعها معلم.",
-   "subjects": [
-    "subj-chem"
-   ],
-   "reliability": "عالية — كتاب جامعي محكّم",
-   "license": "CC BY-NC-SA (غير تجاري، مع النسبة ورخصة مماثلة)، كما في صفحة الاستشهاد بالكتاب",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-medlineplus-cell",
-   "title": "MedlinePlus Genetics: ما الخلية؟",
-   "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
-   "type": "مرجع صحي حكومي",
-   "language": "الإنجليزية",
-   "url": "https://medlineplus.gov/genetics/understanding/basics/cell/",
-   "description": "مرجع للتحقق من: أجزاء الخلية الرئيسة ووظائفها. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
-   "subjects": [
-    "subj-bio"
-   ],
-   "reliability": "عالية — جهة حكومية صحية",
-   "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-medlineplus-dna",
-   "title": "MedlinePlus Genetics: ما DNA؟",
-   "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
-   "type": "مرجع صحي حكومي",
-   "language": "الإنجليزية",
-   "url": "https://medlineplus.gov/genetics/understanding/basics/dna/",
-   "description": "مرجع للتحقق من: القواعد الأربع واقترانها والنيوكليوتيدة والحلزون المزدوج وتضاعف DNA. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
-   "subjects": [
-    "subj-bio"
-   ],
-   "reliability": "عالية — جهة حكومية صحية",
-   "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-medlineplus-gene",
-   "title": "MedlinePlus Genetics: ما الجين؟",
-   "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
-   "type": "مرجع صحي حكومي",
-   "language": "الإنجليزية",
-   "url": "https://medlineplus.gov/genetics/understanding/basics/gene/",
-   "description": "مرجع للتحقق من: تعريف الجين والأليلات. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
-   "subjects": [
-    "subj-bio"
-   ],
-   "reliability": "عالية — جهة حكومية صحية",
-   "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-medlineplus-chromosome",
-   "title": "MedlinePlus Genetics: ما الكروموسوم؟",
-   "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
-   "type": "مرجع صحي حكومي",
-   "language": "الإنجليزية",
-   "url": "https://medlineplus.gov/genetics/understanding/basics/chromosome/",
-   "description": "مرجع للتحقق من: الكروموسوم والهستونات والسنترومير والذراعان p و q. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
-   "subjects": [
-    "subj-bio"
-   ],
-   "reliability": "عالية — جهة حكومية صحية",
-   "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-medlineplus-protein",
-   "title": "MedlinePlus Genetics: ما البروتينات وما وظيفتها؟",
-   "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
-   "type": "مرجع صحي حكومي",
-   "language": "الإنجليزية",
-   "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/protein/",
-   "description": "مرجع للتحقق من: الأحماض الأمينية وتحديد بنية البروتين ووظائفه وأمثلة الوظائف. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
-   "subjects": [
-    "subj-bio"
-   ],
-   "reliability": "عالية — جهة حكومية صحية",
-   "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-medlineplus-makingprotein",
-   "title": "MedlinePlus Genetics: كيف توجه الجينات إنتاج البروتينات؟",
-   "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
-   "type": "مرجع صحي حكومي",
-   "language": "الإنجليزية",
-   "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/",
-   "description": "مرجع للتحقق من: النسخ والترجمة والكودون وكودون التوقف. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
-   "subjects": [
-    "subj-bio"
-   ],
-   "reliability": "عالية — جهة حكومية صحية",
-   "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-wiki-quadratic",
-   "title": "ويكيبيديا (الإنجليزية): Quadratic equation",
-   "org": "Wikipedia — مؤسسة ويكيميديا",
-   "type": "موسوعة (مرجع للتحقق)",
-   "language": "الإنجليزية",
-   "url": "https://en.wikipedia.org/wiki/Quadratic_equation",
-   "description": "مرجع للتحقق من: التحليل بالفحص، إكمال المربع، القانون العام واشتقاقه، والمميز، وعلاقات فييت. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة ولم تُطابَق مع منهاج الصفوف 10-11 ولم يراجعها معلم. الرابط للقراءة فقط.",
-   "subjects": [
-    "subj-sec-math"
-   ],
-   "license": "نص الموسوعة مرخّص CC BY-SA 4.0 بحسب شروط استخدام ويكيميديا (foundation.wikimedia.org/wiki/Policy:Terms_of_Use). لم يُنسخ منه نص، ونضع رابطًا فقط. الصور قد يكون لها ترخيص مختلف وغير مستخدمة هنا.",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-moe-g10-math-guide",
-   "title": "البوابة التعليمية الفلسطينية: كتاب الرياضيات للصف العاشر، الجزء الأول (الطبعة الثالثة 2020)",
-   "org": "وزارة التربية والتعليم الفلسطينية (البوابة التعليمية elearn.edu.ps)",
-   "type": "كتاب مدرسي رسمي (فهرس لتحديد الموضع فقط)",
-   "language": "العربية",
-   "url": "https://elearn.edu.ps/c10/ma10-p1/",
-   "description": "مرجع لتحديد موضع الموضوع في منهاج الصف العاشر فقط. فهرس الكتاب (فُتح ملفه من رابط الصفحة نفسها) يذكر في الوحدة الأولى الدرس الخامس «حل المتباينات» في الصفحة 31، ومن نتاجات الوحدة حل المتباينات من الدرجة الثانية بمتغير واحد. وقد فُتح أيضًا دليل المعلم (الطبعة الأولى 2018)، وجدوله الزمني يذكر الدرس نفسه، لكن ملفه مستضاف على خدمة تخزين سحابية خارج نطاق الوزارة ولم نجد صفحة رسمية تربطه، فلا نعتمد عليه. كما يذكر الفهرس الدرس الرابع «إشارة الاقتران» في الصفحة 24 (أنواعه: الثابت والخطي والتربيعي والنسبي). درسنا يغطي الثابت والخطي والتربيعي فقط ولا يغطي النسبي. كما يذكر الفهرس الدرس السادس «الاقترانات متعددة القاعدة» في الصفحة 34. ويذكر الدرس السابع «اقتران القيمة المطلقة» في الصفحة 38. فُتح الفهرس فقط ولم يُقارن بالطبعة الحالية. لم يُستعمل المرجع للتحقق من صحة الشرح أو الأمثلة أو الأسئلة، وهي من تأليفنا وتحققنا منها حسابيًا وتحليليًا. لم يراجع الدرس معلم. الرابط للقراءة فقط.",
-   "subjects": [
-    "subj-sec-math"
-   ],
-   "license": "وثيقة رسمية وتحمل صفحة الغلاف عبارة حقوق الطبع محفوظة للوزارة. لم يُنسخ منها نص أو تمارين، ونضع رابطًا فقط.",
-   "verified": "fetched",
-   "verified_at": "2026-11-30",
-   "role": "placement"
-  },
-  {
-   "id": "res-moe-g12-english",
-   "title": "كتاب الطالب للغة الإنجليزية للصف الثاني عشر (التوجيهي)، نسخة موقع الوزارة 2025",
-   "org": "وزارة التربية والتعليم الفلسطينية (moe.edu.ps)",
-   "type": "كتاب مدرسي رسمي (ملف PDF)",
-   "language": "الإنجليزية",
-   "url": "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf",
-   "description": "فُتح الملف (104 صفحات) في 2026-11-30 من صفحة كتب الصف الثاني عشر على موقع الوزارة. قورنت قواعد دروس هذه المادة الثمانية بقسم Grammar reference في الصفحات 95 إلى 98، وبفهرس الوحدات في الصفحتين 2 و3 (ثماني وحدات). الشرح والأمثلة والأسئلة هنا من تأليفنا وليست نسخة من الكتاب، ولم يُقارن إلا بما ذُكر. لم تُراجع المادة من معلم، ولم نتحقق من أن الملف هو الطبعة المعتمدة هذا العام. الرابط للقراءة فقط.",
-   "subjects": [
-    "subj-english-twj"
-   ],
-   "license": "وثيقة رسمية للوزارة. لم يُنسخ منها نص أو تمارين أو صور، ونضع رابطًا فقط.",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-moe-g12-it",
-   "title": "كتاب التكنولوجيا للصف الثاني عشر (الفرعان العلمي والصناعي)، نسخة موقع الوزارة 2025",
-   "org": "وزارة التربية والتعليم الفلسطينية (moe.edu.ps)",
-   "type": "كتاب مدرسي رسمي (ملف PDF)",
-   "language": "العربية",
-   "url": "https://moe.edu.ps/storage/app/class12/IT%2012%20elmeBook%202025%20Tawjihi.pdf",
-   "description": "فُتح الملف (107 صفحات) في 2026-11-30 من صفحة كتب الصف الثاني عشر على موقع الوزارة. يضم أربع وحدات: قواعد البيانات، الهاتف الذكي، الروبوت، الشبكات. كُتبت دروس هذه المادة بصياغة أصلية بعد قراءة النقاط الرئيسية في دروس الكتاب.",
-   "subjects": [
-    "subj-tech-twj"
-   ],
-   "license": "وثيقة رسمية للوزارة. لم يُنسخ منها نص أو أنشطة أو صور، ونضع رابطًا فقط.",
-   "verified": "fetched",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "res-moe-g12-arabic",
-   "title": "كتاب اللغة العربية (المطالعة والقواعد والعروض والتعبير) للصف الثاني عشر، المسار الأكاديمي، نسخة موقع الوزارة 2025",
-   "org": "وزارة التربية والتعليم الفلسطينية (moe.edu.ps)",
-   "type": "كتاب مدرسي رسمي (ملف PDF)",
-   "language": "العربية",
-   "url": "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf",
-   "description": "فُتح الملف (97 صفحة) في 2026-12-01 من صفحة كتب الصف الثاني عشر على موقع الوزارة، وقُرئت صفحات الدروس المذكورة في الدروس بعد تحويلها إلى صور. يضم وحدات في المطالعة والقواعد والعروض والتعبير. لم نتحقق بعد من أي الفروع تدرس هذا الكتاب نفسه، ولذلك لا تُنسب دروسه إلا إلى الفرع العلمي في هذه المنصة.",
-   "subjects": [
-    "subj-arabic-twj"
-   ],
-   "license": "وثيقة رسمية للوزارة. لم يُنسخ منها نص أو أبيات أو تمارين أو صور، ونضع رابطًا فقط.",
-   "verified": "fetched",
-   "verified_at": "2026-12-01"
-  },
-  {
-   "id": "res-moe-g12-chem",
-   "title": "كتاب الكيمياء للصف الثاني عشر (الفرع العلمي)، نسخة موقع الوزارة 2025",
-   "org": "وزارة التربية والتعليم الفلسطينية (moe.edu.ps)",
-   "type": "كتاب مدرسي رسمي (ملف PDF)",
-   "language": "العربية",
-   "url": "https://moe.edu.ps/storage/app/class12/Chemistry12%202025%20Tawjihi%20Elmi.pdf",
-   "description": "فُتح الملف في 2026-12-01 من صفحة كتب الصف الثاني عشر على موقع الوزارة، وقورنت عناوين دروس الوحدة الثالثة (الحموض والقواعد، سبعة دروس) بفهرس الكتاب. الشرح والأمثلة والأسئلة في دروس هذه المادة من تأليفنا وليست نسخة من الكتاب. لم تُراجع المادة من معلم، ولم نتحقق من أن الملف هو الطبعة المعتمدة هذا العام. الرابط للقراءة فقط.",
-   "subjects": [
-    "subj-chem"
-   ],
-   "license": "وثيقة رسمية للوزارة. لم يُنسخ منها نص أو تمارين أو صور، ونضع رابطًا فقط.",
-   "verified": "fetched",
-   "verified_at": "2026-12-01"
-  }
- ]
+  "note": "مصادر حقيقية فقط. verified: fetched = فُتح الرابط وطابق العنوان؛ index-confirmed = أكدته فهارس البحث والرابط المباشر محمي ضد الروبوتات. لا تُضاف مصادر دون تحقق.",
+  "resources": [
+    {
+      "id": "res-khan-ar",
+      "title": "خان أكاديمي — النسخة العربية",
+      "org": "Khan Academy",
+      "type": "منصة فيديوهات وتمارين",
+      "language": "العربية",
+      "url": "https://ar.khanacademy.org/",
+      "description": "شروحات فيديو وتمارين تفاعلية مجانية في الرياضيات والعلوم بمستويات متدرجة، مترجمة للعربية.",
+      "subjects": [
+        "subj-math",
+        "subj-physics"
+      ],
+      "reliability": "عالية — مؤسسة تعليمية عالمية غير ربحية",
+      "verified": "index-confirmed",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-khan-ar-math",
+      "title": "خان أكاديمي عربي — قسم الرياضيات",
+      "org": "Khan Academy",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://ar.khanacademy.org/math",
+      "description": "دروس رياضيات مرتبة من الأساسيات حتى التفاضل والتكامل، مع تمارين مصحوبة بتلميحات.",
+      "subjects": [
+        "subj-math"
+      ],
+      "reliability": "عالية",
+      "verified": "index-confirmed",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-moe-ps",
+      "title": "وزارة التربية والتعليم العالي — فلسطين",
+      "org": "وزارة التربية والتعليم العالي الفلسطينية",
+      "type": "موقع رسمي",
+      "language": "العربية",
+      "url": "https://www.moe.edu.ps/",
+      "description": "الموقع الرسمي للوزارة: المناهج الفلسطينية، الأدلة، والإعلانات الرسمية الخاصة بالتوجيهي والمدارس.",
+      "subjects": [
+        "subj-math",
+        "subj-physics"
+      ],
+      "reliability": "رسمية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-hsoub",
+      "title": "أكاديمية حسوب — تعلم البرمجة بالعربية",
+      "org": "حسوب",
+      "type": "مقالات ودورات",
+      "language": "العربية",
+      "url": "https://academy.hsoub.com/",
+      "description": "مقالات ودورات عربية متخصصة في البرمجة وعلوم الحاسوب، بما فيها مسارات بايثون للمبتدئين.",
+      "subjects": [
+        "subj-prog"
+      ],
+      "reliability": "عالية — منصة عربية متخصصة معروفة",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-elzero",
+      "title": "Elzero Academy — أكاديمية الزيرو",
+      "org": "Elzero Web School",
+      "type": "منصة تعليم برمجة",
+      "language": "العربية",
+      "url": "https://elzero.org/",
+      "description": "مسارات عربية عملية في تطوير الويب والبرمجة مع تكليفات تطبيقية لكل درس.",
+      "subjects": [
+        "subj-prog"
+      ],
+      "reliability": "عالية — محتوى عربي معروف في تعليم البرمجة",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-edraak-k12",
+      "title": "إدراك — التعلم المدرسي",
+      "org": "إدراك (مؤسسة الملكة رانيا)",
+      "type": "منصة دروس مدرسية بالفيديو",
+      "language": "العربية",
+      "url": "https://www.edraak.org/k12/",
+      "description": "دروس مدرسية عربية مجانية بالفيديو لمراحل التعليم العام (ابتدائي وإعدادي وثانوي) في الرياضيات والعلوم وغيرها.",
+      "subjects": [
+        "subj-math",
+        "subj-physics"
+      ],
+      "reliability": "عالية — مؤسسة تعليمية غير ربحية معروفة",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-yt",
+      "title": "أكاديمية التحرير — قناة يوتيوب",
+      "org": "أكاديمية التحرير",
+      "type": "قناة فيديوهات تعليمية",
+      "language": "العربية",
+      "url": "https://www.youtube.com/@tahriracademy",
+      "description": "شروحات فيديو عربية مجانية في المواد العلمية للمرحلة الثانوية: رياضيات وفيزياء وكيمياء وأحياء، بأسلوب مبسط.",
+      "subjects": [
+        "subj-math",
+        "subj-physics"
+      ],
+      "reliability": "عالية — قناة تعليمية عربية معروفة",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-edraak",
+      "title": "إدراك — دورات جامعية ومهنية",
+      "org": "إدراك (مؤسسة الملكة رانيا)",
+      "type": "منصة دورات",
+      "language": "العربية",
+      "url": "https://www.edraak.org/",
+      "description": "دورات عربية مجانية عبر الإنترنت بمستوى جامعي ومهني، تشمل البرمجة وعلوم الحاسوب والمهارات.",
+      "subjects": [
+        "subj-prog"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-rwaq",
+      "title": "رواق — المنصة العربية للتعليم المفتوح",
+      "org": "رواق",
+      "type": "منصة دورات",
+      "language": "العربية",
+      "url": "https://www.rwaq.org/",
+      "description": "مساقات عربية مفتوحة بمستوى جامعي في علوم الحاسوب والعلوم والإنسانيات، مجانية الحضور.",
+      "subjects": [
+        "subj-prog"
+      ],
+      "reliability": "عالية — منصة عربية أكاديمية معروفة",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-khan-ar-science",
+      "title": "خان أكاديمي عربي — قسم العلوم",
+      "org": "Khan Academy",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://ar.khanacademy.org/science",
+      "description": "دروس فيديو عربية في الفيزياء والكيمياء والأحياء بمستويات مدرسية متدرجة مع تمارين.",
+      "subjects": [
+        "subj-physics"
+      ],
+      "reliability": "عالية",
+      "verified": "index-confirmed",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-math-prim",
+      "title": "أساسيات الرياضيات من ابتدائي — التحرير",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV_OqK78_30A6C5yaZ1t7XZK",
+      "description": "قائمة «يعني إيه مجموعة رياضية؟» — أساسيات الرياضيات لطلبة المرحلة الابتدائية بأسلوب مبسط (منهج مصري عام).",
+      "subjects": [
+        "subj-math"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-sci-prep1",
+      "title": "التركيب الذري للمادة — علوم أولى إعدادي",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV-KHZncbby0Fjd1Ib2SuNtF",
+      "description": "دروس فيديو في التركيب الذري للمادة لطلبة الصف الأول الإعدادي (منهج مصري، المفاهيم عامة).",
+      "subjects": [
+        "subj-physics"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-phys-prep3",
+      "title": "العدسات — علوم ثالثة إعدادي",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV-J7OIw0HTRFLAVvkLM0uY4",
+      "description": "وحدة العدسات كاملة بالفيديو لطلبة الصف الثالث الإعدادي — بصريات عملية مبسطة.",
+      "subjects": [
+        "subj-physics"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-math-sec2",
+      "title": "كورس التمثيل الرياضي 2 — ثانوي",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV-TRoFBrYhconX7tUPhZV6n",
+      "description": "كورس فيديو متكامل في التمثيل الرياضي (الجزء الثاني) لطلبة المرحلة الثانوية.",
+      "subjects": [
+        "subj-math"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-math-sec3",
+      "title": "كورس التمثيل الرياضي 3 — ثانوي",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV8lrqd0k6H-WLMQwPUjtfxw",
+      "description": "الجزء الثالث من كورس التمثيل الرياضي لطلبة المرحلة الثانوية — تابع للجزء الثاني.",
+      "subjects": [
+        "subj-math"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-phys-heat",
+      "title": "كورس الحرارة وقياسها — فيزياء ثانوي",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV84gwH175cC72KzUA-ou5tY",
+      "description": "كورس فيديو في الحرارة وقياسها ضمن الفيزياء للمرحلة الثانوية.",
+      "subjects": [
+        "subj-physics"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-chem-sec",
+      "title": "كورس كيميا من أول السطر — ثانوي",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV-4TAV_l9Libg5uCsjdlDG6",
+      "description": "كورس كيمياء تأسيسي من الصفر للمرحلة الثانوية (المادة غير مضافة لمواد التطبيق بعد — تظهر في المكتبة العامة).",
+      "subjects": [],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-bio-genes",
+      "title": "الجينات لما تحكم — علوم طبيعية ثانوي",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV_57WNH28iMw0esLol3iZw-",
+      "description": "سلسلة فيديوهات في الجينات والوراثة للعلوم الطبيعية (أحياء) للمرحلة الثانوية.",
+      "subjects": [],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-tahrir-cs-anatomy",
+      "title": "كورس تشريح الكمبيوتر",
+      "org": "أكاديمية التحرير",
+      "type": "قائمة دروس فيديو",
+      "language": "العربية",
+      "url": "https://www.youtube.com/playlist?list=PLBei6dkcMlV9e2U7K2cYPNyTf8sa5xxf4",
+      "description": "كورس فيديو يشرح مكونات الحاسوب وعملها — مدخل عملي لعلوم الحاسوب لكل المراحل فوق الإعدادي.",
+      "subjects": [
+        "subj-prog"
+      ],
+      "reliability": "عالية",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-openstax-calculus",
+      "title": "OpenStax Calculus Volume 1",
+      "org": "OpenStax — جامعة رايس",
+      "type": "كتاب مرجعي مفتوح الترخيص",
+      "language": "الإنجليزية",
+      "url": "https://openstax.org/details/books/calculus-volume-1",
+      "description": "كتاب جامعي في التفاضل والتكامل (نهايات، مشتقات، تكاملات) — رابط للنسخة الرسمية على موقع الناشر، لا نسخة منسوخة.",
+      "subjects": [
+        "subj-math"
+      ],
+      "reliability": "عالية — كتاب جامعي محكّم",
+      "license": "CC BY-NC-SA 4.0 (غير تجاري، مع النسبة ورخصة مماثلة)",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-openstax-physics",
+      "title": "OpenStax University Physics Volume 1",
+      "org": "OpenStax — جامعة رايس",
+      "type": "كتاب مرجعي مفتوح الترخيص",
+      "language": "الإنجليزية",
+      "url": "https://openstax.org/details/books/university-physics-volume-1",
+      "description": "كتاب جامعي في الميكانيكا (حركة، قوانين نيوتن، شغل وطاقة) — رابط للنسخة الرسمية على موقع الناشر.",
+      "subjects": [
+        "subj-physics"
+      ],
+      "reliability": "عالية — كتاب جامعي محكّم",
+      "license": "CC BY-NC-SA 4.0 (غير تجاري، مع النسبة ورخصة مماثلة)",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-openstax-chemistry",
+      "title": "OpenStax Chemistry 2e",
+      "org": "OpenStax — جامعة رايس",
+      "type": "كتاب مرجعي مفتوح الترخيص",
+      "language": "الإنجليزية",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "description": "كتاب جامعي في الكيمياء العامة (بنية الذرة، التركيب الإلكتروني وأكثر) — رابط للنسخة الرسمية على موقع الناشر.",
+      "subjects": [
+        "subj-chem"
+      ],
+      "reliability": "عالية — كتاب جامعي محكّم",
+      "license": "CC BY-NC-SA 4.0 (غير تجاري، مع النسبة ورخصة مماثلة)",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-openstax-biology",
+      "title": "OpenStax Biology 2e",
+      "org": "OpenStax — جامعة رايس",
+      "type": "كتاب مرجعي مفتوح الترخيص",
+      "language": "الإنجليزية",
+      "url": "https://openstax.org/details/books/biology-2e",
+      "description": "كتاب جامعي في الأحياء (بناء ضوئي، تنفس خلوي وأكثر) — رابط للنسخة الرسمية على موقع الناشر.",
+      "subjects": [
+        "subj-bio"
+      ],
+      "reliability": "عالية — كتاب جامعي محكّم",
+      "license": "CC BY-NC-SA 4.0 (غير تجاري، مع النسبة ورخصة مماثلة)",
+      "verified": "fetched",
+      "verified_at": "2026-11-28"
+    },
+    {
+      "id": "res-pydocs-ds",
+      "title": "توثيق بايثون الرسمي: القوائم كمكدس وكطابور وdeque (القسمان 5.1.1 و5.1.2)",
+      "org": "Python Software Foundation",
+      "type": "توثيق رسمي",
+      "language": "الإنجليزية",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "description": "الصفحة الرسمية المعتمدة للتحقق من دروس المكدس والطابور وdeque فقط (القسمان 5.1.1 و5.1.2). دروس الصفوف والمجموعات لها مرجع مستقل بقسميها 5.3 و5.4. الدروس شرح أصلي وليست نسخًا من الصفحة.",
+      "subjects": [
+        "subj-data-structures"
+      ],
+      "reliability": "عالية — التوثيق الرسمي للغة",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-elearn-g1-math",
+      "title": "البوابة التعليمية الفلسطينية: الرياضيات، الصف الأول، الفصل الأول (فهرس الدروس)",
+      "org": "وزارة التربية والتعليم العالي الفلسطينية",
+      "type": "فهرس دروس رسمي",
+      "language": "العربية",
+      "url": "https://elearn.edu.ps/c1/ma1-p1/",
+      "description": "الصفحة الرسمية التي اعتُمد منها ترتيب دروس رياضيات الصف الأول (الأعداد 1-9، المقارنة والترتيب، الصفر والمكونات، الجمع والطرح ضمن 9، الأعداد 10-20، قياس الطول والزمن). شرح الدروس في المنصة أصلي ولم يُنسخ من الكتاب.",
+      "subjects": [
+        "subj-prim-math"
+      ],
+      "reliability": "عالية — بوابة رسمية للوزارة",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-sqlite-1",
+      "title": "توثيق SQLite الرسمي: جملة SELECT (WHERE وORDER BY)",
+      "org": "SQLite",
+      "type": "توثيق رسمي",
+      "language": "الإنجليزية",
+      "url": "https://www.sqlite.org/lang_select.html",
+      "description": "الصفحة الرسمية المعتمدة لشرح SELECT وتصفية الصفوف بـ WHERE. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على SQLite.",
+      "subjects": [
+        "subj-databases"
+      ],
+      "reliability": "عالية — التوثيق الرسمي للمشروع",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-sqlite-2",
+      "title": "توثيق SQLite الرسمي: CREATE TABLE (المفتاح الأساسي)",
+      "org": "SQLite",
+      "type": "توثيق رسمي",
+      "language": "الإنجليزية",
+      "url": "https://www.sqlite.org/lang_createtable.html",
+      "description": "الصفحة الرسمية المعتمدة لتعريف الجداول والمفتاح الأساسي PRIMARY KEY.",
+      "subjects": [
+        "subj-databases"
+      ],
+      "reliability": "عالية — التوثيق الرسمي للمشروع",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-mit-ocw-1801sc",
+      "title": "MIT OpenCourseWare: حساب التفاضل والتكامل لمتغير واحد (18.01SC)",
+      "org": "MIT OpenCourseWare",
+      "type": "مقرر جامعي مفتوح",
+      "language": "الإنجليزية",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "description": "مقرر جامعي مفتوح في حساب التفاضل والتكامل لمتغير واحد، أُدرج مرجعًا للاستزادة. فُتحت الصفحة وتأكد أنها مقرر جامعي في الرياضيات (حساب التفاضل والتكامل). لم يُتحقق من تطابق ترتيب دروس المنصة مع ترتيبه، وشرح الدروس هنا أصلي. شروط إعادة الاستعمال لم تُفحص، فلا يُنسخ منه شيء.",
+      "subjects": [
+        "subj-calculus"
+      ],
+      "reliability": "عالية — مؤسسة جامعية",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-lamar-calc-3-1",
+      "title": "Paul's Online Math Notes: تعريف المشتقة (القسم 3.1)",
+      "org": "Paul's Online Math Notes (جامعة ليمار)",
+      "type": "شرح جامعي مكتوب",
+      "language": "الإنجليزية",
+      "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDerivative.aspx",
+      "description": "مرجع للتحقق من قاعدة التعريف بالنهاية والمعنى الهندسي للمشتقة (ميل المماس). فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
+      "subjects": [
+        "subj-calculus"
+      ],
+      "reliability": "عالية — موقع جامعي",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-lamar-calc-3-3",
+      "title": "Paul's Online Math Notes: صيغ الاشتقاق (القسم 3.3)",
+      "org": "Paul's Online Math Notes (جامعة ليمار)",
+      "type": "شرح جامعي مكتوب",
+      "language": "الإنجليزية",
+      "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DiffFormulas.aspx",
+      "description": "مرجع للتحقق من قاعدة القوة وقاعدتي المجموع والعامل الثابت ومشتقة الثابت. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
+      "subjects": [
+        "subj-calculus"
+      ],
+      "reliability": "عالية — موقع جامعي",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-lamar-calc-3-4",
+      "title": "Paul's Online Math Notes: قاعدتا الضرب والقسمة (القسم 3.4)",
+      "org": "Paul's Online Math Notes (جامعة ليمار)",
+      "type": "شرح جامعي مكتوب",
+      "language": "الإنجليزية",
+      "url": "https://tutorial.math.lamar.edu/Classes/CalcI/ProductQuotientRule.aspx",
+      "description": "مرجع للتحقق من قاعدة الضرب، ومن أن مشتقة الضرب ليست حاصل ضرب المشتقتين. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
+      "subjects": [
+        "subj-calculus"
+      ],
+      "reliability": "عالية — موقع جامعي",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-lamar-calc-5-1",
+      "title": "Paul's Online Math Notes: التكاملات غير المحددة (القسم 5.1)",
+      "org": "Paul's Online Math Notes (جامعة ليمار)",
+      "type": "شرح جامعي مكتوب",
+      "language": "الإنجليزية",
+      "url": "https://tutorial.math.lamar.edu/Classes/CalcI/IndefiniteIntegrals.aspx",
+      "description": "مرجع للتحقق من: المشتقة العكسية والتكامل غير المحدد وخصائصه وأهمية كتابة dx. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
+      "subjects": [
+        "subj-calculus"
+      ],
+      "reliability": "عالية — موقع جامعي",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-lamar-calc-5-2",
+      "title": "Paul's Online Math Notes: حساب التكاملات غير المحددة (القسم 5.2)",
+      "org": "Paul's Online Math Notes (جامعة ليمار)",
+      "type": "شرح جامعي مكتوب",
+      "language": "الإنجليزية",
+      "url": "https://tutorial.math.lamar.edu/Classes/CalcI/ComputingIndefiniteIntegrals.aspx",
+      "description": "مرجع للتحقق من: قاعدة القوة وتكامل الثابت. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
+      "subjects": [
+        "subj-calculus"
+      ],
+      "reliability": "عالية — موقع جامعي",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-lamar-calc-5-7",
+      "title": "Paul's Online Math Notes: حساب التكاملات المحددة (القسم 5.7)",
+      "org": "Paul's Online Math Notes (جامعة ليمار)",
+      "type": "شرح جامعي مكتوب",
+      "language": "الإنجليزية",
+      "url": "https://tutorial.math.lamar.edu/Classes/CalcI/ComputingDefiniteIntegrals.aspx",
+      "description": "مرجع للتحقق من: النظرية الأساسية الجزء الثاني. فُتحت الصفحة وقُورن بها نص الدرس. شرح الدروس هنا أصلي، ولا يُنسخ منها شيء.",
+      "subjects": [
+        "subj-calculus"
+      ],
+      "reliability": "عالية — موقع جامعي",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-sqlite-3",
+      "title": "توثيق SQLite الرسمي: الدوال التجميعية",
+      "org": "SQLite",
+      "type": "توثيق رسمي",
+      "language": "الإنجليزية",
+      "url": "https://www.sqlite.org/lang_aggfunc.html",
+      "description": "الصفحة الرسمية المعتمدة للتحقق من: COUNT وSUM وAVG وMIN وMAX وتجاهل NULL. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على SQLite.",
+      "subjects": [
+        "subj-databases"
+      ],
+      "reliability": "عالية — التوثيق الرسمي للمشروع",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-sqlite-4",
+      "title": "توثيق SQLite الرسمي: SELECT (JOIN وGROUP BY وHAVING)",
+      "org": "SQLite",
+      "type": "توثيق رسمي",
+      "language": "الإنجليزية",
+      "url": "https://www.sqlite.org/lang_select.html",
+      "description": "الصفحة الرسمية المعتمدة للتحقق من: الربط عبر الضرب الديكارتي وON وتقسيم المجموعات وHAVING. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على SQLite.",
+      "subjects": [
+        "subj-databases"
+      ],
+      "reliability": "عالية — التوثيق الرسمي للمشروع",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-pydocs-3",
+      "title": "توثيق بايثون الرسمي: القوائم والقواميس وأساليب التكرار",
+      "org": "Python Software Foundation",
+      "type": "توثيق رسمي",
+      "language": "الإنجليزية",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "description": "الصفحة الرسمية المعتمدة للتحقق من: طرق القوائم، والقواميس (get وin وdel وKeyError)، والمرور بـ enumerate وitems. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على بايثون.",
+      "subjects": [
+        "subj-prog"
+      ],
+      "reliability": "عالية — التوثيق الرسمي للغة",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-pydocs-4",
+      "title": "توثيق بايثون الرسمي: الصفوف والمجموعات (القسمان 5.3 و5.4)",
+      "org": "Python Software Foundation",
+      "type": "توثيق رسمي",
+      "language": "الإنجليزية",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "description": "الصفحة الرسمية المعتمدة للتحقق من: ثبات الصف وفكه والصف ذي العنصر الواحد، والمجموعات (عدم التكرار وعدم الترتيب والفارغة set()) وعملياتها. الدروس شرح أصلي وأمثلتها اختُبرت بتشغيلها على بايثون.",
+      "subjects": [
+        "subj-data-structures"
+      ],
+      "reliability": "عالية — التوثيق الرسمي للغة",
+      "verified": "fetched",
+      "verified_at": "2026-11-29"
+    },
+    {
+      "id": "res-openstax-up1-9",
+      "title": "OpenStax فيزياء جامعية، المجلد الأول: كمية الحركة والدفع (الأقسام 9.1 إلى 9.3)",
+      "org": "OpenStax — جامعة رايس",
+      "type": "كتاب مرجعي مفتوح الترخيص",
+      "language": "الإنجليزية",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum",
+      "description": "صفحات الناشر الرسمية للتحقق من: تعريف كمية الحركة، والدفع ونظرية الدفع وكمية الحركة، وحفظ كمية الحركة في النظام المغلق. الدروس شرح أصلي بمستوى تمهيدي ولا تنسخ نص الكتاب، ولم تُطابَق مع منهاج التوجيهي الفلسطيني بمراجعة معلم.",
+      "subjects": [
+        "subj-physics"
+      ],
+      "reliability": "عالية — كتاب جامعي محكّم",
+      "verified": "fetched",
+      "verified_at": "2026-11-30",
+      "license": "CC BY-NC-SA (غير تجاري، مع النسبة ورخصة مماثلة)، كما في صفحة الاستشهاد بالكتاب"
+    },
+    {
+      "id": "res-openstax-chem2e-6-5",
+      "title": "OpenStax الكيمياء الطبعة الثانية: التغيرات الدورية في خصائص العناصر (القسم 6.5)",
+      "org": "OpenStax — جامعة رايس",
+      "type": "كتاب مرجعي مفتوح الترخيص",
+      "language": "الإنجليزية",
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+      "description": "صفحة الناشر الرسمية للتحقق من: اتجاهات نصف القطر الذري والأيوني، والجسيمات المتساوية الإلكترونات، وطاقة التأين وطاقاتها المتتابعة واستثناءاتها. الدروس شرح أصلي بمستوى تمهيدي ولا تنسخ نص الكتاب، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولا راجعها معلم.",
+      "subjects": [
+        "subj-chem"
+      ],
+      "reliability": "عالية — كتاب جامعي محكّم",
+      "license": "CC BY-NC-SA (غير تجاري، مع النسبة ورخصة مماثلة)، كما في صفحة الاستشهاد بالكتاب",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-medlineplus-cell",
+      "title": "MedlinePlus Genetics: ما الخلية؟",
+      "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
+      "type": "مرجع صحي حكومي",
+      "language": "الإنجليزية",
+      "url": "https://medlineplus.gov/genetics/understanding/basics/cell/",
+      "description": "مرجع للتحقق من: أجزاء الخلية الرئيسة ووظائفها. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
+      "subjects": [
+        "subj-bio"
+      ],
+      "reliability": "عالية — جهة حكومية صحية",
+      "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-medlineplus-dna",
+      "title": "MedlinePlus Genetics: ما DNA؟",
+      "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
+      "type": "مرجع صحي حكومي",
+      "language": "الإنجليزية",
+      "url": "https://medlineplus.gov/genetics/understanding/basics/dna/",
+      "description": "مرجع للتحقق من: القواعد الأربع واقترانها والنيوكليوتيدة والحلزون المزدوج وتضاعف DNA. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
+      "subjects": [
+        "subj-bio"
+      ],
+      "reliability": "عالية — جهة حكومية صحية",
+      "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-medlineplus-gene",
+      "title": "MedlinePlus Genetics: ما الجين؟",
+      "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
+      "type": "مرجع صحي حكومي",
+      "language": "الإنجليزية",
+      "url": "https://medlineplus.gov/genetics/understanding/basics/gene/",
+      "description": "مرجع للتحقق من: تعريف الجين والأليلات. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
+      "subjects": [
+        "subj-bio"
+      ],
+      "reliability": "عالية — جهة حكومية صحية",
+      "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-medlineplus-chromosome",
+      "title": "MedlinePlus Genetics: ما الكروموسوم؟",
+      "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
+      "type": "مرجع صحي حكومي",
+      "language": "الإنجليزية",
+      "url": "https://medlineplus.gov/genetics/understanding/basics/chromosome/",
+      "description": "مرجع للتحقق من: الكروموسوم والهستونات والسنترومير والذراعان p و q. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
+      "subjects": [
+        "subj-bio"
+      ],
+      "reliability": "عالية — جهة حكومية صحية",
+      "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-medlineplus-protein",
+      "title": "MedlinePlus Genetics: ما البروتينات وما وظيفتها؟",
+      "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
+      "type": "مرجع صحي حكومي",
+      "language": "الإنجليزية",
+      "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/protein/",
+      "description": "مرجع للتحقق من: الأحماض الأمينية وتحديد بنية البروتين ووظائفه وأمثلة الوظائف. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
+      "subjects": [
+        "subj-bio"
+      ],
+      "reliability": "عالية — جهة حكومية صحية",
+      "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-medlineplus-makingprotein",
+      "title": "MedlinePlus Genetics: كيف توجه الجينات إنتاج البروتينات؟",
+      "org": "MedlinePlus — المكتبة الوطنية للطب الأمريكية (NIH)",
+      "type": "مرجع صحي حكومي",
+      "language": "الإنجليزية",
+      "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/",
+      "description": "مرجع للتحقق من: النسخ والترجمة والكودون وكودون التوقف. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة، ولم تُطابَق مع منهاج التوجيهي الفلسطيني ولم يراجعها معلم. المصدر: MedlinePlus، المكتبة الوطنية للطب في الولايات المتحدة (NLM).",
+      "subjects": [
+        "subj-bio"
+      ],
+      "reliability": "عالية — جهة حكومية صحية",
+      "license": "ملك عام: ملخصات صفحات MedlinePlus Genetics وكتيب Help Me Understand Genetics من أعمال الحكومة الاتحادية، وتطلب الجهة ذكر المصدر. الصور قد تكون محمية وغير مستخدمة هنا. بحسب صفحة الاستخدام: medlineplus.gov/about/using/usingcontent",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-wiki-quadratic",
+      "title": "ويكيبيديا (الإنجليزية): Quadratic equation",
+      "org": "Wikipedia — مؤسسة ويكيميديا",
+      "type": "موسوعة (مرجع للتحقق)",
+      "language": "الإنجليزية",
+      "url": "https://en.wikipedia.org/wiki/Quadratic_equation",
+      "description": "مرجع للتحقق من: التحليل بالفحص، إكمال المربع، القانون العام واشتقاقه، والمميز، وعلاقات فييت. الدروس شرح أصلي بمستوى تمهيدي ولم تنسخ نص الصفحة ولم تُطابَق مع منهاج الصفوف 10-11 ولم يراجعها معلم. الرابط للقراءة فقط.",
+      "subjects": [
+        "subj-sec-math"
+      ],
+      "license": "نص الموسوعة مرخّص CC BY-SA 4.0 بحسب شروط استخدام ويكيميديا (foundation.wikimedia.org/wiki/Policy:Terms_of_Use). لم يُنسخ منه نص، ونضع رابطًا فقط. الصور قد يكون لها ترخيص مختلف وغير مستخدمة هنا.",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-moe-g10-math-guide",
+      "title": "البوابة التعليمية الفلسطينية: كتاب الرياضيات للصف العاشر، الجزء الأول (الطبعة الثالثة 2020)",
+      "org": "وزارة التربية والتعليم الفلسطينية (البوابة التعليمية elearn.edu.ps)",
+      "type": "كتاب مدرسي رسمي (فهرس لتحديد الموضع فقط)",
+      "language": "العربية",
+      "url": "https://elearn.edu.ps/c10/ma10-p1/",
+      "description": "مرجع لتحديد موضع الموضوع في منهاج الصف العاشر فقط. فهرس الكتاب (فُتح ملفه من رابط الصفحة نفسها) يذكر في الوحدة الأولى الدرس الخامس «حل المتباينات» في الصفحة 31، ومن نتاجات الوحدة حل المتباينات من الدرجة الثانية بمتغير واحد. وقد فُتح أيضًا دليل المعلم (الطبعة الأولى 2018)، وجدوله الزمني يذكر الدرس نفسه، لكن ملفه مستضاف على خدمة تخزين سحابية خارج نطاق الوزارة ولم نجد صفحة رسمية تربطه، فلا نعتمد عليه. كما يذكر الفهرس الدرس الرابع «إشارة الاقتران» في الصفحة 24 (أنواعه: الثابت والخطي والتربيعي والنسبي). درسنا يغطي الثابت والخطي والتربيعي فقط ولا يغطي النسبي. كما يذكر الفهرس الدرس السادس «الاقترانات متعددة القاعدة» في الصفحة 34. ويذكر الدرس السابع «اقتران القيمة المطلقة» في الصفحة 38. فُتح الفهرس فقط ولم يُقارن بالطبعة الحالية. لم يُستعمل المرجع للتحقق من صحة الشرح أو الأمثلة أو الأسئلة، وهي من تأليفنا وتحققنا منها حسابيًا وتحليليًا. لم يراجع الدرس معلم. الرابط للقراءة فقط.",
+      "subjects": [
+        "subj-sec-math"
+      ],
+      "license": "وثيقة رسمية وتحمل صفحة الغلاف عبارة حقوق الطبع محفوظة للوزارة. لم يُنسخ منها نص أو تمارين، ونضع رابطًا فقط.",
+      "verified": "fetched",
+      "verified_at": "2026-11-30",
+      "role": "placement"
+    },
+    {
+      "id": "res-moe-g12-english",
+      "title": "كتاب الطالب للغة الإنجليزية للصف الثاني عشر (التوجيهي)، نسخة موقع الوزارة 2025",
+      "org": "وزارة التربية والتعليم الفلسطينية (moe.edu.ps)",
+      "type": "كتاب مدرسي رسمي (ملف PDF)",
+      "language": "الإنجليزية",
+      "url": "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf",
+      "description": "فُتح الملف (104 صفحات) في 2026-11-30 من صفحة كتب الصف الثاني عشر على موقع الوزارة. قورنت قواعد دروس هذه المادة الثمانية بقسم Grammar reference في الصفحات 95 إلى 98، وبفهرس الوحدات في الصفحتين 2 و3 (ثماني وحدات). الشرح والأمثلة والأسئلة هنا من تأليفنا وليست نسخة من الكتاب، ولم يُقارن إلا بما ذُكر. لم تُراجع المادة من معلم، ولم نتحقق من أن الملف هو الطبعة المعتمدة هذا العام. الرابط للقراءة فقط.",
+      "subjects": [
+        "subj-english-twj"
+      ],
+      "license": "وثيقة رسمية للوزارة. لم يُنسخ منها نص أو تمارين أو صور، ونضع رابطًا فقط.",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-moe-g12-it",
+      "title": "كتاب التكنولوجيا للصف الثاني عشر (الفرعان العلمي والصناعي)، نسخة موقع الوزارة 2025",
+      "org": "وزارة التربية والتعليم الفلسطينية (moe.edu.ps)",
+      "type": "كتاب مدرسي رسمي (ملف PDF)",
+      "language": "العربية",
+      "url": "https://moe.edu.ps/storage/app/class12/IT%2012%20elmeBook%202025%20Tawjihi.pdf",
+      "description": "فُتح الملف (107 صفحات) في 2026-11-30 من صفحة كتب الصف الثاني عشر على موقع الوزارة. يضم أربع وحدات: قواعد البيانات، الهاتف الذكي، الروبوت، الشبكات. كُتبت دروس هذه المادة بصياغة أصلية بعد قراءة النقاط الرئيسية في دروس الكتاب.",
+      "subjects": [
+        "subj-tech-twj"
+      ],
+      "license": "وثيقة رسمية للوزارة. لم يُنسخ منها نص أو أنشطة أو صور، ونضع رابطًا فقط.",
+      "verified": "fetched",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "id": "res-moe-g12-arabic",
+      "title": "كتاب اللغة العربية (المطالعة والقواعد والعروض والتعبير) للصف الثاني عشر، المسار الأكاديمي، نسخة موقع الوزارة 2025",
+      "org": "وزارة التربية والتعليم الفلسطينية (moe.edu.ps)",
+      "type": "كتاب مدرسي رسمي (ملف PDF)",
+      "language": "العربية",
+      "url": "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf",
+      "description": "فُتح الملف (97 صفحة) في 2026-12-01 من صفحة كتب الصف الثاني عشر على موقع الوزارة، وقُرئت صفحات الدروس المذكورة في الدروس بعد تحويلها إلى صور. يضم وحدات في المطالعة والقواعد والعروض والتعبير. لم نتحقق بعد من أي الفروع تدرس هذا الكتاب نفسه، ولذلك لا تُنسب دروسه إلا إلى الفرع العلمي في هذه المنصة.",
+      "subjects": [
+        "subj-arabic-twj"
+      ],
+      "license": "وثيقة رسمية للوزارة. لم يُنسخ منها نص أو أبيات أو تمارين أو صور، ونضع رابطًا فقط.",
+      "verified": "fetched",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "res-moe-g12-chem",
+      "title": "كتاب الكيمياء للصف الثاني عشر (الفرع العلمي)، نسخة موقع الوزارة 2025",
+      "org": "وزارة التربية والتعليم الفلسطينية (moe.edu.ps)",
+      "type": "كتاب مدرسي رسمي (ملف PDF)",
+      "language": "العربية",
+      "url": "https://moe.edu.ps/storage/app/class12/Chemistry12%202025%20Tawjihi%20Elmi.pdf",
+      "description": "فُتح الملف في 2026-12-01 من صفحة كتب الصف الثاني عشر على موقع الوزارة، وقورنت عناوين دروس الوحدة الثالثة (الحموض والقواعد، سبعة دروس) بفهرس الكتاب. الشرح والأمثلة والأسئلة في دروس هذه المادة من تأليفنا وليست نسخة من الكتاب. لم تُراجع المادة من معلم، ولم نتحقق من أن الملف هو الطبعة المعتمدة هذا العام. الرابط للقراءة فقط.",
+      "subjects": [
+        "subj-chem"
+      ],
+      "license": "وثيقة رسمية للوزارة. لم يُنسخ منها نص أو تمارين أو صور، ونضع رابطًا فقط.",
+      "verified": "fetched",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "id": "res-moe-g12-physics",
+      "title": "كتاب الفيزياء للصف الثاني عشر (الفرع العلمي) - وزارة التربية والتعليم الفلسطينية",
+      "type": "book",
+      "subjectId": "subj-physics",
+      "stageId": "stage-tawjihi",
+      "trackId": "track-sci",
+      "url": "https://moe.edu.ps/storage/app/class12/Physics12%202025%20Tawjihi.pdf",
+      "source": "وزارة التربية والتعليم - فلسطين",
+      "description": "الكتاب الرسمي للمبحث. قورنت عناوين وحداته وفصوله فقط عند إعداد دروس Distinct، والشرح والأمثلة والأسئلة في المنصة بصياغة أصلية ولم يراجعها معلم. الملف موسوم 2025 والطبعة الداخلية الثانية 2020، والطبعة المعتمدة لهذا العام غير مؤكدة.",
+      "reviewStatus": "original-intro"
+    }
+  ]
 }
