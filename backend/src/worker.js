@@ -350,29 +350,53 @@ const routes = {
     const credential = asStr(body.credential, 4096);
     if (!credential) return json(env, { error: 'تعذر التحقق من حساب غوغل' }, 401);
     const payload = await verifyGoogleIdToken(credential, env);
-    if (!payload || !payload.email) return json(env, { error: 'تعذر التحقق من حساب غوغل' }, 401);
-    if (payload.email_verified !== true && payload.email_verified !== 'true') return json(env, { error: 'بريد غوغل غير مؤكد' }, 403);
-    const email = String(payload.email).toLowerCase().slice(0, 254);
-    let user = await env.DB.prepare('SELECT * FROM users WHERE email = ?').bind(email).first();
-    if (user) {
-      // ربط تلقائي: البريد مؤكد لدى غوغل، فيُربط الحساب الموجود بمعرف غوغل
-      if (!user.google_sub && payload.sub) await env.DB.prepare('UPDATE users SET google_sub = ? WHERE id = ?').bind(payload.sub, user.id).run();
-    } else {
-      if (!(await registrationAllowed(request, env))) return json(env, { error: 'حد التسجيل مؤقتًا — أعد المحاولة لاحقًا' }, 429);
-      const name = asStr(payload.name, 80) || email.split('@')[0].slice(0, 40);
-      const salt = b64(crypto.getRandomValues(new Uint8Array(16)));
-      // كلمة سر عشوائية لا تُخمن؛ الدخول عبر غوغل، ويمكن تعيين كلمة سر لاحقًا من صفحة الحساب
-      const pass_hash = await hashPassword(b64(crypto.getRandomValues(new Uint8Array(24))), salt);
-      try {
-        await env.DB.prepare('INSERT INTO users (id, email, pass_hash, salt, name, google_sub) VALUES (?,?,?,?,?,?)')
-          .bind(uuid(), email, pass_hash, salt, name.trim(), payload.sub || null).run();
-        await countRegistration(env);
-      } catch { /* سباق إنشاء متزامن: الحساب أُنشئ للتو */ }
-      user = await env.DB.prepare('SELECT * FROM users WHERE email = ?').bind(email).first();
-      if (!user) return json(env, { error: 'تعذر إنشاء الحساب' }, 500);
+    if (!payload || !payload.sub) return json(env, { error: 'تعذر التحقق من حساب غوغل' }, 401);
+    // حساب مربوط مسبقًا: الربط تم بجلسة مؤكدة بكلمة السر، فيكفي معرف غوغل للدخول
+    const linked = await env.DB.prepare('SELECT * FROM users WHERE google_sub = ?').bind(payload.sub).first();
+    if (linked) {
+      await env.DB.prepare(`DELETE FROM sessions WHERE user_id = ? AND expires_at <= datetime('now')`).bind(linked.id).run();
+      return json(env, await issueSession(env, linked));
     }
+    if (payload.email_verified !== true && payload.email_verified !== 'true') return json(env, { error: 'بريد غوغل غير مؤكد' }, 403);
+    const email = String(payload.email || '').toLowerCase().slice(0, 254);
+    if (!email) return json(env, { error: 'تعذر التحقق من حساب غوغل' }, 401);
+    // فشل مغلق: حساب موجود بنفس البريد دون ربط لا يُربط تلقائيًا، لأن التسجيل القديم لم يتحقق من ملكية البريد.
+    // الربط يتم يدويًا من صفحة الحساب بعد الدخول بكلمة السر.
+    const existing = await env.DB.prepare('SELECT id FROM users WHERE email = ?').bind(email).first();
+    if (existing) return json(env, { error: 'هذا البريد مسجل مسبقًا بكلمة سر. ادخل بالبريد وكلمة السر، ثم اربط حساب غوغل من صفحة حسابك.', code: 'link_required' }, 409);
+    if (!(await registrationAllowed(request, env))) return json(env, { error: 'حد التسجيل مؤقتًا — أعد المحاولة لاحقًا' }, 429);
+    const name = asStr(payload.name, 80) || email.split('@')[0].slice(0, 40);
+    const salt = b64(crypto.getRandomValues(new Uint8Array(16)));
+    // كلمة سر عشوائية لا تُخمن؛ الدخول عبر غوغل، ويمكن تعيين كلمة سر لاحقًا من صفحة الحساب
+    const pass_hash = await hashPassword(b64(crypto.getRandomValues(new Uint8Array(24))), salt);
+    try {
+      await env.DB.prepare('INSERT INTO users (id, email, pass_hash, salt, name, google_sub) VALUES (?,?,?,?,?,?)')
+        .bind(uuid(), email, pass_hash, salt, name.trim(), payload.sub).run();
+      await countRegistration(env);
+    } catch { /* سباق إنشاء متزامن: الحساب أُنشئ للتو */ }
+    const user = await env.DB.prepare('SELECT * FROM users WHERE email = ?').bind(email).first();
+    if (!user) return json(env, { error: 'تعذر إنشاء الحساب' }, 500);
     await env.DB.prepare(`DELETE FROM sessions WHERE user_id = ? AND expires_at <= datetime('now')`).bind(user.id).run();
     return json(env, await issueSession(env, user));
+  },
+  'POST /api/auth/google/link': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const credential = asStr(body.credential, 4096), password = asStr(body.password, 200);
+    if (!credential || !password) return json(env, { error: 'بيانات غير مكتملة' }, 400);
+    // إعادة التحقق بكلمة السر قبل الربط: الجلسة وحدها لا تكفي لتغيير طريقة الدخول
+    const row = await env.DB.prepare('SELECT * FROM users WHERE id = ?').bind(u.id).first();
+    if (!row || (await hashPassword(password, row.salt)) !== row.pass_hash) return json(env, { error: 'كلمة السر غير صحيحة' }, 403);
+    const payload = await verifyGoogleIdToken(credential, env);
+    if (!payload || !payload.sub) return json(env, { error: 'تعذر التحقق من حساب غوغل' }, 401);
+    if (payload.email_verified !== true && payload.email_verified !== 'true') return json(env, { error: 'بريد غوغل غير مؤكد' }, 403);
+    if (row.google_sub === payload.sub) return json(env, { ok: true, already: true });
+    const taken = await env.DB.prepare('SELECT id FROM users WHERE google_sub = ?').bind(payload.sub).first();
+    if (taken && taken.id !== u.id) return json(env, { error: 'حساب غوغل هذا مربوط بحساب آخر' }, 409);
+    if (row.google_sub) return json(env, { error: 'الحساب مربوط بحساب غوغل آخر. لفك الربط راسل صاحب المنصة.' }, 409);
+    await env.DB.prepare('UPDATE users SET google_sub = ? WHERE id = ?').bind(payload.sub, u.id).run();
+    return json(env, { ok: true });
   },
   'POST /api/auth/logout-all': async (request, env) => {
     const u = await getUser(request, env);
