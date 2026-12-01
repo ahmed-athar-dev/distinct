@@ -17749,6 +17749,354 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-mlit-exponential-equations",
+      "lessonId": "les-mlit-exponential-equations",
+      "topicId": "top-mlit-series",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المعادلات والمتسلسلات 1: المعادلات الأسية",
+      "questions": [
+        {
+          "id": "qmex1",
+          "type": "mcq",
+          "body": "حل المعادلة `2^x = 64` هو:",
+          "choices": [
+            "`6`",
+            "`32`",
+            "`8`",
+            "`4`"
+          ],
+          "answer": 0,
+          "explain": "`64 = 2^6`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmex2",
+          "type": "mcq",
+          "body": "حل المعادلة `9^x = 27` هو:",
+          "choices": [
+            "`3`",
+            "`3/2`",
+            "`2/3`",
+            "`1/3`"
+          ],
+          "answer": 1,
+          "explain": "`3^(2x) = 3^3` فتكون `x = 3/2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmex3",
+          "type": "mcq",
+          "body": "حل المعادلة `4^(x+1) = 8^(x-1)` هو:",
+          "choices": [
+            "`-5`",
+            "`1`",
+            "`5`",
+            "`3`"
+          ],
+          "answer": 2,
+          "explain": "`2x + 2 = 3x - 3`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmex4",
+          "type": "mcq",
+          "body": "حل المعادلة `25^x = 1/5` هو:",
+          "choices": [
+            "`1/2`",
+            "`-2`",
+            "`2`",
+            "`-1/2`"
+          ],
+          "answer": 3,
+          "explain": "`5^(2x) = 5^(-1)`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmex5",
+          "type": "tf",
+          "body": "إذا كان `7^x = 7^y` فإن `x = y`.",
+          "answer": true,
+          "explain": "الأساس واحد موجب ولا يساوي `1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmex6",
+          "type": "mcq",
+          "body": "حل المعادلة `3^(2x-1) = 81` هو:",
+          "choices": [
+            "`5/2`",
+            "`5`",
+            "`3/2`",
+            "`2`"
+          ],
+          "answer": 0,
+          "explain": "`2x - 1 = 4`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-logarithms",
+      "lessonId": "les-mlit-logarithms",
+      "topicId": "top-mlit-series",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المعادلات والمتسلسلات 2: اللوغاريتمات وخصائصها",
+      "questions": [
+        {
+          "id": "qmlg1",
+          "type": "mcq",
+          "body": "قيمة `log_2 32` هي:",
+          "choices": [
+            "`16`",
+            "`5`",
+            "`6`",
+            "`4`"
+          ],
+          "answer": 1,
+          "explain": "`2^5 = 32`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlg2",
+          "type": "mcq",
+          "body": "قيمة `log_5 125` هي:",
+          "choices": [
+            "`25`",
+            "`5`",
+            "`3`",
+            "`2`"
+          ],
+          "answer": 2,
+          "explain": "`5^3 = 125`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlg3",
+          "type": "mcq",
+          "body": "قيمة `log_2 (1/4)` هي:",
+          "choices": [
+            "`2`",
+            "`-4`",
+            "`1/2`",
+            "`-2`"
+          ],
+          "answer": 3,
+          "explain": "`2^(-2) = 1/4`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlg4",
+          "type": "mcq",
+          "body": "قيمة `log_6 4 + log_6 9` هي:",
+          "choices": [
+            "`2`",
+            "`13`",
+            "`36`",
+            "`1`"
+          ],
+          "answer": 0,
+          "explain": "`log_6 36 = 2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlg5",
+          "type": "tf",
+          "body": "قيمة `log_a 1` تساوي `0` لأي أساس صحيح.",
+          "answer": true,
+          "explain": "`a^0 = 1`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmlg6",
+          "type": "mcq",
+          "body": "قيمة `log_3 81 - log_3 3` هي:",
+          "choices": [
+            "`4`",
+            "`3`",
+            "`1`",
+            "`78`"
+          ],
+          "answer": 1,
+          "explain": "`4 - 1 = 3`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-logarithmic-equations",
+      "lessonId": "les-mlit-logarithmic-equations",
+      "topicId": "top-mlit-series",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المعادلات والمتسلسلات 3: المعادلات اللوغاريتمية",
+      "questions": [
+        {
+          "id": "qmle31",
+          "type": "mcq",
+          "body": "حل المعادلة `log_3 x = 4` هو:",
+          "choices": [
+            "`12`",
+            "`64`",
+            "`81`",
+            "`7`"
+          ],
+          "answer": 2,
+          "explain": "`x = 3^4`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle32",
+          "type": "mcq",
+          "body": "حل المعادلة `log_5 (2x - 1) = 2` هو:",
+          "choices": [
+            "`12`",
+            "`3`",
+            "`26`",
+            "`13`"
+          ],
+          "answer": 3,
+          "explain": "`2x - 1 = 25`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle33",
+          "type": "mcq",
+          "body": "مجموعة حل المعادلة `log_2 (x^2 - 2x) = 3` هي:",
+          "choices": [
+            "`{-2, 4}`",
+            "`{4}`",
+            "`{2, 4}`",
+            "`{-4, 2}`"
+          ],
+          "answer": 0,
+          "explain": "`x^2 - 2x = 8` وكلا الحلين يجعل ما داخل اللوغاريتم موجبًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle34",
+          "type": "mcq",
+          "body": "حل المعادلة `log_2 x + log_2 (x - 2) = 3` هو:",
+          "choices": [
+            "`x = -2`",
+            "`x = 4`",
+            "`x = 4` أو `x = -2`",
+            "`x = 8`"
+          ],
+          "answer": 1,
+          "explain": "`x(x - 2) = 8` ونرفض `-2`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle35",
+          "type": "tf",
+          "body": "في المعادلة `log_2 x + log_2 (x - 2) = 3` يرفض الحل `x = -2`.",
+          "answer": true,
+          "explain": "يجعل `x` سالبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmle36",
+          "type": "mcq",
+          "body": "حل المعادلة `log_10 x = -2` هو:",
+          "choices": [
+            "`-100`",
+            "`100`",
+            "`1/100`",
+            "`-20`"
+          ],
+          "answer": 2,
+          "explain": "`x = 10^(-2)`.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-mlit-series-arithmetic",
+      "lessonId": "les-mlit-series-arithmetic",
+      "topicId": "top-mlit-series",
+      "subjectId": "subj-math-lit",
+      "title": "اختبار: المعادلات والمتسلسلات 4: المتسلسلة والمتسلسلة الحسابية",
+      "questions": [
+        {
+          "id": "qmsa1",
+          "type": "mcq",
+          "body": "مجموع أول `4` حدود من المتتالية `a_n = 2n + 1` هو:",
+          "choices": [
+            "`16`",
+            "`20`",
+            "`18`",
+            "`24`"
+          ],
+          "answer": 3,
+          "explain": "`3 + 5 + 7 + 9 = 24`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmsa2",
+          "type": "mcq",
+          "body": "في متتالية حسابية `a_1 = 3` و`d = 4` يكون `a_10` يساوي:",
+          "choices": [
+            "`39`",
+            "`43`",
+            "`34`",
+            "`40`"
+          ],
+          "answer": 0,
+          "explain": "`3 + 9×4 = 39`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmsa3",
+          "type": "mcq",
+          "body": "في المتتالية نفسها يكون `S_10` يساوي:",
+          "choices": [
+            "`390`",
+            "`210`",
+            "`105`",
+            "`420`"
+          ],
+          "answer": 1,
+          "explain": "`5 × (3 + 39) = 210`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmsa4",
+          "type": "mcq",
+          "body": "مجموع الأعداد الصحيحة من `1` إلى `100` يساوي:",
+          "choices": [
+            "`5000`",
+            "`10100`",
+            "`5050`",
+            "`4950`"
+          ],
+          "answer": 2,
+          "explain": "`50 × 101 = 5050`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmsa5",
+          "type": "mcq",
+          "body": "إذا كان `a_1 = 2` و`d = 3` و`S_n = 155` فإن `n` تساوي:",
+          "choices": [
+            "`9`",
+            "`11`",
+            "`31`",
+            "`10`"
+          ],
+          "answer": 3,
+          "explain": "`3n^2 + n - 310 = 0`.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmsa6",
+          "type": "tf",
+          "body": "في المتتالية الحسابية الفرق بين كل حد والذي قبله ثابت.",
+          "answer": true,
+          "explain": "هذا تعريفها.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
