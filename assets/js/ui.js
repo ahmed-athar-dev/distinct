@@ -15,7 +15,8 @@ const NAV = [
   { href: 'plans.html',     icon: 'sparkles',         label: 'الخطط' },
   { href: 'account.html',   icon: 'user-round',       label: 'حسابي' },
 ];
-const BOTTOM = NAV.filter(n => ['index.html','subjects.html','quiz.html','tutor.html','groups.html'].includes(n.href));
+const BOTTOM = NAV.filter(n => ['index.html','subjects.html','quiz.html','tutor.html'].includes(n.href));
+const MORE = NAV.filter(n => !BOTTOM.includes(n));
 
 export function neuralBg() {
   const nodes = [];
@@ -120,7 +121,17 @@ export function mountChrome(active) {
   bottom.setAttribute('aria-label', 'تنقل سفلي');
   bottom.innerHTML = BOTTOM.map(n =>
     `<a href="${n.href}" class="${act === n.href ? 'active' : ''}"><i data-lucide="${n.icon}"></i><span>${n.label}</span></a>`).join('');
+  bottom.insertAdjacentHTML('beforeend', `<button type="button" id="more-open" class="${MORE.some(n => n.href === act) ? 'active' : ''}" aria-haspopup="dialog" aria-controls="more-sheet"><i data-lucide="menu"></i><span>المزيد</span></button>`);
   document.body.appendChild(bottom);
+  const sheet = document.createElement('div');
+  sheet.className = 'more-sheet'; sheet.id = 'more-sheet'; sheet.hidden = true;
+  sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-label', 'كل الأقسام');
+  sheet.innerHTML = `<div class="more-grid">${MORE.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}"><i data-lucide="${n.icon}"></i><span>${n.label}</span></a>`).join('')}</div>`;
+  document.body.appendChild(sheet);
+  const moreBtn = bottom.querySelector('#more-open');
+  moreBtn.addEventListener('click', e => { e.stopPropagation(); sheet.hidden = !sheet.hidden; });
+  document.addEventListener('click', e => { if (!sheet.hidden && !sheet.contains(e.target)) sheet.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') sheet.hidden = true; });
 
   document.getElementById('theme-toggle').addEventListener('click', () => {
     applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
@@ -228,15 +239,29 @@ export function emptyState(icon, title, hint) {
   return `<div class="empty"><i data-lucide="${icon}"></i><h3>${title}</h3><p>${hint || ''}</p></div>`;
 }
 
+// هوية كل مادة: أيقونة ولون ثابتان في كل الفروع (لا تغيّر معرّفات المواد)
+const SUBJECT_STYLE = {
+  'subj-math': ['calculator', '#2563EB'], 'subj-math-lit': ['calculator', '#2563EB'],
+  'subj-physics': ['atom', '#EA580C'], 'subj-chem': ['flask-conical', '#7C3AED'], 'subj-bio': ['dna', '#16A34A'],
+  'subj-arabic-twj': ['book-text', '#B45309'], 'subj-adab': ['feather', '#4338CA'],
+  'subj-english-twj': ['languages', '#DB2777'], 'subj-english-lit': ['languages', '#DB2777'],
+  'subj-tech-twj': ['laptop', '#0891B2'], 'subj-tech-lit': ['laptop', '#0891B2'],
+  'subj-islamic-twj': ['moon-star', '#047857'], 'subj-islamic-lit': ['moon-star', '#047857'],
+  'subj-history': ['landmark', '#92400E'], 'subj-geo': ['globe', '#0D9488'], 'subj-sci-culture': ['microscope', '#CA8A04'],
+};
 export function subjectCard(sub, extra = '') {
   const lessons = (sub.topics || []).reduce((n, t) => n + (t.lessons || []).length, 0);
-  return `<a class="card hover" href="subject.html?subject=${sub.id}">
-    <div class="row" style="margin-bottom:12px">
-      <span class="subject-icon" style="background:linear-gradient(135deg,${sub.color || '#4F46E5'},${sub.color2 || '#22D3EE'})"><i data-lucide="${sub.icon || 'book-open'}"></i></span>
-      <div><h3 style="font-size:17px">${sub.name}</h3><span class="muted small">${lessons > 0 ? lessons + ' درسًا · ' + (sub.topics || []).length + ' وحدة' : 'قيد الإعداد'}</span></div>
-    </div>${extra}</a>`;
+  const st = SUBJECT_STYLE[sub.id];
+  const icon = st ? st[0] : (sub.icon || 'book-open');
+  const bg = st ? st[1] : (sub.color || '#4F46E5');
+  const tag = sub.trackName ? `<span class="chip sm" style="border-color:${bg};color:${bg}">${sub.trackName.replace('الفرع ', '')}</span>` : '';
+  const state = lessons > 0 ? `<span class="chip sm ok">متاحة</span>` : `<span class="chip sm">قريبًا</span>`;
+  return `<a class="card hover subject-card${lessons > 0 ? '' : ' soon'}" href="subject.html?subject=${sub.id}">
+    <div class="row" style="margin-bottom:10px">
+      <span class="subject-icon flat" style="background:${bg}"><i data-lucide="${icon}"></i></span>
+      <div><h3 style="font-size:18px">${sub.name}</h3><span class="muted small">${lessons > 0 ? lessons + ' درسًا' : 'قيد الإعداد'}</span></div>
+    </div><div class="subject-tags">${tag}${state}</div>${extra}</a>`;
 }
-
 
 // نافذة «عن التطبيق»: تعريف موجز بالمنصة والمطوّر — تُغلق بالزر أو الخلفية أو Escape
 function initAboutModal() {
