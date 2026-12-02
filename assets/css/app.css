@@ -401,3 +401,21 @@ html[data-theme="dark"][data-bg="mesh"] body::before{background:
 @media(max-width:899px){
   .nav-links+.icon-btn{margin-inline-start:auto}
 }
+
+/* ===== تحسين الأيقونات والتنقل (فرع design-refresh) ===== */
+svg.lucide{stroke-width:1.9}
+.subject-icon.flat{border-radius:15px;box-shadow:0 6px 14px -6px rgba(15,23,42,.45)}
+.subject-icon.flat::before,.subject-icon.flat::after{display:none}
+.subject-icon.flat .lucide{filter:none}
+.subject-card.soon{opacity:.6}
+.subject-tags{display:flex;gap:6px;flex-wrap:wrap}
+.bottomnav button{display:flex;flex-direction:column;align-items:center;gap:2px;flex:1 1 0;min-width:0;background:none;border:0;cursor:pointer;color:var(--muted);font:inherit;font-size:10px;font-weight:700;padding:6px 2px}
+.bottomnav button.active{color:var(--cyan-500)}
+.more-sheet{position:fixed;inset-inline:10px;bottom:74px;z-index:60;background:var(--surface-solid);border:1px solid var(--border);border-radius:18px;padding:12px;box-shadow:0 18px 40px -12px rgba(2,6,23,.5)}
+.more-sheet[hidden]{display:none}
+.more-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.more-grid a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:14px;font-size:13px;font-weight:700;color:var(--text-2);min-height:64px}
+.more-grid a.active,.more-grid a:hover{background:var(--surface-2);color:var(--text)}
+.more-grid .lucide{width:24px;height:24px}
+@media(min-width:900px){.more-sheet{display:none}}
+.track-head{grid-column:1/-1;margin:14px 0 2px}.track-head h2{font-size:20px;margin:0}
