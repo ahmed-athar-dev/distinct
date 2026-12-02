@@ -317,6 +317,15 @@ export function boot(active) {
   }
 }
 
+// بيانات التثبيت على الهاتف: لون المتصفح وأيقونة الشاشة الرئيسية (iOS يحتاج PNG)
+(function installMeta() {
+  const add = (tag, attrs) => { const sel = tag + Object.keys(attrs).filter(k => k !== 'content' && k !== 'href').map(k => `[${k}="${attrs[k]}"]`).join(''); if (document.head.querySelector(sel)) return; const el = document.createElement(tag); Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v)); document.head.appendChild(el); };
+  add('meta', { name: 'theme-color', content: '#4F46E5' });
+  add('meta', { name: 'mobile-web-app-capable', content: 'yes' });
+  add('meta', { name: 'apple-mobile-web-app-capable', content: 'yes' });
+  add('meta', { name: 'apple-mobile-web-app-title', content: 'Distinct' });
+})();
+
 // تسجيل Service Worker للعمل دون اتصال
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
