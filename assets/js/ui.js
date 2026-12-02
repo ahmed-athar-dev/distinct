@@ -200,7 +200,19 @@ export function md(text) {
   }
   return toks.map(t => t.code
     ? (t.s ? '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px 1px ' + (/^\u222b/.test(t.s) ? '12px' : '7px') + ';border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + t.s + '</code>' : '')
-    : t.s).join('');
+    : isoEn(t.s)).join('');
+}
+
+// عزل المقاطع اللاتينية خارج علامات ` كي لا يُعاد ترتيبها بجوار النص العربي (إصلاح الاتجاه ثنائي الجهة)
+function isoEn(s) {
+  if (!s || s.indexOf('<') !== -1 || /&[a-z#0-9]+;/i.test(s)) return s; // نص فيه وسوم HTML: لا تغيير
+  // مقطع لاتيني متصل: كلمات يفصلها فراغ أو علامات بسيطة تبقى داخل المقطع نفسه
+  return s.replace(/[A-Za-z][A-Za-z0-9_]*(?:[ .\-\/&:+#'()]{1,3}[A-Za-z0-9][A-Za-z0-9_]*)*\)?/g, m => {
+    const open = (m.match(/\(/g) || []).length, close = (m.match(/\)/g) || []).length;
+    let t = m, tail = '';
+    if (close > open) { t = m.slice(0, -1); tail = ')'; }
+    return '<bdi dir="ltr" class="en-iso">' + t + '</bdi>' + tail;
+  });
 }
 
 export function toast(msg) {
