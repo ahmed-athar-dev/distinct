@@ -203,10 +203,16 @@ export function md(text) {
     : isoEn(t.s)).join('');
 }
 
-// عزل المقاطع اللاتينية خارج علامات ` كي لا تنقلب بجوار النص العربي (إصلاح الاتجاه ثنائي الجهة)
+// عزل المقاطع اللاتينية خارج علامات ` كي لا يُعاد ترتيبها بجوار النص العربي (إصلاح الاتجاه ثنائي الجهة)
 function isoEn(s) {
   if (!s || s.indexOf('<') !== -1 || /&[a-z#0-9]+;/i.test(s)) return s; // نص فيه وسوم HTML: لا تغيير
-  return s.replace(/[A-Za-z][A-Za-z0-9]*(?:[ .\-'\/&:+#][A-Za-z0-9]+)*/g, m => '<bdi dir="ltr" class="en-iso">' + m + '</bdi>');
+  // مقطع لاتيني متصل: كلمات يفصلها فراغ أو علامات بسيطة تبقى داخل المقطع نفسه
+  return s.replace(/[A-Za-z][A-Za-z0-9_]*(?:[ .\-\/&:+#'()]{1,3}[A-Za-z0-9][A-Za-z0-9_]*)*\)?/g, m => {
+    const open = (m.match(/\(/g) || []).length, close = (m.match(/\)/g) || []).length;
+    let t = m, tail = '';
+    if (close > open) { t = m.slice(0, -1); tail = ')'; }
+    return '<bdi dir="ltr" class="en-iso">' + t + '</bdi>' + tail;
+  });
 }
 
 export function toast(msg) {
