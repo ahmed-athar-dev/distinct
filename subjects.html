@@ -31,9 +31,13 @@ const stage = cur.stages.find(s => s.id === stageId) || cur.stages[0];
 document.getElementById('title').textContent = 'مواد: ' + stage.name;
 document.getElementById('subtitle').textContent = `${stage.country} · ${stage.curriculum}`;
 
-const subs = stage.tracks.flatMap(t => t.subjects.map(s => ({...s, trackName: t.name})));
-document.getElementById('list').innerHTML = subs.length
-  ? subs.map(s => subjectCard(s, `<span class="chip" style="margin-top:10px">${s.trackName}</span>`)).join('')
+const lessonsOf = s => (s.topics || []).reduce((n, t) => n + (t.lessons || []).length, 0);
+document.getElementById('list').innerHTML = stage.tracks.some(t => t.subjects.length)
+  ? stage.tracks.map(t => {
+      const subs = t.subjects.map(s => ({...s, trackName: t.name})).sort((a, b) => (lessonsOf(b) > 0) - (lessonsOf(a) > 0));
+      const ready = subs.filter(s => lessonsOf(s) > 0).length;
+      return `<div class="track-head"><h2>${t.name}</h2><span class="muted small">${ready} مواد جاهزة للدراسة</span></div>` + subs.map(s => subjectCard(s)).join('');
+    }).join('')
   : emptyState('book-open', 'مواد هذه المرحلة قيد الإضافة', 'جرّب مرحلة التوجيهي أو التعليم الجامعي حيث يتوفر محتوى الآن.');
 refreshIcons();
 </script>
