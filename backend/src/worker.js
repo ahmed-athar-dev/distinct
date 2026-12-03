@@ -189,7 +189,7 @@ async function consumeAiQuota(env, userId, perUserLimit) {
 
 // ---------- المدرس الذكي: استرجاع من محتوى Distinct نفسه (RAG بسيط بلا تضمين) ----------
 // المصدر: data/curriculum.json المنشور مع الموقع. لا يُخترع أي مصدر: المراجع المعادة هي دروس موجودة فعلًا فقط.
-const AR_STOP = new Set(['من','في','على','إلى','الى','عن','ما','ماذا','هو','هي','هذا','هذه','ذلك','التي','الذي','كيف','لماذا','هل','او','أو','ثم','مع','كل','بين','عند','كان','يكون','اشرح','لي','لنا','أريد','اريد','بدي','وضح','اذكر','أذكر','أعطني','اعطني']);
+const AR_STOP = new Set(['من','في','على','إلى','الى','عن','ما','ماذا','هو','هي','هذا','هذه','ذلك','التي','الذي','كيف','لماذا','هل','او','أو','ثم','مع','كل','بين','عند','كان','يكون','اشرح','لي','لنا','أريد','اريد','بدي','وضح','اذكر','أذكر','أعطني','اعطني','اشرحه','اشرحها','باختصار','بإيجاز','بايجاز','لخص','لخصه','لخصها']);
 function arNorm(t) {
   return String(t || '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').toLowerCase();
 }
@@ -238,13 +238,20 @@ function lessonText(l) {
 }
 // تقييم بسيط على طريقة BM25: العنوان والمصطلحات أثقل من النص
 function retrieveLessons(question, lessons, lessonId, k = 2) {
-  const q = arTokens(question);
+  let q = arTokens(question);
   const chosen = [];
   const byId = lessonId ? lessons.find(l => l.id === lessonId) : null;
   if (byId) chosen.push({ lesson: byId, score: 999, picked: true });
   if (q.length) {
     const docs = lessons.map(l => ({ l, tf: arTokens(lessonText(l)), tt: new Set(arTokens(l.title + ' ' + (Array.isArray(l.terms) ? l.terms.map(t => typeof t === 'string' ? t : (t.term || t.name || '')).join(' ') : ''))) }));
     const N = docs.length || 1;
+    // سابقة حرف واحد (ل، ب، و، ف، ك) ملتصقة بكلمة السؤال، مثل «لنيوتن»: نستعمل الكلمة بدون السابقة إن لم تكن أقل ورودًا في الدروس من الكلمة بسابقتها
+    const dfOf = w => docs.filter(d => d.tf.includes(w)).length;
+    q = q.map(w => {
+      if (w.length < 4 || !'لبوفك'.includes(w[0])) return w;
+      const bare = w.slice(1), dfBare = dfOf(bare);
+      return dfBare > 0 && dfBare >= dfOf(w) ? bare : w;
+    });
     const avg = docs.reduce((a, d) => a + d.tf.length, 0) / N || 1;
     const df = {};
     for (const w of new Set(q)) df[w] = docs.filter(d => d.tf.includes(w)).length;
@@ -270,10 +277,13 @@ function retrieveLessons(question, lessons, lessonId, k = 2) {
     }
     scored.sort((a, b) => b.score - a.score);
     // عتبة: لا نُظهر مرجعًا ضعيف الصلة. تُحسب من عدد كلمات السؤال المطابقة
-    // عتبتان: حد أدنى مطلق للصلة، وحد نسبي يستبعد المراجع الأضعف كثيرًا من أفضل نتيجة
+    // ثلاث عتبات: حد أدنى مطلق للصلة، وحد نسبي يستبعد المراجع الأضعف كثيرًا من أفضل نتيجة، وحد تغطية (0.4) يستبعد درسًا يطابق كلمات عامة فقط
     const min = 6;
     const top = scored.length ? scored[0].score : 0;
-    for (const s of scored) { if (s.score >= min && (s.title || s.score >= 15) && s.score >= 0.6 * top && chosen.length < k) chosen.push(s); }
+    // مرشحون تجتاز العتبات الأولى، ثم نستبعد منهم من تغطيته ضعيفة مقارنة بأفضل مرشح، فلا يبقى درس يطابق كلمات عامة فقط
+    const cands = scored.filter(s => s.score >= min && (s.title || s.score >= 15) && s.score >= 0.6 * top);
+    const topCov = cands.reduce((m, x) => Math.max(m, x.coverage), 0);
+    for (const s of cands) { if (s.coverage >= 0.4 && s.coverage >= 0.6 * topCov && chosen.length < k) chosen.push(s); }
   }
   return chosen.slice(0, k);
 }

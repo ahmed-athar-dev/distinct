@@ -16632,7 +16632,7 @@
             "مستشار الإنتاجية"
           ],
           "answer": 3,
-          "explain": "هذا دوره.",
+          "explain": "مستشار الإنتاجية هو من يقيّم إنتاجية العمل ويقترح تحسينها، أما بقية الخيارات فوظائف تتعلق بإدخال البيانات والتصميم والشبكات.",
           "difficulty": 2
         }
       ]
@@ -19463,7 +19463,7 @@
             "الأندلس"
           ],
           "answer": 0,
-          "explain": "وفشلتا.",
+          "explain": "استهدفت الحملتان الخامسة والسابعة مصر، وفشلتا في تحقيق هدفهما.",
           "difficulty": 1
         },
         {
@@ -19870,7 +19870,7 @@
             "العلمين"
           ],
           "answer": 2,
-          "explain": "عام 1941.",
+          "explain": "دخلت الولايات المتحدة الحرب بعد هجوم اليابان على قاعدة بيرل هاربر في ديسمبر عام 1941.",
           "difficulty": 1
         },
         {
@@ -20232,7 +20232,7 @@
             "إيفيان"
           ],
           "answer": 3,
-          "explain": "عام 1962.",
+          "explain": "أنهت اتفاقيات إيفيان الثورة الجزائرية، وعُقدت في مدينة إيفيان عام 1962.",
           "difficulty": 1
         },
         {
@@ -29990,7 +29990,7 @@
             "أليك جيفريز"
           ],
           "answer": 3,
-          "explain": "عام 1984.",
+          "explain": "اكتشف العالم البريطاني أليك جيفريز البصمة الوراثية عام 1984.",
           "difficulty": 1
         },
         {
@@ -32876,6 +32876,1623 @@
           "answer": 2,
           "explain": "لأنها كلها حوار.",
           "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ints-intro",
+      "lessonId": "les-g7m-ints-intro",
+      "topicId": "top-g7m-ints",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الأعداد الصحيحة",
+      "questions": [
+        {
+          "id": "qg7a1",
+          "type": "mcq",
+          "body": "أي الأعداد الآتية ليس عددًا صحيحًا؟",
+          "choices": [
+            "-4",
+            "0",
+            "1.5",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "1.5 فيه كسر عشري، والأعداد الصحيحة بلا كسور.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7a2",
+          "type": "mcq",
+          "body": "ما معكوس العدد -8؟",
+          "choices": [
+            "-8",
+            "8",
+            "0",
+            "1/8"
+          ],
+          "answer": 1,
+          "explain": "معكوس العدد هو عدده المقابل في الجهة الأخرى من الصفر، فمعكوس -8 هو 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7a3",
+          "type": "tf",
+          "body": "الصفر عدد صحيح موجب.",
+          "answer": false,
+          "explain": "الصفر ليس موجبًا ولا سالبًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7a4",
+          "type": "mcq",
+          "body": "درجة الحرارة 6 تحت الصفر تكتب:",
+          "choices": [
+            "6",
+            "-6",
+            "0",
+            "+6"
+          ],
+          "answer": 1,
+          "explain": "تحت الصفر تعني عددًا سالبًا، فنكتب -6.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ints-order",
+      "lessonId": "les-g7m-ints-order",
+      "topicId": "top-g7m-ints",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: ترتيب الأعداد الصحيحة ومقارنتها",
+      "questions": [
+        {
+          "id": "qg7b1",
+          "type": "mcq",
+          "body": "أي الأعداد الآتية أكبر؟",
+          "choices": [
+            "-12",
+            "-3",
+            "-20",
+            "-1"
+          ],
+          "answer": 3,
+          "explain": "-1 هو الأقرب للصفر بين الأعداد السالبة فهو الأكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7b2",
+          "type": "mcq",
+          "body": "الترتيب التصاعدي للأعداد 2 ، -5 ، 0 ، -1 هو:",
+          "choices": [
+            "-5 ، -1 ، 0 ، 2",
+            "2 ، 0 ، -1 ، -5",
+            "-1 ، -5 ، 0 ، 2",
+            "0 ، -1 ، 2 ، -5"
+          ],
+          "answer": 0,
+          "explain": "نبدأ بالأصغر -5 ثم -1 ثم 0 ثم 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7b3",
+          "type": "mcq",
+          "body": "العدد الصحيح السابق للعدد -10 هو:",
+          "choices": [
+            "-9",
+            "-11",
+            "10",
+            "-100"
+          ],
+          "answer": 1,
+          "explain": "السابق يقل بواحد، فهو -11 لأنه أبعد يسارًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7b4",
+          "type": "tf",
+          "body": "-3 أصغر من -8.",
+          "answer": false,
+          "explain": "-3 أقرب إلى الصفر من -8 فهو أكبر منه.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ints-abs",
+      "lessonId": "les-g7m-ints-abs",
+      "topicId": "top-g7m-ints",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: القيمة المطلقة للعدد الصحيح",
+      "questions": [
+        {
+          "id": "qg7c1",
+          "type": "mcq",
+          "body": "قيمة |-12| تساوي:",
+          "choices": [
+            "-12",
+            "12",
+            "0",
+            "1/12"
+          ],
+          "answer": 1,
+          "explain": "بعد -12 عن الصفر 12 وحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7c2",
+          "type": "mcq",
+          "body": "قيمة |-4| + |3| تساوي:",
+          "choices": [
+            "-1",
+            "1",
+            "7",
+            "-7"
+          ],
+          "answer": 2,
+          "explain": "|-4| = 4 و |3| = 3، ومجموعهما 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7c3",
+          "type": "tf",
+          "body": "القيمة المطلقة لأي عدد صحيح تكون سالبة أحيانًا.",
+          "answer": false,
+          "explain": "القيمة المطلقة بعد، والبعد لا يكون سالبًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7c4",
+          "type": "mcq",
+          "body": "العدد الذي قيمته المطلقة 9 هو:",
+          "choices": [
+            "9 فقط",
+            "-9 فقط",
+            "9 أو -9",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "العددان 9 و -9 يبعدان 9 وحدات عن الصفر.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ints-addsub",
+      "lessonId": "les-g7m-ints-addsub",
+      "topicId": "top-g7m-ints",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: جمع الأعداد الصحيحة وطرحها",
+      "questions": [
+        {
+          "id": "qg7d1",
+          "type": "mcq",
+          "body": "ناتج (-3) + (-5) هو:",
+          "choices": [
+            "8",
+            "-8",
+            "-2",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "الإشارتان سالبتان فنجمع 3 + 5 = 8 ونضع إشارة السالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7d2",
+          "type": "mcq",
+          "body": "ناتج 3 - 8 هو:",
+          "choices": [
+            "5",
+            "-5",
+            "11",
+            "-11"
+          ],
+          "answer": 1,
+          "explain": "3 - 8 = 3 + (-8) = -5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7d3",
+          "type": "mcq",
+          "body": "ناتج 4 - (-2) هو:",
+          "choices": [
+            "2",
+            "-2",
+            "6",
+            "-6"
+          ],
+          "answer": 2,
+          "explain": "طرح السالب جمع للموجب: 4 + 2 = 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7d4",
+          "type": "mcq",
+          "body": "ناتج (-9) + 9 هو:",
+          "choices": [
+            "18",
+            "-18",
+            "0",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "العدد ومعكوسه مجموعهما صفر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ints-muldiv",
+      "lessonId": "les-g7m-ints-muldiv",
+      "topicId": "top-g7m-ints",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: ضرب الأعداد الصحيحة وقسمتها",
+      "questions": [
+        {
+          "id": "qg7e1",
+          "type": "mcq",
+          "body": "ناتج (-6) × (-7) هو:",
+          "choices": [
+            "-42",
+            "42",
+            "13",
+            "-13"
+          ],
+          "answer": 1,
+          "explain": "سالب في سالب يعطي موجبًا: 6 × 7 = 42.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7e2",
+          "type": "mcq",
+          "body": "ناتج 36 ÷ (-9) هو:",
+          "choices": [
+            "4",
+            "-4",
+            "27",
+            "-27"
+          ],
+          "answer": 1,
+          "explain": "إشارتان مختلفتان فالناتج سالب: 36 ÷ 9 = 4 فنكتب -4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7e3",
+          "type": "tf",
+          "body": "ناتج ضرب عددين سالبين يكون سالبًا.",
+          "answer": false,
+          "explain": "سالب × سالب = موجب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7e4",
+          "type": "mcq",
+          "body": "أي العمليات الآتية غير معرّفة؟",
+          "choices": [
+            "0 × 5",
+            "0 ÷ 5",
+            "5 ÷ 0",
+            "5 × (-5)"
+          ],
+          "answer": 2,
+          "explain": "القسمة على صفر غير معرّفة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ints-props",
+      "lessonId": "les-g7m-ints-props",
+      "topicId": "top-g7m-ints",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: خواص العمليات على الأعداد الصحيحة",
+      "questions": [
+        {
+          "id": "qg7f1",
+          "type": "mcq",
+          "body": "المحايد الجمعي هو:",
+          "choices": [
+            "1",
+            "0",
+            "-1",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "جمع صفر لا يغير العدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7f2",
+          "type": "mcq",
+          "body": "أي المساواتين تمثل خاصية الإبدال؟",
+          "choices": [
+            "3 + 4 = 4 + 3",
+            "3 - 4 = 4 - 3",
+            "3 ÷ 4 = 4 ÷ 3",
+            "3 × 0 = 0"
+          ],
+          "answer": 0,
+          "explain": "الإبدال للجمع والضرب، والطرح والقسمة ليسا إبداليين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7f3",
+          "type": "mcq",
+          "body": "قيمة 5 × (10 - 3) باستخدام التوزيع:",
+          "choices": [
+            "50 - 3",
+            "50 - 15",
+            "15 - 3",
+            "53"
+          ],
+          "answer": 1,
+          "explain": "5×10 - 5×3 = 50 - 15 = 35.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7f4",
+          "type": "tf",
+          "body": "الطرح إبدالي على الأعداد الصحيحة.",
+          "answer": false,
+          "explain": "5 - 2 = 3 بينما 2 - 5 = -3.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ints-ops",
+      "lessonId": "les-g7m-ints-ops",
+      "topicId": "top-g7m-ints",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: العمليات على الحدود والمقادير الجبرية",
+      "questions": [
+        {
+          "id": "qg7g1",
+          "type": "mcq",
+          "body": "ناتج 3س + 5س هو:",
+          "choices": [
+            "8س",
+            "8س²",
+            "15س",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "نجمع المعاملين 3 + 5 = 8 والرمز يبقى س.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7g2",
+          "type": "mcq",
+          "body": "ناتج 2(س + 5) هو:",
+          "choices": [
+            "2س + 5",
+            "2س + 10",
+            "س + 10",
+            "7س"
+          ],
+          "answer": 1,
+          "explain": "نوزع 2 على الحدين: 2س + 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7g3",
+          "type": "mcq",
+          "body": "أي الحدود الآتية متشابه مع 4ص؟",
+          "choices": [
+            "4س",
+            "ص²",
+            "-7ص",
+            "ص + 4"
+          ],
+          "answer": 2,
+          "explain": "-7ص له الرمز ص نفسه بالقوة نفسها.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7g4",
+          "type": "mcq",
+          "body": "ناتج -(س - 3) هو:",
+          "choices": [
+            "-س - 3",
+            "-س + 3",
+            "س + 3",
+            "س - 3"
+          ],
+          "answer": 1,
+          "explain": "الإشارة السالبة أمام القوس تغير إشارة كل حد داخله.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-plane-cart",
+      "lessonId": "les-g7m-plane-cart",
+      "topicId": "top-g7m-plane",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المستوى الديكارتي",
+      "questions": [
+        {
+          "id": "qg7h1",
+          "type": "mcq",
+          "body": "النقطة (5 ، -2) تقع في الربع:",
+          "choices": [
+            "الأول",
+            "الثاني",
+            "الثالث",
+            "الرابع"
+          ],
+          "answer": 3,
+          "explain": "السيني موجب والصادي سالب، وهذا هو الربع الرابع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7h2",
+          "type": "mcq",
+          "body": "النقطة (0 ، -7) تقع على:",
+          "choices": [
+            "المحور السيني",
+            "المحور الصادي",
+            "الربع الثالث",
+            "الربع الأول"
+          ],
+          "answer": 1,
+          "explain": "سينها صفر فتقع على المحور الصادي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7h3",
+          "type": "tf",
+          "body": "النقطة (2 ، 5) هي نفسها النقطة (5 ، 2).",
+          "answer": false,
+          "explain": "ترتيب الإحداثيين مهم، فهما نقطتان مختلفتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7h4",
+          "type": "mcq",
+          "body": "إحداثيات نقطة الأصل:",
+          "choices": [
+            "(1 ، 1)",
+            "(0 ، 0)",
+            "(0 ، 1)",
+            "(1 ، 0)"
+          ],
+          "answer": 1,
+          "explain": "نقطة الأصل هي تقاطع المحورين وإحداثياتها (0 ، 0).",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-plane-trans",
+      "lessonId": "les-g7m-plane-trans",
+      "topicId": "top-g7m-plane",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الانعكاس والانسحاب",
+      "questions": [
+        {
+          "id": "qg7i1",
+          "type": "mcq",
+          "body": "صورة النقطة (2 ، 3) بالانعكاس في المحور السيني:",
+          "choices": [
+            "(-2 ، 3)",
+            "(2 ، -3)",
+            "(-2 ، -3)",
+            "(3 ، 2)"
+          ],
+          "answer": 1,
+          "explain": "الانعكاس في السيني يغير إشارة الصادي فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7i2",
+          "type": "mcq",
+          "body": "صورة النقطة (-4 ، 1) بالانعكاس في المحور الصادي:",
+          "choices": [
+            "(4 ، 1)",
+            "(-4 ، -1)",
+            "(4 ، -1)",
+            "(1 ، -4)"
+          ],
+          "answer": 0,
+          "explain": "الانعكاس في الصادي يغير إشارة السيني فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7i3",
+          "type": "mcq",
+          "body": "صورة (1 ، 4) بانسحاب مقداره 3 يمينًا و 2 للأسفل:",
+          "choices": [
+            "(4 ، 2)",
+            "(-2 ، 6)",
+            "(4 ، 6)",
+            "(-2 ، 2)"
+          ],
+          "answer": 0,
+          "explain": "نضيف 3 للسيني: 4، ونطرح 2 من الصادي: 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7i4",
+          "type": "tf",
+          "body": "الانسحاب يغير حجم الشكل.",
+          "answer": false,
+          "explain": "الانسحاب يغير الموقع فقط ولا يغير الشكل أو الحجم.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-prop-direct",
+      "lessonId": "les-g7m-prop-direct",
+      "topicId": "top-g7m-prop",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: التناسب الطردي",
+      "questions": [
+        {
+          "id": "qg7j1",
+          "type": "mcq",
+          "body": "ثمن 5 كتب 20 دينارًا، فثمن 8 كتب بالدينار:",
+          "choices": [
+            "28",
+            "32",
+            "40",
+            "36"
+          ],
+          "answer": 1,
+          "explain": "ثمن الكتاب 4 دنانير، و 8 × 4 = 32.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7j2",
+          "type": "mcq",
+          "body": "إذا كان ص = 3س فثابت التناسب هو:",
+          "choices": [
+            "س",
+            "ص",
+            "3",
+            "1/3"
+          ],
+          "answer": 2,
+          "explain": "ص/س = 3 فالثابت 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7j3",
+          "type": "mcq",
+          "body": "قيمة س في التناسب 2/5 = س/20:",
+          "choices": [
+            "4",
+            "8",
+            "10",
+            "50"
+          ],
+          "answer": 1,
+          "explain": "2 × 20 = 40 و 40 ÷ 5 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7j4",
+          "type": "tf",
+          "body": "إذا زاد أحد مقدارين متناسبين طرديًا فإن الآخر ينقص.",
+          "answer": false,
+          "explain": "في التناسب الطردي يزيد الآخر أيضًا بالنسبة نفسها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-prop-inverse",
+      "lessonId": "les-g7m-prop-inverse",
+      "topicId": "top-g7m-prop",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: التناسب العكسي",
+      "questions": [
+        {
+          "id": "qg7k1",
+          "type": "mcq",
+          "body": "4 عمال ينهون عملًا في 15 يومًا، فكم يومًا يلزم 6 عمال؟",
+          "choices": [
+            "10",
+            "22.5",
+            "9",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "الثابت 4×15 = 60 و 60÷6 = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7k2",
+          "type": "mcq",
+          "body": "إذا كان س × ص = 24 وكانت س = 8 فإن ص =",
+          "choices": [
+            "3",
+            "16",
+            "32",
+            "192"
+          ],
+          "answer": 0,
+          "explain": "ص = 24 ÷ 8 = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7k3",
+          "type": "tf",
+          "body": "في التناسب العكسي يبقى ناتج قسمة المقدارين ثابتًا.",
+          "answer": false,
+          "explain": "الثابت في العكسي هو حاصل الضرب لا القسمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7k4",
+          "type": "mcq",
+          "body": "سيارة تقطع مسافة بسرعة 60 كم/س في 4 ساعات، فبسرعة 80 كم/س تقطعها في:",
+          "choices": [
+            "3 ساعات",
+            "5.3 ساعات",
+            "2 ساعة",
+            "6 ساعات"
+          ],
+          "answer": 0,
+          "explain": "المسافة 240 كم، و 240÷80 = 3 ساعات.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-stat-mean",
+      "lessonId": "les-g7m-stat-mean",
+      "topicId": "top-g7m-stat",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الوسط الحسابي",
+      "questions": [
+        {
+          "id": "qg7l1",
+          "type": "mcq",
+          "body": "الوسط الحسابي للقيم 3 ، 5 ، 10 هو:",
+          "choices": [
+            "5",
+            "6",
+            "18",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "المجموع 18 و 18÷3 = 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7l2",
+          "type": "mcq",
+          "body": "وسط 5 قيم يساوي 12 فمجموعها:",
+          "choices": [
+            "17",
+            "60",
+            "2.4",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "المجموع = 12 × 5 = 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7l3",
+          "type": "tf",
+          "body": "القيمة الشاذة لا تؤثر في الوسط الحسابي.",
+          "answer": false,
+          "explain": "القيمة البعيدة تغير المجموع فتغير الوسط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7l4",
+          "type": "mcq",
+          "body": "الوسط الحسابي للقيم 2 ، 2 ، 2 ، 2:",
+          "choices": [
+            "8",
+            "2",
+            "4",
+            "0.5"
+          ],
+          "answer": 1,
+          "explain": "القيم متساوية فوسطها 2.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-stat-median",
+      "lessonId": "les-g7m-stat-median",
+      "topicId": "top-g7m-stat",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الوسيط",
+      "questions": [
+        {
+          "id": "qg7m1",
+          "type": "mcq",
+          "body": "وسيط القيم 7 ، 1 ، 9 ، 3 ، 5 هو:",
+          "choices": [
+            "9",
+            "5",
+            "7",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "نرتب: 1 ، 3 ، 5 ، 7 ، 9، والوسطى 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7m2",
+          "type": "mcq",
+          "body": "وسيط القيم 2 ، 4 ، 6 ، 10 هو:",
+          "choices": [
+            "5",
+            "4",
+            "6",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "القيمتان الوسطيتان 4 و 6 ووسطهما 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7m3",
+          "type": "tf",
+          "body": "يجب ترتيب القيم قبل إيجاد الوسيط.",
+          "answer": true,
+          "explain": "الوسيط يعتمد على ترتيب القيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7m4",
+          "type": "mcq",
+          "body": "وسيط القيم 1 ، 2 ، 3 ، 100 ، 4 :",
+          "choices": [
+            "3",
+            "22",
+            "100",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "بعد الترتيب 1 ، 2 ، 3 ، 4 ، 100 فالوسطى 3.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-stat-mode",
+      "lessonId": "les-g7m-stat-mode",
+      "topicId": "top-g7m-stat",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المنوال",
+      "questions": [
+        {
+          "id": "qg7n1",
+          "type": "mcq",
+          "body": "منوال القيم 4 ، 6 ، 6 ، 7 ، 9 هو:",
+          "choices": [
+            "4",
+            "6",
+            "7",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "6 تكررت مرتين وغيرها مرة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7n2",
+          "type": "mcq",
+          "body": "كم منوالًا للقيم 1 ، 1 ، 2 ، 2 ، 3؟",
+          "choices": [
+            "لا منوال",
+            "واحد",
+            "اثنان",
+            "ثلاثة"
+          ],
+          "answer": 2,
+          "explain": "القيمتان 1 و 2 تكررتا العدد نفسه من المرات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7n3",
+          "type": "tf",
+          "body": "إذا لم تتكرر أي قيمة فلا يوجد منوال.",
+          "answer": true,
+          "explain": "المنوال هو الأكثر تكرارًا ولا تكرار هنا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7n4",
+          "type": "mcq",
+          "body": "أي مقياس يصلح لإيجاد اللون الأكثر شيوعًا؟",
+          "choices": [
+            "الوسط",
+            "الوسيط",
+            "المنوال",
+            "المدى"
+          ],
+          "answer": 2,
+          "explain": "المنوال يصلح للبيانات الوصفية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-sets-intro",
+      "lessonId": "les-g7m-sets-intro",
+      "topicId": "top-g7m-sets",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المجموعات والانتماء",
+      "questions": [
+        {
+          "id": "qg7o1",
+          "type": "mcq",
+          "body": "إذا كانت س = {2 ، 4 ، 6} فإن ن(س) =",
+          "choices": [
+            "2",
+            "3",
+            "6",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "في المجموعة ثلاثة عناصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7o2",
+          "type": "mcq",
+          "body": "أي العبارات صحيحة للمجموعة {1 ، 3 ، 5}؟",
+          "choices": [
+            "2 ∈ المجموعة",
+            "3 ∈ المجموعة",
+            "5 ∉ المجموعة",
+            "1 ∉ المجموعة"
+          ],
+          "answer": 1,
+          "explain": "3 عنصر في المجموعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7o3",
+          "type": "tf",
+          "body": "المجموعة الخالية فيها عنصر واحد هو الصفر.",
+          "answer": false,
+          "explain": "المجموعة الخالية لا عناصر فيها، والمجموعة {0} ليست خالية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7o4",
+          "type": "mcq",
+          "body": "وصف المجموعة {2 ، 4 ، 6 ، 8}:",
+          "choices": [
+            "الأعداد الزوجية الأصغر من 10 والأكبر من 0",
+            "الأعداد الفردية",
+            "الأعداد الأكبر من 8",
+            "مضاعفات 5"
+          ],
+          "answer": 0,
+          "explain": "هذه الأعداد زوجية من 2 إلى 8.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-sets-subset",
+      "lessonId": "les-g7m-sets-subset",
+      "topicId": "top-g7m-sets",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المجموعة الكلية والمجموعة الجزئية",
+      "questions": [
+        {
+          "id": "qg7p1",
+          "type": "mcq",
+          "body": "أي المجموعات جزئية من {1 ، 2 ، 3}؟",
+          "choices": [
+            "{1 ، 4}",
+            "{2 ، 3}",
+            "{3 ، 5}",
+            "{0}"
+          ],
+          "answer": 1,
+          "explain": "عناصر {2 ، 3} كلها في المجموعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7p2",
+          "type": "mcq",
+          "body": "عدد المجموعات الجزئية من {أ ، ب ، جـ} هو:",
+          "choices": [
+            "3",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "2 أس 3 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7p3",
+          "type": "tf",
+          "body": "المجموعة الخالية جزئية من كل مجموعة.",
+          "answer": true,
+          "explain": "لا عنصر فيها خارج المجموعة، فهي جزئية من كل مجموعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7p4",
+          "type": "tf",
+          "body": "{1 ، 2} جزئية من {1}.",
+          "answer": false,
+          "explain": "العنصر 2 ليس في {1}.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-sets-ops",
+      "lessonId": "les-g7m-sets-ops",
+      "topicId": "top-g7m-sets",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الاتحاد والتقاطع والفرق والمتممة",
+      "questions": [
+        {
+          "id": "qg7q1",
+          "type": "mcq",
+          "body": "إذا كانت أ = {1 ، 2 ، 3} و ب = {3 ، 4} فإن أ ∩ ب =",
+          "choices": [
+            "{3}",
+            "{1 ، 2}",
+            "{1 ، 2 ، 3 ، 4}",
+            "{4}"
+          ],
+          "answer": 0,
+          "explain": "العنصر المشترك 3 فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7q2",
+          "type": "mcq",
+          "body": "أ ∪ ب للمجموعتين نفسيهما =",
+          "choices": [
+            "{3}",
+            "{1 ، 2 ، 3 ، 4}",
+            "{1 ، 2 ، 4}",
+            "{1 ، 2 ، 3}"
+          ],
+          "answer": 1,
+          "explain": "نضم عناصر المجموعتين دون تكرار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7q3",
+          "type": "mcq",
+          "body": "أ - ب للمجموعتين نفسيهما =",
+          "choices": [
+            "{4}",
+            "{3}",
+            "{1 ، 2}",
+            "{1 ، 2 ، 3}"
+          ],
+          "answer": 2,
+          "explain": "عناصر أ التي ليست في ب هي 1 و 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7q4",
+          "type": "mcq",
+          "body": "إذا كان ن(أ)=5 و ن(ب)=4 و ن(أ ∩ ب)=2 فإن ن(أ ∪ ب)=",
+          "choices": [
+            "11",
+            "9",
+            "7",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "5 + 4 - 2 = 7.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-eq-value",
+      "lessonId": "les-g7m-eq-value",
+      "topicId": "top-g7m-eq",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: القيمة العددية للمقدار الجبري",
+      "questions": [
+        {
+          "id": "qg7r1",
+          "type": "mcq",
+          "body": "قيمة 3س + 2 عند س = 4:",
+          "choices": [
+            "9",
+            "14",
+            "12",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "3×4 + 2 = 14.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7r2",
+          "type": "mcq",
+          "body": "قيمة 2س - 5 عند س = -3:",
+          "choices": [
+            "-11",
+            "1",
+            "-1",
+            "11"
+          ],
+          "answer": 0,
+          "explain": "2×(-3) = -6 ثم -6 - 5 = -11.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7r3",
+          "type": "mcq",
+          "body": "قيمة س² + 1 عند س = -2:",
+          "choices": [
+            "-3",
+            "5",
+            "3",
+            "-5"
+          ],
+          "answer": 1,
+          "explain": "(-2)² = 4 و 4 + 1 = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7r4",
+          "type": "tf",
+          "body": "نبدأ في حساب المقدار بالجمع قبل الضرب.",
+          "answer": false,
+          "explain": "نضرب أولًا ثم نجمع.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-eq-lin1",
+      "lessonId": "les-g7m-eq-lin1",
+      "topicId": "top-g7m-eq",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المعادلة الخطية (1)",
+      "questions": [
+        {
+          "id": "qg7s1",
+          "type": "mcq",
+          "body": "حل المعادلة س + 5 = 12:",
+          "choices": [
+            "17",
+            "7",
+            "60",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "نطرح 5 من الطرفين: س = 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s2",
+          "type": "mcq",
+          "body": "حل المعادلة 3س = 18:",
+          "choices": [
+            "15",
+            "21",
+            "6",
+            "54"
+          ],
+          "answer": 2,
+          "explain": "نقسم الطرفين على 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s3",
+          "type": "mcq",
+          "body": "حل المعادلة س - 4 = 9:",
+          "choices": [
+            "5",
+            "13",
+            "36",
+            "-5"
+          ],
+          "answer": 1,
+          "explain": "نجمع 4 للطرفين: س = 13.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s4",
+          "type": "tf",
+          "body": "يمكن قسمة طرفي المعادلة على صفر.",
+          "answer": false,
+          "explain": "القسمة على صفر غير معرّفة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-eq-lin2",
+      "lessonId": "les-g7m-eq-lin2",
+      "topicId": "top-g7m-eq",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المعادلة الخطية (2)",
+      "questions": [
+        {
+          "id": "qg7t1",
+          "type": "mcq",
+          "body": "حل المعادلة 2س + 3 = 11:",
+          "choices": [
+            "4",
+            "7",
+            "14",
+            "5.5"
+          ],
+          "answer": 0,
+          "explain": "2س = 8 ثم س = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7t2",
+          "type": "mcq",
+          "body": "حل المعادلة 5س - 2 = 3س + 6:",
+          "choices": [
+            "4",
+            "2",
+            "8",
+            "-4"
+          ],
+          "answer": 0,
+          "explain": "نطرح 3س: 2س - 2 = 6 ثم 2س = 8 فس = 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7t3",
+          "type": "mcq",
+          "body": "عدد ضرب في 3 ثم أضيف إليه 4 فكان الناتج 19، العدد هو:",
+          "choices": [
+            "5",
+            "7",
+            "15",
+            "23"
+          ],
+          "answer": 0,
+          "explain": "3س + 4 = 19 فس = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7t4",
+          "type": "mcq",
+          "body": "حل المعادلة (س ÷ 2) - 1 = 4:",
+          "choices": [
+            "10",
+            "6",
+            "2.5",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "س÷2 = 5 ثم س = 10.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ang-intersect",
+      "lessonId": "les-g7m-ang-intersect",
+      "topicId": "top-g7m-angles",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الزوايا الناتجة من تقاطع مستقيمين",
+      "questions": [
+        {
+          "id": "qg7u1",
+          "type": "mcq",
+          "body": "زاوية قياسها 50° تقابلها بالرأس زاوية قياسها:",
+          "choices": [
+            "40°",
+            "50°",
+            "130°",
+            "310°"
+          ],
+          "answer": 1,
+          "explain": "المتقابلتان بالرأس متساويتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7u2",
+          "type": "mcq",
+          "body": "الزاوية المجاورة لزاوية 50° على المستقيم نفسه قياسها:",
+          "choices": [
+            "40°",
+            "130°",
+            "50°",
+            "310°"
+          ],
+          "answer": 1,
+          "explain": "180 - 50 = 130.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7u3",
+          "type": "mcq",
+          "body": "إذا كانت (2س) و (س + 30) متقابلتين بالرأس فقيمة س:",
+          "choices": [
+            "30",
+            "60",
+            "10",
+            "90"
+          ],
+          "answer": 0,
+          "explain": "2س = س + 30 فس = 30.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg7u4",
+          "type": "tf",
+          "body": "مجموع الزوايا الأربع الناتجة من تقاطع مستقيمين 180°.",
+          "answer": false,
+          "explain": "مجموعها 360°.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ang-comp",
+      "lessonId": "les-g7m-ang-comp",
+      "topicId": "top-g7m-angles",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الزوايا المتتامة والمتكاملة",
+      "questions": [
+        {
+          "id": "qg7v1",
+          "type": "mcq",
+          "body": "متمة زاوية قياسها 35° هي:",
+          "choices": [
+            "55°",
+            "145°",
+            "65°",
+            "35°"
+          ],
+          "answer": 0,
+          "explain": "90 - 35 = 55.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7v2",
+          "type": "mcq",
+          "body": "تكملة زاوية قياسها 120° هي:",
+          "choices": [
+            "60°",
+            "30°",
+            "240°",
+            "90°"
+          ],
+          "answer": 0,
+          "explain": "180 - 120 = 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7v3",
+          "type": "tf",
+          "body": "زاويتان قياسهما 60° و 40° متتامتان.",
+          "answer": false,
+          "explain": "مجموعهما 100° وليس 90°.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7v4",
+          "type": "mcq",
+          "body": "زاويتان متتامتان إحداهما ضعف الأخرى، الصغرى:",
+          "choices": [
+            "30°",
+            "45°",
+            "60°",
+            "20°"
+          ],
+          "answer": 0,
+          "explain": "س + 2س = 90 فس = 30.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ang-parallel",
+      "lessonId": "les-g7m-ang-parallel",
+      "topicId": "top-g7m-angles",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الزوايا الناتجة عن قاطع لمستقيمين متوازيين",
+      "questions": [
+        {
+          "id": "qg7w1",
+          "type": "mcq",
+          "body": "الزاويتان المتناظرتان عند توازي المستقيمين:",
+          "choices": [
+            "متساويتان",
+            "متكاملتان",
+            "متتامتان",
+            "لا علاقة"
+          ],
+          "answer": 0,
+          "explain": "المتناظرتان متساويتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7w2",
+          "type": "mcq",
+          "body": "زاويتان داخليتان في جهة واحدة إحداهما 70° فالأخرى:",
+          "choices": [
+            "110°",
+            "70°",
+            "20°",
+            "290°"
+          ],
+          "answer": 0,
+          "explain": "180 - 70 = 110.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7w3",
+          "type": "tf",
+          "body": "زاويتان متبادلتان متساويتان دائمًا مهما كان المستقيمان.",
+          "answer": false,
+          "explain": "التساوي صحيح فقط إذا كان المستقيمان متوازيين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7w4",
+          "type": "mcq",
+          "body": "إذا كانت زاويتان متبادلتان قياسهما 3س + 10 و 5س - 20 فإن س =",
+          "choices": [
+            "15",
+            "10",
+            "5",
+            "30"
+          ],
+          "answer": 0,
+          "explain": "3س + 10 = 5س - 20 فس = 15.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ang-poly",
+      "lessonId": "les-g7m-ang-poly",
+      "topicId": "top-g7m-angles",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الزوايا الداخلية للمضلع",
+      "questions": [
+        {
+          "id": "qg7x1",
+          "type": "mcq",
+          "body": "مجموع الزوايا الداخلية للخماسي:",
+          "choices": [
+            "360°",
+            "540°",
+            "720°",
+            "900°"
+          ],
+          "answer": 1,
+          "explain": "(5-2)×180 = 540.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7x2",
+          "type": "mcq",
+          "body": "قياس الزاوية الداخلية للمثلث المنتظم:",
+          "choices": [
+            "45°",
+            "60°",
+            "90°",
+            "120°"
+          ],
+          "answer": 1,
+          "explain": "180 ÷ 3 = 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7x3",
+          "type": "mcq",
+          "body": "قياس زاوية السداسي المنتظم:",
+          "choices": [
+            "108°",
+            "120°",
+            "135°",
+            "150°"
+          ],
+          "answer": 1,
+          "explain": "720 ÷ 6 = 120.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7x4",
+          "type": "mcq",
+          "body": "مجموع زوايا مضلع ذي 8 أضلاع:",
+          "choices": [
+            "720°",
+            "1080°",
+            "1440°",
+            "900°"
+          ],
+          "answer": 1,
+          "explain": "(8-2)×180 = 1080.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-prob-events",
+      "lessonId": "les-g7m-prob-events",
+      "topicId": "top-g7m-prob",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الحوادث وأنواعها",
+      "questions": [
+        {
+          "id": "qg7y1",
+          "type": "mcq",
+          "body": "عدد عناصر فضاء العينة لرمي حجر نرد:",
+          "choices": [
+            "2",
+            "4",
+            "6",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "النتائج الممكنة ستة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7y2",
+          "type": "mcq",
+          "body": "الحادث: ظهور عدد أولي عند رمي حجر نرد =",
+          "choices": [
+            "{2 ، 3 ، 5}",
+            "{1 ، 2 ، 3}",
+            "{3 ، 5}",
+            "{2 ، 4 ، 6}"
+          ],
+          "answer": 0,
+          "explain": "الأعداد الأولية من 1 إلى 6 هي 2 و 3 و 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7y3",
+          "type": "tf",
+          "body": "ظهور العدد 7 عند رمي حجر نرد حادث مستحيل.",
+          "answer": true,
+          "explain": "7 ليس في فضاء العينة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7y4",
+          "type": "mcq",
+          "body": "فضاء العينة عند رمي قطعة نقدية مرتين له عدد عناصر:",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "(ك،ك) (ك،ش) (ش،ك) (ش،ش).",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-prob-prob",
+      "lessonId": "les-g7m-prob-prob",
+      "topicId": "top-g7m-prob",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الاحتمال",
+      "questions": [
+        {
+          "id": "qg7z1",
+          "type": "mcq",
+          "body": "احتمال ظهور عدد زوجي عند رمي حجر نرد:",
+          "choices": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 2,
+          "explain": "ثلاث نتائج مناسبة من ست.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7z2",
+          "type": "mcq",
+          "body": "صندوق فيه 3 كرات حمراء و 2 زرقاء، احتمال سحب كرة زرقاء:",
+          "choices": [
+            "3/5",
+            "2/5",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 1,
+          "explain": "يوجد كرتان زرقاوان من أصل خمس كرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7z3",
+          "type": "tf",
+          "body": "يمكن أن يكون الاحتمال 1.5.",
+          "answer": false,
+          "explain": "الاحتمال بين صفر وواحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7z4",
+          "type": "mcq",
+          "body": "احتمال ظهور العدد 8 عند رمي حجر نرد عادي:",
+          "choices": [
+            "0",
+            "1/6",
+            "1/8",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "حادث مستحيل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-prob-rules",
+      "lessonId": "les-g7m-prob-rules",
+      "topicId": "top-g7m-prob",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: قوانين الاحتمالات",
+      "questions": [
+        {
+          "id": "qg7aa1",
+          "type": "mcq",
+          "body": "إذا كان احتمال الفوز 0.35 فاحتمال عدم الفوز:",
+          "choices": [
+            "0.35",
+            "0.65",
+            "1.35",
+            "0.5"
+          ],
+          "answer": 1,
+          "explain": "1 - 0.35 = 0.65.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7aa2",
+          "type": "mcq",
+          "body": "رمي نرد: احتمال ظهور 1 أو 6:",
+          "choices": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 1,
+          "explain": "1/6 + 1/6 = 2/6 = 1/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7aa3",
+          "type": "mcq",
+          "body": "ل(أ)=0.5 و ل(ب)=0.4 و ل(أ و ب)=0.2 فإن ل(أ أو ب)=",
+          "choices": [
+            "0.9",
+            "0.7",
+            "0.1",
+            "1.1"
+          ],
+          "answer": 1,
+          "explain": "0.5+0.4-0.2 = 0.7.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7aa4",
+          "type": "tf",
+          "body": "مجموع احتمالات كل النتائج الممكنة لتجربة يساوي 1.",
+          "answer": true,
+          "explain": "لأن أحدها يقع حتمًا.",
+          "difficulty": 1
         }
       ]
     }
