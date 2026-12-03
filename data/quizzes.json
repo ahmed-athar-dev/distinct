@@ -97506,6 +97506,854 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g4m1-n6",
+      "lessonId": "les-g4m1-n6",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الأعداد ضمن 999999",
+      "questions": [
+        {
+          "id": "qg4a11",
+          "type": "mcq",
+          "body": "قيمة 3 في 345678:",
+          "choices": [
+            "30000",
+            "3",
+            "300000",
+            "3000"
+          ],
+          "answer": 2,
+          "explain": "خانة مئات الألوف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a12",
+          "type": "mcq",
+          "body": "العدد بعد 999999:",
+          "choices": [
+            "100000",
+            "9999999",
+            "999990",
+            "1000000"
+          ],
+          "answer": 3,
+          "explain": "الحساب: +1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a13",
+          "type": "tf",
+          "body": "1000000 يساوي ألف ألف.",
+          "answer": true,
+          "explain": "1000 × 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a14",
+          "type": "written",
+          "body": "اكتب 702105 بالصورة الموسعة.",
+          "modelAnswer": "700000 + 2000 + 100 + 5.",
+          "explain": "نتجاهل الخانات الصفرية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-big",
+      "lessonId": "les-g4m1-big",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الأعداد الكبيرة",
+      "questions": [
+        {
+          "id": "qg4a21",
+          "type": "mcq",
+          "body": "عدد أرقام العدد 23456789:",
+          "choices": [
+            "9",
+            "8",
+            "7",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "ثمانية أرقام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a22",
+          "type": "mcq",
+          "body": "قيمة 2 في 23456789:",
+          "choices": [
+            "20000000",
+            "2000000",
+            "200000",
+            "20000"
+          ],
+          "answer": 0,
+          "explain": "خانة عشرات الملايين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a23",
+          "type": "tf",
+          "body": "1,000,000 يقرأ مليونًا.",
+          "answer": true,
+          "explain": "ألف مرة ألف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a24",
+          "type": "written",
+          "body": "اقرأ العدد 4,250,300.",
+          "modelAnswer": "أربعة ملايين ومئتان وخمسون ألفًا وثلاثمئة.",
+          "explain": "نقرأ كل فصل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-compare",
+      "lessonId": "les-g4m1-compare",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: القيمة المنزلية والمقارنة والترتيب للأعداد الكبيرة",
+      "questions": [
+        {
+          "id": "qg4a31",
+          "type": "mcq",
+          "body": "أي علامة؟ 1250000 ... 987654",
+          "choices": [
+            ">",
+            "+",
+            "=",
+            "<"
+          ],
+          "answer": 0,
+          "explain": "سبعة أرقام مقابل ستة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a32",
+          "type": "mcq",
+          "body": "الأكبر:",
+          "choices": [
+            "807000",
+            "780000",
+            "78000",
+            "870000"
+          ],
+          "answer": 3,
+          "explain": "مئات الألوف 8 والآلاف 70.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a33",
+          "type": "tf",
+          "body": "745300 < 745380.",
+          "answer": true,
+          "explain": "العشرات 0 < 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4a34",
+          "type": "written",
+          "body": "رتب تصاعديًا: 520300 و52030 و5203000.",
+          "modelAnswer": "52030 ثم 520300 ثم 5203000.",
+          "explain": "عدد الأرقام أولًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-add",
+      "lessonId": "les-g4m1-add",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: جمع الأعداد ضمن الملايين",
+      "questions": [
+        {
+          "id": "qg4b11",
+          "type": "mcq",
+          "body": "345278 + 421615 =",
+          "choices": [
+            "866893",
+            "766893",
+            "766883",
+            "756893"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 766893. حمل مرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4b12",
+          "type": "mcq",
+          "body": "500000 + 250000 =",
+          "choices": [
+            "7500000",
+            "700000",
+            "750000",
+            "550000"
+          ],
+          "answer": 2,
+          "explain": "خمس مئات ألف وربع مليون.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4b13",
+          "type": "tf",
+          "body": "999999 + 1 = 1000000.",
+          "answer": true,
+          "explain": "نحمل في كل الخانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4b14",
+          "type": "written",
+          "body": "احسب 250,400 + 389,700.",
+          "modelAnswer": "الناتج 640,100.",
+          "explain": "0+0 و0+0 و4+7=11 نحمل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-sub",
+      "lessonId": "les-g4m1-sub",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: طرح الأعداد ضمن الملايين",
+      "questions": [
+        {
+          "id": "qg4b21",
+          "type": "mcq",
+          "body": "765432 - 321111 =",
+          "choices": [
+            "443321",
+            "444331",
+            "444321",
+            "1086543"
+          ],
+          "answer": 2,
+          "explain": "بلا استلاف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4b22",
+          "type": "mcq",
+          "body": "800000 - 123456 =",
+          "choices": [
+            "677544",
+            "923456",
+            "676544",
+            "676554"
+          ],
+          "answer": 2,
+          "explain": "نتحقق بالجمع.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg4b23",
+          "type": "tf",
+          "body": "1000000 - 1 = 999999.",
+          "answer": true,
+          "explain": "نستلف في كل الخانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4b24",
+          "type": "written",
+          "body": "احسب 900,000 - 450,000.",
+          "modelAnswer": "الناتج 450,000.",
+          "explain": "9 - 4 = 5 مئات ألف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-round",
+      "lessonId": "les-g4m1-round",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: التقريب",
+      "questions": [
+        {
+          "id": "qg4b31",
+          "type": "mcq",
+          "body": "456789 إلى أقرب ألف:",
+          "choices": [
+            "500000",
+            "457000",
+            "460000",
+            "456000"
+          ],
+          "answer": 1,
+          "explain": "7 أكبر من 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4b32",
+          "type": "mcq",
+          "body": "123456 إلى أقرب عشرة آلاف:",
+          "choices": [
+            "100000",
+            "120000",
+            "130000",
+            "123000"
+          ],
+          "answer": 1,
+          "explain": "3 أقل من 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4b33",
+          "type": "tf",
+          "body": "456789 إلى أقرب مئة ألف هو 500000.",
+          "answer": true,
+          "explain": "الحساب: 5 فأكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4b34",
+          "type": "written",
+          "body": "قدر 298,000 + 403,000 بالتقريب إلى أقرب مئة ألف.",
+          "modelAnswer": "300,000 + 400,000 = 700,000.",
+          "explain": "نقرب ثم نجمع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-mul1",
+      "lessonId": "les-g4m1-mul1",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب عدد من منزلتين وثلاث منازل في عدد من منزلة واحدة",
+      "questions": [
+        {
+          "id": "qg4c11",
+          "type": "mcq",
+          "body": "34 × 6 =",
+          "choices": [
+            "184",
+            "240",
+            "214",
+            "204"
+          ],
+          "answer": 3,
+          "explain": "4×6=24 والعشرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4c12",
+          "type": "mcq",
+          "body": "253 × 4 =",
+          "choices": [
+            "1002",
+            "1112",
+            "812",
+            "1012"
+          ],
+          "answer": 3,
+          "explain": "نحمل مرتين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg4c13",
+          "type": "tf",
+          "body": "25 × 3 = 75.",
+          "answer": true,
+          "explain": "5×3=15 و2×3=6+1=7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4c14",
+          "type": "written",
+          "body": "احسب 47 × 5.",
+          "modelAnswer": "47 × 5 = 235.",
+          "explain": "7×5=35 نكتب 5 ونحمل 3، 4×5=20+3=23.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-div1",
+      "lessonId": "les-g4m1-div1",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: القسمة على عدد من منزلة واحدة",
+      "questions": [
+        {
+          "id": "qg4c21",
+          "type": "mcq",
+          "body": "96 ÷ 4 =",
+          "choices": [
+            "24",
+            "26",
+            "23",
+            "384"
+          ],
+          "answer": 0,
+          "explain": "4 × 24 = 96.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4c22",
+          "type": "mcq",
+          "body": "47 ÷ 5: الباقي",
+          "choices": [
+            "2",
+            "7",
+            "5",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 5×9=45.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4c23",
+          "type": "mcq",
+          "body": "84 ÷ 2 =",
+          "choices": [
+            "44",
+            "42",
+            "40",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 2×42=84.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4c24",
+          "type": "tf",
+          "body": "47 ÷ 5 = 9 والباقي 2.",
+          "answer": true,
+          "explain": "الحساب: 45 + 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4c25",
+          "type": "written",
+          "body": "احسب 75 ÷ 4 مع الباقي وتحقق.",
+          "modelAnswer": "75 ÷ 4 = 18 والباقي 3 لأن 4 × 18 + 3 = 75.",
+          "explain": "نتحقق بالضرب والجمع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-fequiv",
+      "lessonId": "les-g4m1-fequiv",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الكسور المتكافئة",
+      "questions": [
+        {
+          "id": "qg4d11",
+          "type": "mcq",
+          "body": "كسر يكافئ 2/3:",
+          "choices": [
+            "2/6",
+            "3/4",
+            "4/6",
+            "4/9"
+          ],
+          "answer": 2,
+          "explain": "الحساب: ضرب في 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d12",
+          "type": "mcq",
+          "body": "أبسط صورة للكسر 6/8:",
+          "choices": [
+            "2/3",
+            "1/2",
+            "3/4",
+            "6/4"
+          ],
+          "answer": 2,
+          "explain": "قسمة على 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d13",
+          "type": "tf",
+          "body": "3/6 = 1/2.",
+          "answer": true,
+          "explain": "قسمة على 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d14",
+          "type": "written",
+          "body": "اكتب 12/18 في أبسط صورة.",
+          "modelAnswer": "12/18 = 2/3 بالقسمة على 6.",
+          "explain": "نقسم على العامل المشترك الأكبر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-fcomp",
+      "lessonId": "les-g4m1-fcomp",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مقارنة الكسور",
+      "questions": [
+        {
+          "id": "qg4d21",
+          "type": "mcq",
+          "body": "أي علامة؟ 3/4 ... 5/8",
+          "choices": [
+            ">",
+            "+",
+            "=",
+            "<"
+          ],
+          "answer": 0,
+          "explain": "6/8 > 5/8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d22",
+          "type": "mcq",
+          "body": "الأكبر:",
+          "choices": [
+            "1/2",
+            "1/6",
+            "2/3",
+            "1/3"
+          ],
+          "answer": 2,
+          "explain": "2/3 = 4/6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d23",
+          "type": "tf",
+          "body": "1/3 < 1/2.",
+          "answer": true,
+          "explain": "2/6 < 3/6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d24",
+          "type": "written",
+          "body": "رتب تصاعديًا: 1/2 و3/4 و1/4.",
+          "modelAnswer": "1/4 ثم 1/2 ثم 3/4.",
+          "explain": "نوحد المقامات إلى 4.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-fadd",
+      "lessonId": "les-g4m1-fadd",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: جمع الكسور وطرحها",
+      "questions": [
+        {
+          "id": "qg4d31",
+          "type": "mcq",
+          "body": "3/8 + 2/8 =",
+          "choices": [
+            "1/8",
+            "5/16",
+            "5/8",
+            "6/8"
+          ],
+          "answer": 2,
+          "explain": "نجمع البسطين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d32",
+          "type": "mcq",
+          "body": "7/9 - 4/9 =",
+          "choices": [
+            "11/9",
+            "28/9",
+            "4/9",
+            "3/9"
+          ],
+          "answer": 3,
+          "explain": "نطرح البسطين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d33",
+          "type": "mcq",
+          "body": "1/2 + 1/4 =",
+          "choices": [
+            "2/6",
+            "2/4",
+            "1/6",
+            "3/4"
+          ],
+          "answer": 3,
+          "explain": "2/4 + 1/4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg4d34",
+          "type": "tf",
+          "body": "2/5 + 1/5 = 3/5.",
+          "answer": true,
+          "explain": "نجمع البسطين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d35",
+          "type": "written",
+          "body": "احسب 3/4 - 1/2.",
+          "modelAnswer": "3/4 - 2/4 = 1/4.",
+          "explain": "نوحد المقامات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-mixed",
+      "lessonId": "les-g4m1-mixed",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: العدد الكسري",
+      "questions": [
+        {
+          "id": "qg4d41",
+          "type": "mcq",
+          "body": "2 1/3 =",
+          "choices": [
+            "5/3",
+            "6/3",
+            "7/3",
+            "3/2"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 2×3+1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d42",
+          "type": "mcq",
+          "body": "9/4 =",
+          "choices": [
+            "2 4/1",
+            "4 1/2",
+            "2 1/4",
+            "1 2/4"
+          ],
+          "answer": 2,
+          "explain": "9 ÷ 4 = 2 والباقي 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d43",
+          "type": "tf",
+          "body": "7/3 كسر غير فعلي.",
+          "answer": true,
+          "explain": "7 أكبر من 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4d44",
+          "type": "written",
+          "body": "حول 3 2/5 إلى كسر غير فعلي.",
+          "modelAnswer": "(3 × 5 + 2)/5 = 17/5.",
+          "explain": "نضرب الصحيح في المقام ونضيف البسط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-lines",
+      "lessonId": "les-g4m1-lines",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المستقيمات المتوازية والمتعامدة",
+      "questions": [
+        {
+          "id": "qg4e11",
+          "type": "mcq",
+          "body": "مستقيمان يلتقيان بزاوية قائمة:",
+          "choices": [
+            "متقابلان",
+            "منطبقان",
+            "متوازيان",
+            "متعامدان"
+          ],
+          "answer": 3,
+          "explain": "تعريف المتعامدين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4e12",
+          "type": "tf",
+          "body": "المستقيمان المتوازيان لا يلتقيان.",
+          "answer": true,
+          "explain": "هذا تعريفهما.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4e13",
+          "type": "written",
+          "body": "اذكر مثالًا على متوازيين وآخر على متعامدين في الصف.",
+          "modelAnswer": "متوازيان: حافتا السبورة العلويتان والسفلية. متعامدان: ضلعا ركن السبورة.",
+          "explain": "نربط بالواقع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-angles",
+      "lessonId": "les-g4m1-angles",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الزوايا وقياسها",
+      "questions": [
+        {
+          "id": "qg4e21",
+          "type": "mcq",
+          "body": "مكملة الزاوية 70°:",
+          "choices": [
+            "20°",
+            "110°",
+            "90°",
+            "290°"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 180 - 70.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4e22",
+          "type": "mcq",
+          "body": "متممة الزاوية 40°:",
+          "choices": [
+            "40°",
+            "50°",
+            "140°",
+            "90°"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 90 - 40.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4e23",
+          "type": "tf",
+          "body": "الزاوية 135° منفرجة.",
+          "answer": true,
+          "explain": "بين 90 و180.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4e24",
+          "type": "written",
+          "body": "زاويتان متكاملتان إحداهما 115°. ما الأخرى؟",
+          "modelAnswer": "180 - 115 = 65°.",
+          "explain": "المجموع 180°.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-tri",
+      "lessonId": "les-g4m1-tri",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: زوايا المثلث",
+      "questions": [
+        {
+          "id": "qg4e31",
+          "type": "mcq",
+          "body": "زاويتان 50° و60°، الثالثة:",
+          "choices": [
+            "180°",
+            "110°",
+            "70°",
+            "10°"
+          ],
+          "answer": 2,
+          "explain": "180 - 110.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4e32",
+          "type": "mcq",
+          "body": "زاوية في مثلث متطابق الأضلاع:",
+          "choices": [
+            "60°",
+            "30°",
+            "90°",
+            "45°"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 180 ÷ 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4e33",
+          "type": "tf",
+          "body": "مجموع زوايا المثلث 180°.",
+          "answer": true,
+          "explain": "المجموع ثابت دائمًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4e34",
+          "type": "written",
+          "body": "مثلث قائم فيه زاوية 35°. ما الثالثة؟",
+          "modelAnswer": "180 - 90 - 35 = 55°.",
+          "explain": "نطرح القائمة والمعلومة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m1-data",
+      "lessonId": "les-g4m1-data",
+      "topicId": "top-g4m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: تنظيم البيانات في جداول إشارات وتمثيلها بالأعمدة",
+      "questions": [
+        {
+          "id": "qg4f11",
+          "type": "mcq",
+          "body": "في التمثيل بالأعمدة ارتفاع العمود يدل على:",
+          "choices": [
+            "الترتيب",
+            "اللون",
+            "الاسم",
+            "العدد"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: العدد. العدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4f12",
+          "type": "tf",
+          "body": "نضع إشارة لكل عنصر في جدول الإشارات.",
+          "answer": true,
+          "explain": "ثم نعد الإشارات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4f13",
+          "type": "written",
+          "body": "كيف تمثل أنواع الفاكهة المفضلة بالأعمدة؟",
+          "modelAnswer": "نرتب الأنواع على المحور الأفقي ونرسم لكل نوع عمودًا ارتفاعه عدد من يفضله.",
+          "explain": "نخطط المحورين.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
