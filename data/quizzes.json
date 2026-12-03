@@ -35186,6 +35186,1729 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-g9m-real",
+      "lessonId": "les-g9m-real",
+      "topicId": "top-g9m-real",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الأعداد الحقيقية",
+      "questions": [
+        {
+          "id": "qg9a1",
+          "type": "mcq",
+          "body": "أي الأعداد الآتية حقيقي وغير نسبي؟",
+          "choices": [
+            "0.5",
+            "√7",
+            "-4",
+            "3/8"
+          ],
+          "answer": 1,
+          "explain": "√7 جذر عدد ليس مربعًا كاملًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9a2",
+          "type": "tf",
+          "body": "كل عدد نسبي هو عدد حقيقي.",
+          "answer": true,
+          "explain": "الأعداد الحقيقية تضم النسبية وغير النسبية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9a3",
+          "type": "mcq",
+          "body": "√2 تقريبًا يقع بين:",
+          "choices": [
+            "0 و 1",
+            "1.4 و 1.5",
+            "2 و 3",
+            "1.8 و 1.9"
+          ],
+          "answer": 1,
+          "explain": "1.4² = 1.96 و 1.5² = 2.25.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9a4",
+          "type": "tf",
+          "body": "العدد π نسبي.",
+          "answer": false,
+          "explain": "π غير نسبي، كتابته العشرية لا تنتهي ولا تتكرر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-abs",
+      "lessonId": "les-g9m-abs",
+      "topicId": "top-g9m-real",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: القيمة المطلقة",
+      "questions": [
+        {
+          "id": "qg9b1",
+          "type": "mcq",
+          "body": "حل المعادلة |س| = 5:",
+          "choices": [
+            "5 فقط",
+            "-5 فقط",
+            "5 أو -5",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "للعدد قيمتان مطلقتان متعاكستان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9b2",
+          "type": "mcq",
+          "body": "حلا المعادلة |س - 2| = 4:",
+          "choices": [
+            "6 و -2",
+            "2 و 4",
+            "-6 و 2",
+            "6 و 2"
+          ],
+          "answer": 0,
+          "explain": "س - 2 = 4 أو س - 2 = -4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9b3",
+          "type": "tf",
+          "body": "للمعادلة |س| = -3 حل.",
+          "answer": false,
+          "explain": "القيمة المطلقة لا تكون سالبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9b4",
+          "type": "mcq",
+          "body": "قيمة |-3| × |4|:",
+          "choices": [
+            "12",
+            "-12",
+            "1",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "3 × 4 = 12.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-exp",
+      "lessonId": "les-g9m-exp",
+      "topicId": "top-g9m-real",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الأسس وقوانينها",
+      "questions": [
+        {
+          "id": "qg9c1",
+          "type": "mcq",
+          "body": "ناتج 2³ × 2⁴:",
+          "choices": [
+            "2⁷",
+            "2¹²",
+            "4⁷",
+            "2¹"
+          ],
+          "answer": 0,
+          "explain": "نجمع الأسس: 3 + 4 = 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9c2",
+          "type": "mcq",
+          "body": "قيمة 5⁰:",
+          "choices": [
+            "0",
+            "1",
+            "5",
+            "غير معرّفة"
+          ],
+          "answer": 1,
+          "explain": "أي عدد غير صفر أسه صفر يساوي 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9c3",
+          "type": "mcq",
+          "body": "قيمة 2⁻³:",
+          "choices": [
+            "-8",
+            "1/8",
+            "-6",
+            "1/6"
+          ],
+          "answer": 1,
+          "explain": "2⁻³ = 1/2³ = 1/8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9c4",
+          "type": "mcq",
+          "body": "ناتج (3²)³:",
+          "choices": [
+            "3⁵",
+            "3⁶",
+            "9⁵",
+            "27"
+          ],
+          "answer": 1,
+          "explain": "نضرب الأسس: 2×3 = 6.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-dist",
+      "lessonId": "les-g9m-dist",
+      "topicId": "top-g9m-line",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المسافة بين نقطتين وإحداثيات منتصف القطعة المستقيمة",
+      "questions": [
+        {
+          "id": "qg9d1",
+          "type": "mcq",
+          "body": "المسافة بين (1 ، 2) و (4 ، 6):",
+          "choices": [
+            "5",
+            "7",
+            "25",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "√(3² + 4²) = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9d2",
+          "type": "mcq",
+          "body": "منتصف القطعة بين (2 ، 4) و (6 ، 8):",
+          "choices": [
+            "(4 ، 6)",
+            "(8 ، 12)",
+            "(2 ، 2)",
+            "(3 ، 5)"
+          ],
+          "answer": 0,
+          "explain": "(2+6)/2 = 4 و (4+8)/2 = 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9d3",
+          "type": "mcq",
+          "body": "المسافة بين (0 ، 0) و (5 ، 12):",
+          "choices": [
+            "13",
+            "17",
+            "7",
+            "169"
+          ],
+          "answer": 0,
+          "explain": "√(25 + 144) = 13.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9d4",
+          "type": "mcq",
+          "body": "منتصف القطعة بين (-2 ، 3) و (4 ، -1):",
+          "choices": [
+            "(1 ، 1)",
+            "(2 ، 2)",
+            "(-1 ، 1)",
+            "(3 ، 1)"
+          ],
+          "answer": 0,
+          "explain": "(−2+4)/2 = 1 و (3−1)/2 = 1.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-slope",
+      "lessonId": "les-g9m-slope",
+      "topicId": "top-g9m-line",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: ميل الخط المستقيم ومعادلته",
+      "questions": [
+        {
+          "id": "qg9e1",
+          "type": "mcq",
+          "body": "ميل المستقيم المار بـ (1 ، 2) و (3 ، 8):",
+          "choices": [
+            "3",
+            "2",
+            "6",
+            "1/3"
+          ],
+          "answer": 0,
+          "explain": "(8-2)/(3-1) = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9e2",
+          "type": "mcq",
+          "body": "ميل المستقيم ص = -4س + 7:",
+          "choices": [
+            "7",
+            "-4",
+            "4",
+            "-7"
+          ],
+          "answer": 1,
+          "explain": "المعامل أمام س هو الميل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9e3",
+          "type": "mcq",
+          "body": "ميل مستقيم عمودي على مستقيم ميله 2:",
+          "choices": [
+            "2",
+            "-2",
+            "1/2",
+            "-1/2"
+          ],
+          "answer": 3,
+          "explain": "2 × (-1/2) = -1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9e4",
+          "type": "tf",
+          "body": "المستقيمان المتوازيان لهما الميل نفسه.",
+          "answer": true,
+          "explain": "هذه خاصية التوازي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-func",
+      "lessonId": "les-g9m-func",
+      "topicId": "top-g9m-func",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: العلاقة والاقتران",
+      "questions": [
+        {
+          "id": "qg9f1",
+          "type": "mcq",
+          "body": "إذا كان ن(أ) = 3 و ن(ب) = 4 فإن ن(أ × ب) =",
+          "choices": [
+            "7",
+            "12",
+            "1",
+            "81"
+          ],
+          "answer": 1,
+          "explain": "3 × 4 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f2",
+          "type": "mcq",
+          "body": "أي العلاقات اقتران؟",
+          "choices": [
+            "{(1،2) ، (1،3)}",
+            "{(1،2) ، (2،2)}",
+            "{(3،1) ، (3،4)}",
+            "{(5،0) ، (5،1)}"
+          ],
+          "answer": 1,
+          "explain": "كل سيني له صادي واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f3",
+          "type": "tf",
+          "body": "في الاقتران يمكن أن يقترن عنصر من المجال بعنصرين مختلفين.",
+          "answer": false,
+          "explain": "هذا يخالف تعريف الاقتران.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f4",
+          "type": "mcq",
+          "body": "مدى الاقتران {(1 ، 4) ، (2 ، 4) ، (3 ، 5)}:",
+          "choices": [
+            "{4 ، 5}",
+            "{1 ، 2 ، 3}",
+            "{4}",
+            "{5}"
+          ],
+          "answer": 0,
+          "explain": "المدى هو مجموعة الصادات الفعلية.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-linfunc",
+      "lessonId": "les-g9m-linfunc",
+      "topicId": "top-g9m-func",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الاقتران الخطي",
+      "questions": [
+        {
+          "id": "qg9g1",
+          "type": "mcq",
+          "body": "إذا كان ق(س) = 2س + 3 فإن ق(4) =",
+          "choices": [
+            "11",
+            "8",
+            "14",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "2×4 + 3 = 11.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9g2",
+          "type": "mcq",
+          "body": "المقطع الصادي لـ ق(س) = 5س - 7:",
+          "choices": [
+            "5",
+            "-7",
+            "7",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "ق(0) = -7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9g3",
+          "type": "mcq",
+          "body": "المقطع السيني لـ ق(س) = 3س - 6:",
+          "choices": [
+            "2",
+            "-2",
+            "6",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "3س - 6 = 0 فس = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9g4",
+          "type": "tf",
+          "body": "الاقتران ق(س) = -3س + 1 متزايد.",
+          "answer": false,
+          "explain": "ميله سالب فهو متناقص.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-ineq1",
+      "lessonId": "les-g9m-ineq1",
+      "topicId": "top-g9m-ineq",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المتباينات الخطية بمتغير واحد",
+      "questions": [
+        {
+          "id": "qg9h1",
+          "type": "mcq",
+          "body": "حل المتباينة 2س + 3 > 11:",
+          "choices": [
+            "س > 4",
+            "س < 4",
+            "س > 7",
+            "س < 7"
+          ],
+          "answer": 0,
+          "explain": "2س > 8 ثم س > 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9h2",
+          "type": "mcq",
+          "body": "حل المتباينة -3س ≤ 12:",
+          "choices": [
+            "س ≤ -4",
+            "س ≥ -4",
+            "س ≤ 4",
+            "س ≥ 4"
+          ],
+          "answer": 1,
+          "explain": "القسمة على -3 تعكس الاتجاه.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9h3",
+          "type": "mcq",
+          "body": "حل المتباينة 5 - 2س < 1:",
+          "choices": [
+            "س > 2",
+            "س < 2",
+            "س > -2",
+            "س < -2"
+          ],
+          "answer": 0,
+          "explain": "-2س < -4 ثم نعكس فنحصل على س > 2.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg9h4",
+          "type": "tf",
+          "body": "عند القسمة على عدد سالب لا يتغير اتجاه المتباينة.",
+          "answer": false,
+          "explain": "يجب عكس الاتجاه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-trig",
+      "lessonId": "les-g9m-trig",
+      "topicId": "top-g9m-ineq",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: النسب المثلثية",
+      "questions": [
+        {
+          "id": "qg9i1",
+          "type": "mcq",
+          "body": "جا الزاوية يساوي:",
+          "choices": [
+            "المقابل/الوتر",
+            "المجاور/الوتر",
+            "المقابل/المجاور",
+            "الوتر/المقابل"
+          ],
+          "answer": 0,
+          "explain": "تعريف الجيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9i2",
+          "type": "mcq",
+          "body": "في مثلث 3-4-5 جتا للزاوية المجاورة للضلع 4:",
+          "choices": [
+            "4/5",
+            "3/5",
+            "3/4",
+            "5/4"
+          ],
+          "answer": 0,
+          "explain": "المجاور 4 والوتر 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9i3",
+          "type": "mcq",
+          "body": "قيمة جا 30°:",
+          "choices": [
+            "1/2",
+            "√3/2",
+            "1",
+            "√2/2"
+          ],
+          "answer": 0,
+          "explain": "قيمة خاصة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9i4",
+          "type": "mcq",
+          "body": "إذا كان جا س = 0.6 فإن جتا² س =",
+          "choices": [
+            "0.64",
+            "0.4",
+            "0.36",
+            "1.6"
+          ],
+          "answer": 0,
+          "explain": "1 - 0.36 = 0.64.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-nutrition",
+      "lessonId": "les-g7s-nutrition",
+      "topicId": "top-g7s-life",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: التغذية والأيض",
+      "questions": [
+        {
+          "id": "qg7s11",
+          "type": "mcq",
+          "body": "أي الكائنات ذاتي التغذية؟",
+          "choices": [
+            "الأرنب",
+            "الأسد",
+            "شجرة التين",
+            "الغراب"
+          ],
+          "answer": 2,
+          "explain": "الشجرة تصنع غذاءها بالبناء الضوئي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s12",
+          "type": "mcq",
+          "body": "الأيض يشمل:",
+          "choices": [
+            "البناء فقط",
+            "الهدم فقط",
+            "البناء والهدم",
+            "النمو فقط"
+          ],
+          "answer": 2,
+          "explain": "الأيض مجموع تفاعلات البناء والهدم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s13",
+          "type": "tf",
+          "body": "النبات يحتاج إلى ضوء ليصنع غذاءه.",
+          "answer": true,
+          "explain": "الضوء مصدر الطاقة للبناء الضوئي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s14",
+          "type": "mcq",
+          "body": "ناتج البناء الضوئي الغازي:",
+          "choices": [
+            "ثاني أكسيد الكربون",
+            "الأكسجين",
+            "النيتروجين",
+            "الهيدروجين"
+          ],
+          "answer": 1,
+          "explain": "النبات يطلق الأكسجين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-growth",
+      "lessonId": "les-g7s-growth",
+      "topicId": "top-g7s-life",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: النمو والحركة والإخراج",
+      "questions": [
+        {
+          "id": "qg7s21",
+          "type": "mcq",
+          "body": "العضو الذي يخرج ثاني أكسيد الكربون:",
+          "choices": [
+            "الكلية",
+            "الرئتان",
+            "الكبد",
+            "المعدة"
+          ],
+          "answer": 1,
+          "explain": "الرئتان تخرجان CO₂ مع الزفير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s22",
+          "type": "mcq",
+          "body": "النمو هو:",
+          "choices": [
+            "زيادة دائمة في الحجم أو عدد الخلايا",
+            "حركة العضلات",
+            "نقصان في الحجم",
+            "التخلص من الفضلات"
+          ],
+          "answer": 0,
+          "explain": "هذا تعريف النمو.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s23",
+          "type": "tf",
+          "body": "النباتات لا تتحرك أبدًا.",
+          "answer": false,
+          "explain": "تتحرك أجزاؤها استجابةً لمؤثرات كالضوء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s24",
+          "type": "mcq",
+          "body": "اليوريا تخرجها:",
+          "choices": [
+            "الرئتان",
+            "الكليتان",
+            "الأمعاء",
+            "القلب"
+          ],
+          "answer": 1,
+          "explain": "الكلية تنقي الدم وتخرج اليوريا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-response",
+      "lessonId": "les-g7s-response",
+      "topicId": "top-g7s-life",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الاستجابة والتكاثر",
+      "questions": [
+        {
+          "id": "qg7s31",
+          "type": "mcq",
+          "body": "التكاثر الذي يحتاج أبًا واحدًا:",
+          "choices": [
+            "الجنسي",
+            "اللاجنسي",
+            "التلقيح",
+            "الإخصاب"
+          ],
+          "answer": 1,
+          "explain": "التكاثر اللاجنسي من أب واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s32",
+          "type": "mcq",
+          "body": "إغلاق العين عند سطوع الضوء مثال على:",
+          "choices": [
+            "النمو",
+            "الاستجابة",
+            "التكاثر",
+            "الأيض"
+          ],
+          "answer": 1,
+          "explain": "رد فعل لمؤثر هو الضوء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s33",
+          "type": "tf",
+          "body": "التكاثر الجنسي ينتج أفرادًا مطابقين تمامًا لأب واحد.",
+          "answer": false,
+          "explain": "ينتج أفرادًا يحملون صفات من الأبوين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s34",
+          "type": "mcq",
+          "body": "الانشطار الثنائي يحدث في:",
+          "choices": [
+            "الإنسان",
+            "البكتيريا",
+            "الطيور",
+            "الأسماك"
+          ],
+          "answer": 1,
+          "explain": "البكتيريا تتكاثر بالانشطار.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-atom",
+      "lessonId": "les-g7s-atom",
+      "topicId": "top-g7s-matter",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: تركيب الذرة وهوية العنصر",
+      "questions": [
+        {
+          "id": "qg7s41",
+          "type": "mcq",
+          "body": "الجسيم الذي شحنته سالبة في الذرة:",
+          "choices": [
+            "البروتون",
+            "النيوترون",
+            "الإلكترون",
+            "النواة"
+          ],
+          "answer": 2,
+          "explain": "الإلكترون سالب الشحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s42",
+          "type": "mcq",
+          "body": "عنصر عدده الذري 8 فعدد بروتوناته:",
+          "choices": [
+            "4",
+            "8",
+            "16",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "العدد الذري هو عدد البروتونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s43",
+          "type": "mcq",
+          "body": "عدد النيوترونات في ذرة عددها الكتلي 23 وعددها الذري 11:",
+          "choices": [
+            "11",
+            "12",
+            "23",
+            "34"
+          ],
+          "answer": 1,
+          "explain": "23 - 11 = 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7s44",
+          "type": "tf",
+          "body": "تتعادل الذرة لأن عدد البروتونات يساوي عدد الإلكترونات.",
+          "answer": true,
+          "explain": "الشحنتان تلغيان بعضهما.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-compounds",
+      "lessonId": "les-g7s-compounds",
+      "topicId": "top-g7s-matter",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: المركبات والتفاعلات الكيميائية",
+      "questions": [
+        {
+          "id": "qg7s51",
+          "type": "mcq",
+          "body": "أي مما يأتي مركب؟",
+          "choices": [
+            "الأكسجين",
+            "الماء",
+            "الحديد",
+            "النيتروجين"
+          ],
+          "answer": 1,
+          "explain": "الماء من ذرتي هيدروجين وذرة أكسجين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s52",
+          "type": "mcq",
+          "body": "من دلائل حدوث تفاعل كيميائي:",
+          "choices": [
+            "ذوبان السكر في الماء",
+            "تصاعد غاز",
+            "قص ورقة",
+            "تبخر الماء"
+          ],
+          "answer": 1,
+          "explain": "تصاعد غاز دليل على مادة جديدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s53",
+          "type": "tf",
+          "body": "خواص المركب مثل خواص عناصره.",
+          "answer": false,
+          "explain": "للمركب خواص جديدة تختلف عن عناصره.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s54",
+          "type": "mcq",
+          "body": "صيغة ثاني أكسيد الكربون:",
+          "choices": [
+            "CO",
+            "CO₂",
+            "C₂O",
+            "H₂O"
+          ],
+          "answer": 1,
+          "explain": "ذرة كربون وذرتا أكسجين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-newton",
+      "lessonId": "les-g7s-newton",
+      "topicId": "top-g7s-force",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الحركة وقوانين نيوتن",
+      "questions": [
+        {
+          "id": "qg7s61",
+          "type": "mcq",
+          "body": "القوة المحصلة على جسم كتلته 4 كغ وتسارعه 3 م/ث²:",
+          "choices": [
+            "7 نيوتن",
+            "12 نيوتن",
+            "1.3 نيوتن",
+            "0.75 نيوتن"
+          ],
+          "answer": 1,
+          "explain": "ق = ك × ت = 4 × 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s62",
+          "type": "mcq",
+          "body": "اندفاع الركاب للأمام عند توقف الحافلة فجأة سببه:",
+          "choices": [
+            "قانون نيوتن الثالث",
+            "القصور الذاتي",
+            "الاحتكاك فقط",
+            "الجاذبية فقط"
+          ],
+          "answer": 1,
+          "explain": "أجسام الركاب تميل للاستمرار في حركتها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s63",
+          "type": "mcq",
+          "body": "قوة 20 نيوتن على جسم كتلته 5 كغ تعطيه تسارعًا:",
+          "choices": [
+            "4 م/ث²",
+            "100 م/ث²",
+            "0.25 م/ث²",
+            "15 م/ث²"
+          ],
+          "answer": 0,
+          "explain": "ت = ق ÷ ك = 20 ÷ 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg7s64",
+          "type": "tf",
+          "body": "قوتا الفعل ورد الفعل تؤثران في الجسم نفسه فتلغيان بعضهما.",
+          "answer": false,
+          "explain": "تؤثران في جسمين مختلفين فلا تلغيان بعضهما.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-pressure",
+      "lessonId": "les-g7s-pressure",
+      "topicId": "top-g7s-force",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الكثافة والضغط وقاعدة أرخميدس",
+      "questions": [
+        {
+          "id": "qg7s71",
+          "type": "mcq",
+          "body": "كثافة جسم كتلته 100 غ وحجمه 25 سم³:",
+          "choices": [
+            "4 غ/سم³",
+            "0.25 غ/سم³",
+            "125 غ/سم³",
+            "75 غ/سم³"
+          ],
+          "answer": 0,
+          "explain": "100 ÷ 25 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s72",
+          "type": "mcq",
+          "body": "قوة 50 نيوتن على مساحة 0.5 م² تعطي ضغطًا:",
+          "choices": [
+            "25 باسكال",
+            "100 باسكال",
+            "50.5 باسكال",
+            "0.01 باسكال"
+          ],
+          "answer": 1,
+          "explain": "50 ÷ 0.5 = 100.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s73",
+          "type": "mcq",
+          "body": "يطفو الجسم في الماء إذا كانت كثافته:",
+          "choices": [
+            "أكبر من كثافة الماء",
+            "أقل من كثافة الماء",
+            "تساوي صفرًا",
+            "لا علاقة للكثافة"
+          ],
+          "answer": 1,
+          "explain": "الأقل كثافة يطفو.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s74",
+          "type": "tf",
+          "body": "ضغط السائل لا يتغير مع العمق.",
+          "answer": false,
+          "explain": "يزداد مع العمق.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-atmos",
+      "lessonId": "les-g7s-atmos",
+      "topicId": "top-g7s-force",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الغلاف الجوي والضغط الجوي",
+      "questions": [
+        {
+          "id": "qg7s81",
+          "type": "mcq",
+          "body": "الغاز الأكثر وفرة في الهواء:",
+          "choices": [
+            "الأكسجين",
+            "النيتروجين",
+            "ثاني أكسيد الكربون",
+            "الهيدروجين"
+          ],
+          "answer": 1,
+          "explain": "يشكل النيتروجين نحو 78% من حجم الهواء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s82",
+          "type": "mcq",
+          "body": "جهاز قياس الضغط الجوي:",
+          "choices": [
+            "الترمومتر",
+            "البارومتر",
+            "المسطرة",
+            "الميزان"
+          ],
+          "answer": 1,
+          "explain": "البارومتر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s83",
+          "type": "tf",
+          "body": "الضغط الجوي يقل كلما ارتفعنا عن سطح البحر.",
+          "answer": true,
+          "explain": "يقل لأن عمود الهواء أقصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s84",
+          "type": "mcq",
+          "body": "نسبة الأكسجين في الهواء تقريبًا:",
+          "choices": [
+            "21%",
+            "78%",
+            "50%",
+            "1%"
+          ],
+          "answer": 0,
+          "explain": "يشكل الأكسجين نحو 21% من حجم الهواء.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-heat",
+      "lessonId": "les-g7s-heat",
+      "topicId": "top-g7s-heat",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الحرارة والمواد الموصلة والعازلة",
+      "questions": [
+        {
+          "id": "qg7s91",
+          "type": "mcq",
+          "body": "أي المواد موصلة جيدة للحرارة؟",
+          "choices": [
+            "الخشب",
+            "النحاس",
+            "البلاستيك",
+            "الصوف"
+          ],
+          "answer": 1,
+          "explain": "الفلزات موصلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s92",
+          "type": "mcq",
+          "body": "تصل حرارة الشمس إلى الأرض بالـ:",
+          "choices": [
+            "التوصيل",
+            "الحمل",
+            "الإشعاع",
+            "الضغط"
+          ],
+          "answer": 2,
+          "explain": "لا وسط مادي في الفضاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s93",
+          "type": "tf",
+          "body": "تنتقل الحرارة من الجسم البارد إلى الساخن.",
+          "answer": false,
+          "explain": "تنتقل من الأسخن إلى الأبرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s94",
+          "type": "mcq",
+          "body": "انتقال الحرارة في الماء المسخن يتم بـ:",
+          "choices": [
+            "الحمل",
+            "الإشعاع فقط",
+            "التوصيل في الفراغ",
+            "لا ينتقل"
+          ],
+          "answer": 0,
+          "explain": "يتحرك الماء الساخن إلى أعلى.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7s-solutions",
+      "lessonId": "les-g7s-solutions",
+      "topicId": "top-g7s-heat",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: المحاليل والذائبية والتركيز",
+      "questions": [
+        {
+          "id": "qg7s101",
+          "type": "mcq",
+          "body": "في محلول السكر والماء المذيب هو:",
+          "choices": [
+            "السكر",
+            "الماء",
+            "كلاهما",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "الماء هو الأكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s102",
+          "type": "mcq",
+          "body": "تركيز محلول فيه 20 غ ملح في 100 مل:",
+          "choices": [
+            "0.2 غ/مل",
+            "2 غ/مل",
+            "5 غ/مل",
+            "0.02 غ/مل"
+          ],
+          "answer": 0,
+          "explain": "التركيز = 20 غ ÷ 100 مل = 0.2 غ/مل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s103",
+          "type": "tf",
+          "body": "المحلول المشبع يمكنه إذابة المزيد من المذاب عند الدرجة نفسها.",
+          "answer": false,
+          "explain": "المشبع وصل أقصى ذائبية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg7s104",
+          "type": "mcq",
+          "body": "المحلول خليط:",
+          "choices": [
+            "غير متجانس",
+            "متجانس",
+            "مركب",
+            "عنصر"
+          ],
+          "answer": 1,
+          "explain": "مكوناته متجانسة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-microscope",
+      "lessonId": "les-g8s-microscope",
+      "topicId": "top-g8s-cell",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: المجاهر وعالم الخلية",
+      "questions": [
+        {
+          "id": "qg8s11",
+          "type": "mcq",
+          "body": "التكبير الكلي لمجهر عينيته 10× وشيئيته 40×:",
+          "choices": [
+            "50×",
+            "400×",
+            "4×",
+            "30×"
+          ],
+          "answer": 1,
+          "explain": "10 × 40 = 400.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s12",
+          "type": "mcq",
+          "body": "تركيب موجود في الخلية النباتية وغير موجود في الحيوانية:",
+          "choices": [
+            "النواة",
+            "الجدار الخلوي",
+            "الغشاء الخلوي",
+            "السيتوبلازم"
+          ],
+          "answer": 1,
+          "explain": "الجدار الخلوي للنبات فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s13",
+          "type": "mcq",
+          "body": "العضية المسؤولة عن إنتاج الطاقة:",
+          "choices": [
+            "البلاستيدة",
+            "الميتوكندريا",
+            "النواة",
+            "الفجوة"
+          ],
+          "answer": 1,
+          "explain": "تحرر الطاقة بالتنفس الخلوي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s14",
+          "type": "tf",
+          "body": "الخلية أصغر وحدة بناء ووظيفة في الكائن الحي.",
+          "answer": true,
+          "explain": "هذا تعريف الخلية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-division",
+      "lessonId": "les-g8s-division",
+      "topicId": "top-g8s-cell",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: انقسام الخلايا",
+      "questions": [
+        {
+          "id": "qg8s21",
+          "type": "mcq",
+          "body": "عدد الخلايا الناتجة من الانقسام المنصف لخلية واحدة:",
+          "choices": [
+            "اثنتان",
+            "أربع",
+            "ثمان",
+            "واحدة"
+          ],
+          "answer": 1,
+          "explain": "يمر بانقسامين متتاليين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s22",
+          "type": "mcq",
+          "body": "الانقسام المتساوي يحدث من أجل:",
+          "choices": [
+            "تكوين الأمشاج",
+            "النمو وتعويض التالف",
+            "الإخصاب",
+            "نقص الكروموسومات"
+          ],
+          "answer": 1,
+          "explain": "ينتج خلايا جسمية مطابقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s23",
+          "type": "mcq",
+          "body": "عدد كروموسومات مشيج الإنسان:",
+          "choices": [
+            "46",
+            "23",
+            "92",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "نصف العدد الجسمي 46.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s24",
+          "type": "tf",
+          "body": "الانقسام المنصف يكوّن خلايا جسمية.",
+          "answer": false,
+          "explain": "يكوّن الأمشاج.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-reproduce",
+      "lessonId": "les-g8s-reproduce",
+      "topicId": "top-g8s-cell",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: التكاثر",
+      "questions": [
+        {
+          "id": "qg8s31",
+          "type": "mcq",
+          "body": "الزيجوت ينتج من:",
+          "choices": [
+            "انقسام متساوٍ",
+            "اتحاد مشيجين",
+            "انشطار",
+            "تبرعم"
+          ],
+          "answer": 1,
+          "explain": "هذا هو الإخصاب: اتحاد المشيجين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s32",
+          "type": "mcq",
+          "body": "الخميرة تتكاثر بالـ:",
+          "choices": [
+            "الإخصاب",
+            "التبرعم",
+            "الأبواغ فقط",
+            "التجدد"
+          ],
+          "answer": 1,
+          "explain": "تنبثق برعمة من الخلية الأم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s33",
+          "type": "tf",
+          "body": "ينتج التكاثر اللاجنسي أفرادًا مطابقين للأب.",
+          "answer": true,
+          "explain": "لا تتغير المادة الوراثية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s34",
+          "type": "mcq",
+          "body": "الهرمونات في المراهقة تسبب:",
+          "choices": [
+            "ظهور الصفات الجنسية الثانوية",
+            "توقف النمو",
+            "فقد الذاكرة",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "تنظم النمو والتغيرات الجسمية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-ke-pe",
+      "lessonId": "les-g8s-ke-pe",
+      "topicId": "top-g8s-energy",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: طاقة الحركة وطاقة الوضع",
+      "questions": [
+        {
+          "id": "qg8s41",
+          "type": "mcq",
+          "body": "طاقة الحركة لجسم كتلته 2 كغ وسرعته 3 م/ث:",
+          "choices": [
+            "6 جول",
+            "9 جول",
+            "18 جول",
+            "3 جول"
+          ],
+          "answer": 1,
+          "explain": "½ × 2 × 3² = 9.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s42",
+          "type": "mcq",
+          "body": "طاقة وضع جسم كتلته 5 كغ على ارتفاع 4 م (جـ = 10):",
+          "choices": [
+            "20 جول",
+            "200 جول",
+            "9 جول",
+            "50 جول"
+          ],
+          "answer": 1,
+          "explain": "5 × 10 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s43",
+          "type": "tf",
+          "body": "تتضاعف طاقة الحركة مرتين عند مضاعفة السرعة.",
+          "answer": false,
+          "explain": "تتضاعف أربع مرات لأن السرعة مربعة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg8s44",
+          "type": "mcq",
+          "body": "وحدة قياس الطاقة:",
+          "choices": [
+            "نيوتن",
+            "جول",
+            "باسكال",
+            "واط"
+          ],
+          "answer": 1,
+          "explain": "وحدة الطاقة في النظام الدولي هي الجول.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-conserve",
+      "lessonId": "les-g8s-conserve",
+      "topicId": "top-g8s-energy",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: قانون حفظ الطاقة",
+      "questions": [
+        {
+          "id": "qg8s51",
+          "type": "mcq",
+          "body": "عند سقوط جسم حرًا تتحول طاقة الوضع إلى:",
+          "choices": [
+            "حرارة فقط",
+            "طاقة حركة",
+            "طاقة كيميائية",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "تقل الارتفاع وتزيد السرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s52",
+          "type": "tf",
+          "body": "الطاقة قد تفنى عند تحولها.",
+          "answer": false,
+          "explain": "الطاقة تتحول ولا تفنى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s53",
+          "type": "mcq",
+          "body": "جسم طاقة وضعه 50 جول عند قمة، فطاقة حركته قبيل الأرض (بدون احتكاك):",
+          "choices": [
+            "0",
+            "25",
+            "50",
+            "100"
+          ],
+          "answer": 2,
+          "explain": "المجموع ثابت.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8s54",
+          "type": "mcq",
+          "body": "الطاقة الميكانيكية تساوي:",
+          "choices": [
+            "حركة × وضع",
+            "حركة + وضع",
+            "وضع - حركة",
+            "حركة ÷ وضع"
+          ],
+          "answer": 1,
+          "explain": "الميكانيكية هي مجموع طاقتي الحركة والوضع.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-waves",
+      "lessonId": "les-g8s-waves",
+      "topicId": "top-g8s-energy",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: خصائص الأمواج وأمواج الصوت",
+      "questions": [
+        {
+          "id": "qg8s61",
+          "type": "mcq",
+          "body": "سرعة موجة ترددها 50 هرتز وطولها الموجي 6 م:",
+          "choices": [
+            "56 م/ث",
+            "300 م/ث",
+            "8.3 م/ث",
+            "44 م/ث"
+          ],
+          "answer": 1,
+          "explain": "50 × 6 = 300.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s62",
+          "type": "mcq",
+          "body": "الصوت لا ينتقل في:",
+          "choices": [
+            "الماء",
+            "الهواء",
+            "الفراغ",
+            "الحديد"
+          ],
+          "answer": 2,
+          "explain": "يحتاج وسطًا ماديًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s63",
+          "type": "tf",
+          "body": "حدة الصوت تتعلق بالتردد.",
+          "answer": true,
+          "explain": "كلما زاد التردد زادت الحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s64",
+          "type": "mcq",
+          "body": "الموجة تنقل:",
+          "choices": [
+            "المادة فقط",
+            "الطاقة",
+            "الكتلة",
+            "الشحنة فقط"
+          ],
+          "answer": 1,
+          "explain": "تنقل الطاقة دون المادة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-electron",
+      "lessonId": "les-g8s-electron",
+      "topicId": "top-g8s-chem",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: التوزيع الإلكتروني والجدول الدوري",
+      "questions": [
+        {
+          "id": "qg8s71",
+          "type": "mcq",
+          "body": "التوزيع الإلكتروني للصوديوم (عدده الذري 11):",
+          "choices": [
+            "2 ، 8 ، 1",
+            "2 ، 9",
+            "11",
+            "2 ، 2 ، 7"
+          ],
+          "answer": 0,
+          "explain": "2 + 8 + 1 = 11.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s72",
+          "type": "mcq",
+          "body": "عدد إلكترونات التكافؤ في الكلور (17):",
+          "choices": [
+            "1",
+            "7",
+            "8",
+            "17"
+          ],
+          "answer": 1,
+          "explain": "2 ، 8 ، 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s73",
+          "type": "mcq",
+          "body": "العناصر في العمود الواحد تسمى:",
+          "choices": [
+            "دورة",
+            "مجموعة",
+            "فلزات فقط",
+            "أيونات"
+          ],
+          "answer": 1,
+          "explain": "العمود الرأسي في الجدول يسمى مجموعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s74",
+          "type": "tf",
+          "body": "يتسع المستوى الأول لثمانية إلكترونات.",
+          "answer": false,
+          "explain": "يتسع لإلكترونين فقط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-bonds",
+      "lessonId": "les-g8s-bonds",
+      "topicId": "top-g8s-chem",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الصيغة الكيميائية والروابط الكيميائية",
+      "questions": [
+        {
+          "id": "qg8s81",
+          "type": "mcq",
+          "body": "نوع الرابطة في NaCl:",
+          "choices": [
+            "تساهمية",
+            "أيونية",
+            "فلزية فقط",
+            "هيدروجينية"
+          ],
+          "answer": 1,
+          "explain": "فلز مع لا فلز.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s82",
+          "type": "mcq",
+          "body": "الرابطة بين ذرتي الأكسجين والهيدروجين في الماء:",
+          "choices": [
+            "أيونية",
+            "تساهمية",
+            "لا رابطة",
+            "نووية"
+          ],
+          "answer": 1,
+          "explain": "لا فلزان يتشاركان الإلكترونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s83",
+          "type": "tf",
+          "body": "الأيون الموجب ينتج عن فقد إلكترونات.",
+          "answer": true,
+          "explain": "يصير عدد البروتونات أكبر من الإلكترونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s84",
+          "type": "mcq",
+          "body": "عدد ذرات الهيدروجين في H₂SO₄:",
+          "choices": [
+            "1",
+            "2",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "الرقم 2 بعد H.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-reactions",
+      "lessonId": "les-g8s-reactions",
+      "topicId": "top-g8s-chem",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: التفاعل الكيميائي وأنواع المركبات",
+      "questions": [
+        {
+          "id": "qg8s91",
+          "type": "mcq",
+          "body": "أي المحاليل حمضي؟",
+          "choices": [
+            "pH = 3",
+            "pH = 7",
+            "pH = 10",
+            "pH = 14"
+          ],
+          "answer": 0,
+          "explain": "أقل من 7 حمضي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s92",
+          "type": "mcq",
+          "body": "ناتجا تفاعل HCl مع NaOH:",
+          "choices": [
+            "ملح وماء",
+            "حمض وقاعدة",
+            "هيدروجين فقط",
+            "أكسجين وماء"
+          ],
+          "answer": 0,
+          "explain": "NaCl و H₂O.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s93",
+          "type": "mcq",
+          "body": "عدد جزيئات الماء الناتجة عن 2H₂ + O₂:",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "المعادلة الموزونة تعطي 2H₂O أي جزيئين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8s94",
+          "type": "tf",
+          "body": "القواعد تحمّر ورقة عباد الشمس الزرقاء.",
+          "answer": false,
+          "explain": "الأحماض هي التي تحمّرها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-class",
+      "lessonId": "les-g8s-class",
+      "topicId": "top-g8s-class",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: تصنيف الكائنات الحية وممالكها",
+      "questions": [
+        {
+          "id": "qg8s101",
+          "type": "mcq",
+          "body": "أي الكائنات بدائي النواة؟",
+          "choices": [
+            "الفطر",
+            "البكتيريا",
+            "النبات",
+            "الأسماك"
+          ],
+          "answer": 1,
+          "explain": "لا نواة حقيقية لها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s102",
+          "type": "mcq",
+          "body": "أصغر وحدة في التصنيف:",
+          "choices": [
+            "الجنس",
+            "النوع",
+            "الفصيلة",
+            "الرتبة"
+          ],
+          "answer": 1,
+          "explain": "النوع هو أصغر وحدة في التصنيف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s103",
+          "type": "mcq",
+          "body": "الكائن الذي يقوم بالبناء الضوئي:",
+          "choices": [
+            "فطر",
+            "نبات",
+            "بكتيريا آكلة",
+            "حيوان"
+          ],
+          "answer": 1,
+          "explain": "النبات يحتوي بلاستيدات خضراء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8s104",
+          "type": "tf",
+          "body": "الفطريات من الحيوانات.",
+          "answer": false,
+          "explain": "الفطريات مملكة مستقلة.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
