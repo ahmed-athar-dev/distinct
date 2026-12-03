@@ -98354,6 +98354,960 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g4m2-mult",
+      "lessonId": "les-g4m2-mult",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مضاعفات العدد",
+      "questions": [
+        {
+          "id": "qg4g11",
+          "type": "mcq",
+          "body": "أي عدد من مضاعفات 7؟",
+          "choices": [
+            "17",
+            "25",
+            "21",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 7 × 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g12",
+          "type": "mcq",
+          "body": "أصغر مضاعف مشترك للعددين 4 و6:",
+          "choices": [
+            "24",
+            "10",
+            "2",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "مضاعفات 4: 4 8 12، مضاعفات 6: 6 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg4g13",
+          "type": "tf",
+          "body": "12 من مضاعفات 3.",
+          "answer": true,
+          "explain": "الحساب: 3 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g14",
+          "type": "written",
+          "body": "اكتب أول خمسة مضاعفات للعدد 8.",
+          "modelAnswer": "8 و16 و24 و32 و40.",
+          "explain": "نضرب في 1 حتى 5.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-div2",
+      "lessonId": "les-g4m2-div2",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: قابلية القسمة على 2",
+      "questions": [
+        {
+          "id": "qg4g21",
+          "type": "mcq",
+          "body": "عدد يقبل القسمة على 2:",
+          "choices": [
+            "347",
+            "351",
+            "349",
+            "346"
+          ],
+          "answer": 3,
+          "explain": "الحساب: آحاده 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g22",
+          "type": "tf",
+          "body": "275 يقبل القسمة على 2.",
+          "answer": false,
+          "explain": "آحاده فردي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g23",
+          "type": "written",
+          "body": "هل 1,508 يقبل القسمة على 2؟ ولماذا؟",
+          "modelAnswer": "نعم لأن آحاده 8 زوجي.",
+          "explain": "نفحص رقم الآحاد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-div3",
+      "lessonId": "les-g4m2-div3",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: قابلية القسمة على 3",
+      "questions": [
+        {
+          "id": "qg4g31",
+          "type": "mcq",
+          "body": "عدد يقبل القسمة على 3:",
+          "choices": [
+            "231",
+            "233",
+            "232",
+            "235"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2+3+1=6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g32",
+          "type": "mcq",
+          "body": "مجموع أرقام 456:",
+          "choices": [
+            "14",
+            "16",
+            "15",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 4+5+6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g33",
+          "type": "tf",
+          "body": "517 يقبل القسمة على 3.",
+          "answer": false,
+          "explain": "13 لا يقبل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g34",
+          "type": "written",
+          "body": "هل 729 يقبل القسمة على 3؟",
+          "modelAnswer": "نعم لأن 7 + 2 + 9 = 18 من مضاعفات 3.",
+          "explain": "نجمع الأرقام.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-div6",
+      "lessonId": "les-g4m2-div6",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: قابلية القسمة على 6",
+      "questions": [
+        {
+          "id": "qg4g41",
+          "type": "mcq",
+          "body": "عدد يقبل القسمة على 6:",
+          "choices": [
+            "75",
+            "84",
+            "52",
+            "64"
+          ],
+          "answer": 1,
+          "explain": "زوجي ومجموعه 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g42",
+          "type": "tf",
+          "body": "64 يقبل القسمة على 6.",
+          "answer": false,
+          "explain": "مجموع أرقامه 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g43",
+          "type": "written",
+          "body": "هل 126 يقبل القسمة على 6؟",
+          "modelAnswer": "نعم لأنه زوجي ومجموع أرقامه 9 يقبل على 3.",
+          "explain": "نفحص 2 و3.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-div5",
+      "lessonId": "les-g4m2-div5",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: قابلية القسمة على 5",
+      "questions": [
+        {
+          "id": "qg4g51",
+          "type": "mcq",
+          "body": "عدد يقبل القسمة على 5:",
+          "choices": [
+            "234",
+            "236",
+            "235",
+            "238"
+          ],
+          "answer": 2,
+          "explain": "الحساب: آحاده 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g52",
+          "type": "tf",
+          "body": "230 يقبل القسمة على 5.",
+          "answer": true,
+          "explain": "الحساب: آحاده 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4g53",
+          "type": "written",
+          "body": "اكتب ثلاثة أعداد تقبل القسمة على 5.",
+          "modelAnswer": "10 و25 و130.",
+          "explain": "آحادها 0 أو 5.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-mul2",
+      "lessonId": "les-g4m2-mul2",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب عدد من منزلتين في عدد من منزلتين",
+      "questions": [
+        {
+          "id": "qg4h11",
+          "type": "mcq",
+          "body": "23 × 14 =",
+          "choices": [
+            "37",
+            "312",
+            "322",
+            "332"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 92 + 230.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h12",
+          "type": "mcq",
+          "body": "12 × 12 =",
+          "choices": [
+            "124",
+            "24",
+            "144",
+            "122"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 120 + 24.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h13",
+          "type": "tf",
+          "body": "15 × 10 = 150.",
+          "answer": true,
+          "explain": "نضيف صفرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h14",
+          "type": "written",
+          "body": "احسب 34 × 12.",
+          "modelAnswer": "34 × 2 = 68 و34 × 10 = 340، المجموع 408.",
+          "explain": "ناتجان جزئيان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-mul3",
+      "lessonId": "les-g4m2-mul3",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب عدد من ثلاث منازل في عدد من منزلتين",
+      "questions": [
+        {
+          "id": "qg4h21",
+          "type": "mcq",
+          "body": "123 × 15 =",
+          "choices": [
+            "738",
+            "1945",
+            "1845",
+            "1735"
+          ],
+          "answer": 2,
+          "explain": "615 + 1230.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h22",
+          "type": "mcq",
+          "body": "200 × 12 =",
+          "choices": [
+            "2400",
+            "2000",
+            "240",
+            "1200"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 200 × 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h23",
+          "type": "tf",
+          "body": "100 × 25 = 2500.",
+          "answer": true,
+          "explain": "نضيف صفرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h24",
+          "type": "written",
+          "body": "احسب 215 × 12.",
+          "modelAnswer": "215 × 2 = 430 و215 × 10 = 2150، المجموع 2580.",
+          "explain": "ناتجان جزئيان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-div2d",
+      "lessonId": "les-g4m2-div2d",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: القسمة على عدد من منزلتين",
+      "questions": [
+        {
+          "id": "qg4h31",
+          "type": "mcq",
+          "body": "78 ÷ 13 =",
+          "choices": [
+            "8",
+            "7",
+            "5",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 13 × 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h32",
+          "type": "mcq",
+          "body": "92 ÷ 12: الباقي",
+          "choices": [
+            "0",
+            "8",
+            "7",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 92 - 84.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h33",
+          "type": "mcq",
+          "body": "936 ÷ 12 =",
+          "choices": [
+            "79",
+            "78",
+            "68",
+            "88"
+          ],
+          "answer": 1,
+          "explain": "12 × 78 = 936.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg4h34",
+          "type": "tf",
+          "body": "144 ÷ 12 = 12.",
+          "answer": true,
+          "explain": "الحساب: 12 × 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4h35",
+          "type": "written",
+          "body": "احسب 85 ÷ 15 مع الباقي.",
+          "modelAnswer": "85 ÷ 15 = 5 والباقي 10 لأن 15 × 5 + 10 = 85.",
+          "explain": "نتحقق بالضرب والجمع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-dec",
+      "lessonId": "les-g4m2-dec",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الكسور العشرية",
+      "questions": [
+        {
+          "id": "qg4i11",
+          "type": "mcq",
+          "body": "3/10 =",
+          "choices": [
+            "0.03",
+            "3.0",
+            "30",
+            "0.3"
+          ],
+          "answer": 3,
+          "explain": "ثلاثة أعشار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i12",
+          "type": "mcq",
+          "body": "0.25 =",
+          "choices": [
+            "2/5",
+            "25/10",
+            "1/25",
+            "25/100"
+          ],
+          "answer": 3,
+          "explain": "جزء من مئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i13",
+          "type": "tf",
+          "body": "0.5 = 5/10.",
+          "answer": true,
+          "explain": "خمسة أعشار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i14",
+          "type": "written",
+          "body": "اكتب 9/100 بصورة عشرية.",
+          "modelAnswer": "الصورة العشرية هي 0.09.",
+          "explain": "الرقم 9 في خانة الأجزاء من مئة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-decnum",
+      "lessonId": "les-g4m2-decnum",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الأعداد العشرية",
+      "questions": [
+        {
+          "id": "qg4i21",
+          "type": "mcq",
+          "body": "قيمة 4 في 12.45:",
+          "choices": [
+            "4",
+            "0.04",
+            "0.4",
+            "40"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 0.4. أعشار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i22",
+          "type": "mcq",
+          "body": "12.45 =",
+          "choices": [
+            "12 + 0.4 + 0.05",
+            "124.5",
+            "1 + 2 + 0.45",
+            "12 + 4 + 5"
+          ],
+          "answer": 0,
+          "explain": "الصورة الموسعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i23",
+          "type": "tf",
+          "body": "0.5 = 0.50.",
+          "answer": true,
+          "explain": "قيمتان متساويتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i24",
+          "type": "written",
+          "body": "اكتب 6.08 بالصورة الموسعة.",
+          "modelAnswer": "6 + 0 + 0.08.",
+          "explain": "لا أعشار فيه.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-decadd",
+      "lessonId": "les-g4m2-decadd",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: جمع الأعداد العشرية",
+      "questions": [
+        {
+          "id": "qg4i31",
+          "type": "mcq",
+          "body": "3.45 + 2.3 =",
+          "choices": [
+            "6.75",
+            "5.75",
+            "5.65",
+            "5.48"
+          ],
+          "answer": 1,
+          "explain": "3.45 + 2.30.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i32",
+          "type": "mcq",
+          "body": "1.5 + 2.5 =",
+          "choices": [
+            "4.5",
+            "3.0",
+            "3.10",
+            "4.0"
+          ],
+          "answer": 3,
+          "explain": "1.5 + 2.5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i33",
+          "type": "tf",
+          "body": "0.7 + 0.3 = 1.0.",
+          "answer": true,
+          "explain": "7 أعشار + 3 أعشار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i34",
+          "type": "written",
+          "body": "احسب 4.6 + 3.85.",
+          "modelAnswer": "4.60 + 3.85 = 8.45.",
+          "explain": "نكمل بصفر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-decsub",
+      "lessonId": "les-g4m2-decsub",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: طرح الأعداد العشرية",
+      "questions": [
+        {
+          "id": "qg4i41",
+          "type": "mcq",
+          "body": "5.4 - 2.75 =",
+          "choices": [
+            "2.35",
+            "2.75",
+            "3.35",
+            "2.65"
+          ],
+          "answer": 3,
+          "explain": "5.40 - 2.75.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg4i42",
+          "type": "mcq",
+          "body": "3.5 - 1.2 =",
+          "choices": [
+            "1.3",
+            "2.3",
+            "4.7",
+            "2.7"
+          ],
+          "answer": 1,
+          "explain": "3.5 - 1.2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i43",
+          "type": "tf",
+          "body": "1 - 0.3 = 0.7.",
+          "answer": true,
+          "explain": "10 أعشار - 3 أعشار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i44",
+          "type": "written",
+          "body": "احسب 7.2 - 3.45.",
+          "modelAnswer": "7.20 - 3.45 = 3.75.",
+          "explain": "نكمل بصفر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-deccomp",
+      "lessonId": "les-g4m2-deccomp",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مقارنة الأعداد العشرية وترتيبها",
+      "questions": [
+        {
+          "id": "qg4i51",
+          "type": "mcq",
+          "body": "أي علامة؟ 3.45 ... 3.4",
+          "choices": [
+            "=",
+            ">",
+            "<",
+            "+"
+          ],
+          "answer": 1,
+          "explain": "3.45 > 3.40.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i52",
+          "type": "mcq",
+          "body": "الأكبر:",
+          "choices": [
+            "0.405",
+            "0.45",
+            "0.54",
+            "0.5"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 0.54.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i53",
+          "type": "tf",
+          "body": "0.8 > 0.75.",
+          "answer": true,
+          "explain": "0.80 > 0.75.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4i54",
+          "type": "written",
+          "body": "رتب تصاعديًا: 1.2 و1.02 و1.25.",
+          "modelAnswer": "1.02 ثم 1.2 ثم 1.25.",
+          "explain": "نوحد الخانات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-square",
+      "lessonId": "les-g4m2-square",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المربع وخواصه ومحيطه",
+      "questions": [
+        {
+          "id": "qg4j11",
+          "type": "mcq",
+          "body": "محيط مربع ضلعه 7 سم:",
+          "choices": [
+            "28 سم",
+            "49 سم",
+            "14 سم",
+            "21 سم"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 4 × 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j12",
+          "type": "mcq",
+          "body": "مساحة مربع ضلعه 7:",
+          "choices": [
+            "49",
+            "77",
+            "14",
+            "28"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 7 × 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j13",
+          "type": "tf",
+          "body": "قطرا المربع متساويان.",
+          "answer": true,
+          "explain": "هذه من خواصه المعروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j14",
+          "type": "written",
+          "body": "محيط مربع 36 سم. كم ضلعه؟",
+          "modelAnswer": "36 ÷ 4 = 9 سم.",
+          "explain": "الضلع = المحيط ÷ 4.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-rectp",
+      "lessonId": "les-g4m2-rectp",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المستطيل وخواصه ومحيطه",
+      "questions": [
+        {
+          "id": "qg4j21",
+          "type": "mcq",
+          "body": "محيط مستطيل 9 و4:",
+          "choices": [
+            "26",
+            "13",
+            "36",
+            "18"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2 × 13.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j22",
+          "type": "mcq",
+          "body": "مساحة مستطيل 9 و4:",
+          "choices": [
+            "94",
+            "36",
+            "26",
+            "13"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 9 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j23",
+          "type": "mcq",
+          "body": "محيطه 30 وطوله 9: العرض",
+          "choices": [
+            "21",
+            "6",
+            "3",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 15 - 9.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg4j24",
+          "type": "tf",
+          "body": "قطرا المستطيل متساويان.",
+          "answer": true,
+          "explain": "هذه من خواصه المعروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j25",
+          "type": "written",
+          "body": "احسب محيط ومساحة مستطيل 10 و6.",
+          "modelAnswer": "المحيط 32 والمساحة 60.",
+          "explain": "نطبق القانونين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-conv",
+      "lessonId": "les-g4m2-conv",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: التحويل بين وحدات القياس",
+      "questions": [
+        {
+          "id": "qg4j31",
+          "type": "mcq",
+          "body": "2.5 كم =",
+          "choices": [
+            "2500 م",
+            "25 م",
+            "25000 م",
+            "250 م"
+          ],
+          "answer": 0,
+          "explain": "2.5 × 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j32",
+          "type": "mcq",
+          "body": "3000 غ =",
+          "choices": [
+            "30 كغ",
+            "0.3 كغ",
+            "3 كغ",
+            "300 كغ"
+          ],
+          "answer": 2,
+          "explain": "نقسم على 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j33",
+          "type": "tf",
+          "body": "1 لتر = 1000 مل.",
+          "answer": true,
+          "explain": "هذه حقيقة معروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j34",
+          "type": "written",
+          "body": "حول 450 سم إلى متر.",
+          "modelAnswer": "450 ÷ 100 = 4.5 م.",
+          "explain": "نقسم لأننا ننتقل لوحدة أكبر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-vol",
+      "lessonId": "les-g4m2-vol",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حجم متوازي المستطيلات",
+      "questions": [
+        {
+          "id": "qg4j41",
+          "type": "mcq",
+          "body": "حجم علبة 5 و4 و3 سم:",
+          "choices": [
+            "12 سم³",
+            "47 سم³",
+            "60 سم³",
+            "20 سم³"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 5×4×3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j42",
+          "type": "mcq",
+          "body": "حجم مكعب ضلعه 3:",
+          "choices": [
+            "6",
+            "27",
+            "9",
+            "18"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 3×3×3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j43",
+          "type": "tf",
+          "body": "الحجم يقاس بالوحدات المكعبة.",
+          "answer": true,
+          "explain": "مثل السنتيمتر المكعب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4j44",
+          "type": "written",
+          "body": "احسب حجم متوازي مستطيلات أبعاده 10 و5 و2.",
+          "modelAnswer": "10 × 5 × 2 = 100 وحدة مكعبة.",
+          "explain": "نضرب الأبعاد الثلاثة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4m2-prob",
+      "lessonId": "les-g4m2-prob",
+      "topicId": "top-g4m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: التجربة العشوائية والفرصة",
+      "questions": [
+        {
+          "id": "qg4k11",
+          "type": "mcq",
+          "body": "فرصة ظهور صورة عند رمي قطعة نقود:",
+          "choices": [
+            "1/4",
+            "1/2",
+            "1",
+            "1/3"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 1/2. نتيجتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4k12",
+          "type": "mcq",
+          "body": "فرصة ظهور 4 في النرد:",
+          "choices": [
+            "1/6",
+            "1/4",
+            "1/2",
+            "4/6"
+          ],
+          "answer": 0,
+          "explain": "نتيجة واحدة من 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4k13",
+          "type": "mcq",
+          "body": "فرصة ظهور عدد زوجي في النرد:",
+          "choices": [
+            "1/2",
+            "1/3",
+            "2/3",
+            "1/6"
+          ],
+          "answer": 0,
+          "explain": "2 و4 و6 من 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg4k14",
+          "type": "tf",
+          "body": "فرصة الحدث تساوي عدد النتائج المناسبة ÷ عدد النتائج الممكنة.",
+          "answer": true,
+          "explain": "تعريف الفرصة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4k15",
+          "type": "written",
+          "body": "صندوق فيه 3 كرات حمراء و1 زرقاء. ما فرصة سحب الزرقاء؟",
+          "modelAnswer": "1/4 لأن كرة واحدة من أربع.",
+          "explain": "المناسب ÷ الكل.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
