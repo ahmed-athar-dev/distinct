@@ -150,6 +150,7 @@ export function footer() {
   const f = document.createElement('footer');
   f.className = 'footer2';
   f.innerHTML = `<div class="container">
+    <p class="muted small" style="text-align:center;margin:0 0 14px;opacity:.85">صلِّ على النبي ﷺ</p>
     <div class="cols">
       <div>
         <h4><span class="brand-en">Distinct</span></h4>
