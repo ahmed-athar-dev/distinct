@@ -94283,6 +94283,1097 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g2m2-add",
+      "lessonId": "les-g2m2-add",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: جمع عددين دون حمل ضمن 999",
+      "questions": [
+        {
+          "id": "qg2b11",
+          "type": "mcq",
+          "body": "214 + 325 =",
+          "choices": [
+            "529",
+            "639",
+            "539",
+            "539 + 1"
+          ],
+          "answer": 2,
+          "explain": "4+5 و1+2 و2+3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b12",
+          "type": "mcq",
+          "body": "132 + 456 =",
+          "choices": [
+            "688",
+            "588",
+            "488",
+            "578"
+          ],
+          "answer": 1,
+          "explain": "2+6=8 و3+5=8 و1+4=5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b13",
+          "type": "tf",
+          "body": "301 + 128 = 429.",
+          "answer": true,
+          "explain": "1+8=9 و0+2=2 و3+1=4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b14",
+          "type": "written",
+          "body": "احسب 243 + 156.",
+          "modelAnswer": "243 + 156 = 399.",
+          "explain": "نجمع خانة بخانة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-addc",
+      "lessonId": "les-g2m2-addc",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: جمع عددين مع الحمل",
+      "questions": [
+        {
+          "id": "qg2b21",
+          "type": "mcq",
+          "body": "58 + 27 =",
+          "choices": [
+            "75",
+            "85",
+            "95",
+            "84"
+          ],
+          "answer": 1,
+          "explain": "8+7=15 نحمل 1، 5+2+1=8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b22",
+          "type": "mcq",
+          "body": "178 + 135 =",
+          "choices": [
+            "413",
+            "213",
+            "313",
+            "303"
+          ],
+          "answer": 2,
+          "explain": "حمل مرتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b23",
+          "type": "tf",
+          "body": "46 + 38 = 84.",
+          "answer": true,
+          "explain": "6+8=14 نحمل 1، 4+3+1=8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b24",
+          "type": "written",
+          "body": "احسب 265 + 189 واكتب خطواتك.",
+          "modelAnswer": "5+9=14 نكتب 4 ونحمل 1؛ 6+8+1=15 نكتب 5 ونحمل 1؛ 2+1+1=4؛ الناتج 454.",
+          "explain": "نحمل عند تجاوز 9.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-sub",
+      "lessonId": "les-g2m2-sub",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: طرح عددين دون استلاف ضمن 999",
+      "questions": [
+        {
+          "id": "qg2b31",
+          "type": "mcq",
+          "body": "586 - 243 =",
+          "choices": [
+            "333",
+            "829",
+            "343",
+            "443"
+          ],
+          "answer": 2,
+          "explain": "خانة بخانة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b32",
+          "type": "mcq",
+          "body": "497 - 164 =",
+          "choices": [
+            "333",
+            "323",
+            "661",
+            "343"
+          ],
+          "answer": 0,
+          "explain": "7-4=3 و9-6=3 و4-1=3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b33",
+          "type": "tf",
+          "body": "759 - 308 = 451.",
+          "answer": true,
+          "explain": "9-8=1 و5-0=5 و7-3=4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b34",
+          "type": "written",
+          "body": "احسب 678 - 345.",
+          "modelAnswer": "678 - 345 = 333.",
+          "explain": "نطرح خانة بخانة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-subb",
+      "lessonId": "les-g2m2-subb",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: طرح عددين مع الاستلاف",
+      "questions": [
+        {
+          "id": "qg2b41",
+          "type": "mcq",
+          "body": "62 - 38 =",
+          "choices": [
+            "36",
+            "24",
+            "30",
+            "34"
+          ],
+          "answer": 1,
+          "explain": "12-8=4 و5-3=2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b42",
+          "type": "mcq",
+          "body": "71 - 46 =",
+          "choices": [
+            "35",
+            "25",
+            "15",
+            "27"
+          ],
+          "answer": 1,
+          "explain": "11-6=5 و6-4=2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b43",
+          "type": "mcq",
+          "body": "305 - 128 =",
+          "choices": [
+            "187",
+            "223",
+            "277",
+            "177"
+          ],
+          "answer": 3,
+          "explain": "استلاف مرتين.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg2b44",
+          "type": "tf",
+          "body": "50 - 27 = 23.",
+          "answer": true,
+          "explain": "10-7=3 و4-2=2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b45",
+          "type": "written",
+          "body": "احسب 83 - 57 بالاستلاف.",
+          "modelAnswer": "3 لا تطرح منها 7 فنستلف: 13 - 7 = 6 و7 - 5 = 2 فالناتج 26.",
+          "explain": "نستلف عند الحاجة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-prop",
+      "lessonId": "les-g2m2-prop",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: خواص عملية الجمع",
+      "questions": [
+        {
+          "id": "qg2b51",
+          "type": "mcq",
+          "body": "7 + 5 =",
+          "choices": [
+            "5 + 7",
+            "7 × 5",
+            "5 - 7",
+            "7 - 5"
+          ],
+          "answer": 0,
+          "explain": "هذه خاصية التبديل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b52",
+          "type": "mcq",
+          "body": "9 + 0 =",
+          "choices": [
+            "9",
+            "0",
+            "90",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "الصفر لا يغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b53",
+          "type": "tf",
+          "body": "(2 + 3) + 4 = 2 + (3 + 4).",
+          "answer": true,
+          "explain": "هذه خاصية التجميع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2b54",
+          "type": "written",
+          "body": "اكتب خاصية التبديل مثالًا بعددين.",
+          "modelAnswer": "4 + 6 = 6 + 4 = 10.",
+          "explain": "الترتيب لا يؤثر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-skip",
+      "lessonId": "les-g2m2-skip",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: العدد القفزي",
+      "questions": [
+        {
+          "id": "qg2c11",
+          "type": "mcq",
+          "body": "بعد 10 في العد بالـ 5:",
+          "choices": [
+            "15",
+            "12",
+            "11",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "الحساب: نضيف 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2c12",
+          "type": "mcq",
+          "body": "العد بالـ 2: 2، 4، 6،",
+          "choices": [
+            "8",
+            "7",
+            "9",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "الحساب: نضيف 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2c13",
+          "type": "tf",
+          "body": "العد بالـ 10: 10، 20، 30.",
+          "answer": true,
+          "explain": "الحساب: نضيف 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2c14",
+          "type": "written",
+          "body": "أكمل العد بالـ 5 من 5 حتى 30.",
+          "modelAnswer": "5، 10، 15، 20، 25، 30.",
+          "explain": "نضيف 5 كل مرة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-concept",
+      "lessonId": "les-g2m2-concept",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مفهوم الضرب",
+      "questions": [
+        {
+          "id": "qg2c21",
+          "type": "mcq",
+          "body": "4 + 4 + 4 =",
+          "choices": [
+            "12 × 3",
+            "4 × 4",
+            "3 × 4",
+            "4 + 3"
+          ],
+          "answer": 2,
+          "explain": "ثلاث مرات 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2c22",
+          "type": "mcq",
+          "body": "3 × 4 =",
+          "choices": [
+            "43",
+            "7",
+            "34",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "جمع متكرر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2c23",
+          "type": "tf",
+          "body": "3 × 4 = 4 × 3.",
+          "answer": true,
+          "explain": "الضرب تبديلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2c24",
+          "type": "written",
+          "body": "اكتب 5 + 5 + 5 على صورة ضرب واحسب.",
+          "modelAnswer": "3 × 5 = 15.",
+          "explain": "نعد المرات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-x2",
+      "lessonId": "les-g2m2-x2",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 2",
+      "questions": [
+        {
+          "id": "qg2x21",
+          "type": "mcq",
+          "body": "2 × 2 =",
+          "choices": [
+            "4",
+            "6",
+            "3",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2 + 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x22",
+          "type": "mcq",
+          "body": "2 × 5 =",
+          "choices": [
+            "11",
+            "10",
+            "8",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "خمس مرات 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg2x23",
+          "type": "mcq",
+          "body": "2 × 3 =",
+          "choices": [
+            "5",
+            "8",
+            "6",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "ثلاث مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x24",
+          "type": "tf",
+          "body": "2 × 4 = 8.",
+          "answer": true,
+          "explain": "جدول الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x25",
+          "type": "written",
+          "body": "عند سامي 3 أكياس في كل كيس 2 برتقالات. كم برتقالة معه؟",
+          "modelAnswer": "3 × 2 = 6 برتقالة.",
+          "explain": "ضرب عدد الأكياس في عدد ما في الكيس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-x3",
+      "lessonId": "les-g2m2-x3",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 3",
+      "questions": [
+        {
+          "id": "qg2x31",
+          "type": "mcq",
+          "body": "3 × 2 =",
+          "choices": [
+            "5",
+            "7",
+            "8",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 3 + 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x32",
+          "type": "mcq",
+          "body": "3 × 5 =",
+          "choices": [
+            "15",
+            "16",
+            "8",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "خمس مرات 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg2x33",
+          "type": "mcq",
+          "body": "3 × 3 =",
+          "choices": [
+            "9",
+            "10",
+            "8",
+            "11"
+          ],
+          "answer": 0,
+          "explain": "ثلاث مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x34",
+          "type": "tf",
+          "body": "3 × 4 = 12.",
+          "answer": true,
+          "explain": "جدول الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x35",
+          "type": "written",
+          "body": "عند سامي 3 أكياس في كل كيس 3 برتقالات. كم برتقالة معه؟",
+          "modelAnswer": "3 × 3 = 9 برتقالة.",
+          "explain": "ضرب عدد الأكياس في عدد ما في الكيس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-x4",
+      "lessonId": "les-g2m2-x4",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 4",
+      "questions": [
+        {
+          "id": "qg2x41",
+          "type": "mcq",
+          "body": "4 × 2 =",
+          "choices": [
+            "9",
+            "7",
+            "10",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 4 + 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x42",
+          "type": "mcq",
+          "body": "4 × 5 =",
+          "choices": [
+            "9",
+            "16",
+            "20",
+            "21"
+          ],
+          "answer": 2,
+          "explain": "خمس مرات 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg2x43",
+          "type": "mcq",
+          "body": "4 × 3 =",
+          "choices": [
+            "14",
+            "11",
+            "13",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "ثلاث مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x44",
+          "type": "tf",
+          "body": "4 × 4 = 16.",
+          "answer": true,
+          "explain": "جدول الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x45",
+          "type": "written",
+          "body": "عند سامي 3 أكياس في كل كيس 4 برتقالات. كم برتقالة معه؟",
+          "modelAnswer": "3 × 4 = 12 برتقالة.",
+          "explain": "ضرب عدد الأكياس في عدد ما في الكيس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-x5",
+      "lessonId": "les-g2m2-x5",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 5",
+      "questions": [
+        {
+          "id": "qg2x51",
+          "type": "mcq",
+          "body": "5 × 2 =",
+          "choices": [
+            "10",
+            "12",
+            "9",
+            "11"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 5 + 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x52",
+          "type": "mcq",
+          "body": "5 × 5 =",
+          "choices": [
+            "10",
+            "25",
+            "26",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "خمس مرات 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg2x53",
+          "type": "mcq",
+          "body": "5 × 3 =",
+          "choices": [
+            "15",
+            "16",
+            "17",
+            "14"
+          ],
+          "answer": 0,
+          "explain": "ثلاث مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x54",
+          "type": "tf",
+          "body": "5 × 4 = 20.",
+          "answer": true,
+          "explain": "جدول الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x55",
+          "type": "written",
+          "body": "عند سامي 3 أكياس في كل كيس 5 برتقالات. كم برتقالة معه؟",
+          "modelAnswer": "3 × 5 = 15 برتقالة.",
+          "explain": "ضرب عدد الأكياس في عدد ما في الكيس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-x10",
+      "lessonId": "les-g2m2-x10",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 10",
+      "questions": [
+        {
+          "id": "qg2x101",
+          "type": "mcq",
+          "body": "10 × 2 =",
+          "choices": [
+            "20",
+            "22",
+            "19",
+            "21"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 10 + 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x102",
+          "type": "mcq",
+          "body": "10 × 5 =",
+          "choices": [
+            "50",
+            "15",
+            "40",
+            "51"
+          ],
+          "answer": 0,
+          "explain": "خمس مرات 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg2x103",
+          "type": "mcq",
+          "body": "10 × 3 =",
+          "choices": [
+            "31",
+            "29",
+            "32",
+            "30"
+          ],
+          "answer": 3,
+          "explain": "ثلاث مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x104",
+          "type": "tf",
+          "body": "10 × 4 = 40.",
+          "answer": true,
+          "explain": "جدول الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2x105",
+          "type": "written",
+          "body": "عند سامي 3 أكياس في كل كيس 10 برتقالات. كم برتقالة معه؟",
+          "modelAnswer": "3 × 10 = 30 برتقالة.",
+          "explain": "ضرب عدد الأكياس في عدد ما في الكيس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-divc",
+      "lessonId": "les-g2m2-divc",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مفهوم القسمة",
+      "questions": [
+        {
+          "id": "qg2d11",
+          "type": "mcq",
+          "body": "12 ÷ 3 =",
+          "choices": [
+            "9",
+            "15",
+            "4",
+            "36"
+          ],
+          "answer": 2,
+          "explain": "3 × 4 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2d12",
+          "type": "mcq",
+          "body": "10 ÷ 2 =",
+          "choices": [
+            "12",
+            "8",
+            "20",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "2 × 5 = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2d13",
+          "type": "tf",
+          "body": "15 ÷ 5 = 3.",
+          "answer": true,
+          "explain": "5 × 3 = 15.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2d14",
+          "type": "written",
+          "body": "وزع 20 كتابًا على 4 رفوف بالتساوي. كم كتابًا في كل رف؟",
+          "modelAnswer": "20 ÷ 4 = 5 كتب.",
+          "explain": "نتحقق: 4 × 5 = 20.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-frac",
+      "lessonId": "les-g2m2-frac",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الكسور: النصف والثلث والربع",
+      "questions": [
+        {
+          "id": "qg2e11",
+          "type": "mcq",
+          "body": "جزء من أربعة أجزاء متساوية:",
+          "choices": [
+            "ثلث",
+            "نصف",
+            "كامل",
+            "ربع"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 1/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2e12",
+          "type": "mcq",
+          "body": "الأكبر:",
+          "choices": [
+            "1/3",
+            "كلها متساوية",
+            "1/4",
+            "1/2"
+          ],
+          "answer": 3,
+          "explain": "أقل عدد أجزاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2e13",
+          "type": "mcq",
+          "body": "نصف العدد 8:",
+          "choices": [
+            "4",
+            "6",
+            "16",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 8 ÷ 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2e14",
+          "type": "tf",
+          "body": "1/3 أكبر من 1/2.",
+          "answer": false,
+          "explain": "الحساب: 1/2 أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2e15",
+          "type": "written",
+          "body": "اشرح لماذا يجب أن تتساوى الأجزاء في الكسر.",
+          "modelAnswer": "لأن الكسر يعبر عن أجزاء متساوية من الكل، وإلا لا يكون الجزء نصفًا أو ربعًا حقيقيًا.",
+          "explain": "تساوي الأجزاء شرط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-frac2",
+      "lessonId": "les-g2m2-frac2",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الكسور: الثمن والخمس",
+      "questions": [
+        {
+          "id": "qg2e21",
+          "type": "mcq",
+          "body": "الكسر 1/8 يقرأ:",
+          "choices": [
+            "خمس",
+            "نصف",
+            "ثمن",
+            "ربع"
+          ],
+          "answer": 2,
+          "explain": "الكسر ثمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2e22",
+          "type": "mcq",
+          "body": "أكبر:",
+          "choices": [
+            "1/8",
+            "متساويان",
+            "1/5",
+            "لا يمكن"
+          ],
+          "answer": 2,
+          "explain": "أجزاء أقل أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2e23",
+          "type": "tf",
+          "body": "خمس العدد 10 هو 2.",
+          "answer": true,
+          "explain": "الحساب: 10 ÷ 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2e24",
+          "type": "written",
+          "body": "قارن 1/5 و1/8 مع السبب.",
+          "modelAnswer": "1/5 أكبر لأن الكل مقسوم إلى 5 أجزاء فقط فكل جزء أكبر.",
+          "explain": "عدد الأجزاء أقل أي جزء أكبر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-length",
+      "lessonId": "les-g2m2-length",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: وحدات الطول",
+      "questions": [
+        {
+          "id": "qg2f11",
+          "type": "mcq",
+          "body": "1 م =",
+          "choices": [
+            "1000 سم",
+            "10 سم",
+            "100 سم",
+            "1 سم"
+          ],
+          "answer": 2,
+          "explain": "المتر 100 سنتيمتر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f12",
+          "type": "mcq",
+          "body": "الوحدة الأنسب لقياس طول الغرفة:",
+          "choices": [
+            "السنتيمتر",
+            "اللتر",
+            "المتر",
+            "الكيلو"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: المتر. طول كبير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f13",
+          "type": "tf",
+          "body": "2 م = 200 سم.",
+          "answer": true,
+          "explain": "الحساب: 2 × 100.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f14",
+          "type": "written",
+          "body": "اذكر شيئين: يقاس أحدهما بالسنتيمتر والآخر بالمتر.",
+          "modelAnswer": "القلم بالسنتيمتر وطول الصف بالمتر.",
+          "explain": "نختار الوحدة المناسبة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-clock",
+      "lessonId": "les-g2m2-clock",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: قراءة الساعة",
+      "questions": [
+        {
+          "id": "qg2f21",
+          "type": "mcq",
+          "body": "الساعة 60 دقيقة. الطويل على 6 تعني:",
+          "choices": [
+            "والربع",
+            "إلا ربعًا",
+            "تمامًا",
+            "والنصف"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 30 دقيقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f22",
+          "type": "mcq",
+          "body": "العقرب القصير يشير إلى:",
+          "choices": [
+            "الأيام",
+            "الدقائق",
+            "الساعات",
+            "الثواني"
+          ],
+          "answer": 2,
+          "explain": "القصير للساعات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f23",
+          "type": "tf",
+          "body": "عندما يشير الطويل إلى 12 تكون الساعة تمامًا.",
+          "answer": true,
+          "explain": "صفر دقائق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f24",
+          "type": "written",
+          "body": "اشرح كيف نقرأ الساعة الرابعة والنصف.",
+          "modelAnswer": "القصير بين 4 و5 والطويل على 6.",
+          "explain": "نقرأ القصير ثم الطويل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-solids",
+      "lessonId": "les-g2m2-solids",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المجسمات",
+      "questions": [
+        {
+          "id": "qg2f31",
+          "type": "mcq",
+          "body": "عدد أوجه المكعب:",
+          "choices": [
+            "4",
+            "8",
+            "12",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 6. ستة أوجه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f32",
+          "type": "mcq",
+          "body": "مجسم بلا أوجه مستوية:",
+          "choices": [
+            "الكرة",
+            "المكعب",
+            "متوازي المستطيلات",
+            "الأسطوانة"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: الكرة. الكرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f33",
+          "type": "tf",
+          "body": "للأسطوانة قاعدتان دائريتان.",
+          "answer": true,
+          "explain": "خاصية الأسطوانة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2f34",
+          "type": "written",
+          "body": "اذكر جسمًا في بيتك على شكل أسطوانة.",
+          "modelAnswer": "علبة المعلبات.",
+          "explain": "نربط بالواقع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g2m2-data",
+      "lessonId": "les-g2m2-data",
+      "topicId": "top-g2m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: جمع البيانات والتمثيلات البيانية",
+      "questions": [
+        {
+          "id": "qg2g11",
+          "type": "mcq",
+          "body": "في التمثيل بالأعمدة العمود الأطول يعني:",
+          "choices": [
+            "العدد الأكبر",
+            "لا شيء",
+            "العدد الأصغر",
+            "المتوسط"
+          ],
+          "answer": 0,
+          "explain": "ارتفاعه أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2g12",
+          "type": "tf",
+          "body": "نستخدم الجدول التكراري لتنظيم العد.",
+          "answer": true,
+          "explain": "وضع علامة لكل واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg2g13",
+          "type": "written",
+          "body": "بعدد 4 يحبون التفاح و6 يحبون البرتقال، كم الفرق؟",
+          "modelAnswer": "6 - 4 = 2.",
+          "explain": "نقرأ ثم نطرح.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
