@@ -42267,6 +42267,478 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-py-func-def",
+      "lessonId": "les-py-func-def",
+      "topicId": "top-py-func",
+      "subjectId": "subj-prog",
+      "title": "اختبار: الدوال في بايثون: التعريف والاستدعاء والمعاملات",
+      "questions": [
+        {
+          "id": "qpyf11",
+          "type": "mcq",
+          "body": "def f(x): return 2 * x + 1 ← ما قيمة f(3)؟",
+          "choices": [
+            "7",
+            "6",
+            "5",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "2 × 3 + 1 = 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyf12",
+          "type": "mcq",
+          "body": "إذا لم تحتو الدالة على return فإنها تعيد:",
+          "choices": [
+            "None",
+            "0",
+            "خطأ",
+            "نصًا فارغًا"
+          ],
+          "answer": 0,
+          "explain": "بايثون تعيد None ضمنيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyf13",
+          "type": "mcq",
+          "body": "المتغير المعرف داخل دالة:",
+          "choices": [
+            "محلي لا يُرى خارجها",
+            "عام يُرى في كل البرنامج",
+            "يبقى بعد انتهاء البرنامج",
+            "يُحفظ في ملف"
+          ],
+          "answer": 0,
+          "explain": "النطاق المحلي للدوال.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyf14",
+          "type": "tf",
+          "body": "المعامل الذي له قيمة افتراضية يجب تمريره عند كل استدعاء.",
+          "answer": false,
+          "explain": "يمكن حذفه فتستخدم القيمة الافتراضية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-py-errors",
+      "lessonId": "les-py-errors",
+      "topicId": "top-py-errors",
+      "subjectId": "subj-prog",
+      "title": "اختبار: الأخطاء والاستثناءات ومعالجتها",
+      "questions": [
+        {
+          "id": "qpye11",
+          "type": "mcq",
+          "body": "ناتج تنفيذ 10 / 0 في بايثون:",
+          "choices": [
+            "ZeroDivisionError",
+            "ValueError",
+            "صفر",
+            "∞"
+          ],
+          "answer": 0,
+          "explain": "القسمة على صفر استثناء ZeroDivisionError.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpye12",
+          "type": "mcq",
+          "body": "int(\"abc\") يسبب:",
+          "choices": [
+            "ValueError",
+            "TypeError",
+            "ZeroDivisionError",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "نص غير رقمي لا يقبل التحويل إلى عدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpye13",
+          "type": "mcq",
+          "body": "وظيفة كتلة finally:",
+          "choices": [
+            "تنفذ دائمًا وقع الاستثناء أم لا",
+            "تنفذ فقط عند الخطأ",
+            "تنفذ فقط عند النجاح",
+            "توقف البرنامج"
+          ],
+          "answer": 0,
+          "explain": "تستخدم للتنظيف وإغلاق الملفات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpye14",
+          "type": "tf",
+          "body": "كتلة except تنفذ عندما لا يقع أي استثناء.",
+          "answer": false,
+          "explain": "تنفذ فقط عند وقوع الاستثناء المحدد.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-py-files",
+      "lessonId": "les-py-files",
+      "topicId": "top-py-files",
+      "subjectId": "subj-prog",
+      "title": "اختبار: التعامل مع الملفات في بايثون",
+      "questions": [
+        {
+          "id": "qpyl11",
+          "type": "mcq",
+          "body": "وضع الفتح الذي يضيف نصًا في نهاية الملف دون مسحه:",
+          "choices": [
+            "\"a\"",
+            "\"w\"",
+            "\"r\"",
+            "\"x\""
+          ],
+          "answer": 0,
+          "explain": "وضع الإلحاق append.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyl12",
+          "type": "mcq",
+          "body": "فائدة with open(...) as f:",
+          "choices": [
+            "إغلاق الملف تلقائيًا",
+            "تسريع القراءة",
+            "ضغط الملف",
+            "تشفيره"
+          ],
+          "answer": 0,
+          "explain": "مدير سياق يضمن الإغلاق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyl13",
+          "type": "mcq",
+          "body": "open(\"data.txt\", \"r\") لملف غير موجود يسبب:",
+          "choices": [
+            "FileNotFoundError",
+            "ValueError",
+            "ينشئ الملف",
+            "يعيد None"
+          ],
+          "answer": 0,
+          "explain": "وضع القراءة لا ينشئ الملف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyl14",
+          "type": "tf",
+          "body": "الوضع \"w\" يحافظ على المحتوى القديم للملف.",
+          "answer": false,
+          "explain": "يمسحه؛ الإلحاق يكون بالوضع \"a\".",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-py-oop",
+      "lessonId": "les-py-oop",
+      "topicId": "top-py-oop",
+      "subjectId": "subj-prog",
+      "title": "اختبار: مدخل إلى البرمجة كائنية التوجه",
+      "questions": [
+        {
+          "id": "qpyo11",
+          "type": "mcq",
+          "body": "الدالة التي تهيئ الكائن عند إنشائه في بايثون:",
+          "choices": [
+            "__init__",
+            "__main__",
+            "init()",
+            "start"
+          ],
+          "answer": 0,
+          "explain": "التهيئة الخاصة __init__.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyo12",
+          "type": "mcq",
+          "body": "p = Point(3, 4) حيث __init__ يخزن x و y. قيمة p.x:",
+          "choices": [
+            "3",
+            "4",
+            "7",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "خزنت 3 في self.x.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyo13",
+          "type": "mcq",
+          "body": "المعامل self في دوال الصنف يشير إلى:",
+          "choices": [
+            "الكائن الحالي",
+            "الصنف الأب",
+            "دالة رئيسية",
+            "مكتبة بايثون"
+          ],
+          "answer": 0,
+          "explain": "مرجع الكائن الذي استدعيت عليه الدالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpyo14",
+          "type": "tf",
+          "body": "الكائن نسخة من صنف معين.",
+          "answer": true,
+          "explain": "الصنف قالب والكائن مثيل منه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-calc-limits",
+      "lessonId": "les-calc-limits",
+      "topicId": "top-calc-limits",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: النهايات: المفهوم والحساب",
+      "questions": [
+        {
+          "id": "qcl11",
+          "type": "mcq",
+          "body": "lim (x² + 2x) عندما x → 3 :",
+          "choices": [
+            "15",
+            "9",
+            "6",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "9 + 6 = 15 بالتعويض المباشر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcl12",
+          "type": "mcq",
+          "body": "lim (x² - 9)/(x - 3) عندما x → 3 :",
+          "choices": [
+            "6",
+            "0",
+            "3",
+            "غير موجودة"
+          ],
+          "answer": 0,
+          "explain": "التحليل (x+3) والتعويض يعطي 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcl13",
+          "type": "mcq",
+          "body": "للنهايتين المعروفتين، نهاية المجموع تساوي:",
+          "choices": [
+            "مجموع النهايتين",
+            "جداء النهايتين",
+            "أكبرهما",
+            "لا قاعدة"
+          ],
+          "answer": 0,
+          "explain": "قانون مجموع النهايات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcl14",
+          "type": "tf",
+          "body": "التحليل إلى عوامل طريقة لمعالجة الصورة غير المعينة 0/0.",
+          "answer": true,
+          "explain": "يحذف العامل المشترك المسبب للصفر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-calc-chain",
+      "lessonId": "les-calc-chain",
+      "topicId": "top-calc-chain",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: قاعدة السلسلة لاشتقاق الدوال المركبة",
+      "questions": [
+        {
+          "id": "qcl21",
+          "type": "mcq",
+          "body": "مشتقة sin(3x):",
+          "choices": [
+            "3cos(3x)",
+            "cos(3x)",
+            "-3cos(3x)",
+            "3sin(3x)"
+          ],
+          "answer": 0,
+          "explain": "cos(3x) × 3 بقاعدة السلسلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcl22",
+          "type": "mcq",
+          "body": "مشتقة (2x + 1)³:",
+          "choices": [
+            "6(2x + 1)²",
+            "3(2x + 1)²",
+            "6x²",
+            "2(2x + 1)²"
+          ],
+          "answer": 0,
+          "explain": "3(2x+1)² × مشتقة الداخلية 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcl23",
+          "type": "mcq",
+          "body": "مشتقة e^(5x):",
+          "choices": [
+            "5e^(5x)",
+            "e^(5x)",
+            "5e^(4x)",
+            "e^5"
+          ],
+          "answer": 0,
+          "explain": "e^(5x) × 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcl24",
+          "type": "tf",
+          "body": "قاعدة السلسلة: مشتقة المركبة = مشتقة الخارجية فقط.",
+          "answer": false,
+          "explain": "تضرب في مشتقة الداخلية أيضًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-calc-critical",
+      "lessonId": "les-calc-critical",
+      "topicId": "top-calc-critical",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: النقاط الحرجة والقيم القصوى",
+      "questions": [
+        {
+          "id": "qcl31",
+          "type": "mcq",
+          "body": "النقطة الحرجة للدالة f(x) = x² - 4x:",
+          "choices": [
+            "x = 2",
+            "x = 4",
+            "x = 0",
+            "x = -4"
+          ],
+          "answer": 0,
+          "explain": "2x - 4 = 0 فـ x = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcl32",
+          "type": "mcq",
+          "body": "قيمة الدالة f(x) = x² - 4x الصغرى:",
+          "choices": [
+            "-4",
+            "4",
+            "0",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "f(2) = 4 - 8 = -4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcl33",
+          "type": "mcq",
+          "body": "f″(a) < 0 عند نقطة حرجة يعني أنها:",
+          "choices": [
+            "عظمى محلية",
+            "صغرى محلية",
+            "انقلاب",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "المنحنى مقعر للأسفل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcl34",
+          "type": "tf",
+          "body": "كل نقطة حرجة هي بالضرورة قيمة قصوى.",
+          "answer": false,
+          "explain": "قد تكون نقطة انقلاب أو سكون فقط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-calc-subst",
+      "lessonId": "les-calc-subst",
+      "topicId": "top-calc-subst",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: التكامل بالتعويض",
+      "questions": [
+        {
+          "id": "qcl41",
+          "type": "mcq",
+          "body": "∫2x(x² + 1)³ dx =",
+          "choices": [
+            "(x² + 1)⁴/4 + C",
+            "(x² + 1)³/3 + C",
+            "2x(x² + 1)⁴ + C",
+            "(x² + 1)⁴ + C"
+          ],
+          "answer": 0,
+          "explain": "u = x² + 1 و du = 2x dx فالتكامل u⁴/4.",
+          "difficulty": 3
+        },
+        {
+          "id": "qcl42",
+          "type": "mcq",
+          "body": "∫cos(3x) dx =",
+          "choices": [
+            "sin(3x)/3 + C",
+            "sin(3x) + C",
+            "-sin(3x)/3 + C",
+            "3sin(3x) + C"
+          ],
+          "answer": 0,
+          "explain": "بالتعويض u = 3x.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcl43",
+          "type": "mcq",
+          "body": "طريقة التحقق من ناتج التكامل غير المحدد:",
+          "choices": [
+            "اشتقاق الناتج يجب أن يعيد الدالة الأصلية",
+            "تعويض x = 0",
+            "رسم المنحنى",
+            "لا يمكن التحقق"
+          ],
+          "answer": 0,
+          "explain": "التكامل والاشتقاق عمليتان عكسيتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcl44",
+          "type": "tf",
+          "body": "التكامل بالتعويض هو عكس قاعدة السلسلة في الاشتقاق.",
+          "answer": true,
+          "explain": "كلاهما يعتمد على الدالة الداخلية ومشتقتها.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
