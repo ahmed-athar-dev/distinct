@@ -102184,6 +102184,812 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g4s1-groups",
+      "lessonId": "les-g4s1-groups",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: المجموعات الغذائية والغذاء المتوازن",
+      "questions": [
+        {
+          "id": "qg4s11",
+          "type": "mcq",
+          "body": "مجموعة غذائية لبناء الجسم:",
+          "choices": [
+            "السكريات",
+            "البروتينات",
+            "الأملاح",
+            "الماء فقط"
+          ],
+          "answer": 1,
+          "explain": "بناء الأنسجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s12",
+          "type": "mcq",
+          "body": "مصدر جيد للفيتامينات:",
+          "choices": [
+            "الملح",
+            "السكر",
+            "الزيت",
+            "الخضار والفواكه"
+          ],
+          "answer": 3,
+          "explain": "غنية بالفيتامينات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s13",
+          "type": "tf",
+          "body": "الغذاء المتوازن يحتوي مجموعات غذائية متنوعة.",
+          "answer": true,
+          "explain": "بكميات مناسبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s14",
+          "type": "written",
+          "body": "اذكر مجموعتين غذائيتين ووظيفة كل منهما.",
+          "modelAnswer": "النشويات تعطي الطاقة والبروتينات تبني الجسم.",
+          "explain": "نربط المجموعة بوظيفتها.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s1-preserve",
+      "lessonId": "les-g4s1-preserve",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: حفظ الأغذية",
+      "questions": [
+        {
+          "id": "qg4s21",
+          "type": "mcq",
+          "body": "طريقة لحفظ الغذاء:",
+          "choices": [
+            "كشفه للذباب",
+            "إهماله",
+            "التجفيف",
+            "تركه في الحر"
+          ],
+          "answer": 2,
+          "explain": "يمنع نمو الجراثيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s22",
+          "type": "tf",
+          "body": "الثلاجة تحفظ الطعام من الفساد السريع.",
+          "answer": true,
+          "explain": "برودة الثلاجة تبطئ الفساد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s23",
+          "type": "written",
+          "body": "اذكر طريقتين لحفظ الأغذية.",
+          "modelAnswer": "التجميد والتعليب.",
+          "explain": "طرق شائعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s1-digest",
+      "lessonId": "les-g4s1-digest",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: الجهاز الهضمي وسلامته",
+      "questions": [
+        {
+          "id": "qg4s31",
+          "type": "mcq",
+          "body": "يتم امتصاص الغذاء في:",
+          "choices": [
+            "الأمعاء الدقيقة",
+            "المريء",
+            "الفم",
+            "الرئة"
+          ],
+          "answer": 0,
+          "explain": "مكان الامتصاص.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s32",
+          "type": "mcq",
+          "body": "العضو الذي يلي المريء:",
+          "choices": [
+            "المعدة",
+            "الفم",
+            "الأمعاء الغليظة",
+            "الشرج"
+          ],
+          "answer": 0,
+          "explain": "ترتيب الجهاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s33",
+          "type": "tf",
+          "body": "المضغ الجيد يساعد على الهضم.",
+          "answer": true,
+          "explain": "يفتت الطعام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s34",
+          "type": "written",
+          "body": "رتب أعضاء الهضم من الفم.",
+          "modelAnswer": "الفم ثم المريء ثم المعدة ثم الأمعاء الدقيقة ثم الغليظة.",
+          "explain": "مسار الطعام.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s1-resp",
+      "lessonId": "les-g4s1-resp",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: الجهاز التنفسي وسلامته",
+      "questions": [
+        {
+          "id": "qg4s41",
+          "type": "mcq",
+          "body": "العضو الذي يتبادل الغازات:",
+          "choices": [
+            "الرئتان",
+            "القلب",
+            "الكبد",
+            "المعدة"
+          ],
+          "answer": 0,
+          "explain": "أكسجين مقابل ثاني أكسيد الكربون.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s42",
+          "type": "mcq",
+          "body": "دخول الهواء للرئتين:",
+          "choices": [
+            "الهضم",
+            "الامتصاص",
+            "الشهيق",
+            "الزفير"
+          ],
+          "answer": 2,
+          "explain": "عملية الشهيق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s43",
+          "type": "tf",
+          "body": "التدخين يضر بالجهاز التنفسي.",
+          "answer": true,
+          "explain": "يتلف الرئتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s44",
+          "type": "written",
+          "body": "اذكر مسار الهواء من الأنف إلى الرئتين.",
+          "modelAnswer": "الأنف ثم القصبة الهوائية ثم القصبتان ثم الرئتان.",
+          "explain": "ترتيب المسار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s2-src",
+      "lessonId": "les-g4s2-src",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: مصادر الكهرباء",
+      "questions": [
+        {
+          "id": "qg4s51",
+          "type": "mcq",
+          "body": "مصدر للكهرباء:",
+          "choices": [
+            "المصباح",
+            "البطارية",
+            "السلك",
+            "المفتاح"
+          ],
+          "answer": 1,
+          "explain": "مصدر طاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s52",
+          "type": "tf",
+          "body": "لا نلمس الأسلاك المكشوفة.",
+          "answer": true,
+          "explain": "خطر الصعق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s53",
+          "type": "written",
+          "body": "اذكر مصدرين للكهرباء.",
+          "modelAnswer": "البطارية والخلية الشمسية.",
+          "explain": "هذه أمثلة صحيحة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s2-circuit",
+      "lessonId": "les-g4s2-circuit",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: الدارة الكهربائية البسيطة",
+      "questions": [
+        {
+          "id": "qg4s61",
+          "type": "mcq",
+          "body": "يضيء المصباح عندما تكون الدارة:",
+          "choices": [
+            "مفتوحة",
+            "مغلقة",
+            "بلا مصدر",
+            "مقطوعة"
+          ],
+          "answer": 1,
+          "explain": "التيار يمر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s62",
+          "type": "mcq",
+          "body": "مادة عازلة:",
+          "choices": [
+            "البلاستيك",
+            "الحديد",
+            "الألمنيوم",
+            "النحاس"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: البلاستيك. لا توصل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s63",
+          "type": "tf",
+          "body": "المفتاح المفتوح يقطع التيار.",
+          "answer": true,
+          "explain": "تصبح الدارة مفتوحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s64",
+          "type": "written",
+          "body": "لماذا لا يضيء المصباح إذا انقطع السلك؟",
+          "modelAnswer": "لأن الدارة تصبح مفتوحة فلا يمر التيار.",
+          "explain": "المسار مقطوع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s2-magnet",
+      "lessonId": "les-g4s2-magnet",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: المغناطيس وخصائصه",
+      "questions": [
+        {
+          "id": "qg4s71",
+          "type": "mcq",
+          "body": "قطبان متشابهان:",
+          "choices": [
+            "يتجاذبان",
+            "يلتصقان",
+            "يتنافران",
+            "لا يتأثران"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: يتنافران. قاعدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s72",
+          "type": "mcq",
+          "body": "مادة يجذبها المغناطيس:",
+          "choices": [
+            "الزجاج",
+            "الخشب",
+            "البلاستيك",
+            "الحديد"
+          ],
+          "answer": 3,
+          "explain": "مادة مغناطيسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s73",
+          "type": "tf",
+          "body": "الأقطاب المختلفة تتجاذب.",
+          "answer": true,
+          "explain": "شمالي مع جنوبي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s74",
+          "type": "written",
+          "body": "اذكر مادتين يجذبهما المغناطيس ومادتين لا يجذبهما.",
+          "modelAnswer": "يجذب الحديد والنيكل، ولا يجذب الخشب والبلاستيك.",
+          "explain": "نصنف حسب المادة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s3-class",
+      "lessonId": "les-g4s3-class",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: التصنيف وأهميته وتصنيف الحيوانات",
+      "questions": [
+        {
+          "id": "qg4s81",
+          "type": "mcq",
+          "body": "حيوان فقاري:",
+          "choices": [
+            "النحلة",
+            "الأرنب",
+            "الفراشة",
+            "الحلزون"
+          ],
+          "answer": 1,
+          "explain": "له عمود فقري.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s82",
+          "type": "mcq",
+          "body": "حيوان ترضع أنثاه صغارها:",
+          "choices": [
+            "الأسماك",
+            "الطيور",
+            "الثدييات",
+            "الحشرات"
+          ],
+          "answer": 2,
+          "explain": "ميزة الثدييات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s83",
+          "type": "tf",
+          "body": "الحشرات حيوانات لا فقارية.",
+          "answer": true,
+          "explain": "بلا عمود فقري.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s84",
+          "type": "written",
+          "body": "لماذا نصنف الكائنات؟",
+          "modelAnswer": "لنرتبها حسب صفات مشتركة فيسهل دراستها.",
+          "explain": "فائدة التصنيف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s3-plants",
+      "lessonId": "les-g4s3-plants",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: تصنيف النبات",
+      "questions": [
+        {
+          "id": "qg4s91",
+          "type": "mcq",
+          "body": "نبات مزهر:",
+          "choices": [
+            "الفول",
+            "الطحلب",
+            "الفطر",
+            "السرخس"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: الفول. له أزهار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s92",
+          "type": "mcq",
+          "body": "نبات بذرته ذات فلقتين:",
+          "choices": [
+            "القمح",
+            "الشعير",
+            "الذرة",
+            "الفول"
+          ],
+          "answer": 3,
+          "explain": "نبات ثنائي الفلقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s93",
+          "type": "tf",
+          "body": "القمح من ذوات الفلقة الواحدة.",
+          "answer": true,
+          "explain": "نبات أحادي الفلقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s94",
+          "type": "written",
+          "body": "اذكر نباتًا غير مزهر.",
+          "modelAnswer": "نبات السرخس.",
+          "explain": "لا يحمل أزهارًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s4-atm",
+      "lessonId": "les-g4s4-atm",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: الحالة الجوية",
+      "questions": [
+        {
+          "id": "qg4s101",
+          "type": "mcq",
+          "body": "أداة قياس درجة الحرارة:",
+          "choices": [
+            "الميزان",
+            "الساعة",
+            "المحرار",
+            "المسطرة"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: المحرار. المحرار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s102",
+          "type": "mcq",
+          "body": "معدل الحالة الجوية لمدة طويلة:",
+          "choices": [
+            "الطقس اليومي",
+            "الغيوم",
+            "الرياح",
+            "المناخ"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: المناخ. المناخ.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s103",
+          "type": "tf",
+          "body": "الحالة الجوية تتغير من يوم لآخر.",
+          "answer": true,
+          "explain": "الجو يتبدل يوميًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s104",
+          "type": "written",
+          "body": "اذكر عناصر الحالة الجوية.",
+          "modelAnswer": "الحرارة والرياح والغيوم والمطر.",
+          "explain": "ما نلاحظه في الجو.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s4-solar",
+      "lessonId": "les-g4s4-solar",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: المجموعة الشمسية",
+      "questions": [
+        {
+          "id": "qg4s111",
+          "type": "mcq",
+          "body": "عدد كواكب المجموعة الشمسية:",
+          "choices": [
+            "7",
+            "9",
+            "8",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 8. ثمانية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s112",
+          "type": "mcq",
+          "body": "الكوكب الثالث عن الشمس:",
+          "choices": [
+            "الزهرة",
+            "عطارد",
+            "المريخ",
+            "الأرض"
+          ],
+          "answer": 3,
+          "explain": "ترتيبه ثالث.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s113",
+          "type": "tf",
+          "body": "القمر تابع للأرض.",
+          "answer": true,
+          "explain": "يدور حولها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s114",
+          "type": "written",
+          "body": "ما مصدر الضوء والحرارة في مجموعتنا الشمسية؟",
+          "modelAnswer": "الشمس لأنها نجم.",
+          "explain": "النجم يضيء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s4-motion",
+      "lessonId": "les-g4s4-motion",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: حركة الأرض والقمر",
+      "questions": [
+        {
+          "id": "qg4s121",
+          "type": "mcq",
+          "body": "سبب تعاقب الليل والنهار:",
+          "choices": [
+            "دوران القمر",
+            "دوران الأرض حول نفسها",
+            "دوران الأرض حول الشمس",
+            "الرياح"
+          ],
+          "answer": 1,
+          "explain": "كل 24 ساعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s122",
+          "type": "mcq",
+          "body": "سبب تعاقب الفصول:",
+          "choices": [
+            "الغيوم",
+            "دوران الأرض حول نفسها",
+            "دوران الأرض حول الشمس",
+            "حركة القمر"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: دوران الأرض حول الشمس. خلال سنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s123",
+          "type": "tf",
+          "body": "أطوار القمر بسبب دورانه حول الأرض.",
+          "answer": true,
+          "explain": "تتغير الأجزاء المضاءة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s124",
+          "type": "written",
+          "body": "ما الفرق بين دوران الأرض حول نفسها وحول الشمس؟",
+          "modelAnswer": "الأول يسبب الليل والنهار ومدته يوم، والثاني يسبب الفصول ومدته سنة.",
+          "explain": "المدة والأثر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s5-eco",
+      "lessonId": "les-g4s5-eco",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: التنوع الحيوي والنظام البيئي",
+      "questions": [
+        {
+          "id": "qg4s131",
+          "type": "mcq",
+          "body": "مكون غير حي في النظام البيئي:",
+          "choices": [
+            "الفطر",
+            "الشجرة",
+            "الأرنب",
+            "الماء"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: الماء. غير حي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s132",
+          "type": "tf",
+          "body": "اختلال جزء من النظام البيئي يؤثر في الباقي.",
+          "answer": true,
+          "explain": "الأجزاء مترابطة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s133",
+          "type": "written",
+          "body": "ما المقصود بالتنوع الحيوي؟",
+          "modelAnswer": "اختلاف أنواع الكائنات الحية في بيئة ما.",
+          "explain": "هذا هو التعريف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s5-chain",
+      "lessonId": "les-g4s5-chain",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: العلاقات الحيوية والسلسلة الغذائية",
+      "questions": [
+        {
+          "id": "qg4s141",
+          "type": "mcq",
+          "body": "المنتج في السلسلة الغذائية:",
+          "choices": [
+            "النبات",
+            "الثعلب",
+            "الأرنب",
+            "الصقر"
+          ],
+          "answer": 0,
+          "explain": "يصنع غذاءه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s142",
+          "type": "mcq",
+          "body": "عشب ← أرنب ← ثعلب: المستهلك الأول",
+          "choices": [
+            "العشب",
+            "الأرنب",
+            "الثعلب",
+            "المحلل"
+          ],
+          "answer": 1,
+          "explain": "يأكل المنتج.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s143",
+          "type": "tf",
+          "body": "السهم يشير إلى اتجاه انتقال الغذاء.",
+          "answer": true,
+          "explain": "من الأكول إلى الآكل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s144",
+          "type": "written",
+          "body": "ارسم سلسلة غذائية من ثلاثة كائنات.",
+          "modelAnswer": "قمح ← فأر ← ثعبان.",
+          "explain": "منتج ثم مستهلكان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s6-light",
+      "lessonId": "les-g4s6-light",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: مصادر الضوء وسلوكه",
+      "questions": [
+        {
+          "id": "qg4s151",
+          "type": "mcq",
+          "body": "جسم مضيء:",
+          "choices": [
+            "الكتاب",
+            "القمر",
+            "المرآة",
+            "الشمس"
+          ],
+          "answer": 3,
+          "explain": "ينتج الضوء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s152",
+          "type": "mcq",
+          "body": "جسم يكوّن ظلًا:",
+          "choices": [
+            "معتم",
+            "الزجاج",
+            "شفاف",
+            "الهواء"
+          ],
+          "answer": 0,
+          "explain": "لا ينفذ الضوء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s153",
+          "type": "tf",
+          "body": "ينتقل الضوء في خطوط مستقيمة.",
+          "answer": true,
+          "explain": "وهذا سبب تكون الظل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s154",
+          "type": "written",
+          "body": "لماذا يتكون الظل؟",
+          "modelAnswer": "لأن الجسم المعتم يمنع الضوء المستقيم من الوصول خلفه.",
+          "explain": "الضوء لا ينحني.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g4s6-sound",
+      "lessonId": "les-g4s6-sound",
+      "topicId": "top-g4s-extra",
+      "subjectId": "subj-prim-science",
+      "title": "اختبار: الصوت وسلوكه وأهميته",
+      "questions": [
+        {
+          "id": "qg4s161",
+          "type": "mcq",
+          "body": "ينتج الصوت عن:",
+          "choices": [
+            "الاهتزاز",
+            "السكون",
+            "الضوء",
+            "الظل"
+          ],
+          "answer": 0,
+          "explain": "اهتزاز الجسم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s162",
+          "type": "mcq",
+          "body": "وسط لا ينتقل فيه الصوت:",
+          "choices": [
+            "الهواء",
+            "الفراغ",
+            "الحديد",
+            "الماء"
+          ],
+          "answer": 1,
+          "explain": "يحتاج وسطًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s163",
+          "type": "tf",
+          "body": "الضجيج يؤذي السمع.",
+          "answer": true,
+          "explain": "نخفض الصوت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg4s164",
+          "type": "written",
+          "body": "كيف نثبت أن الصوت ينتج عن الاهتزاز؟",
+          "modelAnswer": "نلمس وترًا أو رقًا مهتزًا فنشعر بالاهتزاز ونسمع الصوت.",
+          "explain": "تجربة بسيطة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
