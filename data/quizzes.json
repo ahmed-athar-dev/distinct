@@ -90295,6 +90295,743 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-net-layers",
+      "lessonId": "les-net-layers",
+      "topicId": "top-net-1",
+      "subjectId": "subj-networks",
+      "title": "اختبار: نموذج الطبقات في الشبكات",
+      "questions": [
+        {
+          "id": "qnet11",
+          "type": "mcq",
+          "body": "بروتوكول IP يعمل في طبقة:",
+          "choices": [
+            "التطبيق",
+            "الشبكة",
+            "النقل",
+            "الفيزيائية"
+          ],
+          "answer": 1,
+          "explain": "مسؤول عن العنونة والتوجيه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet12",
+          "type": "mcq",
+          "body": "بروتوكول HTTP يعمل في طبقة:",
+          "choices": [
+            "النقل",
+            "الشبكة",
+            "التطبيق",
+            "ربط البيانات"
+          ],
+          "answer": 2,
+          "explain": "خدمة الويب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet13",
+          "type": "mcq",
+          "body": "عدد طبقات النموذج المرجعي المعروض:",
+          "choices": [
+            "اثنتان",
+            "سبع",
+            "خمس",
+            "ثلاث"
+          ],
+          "answer": 2,
+          "explain": "تطبيق ونقل وشبكة وربط وفيزيائية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qnet14",
+          "type": "tf",
+          "body": "تضيف كل طبقة ترويسة عند الإرسال.",
+          "answer": true,
+          "explain": "وهذا هو التغليف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet15",
+          "type": "written",
+          "body": "اذكر فائدتين لتقسيم الشبكة إلى طبقات.",
+          "modelAnswer": "تبسيط التصميم وفصل المهام، وإمكان تغيير بروتوكول طبقة دون المساس بالطبقات الأخرى.",
+          "explain": "مزايا النموذج.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-net-ip",
+      "lessonId": "les-net-ip",
+      "topicId": "top-net-1",
+      "subjectId": "subj-networks",
+      "title": "اختبار: عناوين IPv4 والشبكات الفرعية",
+      "questions": [
+        {
+          "id": "qnet21",
+          "type": "mcq",
+          "body": "عدد العناوين في شبكة /24:",
+          "choices": [
+            "24",
+            "256",
+            "254",
+            "128"
+          ],
+          "answer": 1,
+          "explain": "2^8 = 256.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet22",
+          "type": "mcq",
+          "body": "عدد الأجهزة في شبكة /26:",
+          "choices": [
+            "60",
+            "26",
+            "62",
+            "64"
+          ],
+          "answer": 2,
+          "explain": "64 - 2 = 62.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet23",
+          "type": "mcq",
+          "body": "طول عنوان IPv4:",
+          "choices": [
+            "32 بتًا",
+            "128 بتًا",
+            "16 بتًا",
+            "64 بتًا"
+          ],
+          "answer": 0,
+          "explain": "أربعة أعداد من 8 بتات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qnet24",
+          "type": "tf",
+          "body": "في كل شبكة عنوانان محجوزان للشبكة والبث.",
+          "answer": true,
+          "explain": "لذلك نطرح 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet25",
+          "type": "written",
+          "body": "كم جهازًا تتسع له شبكة /28؟",
+          "modelAnswer": "2^(32-28)=16 عنوانًا، وطرح 2 يعطي 14 جهازًا.",
+          "explain": "تطبيق القانون.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-net-tcp",
+      "lessonId": "les-net-tcp",
+      "topicId": "top-net-1",
+      "subjectId": "subj-networks",
+      "title": "اختبار: TCP وUDP وDNS",
+      "questions": [
+        {
+          "id": "qnet31",
+          "type": "mcq",
+          "body": "البروتوكول الموثوق الموجه بالاتصال:",
+          "choices": [
+            "TCP",
+            "UDP",
+            "DNS",
+            "IP"
+          ],
+          "answer": 0,
+          "explain": "يعيد إرسال المفقود.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet32",
+          "type": "mcq",
+          "body": "وظيفة DNS:",
+          "choices": [
+            "تشفير الرزم",
+            "توجيه الإطارات",
+            "إرسال البريد",
+            "تحويل اسم الموقع إلى عنوان IP"
+          ],
+          "answer": 3,
+          "explain": "نظام أسماء النطاقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet33",
+          "type": "mcq",
+          "body": "منفذ HTTPS:",
+          "choices": [
+            "443",
+            "25",
+            "53",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "المنفذ القياسي.",
+          "difficulty": 2
+        },
+        {
+          "id": "qnet34",
+          "type": "tf",
+          "body": "UDP يضمن وصول كل الرزم بالترتيب.",
+          "answer": false,
+          "explain": "هذا عمل TCP.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnet35",
+          "type": "written",
+          "body": "قارن بين TCP وUDP.",
+          "modelAnswer": "TCP موثوق بالاتصال ويرتب ويعيد الإرسال، وUDP بلا اتصال وأسرع بلا ضمان.",
+          "explain": "مقارنة بين البروتوكولين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-la-dot",
+      "lessonId": "les-la-dot",
+      "topicId": "top-la-2",
+      "subjectId": "subj-linalg",
+      "title": "اختبار: المتجهات والضرب الداخلي",
+      "questions": [
+        {
+          "id": "qla41",
+          "type": "mcq",
+          "body": "(1,2,3)·(4,5,6) تساوي:",
+          "choices": [
+            "27",
+            "15",
+            "32",
+            "21"
+          ],
+          "answer": 2,
+          "explain": "4 + 10 + 18.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla42",
+          "type": "mcq",
+          "body": "طول المتجه (3,4):",
+          "choices": [
+            "7",
+            "5",
+            "12",
+            "25"
+          ],
+          "answer": 1,
+          "explain": "الحساب: √(9+16).",
+          "difficulty": 1
+        },
+        {
+          "id": "qla43",
+          "type": "mcq",
+          "body": "المتجهان (1,2) و(2,-1):",
+          "choices": [
+            "متساويان",
+            "متعامدان",
+            "متوازيان",
+            "متقاطعان فقط"
+          ],
+          "answer": 1,
+          "explain": "ضربهما 2-2=0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qla44",
+          "type": "tf",
+          "body": "إذا كان الضرب الداخلي صفرًا فالمتجهان متعامدان.",
+          "answer": true,
+          "explain": "هذا تعريف التعامد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla45",
+          "type": "written",
+          "body": "احسب الضرب الداخلي للمتجهين (2,0,1) و(1,5,3).",
+          "modelAnswer": "2×1 + 0×5 + 1×3 = 5.",
+          "explain": "جمع حاصل الضرب المتناظر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-la-inverse",
+      "lessonId": "les-la-inverse",
+      "topicId": "top-la-2",
+      "subjectId": "subj-linalg",
+      "title": "اختبار: معكوس المصفوفة 2×2",
+      "questions": [
+        {
+          "id": "qla51",
+          "type": "mcq",
+          "body": "معكوس [[2,1],[1,1]]:",
+          "choices": [
+            "[[1,-1],[-1,2]]",
+            "[[2,1],[1,1]]",
+            "[[0,1],[1,0]]",
+            "[[1,1],[1,2]]"
+          ],
+          "answer": 0,
+          "explain": "det=1 فنبدل القطر ونغير إشارة الآخرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla52",
+          "type": "mcq",
+          "body": "شرط وجود المعكوس:",
+          "choices": [
+            "أن تكون قطرية",
+            "المحدد صفر",
+            "أن تكون متماثلة",
+            "المحدد لا يساوي صفرًا"
+          ],
+          "answer": 3,
+          "explain": "القسمة على المحدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla53",
+          "type": "mcq",
+          "body": "A×A⁻¹ تساوي:",
+          "choices": [
+            "A²",
+            "مصفوفة الوحدة",
+            "صفر",
+            "A"
+          ],
+          "answer": 1,
+          "explain": "تعريف المعكوس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qla54",
+          "type": "tf",
+          "body": "المصفوفة ذات المحدد صفر لها معكوس.",
+          "answer": false,
+          "explain": "لا يمكن القسمة على صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla55",
+          "type": "written",
+          "body": "أوجد معكوس [[1,2],[3,5]].",
+          "modelAnswer": "المحدد 5-6=-1 فالمعكوس -1×[[5,-2],[-3,1]] = [[-5,2],[3,-1]].",
+          "explain": "تطبيق الصيغة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-sets",
+      "lessonId": "les-dm-sets",
+      "topicId": "top-dm-2",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: المجموعات وعملياتها",
+      "questions": [
+        {
+          "id": "qdm41",
+          "type": "mcq",
+          "body": "|A∪B| عندما |A|=3 و|B|=2 و|A∩B|=1:",
+          "choices": [
+            "5",
+            "4",
+            "3",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 3+2-1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm42",
+          "type": "mcq",
+          "body": "عدد المجموعات الجزئية لـ {a,b,c}:",
+          "choices": [
+            "3",
+            "8",
+            "9",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 2³.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm43",
+          "type": "mcq",
+          "body": "تقاطع {1,2,3} و{3,4}:",
+          "choices": [
+            "{3}",
+            "{}",
+            "{1,2,3,4}",
+            "{4}"
+          ],
+          "answer": 0,
+          "explain": "العنصر المشترك.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm44",
+          "type": "tf",
+          "body": "عدد المجموعات الجزئية لمجموعة من n عنصرًا هو 2^n.",
+          "answer": true,
+          "explain": "اختيار كل عنصر أو تركه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm45",
+          "type": "written",
+          "body": "كم مجموعة جزئية لمجموعة من أربعة عناصر؟",
+          "modelAnswer": "عدد المجموعات الجزئية 2^4 = 16 مجموعة.",
+          "explain": "قانون 2^n.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-graphs",
+      "lessonId": "les-dm-graphs",
+      "topicId": "top-dm-2",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: الرسوم والأشجار",
+      "questions": [
+        {
+          "id": "qdm51",
+          "type": "mcq",
+          "body": "عدد حواف الرسم الكامل K4:",
+          "choices": [
+            "6",
+            "4",
+            "12",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "مجموع الدرجات 12 ÷ 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm52",
+          "type": "mcq",
+          "body": "عدد حواف شجرة من 7 رؤوس:",
+          "choices": [
+            "6",
+            "8",
+            "5",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "الحساب: n-1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm53",
+          "type": "mcq",
+          "body": "مجموع درجات رسم حوافه 10:",
+          "choices": [
+            "100",
+            "5",
+            "10",
+            "20"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 2|E|.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm54",
+          "type": "tf",
+          "body": "الشجرة لا تحتوي دورات.",
+          "answer": true,
+          "explain": "هذا هو تعريفها في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm55",
+          "type": "written",
+          "body": "رسم فيه 5 رؤوس درجة كل منها 2، كم حافة فيه؟",
+          "modelAnswer": "مجموع الدرجات 10 فعدد الحواف 5.",
+          "explain": "قانون المصافحة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-dijkstra",
+      "lessonId": "les-alg-dijkstra",
+      "topicId": "top-alg-2",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: أقصر المسارات: خوارزمية ديكسترا",
+      "questions": [
+        {
+          "id": "qal41",
+          "type": "mcq",
+          "body": "أقصر مسار من A إلى D في المثال:",
+          "choices": [
+            "5",
+            "7",
+            "6",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 1+2+1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal42",
+          "type": "mcq",
+          "body": "تعمل ديكسترا بأوزان:",
+          "choices": [
+            "سالبة فقط",
+            "غير سالبة",
+            "صفرية فقط",
+            "أي أوزان"
+          ],
+          "answer": 1,
+          "explain": "شرط الخوارزمية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal43",
+          "type": "mcq",
+          "body": "أقصر مسار من A إلى C في المثال:",
+          "choices": [
+            "4",
+            "3",
+            "2",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "A→B→C=1+2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qal44",
+          "type": "tf",
+          "body": "ديكسترا تختار في كل خطوة الرأس غير النهائي الأقرب.",
+          "answer": true,
+          "explain": "أسلوب جشع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal45",
+          "type": "written",
+          "body": "لماذا لا تصلح ديكسترا مع الأوزان السالبة؟",
+          "modelAnswer": "لأنها تعتمد أن المسافة النهائية لا تنقص لاحقًا، وحافة سالبة قد تقصر مسارًا بعد اعتماده.",
+          "explain": "حدود الخوارزمية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-knapsack",
+      "lessonId": "les-alg-knapsack",
+      "topicId": "top-alg-2",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: مسألة الحقيبة بالبرمجة الديناميكية",
+      "questions": [
+        {
+          "id": "qal51",
+          "type": "mcq",
+          "body": "أكبر قيمة في المثال:",
+          "choices": [
+            "20",
+            "45",
+            "35",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "الشيئان الأول والثاني.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal52",
+          "type": "mcq",
+          "body": "زمن حل الحقيبة بجدول:",
+          "choices": [
+            "O(n×W)",
+            "O(n!)",
+            "O(1)",
+            "O(log n)"
+          ],
+          "answer": 0,
+          "explain": "عدد الأشياء × السعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal53",
+          "type": "mcq",
+          "body": "في الحقيبة 0/1 الشيء:",
+          "choices": [
+            "يقطع",
+            "يؤخذ جزء منه",
+            "يؤخذ كاملًا أو يترك",
+            "يؤخذ مرتين"
+          ],
+          "answer": 2,
+          "explain": "تعريف المسألة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qal54",
+          "type": "tf",
+          "body": "اختيار الشيء الأعلى قيمة دائمًا يعطي الأمثل.",
+          "answer": false,
+          "explain": "الشيء الثالث وحده 30 أقل من 35.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal55",
+          "type": "written",
+          "body": "أوزان [2,3] وقيم [3,4] والسعة 5 فما أكبر قيمة؟",
+          "modelAnswer": "الشيئان معًا وزنهما 5 وقيمتهما 7 فهي أكبر قيمة.",
+          "explain": "جمع القيمتين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-st-prob",
+      "lessonId": "les-st-prob",
+      "topicId": "top-st-2",
+      "subjectId": "subj-stats",
+      "title": "اختبار: الاحتمال الأساسي والمتغير ذو الحدين",
+      "questions": [
+        {
+          "id": "qst41",
+          "type": "mcq",
+          "body": "احتمال عدد زوجي في رمي حجر نرد:",
+          "choices": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 3 من 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst42",
+          "type": "mcq",
+          "body": "احتمال صورتين في رميتين:",
+          "choices": [
+            "3/4",
+            "1/2",
+            "1/3",
+            "1/4"
+          ],
+          "answer": 3,
+          "explain": "الحساب: ½×½.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst43",
+          "type": "mcq",
+          "body": "P(X=2) في ثلاث رميات عادلة:",
+          "choices": [
+            "0.25",
+            "0.125",
+            "0.5",
+            "0.375"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 3×0.125.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst44",
+          "type": "tf",
+          "body": "احتمال المتمم يساوي 1 ناقص احتمال الحدث.",
+          "answer": true,
+          "explain": "P(غير A)=1-P(A).",
+          "difficulty": 1
+        },
+        {
+          "id": "qst45",
+          "type": "written",
+          "body": "احتمال ظهور 6 في رمي حجر نرد مرة وعدم ظهوره؟",
+          "modelAnswer": "احتمال 6 هو 1/6 وعدم ظهوره 5/6 بالمتمم.",
+          "explain": "استعمال المتمم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-st-ci",
+      "lessonId": "les-st-ci",
+      "topicId": "top-st-2",
+      "subjectId": "subj-stats",
+      "title": "اختبار: فترة الثقة للمتوسط",
+      "questions": [
+        {
+          "id": "qst51",
+          "type": "mcq",
+          "body": "هامش الخطأ في المثال:",
+          "choices": [
+            "2",
+            "5",
+            "1.96",
+            "3.92"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 1.96×2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst52",
+          "type": "mcq",
+          "body": "قيمة z لثقة 95%:",
+          "choices": [
+            "2.58",
+            "1.64",
+            "1.96",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "القيمة المعيارية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst53",
+          "type": "mcq",
+          "body": "زيادة حجم العينة تجعل الفترة:",
+          "choices": [
+            "أوسع",
+            "أضيق",
+            "ثابتة",
+            "سالبة"
+          ],
+          "answer": 1,
+          "explain": "الخطأ المعياري يقل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst54",
+          "type": "tf",
+          "body": "الخطأ المعياري يساوي σ مقسومًا على جذر n.",
+          "answer": true,
+          "explain": "هذا هو قانون الخطأ المعياري.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst55",
+          "type": "written",
+          "body": "احسب الفترة عند x̄=80 وσ=12 وn=36 بثقة 95%.",
+          "modelAnswer": "الخطأ المعياري 12/6=2 وهامش الخطأ 3.92 فالفترة (76.08, 83.92).",
+          "explain": "تطبيق القانون.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
