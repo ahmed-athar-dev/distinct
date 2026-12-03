@@ -88687,6 +88687,810 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-calc-optimize",
+      "lessonId": "les-calc-optimize",
+      "topicId": "top-calc-apps2",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: مسائل التحسين (القيم العظمى والصغرى التطبيقية)",
+      "questions": [
+        {
+          "id": "qu41",
+          "type": "mcq",
+          "body": "أكبر مساحة لمستطيل محيطه 100 م:",
+          "choices": [
+            "500 م²",
+            "625 م²",
+            "250 م²",
+            "2500 م²"
+          ],
+          "answer": 1,
+          "explain": "25×25=625.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu42",
+          "type": "mcq",
+          "body": "بعد كتابة الدالة والشرط ننتقل إلى:",
+          "choices": [
+            "حذف المتغيرات",
+            "التكامل",
+            "رسم المخطط",
+            "اشتقاق الدالة ومساواتها بصفر"
+          ],
+          "answer": 3,
+          "explain": "لإيجاد النقاط الحرجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu43",
+          "type": "mcq",
+          "body": "في المثال A''=-2 تدل على:",
+          "choices": [
+            "انعطاف",
+            "قيمة صغرى",
+            "قيمة عظمى",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "سالبة تعني تقعرًا للأسفل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qu44",
+          "type": "tf",
+          "body": "أكبر مساحة بين مستطيلات المحيط الثابت هي المربع.",
+          "answer": true,
+          "explain": "ناتج المثال x=y=25.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu45",
+          "type": "written",
+          "body": "مستطيل محيطه 60 م، ما أكبر مساحة له؟",
+          "modelAnswer": "y=30-x و A=30x-x²، A'=30-2x=0 فتكون x=15 والمساحة 225 م².",
+          "explain": "تطبيق الخطوات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-calc-lhopital",
+      "lessonId": "les-calc-lhopital",
+      "topicId": "top-calc-apps2",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: قاعدة لوبيتال للنهايات",
+      "questions": [
+        {
+          "id": "qu51",
+          "type": "mcq",
+          "body": "تطبق قاعدة لوبيتال عند الصورة:",
+          "choices": [
+            "1/1",
+            "0/0",
+            "3/5",
+            "1/0 دائمًا"
+          ],
+          "answer": 1,
+          "explain": "صورة غير معينة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu52",
+          "type": "mcq",
+          "body": "lim (sin x)/x عند 0 تساوي:",
+          "choices": [
+            "∞",
+            "1",
+            "لا توجد",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "cos 0 = 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu53",
+          "type": "mcq",
+          "body": "lim (eˣ-1)/x عند 0 تساوي:",
+          "choices": [
+            "0",
+            "∞",
+            "1",
+            "e"
+          ],
+          "answer": 2,
+          "explain": "المشتقة eˣ تعطي 1 عند 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qu54",
+          "type": "tf",
+          "body": "في لوبيتال نطبق قاعدة القسمة على f/g.",
+          "answer": false,
+          "explain": "نشتق البسط والمقام كل على حدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu55",
+          "type": "written",
+          "body": "احسب lim (1-cos x)/x² عند 0 بقاعدة لوبيتال مرتين.",
+          "modelAnswer": "0/0 فنشتق: sin x /2x ثم 0/0 فنشتق: cos x / 2 فتكون النهاية 1/2.",
+          "explain": "تطبيق مرتين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-calc-geometric",
+      "lessonId": "les-calc-geometric",
+      "topicId": "top-calc-apps2",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: المتسلسلة الهندسية",
+      "questions": [
+        {
+          "id": "qu61",
+          "type": "mcq",
+          "body": "مجموع 1 + 1/2 + 1/4 + ...:",
+          "choices": [
+            "2",
+            "∞",
+            "1",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "1/(1-1/2)=2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu62",
+          "type": "mcq",
+          "body": "تتقارب المتسلسلة الهندسية إذا:",
+          "choices": [
+            "|r| > 1",
+            "r = 2",
+            "r = 1",
+            "|r| < 1"
+          ],
+          "answer": 3,
+          "explain": "شرط التقارب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu63",
+          "type": "mcq",
+          "body": "مجموع 3 + 1 + 1/3 + ...:",
+          "choices": [
+            "3",
+            "9",
+            "6",
+            "4.5"
+          ],
+          "answer": 3,
+          "explain": "3/(1-1/3)=4.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qu64",
+          "type": "tf",
+          "body": "المتسلسلة الهندسية بأساس 2 تتباعد.",
+          "answer": true,
+          "explain": "الحساب: |r|≥1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu65",
+          "type": "written",
+          "body": "احسب مجموع 5 + 5/2 + 5/4 + ...",
+          "modelAnswer": "a=5 و r=1/2 فالمجموع 5/(1-1/2) = 10.",
+          "explain": "تطبيق القانون.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ds-mergesort",
+      "lessonId": "les-ds-mergesort",
+      "topicId": "top-ds-sort-graph",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: الفرز بالدمج (Merge Sort)",
+      "questions": [
+        {
+          "id": "qd41",
+          "type": "mcq",
+          "body": "زمن الفرز بالدمج:",
+          "choices": [
+            "O(n!)",
+            "O(1)",
+            "O(n log n)",
+            "O(n²)"
+          ],
+          "answer": 2,
+          "explain": "في كل الحالات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd42",
+          "type": "mcq",
+          "body": "ناتج دمج [2,5] و[1,4]:",
+          "choices": [
+            "[1,4,2,5]",
+            "[2,5,1,4]",
+            "[1,2,4,5]",
+            "[5,4,2,1]"
+          ],
+          "answer": 2,
+          "explain": "مقارنة الأوائل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd43",
+          "type": "mcq",
+          "body": "زمن الفرز بالاختيار:",
+          "choices": [
+            "O(n²)",
+            "O(n)",
+            "O(1)",
+            "O(n log n)"
+          ],
+          "answer": 0,
+          "explain": "حلقتان متداخلتان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qd44",
+          "type": "tf",
+          "body": "الفرز بالدمج يحتاج مساحة إضافية.",
+          "answer": true,
+          "explain": "لتخزين القوائم المدمجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd45",
+          "type": "written",
+          "body": "طبّق الفرز بالدمج على [3,1,4,2].",
+          "modelAnswer": "تقسم إلى [3,1] و[4,2]، ترتب [1,3] و[2,4]، تدمج [1,2,3,4].",
+          "explain": "خطوات الخوارزمية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ds-graph",
+      "lessonId": "les-ds-graph",
+      "topicId": "top-ds-sort-graph",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: تمثيل الرسم البياني",
+      "questions": [
+        {
+          "id": "qd51",
+          "type": "mcq",
+          "body": "مساحة تمثيل قائمة الجوار:",
+          "choices": [
+            "O(1)",
+            "O(m²)",
+            "O(n+m)",
+            "O(n²)"
+          ],
+          "answer": 2,
+          "explain": "حسب الرؤوس والحواف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd52",
+          "type": "mcq",
+          "body": "مساحة مصفوفة الجوار:",
+          "choices": [
+            "O(n)",
+            "O(n²)",
+            "O(log n)",
+            "O(n+m)"
+          ],
+          "answer": 1,
+          "explain": "مصفوفة n×n.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd53",
+          "type": "mcq",
+          "body": "الرسم المتفرق يناسبه:",
+          "choices": [
+            "لا فرق",
+            "مصفوفة الجوار",
+            "قائمة الجوار",
+            "مكدس"
+          ],
+          "answer": 2,
+          "explain": "توفر المساحة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qd54",
+          "type": "tf",
+          "body": "الحافة تصل بين رأسين.",
+          "answer": true,
+          "explain": "تعريف الحافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd55",
+          "type": "written",
+          "body": "اكتب قائمة الجوار لرسم حوافه 1-2 و2-3.",
+          "modelAnswer": "{1:[2], 2:[1,3], 3:[2]}",
+          "explain": "كل رأس بجيرانه.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ds-bfs",
+      "lessonId": "les-ds-bfs",
+      "topicId": "top-ds-sort-graph",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: البحث بالعرض أولًا (BFS)",
+      "questions": [
+        {
+          "id": "qd61",
+          "type": "mcq",
+          "body": "تستخدم BFS بنية:",
+          "choices": [
+            "شجرة",
+            "طابور",
+            "مكدس",
+            "كومة"
+          ],
+          "answer": 1,
+          "explain": "الطابور يعطي الترتيب بالمستويات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd62",
+          "type": "mcq",
+          "body": "ترتيب BFS من A في المثال:",
+          "choices": [
+            "D,C,B,A",
+            "A,B,D,C",
+            "A,D,B,C",
+            "A,B,C,D"
+          ],
+          "answer": 3,
+          "explain": "جيران A أولًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd63",
+          "type": "mcq",
+          "body": "زمن BFS:",
+          "choices": [
+            "O(n+m)",
+            "O(n²)",
+            "O(m³)",
+            "O(log n)"
+          ],
+          "answer": 0,
+          "explain": "كل رأس وحافة مرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qd64",
+          "type": "tf",
+          "body": "BFS يجد أقصر مسار بعدد الحواف في رسم غير موزون.",
+          "answer": true,
+          "explain": "يزور بالمستويات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd65",
+          "type": "written",
+          "body": "لماذا نعلّم الرأس عند إضافته للطابور؟",
+          "modelAnswer": "حتى لا يضاف أكثر من مرة وتفادي التكرار والدوران في الرسم.",
+          "explain": "تجنب الزيارة المكررة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-db-leftjoin",
+      "lessonId": "les-db-leftjoin",
+      "topicId": "top-db-adv",
+      "subjectId": "subj-databases",
+      "title": "اختبار: الربط الأيسر LEFT JOIN",
+      "questions": [
+        {
+          "id": "qdb41",
+          "type": "mcq",
+          "body": "LEFT JOIN يعيد:",
+          "choices": [
+            "كل صفوف الجدول الأيسر",
+            "كل الجدولين",
+            "المطابق فقط",
+            "الأيمن فقط"
+          ],
+          "answer": 0,
+          "explain": "مع NULL لغير المطابق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb42",
+          "type": "mcq",
+          "body": "في المثال النتيجة لـ Sara:",
+          "choices": [
+            "score = NULL",
+            "score = 90",
+            "score = 0",
+            "لا تظهر"
+          ],
+          "answer": 0,
+          "explain": "لا علامة لها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb43",
+          "type": "mcq",
+          "body": "لإيجاد الطلاب بلا علامات:",
+          "choices": [
+            "WHERE score = 0",
+            "WHERE score IS NULL",
+            "HAVING",
+            "ORDER BY"
+          ],
+          "answer": 1,
+          "explain": "نبحث عن NULL.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdb44",
+          "type": "tf",
+          "body": "INNER JOIN يعيد Sara مع NULL في المثال.",
+          "answer": false,
+          "explain": "INNER يحذف غير المطابق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb45",
+          "type": "written",
+          "body": "ما الفرق بين INNER JOIN وLEFT JOIN؟",
+          "modelAnswer": "INNER يعيد الصفوف المتطابقة فقط، وLEFT يعيد كل الأيسر ويضع NULL حيث لا تطابق.",
+          "explain": "مقارنة الربطين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-db-manytomany",
+      "lessonId": "les-db-manytomany",
+      "topicId": "top-db-adv",
+      "subjectId": "subj-databases",
+      "title": "اختبار: العلاقة متعدد إلى متعدد وجدول الربط",
+      "questions": [
+        {
+          "id": "qdb51",
+          "type": "mcq",
+          "body": "لتمثيل طلاب ومقررات نحتاج:",
+          "choices": [
+            "جدول ربط",
+            "فهرسًا فقط",
+            "جدولًا واحدًا بلا مفاتيح",
+            "عمودًا واحدًا"
+          ],
+          "answer": 0,
+          "explain": "علاقة متعدد لمتعدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb52",
+          "type": "mcq",
+          "body": "مفتاح جدول الربط عادة:",
+          "choices": [
+            "مركب من المفتاحين",
+            "عمود نصي",
+            "واحد فقط من الاثنين",
+            "لا مفتاح"
+          ],
+          "answer": 0,
+          "explain": "يمنع تكرار التسجيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb53",
+          "type": "mcq",
+          "body": "لجلب اسم الطالب واسم المقرر نربط:",
+          "choices": [
+            "الجداول الثلاثة",
+            "جدولًا واحدًا",
+            "فهرس",
+            "لا ربط"
+          ],
+          "answer": 0,
+          "explain": "JOIN مرتين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdb54",
+          "type": "tf",
+          "body": "تُمثل علاقة متعدد إلى متعدد بعمود واحد في أحد الجدولين.",
+          "answer": false,
+          "explain": "تحتاج جدول ربط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb55",
+          "type": "written",
+          "body": "صمم جداول لطلاب ومقررات.",
+          "modelAnswer": "students(id,name) وcourses(id,title) وenrollments(student_id,course_id) بمفتاح مركب ومفتاحين أجنبيين.",
+          "explain": "تصميم الربط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-db-view",
+      "lessonId": "les-db-view",
+      "topicId": "top-db-adv",
+      "subjectId": "subj-databases",
+      "title": "اختبار: العروض (Views)",
+      "questions": [
+        {
+          "id": "qdb61",
+          "type": "mcq",
+          "body": "العرض هو:",
+          "choices": [
+            "استعلام محفوظ باسم",
+            "فهرس",
+            "قيد",
+            "جدول ثابت"
+          ],
+          "answer": 0,
+          "explain": "يعيد تنفيذ الاستعلام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb62",
+          "type": "mcq",
+          "body": "لإنشاء عرض نكتب:",
+          "choices": [
+            "MAKE VIEW",
+            "NEW VIEW",
+            "CREATE VIEW v AS SELECT ...",
+            "VIEW CREATE"
+          ],
+          "answer": 2,
+          "explain": "الصيغة الرسمية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb63",
+          "type": "mcq",
+          "body": "من فوائد العرض:",
+          "choices": [
+            "حذف البيانات",
+            "إخفاء الأعمدة الحساسة",
+            "تسريع الكتابة",
+            "تشفير"
+          ],
+          "answer": 1,
+          "explain": "يعرض أعمدة محددة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdb64",
+          "type": "tf",
+          "body": "العرض يخزن نسخة من البيانات مستقلة.",
+          "answer": false,
+          "explain": "يعيد تنفيذ الاستعلام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdb65",
+          "type": "written",
+          "body": "اكتب عرضًا للطلاب الذين علاماتهم أقل من 50.",
+          "modelAnswer": "CREATE VIEW failing AS SELECT name, grade FROM students WHERE grade < 50;",
+          "explain": "تطبيق مباشر للقاعدة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-py-sorted",
+      "lessonId": "les-py-sorted",
+      "topicId": "top-py-more2",
+      "subjectId": "subj-prog",
+      "title": "اختبار: الفرز بـ sorted وlambda",
+      "questions": [
+        {
+          "id": "qp41",
+          "type": "mcq",
+          "body": "sorted([3,1,2]) تعطي:",
+          "choices": [
+            "[1,2,3]",
+            "[3,1,2]",
+            "None",
+            "[3,2,1]"
+          ],
+          "answer": 0,
+          "explain": "ترتيب تصاعدي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp42",
+          "type": "mcq",
+          "body": "sorted(lst) مقابل lst.sort():",
+          "choices": [
+            "الاثنتان تعدلان الأصل",
+            "الأولى تعيد قائمة جديدة",
+            "الثانية تعيد قائمة جديدة",
+            "لا فرق"
+          ],
+          "answer": 1,
+          "explain": "sort تعدل في المكان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp43",
+          "type": "mcq",
+          "body": "للترتيب بحسب الطول نستخدم:",
+          "choices": [
+            "by=len",
+            "sort=len",
+            "key=len",
+            "order=len"
+          ],
+          "answer": 2,
+          "explain": "المعامل key.",
+          "difficulty": 2
+        },
+        {
+          "id": "qp44",
+          "type": "tf",
+          "body": "sorted تغير القائمة الأصلية.",
+          "answer": false,
+          "explain": "تعيد قائمة جديدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp45",
+          "type": "written",
+          "body": "رتب [\"bb\",\"a\",\"ccc\"] بحسب الطول تنازليًا.",
+          "modelAnswer": "sorted(words, key=len, reverse=True) تعطي [\"ccc\",\"bb\",\"a\"].",
+          "explain": "استعمال key وreverse.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-py-args",
+      "lessonId": "les-py-args",
+      "topicId": "top-py-more2",
+      "subjectId": "subj-prog",
+      "title": "اختبار: معاملات الدوال *args و**kwargs",
+      "questions": [
+        {
+          "id": "qp51",
+          "type": "mcq",
+          "body": "total(1,2,3) مع def total(*args): return sum(args):",
+          "choices": [
+            "123",
+            "3",
+            "6",
+            "None"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 1+2+3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp52",
+          "type": "mcq",
+          "body": "نوع args داخل الدالة:",
+          "choices": [
+            "list",
+            "dict",
+            "set",
+            "tuple"
+          ],
+          "answer": 3,
+          "explain": "يجمعها في صف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp53",
+          "type": "mcq",
+          "body": "نوع kwargs:",
+          "choices": [
+            "list",
+            "tuple",
+            "dict",
+            "str"
+          ],
+          "answer": 2,
+          "explain": "قاموس بأسماء المعاملات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qp54",
+          "type": "tf",
+          "body": "**kwargs يجمع المعاملات المسماة.",
+          "answer": true,
+          "explain": "يجمعها في قاموس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp55",
+          "type": "written",
+          "body": "اكتب دالة تعيد حاصل ضرب أي عدد من الأعداد.",
+          "modelAnswer": "def prod(*args): ثم r=1 وحلقة for x in args: r*=x وأخيرًا return r",
+          "explain": "باستعمال *args.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-py-enumerate",
+      "lessonId": "les-py-enumerate",
+      "topicId": "top-py-more2",
+      "subjectId": "subj-prog",
+      "title": "اختبار: enumerate وzip في الحلقات",
+      "questions": [
+        {
+          "id": "qp61",
+          "type": "mcq",
+          "body": "enumerate([\"a\",\"b\"]) تعطي أول زوج:",
+          "choices": [
+            "(1,\"a\")",
+            "(\"a\",0)",
+            "(0,\"b\")",
+            "(0,\"a\")"
+          ],
+          "answer": 3,
+          "explain": "يبدأ العد من 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp62",
+          "type": "mcq",
+          "body": "list(zip([1,2],[\"a\",\"b\"])) تعطي:",
+          "choices": [
+            "[(1,2),(\"a\",\"b\")]",
+            "[1,2,\"a\",\"b\"]",
+            "خطأ",
+            "[(1,\"a\"),(2,\"b\")]"
+          ],
+          "answer": 3,
+          "explain": "تجمع عنصرًا بعنصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp63",
+          "type": "mcq",
+          "body": "zip مع قائمتين طولهما 3 و2 تنتج:",
+          "choices": [
+            "خمسة أزواج",
+            "ثلاثة أزواج",
+            "زوجين",
+            "خطأ"
+          ],
+          "answer": 2,
+          "explain": "تتوقف عند الأقصر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qp64",
+          "type": "tf",
+          "body": "enumerate تبدأ الفهرس من 0 افتراضيًا.",
+          "answer": true,
+          "explain": "يمكن تغيير البداية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp65",
+          "type": "written",
+          "body": "كيف تبني قاموسًا من قائمتي مفاتيح وقيم؟",
+          "modelAnswer": "dict(zip(keys, values))",
+          "explain": "دمج القائمتين.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
