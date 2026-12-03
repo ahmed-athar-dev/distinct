@@ -51117,6 +51117,537 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-stech10-spreadsheet",
+      "lessonId": "les-stech10-spreadsheet",
+      "topicId": "top-stech10-data",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: الجداول المحوسبة (الإلكترونية)",
+      "questions": [
+        {
+          "id": "qst1011",
+          "type": "mcq",
+          "body": "تبدأ الصيغة في الجدول المحوسب بالرمز:",
+          "choices": [
+            "@",
+            "$",
+            "#",
+            "="
+          ],
+          "answer": 3,
+          "explain": "الصيغة تبدأ بـ =.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1012",
+          "type": "mcq",
+          "body": "الدالة التي تجمع نطاقًا:",
+          "choices": [
+            "COUNT",
+            "SUM",
+            "MIN",
+            "MAX"
+          ],
+          "answer": 1,
+          "explain": "SUM للجمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1013",
+          "type": "mcq",
+          "body": "عنوان الخلية في العمود C والصف 5:",
+          "choices": [
+            "5C",
+            "C5",
+            "5",
+            "CC5"
+          ],
+          "answer": 1,
+          "explain": "عمود ثم صف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1014",
+          "type": "tf",
+          "body": "تسهل المخططات البيانية عرض النتائج.",
+          "answer": true,
+          "explain": "توضح البيانات بصريًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stech10-archive",
+      "lessonId": "les-stech10-archive",
+      "topicId": "top-stech10-data",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: الأرشفة المحوسبة",
+      "questions": [
+        {
+          "id": "qst1021",
+          "type": "mcq",
+          "body": "الجهاز الذي يحول الوثيقة الورقية إلى ملف:",
+          "choices": [
+            "الفأرة",
+            "السماعة",
+            "الماسح الضوئي",
+            "الطابعة"
+          ],
+          "answer": 2,
+          "explain": "يمسح الورقة ضوئيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1022",
+          "type": "mcq",
+          "body": "من فوائد الأرشفة:",
+          "choices": [
+            "سرعة الوصول للمعلومة",
+            "ضياع الوثائق",
+            "البطء",
+            "زيادة الفوضى"
+          ],
+          "answer": 0,
+          "explain": "تسهل البحث.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1023",
+          "type": "mcq",
+          "body": "لحماية الأرشيف من الفقد نعمل:",
+          "choices": [
+            "حذفه",
+            "نسخة احتياطية",
+            "نسيانه",
+            "تركه دون حماية"
+          ],
+          "answer": 1,
+          "explain": "النسخ الاحتياطي ضروري.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1024",
+          "type": "tf",
+          "body": "يجب حماية سرية الوثائق المؤرشفة.",
+          "answer": true,
+          "explain": "بكلمات مرور وصلاحيات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stech10-db",
+      "lessonId": "les-stech10-db",
+      "topicId": "top-stech10-data",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: قواعد البيانات",
+      "questions": [
+        {
+          "id": "qst1031",
+          "type": "mcq",
+          "body": "الصف في جدول قاعدة البيانات يسمى:",
+          "choices": [
+            "سجل",
+            "مفتاح",
+            "حقل",
+            "مخطط"
+          ],
+          "answer": 0,
+          "explain": "السجل صف كامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1032",
+          "type": "mcq",
+          "body": "الحقل الذي لا يتكرر بين السجلات:",
+          "choices": [
+            "الجنس",
+            "الاسم الأول",
+            "المفتاح الأساسي",
+            "المدينة"
+          ],
+          "answer": 2,
+          "explain": "فريد لكل سجل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1033",
+          "type": "mcq",
+          "body": "الاستعلام يُستخدم لـ:",
+          "choices": [
+            "الطباعة فقط",
+            "التبريد",
+            "البحث عن بيانات",
+            "تغيير الألوان"
+          ],
+          "answer": 2,
+          "explain": "يستخرج بيانات بشروط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1034",
+          "type": "tf",
+          "body": "تقلل قواعد البيانات تكرار البيانات.",
+          "answer": true,
+          "explain": "تنظم البيانات في جداول مرتبطة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stech10-storage",
+      "lessonId": "les-stech10-storage",
+      "topicId": "top-stech10-data",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: مخازن رقمية",
+      "questions": [
+        {
+          "id": "qst1041",
+          "type": "mcq",
+          "body": "الوحدة الأكبر:",
+          "choices": [
+            "MB",
+            "GB",
+            "Byte",
+            "KB"
+          ],
+          "answer": 1,
+          "explain": "GB أكبر من الباقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1042",
+          "type": "mcq",
+          "body": "وسيط أسرع غالبًا:",
+          "choices": [
+            "شريط",
+            "قرص ضوئي",
+            "ورق",
+            "SSD"
+          ],
+          "answer": 3,
+          "explain": "لا أجزاء متحركة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1043",
+          "type": "mcq",
+          "body": "التخزين عبر الإنترنت يسمى:",
+          "choices": [
+            "سحابي",
+            "مغناطيسي",
+            "ورقي",
+            "ضوئي"
+          ],
+          "answer": 0,
+          "explain": "تخزين سحابي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1044",
+          "type": "tf",
+          "body": "كل وحدة تخزين تساوي 1024 من سابقتها.",
+          "answer": true,
+          "explain": "1 MB = 1024 KB.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stech10-networks",
+      "lessonId": "les-stech10-networks",
+      "topicId": "top-stech10-net-robot",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: شبكات الاتصال",
+      "questions": [
+        {
+          "id": "qst1051",
+          "type": "mcq",
+          "body": "أوسع شبكة هي:",
+          "choices": [
+            "LAN",
+            "PAN",
+            "WAN",
+            "CAN"
+          ],
+          "answer": 2,
+          "explain": "WAN كالإنترنت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1052",
+          "type": "mcq",
+          "body": "الجهاز الذي يوصل الشبكة المحلية بالإنترنت:",
+          "choices": [
+            "الفأرة",
+            "الشاشة",
+            "الماسح",
+            "الموجه"
+          ],
+          "answer": 3,
+          "explain": "يوجه البيانات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1053",
+          "type": "mcq",
+          "body": "من فوائد الشبكات:",
+          "choices": [
+            "سرعة الضياع",
+            "مشاركة الموارد",
+            "زيادة العزلة",
+            "عدم التواصل"
+          ],
+          "answer": 1,
+          "explain": "تتشارك الطابعات والملفات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1054",
+          "type": "tf",
+          "body": "تحتاج الشبكات إلى حماية من الاختراق.",
+          "answer": true,
+          "explain": "بجدران حماية وكلمات مرور.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stech10-wireless",
+      "lessonId": "les-stech10-wireless",
+      "topicId": "top-stech10-net-robot",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: الاتصالات اللاسلكية",
+      "questions": [
+        {
+          "id": "qst1061",
+          "type": "mcq",
+          "body": "تقنية لاسلكية قصيرة المدى:",
+          "choices": [
+            "الشريط",
+            "الكابل المحوري",
+            "البلوتوث",
+            "الألياف"
+          ],
+          "answer": 2,
+          "explain": "مسافة قصيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1062",
+          "type": "mcq",
+          "body": "من عيوب اللاسلكي:",
+          "choices": [
+            "الحركة",
+            "سهولة التركيب",
+            "التأثر بالحواجز والتشويش",
+            "لا يوجد"
+          ],
+          "answer": 2,
+          "explain": "الإشارة تضعف.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1063",
+          "type": "mcq",
+          "body": "نحمي الشبكة اللاسلكية بـ:",
+          "choices": [
+            "كلمة مرور وتشفير",
+            "ترك الشبكة مفتوحة",
+            "إزالتها",
+            "نشر كلمتها"
+          ],
+          "answer": 0,
+          "explain": "التشفير مهم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1064",
+          "type": "tf",
+          "body": "تنقل الاتصالات اللاسلكية البيانات بموجات كهرومغناطيسية.",
+          "answer": true,
+          "explain": "دون أسلاك.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stech10-robot-intro",
+      "lessonId": "les-stech10-robot-intro",
+      "topicId": "top-stech10-net-robot",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: مقدمة إلى نظام الروبوت",
+      "questions": [
+        {
+          "id": "qst1071",
+          "type": "mcq",
+          "body": "جزء الروبوت الذي ينفذ الحركة:",
+          "choices": [
+            "الشاشة",
+            "الكاميرا فقط",
+            "المشغل",
+            "المستشعر"
+          ],
+          "answer": 2,
+          "explain": "المحرك مشغل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1072",
+          "type": "mcq",
+          "body": "يعالج المتحكم المعلومات وفق:",
+          "choices": [
+            "الحظ",
+            "اللون",
+            "برنامج",
+            "الحجم"
+          ],
+          "answer": 2,
+          "explain": "ينفذ تعليمات مبرمجة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1073",
+          "type": "mcq",
+          "body": "يجمع المعلومات:",
+          "choices": [
+            "البطارية",
+            "المحرك",
+            "الهيكل",
+            "المستشعر"
+          ],
+          "answer": 3,
+          "explain": "يستشعر البيئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1074",
+          "type": "tf",
+          "body": "يحتاج الروبوت إلى مصدر طاقة.",
+          "answer": true,
+          "explain": "لتشغيل المتحكم والمحركات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stech10-line-follower",
+      "lessonId": "les-stech10-line-follower",
+      "topicId": "top-stech10-net-robot",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: روبوت متتبع الخط",
+      "questions": [
+        {
+          "id": "qst1081",
+          "type": "mcq",
+          "body": "الخط الداكن بالنسبة للأرضية الفاتحة يعكس ضوءًا:",
+          "choices": [
+            "أكثر",
+            "لا شيء",
+            "مساويًا",
+            "أقل"
+          ],
+          "answer": 3,
+          "explain": "الداكن يمتص.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1082",
+          "type": "mcq",
+          "body": "المعايرة تعني:",
+          "choices": [
+            "ضبط حساسية المستشعر",
+            "فصل المحرك",
+            "طلاء الروبوت",
+            "إطفاءه"
+          ],
+          "answer": 0,
+          "explain": "تحدد حد التمييز.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1083",
+          "type": "mcq",
+          "body": "يوجه الروبوت المستشعر عندما يرى الخط:",
+          "choices": [
+            "يبتعد دائمًا",
+            "يميل نحو الخط",
+            "يتوقف دائمًا",
+            "يغلق نفسه"
+          ],
+          "answer": 1,
+          "explain": "يعدل مساره.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1084",
+          "type": "tf",
+          "body": "يستخدم المتتبع مستشعرات ضوء.",
+          "answer": true,
+          "explain": "لتمييز الخط عن الأرضية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stech10-future",
+      "lessonId": "les-stech10-future",
+      "topicId": "top-stech10-net-robot",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: آفاق مستقبلية في الروبوت",
+      "questions": [
+        {
+          "id": "qst1091",
+          "type": "mcq",
+          "body": "يتيح التعلم الآلي للروبوت:",
+          "choices": [
+            "التعلم من البيانات",
+            "النوم",
+            "التنفس",
+            "الأكل"
+          ],
+          "answer": 0,
+          "explain": "يتحسن بالتجربة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1092",
+          "type": "mcq",
+          "body": "تطبيق مستقبلي:",
+          "choices": [
+            "السيارات ذاتية القيادة",
+            "العصا",
+            "الشمعة",
+            "الفانوس"
+          ],
+          "answer": 0,
+          "explain": "تعتمد على ذكاء اصطناعي.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst1093",
+          "type": "mcq",
+          "body": "قضية تثيرها الروبوتات:",
+          "choices": [
+            "لون السماء",
+            "طعم الماء",
+            "سرعة الضوء",
+            "الوظائف والخصوصية"
+          ],
+          "answer": 3,
+          "explain": "قضايا أخلاقية واقتصادية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst1094",
+          "type": "tf",
+          "body": "يجب أن تخدم التقنية الإنسان.",
+          "answer": true,
+          "explain": "هذا هدف استخدامها.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
