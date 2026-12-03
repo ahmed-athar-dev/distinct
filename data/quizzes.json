@@ -99308,6 +99308,642 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g5m1-intfrac",
+      "lessonId": "les-g5m1-intfrac",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب عدد صحيح في كسر عادي",
+      "questions": [
+        {
+          "id": "qg5a11",
+          "type": "mcq",
+          "body": "4 × 3/5 =",
+          "choices": [
+            "3/20",
+            "7/5",
+            "12/5",
+            "12/20"
+          ],
+          "answer": 2,
+          "explain": "نضرب في البسط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a12",
+          "type": "mcq",
+          "body": "6 × 2/3 =",
+          "choices": [
+            "2/3",
+            "9",
+            "4",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "6 ÷ 3 × 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a13",
+          "type": "tf",
+          "body": "3/4 من 8 تساوي 6.",
+          "answer": true,
+          "explain": "8 ÷ 4 × 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a14",
+          "type": "written",
+          "body": "احسب 2/5 من 20.",
+          "modelAnswer": "20 ÷ 5 × 2 = 8.",
+          "explain": "نقسم على المقام ونضرب في البسط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-fracfrac",
+      "lessonId": "les-g5m1-fracfrac",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب كسرين عاديين",
+      "questions": [
+        {
+          "id": "qg5a21",
+          "type": "mcq",
+          "body": "2/3 × 3/4 =",
+          "choices": [
+            "6/7",
+            "5/7",
+            "1/2",
+            "2/4"
+          ],
+          "answer": 2,
+          "explain": "6/12 = 1/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a22",
+          "type": "mcq",
+          "body": "1/2 × 1/3 =",
+          "choices": [
+            "1/6",
+            "2/6",
+            "2/5",
+            "1/5"
+          ],
+          "answer": 0,
+          "explain": "1×1 على 2×3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a23",
+          "type": "tf",
+          "body": "1/4 × 4/5 = 1/5.",
+          "answer": true,
+          "explain": "الحساب: اختصار 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a24",
+          "type": "written",
+          "body": "احسب 3/5 × 10/9.",
+          "modelAnswer": "30/45 = 2/3.",
+          "explain": "نختصر ثم نكتب الأبسط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-divint",
+      "lessonId": "les-g5m1-divint",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: قسمة عدد صحيح على كسر وكسر على عدد صحيح",
+      "questions": [
+        {
+          "id": "qg5a31",
+          "type": "mcq",
+          "body": "6 ÷ 2/3 =",
+          "choices": [
+            "3",
+            "4",
+            "9",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 6 × 3/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a32",
+          "type": "mcq",
+          "body": "مقلوب 3/4:",
+          "choices": [
+            "3/4",
+            "3/3",
+            "4/3",
+            "1/4"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 4/3. نبدل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a33",
+          "type": "mcq",
+          "body": "3/5 ÷ 4 =",
+          "choices": [
+            "12/5",
+            "3/20",
+            "3/9",
+            "4/15"
+          ],
+          "answer": 1,
+          "explain": "3/5 × 1/4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg5a34",
+          "type": "tf",
+          "body": "مقلوب 5 هو 1/5.",
+          "answer": true,
+          "explain": "الحساب: 5 = 5/1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a35",
+          "type": "written",
+          "body": "احسب 8 ÷ 1/2.",
+          "modelAnswer": "8 × 2 = 16.",
+          "explain": "نضرب في المقلوب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-divfrac",
+      "lessonId": "les-g5m1-divfrac",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: قسمة كسرين عاديين",
+      "questions": [
+        {
+          "id": "qg5a41",
+          "type": "mcq",
+          "body": "3/4 ÷ 3/8 =",
+          "choices": [
+            "3/2",
+            "9/32",
+            "1/2",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "3/4 × 8/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a42",
+          "type": "mcq",
+          "body": "1/2 ÷ 1/4 =",
+          "choices": [
+            "1/2",
+            "2",
+            "1/8",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "ربعان في النصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a43",
+          "type": "tf",
+          "body": "2/3 ÷ 1/3 = 2.",
+          "answer": true,
+          "explain": "ثلثان على ثلث.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a44",
+          "type": "written",
+          "body": "احسب 5/6 ÷ 5/12.",
+          "modelAnswer": "5/6 × 12/5 = 2.",
+          "explain": "نضرب في المقلوب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-decint",
+      "lessonId": "les-g5m1-decint",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب كسر عشري في عدد صحيح",
+      "questions": [
+        {
+          "id": "qg5b11",
+          "type": "mcq",
+          "body": "2.5 × 4 =",
+          "choices": [
+            "10",
+            "1.0",
+            "100",
+            "8.5"
+          ],
+          "answer": 0,
+          "explain": "25 × 4 = 100 ومنزلة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b12",
+          "type": "mcq",
+          "body": "0.36 × 5 =",
+          "choices": [
+            "1.8",
+            "18",
+            "0.18",
+            "3.65"
+          ],
+          "answer": 0,
+          "explain": "36 × 5 = 180 ومنزلتان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg5b13",
+          "type": "tf",
+          "body": "0.3 × 7 = 2.1.",
+          "answer": true,
+          "explain": "3 × 7 = 21.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b14",
+          "type": "written",
+          "body": "اشترى أحمد 3 أقلام بسعر 1.75 دينار للقلم. كم دفع؟",
+          "modelAnswer": "3 × 1.75 = 5.25 دينار.",
+          "explain": "نضرب ونضع الفاصلة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-decdec",
+      "lessonId": "les-g5m1-decdec",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب كسرين عشريين",
+      "questions": [
+        {
+          "id": "qg5b21",
+          "type": "mcq",
+          "body": "1.2 × 0.3 =",
+          "choices": [
+            "0.36",
+            "36",
+            "3.6",
+            "0.036"
+          ],
+          "answer": 0,
+          "explain": "12×3 ومنزلتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b22",
+          "type": "mcq",
+          "body": "2.5 × 1.5 =",
+          "choices": [
+            "4",
+            "37.5",
+            "3.75",
+            "3.5"
+          ],
+          "answer": 2,
+          "explain": "25×15=375 ومنزلتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b23",
+          "type": "tf",
+          "body": "0.5 × 0.5 = 0.25.",
+          "answer": true,
+          "explain": "5×5 ومنزلتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b24",
+          "type": "written",
+          "body": "احسب 0.4 × 0.6.",
+          "modelAnswer": "الناتج 0.24.",
+          "explain": "4×6=24 ومنزلتان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-decdiv",
+      "lessonId": "les-g5m1-decdiv",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: قسمة الكسور العشرية",
+      "questions": [
+        {
+          "id": "qg5b31",
+          "type": "mcq",
+          "body": "7.5 ÷ 5 =",
+          "choices": [
+            "0.15",
+            "1.5",
+            "2.5",
+            "15"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 75 ÷ 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b32",
+          "type": "mcq",
+          "body": "6 ÷ 0.5 =",
+          "choices": [
+            "1.2",
+            "3",
+            "30",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 60 ÷ 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg5b33",
+          "type": "tf",
+          "body": "9 ÷ 0.3 = 30.",
+          "answer": true,
+          "explain": "الحساب: 90 ÷ 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b34",
+          "type": "written",
+          "body": "احسب 2.4 ÷ 0.6.",
+          "modelAnswer": "24 ÷ 6 = 4.",
+          "explain": "نضرب العددين في 10.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-tri",
+      "lessonId": "les-g5m1-tri",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: أنواع المثلثات",
+      "questions": [
+        {
+          "id": "qg5c11",
+          "type": "mcq",
+          "body": "مثلث فيه زاوية 100°:",
+          "choices": [
+            "حاد الزوايا",
+            "قائم",
+            "متطابق الأضلاع",
+            "منفرج الزاوية"
+          ],
+          "answer": 3,
+          "explain": "أكبر من 90°.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c12",
+          "type": "mcq",
+          "body": "مثلث أضلاعه 5,5,8:",
+          "choices": [
+            "متطابق الأضلاع",
+            "متطابق الضلعين",
+            "مختلف الأضلاع",
+            "قائم"
+          ],
+          "answer": 1,
+          "explain": "ضلعان متساويان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c13",
+          "type": "tf",
+          "body": "زوايا المثلث متطابق الأضلاع 60° لكل منها.",
+          "answer": true,
+          "explain": "الحساب: 180 ÷ 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c14",
+          "type": "written",
+          "body": "زاويتان 45° و45°. ما نوع المثلث؟",
+          "modelAnswer": "الثالثة 90° فهو قائم الزاوية ومتطابق الضلعين.",
+          "explain": "الحساب: 180 - 90.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-units",
+      "lessonId": "les-g5m1-units",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: وحدات المساحة",
+      "questions": [
+        {
+          "id": "qg5c21",
+          "type": "mcq",
+          "body": "1 م² =",
+          "choices": [
+            "1000 سم²",
+            "100 سم²",
+            "1000000 سم²",
+            "10000 سم²"
+          ],
+          "answer": 3,
+          "explain": "100 × 100.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c22",
+          "type": "mcq",
+          "body": "3 دونم =",
+          "choices": [
+            "30 م²",
+            "300 م²",
+            "3000 م²",
+            "30000 م²"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 3 × 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c23",
+          "type": "tf",
+          "body": "1 دونم = 1000 م².",
+          "answer": true,
+          "explain": "وحدة محلية معروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c24",
+          "type": "written",
+          "body": "حول 5 م² إلى سم².",
+          "modelAnswer": "5 × 10000 = 50000 سم².",
+          "explain": "نضرب في 10000.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-net",
+      "lessonId": "les-g5m1-net",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: شبكة المكعب ومتوازي المستطيلات والمساحة الجانبية والكلية",
+      "questions": [
+        {
+          "id": "qg5c31",
+          "type": "mcq",
+          "body": "مكعب ضلعه 2: المساحة الكلية",
+          "choices": [
+            "24",
+            "16",
+            "12",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 6 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c32",
+          "type": "mcq",
+          "body": "متوازي أبعاده 5 و3 و4 (قاعدة 5×3 وارتفاع 4): الجانبية",
+          "choices": [
+            "64",
+            "60",
+            "94",
+            "30"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 16 × 4.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg5c33",
+          "type": "tf",
+          "body": "للمكعب ستة أوجه متطابقة.",
+          "answer": true,
+          "explain": "كلها مربعات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c34",
+          "type": "written",
+          "body": "احسب المساحة الكلية لمكعب ضلعه 3.",
+          "modelAnswer": "6 × 9 = 54 وحدة مربعة.",
+          "explain": "للمكعب ستة أوجه.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-freq",
+      "lessonId": "les-g5m1-freq",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الجداول التكرارية",
+      "questions": [
+        {
+          "id": "qg5d11",
+          "type": "mcq",
+          "body": "تكرار القيمة 5 في 5،7،5،8،7،5:",
+          "choices": [
+            "6",
+            "3",
+            "2",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "ظهرت ثلاث مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5d12",
+          "type": "mcq",
+          "body": "مجموع التكرارات:",
+          "choices": [
+            "8",
+            "5",
+            "6",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "عدد البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5d13",
+          "type": "tf",
+          "body": "مجموع التكرارات يساوي عدد البيانات.",
+          "answer": true,
+          "explain": "هذا هو التعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5d14",
+          "type": "written",
+          "body": "نظم البيانات 2،3،2،2،3،4 في جدول تكراري.",
+          "modelAnswer": "2 ثلاث مرات و3 مرتان و4 مرة واحدة والمجموع 6.",
+          "explain": "نعد كل قيمة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g5m1-bar",
+      "lessonId": "les-g5m1-bar",
+      "topicId": "top-g5m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: تمثيل البيانات بالأعمدة والخطوط",
+      "questions": [
+        {
+          "id": "qg5d21",
+          "type": "mcq",
+          "body": "تمثيل مناسب لتغير الحرارة خلال أسبوع:",
+          "choices": [
+            "الخطوط",
+            "لا شيء",
+            "الأعمدة الدائرية",
+            "جدول"
+          ],
+          "answer": 0,
+          "explain": "تغير مع الزمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5d22",
+          "type": "tf",
+          "body": "ارتفاع العمود يساوي التكرار.",
+          "answer": true,
+          "explain": "بتدريج منتظم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5d23",
+          "type": "written",
+          "body": "متى نفضل الخطوط على الأعمدة؟",
+          "modelAnswer": "حين نريد إظهار تغير القيمة عبر الزمن.",
+          "explain": "الخط يبين الاتجاه.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
