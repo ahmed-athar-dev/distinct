@@ -324,6 +324,7 @@ export function boot(active) {
   add('meta', { name: 'mobile-web-app-capable', content: 'yes' });
   add('meta', { name: 'apple-mobile-web-app-capable', content: 'yes' });
   add('meta', { name: 'apple-mobile-web-app-title', content: 'Distinct' });
+  add('link', { rel: 'apple-touch-icon', href: 'assets/img/apple-touch-icon.png' });
 })();
 
 // تسجيل Service Worker للعمل دون اتصال
