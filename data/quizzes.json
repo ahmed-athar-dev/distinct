@@ -89491,6 +89491,810 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-la-gauss",
+      "lessonId": "les-la-gauss",
+      "topicId": "top-la-1",
+      "subjectId": "subj-linalg",
+      "title": "اختبار: طريقة غاوس لحل الأنظمة الخطية",
+      "questions": [
+        {
+          "id": "qla11",
+          "type": "mcq",
+          "body": "حل x + y = 3 و 2x - y = 0:",
+          "choices": [
+            "x=0, y=3",
+            "x=3, y=0",
+            "x=2, y=1",
+            "x=1, y=2"
+          ],
+          "answer": 3,
+          "explain": "بالجمع 3x = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla12",
+          "type": "mcq",
+          "body": "أي عملية لا تغير حل النظام؟",
+          "choices": [
+            "ضرب معادلة بصفر",
+            "إضافة مضاعف معادلة إلى أخرى",
+            "حذف معادلة",
+            "تغيير ثابت"
+          ],
+          "answer": 1,
+          "explain": "من العمليات الصفية المسموحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla13",
+          "type": "mcq",
+          "body": "عدد حلول النظام الخطي الممكنة:",
+          "choices": [
+            "واحد فقط",
+            "ثلاثة",
+            "صفر أو واحد أو لا نهاية",
+            "اثنان"
+          ],
+          "answer": 2,
+          "explain": "ثلاث حالات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qla14",
+          "type": "tf",
+          "body": "ضرب معادلة بالعدد صفر عملية صفية مسموحة.",
+          "answer": false,
+          "explain": "يجب أن يكون العدد غير صفري.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla15",
+          "type": "written",
+          "body": "حل: 2x + y = 5 و x - y = 1.",
+          "modelAnswer": "بالجمع 3x = 6 فتكون x = 2 ثم y = 1.",
+          "explain": "طريقة الحذف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-la-matmul",
+      "lessonId": "les-la-matmul",
+      "topicId": "top-la-1",
+      "subjectId": "subj-linalg",
+      "title": "اختبار: ضرب المصفوفات",
+      "questions": [
+        {
+          "id": "qla21",
+          "type": "mcq",
+          "body": "إذا A=[[1,2],[3,4]] و B=[[0,1],[1,0]] فإن AB:",
+          "choices": [
+            "[[0,2],[3,0]]",
+            "[[1,2],[3,4]]",
+            "[[3,4],[1,2]]",
+            "[[2,1],[4,3]]"
+          ],
+          "answer": 3,
+          "explain": "ضرب الصفوف بالأعمدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla22",
+          "type": "mcq",
+          "body": "BA في المثال نفسه:",
+          "choices": [
+            "[[3,4],[1,2]]",
+            "[[0,0],[0,0]]",
+            "[[2,1],[4,3]]",
+            "[[1,0],[0,1]]"
+          ],
+          "answer": 0,
+          "explain": "BA يبدل صفي A.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla23",
+          "type": "mcq",
+          "body": "شرط تعريف AB:",
+          "choices": [
+            "كلاهما مربعتان",
+            "صفوف A = صفوف B",
+            "أعمدة A = صفوف B",
+            "تساوي العناصر"
+          ],
+          "answer": 2,
+          "explain": "حتى يتطابق الجمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "qla24",
+          "type": "tf",
+          "body": "ضرب المصفوفات تبادلي دائمًا.",
+          "answer": false,
+          "explain": "AB وBA مختلفتان في المثال.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla25",
+          "type": "written",
+          "body": "احسب [[1,0],[0,1]] × [[5,6],[7,8]].",
+          "modelAnswer": "تبقى المصفوفة [[5,6],[7,8]] لأن الأولى مصفوفة الوحدة.",
+          "explain": "خاصية المحايد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-la-det-eigen",
+      "lessonId": "les-la-det-eigen",
+      "topicId": "top-la-1",
+      "subjectId": "subj-linalg",
+      "title": "اختبار: المحدد والقيم الذاتية لمصفوفة 2×2",
+      "questions": [
+        {
+          "id": "qla31",
+          "type": "mcq",
+          "body": "محدد [[2,1],[1,2]]:",
+          "choices": [
+            "0",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "2×2 - 1×1 = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla32",
+          "type": "mcq",
+          "body": "القيمتان الذاتيتان للمصفوفة [[2,1],[1,2]]:",
+          "choices": [
+            "1 و2",
+            "2 و2",
+            "0 و4",
+            "1 و3"
+          ],
+          "answer": 3,
+          "explain": "λ² - 4λ + 3 = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla33",
+          "type": "mcq",
+          "body": "المصفوفة ذات المحدد الصفري:",
+          "choices": [
+            "قطرية فقط",
+            "لها معكوس دائمًا",
+            "وحدة",
+            "ليس لها معكوس"
+          ],
+          "answer": 3,
+          "explain": "شرط القلب محدد غير صفري.",
+          "difficulty": 2
+        },
+        {
+          "id": "qla34",
+          "type": "tf",
+          "body": "مجموع القيم الذاتية يساوي أثر المصفوفة.",
+          "answer": true,
+          "explain": "هنا 1+3=4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qla35",
+          "type": "written",
+          "body": "احسب محدد [[3,2],[1,4]] وهل لها معكوس؟",
+          "modelAnswer": "12-2=10 وهو غير صفري فلها معكوس.",
+          "explain": "تطبيق ad-bc.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-logic",
+      "lessonId": "les-dm-logic",
+      "topicId": "top-dm-1",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: القضايا المنطقية وجداول الصدق",
+      "questions": [
+        {
+          "id": "qdm11",
+          "type": "mcq",
+          "body": "متى تكون p→q خاطئة؟",
+          "choices": [
+            "كلاهما خاطئة",
+            "كلاهما صحيحة",
+            "p صحيحة وq خاطئة",
+            "p خاطئة وq صحيحة"
+          ],
+          "answer": 2,
+          "explain": "الحالة الوحيدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm12",
+          "type": "mcq",
+          "body": "تكافئ ¬(p∧q):",
+          "choices": [
+            "¬p∧¬q",
+            "¬p∨¬q",
+            "p→q",
+            "p∨q"
+          ],
+          "answer": 1,
+          "explain": "قانون دي مورغان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm13",
+          "type": "mcq",
+          "body": "عدد صفوف جدول صدق لثلاث قضايا:",
+          "choices": [
+            "8",
+            "9",
+            "6",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "2×2×2 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm14",
+          "type": "tf",
+          "body": "p∨q خاطئة فقط عند خطأ p وq معًا.",
+          "answer": true,
+          "explain": "تعريف الفصل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm15",
+          "type": "written",
+          "body": "أنشئ جدول صدق لـ p∧q.",
+          "modelAnswer": "الصفوف: (ص،ص) ص، (ص،خ) خ، (خ،ص) خ، (خ،خ) خ.",
+          "explain": "أربع حالات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-counting",
+      "lessonId": "les-dm-counting",
+      "topicId": "top-dm-1",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: العد: التباديل والتوافيق",
+      "questions": [
+        {
+          "id": "qdm21",
+          "type": "mcq",
+          "body": "عدد طرق ترتيب 5 كتب:",
+          "choices": [
+            "120",
+            "60",
+            "10",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 5! = 120.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm22",
+          "type": "mcq",
+          "body": "C(5,2) تساوي:",
+          "choices": [
+            "25",
+            "20",
+            "10",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "120/(2×6) = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm23",
+          "type": "mcq",
+          "body": "P(5,2) تساوي:",
+          "choices": [
+            "20",
+            "25",
+            "10",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 5×4 = 20.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm24",
+          "type": "tf",
+          "body": "C(n,r) = C(n,n-r).",
+          "answer": true,
+          "explain": "اختيار r مثل ترك n-r.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm25",
+          "type": "written",
+          "body": "بكم طريقة تختار لجنة من 3 من بين 6 طلاب؟",
+          "modelAnswer": "C(6,3) = 6!/(3!3!) = 20.",
+          "explain": "اختيار بلا ترتيب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-induction",
+      "lessonId": "les-dm-induction",
+      "topicId": "top-dm-1",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: الاستقراء الرياضي",
+      "questions": [
+        {
+          "id": "qdm31",
+          "type": "mcq",
+          "body": "خطوتا الاستقراء:",
+          "choices": [
+            "الأساس والخطوة الاستقرائية",
+            "التعويض والحذف",
+            "التجريب",
+            "الفرض والنتيجة فقط"
+          ],
+          "answer": 0,
+          "explain": "الخطوتان المعتمدتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm32",
+          "type": "mcq",
+          "body": "1+2+...+10 تساوي:",
+          "choices": [
+            "100",
+            "45",
+            "50",
+            "55"
+          ],
+          "answer": 3,
+          "explain": "10×11/2 = 55.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm33",
+          "type": "mcq",
+          "body": "في الخطوة الاستقرائية نثبت صحة:",
+          "choices": [
+            "k فقط",
+            "n-1",
+            "1 فقط",
+            "k+1 بافتراض k"
+          ],
+          "answer": 3,
+          "explain": "ننتقل من k إلى k+1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm34",
+          "type": "tf",
+          "body": "يكفي التحقق من أول عدد لإثبات العبارة لكل n.",
+          "answer": false,
+          "explain": "لا بد من الخطوة الاستقرائية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm35",
+          "type": "written",
+          "body": "تحقق من الأساس لعبارة 1+3+...+(2n-1)=n².",
+          "modelAnswer": "عند n=1: الطرف الأيسر 1 والأيمن 1²=1 فهي صحيحة.",
+          "explain": "خطوة الأساس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-divide",
+      "lessonId": "les-alg-divide",
+      "topicId": "top-alg-1",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: القسمة والحل والتعاقبات",
+      "questions": [
+        {
+          "id": "qal11",
+          "type": "mcq",
+          "body": "حل T(n)=2T(n/2)+n:",
+          "choices": [
+            "O(n²)",
+            "O(n log n)",
+            "O(log n)",
+            "O(n)"
+          ],
+          "answer": 1,
+          "explain": "log n مستوى وكل مستوى n.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal12",
+          "type": "mcq",
+          "body": "حل T(n)=T(n/2)+1:",
+          "choices": [
+            "O(log n)",
+            "O(1)",
+            "O(n)",
+            "O(n log n)"
+          ],
+          "answer": 0,
+          "explain": "نصف الحجم كل مرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal13",
+          "type": "mcq",
+          "body": "log₂ 8 تساوي:",
+          "choices": [
+            "3",
+            "2",
+            "4",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2³ = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qal14",
+          "type": "tf",
+          "body": "الفرز بالدمج يستخدم أسلوب القسمة والحل.",
+          "answer": true,
+          "explain": "ينصف ثم يدمج.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal15",
+          "type": "written",
+          "body": "حلل زمن البحث الثنائي باستخدام تعاقب.",
+          "modelAnswer": "في كل خطوة ينصف المدى وبعمل ثابت: T(n)=T(n/2)+1 فالزمن O(log n).",
+          "explain": "حل التعاقب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-greedy",
+      "lessonId": "les-alg-greedy",
+      "topicId": "top-alg-1",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: الخوارزميات الجشعة: جدولة الأنشطة",
+      "questions": [
+        {
+          "id": "qal21",
+          "type": "mcq",
+          "body": "معيار ترتيب الأنشطة في الخوارزمية الجشعة:",
+          "choices": [
+            "الطول",
+            "الاسم",
+            "وقت الانتهاء",
+            "وقت البدء"
+          ],
+          "answer": 2,
+          "explain": "يترك أكبر وقت للباقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal22",
+          "type": "mcq",
+          "body": "الأنشطة المختارة من (1,3),(2,5),(4,6),(6,8):",
+          "choices": [
+            "2",
+            "3 أنشطة",
+            "4",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "(1,3) و(4,6) و(6,8).",
+          "difficulty": 1
+        },
+        {
+          "id": "qal23",
+          "type": "mcq",
+          "body": "زمن الخوارزمية بعد الفرز بسبب الفرز:",
+          "choices": [
+            "O(1)",
+            "O(n²)",
+            "O(n log n)",
+            "O(2ⁿ)"
+          ],
+          "answer": 2,
+          "explain": "الفرز يهيمن.",
+          "difficulty": 2
+        },
+        {
+          "id": "qal24",
+          "type": "tf",
+          "body": "الجشع يختار في كل خطوة أفضل خيار محلي.",
+          "answer": true,
+          "explain": "هذا هو تعريفه في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal25",
+          "type": "written",
+          "body": "اختر الأنشطة (0,2),(1,3),(2,4),(3,5).",
+          "modelAnswer": "نختار (0,2) ثم نتجاوز (1,3) ثم نختار (2,4) ونتجاوز (3,5) لأنه يبدأ قبل 4، فالناتج نشاطان.",
+          "explain": "أقصى عدد ممكن هو اثنان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-dp",
+      "lessonId": "les-alg-dp",
+      "topicId": "top-alg-1",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: البرمجة الديناميكية: فيبوناتشي والتذكر",
+      "questions": [
+        {
+          "id": "qal31",
+          "type": "mcq",
+          "body": "F(10) تساوي:",
+          "choices": [
+            "34",
+            "89",
+            "45",
+            "55"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 34 + 21.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal32",
+          "type": "mcq",
+          "body": "زمن حساب F(n) بالتذكر:",
+          "choices": [
+            "O(n²)",
+            "O(log log n)",
+            "O(n)",
+            "O(2ⁿ)"
+          ],
+          "answer": 2,
+          "explain": "كل قيمة مرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal33",
+          "type": "mcq",
+          "body": "المشكلة في العودية البسيطة لفيبوناتشي:",
+          "choices": [
+            "لا تنتهي",
+            "لا تعطي نتيجة",
+            "تعيد حساب المسائل نفسها",
+            "تحتاج حلقة"
+          ],
+          "answer": 2,
+          "explain": "تكرار الحسابات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qal34",
+          "type": "tf",
+          "body": "التذكر يخزن نتائج المسائل الفرعية.",
+          "answer": true,
+          "explain": "لتجنب إعادة الحساب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qal35",
+          "type": "written",
+          "body": "احسب F(7) بالتتابع.",
+          "modelAnswer": "0,1,1,2,3,5,8,13 فتكون F(7)=13.",
+          "explain": "جمع السابقين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-st-center",
+      "lessonId": "les-st-center",
+      "topicId": "top-st-1",
+      "subjectId": "subj-stats",
+      "title": "اختبار: مقاييس المركز: المتوسط والوسيط والمنوال",
+      "questions": [
+        {
+          "id": "qst11",
+          "type": "mcq",
+          "body": "متوسط 2,4,4,4,5,5,7,9:",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "4.5"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 40 ÷ 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst12",
+          "type": "mcq",
+          "body": "وسيط البيانات نفسها:",
+          "choices": [
+            "4.5",
+            "5.5",
+            "5",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "الحساب: (4+5)/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst13",
+          "type": "mcq",
+          "body": "منوال البيانات نفسها:",
+          "choices": [
+            "5",
+            "9",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "تكرر 4 ثلاث مرات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst14",
+          "type": "tf",
+          "body": "الوسيط أقل تأثرًا بالقيم الشاذة من المتوسط.",
+          "answer": true,
+          "explain": "لا يتغير كثيرًا بقيمة متطرفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst15",
+          "type": "written",
+          "body": "احسب متوسط ووسيط 1,2,3,4,100.",
+          "modelAnswer": "المتوسط 110÷5=22 والوسيط 3؛ القيمة 100 شاذة ترفع المتوسط.",
+          "explain": "مقارنة المقياسين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-st-spread",
+      "lessonId": "les-st-spread",
+      "topicId": "top-st-1",
+      "subjectId": "subj-stats",
+      "title": "اختبار: مقاييس التشتت: التباين والانحراف المعياري",
+      "questions": [
+        {
+          "id": "qst21",
+          "type": "mcq",
+          "body": "الانحراف المعياري للبيانات 2,4,4,4,5,5,7,9 (مجتمع):",
+          "choices": [
+            "4",
+            "2",
+            "3",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "الجذر التربيعي للتباين 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst22",
+          "type": "mcq",
+          "body": "تباين البيانات نفسها:",
+          "choices": [
+            "32",
+            "4",
+            "5",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 32 ÷ 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst23",
+          "type": "mcq",
+          "body": "مدى البيانات نفسها:",
+          "choices": [
+            "9",
+            "5",
+            "7",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 9 - 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst24",
+          "type": "tf",
+          "body": "الانحراف المعياري هو الجذر التربيعي للتباين.",
+          "answer": true,
+          "explain": "هذا هو تعريفه في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst25",
+          "type": "written",
+          "body": "احسب الانحراف المعياري (مجتمع) للقيم 1,3,5.",
+          "modelAnswer": "المتوسط 3 والمربعات 4,0,4 مجموعها 8، التباين 8/3، σ≈1.63.",
+          "explain": "تطبيق الخطوات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-st-normal",
+      "lessonId": "les-st-normal",
+      "topicId": "top-st-1",
+      "subjectId": "subj-stats",
+      "title": "اختبار: التوزيع الطبيعي والدرجة المعيارية",
+      "questions": [
+        {
+          "id": "qst31",
+          "type": "mcq",
+          "body": "z للقيمة 85 عند μ=70 و σ=10:",
+          "choices": [
+            "15",
+            "0.15",
+            "-1.5",
+            "1.5"
+          ],
+          "answer": 3,
+          "explain": "(85-70)/10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst32",
+          "type": "mcq",
+          "body": "نسبة القيم ضمن σ واحد عن المتوسط:",
+          "choices": [
+            "نحو 68%",
+            "نحو 99.7%",
+            "نحو 95%",
+            "نحو 50%"
+          ],
+          "answer": 0,
+          "explain": "القاعدة التجريبية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst33",
+          "type": "mcq",
+          "body": "z للقيمة 60 عند μ=70 و σ=10:",
+          "choices": [
+            "10",
+            "-1",
+            "1",
+            "-10"
+          ],
+          "answer": 1,
+          "explain": "(60-70)/10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qst34",
+          "type": "tf",
+          "body": "المنحنى الطبيعي متماثل حول المتوسط.",
+          "answer": true,
+          "explain": "شكل الجرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qst35",
+          "type": "written",
+          "body": "إذا كان μ=100 و σ=15 فما z للقيمة 130؟",
+          "modelAnswer": "z=(130-100)/15=2، أي قيمة تبعد σ اثنين فوق المتوسط.",
+          "explain": "حساب الدرجة المعيارية.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
