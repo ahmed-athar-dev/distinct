@@ -95374,6 +95374,684 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g3m1-n9999",
+      "lessonId": "les-g3m1-n9999",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الأعداد ضمن 9999",
+      "questions": [
+        {
+          "id": "qg3a11",
+          "type": "mcq",
+          "body": "الصورة الموسعة للعدد 3125:",
+          "choices": [
+            "300 + 100 + 20 + 5",
+            "3000 + 1000 + 20 + 5",
+            "3000 + 100 + 20 + 5",
+            "3000 + 10 + 2 + 5"
+          ],
+          "answer": 2,
+          "explain": "ثلاثة آلاف ومئة وعشرون وخمسة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a12",
+          "type": "mcq",
+          "body": "العدد بعد 9999:",
+          "choices": [
+            "9990",
+            "99999",
+            "10000",
+            "10999"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 9999 + 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a13",
+          "type": "tf",
+          "body": "1000 يساوي عشر مئات.",
+          "answer": true,
+          "explain": "الحساب: 10 × 100.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a14",
+          "type": "written",
+          "body": "حلل العدد 6048.",
+          "modelAnswer": "6048 = 6000 + 40 + 8.",
+          "explain": "لا مئات فيه.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-place",
+      "lessonId": "les-g3m1-place",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: القيمة المنزلية ضمن 9999",
+      "questions": [
+        {
+          "id": "qg3a21",
+          "type": "mcq",
+          "body": "قيمة الرقم 7 في 5738:",
+          "choices": [
+            "7000",
+            "70",
+            "700",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "خانة المئات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a22",
+          "type": "mcq",
+          "body": "قيمة 8 في 8120:",
+          "choices": [
+            "800",
+            "80",
+            "8",
+            "8000"
+          ],
+          "answer": 3,
+          "explain": "خانة الآلاف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a23",
+          "type": "tf",
+          "body": "قيمة 3 في 5738 تساوي 30.",
+          "answer": true,
+          "explain": "خانة العشرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a24",
+          "type": "written",
+          "body": "اذكر قيمة كل رقم في 9206.",
+          "modelAnswer": "9 = 9000 و2 = 200 و0 = 0 و6 = 6.",
+          "explain": "الصفر قيمته صفر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-compare",
+      "lessonId": "les-g3m1-compare",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مقارنة الأعداد ضمن 9999",
+      "questions": [
+        {
+          "id": "qg3a31",
+          "type": "mcq",
+          "body": "أي علامة؟ 5230 ... 4999",
+          "choices": [
+            ">",
+            "+",
+            "=",
+            "<"
+          ],
+          "answer": 0,
+          "explain": "5 آلاف أكبر من 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a32",
+          "type": "mcq",
+          "body": "الأصغر:",
+          "choices": [
+            "3999",
+            "4010",
+            "4001",
+            "4100"
+          ],
+          "answer": 0,
+          "explain": "الحساب: آلافه 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a33",
+          "type": "tf",
+          "body": "6345 < 6387.",
+          "answer": true,
+          "explain": "العشرات 4 < 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a34",
+          "type": "written",
+          "body": "رتب تصاعديًا: 4521 و4251 و5421 و4512.",
+          "modelAnswer": "4251 ثم 4512 ثم 4521 ثم 5421.",
+          "explain": "نقارن الخانات بالترتيب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-round",
+      "lessonId": "les-g3m1-round",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: التقريب",
+      "questions": [
+        {
+          "id": "qg3a41",
+          "type": "mcq",
+          "body": "تقريب 47 إلى أقرب عشرة:",
+          "choices": [
+            "60",
+            "40",
+            "45",
+            "50"
+          ],
+          "answer": 3,
+          "explain": "7 أكبر من 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a42",
+          "type": "mcq",
+          "body": "تقريب 349 إلى أقرب مئة:",
+          "choices": [
+            "340",
+            "400",
+            "350",
+            "300"
+          ],
+          "answer": 3,
+          "explain": "4 أقل من 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a43",
+          "type": "mcq",
+          "body": "تقريب 1865 إلى أقرب ألف:",
+          "choices": [
+            "1000",
+            "2000",
+            "1900",
+            "1800"
+          ],
+          "answer": 1,
+          "explain": "8 أكبر من 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3a44",
+          "type": "tf",
+          "body": "تقريب 43 إلى أقرب عشرة هو 40.",
+          "answer": true,
+          "explain": "3 أقل من 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3a45",
+          "type": "written",
+          "body": "قرب 2650 إلى أقرب مئة ثم إلى أقرب ألف.",
+          "modelAnswer": "2700 ثم 3000.",
+          "explain": "نقرأ الرقم الذي يلي منزلة التقريب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-add",
+      "lessonId": "les-g3m1-add",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: جمع عددين ضمن 9999 دون حمل ومع الحمل",
+      "questions": [
+        {
+          "id": "qg3b11",
+          "type": "mcq",
+          "body": "2314 + 4251 =",
+          "choices": [
+            "6665",
+            "6565",
+            "6555",
+            "5565"
+          ],
+          "answer": 1,
+          "explain": "خانة بخانة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3b12",
+          "type": "mcq",
+          "body": "3768 + 2459 =",
+          "choices": [
+            "7227",
+            "6217",
+            "5227",
+            "6227"
+          ],
+          "answer": 3,
+          "explain": "حمل ثلاث مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3b13",
+          "type": "tf",
+          "body": "1999 + 1 = 2000.",
+          "answer": true,
+          "explain": "نحمل في كل الخانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3b14",
+          "type": "written",
+          "body": "احسب 4875 + 3568.",
+          "modelAnswer": "4875 + 3568 = 8443.",
+          "explain": "5+8=13 فنكتب 3 ونحمل 1، وهكذا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-sub",
+      "lessonId": "les-g3m1-sub",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: طرح عددين ضمن 9999 دون استلاف ومع الاستلاف",
+      "questions": [
+        {
+          "id": "qg3b21",
+          "type": "mcq",
+          "body": "7586 - 3243 =",
+          "choices": [
+            "10829",
+            "4443",
+            "4343",
+            "4333"
+          ],
+          "answer": 2,
+          "explain": "بلا استلاف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3b22",
+          "type": "mcq",
+          "body": "5003 - 1258 =",
+          "choices": [
+            "4255",
+            "3845",
+            "3755",
+            "3745"
+          ],
+          "answer": 3,
+          "explain": "نتحقق 3745+1258=5003.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg3b23",
+          "type": "mcq",
+          "body": "4000 - 1 =",
+          "choices": [
+            "3999",
+            "3000",
+            "3900",
+            "4001"
+          ],
+          "answer": 0,
+          "explain": "نستلف من الآلاف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3b24",
+          "type": "tf",
+          "body": "8000 - 3 = 7997.",
+          "answer": true,
+          "explain": "الحساب: 8000 - 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3b25",
+          "type": "written",
+          "body": "احسب 6240 - 2815 وتحقق بالجمع.",
+          "modelAnswer": "6240 - 2815 = 3425 ونتحقق 3425 + 2815 = 6240.",
+          "explain": "نستلف عند الحاجة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-n99999",
+      "lessonId": "les-g3m1-n99999",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الأعداد ضمن 99999",
+      "questions": [
+        {
+          "id": "qg3c11",
+          "type": "mcq",
+          "body": "الصورة الموسعة للعدد 35012:",
+          "choices": [
+            "3000 + 500 + 10 + 2",
+            "35000 + 120",
+            "30000 + 5000 + 10 + 2",
+            "30000 + 5000 + 100 + 2"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 30000 + 5000 + 10 + 2. لا مئات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3c12",
+          "type": "mcq",
+          "body": "العدد بعد 99999:",
+          "choices": [
+            "10000",
+            "99999 + 9",
+            "99990",
+            "100000"
+          ],
+          "answer": 3,
+          "explain": "نضيف 1 إلى العدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3c13",
+          "type": "mcq",
+          "body": "أي علامة؟ 46258 ... 46285",
+          "choices": [
+            "=",
+            ">",
+            "+",
+            "<"
+          ],
+          "answer": 3,
+          "explain": "العشرات 5 < 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3c14",
+          "type": "tf",
+          "body": "قيمة 4 في 46258 تساوي 40000.",
+          "answer": true,
+          "explain": "خانة عشرات الألوف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3c15",
+          "type": "written",
+          "body": "رتب تنازليًا: 52310 و52130 و25310.",
+          "modelAnswer": "52310 ثم 52130 ثم 25310.",
+          "explain": "نقارن من الخانة الأعلى.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-ray",
+      "lessonId": "les-g3m1-ray",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الشعاع والمستقيم",
+      "questions": [
+        {
+          "id": "qg3d11",
+          "type": "mcq",
+          "body": "له نقطة بداية ويمتد في اتجاه واحد:",
+          "choices": [
+            "القطعة",
+            "المستقيم",
+            "النقطة",
+            "الشعاع"
+          ],
+          "answer": 3,
+          "explain": "تعريف الشعاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d12",
+          "type": "mcq",
+          "body": "مستقيمان لا يلتقيان:",
+          "choices": [
+            "متقاطعان",
+            "متوازيان",
+            "قطعتان",
+            "شعاعان"
+          ],
+          "answer": 1,
+          "explain": "المستقيمان متوازيان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d13",
+          "type": "tf",
+          "body": "للقطعة المستقيمة طرفان.",
+          "answer": true,
+          "explain": "بداية ونهاية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d14",
+          "type": "written",
+          "body": "اذكر الفرق بين الشعاع والمستقيم.",
+          "modelAnswer": "الشعاع له بداية ويمتد في اتجاه واحد، والمستقيم يمتد في الاتجاهين بلا بداية.",
+          "explain": "نقارن الامتداد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-angle",
+      "lessonId": "les-g3m1-angle",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الزاوية وأنواعها",
+      "questions": [
+        {
+          "id": "qg3d21",
+          "type": "mcq",
+          "body": "زاوية قياسها 120°:",
+          "choices": [
+            "منفرجة",
+            "قائمة",
+            "حادة",
+            "مستقيمة"
+          ],
+          "answer": 0,
+          "explain": "بين 90 و180.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d22",
+          "type": "mcq",
+          "body": "زاوية قياسها 30°:",
+          "choices": [
+            "مستقيمة",
+            "قائمة",
+            "حادة",
+            "منفرجة"
+          ],
+          "answer": 2,
+          "explain": "أقل من 90.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d23",
+          "type": "mcq",
+          "body": "زاوية القائمة:",
+          "choices": [
+            "60°",
+            "45°",
+            "180°",
+            "90°"
+          ],
+          "answer": 3,
+          "explain": "ركن الورقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d24",
+          "type": "tf",
+          "body": "الزاوية المنفرجة أكبر من 90°.",
+          "answer": true,
+          "explain": "وأقل من 180°.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d25",
+          "type": "written",
+          "body": "صنف الزوايا 25° و90° و150°.",
+          "modelAnswer": "25° حادة و90° قائمة و150° منفرجة.",
+          "explain": "نقارن بـ 90°.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-rect",
+      "lessonId": "les-g3m1-rect",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المستطيل والمربع",
+      "questions": [
+        {
+          "id": "qg3d31",
+          "type": "mcq",
+          "body": "محيط مربع ضلعه 5 سم:",
+          "choices": [
+            "10 سم",
+            "20 سم",
+            "25 سم",
+            "5 سم"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 4 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d32",
+          "type": "mcq",
+          "body": "محيط مستطيل 6 و4:",
+          "choices": [
+            "20",
+            "16",
+            "24",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "2 × (6+4).",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3d33",
+          "type": "tf",
+          "body": "كل مربع مستطيل.",
+          "answer": true,
+          "explain": "له 4 زوايا قائمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d34",
+          "type": "written",
+          "body": "احسب محيط مستطيل طوله 8 سم وعرضه 3 سم.",
+          "modelAnswer": "2 × (8 + 3) = 22 سم.",
+          "explain": "نجمع الأضلاع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-triangle",
+      "lessonId": "les-g3m1-triangle",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المثلث",
+      "questions": [
+        {
+          "id": "qg3d41",
+          "type": "mcq",
+          "body": "مجموع زوايا المثلث:",
+          "choices": [
+            "90°",
+            "100°",
+            "360°",
+            "180°"
+          ],
+          "answer": 3,
+          "explain": "مجموع الزوايا 180°.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d42",
+          "type": "mcq",
+          "body": "محيط مثلث أضلاعه 3 و4 و5:",
+          "choices": [
+            "9",
+            "60",
+            "12",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 3+4+5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d43",
+          "type": "tf",
+          "body": "المثلث القائم فيه زاوية قائمة.",
+          "answer": true,
+          "explain": "هذا هو تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3d44",
+          "type": "written",
+          "body": "زاويتان في مثلث 50° و60°. ما الثالثة؟",
+          "modelAnswer": "180 - 110 = 70°.",
+          "explain": "المجموع دائمًا 180°.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m1-data",
+      "lessonId": "les-g3m1-data",
+      "topicId": "top-g3m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: البيانات وتمثيلها بالصور وبالجداول",
+      "questions": [
+        {
+          "id": "qg3e11",
+          "type": "mcq",
+          "body": "رمز يمثل 2 وأمام بند 5 رموز:",
+          "choices": [
+            "10",
+            "2",
+            "5",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 5 × 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3e12",
+          "type": "tf",
+          "body": "نقرأ مفتاح التمثيل لمعرفة قيمة الرمز.",
+          "answer": true,
+          "explain": "يحدد القيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3e13",
+          "type": "written",
+          "body": "أمام بند 4 رموز وأمام آخر 6 والرمز يمثل 5. ما الفرق؟",
+          "modelAnswer": "20 و30 والفرق 10.",
+          "explain": "نضرب ثم نطرح.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
