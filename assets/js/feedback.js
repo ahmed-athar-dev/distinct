@@ -10,7 +10,7 @@ const KIND_LABELS = {
   general: 'ملاحظة عامة',
 };
 const KIND_HINTS = {
-  tutor: 'سيُرفق آخر سؤال وجواب مع البلاغ تلقائيًا إن وجدا.',
+  tutor: 'يعرض الصندوق آخر سؤال وجواب من محادثتك مع المدرس لتقرر إرفاقهما؛ لا يُرسلان إلا إذا اخترت ذلك بنفسك.',
   content: 'اذكر اسم الدرس أو الاختبار إن أمكن.',
   account: 'اذكر بريد حسابك في النص لنتمكن من مساعدتك. لا تكتب كلمة السر أبدًا.',
   general: '',
@@ -31,6 +31,10 @@ function buildModal() {
     <h2 id="fb-title" style="font-size:20px;margin:0 0 6px">أبلغ عن خطأ</h2>
     <p class="muted small" id="fb-kind" style="margin:0 0 10px"></p>
     <div id="fb-ctx" class="muted small" dir="auto" style="display:none;margin:0 0 10px;padding:10px;border:1px solid var(--border);border-radius:10px;max-height:120px;overflow:auto;white-space:pre-wrap"></div>
+    <label id="fb-ctx-wrap" class="small" style="display:none;align-items:flex-start;gap:8px;margin:0 0 10px;cursor:pointer">
+      <input type="checkbox" id="fb-ctx-ok" style="margin-top:3px">
+      <span>أرفق هذا السؤال والجواب مع البلاغ. يطلع عليهما صاحب المنصة وحده ليصحح الخطأ، ويُحفظان مع البلاغ.</span>
+    </label>
     <textarea id="fb-text" rows="5" maxlength="2000" placeholder="اكتب وصف المشكلة أو الملاحظة…" aria-label="نص البلاغ" style="width:100%;padding:10px 14px;border:1px solid var(--border,#cbd5e1);border-radius:12px;background:var(--card,#fff);color:inherit;font:inherit;resize:vertical"></textarea>
     <p class="muted small" id="fb-hint" style="margin:8px 0 0"></p>
     <div class="row" style="gap:8px;margin-top:12px">
@@ -50,7 +54,9 @@ function buildModal() {
     const btn = bd.querySelector('#fb-send');
     btn.disabled = true;
     stat.textContent = 'يُرسل…';
-    const r = await api.feedback.send(current.kind, text, current.context);
+    const ctxOk = bd.querySelector('#fb-ctx-ok');
+    const contextToSend = (current.pendingContext && ctxOk && ctxOk.checked) ? current.pendingContext : null;
+    const r = await api.feedback.send(current.kind, text, contextToSend);
     btn.disabled = false;
     if (r.status === 200) {
       bd.querySelector('#fb-text').value = '';
@@ -69,19 +75,25 @@ function buildModal() {
 export function openFeedback(kind = 'general', context = null) {
   if (!KIND_LABELS[kind]) kind = 'general';
   if (!bd) buildModal();
-  current = { kind, context: null };
+  current = { kind, pendingContext: null };
   bd.querySelector('#fb-kind').textContent = 'نوع البلاغ: ' + KIND_LABELS[kind];
   bd.querySelector('#fb-hint').textContent = KIND_HINTS[kind] || '';
   const ctxBox = bd.querySelector('#fb-ctx');
+  const ctxWrap = bd.querySelector('#fb-ctx-wrap');
+  const ctxOk = bd.querySelector('#fb-ctx-ok');
   if (context && typeof context === 'object' && (context.question || context.answer)) {
     const q = String(context.question || '').slice(0, 500);
     const a = String(context.answer || '').slice(0, 1500);
     ctxBox.textContent = (q ? 'السؤال: ' + q : '') + (q && a ? '\n' : '') + (a ? 'الجواب: ' + a : '');
     ctxBox.style.display = '';
-    current.context = { question: q, answer: a };
+    ctxWrap.style.display = 'flex';
+    ctxOk.checked = false;
+    current.pendingContext = { question: q, answer: a };
   } else {
     ctxBox.style.display = 'none';
     ctxBox.textContent = '';
+    ctxWrap.style.display = 'none';
+    ctxOk.checked = false;
   }
   bd.querySelector('#fb-text').value = '';
   bd.querySelector('#fb-stat').textContent = '';
