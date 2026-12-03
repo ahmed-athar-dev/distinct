@@ -14359,7 +14359,466 @@
               "icon": "languages",
               "color": "#06B6D4",
               "color2": "#6366F1",
-              "topics": []
+              "topics": [
+                {
+                  "id": "top-englit-grammar",
+                  "name": "الصف الثاني عشر (الأدبي): القواعد",
+                  "lessons": [
+                    {
+                      "id": "les-englit-tenses",
+                      "title": "مراجعة الأزمنة: البسيط والمستمر والتام",
+                      "minutes": 50,
+                      "requires": [],
+                      "summary": "الأزمنة عمود امتحان التوجيهي. المضارع البسيط للعادات والحقائق والجداول: She works in Ramallah. المضارع المستمر لما يجري الآن أو ترتيب قريب: He is leaving tomorrow. المضارع التام have / has + التصريف الثالث يربط الماضي بالحاضر مع for و since و just و yet و already. الماضي التام had + التصريف الثالث لحدث سبق حدثًا ماضيًا: When I arrived, the class had started. المستقبل بـ will أو going to أو المستمر.",
+                      "points": [
+                        "By the time we got there, the film had started: حدث سبق حدثًا ماضيًا.",
+                        "I have known her since 2018: معرفة بدأت في الماضي ومستمرة.",
+                        "She is seeing the doctor at four: ترتيب قريب بالمستمر.",
+                        "Water freezes at zero degrees: حقيقة بالبسيط.",
+                        "Look! It is raining: حدث لحظة الكلام."
+                      ],
+                      "terms": [
+                        {
+                          "t": "present perfect",
+                          "d": "ربط الماضي بالحاضر"
+                        },
+                        {
+                          "t": "past perfect",
+                          "d": "had + التصريف الثالث لحدث أسبق"
+                        },
+                        {
+                          "t": "state verbs",
+                          "d": "أفعال لا تأخذ ing مثل know و believe"
+                        }
+                      ],
+                      "examples": [
+                        "I ___ (know) the answer now → know لأن know فعل ساكن."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-modals",
+                      "title": "الأفعال الناقصة: المعنى والاستخدام",
+                      "minutes": 45,
+                      "requires": [
+                        "les-englit-tenses"
+                      ],
+                      "summary": "الأفعال الناقصة (modals) تسبق المصدر: can للقدرة أو السماح، could ماضيها أو طلب مهذب، must للإلزام أو استنتاج مؤكد، mustn't للمنع، have to لإلزام خارجي، should للنصيحة، may و might للاحتمال، needn't لعدم الضرورة. في الاستنتاج: must يقين (He must be tired)، can't استحالة (It can't be true)، might احتمال ضعيف. الماضي: could have للقدرة غير المستخدمة، should have للوم، must have للاستنتاج الماضي.",
+                      "points": [
+                        "You must wear a seat belt: إلزام قانوني.",
+                        "She must be exhausted: استنتاج مؤكد الآن.",
+                        "It can't be Ali; he is abroad: استحالة منطقية.",
+                        "You should have studied: لوم على الماضي.",
+                        "We don't have to go today: لا ضرورة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "modal",
+                          "d": "فعل ناقص يسبق المصدر"
+                        },
+                        {
+                          "t": "must vs have to",
+                          "d": "داخلي ذاتي مقابل خارجي"
+                        },
+                        {
+                          "t": "should have",
+                          "d": "لوم على فعل لم يحدث"
+                        }
+                      ],
+                      "examples": [
+                        "He ___ (pass) the exam if he had studied: could have passed."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-passive",
+                      "title": "المبني للمجهول في جميع الأزمنة",
+                      "minutes": 50,
+                      "requires": [
+                        "les-englit-tenses"
+                      ],
+                      "summary": "المجهول be + التصريف الثالث، وتتغير be حسب الزمن: المضارع البسيط is / are + pp، الماضي was / were + pp، المستمر is being + pp، المضارع التام has / have been + pp، المستقبل will be + pp، الناقصة modal + be + pp. ينتقل مفعول المبني للمعلوم إلى فاعل المجهول، والفاعل الأصلي بعد by إن لزم. نستخدمه عند جهل الفاعل أو عدم أهميته، وفي الأسلوب العلمي والرسمي.",
+                      "points": [
+                        "Active: Workers built the wall. Passive: The wall was built.",
+                        "Present perfect: The results have been announced.",
+                        "Modal: The rules must be followed.",
+                        "Continuous: The road is being repaired.",
+                        "الفاعل مفعول المعلوم: The cake was eaten by the children."
+                      ],
+                      "terms": [
+                        {
+                          "t": "passive",
+                          "d": "be + التصريف الثالث"
+                        },
+                        {
+                          "t": "by-agent",
+                          "d": "منفذ الفعل بعد by"
+                        },
+                        {
+                          "t": "impersonal style",
+                          "d": "أسلوب رسمي أو علمي مجرد"
+                        }
+                      ],
+                      "examples": [
+                        "Someone stole my bike → My bike was stolen."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-reported",
+                      "title": "الكلام المنقول: الأقوال والأسئلة والأوامر",
+                      "minutes": 50,
+                      "requires": [
+                        "les-englit-passive"
+                      ],
+                      "summary": "في الكلام المنقول (reported speech) نرجع زمنًا إلى الوراء: البسيط إلى ماضٍ بسيط، المستمر إلى ماضٍ مستمر، المضارع التام إلى ماضٍ تام، will إلى would، can إلى could. الضمائر والظروف تتغير: now → then، today → that day، here → there، this → that. الأسئلة: سؤال بـ yes/no يأخذ if أو whether بترتيب الجملة العادية، وسؤال wh يبقى بأداته. الأوامر والطلبات: told / asked + مفعول + to-infinitive، والنهي not to.",
+                      "points": [
+                        "\"I am tired,\" he said → He said he was tired.",
+                        "\"Where do you live?\" → She asked me where I lived.",
+                        "\"Do you like tea?\" → He asked if I liked tea.",
+                        "\"Open the door,\" she said to me → She told me to open the door.",
+                        "\"Don't be late\" → He told me not to be late."
+                      ],
+                      "terms": [
+                        {
+                          "t": "backshift",
+                          "d": "رجوع الزمن إلى الوراء"
+                        },
+                        {
+                          "t": "if/whether",
+                          "d": "لأسئلة نعم ولا"
+                        },
+                        {
+                          "t": "tell/ask + object + to",
+                          "d": "نقل الأوامر والطلبات"
+                        }
+                      ],
+                      "examples": [
+                        "\"I will call you,\" he said → He said he would call me."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-conditionals",
+                      "title": "جمل الشرط والأمنيات والندم",
+                      "minutes": 50,
+                      "requires": [
+                        "les-englit-tenses"
+                      ],
+                      "summary": "النوع الصفري حقائق: if + بسيط، بسيط. الأول احتمال مستقبلي: if + بسيط، will + مصدر. الثاني خيال حاضر: if + ماضٍ، would + مصدر. الثالث ندم ماضٍ: if + ماضٍ تام، would have + التصريف الثالث. wish للأمنيات: wish + ماضٍ (حاضر متمنًى)، wish + ماضٍ تام (ندم)، wish + would (شكوى). if only مثل wish بقوة أكبر. unless تعني إذا لم: Unless you hurry, you will be late.",
+                      "points": [
+                        "Type 2: If I had time, I would visit you.",
+                        "Type 3: If she had left early, she would have caught the bus.",
+                        "I wish I lived near the sea: أمنية حاضرة.",
+                        "I wish I had studied: ندم على الماضي.",
+                        "Unless it rains, we will play: إذا لم تمطر."
+                      ],
+                      "terms": [
+                        {
+                          "t": "type 2",
+                          "d": "خيال في الحاضر"
+                        },
+                        {
+                          "t": "type 3",
+                          "d": "ندم على الماضي"
+                        },
+                        {
+                          "t": "unless",
+                          "d": "إلا إذا = if not"
+                        }
+                      ],
+                      "examples": [
+                        "If we ___ (leave) earlier, we would have arrived on time → had left."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-relative",
+                      "title": "ضمائر الوصل وجمع الجمل",
+                      "minutes": 45,
+                      "requires": [
+                        "les-englit-passive"
+                      ],
+                      "summary": "who للعاقل فاعلًا، whom مفعولًا رسميًا، which لغير العاقل، that بديل لهما، whose للملكية، where للمكان، when للزمان. الجملة المحددة (defining) بلا فواصل: The man who lives here is a doctor. غير المحددة بين فاصلين ولا تأخذ that: Jerusalem, which I love, is old. يمكن حذف الضمير المفعول: The book (that) I bought is new. الجمع: لديك جملتان تشتركان في عنصر فتدمجان بضمير الوصل.",
+                      "points": [
+                        "The girl who won the prize is my cousin.",
+                        "My phone, which I bought last year, broke.",
+                        "The house whose roof is red is ours.",
+                        "The school where I studied is famous.",
+                        "حذف المفعول: The film we watched was long."
+                      ],
+                      "terms": [
+                        {
+                          "t": "relative pronoun",
+                          "d": "ضمير الوصل"
+                        },
+                        {
+                          "t": "defining",
+                          "d": "محددة بلا فواصل"
+                        },
+                        {
+                          "t": "non-defining",
+                          "d": "بين فاصلين ولا تأخذ that"
+                        }
+                      ],
+                      "examples": [
+                        "That is the man ___ car was stolen → whose."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-phrasal",
+                      "title": "الأفعال المركبة والمقارنات والتشبيهات",
+                      "minutes": 45,
+                      "requires": [
+                        "les-englit-modals"
+                      ],
+                      "summary": "الفعل المركب (phrasal verb) فعل + حرف جر أو ظرف يغير المعنى: look after يعتني بـ، give up يقلع عن، put off يؤجل، turn down يرفض أو يخفض الصوت، look forward to يتطلع إلى (to هنا حرف جر فيتبعها اسم أو ing). في المقارنة: الصفات القصيرة er و the est، والطويلة more و the most. التشبيه بـ as...as للمساواة و not as...as للنفي. الشاذة: good → better → best، bad → worse → worst.",
+                      "points": [
+                        "She looks after her grandmother: تعتني بها.",
+                        "I am looking forward to seeing you: to + ing.",
+                        "This book is more interesting than that one.",
+                        "He runs as fast as his brother.",
+                        "Health is more important than money."
+                      ],
+                      "terms": [
+                        {
+                          "t": "phrasal verb",
+                          "d": "فعل مركب يتغير معناه"
+                        },
+                        {
+                          "t": "look forward to",
+                          "d": "تتبعها الاسم أو ing"
+                        },
+                        {
+                          "t": "as...as",
+                          "d": "تشبيه بالمساواة"
+                        }
+                      ],
+                      "examples": [
+                        "The meeting was ___ (put off / put out) → put off أُجلت."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-englit-reading",
+                  "name": "الصف الثاني عشر (الأدبي): القراءة والفهم",
+                  "lessons": [
+                    {
+                      "id": "les-englit-vocab",
+                      "title": "معرفة المعنى من السياق والمترادفات",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "في نص الامتحان كلمات جديدة؛ تدرب على تخمين المعنى من السياق: التعريف داخل الجملة، المثال مثل such as، التضاد مع but و although، إعادة الصياغة بـ in other words. اعرف عائلات الكلمات: education (noun)، educate (verb)، educational (adjective)، والسابقات مثل un- و dis- للنفي و re- لإعادة. المترادفات synonyms نفس المعنى (begin = start) والمتضادات antonyms عكسه (generous ≠ mean).",
+                      "points": [
+                        "He was exhausted, that is, very tired: تعريف مباشر.",
+                        "Although he is rich, he is not generous: تضاد يوضح المعنى.",
+                        "Fruits such as apples and oranges: أمثلة.",
+                        "unhappy = not happy: سابقة النفي.",
+                        "choose, choice: فعل واسم من عائلة واحدة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "context clues",
+                          "d": "قرائن السياق"
+                        },
+                        {
+                          "t": "word family",
+                          "d": "عائلة الكلمة"
+                        },
+                        {
+                          "t": "prefix",
+                          "d": "سابقة مثل un- و re-"
+                        }
+                      ],
+                      "examples": [
+                        "The word \"rebuild\" means: build again."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-reading",
+                      "title": "مهارات القراءة: المسح والاستيعاب والاستنتاج",
+                      "minutes": 50,
+                      "requires": [
+                        "les-englit-vocab"
+                      ],
+                      "summary": "اقرأ الأسئلة أولًا ثم النص. المسح السريع (skimming) للفكرة العامة، والبحث المحدد (scanning) عن معلومة كرقم أو اسم. الفكرة الرئيسة (main idea) تجمع الفقرة كلها لا تفصيلًا واحدًا. الاستنتاج (inference) معنى غير مصرح به تستدل عليه بقرائن. فرّق بين الحقيقة والرأي: الرأي يحمل ألفاظ تقييم مثل should و best. الضمائر تشير لما قبلها: it و they تعود لاسم سابق.",
+                      "points": [
+                        "سؤال main idea: اختر العنوان الجامع لا التفصيل.",
+                        "سؤال inference: The text suggests... استنتاج مدعوم من النص.",
+                        "fact: Nablus is in the north. opinion: Nablus is the best city.",
+                        "Scanning: ابحث عن سنة 1948 في النص.",
+                        "it في السطر يعود لآخر اسم مفرد قبله."
+                      ],
+                      "terms": [
+                        {
+                          "t": "skimming",
+                          "d": "قراءة سريعة للفكرة العامة"
+                        },
+                        {
+                          "t": "scanning",
+                          "d": "بحث عن معلومة محددة"
+                        },
+                        {
+                          "t": "inference",
+                          "d": "استنتاج من قرائن النص"
+                        }
+                      ],
+                      "examples": [
+                        "سؤال يقول \"The writer believes that...\" يسأل عن الرأي لا الحقيقة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-exam-skills",
+                      "title": "استراتيجية حل ورقة اللغة الإنجليزية في التوجيهي",
+                      "minutes": 45,
+                      "requires": [
+                        "les-englit-reading"
+                      ],
+                      "summary": "وزّع وقتك: ابدأ بما تجيده. في سؤال القواعد اقرأ الجملة كاملة وابحث عن الدليل الزمني (yesterday, since, already) قبل الاختيار. في الفقرة اقرأها مرة للفكرة ثم مرة للأسئلة. في إعادة الصياغة (rewrite) حافظ على المعنى وطبّق التحويل المطلوب. في الأسئلة الصحيحة بصيغة wh رتّب: أداة الاستفهام + فعل مساعد + فاعل + فعل. راجع الإملاء في الأسئلة المفتوحة؛ الخطأ الإملائي يفقد درجات.",
+                      "points": [
+                        "دليل الزمن: since → مضارع تام.",
+                        "rewrite: It is necessary to... → You must...",
+                        "سؤال: Where did they go؟ ترتيب صحيح.",
+                        "لا تترك سؤالًا بلا إجابة.",
+                        "خصص آخر عشر دقائق للمراجعة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "time marker",
+                          "d": "دليل زمني يحدد الزمن"
+                        },
+                        {
+                          "t": "rewrite",
+                          "d": "إعادة صياغة مع ثبات المعنى"
+                        },
+                        {
+                          "t": "proofreading",
+                          "d": "مراجعة الإملاء والقواعد"
+                        }
+                      ],
+                      "examples": [
+                        "الجملة تحوي already → الأغلب مضارع تام."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-englit-writing",
+                  "name": "الصف الثاني عشر (الأدبي): الكتابة",
+                  "lessons": [
+                    {
+                      "id": "les-englit-paragraph",
+                      "title": "كتابة الفقرة والمقال",
+                      "minutes": 50,
+                      "requires": [
+                        "les-englit-vocab"
+                      ],
+                      "summary": "الفقرة: جملة افتتاحية (topic sentence) تعلن الفكرة، ثم جمل داعمة بتفاصيل وأمثلة، ثم جملة ختامية. المقال: مقدمة تعرّف الموضوع، فقرتان أو ثلاث للعرض كل واحدة فكرة، وخاتمة تلخص. اربط بأدوات الانتقال: first, moreover, however, for example, in conclusion. اكتب بأزمنة متسقة وضمائر واضحة. المقال الجدلي: اعرض الرأيين أو أسباب رأيك بأمثلة، ثم اختم بموقفك.",
+                      "points": [
+                        "Topic sentence: Reading has many benefits.",
+                        "دعم: First, it widens knowledge. Moreover, it improves language.",
+                        "خاتمة: In conclusion, reading is essential.",
+                        "مقال عن التعليم: مقدمة، سببان، أمثلة، خاتمة.",
+                        "however لنقطة معارضة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "topic sentence",
+                          "d": "جملة الفكرة الرئيسة"
+                        },
+                        {
+                          "t": "linking words",
+                          "d": "أدوات ربط"
+                        },
+                        {
+                          "t": "conclusion",
+                          "d": "الخاتمة الملخصة"
+                        }
+                      ],
+                      "examples": [
+                        "فقرة عن الرياضة: افتتاحية، فائدتان بمثالين، خاتمة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-letters",
+                      "title": "الرسائل الرسمية والتعبير الموجه",
+                      "minutes": 45,
+                      "requires": [
+                        "les-englit-paragraph"
+                      ],
+                      "summary": "الرسالة الرسمية: عنوانك والتاريخ أعلى اليمين، التحية Dear Sir / Madam لمجهول أو Dear Mr X لمعروف، فقرة افتتاحية تذكر السبب: I am writing to enquire about...، فقرة تفاصيل، خاتمة طلب: I look forward to hearing from you، والإنهاء Yours faithfully مع Dear Sir / Madam و Yours sincerely مع اسم معروف. التعبير الموجه: التزم بالمطلوب (اكتب عن رحلة، وصف شخص، رأي)، نظّم أفكارك قبل الكتابة، وراجع القواعد والإملاء.",
+                      "points": [
+                        "Dear Madam, I am writing to apply for the scholarship...",
+                        "إنهاء: Yours sincerely, Ahmad Madi.",
+                        "فقرة سبب: I would like to ask about your English courses.",
+                        "تعبير موجه: اكتب فقرة عن مدينتك: موقعها، أهميتها، لماذا تحبها.",
+                        "لا تستخدم اختصارات عامية في الرسائل الرسمية."
+                      ],
+                      "terms": [
+                        {
+                          "t": "formal letter",
+                          "d": "رسالة رسمية"
+                        },
+                        {
+                          "t": "salutation",
+                          "d": "التحية الافتتاحية"
+                        },
+                        {
+                          "t": "sign-off",
+                          "d": "الإنهاء قبل التوقيع"
+                        }
+                      ],
+                      "examples": [
+                        "Dear Sir / Madam يناسبها: Yours faithfully."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-g12-english"
+                      ]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "id": "subj-tech-lit",
@@ -24214,6 +24673,203 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "id": "top-ds-hash-linked",
+                  "name": "القواميس والقوائم المتسلسلة",
+                  "lessons": [
+                    {
+                      "id": "les-ds-dict",
+                      "title": "القاموس (Dictionary): مفتاح وقيمة",
+                      "minutes": 45,
+                      "requires": [
+                        "les-ds-set"
+                      ],
+                      "summary": "القاموس في بايثون يخزن أزواج مفتاح وقيمة، والوصول للقيمة بمفتاحها شبه ثابت الزمن لأنه مبني على جدول التجزئة (hash table). الإنشاء: d = {\"name\": \"Ahmad\", \"age\": 18}. القراءة d[\"age\"] أو d.get(\"city\", \"Nablus\") بقيمة افتراضية عند الغياب. الإضافة والتعديل d[\"city\"] = \"Ramallah\"، والحذف del d[\"age\"]. المفاتيح غير قابلة للتغيير: نصوص وأرقام وصفوف، ولا تتكرر.",
+                      "points": [
+                        "d = {\"a\": 1}; d[\"b\"] = 2 يضيف زوجًا.",
+                        "d.get(\"x\", 0) يعيد 0 إن لم يوجد x.",
+                        "for k, v in d.items() يمر على الأزواج.",
+                        "المفتاح المتكرر يستبدل القيمة القديمة.",
+                        "لا يصلح مفتاحًا قائمةٌ قابلة للتغيير."
+                      ],
+                      "terms": [
+                        {
+                          "t": "hash table",
+                          "d": "جدول التجزئة خلف القاموس"
+                        },
+                        {
+                          "t": "key",
+                          "d": "مفتاح فريد غير قابل للتغيير"
+                        },
+                        {
+                          "t": "get",
+                          "d": "قراءة آمنة بقيمة افتراضية"
+                        }
+                      ],
+                      "examples": [
+                        "grades = {\"Ali\": 90}; grades[\"Ali\"] تعيد 90."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-ds"
+                      ]
+                    },
+                    {
+                      "id": "les-ds-linkedlist",
+                      "title": "القائمة المتسلسلة (Linked List)",
+                      "minutes": 50,
+                      "requires": [
+                        "les-ds-dict"
+                      ],
+                      "summary": "القائمة المتسلسلة عقد (nodes) كل عقدة تحمل قيمة ومؤشرًا للعقدة التالية: head يشير للأولى وآخر عقدة تشير إلى None. الإضافة في المقدمة ثابتة الزمن: عقدة جديدة تشير للرأس القديم ثم يصبح رأسًا. البحث خطي لأن الوصول المباشر بالفهرس غير متاح. مقارنة بقائمة بايثون: المتسلسلة أسرع في الإدراج بالمقدمة وأبطأ في الوصول بالفهرس. في بايثون ننفذها بأصناف: class Node مع value و next.",
+                      "points": [
+                        "class Node: def __init__(self, value): self.value = value; self.next = None",
+                        "الإدراج بالمقدمة: new.next = head; head = new",
+                        "المرور: while node: print(node.value); node = node.next",
+                        "الحذف يعيد ربط المؤشرات لا يحذف ذاكرة يدويًا.",
+                        "الوصول للعنصر الخامس يمر على أربع عقد."
+                      ],
+                      "terms": [
+                        {
+                          "t": "node",
+                          "d": "عقدة: قيمة ومؤشر"
+                        },
+                        {
+                          "t": "head",
+                          "d": "رأس القائمة"
+                        },
+                        {
+                          "t": "traversal",
+                          "d": "المرور عقدة فعقدة"
+                        }
+                      ],
+                      "examples": [
+                        "بعد إدراج 3 ثم 5 في المقدمة: 5 ثم 3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-ds"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-ds-algo",
+                  "name": "الخوارزميات والتعقيد",
+                  "lessons": [
+                    {
+                      "id": "les-ds-recursion",
+                      "title": "العودية (Recursion)",
+                      "minutes": 50,
+                      "requires": [
+                        "les-ds-linkedlist"
+                      ],
+                      "summary": "الدالة العودية تستدعي نفسها على مسألة أصغر، ولها شرط توقف (base case) وخطوة تقريب (recursive step). المثال الكلاسيكي المضروب: factorial(n) = 1 إذا كان n صفرًا، وإلا n × factorial(n-1). كل استدعاء يوضع في مكدس الاستدعاءات حتى يصل شرط التوقف ثم تعود النتائج بالترتيب العكسي. دون شرط توقف يحدث تجاوز للمكدس. بعض المسائل أنظف عوديًا: شجرة الملفات، أبراج هانوي.",
+                      "points": [
+                        "factorial(4) = 4 × factorial(3) ... حتى factorial(0) = 1.",
+                        "def factorial(n): return 1 if n == 0 else n * factorial(n-1)",
+                        "شرط التوقف يمنع اللانهاية.",
+                        "مكدس الاستدعاءات يحفظ كل نداء.",
+                        "مجموع قائمة عوديًا: sum([1,2,3]) = 1 + sum([2,3])."
+                      ],
+                      "terms": [
+                        {
+                          "t": "base case",
+                          "d": "شرط التوقف"
+                        },
+                        {
+                          "t": "call stack",
+                          "d": "مكدس الاستدعاءات"
+                        },
+                        {
+                          "t": "recursive step",
+                          "d": "خطوة تقريب لمسألة أصغر"
+                        }
+                      ],
+                      "examples": [
+                        "factorial(5) = 120."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-ds"
+                      ]
+                    },
+                    {
+                      "id": "les-ds-complexity",
+                      "title": "ترميز O الكبير وتعقيد الخوارزميات",
+                      "minutes": 50,
+                      "requires": [
+                        "les-ds-recursion"
+                      ],
+                      "summary": "O الكبير يصف نمو زمن التنفيذ مع حجم المدخل n. O(1) ثابت كالوصول بالفهرس، O(log n) لوغاريتمي كالبحث الثنائي، O(n) خطي كالمرور على قائمة، O(n log n) كالترتيبات الفعالة، O(n²) تربيعي كحلقتين متداخلتين. نأخذ الحد الأقوى ونهمل الثوابت: 3n + 5 تصبح O(n). مثال: حلقتان متداخلتان على n عنصرًا = n × n = O(n²).",
+                      "points": [
+                        "الوصول a[i] في قائمة: O(1).",
+                        "حلقة واحدة على n: O(n).",
+                        "حلقتان متداخلتان: O(n²).",
+                        "البحث الثنائي يقسم المدى نصفين كل مرة: O(log n).",
+                        "O(2n + 100) تكتب O(n)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Big-O",
+                          "d": "وصف نمو الزمن مع حجم المدخل"
+                        },
+                        {
+                          "t": "O(n²)",
+                          "d": "تربيعي كحلقتين متداخلتين"
+                        },
+                        {
+                          "t": "dominant term",
+                          "d": "الحد الأقوى في المجموع"
+                        }
+                      ],
+                      "examples": [
+                        "فحص كل زوج من n عنصرًا: n(n-1)/2 أي O(n²)."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-ds"
+                      ]
+                    },
+                    {
+                      "id": "les-ds-binary-search",
+                      "title": "البحث الثنائي وترتيب الفقاعات",
+                      "minutes": 50,
+                      "requires": [
+                        "les-ds-complexity"
+                      ],
+                      "summary": "البحث الثنائي يعمل على قائمة مرتبة فقط: قارن العنصر الأوسط بالهدف؛ إن كان الهدف أصغر ابحث في النصف الأيسر وإلا في الأيمن، حتى تجده أو يفرغ المدى. كل خطوة تستبعد نصف العناصر فتعقيده O(log n). ترتيب الفقاعات يمر على القائمة ويبدل كل عنصرين متجاورين غير مرتبين، وبعد كل مرور يطفو أكبر عنصر لمكانه؛ تعقيده O(n²) لكنه سهل الفهم.",
+                      "points": [
+                        "[1,3,5,7,9] والبحث عن 7: الوسط 5، ثم النصف الأيمن، فيجدها.",
+                        "قائمة غير مرتبة تُرتب أولًا أو نستخدم البحث الخطي.",
+                        "فقاعات: [5,2,4] → [2,5,4] → [2,4,5].",
+                        "بعد أول مرور في الفقاعات أكبر عنصر في النهاية.",
+                        "1024 عنصرًا: عشر مقارنات كحد أقصى بالثنائي."
+                      ],
+                      "terms": [
+                        {
+                          "t": "binary search",
+                          "d": "بحث ثنائي على مرتبة"
+                        },
+                        {
+                          "t": "bubble sort",
+                          "d": "ترتيب بالتبديل المتجاور"
+                        },
+                        {
+                          "t": "sorted",
+                          "d": "شرط البحث الثنائي"
+                        }
+                      ],
+                      "examples": [
+                        "البحث عن 3 في [1,2,3,4,5] يجدها في الوسط مباشرة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-pydocs-ds"
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -24500,6 +25156,247 @@
                       "reviewStatus": "original-intro",
                       "refs": [
                         "res-sqlite-4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-db-write",
+                  "name": "إدخال البيانات وتعديلها وحذفها",
+                  "lessons": [
+                    {
+                      "id": "les-db-insert",
+                      "title": "إدخال الصفوف: INSERT INTO",
+                      "minutes": 45,
+                      "requires": [
+                        "les-db-select"
+                      ],
+                      "summary": "تُضاف صفوف جديدة بجملة INSERT INTO ثم اسم الجدول ثم الأعمدة ثم VALUES بالقيم بنفس الترتيب: INSERT INTO students (name, grade) VALUES (\"Sara\", 95). النصوص بين علامتي تنصيص مفردتين. يمكن إدخال عدة صفوف بفواصل بين مجموعات القيم. الأعمدة غير المذكورة تأخذ قيمتها الافتراضية أو NULL. المفتاح الأساسي المتزايد تلقائيًا لا يُذكر غالبًا.",
+                      "points": [
+                        "INSERT INTO t (a, b) VALUES (1, \"x\").",
+                        "صفّان معًا: VALUES (1, \"x\"), (2, \"y\").",
+                        "عمود غير مذكور يأخذ NULL.",
+                        "النص بين 'علامتين مفردتين'.",
+                        "ترتيب القيم يطابق ترتيب الأعمدة المذكورة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "INSERT",
+                          "d": "جملة إدخال الصفوف"
+                        },
+                        {
+                          "t": "VALUES",
+                          "d": "قائمة القيم بالترتيب"
+                        },
+                        {
+                          "t": "NULL",
+                          "d": "غياب القيمة"
+                        }
+                      ],
+                      "examples": [
+                        "INSERT INTO marks (name, score) VALUES ('Omar', 88);"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-5"
+                      ]
+                    },
+                    {
+                      "id": "les-db-update-delete",
+                      "title": "تعديل الصفوف وحذفها: UPDATE وDELETE",
+                      "minutes": 45,
+                      "requires": [
+                        "les-db-insert"
+                      ],
+                      "summary": "UPDATE يعدّل صفوفًا موجودة: UPDATE students SET grade = 90 WHERE name = 'Sara'. شرط WHERE يحدد الصفوف المتأثرة؛ بدونه تتعدل كل الصفوف. DELETE FROM students WHERE grade < 50 يحذف الصفوف المطابقة، وبدون WHERE يحذف كل الصفوف مع بقاء الجدول. لا يمكن التراجع بسهولة فجرّب الشرط بـ SELECT أولًا.",
+                      "points": [
+                        "UPDATE t SET a = 5 WHERE id = 3.",
+                        "DELETE FROM t WHERE id = 3.",
+                        "بلا WHERE: يتأثر الجدول كله.",
+                        "تحقق بـ SELECT بنفس WHERE قبل التنفيذ.",
+                        "SET يفصل بين التعديلات بفواصل."
+                      ],
+                      "terms": [
+                        {
+                          "t": "UPDATE",
+                          "d": "تعديل قيم موجودة"
+                        },
+                        {
+                          "t": "DELETE",
+                          "d": "حذف صفوف"
+                        },
+                        {
+                          "t": "WHERE",
+                          "d": "شرط تحديد الصفوف"
+                        }
+                      ],
+                      "examples": [
+                        "UPDATE students SET grade = grade + 2 WHERE grade < 90;"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-6",
+                        "res-sqlite-7"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-db-design",
+                  "name": "تصميم قواعد البيانات",
+                  "lessons": [
+                    {
+                      "id": "les-db-keys",
+                      "title": "المفاتيح والعلاقات بين الجداول",
+                      "minutes": 50,
+                      "requires": [
+                        "les-db-tables"
+                      ],
+                      "summary": "المفتاح الأساسي (primary key) يميز كل صف بقيمة فريدة غير فارغة. المفتاح الأجنبي (foreign key) عمود يشير لمفتاح أساسي في جدول آخر فيربط الجدولين: جدول marks يحمل student_id يشير لجدول students. العلاقات: واحد لواحد، واحد لعدة (طالب له علامات كثيرة)، وعدة لعدة عبر جدول وسيط. المفتاح الأجنبي يمنع الإشارة لصف غير موجود عند تفعيلها.",
+                      "points": [
+                        "students(id, name) و marks(id, student_id, score).",
+                        "student_id مفتاح أجنبي يشير students.id.",
+                        "طالب واحد، علامات عديدة: واحد لعدة.",
+                        "طلاب ومواد: عدة لعدة عبر جدول تسجيل وسيط.",
+                        "PRIMARY KEY (id) في تعريف الجدول."
+                      ],
+                      "terms": [
+                        {
+                          "t": "primary key",
+                          "d": "معرف فريد للصف"
+                        },
+                        {
+                          "t": "foreign key",
+                          "d": "عمود يربط بجدول آخر"
+                        },
+                        {
+                          "t": "junction table",
+                          "d": "جدول وسيط لعدة لعدة"
+                        }
+                      ],
+                      "examples": [
+                        "CREATE TABLE marks (id INTEGER PRIMARY KEY, student_id INTEGER REFERENCES students(id));"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-2"
+                      ]
+                    },
+                    {
+                      "id": "les-db-normalization",
+                      "title": "التطبيع: لماذا لا نكرر البيانات",
+                      "minutes": 50,
+                      "requires": [
+                        "les-db-keys"
+                      ],
+                      "summary": "التطبيع (normalization) تنظيم الجداول لتقليل التكرار والتعارض. بدل تكرار اسم الطالب وهاتفه في كل صف علامة، نضعهما مرة واحدة في جدول الطلاب ونشير إليهما بالمعرف. النموذج الأول: كل خلية قيمة واحدة غير متكررة. النموذج الثاني والثالث: كل عمود يعتمد على المفتاح كله فقط لا على جزء منه ولا على عمود آخر غير المفتاح. الفائدة: تعديل بيانات الطالب مرة واحدة ولا تتعارض النسخ.",
+                      "points": [
+                        "جدول واحد يكرر بيانات الطالب مع كل علامة: تصميم سيئ.",
+                        "انقل الطالب لجدوله وأشر إليه بمعرف.",
+                        "خلية تحمل \"علوم، رياضيات\" تكسر النموذج الأول.",
+                        "رقم الهاتف يعتمد على الطالب لا على العلامة.",
+                        "تعديل هاتف في مكان واحد يكفي."
+                      ],
+                      "terms": [
+                        {
+                          "t": "normalization",
+                          "d": "تقليل التكرار والتعارض"
+                        },
+                        {
+                          "t": "atomic value",
+                          "d": "قيمة واحدة في كل خلية"
+                        },
+                        {
+                          "t": "dependency",
+                          "d": "اعتماد الأعمدة على المفتاح"
+                        }
+                      ],
+                      "examples": [
+                        "بدل (Sara, 0500000, math, 90) مكررة: students(1, Sara, ...) و marks(..., student_id=1)."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-db-advanced",
+                  "name": "استعلامات متقدمة",
+                  "lessons": [
+                    {
+                      "id": "les-db-having",
+                      "title": "الترشيح بعد التجميع: HAVING",
+                      "minutes": 45,
+                      "requires": [
+                        "les-db-groupby"
+                      ],
+                      "summary": "WHERE يرشح الصفوف قبل التجميع، وHAVING يرشح المجموعات بعد GROUP BY: SELECT city, COUNT(*) FROM students GROUP BY city HAVING COUNT(*) > 10 يعيد المدن التي فيها أكثر من عشرة طلاب. لا يجوز استخدام دوال التجميع في WHERE. الترتيب في الجملة: SELECT ثم FROM ثم WHERE ثم GROUP BY ثم HAVING ثم ORDER BY.",
+                      "points": [
+                        "HAVING AVG(grade) >= 80 بعد التجميع.",
+                        "WHERE grade > 50 قبل التجميع.",
+                        "لا يصح WHERE COUNT(*) > 10.",
+                        "يمكن الجمع: WHERE ثم GROUP BY ثم HAVING.",
+                        "HAVING بلا GROUP BY يعامل الجدول مجموعة واحدة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "HAVING",
+                          "d": "ترشيح المجموعات"
+                        },
+                        {
+                          "t": "WHERE",
+                          "d": "ترشيح الصفوف قبل التجميع"
+                        },
+                        {
+                          "t": "aggregate",
+                          "d": "دوال مثل COUNT و AVG"
+                        }
+                      ],
+                      "examples": [
+                        "SELECT dept, AVG(sal) FROM emp GROUP BY dept HAVING AVG(sal) > 3000;"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-1"
+                      ]
+                    },
+                    {
+                      "id": "les-db-subquery",
+                      "title": "الاستعلامات المتداخلة (Subqueries)",
+                      "minutes": 50,
+                      "requires": [
+                        "les-db-having"
+                      ],
+                      "summary": "الاستعلام المتداخل استعلام داخل آخر بين قوسين، ويعيد قيمة أو قائمة تستعملها الجملة الخارجية: SELECT name FROM students WHERE grade > (SELECT AVG(grade) FROM students) يعيد من درجتهم فوق المتوسط. مع IN تفحص عضوية في قائمة نتائج: WHERE id IN (SELECT student_id FROM marks WHERE score = 100). المتداخل يُنفذ أولًا ثم الخارجي.",
+                      "points": [
+                        "فوق المتوسط: grade > (SELECT AVG(grade) ...).",
+                        "مع IN: عضوية قائمة من استعلام داخلي.",
+                        "الأقواس إلزامية حول المتداخل.",
+                        "المتداخل في SELECT يعيد قيمة واحدة لكل صف.",
+                        "بديل شائع للربط في بعض الحالات."
+                      ],
+                      "terms": [
+                        {
+                          "t": "subquery",
+                          "d": "استعلام داخل استعلام"
+                        },
+                        {
+                          "t": "IN",
+                          "d": "فحص العضوية في قائمة"
+                        },
+                        {
+                          "t": "scalar",
+                          "d": "قيمة واحدة يعيدها المتداخل"
+                        }
+                      ],
+                      "examples": [
+                        "SELECT name FROM students WHERE id IN (SELECT student_id FROM marks WHERE score > 95);"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-sqlite-1"
                       ]
                     }
                   ]
