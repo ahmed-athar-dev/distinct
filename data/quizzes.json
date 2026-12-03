@@ -87883,6 +87883,810 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-calc-mvt",
+      "lessonId": "les-calc-mvt",
+      "topicId": "top-calc-apps",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: نظرية القيمة المتوسطة",
+      "questions": [
+        {
+          "id": "qu11",
+          "type": "mcq",
+          "body": "في نظرية القيمة المتوسطة تحقق c المعادلة:",
+          "choices": [
+            "f(c)=0",
+            "f'(c) = (f(b)-f(a))/(b-a)",
+            "f(c)=f(a)+f(b)",
+            "f'(c)=0 دائمًا"
+          ],
+          "answer": 1,
+          "explain": "مساواة المشتقة بمتوسط معدل التغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu12",
+          "type": "mcq",
+          "body": "إذا f(x)=x² على [1,3] فإن c تساوي:",
+          "choices": [
+            "4",
+            "3",
+            "1",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "2c = 4 فتكون c = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu13",
+          "type": "mcq",
+          "body": "أي شرط لازم للنظرية؟",
+          "choices": [
+            "الاشتقاق على الفترة المفتوحة",
+            "أن تكون f(a)=0",
+            "أن تكون الدالة خطية",
+            "أن تكون الدالة زوجية"
+          ],
+          "answer": 0,
+          "explain": "لا بد من الاتصال والاشتقاق.",
+          "difficulty": 2
+        },
+        {
+          "id": "qu14",
+          "type": "tf",
+          "body": "نظرية رول حالة خاصة من نظرية القيمة المتوسطة.",
+          "answer": true,
+          "explain": "عندما f(a)=f(b) يكون الميل صفرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu15",
+          "type": "written",
+          "body": "اشرح معنى نظرية القيمة المتوسطة هندسيًا.",
+          "modelAnswer": "يوجد على المنحنى نقطة يكون مماسها موازيًا للقاطع الواصل بين طرفي الفترة.",
+          "explain": "الميل المتوسط يساوي ميلًا لحظيًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-calc-shape",
+      "lessonId": "les-calc-shape",
+      "topicId": "top-calc-apps",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: المشتقتان الأولى والثانية وشكل المنحنى",
+      "questions": [
+        {
+          "id": "qu21",
+          "type": "mcq",
+          "body": "إذا f'(c)=0 و f''(c)>0 فإن النقطة:",
+          "choices": [
+            "انعطاف دائمًا",
+            "عظمى محلية",
+            "غير محددة",
+            "صغرى محلية"
+          ],
+          "answer": 3,
+          "explain": "التقعر للأعلى يعني قاعًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu22",
+          "type": "mcq",
+          "body": "للدالة f(x)=x³-3x تكون القيمة الصغرى المحلية:",
+          "choices": [
+            "-2",
+            "-3",
+            "0",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "f(1)=1-3=-2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu23",
+          "type": "mcq",
+          "body": "نقطة الانعطاف للدالة f(x)=x³-3x عند:",
+          "choices": [
+            "x=1",
+            "x=3",
+            "x=0",
+            "x=-1"
+          ],
+          "answer": 2,
+          "explain": "f''(x)=6x تتغير إشارتها عند 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qu24",
+          "type": "tf",
+          "body": "إذا كانت f' سالبة على فترة فإن الدالة متناقصة عليها.",
+          "answer": true,
+          "explain": "هذه قاعدة التناقص.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu25",
+          "type": "written",
+          "body": "كيف تحدد النقاط الحرجة ونوعها للدالة x³-3x؟",
+          "modelAnswer": "نحل f'=3x²-3=0 فنجد x=±1، ثم من f''=6x نجد x=1 صغرى وx=-1 عظمى.",
+          "explain": "خطوات اختبار المشتقة الثانية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-calc-parts",
+      "lessonId": "les-calc-parts",
+      "topicId": "top-calc-apps",
+      "subjectId": "subj-calculus",
+      "title": "اختبار: التكامل بالتجزئة",
+      "questions": [
+        {
+          "id": "qu31",
+          "type": "mcq",
+          "body": "صيغة التكامل بالتجزئة:",
+          "choices": [
+            "∫u dv = u + v",
+            "∫u dv = du dv",
+            "∫u dv = u dv",
+            "∫u dv = uv - ∫v du"
+          ],
+          "answer": 3,
+          "explain": "مشتقة من قاعدة الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu32",
+          "type": "mcq",
+          "body": "∫ x eˣ dx يساوي:",
+          "choices": [
+            "x eˣ - eˣ + C",
+            "x²eˣ + C",
+            "eˣ + C",
+            "x eˣ + eˣ + C"
+          ],
+          "answer": 0,
+          "explain": "بالتجزئة u=x و dv=eˣ dx.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu33",
+          "type": "mcq",
+          "body": "∫ ln x dx يساوي:",
+          "choices": [
+            "ln x + C",
+            "x ln x + C",
+            "x ln x - x + C",
+            "1/x + C"
+          ],
+          "answer": 2,
+          "explain": "u=ln x و dv=dx.",
+          "difficulty": 2
+        },
+        {
+          "id": "qu34",
+          "type": "tf",
+          "body": "قاعدة التجزئة مشتقة من قاعدة اشتقاق الضرب.",
+          "answer": true,
+          "explain": "هذا أصلها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qu35",
+          "type": "written",
+          "body": "احسب ∫ x cos x dx مع الخطوات.",
+          "modelAnswer": "u=x، dv=cos x dx فتكون v=sin x؛ الناتج x sin x - ∫ sin x dx = x sin x + cos x + C.",
+          "explain": "تطبيق القاعدة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ds-hashtable",
+      "lessonId": "les-ds-hashtable",
+      "topicId": "top-ds-trees-hash",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: جداول التجزئة وحل التصادم",
+      "questions": [
+        {
+          "id": "qd11",
+          "type": "mcq",
+          "body": "التصادم في جدول التجزئة هو:",
+          "choices": [
+            "امتلاء الذاكرة",
+            "مفتاحان بالفهرس نفسه",
+            "خطأ في الاسم",
+            "حذف عنصر"
+          ],
+          "answer": 1,
+          "explain": "دالة التجزئة أعطت الفهرس نفسه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd12",
+          "type": "mcq",
+          "body": "h(k)=k mod 7 تعطي للمفتاح 24 الفهرس:",
+          "choices": [
+            "2",
+            "24",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "24 = 3×7 + 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd13",
+          "type": "mcq",
+          "body": "متوسط زمن البحث في جدول تجزئة جيد:",
+          "choices": [
+            "O(log n) دائمًا",
+            "O(n²)",
+            "O(n!)",
+            "O(1)"
+          ],
+          "answer": 3,
+          "explain": "زمن ثابت في المتوسط.",
+          "difficulty": 2
+        },
+        {
+          "id": "qd14",
+          "type": "tf",
+          "body": "في أسوأ حالة قد يصبح البحث O(n).",
+          "answer": true,
+          "explain": "إذا تجمعت كل العناصر في خانة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd15",
+          "type": "written",
+          "body": "اشرح كيف تحل السلاسل مشكلة التصادم.",
+          "modelAnswer": "تحتوي كل خانة قائمة تضم جميع العناصر ذات الفهرس نفسه، فيبحث عن المفتاح داخل القائمة.",
+          "explain": "الحل الأشهر للتصادم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ds-bst",
+      "lessonId": "les-ds-bst",
+      "topicId": "top-ds-trees-hash",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: شجرة البحث الثنائية",
+      "questions": [
+        {
+          "id": "qd21",
+          "type": "mcq",
+          "body": "المرور الوسطي لشجرة بحث ثنائية يعطي:",
+          "choices": [
+            "المفاتيح مرتبة تصاعديًا",
+            "عشوائيًا",
+            "ترتيب الإدراج",
+            "تنازليًا"
+          ],
+          "answer": 0,
+          "explain": "يسار ثم جذر ثم يمين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd22",
+          "type": "mcq",
+          "body": "بعد إدراج 8,3,10,1,6 ما هو الجذر؟",
+          "choices": [
+            "10",
+            "3",
+            "8",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "أول عنصر مدرج هو الجذر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd23",
+          "type": "mcq",
+          "body": "أسوأ حالة لزمن البحث في شجرة غير متوازنة:",
+          "choices": [
+            "O(n log n)",
+            "O(1)",
+            "O(log n)",
+            "O(n)"
+          ],
+          "answer": 3,
+          "explain": "تتحول إلى قائمة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qd24",
+          "type": "tf",
+          "body": "في شجرة البحث الثنائية المفاتيح الأكبر تكون في الجهة اليمنى.",
+          "answer": true,
+          "explain": "خاصية الشجرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd25",
+          "type": "written",
+          "body": "كم مقارنة يحتاجها البحث عن 6 في الشجرة (8,3,10,1,6)؟ ولماذا؟",
+          "modelAnswer": "ثلاث مقارنات: 8 ثم 3 ثم 6، لأن 6<8 فيسارًا ثم 6>3 فيمينًا.",
+          "explain": "تتبع المسار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ds-heap",
+      "lessonId": "les-ds-heap",
+      "topicId": "top-ds-trees-hash",
+      "subjectId": "subj-data-structures",
+      "title": "اختبار: الكومة وطابور الأولوية",
+      "questions": [
+        {
+          "id": "qd31",
+          "type": "mcq",
+          "body": "الكومة الصغرى تحتفظ في الجذر بـ:",
+          "choices": [
+            "الوسيط",
+            "الأكبر",
+            "الأول مدرجًا",
+            "العنصر الأصغر"
+          ],
+          "answer": 3,
+          "explain": "الأب أصغر من ابنيه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd32",
+          "type": "mcq",
+          "body": "ابنا العنصر ذي الفهرس 1 هما:",
+          "choices": [
+            "3 و4",
+            "4 و5",
+            "2 و3",
+            "1 و2"
+          ],
+          "answer": 0,
+          "explain": "2i+1=3 و2i+2=4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd33",
+          "type": "mcq",
+          "body": "زمن الإدراج في كومة ثنائية:",
+          "choices": [
+            "O(n²)",
+            "O(1) دائمًا",
+            "O(log n)",
+            "O(n)"
+          ],
+          "answer": 2,
+          "explain": "ارتفاع الشجرة log n.",
+          "difficulty": 2
+        },
+        {
+          "id": "qd34",
+          "type": "tf",
+          "body": "heappop في بايثون تعيد العنصر الأصغر.",
+          "answer": true,
+          "explain": "الكومة صغرى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qd35",
+          "type": "written",
+          "body": "أدرج 5 ثم 3 ثم 8 ثم 1 في كومة صغرى وبيّن المصفوفة النهائية.",
+          "modelAnswer": "[1,3,8,5]: يرتفع 3 فوق 5، ثم يرتفع 1 فوق 5 ثم فوق 3.",
+          "explain": "تتبع المبادلات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-db-constraints",
+      "lessonId": "les-db-constraints",
+      "topicId": "top-db-design",
+      "subjectId": "subj-databases",
+      "title": "اختبار: القيود على الجداول",
+      "questions": [
+        {
+          "id": "qdbc11",
+          "type": "mcq",
+          "body": "القيد الذي يمنع تكرار قيمة في عمود:",
+          "choices": [
+            "CHECK",
+            "ORDER BY",
+            "UNIQUE",
+            "DEFAULT"
+          ],
+          "answer": 2,
+          "explain": "UNIQUE يرفض التكرار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc12",
+          "type": "mcq",
+          "body": "لمنع إدخال علامة 150 نستخدم:",
+          "choices": [
+            "CHECK (grade BETWEEN 0 AND 100)",
+            "UNIQUE",
+            "NOT NULL",
+            "DEFAULT 0"
+          ],
+          "answer": 0,
+          "explain": "CHECK للشروط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc13",
+          "type": "mcq",
+          "body": "لتفعيل المفاتيح الأجنبية في SQLite:",
+          "choices": [
+            "SET FK=1",
+            "لا يلزم",
+            "ENABLE KEYS",
+            "PRAGMA foreign_keys = ON"
+          ],
+          "answer": 3,
+          "explain": "ليست مفعلة افتراضيًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdbc14",
+          "type": "tf",
+          "body": "NOT NULL يمنع إدخال قيمة فارغة في العمود.",
+          "answer": true,
+          "explain": "هذا هو عمل القيد في الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc15",
+          "type": "written",
+          "body": "اكتب جدولًا بقيدين: اسم غير فارغ وعلامة بين 0 و100.",
+          "modelAnswer": "CREATE TABLE s (name TEXT NOT NULL, grade INTEGER CHECK (grade BETWEEN 0 AND 100));",
+          "explain": "تطبيق القيود.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-db-index",
+      "lessonId": "les-db-index",
+      "topicId": "top-db-design",
+      "subjectId": "subj-databases",
+      "title": "اختبار: الفهارس وتسريع الاستعلام",
+      "questions": [
+        {
+          "id": "qdbc21",
+          "type": "mcq",
+          "body": "فائدة الفهرس:",
+          "choices": [
+            "تسريع البحث",
+            "تشفير البيانات",
+            "حذف الصفوف",
+            "تقليل الأعمدة"
+          ],
+          "answer": 0,
+          "explain": "يتجنب مسح الجدول كله.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc22",
+          "type": "mcq",
+          "body": "أي جملة تنشئ فهرسًا؟",
+          "choices": [
+            "CREATE INDEX i ON t(c)",
+            "ADD KEY t",
+            "MAKE INDEX t",
+            "INDEX CREATE c"
+          ],
+          "answer": 0,
+          "explain": "الصيغة الصحيحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc23",
+          "type": "mcq",
+          "body": "من عيوب الفهارس:",
+          "choices": [
+            "لا عيوب",
+            "تحذف البيانات",
+            "تمنع SELECT",
+            "تبطئ الإدراج والتعديل"
+          ],
+          "answer": 3,
+          "explain": "يُحدَّث الفهرس مع كل كتابة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdbc24",
+          "type": "tf",
+          "body": "يفضل فهرسة كل أعمدة الجدول دائمًا.",
+          "answer": false,
+          "explain": "الفهارس الكثيرة تكلف مساحة وزمن كتابة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc25",
+          "type": "written",
+          "body": "متى يفيد الفهرس ومتى يضر؟",
+          "modelAnswer": "يفيد عند كثرة البحث بالعمود في WHERE أو JOIN، ويضر إذا كانت الكتابة كثيرة أو الجدول صغير.",
+          "explain": "موازنة قراءة وكتابة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-db-transaction",
+      "lessonId": "les-db-transaction",
+      "topicId": "top-db-design",
+      "subjectId": "subj-databases",
+      "title": "اختبار: المعاملات (Transactions)",
+      "questions": [
+        {
+          "id": "qdbc31",
+          "type": "mcq",
+          "body": "لتثبيت المعاملة نستخدم:",
+          "choices": [
+            "COMMIT",
+            "BEGIN",
+            "ROLLBACK",
+            "DROP"
+          ],
+          "answer": 0,
+          "explain": "COMMIT يثبت التغييرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc32",
+          "type": "mcq",
+          "body": "للتراجع عن كل ما جرى في المعاملة:",
+          "choices": [
+            "JOIN",
+            "COMMIT",
+            "ROLLBACK",
+            "SELECT"
+          ],
+          "answer": 2,
+          "explain": "ROLLBACK يلغي التغييرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc33",
+          "type": "mcq",
+          "body": "الذرية تعني:",
+          "choices": [
+            "تنفذ عملية واحدة",
+            "تنفذ كل العمليات أو لا شيء",
+            "لا تحتاج مفتاحًا",
+            "تضغط البيانات"
+          ],
+          "answer": 1,
+          "explain": "خاصية المعاملات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdbc34",
+          "type": "tf",
+          "body": "إذا فشلت الخطوة الثانية من التحويل نجري ROLLBACK.",
+          "answer": true,
+          "explain": "حتى لا يضيع المبلغ.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdbc35",
+          "type": "written",
+          "body": "لماذا نضع خصم المبلغ وإضافته في معاملة واحدة؟",
+          "modelAnswer": "لأن الفشل بينهما يترك الأموال ناقصة؛ المعاملة تضمن تنفيذهما معًا أو إلغاءهما معًا.",
+          "explain": "مثال الذرية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-py-modules",
+      "lessonId": "les-py-modules",
+      "topicId": "top-py-more",
+      "subjectId": "subj-prog",
+      "title": "اختبار: الوحدات والاستيراد",
+      "questions": [
+        {
+          "id": "qp11",
+          "type": "mcq",
+          "body": "لاستيراد وحدة math:",
+          "choices": [
+            "using math",
+            "include math",
+            "import math",
+            "load math"
+          ],
+          "answer": 2,
+          "explain": "الصيغة الصحيحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp12",
+          "type": "mcq",
+          "body": "ناتج math.sqrt(16):",
+          "choices": [
+            "4.0",
+            "8",
+            "16",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "الجذر التربيعي ويعيد float.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp13",
+          "type": "mcq",
+          "body": "الشرط if __name__ == \"__main__\" يعني:",
+          "choices": [
+            "خطأ",
+            "حذف الملف",
+            "استيراد الملف",
+            "تشغيل الملف مباشرة"
+          ],
+          "answer": 3,
+          "explain": "لا ينفذ عند الاستيراد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qp14",
+          "type": "tf",
+          "body": "يمكن استيراد عنصر واحد بـ from math import pi.",
+          "answer": true,
+          "explain": "صيغة صحيحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp15",
+          "type": "written",
+          "body": "ما فائدة if __name__ == \"__main__\"؟",
+          "modelAnswer": "تفصل شيفرة التشغيل المباشر عن شيفرة الوحدة المستوردة، فلا تنفذ عند الاستيراد.",
+          "explain": "استعمال شائع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-py-comprehension",
+      "lessonId": "les-py-comprehension",
+      "topicId": "top-py-more",
+      "subjectId": "subj-prog",
+      "title": "اختبار: اختزال القوائم (List Comprehension)",
+      "questions": [
+        {
+          "id": "qp21",
+          "type": "mcq",
+          "body": "[x**2 for x in range(5)] تعطي:",
+          "choices": [
+            "[0,2,4,6,8]",
+            "[1,2,3,4,5]",
+            "[0,1,4,9,16]",
+            "[1,4,9,16,25]"
+          ],
+          "answer": 2,
+          "explain": "مربعات 0 إلى 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp22",
+          "type": "mcq",
+          "body": "[x for x in range(10) if x % 2 == 0] تعطي:",
+          "choices": [
+            "[0,1,2,3,4]",
+            "[2,4,6,8,10]",
+            "[0,2,4,6,8]",
+            "[1,3,5,7,9]"
+          ],
+          "answer": 2,
+          "explain": "الأعداد الزوجية أقل من 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp23",
+          "type": "mcq",
+          "body": "{x: x*x for x in range(3)} تعطي:",
+          "choices": [
+            "[0,1,4]",
+            "{1:1,2:4}",
+            "{0,1,4}",
+            "{0:0,1:1,2:4}"
+          ],
+          "answer": 3,
+          "explain": "قاموس المفتاح ومربعه.",
+          "difficulty": 2
+        },
+        {
+          "id": "qp24",
+          "type": "tf",
+          "body": "اختزال القائمة بديل مختصر لحلقة for مع append.",
+          "answer": true,
+          "explain": "يبني القائمة في سطر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp25",
+          "type": "written",
+          "body": "اكتب اختزالًا يعطي مكعبات الأعداد من 1 إلى 5.",
+          "modelAnswer": "[x**3 for x in range(1,6)]",
+          "explain": "يعطي [1,8,27,64,125].",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-py-strings",
+      "lessonId": "les-py-strings",
+      "topicId": "top-py-more",
+      "subjectId": "subj-prog",
+      "title": "اختبار: النصوص وتنسيقها",
+      "questions": [
+        {
+          "id": "qp31",
+          "type": "mcq",
+          "body": "\"hello\"[1:4] تعطي:",
+          "choices": [
+            "ell",
+            "hel",
+            "ello",
+            "hell"
+          ],
+          "answer": 0,
+          "explain": "الفهارس 1 و2 و3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp32",
+          "type": "mcq",
+          "body": "لعكس نص s:",
+          "choices": [
+            "s[-1]",
+            "s.reverse()",
+            "s[::-1]",
+            "reverse(s)"
+          ],
+          "answer": 2,
+          "explain": "التقطيع بخطوة -1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp33",
+          "type": "mcq",
+          "body": "النصوص في بايثون:",
+          "choices": [
+            "غير قابلة للتعديل",
+            "قوائم",
+            "قابلة للتعديل",
+            "أرقام"
+          ],
+          "answer": 0,
+          "explain": "تنشأ نسخة جديدة عند التعديل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qp34",
+          "type": "tf",
+          "body": "f\"{x}\" تضع قيمة المتغير x في النص.",
+          "answer": true,
+          "explain": "هذا عمل f-string.",
+          "difficulty": 1
+        },
+        {
+          "id": "qp35",
+          "type": "written",
+          "body": "ماذا تطبع len(\"hello\") وs[::-1] لـ s=\"abc\"؟",
+          "modelAnswer": "الأولى 5 والثانية \"cba\".",
+          "explain": "الطول والعكس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
