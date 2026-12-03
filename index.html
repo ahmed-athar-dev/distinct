@@ -28,7 +28,7 @@
       <div id="search-results" class="container" style="max-width:640px;text-align:start"></div>
       <div class="hero-actions">
         <a class="btn" href="subjects.html"><i data-lucide="play"></i> ابدأ التعلم</a>
-        <a class="btn ghost" href="tutor.html"><i data-lucide="brain-circuit"></i> المدرس الذكي <span class="chip warn" style="font-size:11px">قيد التفعيل</span></a>
+        <a class="btn ghost" href="tutor.html"><i data-lucide="brain-circuit"></i> المدرس الذكي</a>
         <a class="btn ghost" href="onboarding.html"><i data-lucide="route"></i> حدّد مسارك التعليمي</a>
       </div>
       <div class="stat-strip" id="stats"></div>
@@ -160,7 +160,7 @@ document.getElementById('stats').innerHTML = [
   { n: lessons.length, t: 'درسًا متاحًا' },
   { n: quizzesData.quizzes.length, t: 'اختبارًا حقيقيًا' },
   { n: resourcesData.resources.length, t: 'مصدرًا موثقًا' },
-  { n: withContent, t: 'مواد بمحتوى فعلي' },
+  { n: withContent, t: 'مادة بمحتوى فعلي' },
 ].map(s => `<div class="stat"><b>${s.n}</b><span>${s.t}</span></div>`).join('');
 
 // متابعة التعلم — من نتائج هذا الجهاز فقط

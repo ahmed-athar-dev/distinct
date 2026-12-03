@@ -17,7 +17,7 @@
   <div class="grid c3" id="list"></div>
 </main>
 <script type="module">
-import { boot, refreshIcons, subjectCard, emptyState } from './assets/js/ui.js';
+import { boot, refreshIcons, subjectCard, emptyState, arCount } from './assets/js/ui.js';
 import { getCurriculum } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 
@@ -36,7 +36,7 @@ document.getElementById('list').innerHTML = stage.tracks.some(t => t.subjects.le
   ? stage.tracks.map(t => {
       const subs = t.subjects.map(s => ({...s, trackName: t.name})).sort((a, b) => (lessonsOf(b) > 0) - (lessonsOf(a) > 0));
       const ready = subs.filter(s => lessonsOf(s) > 0).length;
-      return `<div class="track-head"><h2>${t.name}</h2><span class="muted small">${ready} مواد جاهزة للدراسة</span></div>` + subs.map(s => subjectCard(s)).join('');
+      return `<div class="track-head"><h2>${t.name}</h2><span class="muted small">${ready === 0 ? 'لا مواد جاهزة بعد' : arCount(ready, 'مادة واحدة', 'مادتان', 'مواد', 'مادة') + ' جاهزة للدراسة'}</span></div>` + subs.map(s => subjectCard(s)).join('');
     }).join('')
   : emptyState('book-open', 'مواد هذه المرحلة قيد الإضافة', 'جرّب مرحلة التوجيهي أو التعليم الجامعي حيث يتوفر محتوى الآن.');
 refreshIcons();

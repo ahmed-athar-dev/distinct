@@ -13,7 +13,7 @@
 <body>
 <main class="container section" id="app"></main>
 <script type="module">
-import { boot, refreshIcons, subjectCard } from './assets/js/ui.js';
+import { boot, refreshIcons, subjectCard, arCount } from './assets/js/ui.js';
 import { getCurriculum, findSubject, findLesson } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 
@@ -82,7 +82,7 @@ app.innerHTML = `
   ${myLessons.length ? `<div class="card" style="margin-bottom:20px">
     <div class="between" style="margin-bottom:8px"><strong>نسبة إنجاز الدروس المختبرة في موادك</strong><span class="chip info">${completionPct}%</span></div>
     <div class="progress" style="margin-bottom:8px"><span style="width:${completionPct}%"></span></div>
-    <p class="muted small" style="margin:0">${testedCount} من ${myLessons.length} درسًا لها نتيجة اختبار مسجلة — فتح الدرس للمشاهدة لا يُحسب إنجازًا ولا إتقانًا · ${viewedCount === 1 ? 'شاهدت درسًا واحدًا' : viewedCount === 2 ? 'شاهدت درسين' : 'شاهدت ' + viewedCount + ' دروس'} (مشاهدة فقط)</p>
+    <p class="muted small" style="margin:0">${testedCount} من ${myLessons.length} درسًا لها نتيجة اختبار مسجلة — فتح الدرس للمشاهدة لا يُحسب إنجازًا ولا إتقانًا · ${viewedCount === 0 ? 'لم تشاهد دروسًا بعد' : 'شاهدت ' + arCount(viewedCount, 'درسًا واحدًا', 'درسين', 'دروس', 'درسًا')} (مشاهدة فقط)</p>
   </div>` : ''}
   ${lastAct ? `<p class="muted small" style="margin-bottom:16px">آخر نشاط: ${kindLabel[lastAct.kind] || lastAct.kind} «${lastAct.title}» ${relTime(lastAct.at)}</p>` : ''}
   ${rec ? `<div class="notice" style="margin-bottom:20px;border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.07)"><i data-lucide="compass" style="color:var(--cyan-500)"></i><div><strong>توصيتك الآن:</strong> <a href="${rec.href}">${rec.title}</a> <span class="muted">(${rec.why})</span></div></div>` : ''}

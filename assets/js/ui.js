@@ -69,6 +69,13 @@ export function initTheme() {
   applyTheme(t);
 }
 
+// عدّ عربي صحيح: واحد، اثنان، 3-10 جمع، 11 فأكثر مفرد منصوب
+export function arCount(n, one, two, few, many) {
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (n >= 3 && n <= 10) return n + ' ' + few;
+  return n + ' ' + many;
+}
 export function refreshIcons() { if (window.lucide) lucide.createIcons(); }
 
 export function mountChrome(active) {
@@ -259,7 +266,7 @@ export function subjectCard(sub, extra = '') {
   return `<a class="card hover subject-card${lessons > 0 ? '' : ' soon'}" href="subject.html?subject=${sub.id}">
     <div class="row" style="margin-bottom:10px">
       <span class="subject-icon flat" style="background:${bg}"><i data-lucide="${icon}"></i></span>
-      <div><h3 style="font-size:18px">${sub.name}</h3><span class="muted small">${lessons > 0 ? lessons + ' درسًا' : 'قيد الإعداد'}</span></div>
+      <div><h3 style="font-size:18px">${sub.name}</h3><span class="muted small">${lessons > 0 ? arCount(lessons, 'درس واحد', 'درسان', 'دروس', 'درسًا') : 'قيد الإعداد'}</span></div>
     </div><div class="subject-tags">${tag}${state}</div>${extra}</a>`;
 }
 
