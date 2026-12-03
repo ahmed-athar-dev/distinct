@@ -34495,6 +34495,697 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-g8m-sqrt",
+      "lessonId": "les-g8m-sqrt",
+      "topicId": "top-g8m-rational",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الجذر التربيعي والجذر التكعيبي",
+      "questions": [
+        {
+          "id": "qg8a1",
+          "type": "mcq",
+          "body": "قيمة √81 تساوي:",
+          "choices": [
+            "8",
+            "9",
+            "18",
+            "81"
+          ],
+          "answer": 1,
+          "explain": "9 × 9 = 81.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a2",
+          "type": "mcq",
+          "body": "قيمة ∛(-8) تساوي:",
+          "choices": [
+            "2",
+            "-2",
+            "4",
+            "-4"
+          ],
+          "answer": 1,
+          "explain": "(-2)³ = -8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a3",
+          "type": "tf",
+          "body": "للعدد -4 جذر تربيعي حقيقي.",
+          "answer": false,
+          "explain": "مربع أي عدد حقيقي غير سالب فلا جذر تربيعي حقيقي لعدد سالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a4",
+          "type": "mcq",
+          "body": "قيمة √(16) + ∛(64) تساوي:",
+          "choices": [
+            "8",
+            "6",
+            "20",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "4 + 4 = 8.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-rational",
+      "lessonId": "les-g8m-rational",
+      "topicId": "top-g8m-rational",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: مقارنة الأعداد النسبية",
+      "questions": [
+        {
+          "id": "qg8b1",
+          "type": "mcq",
+          "body": "أي الأعداد الآتية نسبي؟",
+          "choices": [
+            "√2",
+            "π",
+            "0.75",
+            "√3"
+          ],
+          "answer": 2,
+          "explain": "0.75 = 3/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8b2",
+          "type": "mcq",
+          "body": "الأكبر بين 2/3 و 3/4:",
+          "choices": [
+            "2/3",
+            "3/4",
+            "متساويان",
+            "لا يمكن المقارنة"
+          ],
+          "answer": 1,
+          "explain": "8/12 و 9/12.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8b3",
+          "type": "mcq",
+          "body": "أي العددين أكبر: -1/2 أم -1/3؟",
+          "choices": [
+            "-1/2",
+            "-1/3",
+            "متساويان",
+            "لا يمكن"
+          ],
+          "answer": 1,
+          "explain": "-1/3 أقرب إلى الصفر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8b4",
+          "type": "tf",
+          "body": "الكسر 1/3 عدد نسبي.",
+          "answer": true,
+          "explain": "هو نسبة بين عددين صحيحين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-rational-ops",
+      "lessonId": "les-g8m-rational-ops",
+      "topicId": "top-g8m-rational",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: جمع الأعداد النسبية وطرحها وضربها وقسمتها",
+      "questions": [
+        {
+          "id": "qg8c1",
+          "type": "mcq",
+          "body": "ناتج 1/2 + 1/3:",
+          "choices": [
+            "2/5",
+            "5/6",
+            "1/6",
+            "2/6"
+          ],
+          "answer": 1,
+          "explain": "3/6 + 2/6 = 5/6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8c2",
+          "type": "mcq",
+          "body": "ناتج (2/3) × (3/5):",
+          "choices": [
+            "5/8",
+            "2/5",
+            "6/8",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "6/15 = 2/5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8c3",
+          "type": "mcq",
+          "body": "ناتج (2/3) ÷ (4/9):",
+          "choices": [
+            "8/27",
+            "3/2",
+            "2/3",
+            "6/9"
+          ],
+          "answer": 1,
+          "explain": "(2/3)(9/4) = 18/12 = 3/2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8c4",
+          "type": "mcq",
+          "body": "ناتج 3/4 - 1/6:",
+          "choices": [
+            "2/4",
+            "7/12",
+            "1/2",
+            "2/10"
+          ],
+          "answer": 1,
+          "explain": "9/12 - 2/12 = 7/12.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-irrational",
+      "lessonId": "les-g8m-irrational",
+      "topicId": "top-g8m-rational",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الأعداد غير النسبية والعمليات عليها",
+      "questions": [
+        {
+          "id": "qg8d1",
+          "type": "mcq",
+          "body": "أي الأعداد غير نسبي؟",
+          "choices": [
+            "√25",
+            "√2",
+            "0.5",
+            "1/3"
+          ],
+          "answer": 1,
+          "explain": "√25 = 5 نسبي، و √2 غير نسبي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8d2",
+          "type": "mcq",
+          "body": "√12 تساوي:",
+          "choices": [
+            "3√2",
+            "2√3",
+            "4√3",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "√(4×3) = 2√3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8d3",
+          "type": "mcq",
+          "body": "ناتج √2 × √8:",
+          "choices": [
+            "√10",
+            "4",
+            "16",
+            "2√2"
+          ],
+          "answer": 1,
+          "explain": "نضرب ما تحت الجذرين فنحصل على √16 وهو 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8d4",
+          "type": "mcq",
+          "body": "ناتج 3√2 + 5√2:",
+          "choices": [
+            "8√2",
+            "8√4",
+            "15√2",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "نجمع المعاملين ويبقى √2.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-alg-addmul",
+      "lessonId": "les-g8m-alg-addmul",
+      "topicId": "top-g8m-alg",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: جمع المقادير الجبرية وطرحها وضربها",
+      "questions": [
+        {
+          "id": "qg8e1",
+          "type": "mcq",
+          "body": "ناتج (س + 2)(س + 3):",
+          "choices": [
+            "س² + 5س + 6",
+            "س² + 6",
+            "س² + 5",
+            "2س + 5"
+          ],
+          "answer": 0,
+          "explain": "س² + 3س + 2س + 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8e2",
+          "type": "mcq",
+          "body": "ناتج (5س - 3) - (2س - 7):",
+          "choices": [
+            "3س - 10",
+            "3س + 4",
+            "7س - 10",
+            "3س - 4"
+          ],
+          "answer": 1,
+          "explain": "5س - 3 - 2س + 7 = 3س + 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8e3",
+          "type": "mcq",
+          "body": "ناتج س³ × س⁴:",
+          "choices": [
+            "س⁷",
+            "س¹²",
+            "2س⁷",
+            "س"
+          ],
+          "answer": 0,
+          "explain": "نجمع الأسس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8e4",
+          "type": "mcq",
+          "body": "ناتج (س + 4)(س - 4):",
+          "choices": [
+            "س² - 16",
+            "س² + 16",
+            "س² - 8",
+            "س² - 4س"
+          ],
+          "answer": 0,
+          "explain": "الحدان الأوسطان يلغيان بعضهما.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-alg-factor",
+      "lessonId": "les-g8m-alg-factor",
+      "topicId": "top-g8m-alg",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: التحليل بإخراج العامل المشترك وتحليل العبارة التربيعية",
+      "questions": [
+        {
+          "id": "qg8f1",
+          "type": "mcq",
+          "body": "تحليل 6س² + 9س:",
+          "choices": [
+            "3س(2س + 3)",
+            "6س(س + 9)",
+            "3(2س² + 3س)",
+            "س(6س + 9)"
+          ],
+          "answer": 0,
+          "explain": "العامل المشترك الأكبر 3س.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8f2",
+          "type": "mcq",
+          "body": "تحليل س² + 7س + 12:",
+          "choices": [
+            "(س + 3)(س + 4)",
+            "(س + 2)(س + 6)",
+            "(س + 1)(س + 12)",
+            "(س - 3)(س - 4)"
+          ],
+          "answer": 0,
+          "explain": "3×4 = 12 و 3+4 = 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8f3",
+          "type": "mcq",
+          "body": "تحليل س² + س - 6:",
+          "choices": [
+            "(س + 3)(س - 2)",
+            "(س - 3)(س + 2)",
+            "(س + 6)(س - 1)",
+            "(س - 6)(س + 1)"
+          ],
+          "answer": 0,
+          "explain": "3×(-2) = -6 و 3 + (-2) = 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8f4",
+          "type": "mcq",
+          "body": "تحليل س² - 8س + 15:",
+          "choices": [
+            "(س - 3)(س - 5)",
+            "(س + 3)(س + 5)",
+            "(س - 1)(س - 15)",
+            "(س - 2)(س - 6)"
+          ],
+          "answer": 0,
+          "explain": "3×5 = 15 و 3+5 = 8 مع إشارة سالبة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-alg-diffsq",
+      "lessonId": "les-g8m-alg-diffsq",
+      "topicId": "top-g8m-alg",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: تحليل الفرق بين مربعين والفرق والمجموع بين مكعبين",
+      "questions": [
+        {
+          "id": "qg8g1",
+          "type": "mcq",
+          "body": "تحليل س² - 25:",
+          "choices": [
+            "(س - 5)(س + 5)",
+            "(س - 5)²",
+            "(س + 5)²",
+            "(س - 25)(س + 1)"
+          ],
+          "answer": 0,
+          "explain": "فرق بين مربعين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8g2",
+          "type": "mcq",
+          "body": "تحليل 4س² - 9:",
+          "choices": [
+            "(2س - 3)(2س + 3)",
+            "(4س - 9)(س + 1)",
+            "(2س - 9)(2س + 1)",
+            "(2س - 3)²"
+          ],
+          "answer": 0,
+          "explain": "(2س)² - 3².",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8g3",
+          "type": "mcq",
+          "body": "تحليل س³ - 8:",
+          "choices": [
+            "(س - 2)(س² + 2س + 4)",
+            "(س - 2)(س² - 2س + 4)",
+            "(س - 2)³",
+            "(س + 2)(س² - 2س + 4)"
+          ],
+          "answer": 0,
+          "explain": "أ³ - ب³ = (أ - ب)(أ² + أب + ب²).",
+          "difficulty": 3
+        },
+        {
+          "id": "qg8g4",
+          "type": "mcq",
+          "body": "تحليل س³ + 27:",
+          "choices": [
+            "(س + 3)(س² - 3س + 9)",
+            "(س + 3)(س² + 3س + 9)",
+            "(س + 3)³",
+            "(س - 3)(س² + 3س + 9)"
+          ],
+          "answer": 0,
+          "explain": "أ³ + ب³ = (أ + ب)(أ² - أب + ب²).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-alg-div",
+      "lessonId": "les-g8m-alg-div",
+      "topicId": "top-g8m-alg",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: قسمة المقادير الجبرية",
+      "questions": [
+        {
+          "id": "qg8h1",
+          "type": "mcq",
+          "body": "ناتج (6س³ + 9س²) ÷ 3س²:",
+          "choices": [
+            "2س + 3",
+            "2س³ + 3",
+            "18س + 27",
+            "س + 3"
+          ],
+          "answer": 0,
+          "explain": "نقسم كل حد على 3س².",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8h2",
+          "type": "mcq",
+          "body": "ناتج (س² - 9) ÷ (س - 3):",
+          "choices": [
+            "س + 3",
+            "س - 3",
+            "س² - 3",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "(س-3)(س+3) ÷ (س-3).",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8h3",
+          "type": "mcq",
+          "body": "ناتج س⁷ ÷ س²:",
+          "choices": [
+            "س⁵",
+            "س⁹",
+            "س¹⁴",
+            "س^3.5"
+          ],
+          "answer": 0,
+          "explain": "نطرح الأسس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8h4",
+          "type": "mcq",
+          "body": "ناتج (س² + 5س + 6) ÷ (س + 2):",
+          "choices": [
+            "س + 3",
+            "س + 2",
+            "س + 6",
+            "س - 3"
+          ],
+          "answer": 0,
+          "explain": "التحليل (س+2)(س+3).",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-quad-factor",
+      "lessonId": "les-g8m-quad-factor",
+      "topicId": "top-g8m-quad",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: حل المعادلة التربيعية بالتحليل",
+      "questions": [
+        {
+          "id": "qg8i1",
+          "type": "mcq",
+          "body": "حلا المعادلة س² - 5س + 6 = 0:",
+          "choices": [
+            "2 و 3",
+            "-2 و -3",
+            "1 و 6",
+            "-1 و 6"
+          ],
+          "answer": 0,
+          "explain": "(س-2)(س-3) = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8i2",
+          "type": "mcq",
+          "body": "حلا المعادلة س² = 49:",
+          "choices": [
+            "7 فقط",
+            "-7 فقط",
+            "7 و -7",
+            "49 و -49"
+          ],
+          "answer": 2,
+          "explain": "جذرا 49 التربيعيان هما 7 و -7 فكلاهما حل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8i3",
+          "type": "mcq",
+          "body": "حلا المعادلة س² + 2س - 8 = 0:",
+          "choices": [
+            "-4 و 2",
+            "4 و -2",
+            "-4 و -2",
+            "2 و 4"
+          ],
+          "answer": 0,
+          "explain": "(س+4)(س-2) = 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8i4",
+          "type": "tf",
+          "body": "إذا كان أ × ب = 0 فإن أ = 0 أو ب = 0.",
+          "answer": true,
+          "explain": "هذه خاصية الضرب الصفري.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-quad-formula",
+      "lessonId": "les-g8m-quad-formula",
+      "topicId": "top-g8m-quad",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: حل المعادلة التربيعية بالقانون العام وإكمال المربع",
+      "questions": [
+        {
+          "id": "qg8j1",
+          "type": "mcq",
+          "body": "مميز المعادلة س² - 4س - 5 = 0:",
+          "choices": [
+            "36",
+            "-4",
+            "16",
+            "-36"
+          ],
+          "answer": 0,
+          "explain": "16 - 4(1)(-5) = 36.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8j2",
+          "type": "mcq",
+          "body": "حلا المعادلة س² - 4س - 5 = 0:",
+          "choices": [
+            "5 و -1",
+            "-5 و 1",
+            "4 و 1",
+            "5 و 1"
+          ],
+          "answer": 0,
+          "explain": "(4 ± 6)/2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8j3",
+          "type": "mcq",
+          "body": "عدد الحلول الحقيقية للمعادلة س² + 2س + 5 = 0:",
+          "choices": [
+            "حلان",
+            "حل واحد",
+            "لا حل",
+            "ثلاثة"
+          ],
+          "answer": 2,
+          "explain": "المميز 4 - 20 = -16 سالب.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8j4",
+          "type": "mcq",
+          "body": "لإكمال المربع في س² + 6س نضيف:",
+          "choices": [
+            "3",
+            "6",
+            "9",
+            "36"
+          ],
+          "answer": 2,
+          "explain": "(6/2)² = 9.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8m-pyth",
+      "lessonId": "les-g8m-pyth",
+      "topicId": "top-g8m-geo",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: نظرية فيثاغورس وعكسها",
+      "questions": [
+        {
+          "id": "qg8k1",
+          "type": "mcq",
+          "body": "طول وتر مثلث قائم ضلعاه 6 و 8:",
+          "choices": [
+            "10",
+            "14",
+            "12",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "√(36+64) = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8k2",
+          "type": "mcq",
+          "body": "ضلع قائم في مثلث وتره 13 والضلع الآخر 5:",
+          "choices": [
+            "8",
+            "12",
+            "18",
+            "144"
+          ],
+          "answer": 1,
+          "explain": "√(169-25) = √144 = 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8k3",
+          "type": "mcq",
+          "body": "أي ثلاثية تمثل مثلثًا قائمًا؟",
+          "choices": [
+            "4 ، 5 ، 6",
+            "5 ، 12 ، 13",
+            "7 ، 8 ، 9",
+            "2 ، 3 ، 4"
+          ],
+          "answer": 1,
+          "explain": "25+144 = 169.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8k4",
+          "type": "tf",
+          "body": "يمكن أن يكون الوتر أقصر ضلع في المثلث القائم.",
+          "answer": false,
+          "explain": "الوتر أطول الأضلاع دائمًا.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
