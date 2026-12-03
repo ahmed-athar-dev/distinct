@@ -37558,6 +37558,626 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-g5m-prime",
+      "lessonId": "les-g5m-prime",
+      "topicId": "top-g5m-num",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: العدد الأولي والتحليل إلى العوامل الأولية",
+      "questions": [
+        {
+          "id": "qg5a1",
+          "type": "mcq",
+          "body": "أي الأعداد الآتية أولي؟",
+          "choices": [
+            "9",
+            "15",
+            "13",
+            "21"
+          ],
+          "answer": 2,
+          "explain": "13 لا يقبل القسمة إلا على 1 و 13.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a2",
+          "type": "mcq",
+          "body": "التحليل الأولي للعدد 30:",
+          "choices": [
+            "2 × 3 × 5",
+            "5 × 6",
+            "2 × 15",
+            "3 × 10"
+          ],
+          "answer": 0,
+          "explain": "كل العوامل أولية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a3",
+          "type": "tf",
+          "body": "العدد 1 عدد أولي.",
+          "answer": false,
+          "explain": "لأن له قاسمًا واحدًا فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5a4",
+          "type": "mcq",
+          "body": "العدد الأولي الزوجي الوحيد:",
+          "choices": [
+            "2",
+            "4",
+            "6",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "كل عدد زوجي آخر يقبل القسمة على 2.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g5m-gcf",
+      "lessonId": "les-g5m-gcf",
+      "topicId": "top-g5m-num",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: العامل المشترك الأكبر والمضاعف المشترك الأصغر",
+      "questions": [
+        {
+          "id": "qg5b1",
+          "type": "mcq",
+          "body": "ع.م.أ للعددين 12 و 18:",
+          "choices": [
+            "3",
+            "6",
+            "12",
+            "36"
+          ],
+          "answer": 1,
+          "explain": "6 أكبر عدد يقسم 12 و 18.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b2",
+          "type": "mcq",
+          "body": "م.م.أ للعددين 4 و 6:",
+          "choices": [
+            "2",
+            "10",
+            "12",
+            "24"
+          ],
+          "answer": 2,
+          "explain": "12 أصغر عدد من مضاعفات 4 و 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5b3",
+          "type": "mcq",
+          "body": "م.م.أ للعددين 8 و 12:",
+          "choices": [
+            "4",
+            "24",
+            "48",
+            "96"
+          ],
+          "answer": 1,
+          "explain": "24 = 8×3 = 12×2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg5b4",
+          "type": "tf",
+          "body": "ع.م.أ لعددين قد يكون أكبر من أحدهما.",
+          "answer": false,
+          "explain": "لا يزيد عن الأصغر منهما.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g5m-fracmul",
+      "lessonId": "les-g5m-fracmul",
+      "topicId": "top-g5m-num",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب الكسور العادية وقسمتها",
+      "questions": [
+        {
+          "id": "qg5c1",
+          "type": "mcq",
+          "body": "ناتج 2/3 × 3/4:",
+          "choices": [
+            "5/7",
+            "1/2",
+            "6/7",
+            "1/4"
+          ],
+          "answer": 1,
+          "explain": "6/12 = 1/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c2",
+          "type": "mcq",
+          "body": "ناتج 3/4 ÷ 1/2:",
+          "choices": [
+            "3/8",
+            "3/2",
+            "3/4",
+            "1/2"
+          ],
+          "answer": 1,
+          "explain": "3/4 × 2 = 6/4 = 3/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c3",
+          "type": "mcq",
+          "body": "مقلوب 5/7:",
+          "choices": [
+            "7/5",
+            "5/7",
+            "-5/7",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "نبدل البسط والمقام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5c4",
+          "type": "mcq",
+          "body": "ناتج 2 ÷ 1/4:",
+          "choices": [
+            "1/8",
+            "8",
+            "2/4",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "2 × 4 = 8.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g5m-decmul",
+      "lessonId": "les-g5m-decmul",
+      "topicId": "top-g5m-num",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب الكسور العشرية وقسمتها",
+      "questions": [
+        {
+          "id": "qg5d1",
+          "type": "mcq",
+          "body": "ناتج 0.3 × 0.2:",
+          "choices": [
+            "0.6",
+            "0.06",
+            "6",
+            "0.006"
+          ],
+          "answer": 1,
+          "explain": "3×2 = 6 ومنزلتان عشريتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5d2",
+          "type": "mcq",
+          "body": "ناتج 2.4 ÷ 0.6:",
+          "choices": [
+            "4",
+            "0.4",
+            "40",
+            "14"
+          ],
+          "answer": 0,
+          "explain": "24 ÷ 6 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5d3",
+          "type": "mcq",
+          "body": "ناتج 1.5 × 4:",
+          "choices": [
+            "6",
+            "0.6",
+            "60",
+            "5.4"
+          ],
+          "answer": 0,
+          "explain": "15 × 4 = 60 بمنزلة عشرية فالناتج 6.0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg5d4",
+          "type": "tf",
+          "body": "0.5 × 0.5 = 2.5",
+          "answer": false,
+          "explain": "الناتج 0.25.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g5m-area",
+      "lessonId": "les-g5m-area",
+      "topicId": "top-g5m-geo",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مساحة المستطيل والمربع وحجم متوازي المستطيلات",
+      "questions": [
+        {
+          "id": "qg5e1",
+          "type": "mcq",
+          "body": "مساحة مستطيل طوله 8 سم وعرضه 5 سم:",
+          "choices": [
+            "13 سم²",
+            "26 سم²",
+            "40 سم²",
+            "40 سم"
+          ],
+          "answer": 2,
+          "explain": "8 × 5 = 40 وحدتها سم².",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5e2",
+          "type": "mcq",
+          "body": "مساحة مربع ضلعه 6 م:",
+          "choices": [
+            "24 م²",
+            "36 م²",
+            "12 م²",
+            "6 م²"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 6 × 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5e3",
+          "type": "mcq",
+          "body": "حجم صندوق أبعاده 4 و 3 و 2 سم:",
+          "choices": [
+            "9 سم³",
+            "24 سم³",
+            "12 سم³",
+            "14 سم³"
+          ],
+          "answer": 1,
+          "explain": "4 × 3 × 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg5e4",
+          "type": "mcq",
+          "body": "حجم مكعب ضلعه 3 سم:",
+          "choices": [
+            "9 سم³",
+            "27 سم³",
+            "18 سم³",
+            "6 سم³"
+          ],
+          "answer": 1,
+          "explain": "3 × 3 × 3.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g6m-order",
+      "lessonId": "les-g6m-order",
+      "topicId": "top-g6m-num",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: أولويات العمليات والأسس",
+      "questions": [
+        {
+          "id": "qg6a1",
+          "type": "mcq",
+          "body": "ناتج 2 + 3 × 4:",
+          "choices": [
+            "20",
+            "14",
+            "24",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "نضرب أولًا: 12 ثم نجمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a2",
+          "type": "mcq",
+          "body": "ناتج (2 + 3) × 4:",
+          "choices": [
+            "20",
+            "14",
+            "11",
+            "24"
+          ],
+          "answer": 0,
+          "explain": "الأقواس أولًا: 5 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a3",
+          "type": "mcq",
+          "body": "قيمة 2³:",
+          "choices": [
+            "6",
+            "8",
+            "9",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "2 × 2 × 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a4",
+          "type": "mcq",
+          "body": "ناتج 6 + 2 × 5²:",
+          "choices": [
+            "56",
+            "200",
+            "31",
+            "106"
+          ],
+          "answer": 0,
+          "explain": "5² = 25 ثم 2 × 25 = 50 ثم 56.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g6m-roots",
+      "lessonId": "les-g6m-roots",
+      "topicId": "top-g6m-num",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الجذر التربيعي والجذر التكعيبي",
+      "questions": [
+        {
+          "id": "qg6b1",
+          "type": "mcq",
+          "body": "√49 =",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "7 × 7 = 49.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b2",
+          "type": "mcq",
+          "body": "∛27 =",
+          "choices": [
+            "3",
+            "9",
+            "6",
+            "27"
+          ],
+          "answer": 0,
+          "explain": "3 × 3 × 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b3",
+          "type": "mcq",
+          "body": "√100 + ∛8 =",
+          "choices": [
+            "12",
+            "10",
+            "102",
+            "18"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 10 + 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg6b4",
+          "type": "tf",
+          "body": "√16 = 8",
+          "answer": false,
+          "explain": "لأن 4 × 4 = 16.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g6m-percent",
+      "lessonId": "les-g6m-percent",
+      "topicId": "top-g6m-num",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: النسبة المئوية وتحويلاتها وتطبيقاتها",
+      "questions": [
+        {
+          "id": "qg6c1",
+          "type": "mcq",
+          "body": "25% تساوي الكسر:",
+          "choices": [
+            "1/2",
+            "1/4",
+            "1/5",
+            "2/5"
+          ],
+          "answer": 1,
+          "explain": "25/100 = 1/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c2",
+          "type": "mcq",
+          "body": "20% من 50:",
+          "choices": [
+            "10",
+            "20",
+            "5",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 0.2 × 50.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c3",
+          "type": "mcq",
+          "body": "سعر 100 دينار عليه خصم 20% يصبح:",
+          "choices": [
+            "20",
+            "80",
+            "120",
+            "90"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 100 - 20.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c4",
+          "type": "mcq",
+          "body": "نجح 18 طالبًا من 24، النسبة المئوية:",
+          "choices": [
+            "75%",
+            "18%",
+            "80%",
+            "24%"
+          ],
+          "answer": 0,
+          "explain": "18 ÷ 24 = 0.75.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g6m-triangle",
+      "lessonId": "les-g6m-triangle",
+      "topicId": "top-g6m-geo",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مساحة المثلث وشبه المنحرف ومتوازي الأضلاع",
+      "questions": [
+        {
+          "id": "qg6d1",
+          "type": "mcq",
+          "body": "مساحة مثلث قاعدته 10 وارتفاعه 6:",
+          "choices": [
+            "60",
+            "30",
+            "16",
+            "15"
+          ],
+          "answer": 1,
+          "explain": "½ × 10 × 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6d2",
+          "type": "mcq",
+          "body": "مساحة متوازي أضلاع قاعدته 8 وارتفاعه 5:",
+          "choices": [
+            "40",
+            "13",
+            "20",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 8 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6d3",
+          "type": "mcq",
+          "body": "مساحة شبه منحرف قاعدتاه 6 و 10 وارتفاعه 4:",
+          "choices": [
+            "32",
+            "64",
+            "24",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "½ × 16 × 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg6d4",
+          "type": "tf",
+          "body": "نستعمل طول الضلع المائل بدل الارتفاع في مساحة متوازي الأضلاع.",
+          "answer": false,
+          "explain": "الارتفاع بعد عمودي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g6m-circle",
+      "lessonId": "les-g6m-circle",
+      "topicId": "top-g6m-geo",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الدائرة ومحيطها ومساحتها",
+      "questions": [
+        {
+          "id": "qg6e1",
+          "type": "mcq",
+          "body": "قطر دائرة نصف قطرها 7 سم:",
+          "choices": [
+            "3.5 سم",
+            "14 سم",
+            "49 سم",
+            "21 سم"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 2 × 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e2",
+          "type": "mcq",
+          "body": "محيط دائرة نق = 7 (π = 22/7):",
+          "choices": [
+            "44",
+            "154",
+            "22",
+            "14"
+          ],
+          "answer": 0,
+          "explain": "2 × 22/7 × 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e3",
+          "type": "mcq",
+          "body": "مساحة دائرة نق = 7 (π = 22/7):",
+          "choices": [
+            "154",
+            "44",
+            "49",
+            "22"
+          ],
+          "answer": 0,
+          "explain": "22/7 × 49.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg6e4",
+          "type": "mcq",
+          "body": "مساحة دائرة نق = 10 (π = 3.14):",
+          "choices": [
+            "314",
+            "62.8",
+            "31.4",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "3.14 × 100.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
