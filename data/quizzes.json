@@ -41795,6 +41795,478 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-g11m-vectors",
+      "lessonId": "les-g11m-vectors",
+      "topicId": "top-g11m-vec",
+      "subjectId": "subj-sec-math",
+      "title": "اختبار: المتجهات في المستوى والعمليات عليها",
+      "questions": [
+        {
+          "id": "qg11m11",
+          "type": "mcq",
+          "body": "طول المتجه (3, 4):",
+          "choices": [
+            "5",
+            "7",
+            "12",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "√(9 + 16) = √25 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m12",
+          "type": "mcq",
+          "body": "الضرب القياسي (2, 3) · (4, -1) =",
+          "choices": [
+            "5",
+            "11",
+            "-1",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "2×4 + 3×(-1) = 8 - 3 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m13",
+          "type": "mcq",
+          "body": "إذا كان u · v = 0 فالمتجهان:",
+          "choices": [
+            "متعامدان",
+            "متوازيان",
+            "متساويان",
+            "صفران"
+          ],
+          "answer": 0,
+          "explain": "شرط التعامد في الضرب القياسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m14",
+          "type": "tf",
+          "body": "طول المتجه يساوي مجموع مركبتيه.",
+          "answer": false,
+          "explain": "يساوي الجذر التربيعي لمجموع مربعيهما.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11m-3d",
+      "lessonId": "les-g11m-3d",
+      "topicId": "top-g11m-vec",
+      "subjectId": "subj-sec-math",
+      "title": "اختبار: المتجهات في الفراغ ثلاثي الأبعاد",
+      "questions": [
+        {
+          "id": "qg11m21",
+          "type": "mcq",
+          "body": "طول المتجه (1, 2, 2):",
+          "choices": [
+            "3",
+            "5",
+            "9",
+            "√7"
+          ],
+          "answer": 0,
+          "explain": "√(1 + 4 + 4) = √9 = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m22",
+          "type": "mcq",
+          "body": "المتجه AB حيث A (1, 1, 1) و B (4, 5, 1):",
+          "choices": [
+            "(3, 4, 0)",
+            "(5, 6, 2)",
+            "(-3, -4, 0)",
+            "(4, 5, 1)"
+          ],
+          "answer": 0,
+          "explain": "B - A = (4-1, 5-1, 1-1).",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m23",
+          "type": "mcq",
+          "body": "الضرب القياسي (1, 2, 3) · (2, 0, -1) =",
+          "choices": [
+            "-1",
+            "5",
+            "2",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "2 + 0 - 3 = -1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m24",
+          "type": "tf",
+          "body": "المتجه في الفراغ له مركبتان فقط.",
+          "answer": false,
+          "explain": "له ثلاث مركبات (a, b, c).",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11m-logic",
+      "lessonId": "les-g11m-logic",
+      "topicId": "top-g11m-logic",
+      "subjectId": "subj-sec-math",
+      "title": "اختبار: المنطق الرياضي وجداول الصواب",
+      "questions": [
+        {
+          "id": "qg11m31",
+          "type": "mcq",
+          "body": "العطف p ∧ q يكون صوابًا عندما:",
+          "choices": [
+            "تصح العبارتان معًا",
+            "تصح إحداهما فقط",
+            "تخطئ العبارتان",
+            "تصح p وتخطئ q"
+          ],
+          "answer": 0,
+          "explain": "شرط العطف صواب العبارتين معًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m32",
+          "type": "mcq",
+          "body": "الشرطية p → q تكون خطأ عندما:",
+          "choices": [
+            "p صواب و q خطأ",
+            "p خطأ و q صواب",
+            "كلاهما صواب",
+            "كلاهما خطأ"
+          ],
+          "answer": 0,
+          "explain": "المقدم صواب والتالي خطأ هي الحالة الوحيدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m33",
+          "type": "mcq",
+          "body": "عكس النقيض للشرطية p → q هو:",
+          "choices": [
+            "~q → ~p",
+            "q → p",
+            "~p → ~q",
+            "p ∧ q"
+          ],
+          "answer": 0,
+          "explain": "وهي المتكافئة مع الشرطية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m34",
+          "type": "tf",
+          "body": "الفصل p ∨ q خطأ عندما تكون العبارتان خطأ معًا.",
+          "answer": true,
+          "explain": "وهي الحالة الوحيدة لخطأ الفصل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11m-seq-arith",
+      "lessonId": "les-g11m-seq-arith",
+      "topicId": "top-g11m-seq",
+      "subjectId": "subj-sec-math",
+      "title": "اختبار: المتتالية الحسابية",
+      "questions": [
+        {
+          "id": "qg11m41",
+          "type": "mcq",
+          "body": "المتتالية 3, 8, 13, ... أساسها:",
+          "choices": [
+            "5",
+            "3",
+            "8",
+            "11"
+          ],
+          "answer": 0,
+          "explain": "8 - 3 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m42",
+          "type": "mcq",
+          "body": "الحد العاشر للمتتالية 3, 8, 13, ... :",
+          "choices": [
+            "48",
+            "43",
+            "53",
+            "38"
+          ],
+          "answer": 0,
+          "explain": "3 + 9 × 5 = 48.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m43",
+          "type": "mcq",
+          "body": "مجموع الحدود العشرة الأولى للمتتالية نفسها:",
+          "choices": [
+            "255",
+            "480",
+            "510",
+            "245"
+          ],
+          "answer": 0,
+          "explain": "S₁₀ = 10/2 × (3 + 48) = 255.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11m44",
+          "type": "tf",
+          "body": "إذا كان الأساس سالبًا تكون المتتالية الحسابية متناقصة.",
+          "answer": true,
+          "explain": "كل حد أصغر من سابقه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11m-seq-geom",
+      "lessonId": "les-g11m-seq-geom",
+      "topicId": "top-g11m-seq",
+      "subjectId": "subj-sec-math",
+      "title": "اختبار: المتتالية الهندسية",
+      "questions": [
+        {
+          "id": "qg11m51",
+          "type": "mcq",
+          "body": "الحد الخامس للمتتالية 2, 6, 18, ... :",
+          "choices": [
+            "162",
+            "54",
+            "486",
+            "324"
+          ],
+          "answer": 0,
+          "explain": "2 × 3⁴ = 2 × 81 = 162.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m52",
+          "type": "mcq",
+          "body": "مجموع الحدود الأربعة الأولى للمتتالية نفسها:",
+          "choices": [
+            "80",
+            "78",
+            "26",
+            "242"
+          ],
+          "answer": 0,
+          "explain": "2 + 6 + 18 + 54 = 80 أو 2 × (81-1)/2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m53",
+          "type": "mcq",
+          "body": "مجموع المتسلسلة اللانهائية 1 + ½ + ¼ + ... :",
+          "choices": [
+            "2",
+            "1.5",
+            "∞",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "S = 1 / (1 - ½) = 2 لأن r = ½ أصغر من 1.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11m54",
+          "type": "tf",
+          "body": "في المتتالية الهندسية يضاف مقدار ثابت لكل حد.",
+          "answer": false,
+          "explain": "يُضرب كل حد بأساس ثابت r.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11m-limit",
+      "lessonId": "les-g11m-limit",
+      "topicId": "top-g11m-lim",
+      "subjectId": "subj-sec-math",
+      "title": "اختبار: نهاية الاقتران عند نقطة",
+      "questions": [
+        {
+          "id": "qg11m61",
+          "type": "mcq",
+          "body": "lim (x² + 1) عندما x → 2 :",
+          "choices": [
+            "5",
+            "4",
+            "3",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "2² + 1 = 5 بالتعويض المباشر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m62",
+          "type": "mcq",
+          "body": "lim (x² - 4)/(x - 2) عندما x → 2 :",
+          "choices": [
+            "4",
+            "0",
+            "غير موجودة",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "التحليل يعطي (x + 2) والتعويض يعطي 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m63",
+          "type": "mcq",
+          "body": "إذا اختلفت النهاية اليمنى عن اليسرى عند نقطة فالنهاية:",
+          "choices": [
+            "غير موجودة",
+            "تساوي اليمنى",
+            "تساوي اليسرى",
+            "تساوي الصفر"
+          ],
+          "answer": 0,
+          "explain": "وجود النهاية يشترط تساوي الطرفين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m64",
+          "type": "tf",
+          "body": "وجود نهاية للاقتران عند نقطة يعني أن الاقتران معرف عندها.",
+          "answer": false,
+          "explain": "قد توجد النهاية دون أن يكون الاقتران معرفًا عند النقطة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11m-limit-inf",
+      "lessonId": "les-g11m-limit-inf",
+      "topicId": "top-g11m-lim",
+      "subjectId": "subj-sec-math",
+      "title": "اختبار: النهايات غير المعينة وعند اللانهاية",
+      "questions": [
+        {
+          "id": "qg11m71",
+          "type": "mcq",
+          "body": "lim (3x + 1)/x عندما x → ∞ :",
+          "choices": [
+            "3",
+            "1",
+            "0",
+            "∞"
+          ],
+          "answer": 0,
+          "explain": "نسبة أمثال الحد الأعلى 3/1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m72",
+          "type": "mcq",
+          "body": "lim (2x² + 3)/(5x² - 1) عندما x → ∞ :",
+          "choices": [
+            "2/5",
+            "3/5",
+            "5/2",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "درجتا البسط والمقام متساويتان فالنسبة 2/5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m73",
+          "type": "mcq",
+          "body": "lim (x + 1)/(x² + 1) عندما x → ∞ :",
+          "choices": [
+            "0",
+            "1",
+            "∞",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "درجة المقام أعلى فالنهاية صفر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m74",
+          "type": "tf",
+          "body": "عند اللانهاية يتحكم الحد الأعلى درجة في قيمة النهاية.",
+          "answer": true,
+          "explain": "الحدود الأدنى تصبح مهملة نسبيًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11m-conic",
+      "lessonId": "les-g11m-conic",
+      "topicId": "top-g11m-conic",
+      "subjectId": "subj-sec-math",
+      "title": "اختبار: القطوع المخروطية: المكافئ والناقص",
+      "questions": [
+        {
+          "id": "qg11m81",
+          "type": "mcq",
+          "body": "بؤرة القطع المكافئ y² = 8x:",
+          "choices": [
+            "(2, 0)",
+            "(8, 0)",
+            "(4, 0)",
+            "(0, 2)"
+          ],
+          "answer": 0,
+          "explain": "4a = 8 فـ a = 2 والبؤرة (a, 0).",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11m82",
+          "type": "mcq",
+          "body": "في القطع الناقص x²/25 + y²/9 = 1 المسافة البؤرية c:",
+          "choices": [
+            "4",
+            "5",
+            "3",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "c = √(25 - 9) = √16 = 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m83",
+          "type": "mcq",
+          "body": "طول المحور الأكبر للقطع الناقص نفسه:",
+          "choices": [
+            "10",
+            "6",
+            "25",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "2A = 2 × 5 = 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11m84",
+          "type": "tf",
+          "body": "في القطع الناقص c² = A² + B².",
+          "answer": false,
+          "explain": "العلاقة c² = A² - B².",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
