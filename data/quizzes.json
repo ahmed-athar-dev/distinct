@@ -100488,6 +100488,1080 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g6m1-exp",
+      "lessonId": "les-g6m1-exp",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مبادئ الأسس",
+      "questions": [
+        {
+          "id": "qg6a11",
+          "type": "mcq",
+          "body": "2^3 =",
+          "choices": [
+            "6",
+            "9",
+            "5",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "2 × 2 × 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a12",
+          "type": "mcq",
+          "body": "2^3 × 2^2 =",
+          "choices": [
+            "4^5",
+            "2^6",
+            "2^5",
+            "2^1"
+          ],
+          "answer": 2,
+          "explain": "نجمع الأسين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a13",
+          "type": "mcq",
+          "body": "5^4 ÷ 5^2 =",
+          "choices": [
+            "5^8",
+            "10",
+            "25",
+            "5^6"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 5^2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg6a14",
+          "type": "tf",
+          "body": "أي عدد غير صفر أس صفر يساوي 1.",
+          "answer": true,
+          "explain": "قاعدة الأسس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a15",
+          "type": "written",
+          "body": "احسب (3^2)^2.",
+          "modelAnswer": "(3^2)^2 = 3^4 = 81.",
+          "explain": "نضرب الأسين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-expcomp",
+      "lessonId": "les-g6m1-expcomp",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مقارنة الأعداد الأسية",
+      "questions": [
+        {
+          "id": "qg6a21",
+          "type": "mcq",
+          "body": "أي علامة؟ 2^5 ... 3^3",
+          "choices": [
+            ">",
+            "+",
+            "<",
+            "="
+          ],
+          "answer": 0,
+          "explain": "الحساب: 32 > 27.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a22",
+          "type": "mcq",
+          "body": "الأكبر:",
+          "choices": [
+            "5^2",
+            "3^2",
+            "2^2",
+            "4^2"
+          ],
+          "answer": 0,
+          "explain": "الأساس الأكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a23",
+          "type": "tf",
+          "body": "4^3 > 4^2.",
+          "answer": true,
+          "explain": "الحساب: 64 > 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6a24",
+          "type": "written",
+          "body": "قارن 2^6 و6^2.",
+          "modelAnswer": "2^6 = 64 و6^2 = 36 فـ 2^6 > 6^2.",
+          "explain": "نحسب القيمتين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-triangle",
+      "lessonId": "les-g6m1-triangle",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: رسم المثلث وخواصه",
+      "questions": [
+        {
+          "id": "qg6b11",
+          "type": "mcq",
+          "body": "أضلاع تصلح لرسم مثلث:",
+          "choices": [
+            "1, 2, 4",
+            "3, 4, 5",
+            "2, 3, 7",
+            "1, 1, 5"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 3+4 > 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b12",
+          "type": "mcq",
+          "body": "زاويتان داخليتان 50° و60°، الخارجية البعيدة عنهما:",
+          "choices": [
+            "110°",
+            "70°",
+            "130°",
+            "10°"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 110°. مجموعهما.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b13",
+          "type": "tf",
+          "body": "مجموع زوايا المثلث 180°.",
+          "answer": true,
+          "explain": "خاصية ثابتة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b14",
+          "type": "written",
+          "body": "هل تصلح الأطوال 4 و5 و10 لمثلث؟ لماذا؟",
+          "modelAnswer": "لا لأن 4 + 5 = 9 أقل من 10.",
+          "explain": "نختبر مجموع الضلعين الأصغرين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-isos",
+      "lessonId": "les-g6m1-isos",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المثلث متساوي الساقين",
+      "questions": [
+        {
+          "id": "qg6b21",
+          "type": "mcq",
+          "body": "زاوية الرأس 40°، زاوية القاعدة:",
+          "choices": [
+            "70°",
+            "40°",
+            "140°",
+            "80°"
+          ],
+          "answer": 0,
+          "explain": "(180-40)÷2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b22",
+          "type": "mcq",
+          "body": "زاويتا قاعدة متساوي الساقين:",
+          "choices": [
+            "مكملتان",
+            "قائمتان",
+            "متساويتان",
+            "مختلفتان"
+          ],
+          "answer": 2,
+          "explain": "خاصية معروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b23",
+          "type": "tf",
+          "body": "المثلث متساوي الأضلاع متساوي الساقين أيضًا.",
+          "answer": true,
+          "explain": "فيه ساقان متساويان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b24",
+          "type": "written",
+          "body": "زاوية القاعدة 55°. ما زاوية الرأس؟",
+          "modelAnswer": "180 - 110 = 70°.",
+          "explain": "نطرح زاويتي القاعدة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-trarea",
+      "lessonId": "les-g6m1-trarea",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مساحة المثلث",
+      "questions": [
+        {
+          "id": "qg6b31",
+          "type": "mcq",
+          "body": "مساحة مثلث قاعدته 8 وارتفاعه 5:",
+          "choices": [
+            "13",
+            "40",
+            "20",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "½ × 8 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b32",
+          "type": "mcq",
+          "body": "مساحته 30 وقاعدته 10، الارتفاع:",
+          "choices": [
+            "6",
+            "15",
+            "300",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "2 × 30 ÷ 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg6b33",
+          "type": "tf",
+          "body": "مساحة المثلث نصف مساحة مستطيل له القاعدة والارتفاع نفسهما.",
+          "answer": true,
+          "explain": "م = ½ ق ع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b34",
+          "type": "written",
+          "body": "احسب مساحة مثلث قاعدته 12 سم وارتفاعه 7 سم.",
+          "modelAnswer": "½ × 12 × 7 = 42 سم².",
+          "explain": "نضرب ونأخذ النصف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-trapezoid",
+      "lessonId": "les-g6m1-trapezoid",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: شبه المنحرف ومساحته",
+      "questions": [
+        {
+          "id": "qg6b41",
+          "type": "mcq",
+          "body": "مساحة شبه منحرف قاعدتاه 6 و10 وارتفاعه 4:",
+          "choices": [
+            "40",
+            "32",
+            "64",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "½ × 16 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b42",
+          "type": "mcq",
+          "body": "الضلعان المتوازيان في شبه المنحرف:",
+          "choices": [
+            "الساقان",
+            "القاعدتان",
+            "القطران",
+            "الارتفاعان"
+          ],
+          "answer": 1,
+          "explain": "هذا تعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b43",
+          "type": "tf",
+          "body": "مساحة شبه المنحرف = ½ × مجموع القاعدتين × الارتفاع.",
+          "answer": true,
+          "explain": "قانون المساحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b44",
+          "type": "written",
+          "body": "احسب مساحة شبه منحرف قاعدتاه 5 و9 وارتفاعه 6.",
+          "modelAnswer": "½ × 14 × 6 = 42.",
+          "explain": "نجمع القاعدتين أولًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-para",
+      "lessonId": "les-g6m1-para",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: متوازي الأضلاع",
+      "questions": [
+        {
+          "id": "qg6b51",
+          "type": "mcq",
+          "body": "مساحة متوازي أضلاع قاعدته 9 وارتفاعه 4:",
+          "choices": [
+            "36",
+            "18",
+            "72",
+            "13"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 9 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b52",
+          "type": "mcq",
+          "body": "زاويتان متجاورتان في متوازي أضلاع إحداهما 70°:",
+          "choices": [
+            "290°",
+            "70°",
+            "20°",
+            "110°"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 180 - 70.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b53",
+          "type": "tf",
+          "body": "قطرا متوازي الأضلاع ينصف كل منهما الآخر.",
+          "answer": true,
+          "explain": "هذه خاصية معروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6b54",
+          "type": "written",
+          "body": "هل الارتفاع هو الضلع المائل؟",
+          "modelAnswer": "لا، الارتفاع عمود على القاعدة.",
+          "explain": "نفرق بين الضلع والارتفاع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-var",
+      "lessonId": "les-g6m1-var",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المتغير والمقدار الجبري",
+      "questions": [
+        {
+          "id": "qg6c11",
+          "type": "mcq",
+          "body": "قيمة 3س + 2 عند س = 4:",
+          "choices": [
+            "24",
+            "9",
+            "14",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 3×4+2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c12",
+          "type": "mcq",
+          "body": "\"ضعف عدد زائد 5\":",
+          "choices": [
+            "2س + 5",
+            "س + 10",
+            "5س",
+            "2 + س + 5"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 2س + 5. ضعف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c13",
+          "type": "tf",
+          "body": "س رمز يمثل عددًا.",
+          "answer": true,
+          "explain": "تعريف المتغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c14",
+          "type": "written",
+          "body": "اكتب بمقدار جبري: عدد ناقص 7.",
+          "modelAnswer": "المقدار هو س - 7.",
+          "explain": "نستعمل رمزًا للعدد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-term",
+      "lessonId": "les-g6m1-term",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المقدار الجبري والحد الجبري وجمع الحدود",
+      "questions": [
+        {
+          "id": "qg6c21",
+          "type": "mcq",
+          "body": "3س + 5س =",
+          "choices": [
+            "8س²",
+            "15س",
+            "2س",
+            "8س"
+          ],
+          "answer": 3,
+          "explain": "نجمع المعاملين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c22",
+          "type": "mcq",
+          "body": "4س + 2ص =",
+          "choices": [
+            "8سص",
+            "6ص",
+            "لا تجمع",
+            "6س"
+          ],
+          "answer": 2,
+          "explain": "متغيران مختلفان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c23",
+          "type": "tf",
+          "body": "2س و7س حدان متشابهان.",
+          "answer": true,
+          "explain": "المتغير نفسه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c24",
+          "type": "written",
+          "body": "بسط 6س + 4ص + 2س.",
+          "modelAnswer": "الناتج 8س + 4ص.",
+          "explain": "نجمع المتشابه فقط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-multerm",
+      "lessonId": "les-g6m1-multerm",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: ضرب الحدود والمقادير الجبرية",
+      "questions": [
+        {
+          "id": "qg6c31",
+          "type": "mcq",
+          "body": "3س × 4س =",
+          "choices": [
+            "12س²",
+            "7س²",
+            "7س",
+            "12س"
+          ],
+          "answer": 0,
+          "explain": "3×4 و س×س.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c32",
+          "type": "mcq",
+          "body": "2(س + 3) =",
+          "choices": [
+            "2س + 3",
+            "س + 6",
+            "2س + 6",
+            "5س"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 2س + 6. نوزع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c33",
+          "type": "tf",
+          "body": "س × س = س².",
+          "answer": true,
+          "explain": "تعريف القوة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6c34",
+          "type": "written",
+          "body": "بسط 4(2س - 1).",
+          "modelAnswer": "الناتج 8س - 4.",
+          "explain": "نوزع على كل حد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-mean",
+      "lessonId": "les-g6m1-mean",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الوسط الحسابي",
+      "questions": [
+        {
+          "id": "qg6d11",
+          "type": "mcq",
+          "body": "الوسط الحسابي للقيم 6 و8 و10 و12:",
+          "choices": [
+            "9",
+            "8",
+            "10",
+            "36"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 36 ÷ 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6d12",
+          "type": "mcq",
+          "body": "وسط خمس قيم 7، مجموعها:",
+          "choices": [
+            "35",
+            "7",
+            "5",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 7 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6d13",
+          "type": "tf",
+          "body": "الوسط الحسابي = المجموع ÷ عدد القيم.",
+          "answer": true,
+          "explain": "هذا هو التعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6d14",
+          "type": "written",
+          "body": "أوجد وسط 3 و5 و10.",
+          "modelAnswer": "18 ÷ 3 = 6.",
+          "explain": "نجمع ونقسم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m1-med",
+      "lessonId": "les-g6m1-med",
+      "topicId": "top-g6m-p1b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الوسيط والمنوال",
+      "questions": [
+        {
+          "id": "qg6d21",
+          "type": "mcq",
+          "body": "وسيط 3,5,7,9,11:",
+          "choices": [
+            "9",
+            "35",
+            "5",
+            "7"
+          ],
+          "answer": 3,
+          "explain": "القيمة الوسطى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6d22",
+          "type": "mcq",
+          "body": "وسيط 2,4,6,8:",
+          "choices": [
+            "4",
+            "6",
+            "20",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "الحساب: (4+6)÷2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg6d23",
+          "type": "mcq",
+          "body": "منوال 3,5,5,7:",
+          "choices": [
+            "3",
+            "7",
+            "5",
+            "20"
+          ],
+          "answer": 2,
+          "explain": "تكرر مرتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6d24",
+          "type": "tf",
+          "body": "نرتب القيم قبل إيجاد الوسيط.",
+          "answer": true,
+          "explain": "هذا شرط لازم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6d25",
+          "type": "written",
+          "body": "أوجد الوسيط والمنوال للقيم 4,1,4,2,9.",
+          "modelAnswer": "بعد الترتيب 1,2,4,4,9: الوسيط 4 والمنوال 4.",
+          "explain": "نرتب أولًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m2-cyc",
+      "lessonId": "les-g6m2-cyc",
+      "topicId": "top-g6m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: العدد الدوري",
+      "questions": [
+        {
+          "id": "qg6e11",
+          "type": "mcq",
+          "body": "1/3 يساوي:",
+          "choices": [
+            "0.13",
+            "0.333... (دوري)",
+            "3.1",
+            "0.3 منتهٍ"
+          ],
+          "answer": 1,
+          "explain": "قسمة 1 على 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e12",
+          "type": "mcq",
+          "body": "كسر يعطي عددًا منتهيًا:",
+          "choices": [
+            "1/7",
+            "1/4",
+            "1/6",
+            "1/3"
+          ],
+          "answer": 1,
+          "explain": "مقامه 4 = 2×2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e13",
+          "type": "tf",
+          "body": "2/3 = 0.666... دوري.",
+          "answer": true,
+          "explain": "الحساب: الدور 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e14",
+          "type": "written",
+          "body": "حول 5/6 إلى عدد عشري وبين نوعه.",
+          "modelAnswer": "0.8333... دوري والدور 3.",
+          "explain": "الحساب: 5 ÷ 6.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m2-ratio1",
+      "lessonId": "les-g6m2-ratio1",
+      "topicId": "top-g6m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: النسبة (1)",
+      "questions": [
+        {
+          "id": "qg6e21",
+          "type": "mcq",
+          "body": "أبسط صورة للنسبة 12 : 8:",
+          "choices": [
+            "3 : 2",
+            "2 : 3",
+            "6 : 4",
+            "4 : 3"
+          ],
+          "answer": 0,
+          "explain": "قسمة على 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e22",
+          "type": "mcq",
+          "body": "نسبة مكافئة لـ 2 : 3:",
+          "choices": [
+            "4 : 6",
+            "4 : 3",
+            "3 : 2",
+            "2 : 6"
+          ],
+          "answer": 0,
+          "explain": "الحساب: ضرب في 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e23",
+          "type": "tf",
+          "body": "النسبة 10 : 4 تساوي 5 : 2.",
+          "answer": true,
+          "explain": "قسمة على 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e24",
+          "type": "written",
+          "body": "في حقيبة 6 كرات حمراء و9 زرقاء. اكتب نسبة الحمراء إلى الزرقاء في أبسط صورة.",
+          "modelAnswer": "6 : 9 = 2 : 3.",
+          "explain": "نقسم على 3.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m2-ratio2",
+      "lessonId": "les-g6m2-ratio2",
+      "topicId": "top-g6m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: النسبة (2) والتقسيم بنسبة",
+      "questions": [
+        {
+          "id": "qg6e31",
+          "type": "mcq",
+          "body": "40 دينارًا بنسبة 3 : 2، نصيب الأول:",
+          "choices": [
+            "24",
+            "16",
+            "20",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 3 × 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e32",
+          "type": "mcq",
+          "body": "نسبة 3 : 5 والأول 12، الثاني:",
+          "choices": [
+            "18",
+            "15",
+            "20",
+            "36"
+          ],
+          "answer": 2,
+          "explain": "الحساب: الجزء 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e33",
+          "type": "tf",
+          "body": "مجموع النصيبين يساوي المقدار كله.",
+          "answer": true,
+          "explain": "نجمع للتحقق من الناتج.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e34",
+          "type": "written",
+          "body": "قسم 60 بنسبة 1 : 2 : 3.",
+          "modelAnswer": "الأجزاء 6 والجزء 10: 10 و20 و30.",
+          "explain": "نجمع الأجزاء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m2-prop",
+      "lessonId": "les-g6m2-prop",
+      "topicId": "top-g6m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: التناسب",
+      "questions": [
+        {
+          "id": "qg6e41",
+          "type": "mcq",
+          "body": "3/5 = س/20، س =",
+          "choices": [
+            "100",
+            "15",
+            "7",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "3 × 20 ÷ 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e42",
+          "type": "mcq",
+          "body": "ثمن 3 كغ 15 دينارًا، ثمن 5 كغ:",
+          "choices": [
+            "45",
+            "25",
+            "30",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "5 دنانير للكيلو.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e43",
+          "type": "tf",
+          "body": "في التناسب جداء الطرفين يساوي جداء الوسطين.",
+          "answer": true,
+          "explain": "خاصية التناسب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6e44",
+          "type": "written",
+          "body": "كتب 4 دفاتر بـ 10 دنانير. كم ثمن 10 دفاتر؟",
+          "modelAnswer": "4/10 = 10/س ⇒ 25 دينارًا.",
+          "explain": "ثمن الدفتر 2.5.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m2-composite",
+      "lessonId": "les-g6m2-composite",
+      "topicId": "top-g6m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مساحة الأشكال الهندسية المركبة",
+      "questions": [
+        {
+          "id": "qg6f11",
+          "type": "mcq",
+          "body": "مستطيل 6×4 ومستطيل 3×2 معًا:",
+          "choices": [
+            "48",
+            "30",
+            "24",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 24 + 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6f12",
+          "type": "mcq",
+          "body": "مستطيل 5×4 نقص منه مربع ضلعه 2:",
+          "choices": [
+            "20",
+            "16",
+            "24",
+            "18"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 20 - 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6f13",
+          "type": "tf",
+          "body": "نجمع مساحات الأجزاء لنجد مساحة الشكل المركب.",
+          "answer": true,
+          "explain": "إذا لم تتداخل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6f14",
+          "type": "written",
+          "body": "صف طريقة إيجاد مساحة حديقة على شكل L.",
+          "modelAnswer": "نقسمها إلى مستطيلين ونجمع مساحتيهما.",
+          "explain": "نختار تقسيمًا بسيطًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m2-height",
+      "lessonId": "les-g6m2-height",
+      "topicId": "top-g6m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الارتفاع في الأشكال الهندسية",
+      "questions": [
+        {
+          "id": "qg6f21",
+          "type": "mcq",
+          "body": "ارتفاع متوازي أضلاع مساحته 36 وقاعدته 9:",
+          "choices": [
+            "27",
+            "45",
+            "4",
+            "324"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 36 ÷ 9.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6f22",
+          "type": "tf",
+          "body": "الارتفاع يقاس عموديًا على القاعدة.",
+          "answer": true,
+          "explain": "هذا هو تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6f23",
+          "type": "written",
+          "body": "لماذا لا نستعمل الضلع المائل ارتفاعًا؟",
+          "modelAnswer": "لأنه ليس عموديًا على القاعدة.",
+          "explain": "الارتفاع عمودي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m2-rand",
+      "lessonId": "les-g6m2-rand",
+      "topicId": "top-g6m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: التجربة العشوائية والتكرار النسبي",
+      "questions": [
+        {
+          "id": "qg6g11",
+          "type": "mcq",
+          "body": "ظهرت الصورة 23 مرة من 50، التكرار النسبي:",
+          "choices": [
+            "0.23",
+            "0.5",
+            "2.3",
+            "0.46"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 23 ÷ 50.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6g12",
+          "type": "mcq",
+          "body": "15 مرة من 30:",
+          "choices": [
+            "0.15",
+            "2",
+            "0.5",
+            "1.5"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 15 ÷ 30.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6g13",
+          "type": "tf",
+          "body": "بزيادة عدد المحاولات يقترب التكرار النسبي من الاحتمال.",
+          "answer": true,
+          "explain": "قانون الأعداد الكبيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6g14",
+          "type": "written",
+          "body": "أجريت تجربة 40 مرة ووقع الحدث 10 مرات. ما التكرار النسبي؟",
+          "modelAnswer": "10 ÷ 40 = 0.25.",
+          "explain": "نقسم عدد المرات على الكل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g6m2-probc",
+      "lessonId": "les-g6m2-probc",
+      "topicId": "top-g6m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مفهوم الاحتمال",
+      "questions": [
+        {
+          "id": "qg6g21",
+          "type": "mcq",
+          "body": "كيس 3 حمراء و2 زرقاء، احتمال سحب حمراء:",
+          "choices": [
+            "1/5",
+            "2/5",
+            "3/2",
+            "3/5"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 3 من 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6g22",
+          "type": "mcq",
+          "body": "احتمال عدم سحب حمراء:",
+          "choices": [
+            "1",
+            "3/5",
+            "2/5",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 1 - 3/5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6g23",
+          "type": "tf",
+          "body": "احتمال الحدث المستحيل 0.",
+          "answer": true,
+          "explain": "لا يقع أبدًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg6g24",
+          "type": "written",
+          "body": "ما احتمال ظهور عدد أقل من 3 عند رمي النرد؟",
+          "modelAnswer": "النتائج المناسبة 1 و2 فالاحتمال 2/6 = 1/3.",
+          "explain": "نعد المناسب.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
