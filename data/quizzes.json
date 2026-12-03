@@ -96052,6 +96052,1460 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g3m2-est",
+      "lessonId": "les-g3m2-est",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: التقريب والتقدير في الجمع والطرح",
+      "questions": [
+        {
+          "id": "qg3f11",
+          "type": "mcq",
+          "body": "تقدير 4875 + 3568 بالتقريب لأقرب ألف:",
+          "choices": [
+            "9000",
+            "8000",
+            "7000",
+            "10000"
+          ],
+          "answer": 0,
+          "explain": "5000 + 4000.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3f12",
+          "type": "mcq",
+          "body": "تقدير 7120 - 2890 لأقرب ألف:",
+          "choices": [
+            "5000",
+            "3000",
+            "4000",
+            "10000"
+          ],
+          "answer": 2,
+          "explain": "7000 - 3000.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3f13",
+          "type": "tf",
+          "body": "التقدير يساعد في كشف الخطأ.",
+          "answer": true,
+          "explain": "فهو قريب من الناتج.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3f14",
+          "type": "written",
+          "body": "قدر 6180 + 2740 لأقرب مئة ثم احسب الناتج.",
+          "modelAnswer": "6200 + 2700 = 8900 والناتج الحقيقي 8920.",
+          "explain": "نقرب ثم نحسب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-add",
+      "lessonId": "les-g3m2-add",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: جمع عددين ضمن 99999",
+      "questions": [
+        {
+          "id": "qg3f21",
+          "type": "mcq",
+          "body": "35420 + 28635 =",
+          "choices": [
+            "64045",
+            "63055",
+            "54055",
+            "64055"
+          ],
+          "answer": 3,
+          "explain": "حمل مرتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3f22",
+          "type": "mcq",
+          "body": "20000 + 15000 =",
+          "choices": [
+            "25000",
+            "350000",
+            "35000",
+            "5000"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 35000. ألوف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3f23",
+          "type": "tf",
+          "body": "99999 + 1 = 100000.",
+          "answer": true,
+          "explain": "نحمل في كل الخانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3f24",
+          "type": "written",
+          "body": "احسب 42815 + 37190.",
+          "modelAnswer": "42815 + 37190 = 80005.",
+          "explain": "نجمع ونحمل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-sub",
+      "lessonId": "les-g3m2-sub",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: طرح عددين ضمن 99999",
+      "questions": [
+        {
+          "id": "qg3f31",
+          "type": "mcq",
+          "body": "52340 - 18725 =",
+          "choices": [
+            "33615",
+            "33625",
+            "34615",
+            "71065"
+          ],
+          "answer": 0,
+          "explain": "نتحقق بالجمع.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg3f32",
+          "type": "mcq",
+          "body": "40000 - 1 =",
+          "choices": [
+            "40001",
+            "30000",
+            "39000",
+            "39999"
+          ],
+          "answer": 3,
+          "explain": "نستلف في كل الخانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3f33",
+          "type": "tf",
+          "body": "60000 - 10000 = 50000.",
+          "answer": true,
+          "explain": "6 - 1 = 5 عشرات ألوف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3f34",
+          "type": "written",
+          "body": "احسب 80000 - 25000.",
+          "modelAnswer": "80000 - 25000 = 55000.",
+          "explain": "نطرح من خانة الآلاف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-x2",
+      "lessonId": "les-g3m2-x2",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 2",
+      "questions": [
+        {
+          "id": "qg3x21",
+          "type": "mcq",
+          "body": "2 × 4 =",
+          "choices": [
+            "9",
+            "8",
+            "6",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "الحساب: جدول 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x22",
+          "type": "mcq",
+          "body": "2 × 7 =",
+          "choices": [
+            "14",
+            "15",
+            "13",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "سبع مرات 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x23",
+          "type": "mcq",
+          "body": "2 × 9 =",
+          "choices": [
+            "18",
+            "16",
+            "19",
+            "17"
+          ],
+          "answer": 0,
+          "explain": "تسع مرات 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x24",
+          "type": "tf",
+          "body": "2 × 5 = 10.",
+          "answer": true,
+          "explain": "من الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x25",
+          "type": "written",
+          "body": "في كل صندوق 2 كرات. كم كرة في 6 صناديق؟",
+          "modelAnswer": "6 × 2 = 12 كرة.",
+          "explain": "نضرب عدد الصناديق في ما في الصندوق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-x3",
+      "lessonId": "les-g3m2-x3",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 3",
+      "questions": [
+        {
+          "id": "qg3x31",
+          "type": "mcq",
+          "body": "3 × 4 =",
+          "choices": [
+            "9",
+            "13",
+            "11",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "الحساب: جدول 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x32",
+          "type": "mcq",
+          "body": "3 × 7 =",
+          "choices": [
+            "18",
+            "20",
+            "22",
+            "21"
+          ],
+          "answer": 3,
+          "explain": "سبع مرات 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x33",
+          "type": "mcq",
+          "body": "3 × 9 =",
+          "choices": [
+            "26",
+            "28",
+            "27",
+            "24"
+          ],
+          "answer": 2,
+          "explain": "تسع مرات 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x34",
+          "type": "tf",
+          "body": "3 × 5 = 15.",
+          "answer": true,
+          "explain": "من الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x35",
+          "type": "written",
+          "body": "في كل صندوق 3 كرات. كم كرة في 6 صناديق؟",
+          "modelAnswer": "6 × 3 = 18 كرة.",
+          "explain": "نضرب عدد الصناديق في ما في الصندوق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-x4",
+      "lessonId": "les-g3m2-x4",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 4",
+      "questions": [
+        {
+          "id": "qg3x41",
+          "type": "mcq",
+          "body": "4 × 4 =",
+          "choices": [
+            "16",
+            "12",
+            "15",
+            "17"
+          ],
+          "answer": 0,
+          "explain": "الحساب: جدول 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x42",
+          "type": "mcq",
+          "body": "4 × 7 =",
+          "choices": [
+            "28",
+            "24",
+            "27",
+            "29"
+          ],
+          "answer": 0,
+          "explain": "سبع مرات 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x43",
+          "type": "mcq",
+          "body": "4 × 9 =",
+          "choices": [
+            "32",
+            "35",
+            "37",
+            "36"
+          ],
+          "answer": 3,
+          "explain": "تسع مرات 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x44",
+          "type": "tf",
+          "body": "4 × 5 = 20.",
+          "answer": true,
+          "explain": "من الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x45",
+          "type": "written",
+          "body": "في كل صندوق 4 كرات. كم كرة في 6 صناديق؟",
+          "modelAnswer": "6 × 4 = 24 كرة.",
+          "explain": "نضرب عدد الصناديق في ما في الصندوق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-x5",
+      "lessonId": "les-g3m2-x5",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 5",
+      "questions": [
+        {
+          "id": "qg3x51",
+          "type": "mcq",
+          "body": "5 × 4 =",
+          "choices": [
+            "15",
+            "19",
+            "20",
+            "21"
+          ],
+          "answer": 2,
+          "explain": "الحساب: جدول 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x52",
+          "type": "mcq",
+          "body": "5 × 7 =",
+          "choices": [
+            "30",
+            "34",
+            "35",
+            "36"
+          ],
+          "answer": 2,
+          "explain": "سبع مرات 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x53",
+          "type": "mcq",
+          "body": "5 × 9 =",
+          "choices": [
+            "40",
+            "45",
+            "44",
+            "46"
+          ],
+          "answer": 1,
+          "explain": "تسع مرات 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x54",
+          "type": "tf",
+          "body": "5 × 5 = 25.",
+          "answer": true,
+          "explain": "من الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x55",
+          "type": "written",
+          "body": "في كل صندوق 5 كرات. كم كرة في 6 صناديق؟",
+          "modelAnswer": "6 × 5 = 30 كرة.",
+          "explain": "نضرب عدد الصناديق في ما في الصندوق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-prop",
+      "lessonId": "les-g3m2-prop",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: خصائص عملية الضرب",
+      "questions": [
+        {
+          "id": "qg3g11",
+          "type": "mcq",
+          "body": "4 × 6 =",
+          "choices": [
+            "4 + 6",
+            "6 × 4",
+            "6 - 4",
+            "46"
+          ],
+          "answer": 1,
+          "explain": "خاصية التبديل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3g12",
+          "type": "mcq",
+          "body": "9 × 0 =",
+          "choices": [
+            "9",
+            "90",
+            "1",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "أي عدد × 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3g13",
+          "type": "mcq",
+          "body": "6 × 12 =",
+          "choices": [
+            "612",
+            "18",
+            "62",
+            "72"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 60 + 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3g14",
+          "type": "tf",
+          "body": "(2 × 3) × 4 = 2 × (3 × 4).",
+          "answer": true,
+          "explain": "خاصية التجميع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3g15",
+          "type": "written",
+          "body": "احسب 7 × 13 بخاصية التوزيع.",
+          "modelAnswer": "7 × 10 + 7 × 3 = 70 + 21 = 91.",
+          "explain": "نكتب 13 = 10 + 3.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-x6",
+      "lessonId": "les-g3m2-x6",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 6",
+      "questions": [
+        {
+          "id": "qg3x61",
+          "type": "mcq",
+          "body": "6 × 4 =",
+          "choices": [
+            "23",
+            "18",
+            "25",
+            "24"
+          ],
+          "answer": 3,
+          "explain": "الحساب: جدول 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x62",
+          "type": "mcq",
+          "body": "6 × 7 =",
+          "choices": [
+            "42",
+            "41",
+            "43",
+            "36"
+          ],
+          "answer": 0,
+          "explain": "سبع مرات 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x63",
+          "type": "mcq",
+          "body": "6 × 9 =",
+          "choices": [
+            "54",
+            "53",
+            "48",
+            "55"
+          ],
+          "answer": 0,
+          "explain": "تسع مرات 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x64",
+          "type": "tf",
+          "body": "6 × 5 = 30.",
+          "answer": true,
+          "explain": "من الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x65",
+          "type": "written",
+          "body": "في كل صندوق 6 كرات. كم كرة في 6 صناديق؟",
+          "modelAnswer": "6 × 6 = 36 كرة.",
+          "explain": "نضرب عدد الصناديق في ما في الصندوق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-x7",
+      "lessonId": "les-g3m2-x7",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 7",
+      "questions": [
+        {
+          "id": "qg3x71",
+          "type": "mcq",
+          "body": "7 × 4 =",
+          "choices": [
+            "28",
+            "29",
+            "21",
+            "27"
+          ],
+          "answer": 0,
+          "explain": "الحساب: جدول 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x72",
+          "type": "mcq",
+          "body": "7 × 7 =",
+          "choices": [
+            "50",
+            "49",
+            "48",
+            "42"
+          ],
+          "answer": 1,
+          "explain": "سبع مرات 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x73",
+          "type": "mcq",
+          "body": "7 × 9 =",
+          "choices": [
+            "63",
+            "64",
+            "56",
+            "62"
+          ],
+          "answer": 0,
+          "explain": "تسع مرات 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x74",
+          "type": "tf",
+          "body": "7 × 5 = 35.",
+          "answer": true,
+          "explain": "من الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x75",
+          "type": "written",
+          "body": "في كل صندوق 7 كرات. كم كرة في 6 صناديق؟",
+          "modelAnswer": "6 × 7 = 42 كرة.",
+          "explain": "نضرب عدد الصناديق في ما في الصندوق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-x8",
+      "lessonId": "les-g3m2-x8",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 8",
+      "questions": [
+        {
+          "id": "qg3x81",
+          "type": "mcq",
+          "body": "8 × 4 =",
+          "choices": [
+            "31",
+            "32",
+            "33",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "الحساب: جدول 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x82",
+          "type": "mcq",
+          "body": "8 × 7 =",
+          "choices": [
+            "56",
+            "55",
+            "48",
+            "57"
+          ],
+          "answer": 0,
+          "explain": "سبع مرات 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x83",
+          "type": "mcq",
+          "body": "8 × 9 =",
+          "choices": [
+            "72",
+            "71",
+            "73",
+            "64"
+          ],
+          "answer": 0,
+          "explain": "تسع مرات 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x84",
+          "type": "tf",
+          "body": "8 × 5 = 40.",
+          "answer": true,
+          "explain": "من الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x85",
+          "type": "written",
+          "body": "في كل صندوق 8 كرات. كم كرة في 6 صناديق؟",
+          "modelAnswer": "6 × 8 = 48 كرة.",
+          "explain": "نضرب عدد الصناديق في ما في الصندوق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-x9",
+      "lessonId": "les-g3m2-x9",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: حقائق الضرب للعدد 9",
+      "questions": [
+        {
+          "id": "qg3x91",
+          "type": "mcq",
+          "body": "9 × 4 =",
+          "choices": [
+            "27",
+            "35",
+            "36",
+            "37"
+          ],
+          "answer": 2,
+          "explain": "الحساب: جدول 9.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x92",
+          "type": "mcq",
+          "body": "9 × 7 =",
+          "choices": [
+            "63",
+            "54",
+            "62",
+            "64"
+          ],
+          "answer": 0,
+          "explain": "سبع مرات 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x93",
+          "type": "mcq",
+          "body": "9 × 9 =",
+          "choices": [
+            "81",
+            "82",
+            "72",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "تسع مرات 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3x94",
+          "type": "tf",
+          "body": "9 × 5 = 45.",
+          "answer": true,
+          "explain": "من الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3x95",
+          "type": "written",
+          "body": "في كل صندوق 9 كرات. كم كرة في 6 صناديق؟",
+          "modelAnswer": "6 × 9 = 54 كرة.",
+          "explain": "نضرب عدد الصناديق في ما في الصندوق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-xtens",
+      "lessonId": "les-g3m2-xtens",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الضرب في العشرات والمئات",
+      "questions": [
+        {
+          "id": "qg3h11",
+          "type": "mcq",
+          "body": "7 × 10 =",
+          "choices": [
+            "70",
+            "7",
+            "17",
+            "700"
+          ],
+          "answer": 0,
+          "explain": "نضيف صفرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3h12",
+          "type": "mcq",
+          "body": "6 × 30 =",
+          "choices": [
+            "18",
+            "180",
+            "1800",
+            "36"
+          ],
+          "answer": 1,
+          "explain": "6 × 3 × 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3h13",
+          "type": "mcq",
+          "body": "4 × 200 =",
+          "choices": [
+            "8000",
+            "800",
+            "204",
+            "80"
+          ],
+          "answer": 1,
+          "explain": "4 × 2 × 100.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg3h14",
+          "type": "tf",
+          "body": "9 × 100 = 900.",
+          "answer": true,
+          "explain": "نضيف صفرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3h15",
+          "type": "written",
+          "body": "احسب 8 × 50.",
+          "modelAnswer": "8 × 5 × 10 = 400.",
+          "explain": "نضرب ثم نضيف صفرًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-div1",
+      "lessonId": "les-g3m2-div1",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: القسمة",
+      "questions": [
+        {
+          "id": "qg3i11",
+          "type": "mcq",
+          "body": "24 ÷ 6 =",
+          "choices": [
+            "18",
+            "144",
+            "30",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "6 × 4 = 24.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3i12",
+          "type": "mcq",
+          "body": "35 ÷ 5 =",
+          "choices": [
+            "7",
+            "175",
+            "40",
+            "30"
+          ],
+          "answer": 0,
+          "explain": "5 × 7 = 35.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3i13",
+          "type": "mcq",
+          "body": "9 ÷ 9 =",
+          "choices": [
+            "9",
+            "0",
+            "1",
+            "18"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 1. نفسه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3i14",
+          "type": "tf",
+          "body": "لا يمكن القسمة على الصفر.",
+          "answer": true,
+          "explain": "غير معرفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3i15",
+          "type": "written",
+          "body": "وزع 42 قلمًا على 6 أطفال بالتساوي.",
+          "modelAnswer": "42 ÷ 6 = 7 أقلام لكل طفل.",
+          "explain": "نتحقق 6 × 7 = 42.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-div10",
+      "lessonId": "les-g3m2-div10",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: القسمة على 10",
+      "questions": [
+        {
+          "id": "qg3i21",
+          "type": "mcq",
+          "body": "80 ÷ 10 =",
+          "choices": [
+            "8",
+            "18",
+            "800",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "نحذف صفرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3i22",
+          "type": "mcq",
+          "body": "370 ÷ 10 =",
+          "choices": [
+            "307",
+            "370",
+            "37",
+            "3.7"
+          ],
+          "answer": 2,
+          "explain": "نحذف الصفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3i23",
+          "type": "tf",
+          "body": "900 ÷ 100 = 9.",
+          "answer": true,
+          "explain": "نحذف صفرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3i24",
+          "type": "written",
+          "body": "احسب 600 ÷ 10 و600 ÷ 100.",
+          "modelAnswer": "600 ÷ 10 = 60 و600 ÷ 100 = 6.",
+          "explain": "نحذف صفرًا ثم صفرين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-frac",
+      "lessonId": "les-g3m2-frac",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الكسور",
+      "questions": [
+        {
+          "id": "qg3j11",
+          "type": "mcq",
+          "body": "في الكسر 3/4 المقام:",
+          "choices": [
+            "7",
+            "1",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "أسفل الخط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j12",
+          "type": "mcq",
+          "body": "في الكسر 3/4 البسط:",
+          "choices": [
+            "4",
+            "7",
+            "12",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "أعلى الخط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j13",
+          "type": "mcq",
+          "body": "الكسر الذي يساوي 1:",
+          "choices": [
+            "1/5",
+            "5/5",
+            "5/1",
+            "0/5"
+          ],
+          "answer": 1,
+          "explain": "بسطه يساوي مقامه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j14",
+          "type": "tf",
+          "body": "4/4 تساوي واحدًا صحيحًا.",
+          "answer": true,
+          "explain": "كل الأجزاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j15",
+          "type": "written",
+          "body": "قسم شكلًا إلى 5 أجزاء متساوية وظلل جزأين. اكتب الكسر.",
+          "modelAnswer": "الكسر هو 2/5.",
+          "explain": "البسط 2 والمقام 5.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-equiv",
+      "lessonId": "les-g3m2-equiv",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: الكسور المتكافئة",
+      "questions": [
+        {
+          "id": "qg3j21",
+          "type": "mcq",
+          "body": "كسر يكافئ 1/2:",
+          "choices": [
+            "3/4",
+            "1/4",
+            "2/3",
+            "2/4"
+          ],
+          "answer": 3,
+          "explain": "نضرب في 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j22",
+          "type": "mcq",
+          "body": "2/3 = ... / 6",
+          "choices": [
+            "6",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "نضرب في 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j23",
+          "type": "tf",
+          "body": "1/3 = 2/6.",
+          "answer": true,
+          "explain": "نضرب البسط والمقام في 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j24",
+          "type": "written",
+          "body": "اكتب كسرين يكافئان 1/2.",
+          "modelAnswer": "الكسران 2/4 و3/6.",
+          "explain": "نضرب في 2 ثم 3.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-fcomp",
+      "lessonId": "les-g3m2-fcomp",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: مقارنة الكسور",
+      "questions": [
+        {
+          "id": "qg3j31",
+          "type": "mcq",
+          "body": "أي علامة؟ 5/8 ... 3/8",
+          "choices": [
+            "=",
+            "<",
+            ">",
+            "+"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: >. بسط أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j32",
+          "type": "mcq",
+          "body": "الأكبر:",
+          "choices": [
+            "1/3",
+            "1/5",
+            "متساوية",
+            "1/8"
+          ],
+          "answer": 0,
+          "explain": "مقام أصغر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j33",
+          "type": "tf",
+          "body": "1/2 > 3/8.",
+          "answer": true,
+          "explain": "1/2 = 4/8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3j34",
+          "type": "written",
+          "body": "قارن 2/3 و5/6.",
+          "modelAnswer": "2/3 = 4/6 < 5/6 إذن 2/3 < 5/6.",
+          "explain": "نوحد المقامات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-solid",
+      "lessonId": "les-g3m2-solid",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المجسمات",
+      "questions": [
+        {
+          "id": "qg3k11",
+          "type": "mcq",
+          "body": "عدد أحرف المكعب:",
+          "choices": [
+            "4",
+            "12",
+            "8",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 12. اثنا عشر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k12",
+          "type": "mcq",
+          "body": "عدد رؤوس متوازي المستطيلات:",
+          "choices": [
+            "8",
+            "6",
+            "4",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 8. ثمانية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k13",
+          "type": "tf",
+          "body": "للمخروط رأس واحد.",
+          "answer": true,
+          "explain": "قمة المخروط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k14",
+          "type": "written",
+          "body": "اذكر مجسمين من الحياة وصفهما.",
+          "modelAnswer": "الكرة: كرة القدم، والأسطوانة: علبة المعلبات.",
+          "explain": "نربط بالواقع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-mass",
+      "lessonId": "les-g3m2-mass",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: وحدات قياس الكتلة",
+      "questions": [
+        {
+          "id": "qg3k21",
+          "type": "mcq",
+          "body": "1 كغ =",
+          "choices": [
+            "100 غ",
+            "10 غ",
+            "10000 غ",
+            "1000 غ"
+          ],
+          "answer": 3,
+          "explain": "الكيلو ألف غرام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k22",
+          "type": "mcq",
+          "body": "3 كغ =",
+          "choices": [
+            "300 غ",
+            "3000 غ",
+            "3 غ",
+            "30 غ"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 3 × 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k23",
+          "type": "tf",
+          "body": "نصف كيلوغرام يساوي 500 غرام.",
+          "answer": true,
+          "explain": "الحساب: 1000 ÷ 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k24",
+          "type": "written",
+          "body": "اشترت أم 2 كغ تفاح و500 غ عنب. كم غرامًا معها؟",
+          "modelAnswer": "2000 + 500 = 2500 غ.",
+          "explain": "نحول إلى وحدة واحدة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-time",
+      "lessonId": "les-g3m2-time",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: وحدات قياس الزمن",
+      "questions": [
+        {
+          "id": "qg3k31",
+          "type": "mcq",
+          "body": "1 ساعة =",
+          "choices": [
+            "100 دقيقة",
+            "24 دقيقة",
+            "30 دقيقة",
+            "60 دقيقة"
+          ],
+          "answer": 3,
+          "explain": "ستون دقيقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k32",
+          "type": "mcq",
+          "body": "2 ساعة =",
+          "choices": [
+            "60 دقيقة",
+            "12 دقيقة",
+            "200 دقيقة",
+            "120 دقيقة"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 2 × 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k33",
+          "type": "tf",
+          "body": "اليوم 24 ساعة.",
+          "answer": true,
+          "explain": "حقيقة معروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k34",
+          "type": "written",
+          "body": "كم ساعة وكم دقيقة من 2:15 إلى 4:45؟",
+          "modelAnswer": "ساعتان و30 دقيقة.",
+          "explain": "نطرح الساعات والدقائق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-length",
+      "lessonId": "les-g3m2-length",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: وحدات قياس الطول",
+      "questions": [
+        {
+          "id": "qg3k41",
+          "type": "mcq",
+          "body": "1 كم =",
+          "choices": [
+            "10 م",
+            "1000 م",
+            "10000 م",
+            "100 م"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 1000 م. ألف متر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k42",
+          "type": "mcq",
+          "body": "1 سم =",
+          "choices": [
+            "100 ملم",
+            "1000 ملم",
+            "10 ملم",
+            "1 ملم"
+          ],
+          "answer": 2,
+          "explain": "عشرة ملمترات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k43",
+          "type": "tf",
+          "body": "3 م = 300 سم.",
+          "answer": true,
+          "explain": "الحساب: 3 × 100.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3k44",
+          "type": "written",
+          "body": "أي وحدة تناسب قياس المسافة بين نابلس والخليل؟ ولماذا؟",
+          "modelAnswer": "الكيلومتر لأنها مسافة كبيرة.",
+          "explain": "نختار الوحدة المناسبة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-perim",
+      "lessonId": "les-g3m2-perim",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المحيط",
+      "questions": [
+        {
+          "id": "qg3l11",
+          "type": "mcq",
+          "body": "محيط مستطيل 9 و5:",
+          "choices": [
+            "24",
+            "28",
+            "45",
+            "14"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 2 × 14.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3l12",
+          "type": "mcq",
+          "body": "محيط مربع ضلعه 6:",
+          "choices": [
+            "24",
+            "36",
+            "6",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 4 × 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3l13",
+          "type": "mcq",
+          "body": "محيط مثلث أضلاعه 6 و7 و8:",
+          "choices": [
+            "22",
+            "21",
+            "20",
+            "56"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 21. نجمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3l14",
+          "type": "tf",
+          "body": "المحيط يقاس بوحدات الطول.",
+          "answer": true,
+          "explain": "مثل السنتيمتر أو المتر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3l15",
+          "type": "written",
+          "body": "احسب محيط مستطيل طوله 12 م وعرضه 7 م.",
+          "modelAnswer": "2 × (12 + 7) = 38 م.",
+          "explain": "نجمع الأضلاع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g3m2-area",
+      "lessonId": "les-g3m2-area",
+      "topicId": "top-g3m-p2b",
+      "subjectId": "subj-prim-math",
+      "title": "اختبار: المساحة",
+      "questions": [
+        {
+          "id": "qg3l21",
+          "type": "mcq",
+          "body": "مساحة مستطيل 6 و4:",
+          "choices": [
+            "20 سم²",
+            "24 سم²",
+            "10 سم²",
+            "14 سم²"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 6 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3l22",
+          "type": "mcq",
+          "body": "مساحة مربع ضلعه 5:",
+          "choices": [
+            "10",
+            "5",
+            "20",
+            "25"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 5 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3l23",
+          "type": "tf",
+          "body": "المساحة تقاس بالوحدات المربعة.",
+          "answer": true,
+          "explain": "مثل السنتيمتر المربع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg3l24",
+          "type": "written",
+          "body": "احسب مساحة ومحيط مستطيل 8 و3.",
+          "modelAnswer": "المساحة 24 والمحيط 22.",
+          "explain": "نفرق بين المساحة والمحيط.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
