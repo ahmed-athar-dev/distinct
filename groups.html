@@ -16,6 +16,7 @@
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
 import { api } from './assets/js/api.js';
 import { LS } from './assets/js/config.js';
+import { openFeedback } from './assets/js/feedback.js';
 
 boot('groups.html');
 const app = document.getElementById('app');
@@ -167,7 +168,7 @@ async function renderGroup() {
       </ul>
       المخالفات تُراجع من المشرف وقد تُحذف.
       <div id="modContactWrap" hidden style="margin-top:12px">
-        <a id="modContactBtn" class="btn ghost sm" href="#" target="_blank" rel="noopener"><i data-lucide="send"></i> مراسلة المشرف عبر واتساب</a>
+        <button id="modContactBtn" class="btn ghost sm" type="button"><i data-lucide="send"></i> مراسلة المشرف داخل المنصة</button>
       </div></div>
     </div>
     <div id="msgs" style="min-height:300px"></div>
@@ -200,15 +201,12 @@ async function renderGroup() {
   };
   drawMsgs();
   (function(){
-    const num = String(LS.moderatorWhatsApp || '').replace(/[^0-9]/g,'');
-    if (num.length >= 8) {
-      const wrap = document.getElementById('modContactWrap');
-      const btn = document.getElementById('modContactBtn');
-      if (wrap && btn) {
-        btn.href = 'https://wa.me/' + num;
-        wrap.hidden = false;
-        refreshIcons();
-      }
+    const wrap = document.getElementById('modContactWrap');
+    const btn = document.getElementById('modContactBtn');
+    if (wrap && btn) {
+      wrap.hidden = false;
+      btn.addEventListener('click', () => openFeedback('general'));
+      refreshIcons();
     }
   })();
   msgs.addEventListener('click', async e => {

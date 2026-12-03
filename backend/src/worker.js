@@ -720,6 +720,45 @@ const routes = {
     await audit(env, u, 'delete', target.email, target.role);
     return json(env, { ok: true });
   },
+  // ---------- ملاحظات الطلاب (بديل مراسلة المشرف خارج المنصة) ----------
+  // الإرسال متاح للمسجل وللزائر؛ الحد 5 بلاغات في الساعة لكل مستخدم أو IP
+  'POST /api/feedback': async (request, env) => {
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const kind = asStr(body.kind, 20);
+    const message = asStr(body.message, 2000);
+    if (!kind || !['tutor', 'content', 'account', 'general'].includes(kind)) return json(env, { error: 'نوع البلاغ غير صالح' }, 400);
+    if (!message || message.trim().length < 3) return json(env, { error: 'اكتب نص البلاغ' }, 400);
+    let context = null;
+    if (body.context != null) {
+      context = typeof body.context === 'string' ? body.context : JSON.stringify(body.context);
+      if (context.length > 4000) context = context.slice(0, 4000);
+    }
+    const u = await getUser(request, env);
+    const ip = await ipKey(request, env);
+    const since = new Date(Date.now() - 3600e3).toISOString();
+    const recent = await env.DB.prepare('SELECT COUNT(*) AS c FROM feedback WHERE created_at > ? AND (ip_hash = ? OR (user_id IS NOT NULL AND user_id = ?))')
+      .bind(since, ip, u ? u.id : '').first();
+    if ((recent?.c || 0) >= 5) return json(env, { error: 'بلاغات كثيرة في وقت قصير — أعد المحاولة بعد ساعة' }, 429);
+    await env.DB.prepare('INSERT INTO feedback (id, user_id, kind, message, context, ip_hash) VALUES (?,?,?,?,?,?)')
+      .bind('fb-' + uuid().slice(0, 8), u ? u.id : null, kind, message.trim(), context, ip).run();
+    return json(env, { ok: true });
+  },
+  'GET /api/admin/feedback': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);
+    const rows = await env.DB.prepare('SELECT f.id, f.kind, f.message, f.context, f.status, f.created_at, u.email, u.name FROM feedback f LEFT JOIN users u ON u.id = f.user_id ORDER BY f.created_at DESC LIMIT 200').all();
+    return json(env, { feedback: rows.results || [] });
+  },
+  'POST /api/admin/feedback/status': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const id = asStr(body.id, 100), status = asStr(body.status, 20);
+    if (!id || !['new', 'seen', 'done'].includes(status)) return json(env, { error: 'غير صالح' }, 400);
+    await env.DB.prepare('UPDATE feedback SET status=? WHERE id=?').bind(status, id).run();
+    await audit(env, u, 'feedback_status', id, status);
+    return json(env, { ok: true });
+  },
   'GET /api/admin/reports': async (request, env) => {
     const u = await getUser(request, env);
     if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);

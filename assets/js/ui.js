@@ -92,14 +92,15 @@ export function mountChrome(active) {
       <nav class="nav-links" aria-label="التنقل الرئيسي">
         ${NAV.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}">${n.label}</a>`).join('')}
       </nav>
-      ${(() => { const n = String(LS.moderatorWhatsApp || '').replace(/[^0-9]/g, ''); return n.length >= 8 ? `<a class="icon-btn" id="mod-open-top" href="https://wa.me/${n}" target="_blank" rel="noopener" aria-label="مراسلة المشرف عبر واتساب" title="مراسلة المشرف عبر واتساب"><i data-lucide="send"></i><span class="about-lbl">المشرف</span></a>` : ''; })()}
+      <button class="icon-btn" id="fb-open-top" type="button" aria-label="إرسال ملاحظة للمشرف" title="إرسال ملاحظة للمشرف"><i data-lucide="send"></i><span class="about-lbl">المشرف</span></button>
       <a class="icon-btn" id="acc-open-top" href="account.html" aria-label="حسابي" title="حسابي"><i data-lucide="user-round"></i><span class="about-lbl">حسابي</span></a>
       <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري"><i data-lucide="moon"></i></button>
     </div>`;
   document.body.prepend(header);
+  header.querySelector('#fb-open-top')?.addEventListener('click', () => { import('./feedback.js').then(m => m.openFeedback('general')); });
   // في الشاشات الصغيرة يبقى زر الثيم بجانب الشعار
   const nav = header.querySelector('.nav-links');
-  const firstBtn = header.querySelector('#mod-open-top') || header.querySelector('a[href="account.html"]');
+  const firstBtn = header.querySelector('#fb-open-top') || header.querySelector('a[href="account.html"]');
   if (matchMedia('(min-width:900px)').matches) firstBtn.style.marginInlineStart = 'auto';
   else nav.style.marginInlineStart = '0';
 

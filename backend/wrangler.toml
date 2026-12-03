@@ -13,6 +13,10 @@ binding = "AI"
 [vars]
 ALLOWED_ORIGIN = "https://ahmed-athar-dev.github.io"
 SESSION_TTL_DAYS = "30"
+# متغيرات كانت تُضبط من لوحة التحكم؛ أُثبتت هنا حتى لا يحذفها أي نشر عبر wrangler
+GOOGLE_CLIENT_ID = "108799776756-8t2crs06j0g9qo52a6cmki66dq37b3be.apps.googleusercontent.com"
+OWNER_EMAIL = "ahmed.madi.gz2008@gmail.com"
+STUDENT_AI = "1"
 # 29-11-2026 18:21: أُزيل TEST_GATE من الخادم المنشور بقرار المالك لفتح تسجيل الطلاب.
 # لإغلاق الموقع مجددًا أضف TEST_GATE = "1" (مع سر GATE_SECRET في لوحة Cloudflare).
 # المدرس الذكي مغلق على الطلاب افتراضيًا: لا يُفتح إلا بضبط STUDENT_AI = "1" بقرار صريح.

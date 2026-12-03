@@ -45,13 +45,14 @@ async function renderPanel(me) {
       ${isAdmin ? '<button class="chip active" data-tab="users">المستخدمون</button>' : ''}
       <button class="chip ${isAdmin ? '' : 'active'}" data-tab="resources">مصادر المكتبة</button>
       ${isAdmin ? '<button class="chip" data-tab="reports">البلاغات</button>' : ''}
+      ${isAdmin ? '<button class="chip" data-tab="feedback">الملاحظات</button>' : ''}
       <button class="chip" data-tab="content">المحتوى والنسخ الاحتياطي</button>
     </div>
     <div id="panel"></div>`;
   document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
     document.querySelectorAll('[data-tab]').forEach(x => x.classList.remove('active'));
     b.classList.add('active');
-    ({ users: tabUsers, resources: tabResources, reports: tabReports, content: () => renderContentTab(document.getElementById('panel'), { toast }) })[b.dataset.tab]();
+    ({ users: tabUsers, resources: tabResources, reports: tabReports, feedback: tabFeedback, content: () => renderContentTab(document.getElementById('panel'), { toast }) })[b.dataset.tab]();
   });
   if (isAdmin) tabUsers(); else tabResources();
 }
@@ -132,6 +133,39 @@ async function tabResources() {
     const r2 = await api.admin.deleteResource(b.dataset.rdel);
     toast(r2.status === 200 ? 'أُخفي المصدر' : (r2.data?.error || 'فشل'));
     tabResources();
+  });
+  refreshIcons();
+}
+
+// ---------- ملاحظات الطلاب (صندوق «أبلغ عن خطأ») ----------
+const FB_KINDS = { tutor: 'إجابة المدرس', content: 'محتوى', account: 'حساب', general: 'عام' };
+const FB_STATUS = { new: 'جديد', seen: 'شوهد', done: 'أُنجز' };
+async function tabFeedback() {
+  const p = document.getElementById('panel');
+  p.innerHTML = '<div class="card"><p class="muted">يُحمَّل…</p></div>';
+  const r = await api.admin.feedback();
+  if (r.status !== 200) { p.innerHTML = `<div class="card"><p>${esc(r.data?.error || 'تعذر التحميل')}</p></div>`; return; }
+  p.innerHTML = `<div class="card">
+    <h3 style="margin-bottom:10px">${r.data.feedback.length} ملاحظة</h3>
+    ${r.data.feedback.map(x => `
+      <div style="padding:10px 0;border-top:1px solid var(--border)">
+        <div class="between" style="flex-wrap:wrap;gap:8px">
+          <div><span class="chip info small">${esc(FB_KINDS[x.kind] || x.kind)}</span>
+            <span class="muted small"> ${esc(x.name || x.email || 'زائر')} · ${esc(String(x.created_at).slice(0, 16).replace('T', ' '))}</span></div>
+          <div class="row" style="gap:6px">
+            <span class="chip ${x.status === 'done' ? 'ok' : x.status === 'seen' ? 'info' : 'warn'} small">${esc(FB_STATUS[x.status] || x.status)}</span>
+            ${x.status !== 'seen' && x.status !== 'done' ? `<button class="btn sm ghost" data-fst="${esc(x.id)}" data-v="seen">شوهد</button>` : ''}
+            ${x.status !== 'done' ? `<button class="btn sm ghost" data-fst="${esc(x.id)}" data-v="done">أُنجز</button>` : ''}
+          </div>
+        </div>
+        <p style="margin:6px 0 0">${esc(x.message)}</p>
+        ${x.context ? `<details class="muted small" style="margin-top:4px"><summary>السياق المرفق</summary><pre class="muted small" dir="auto" style="white-space:pre-wrap;margin:4px 0 0">${esc(x.context)}</pre></details>` : ''}
+      </div>`).join('') || '<p class="muted small">لا ملاحظات بعد.</p>'}
+  </div>`;
+  p.querySelectorAll('[data-fst]').forEach(b => b.onclick = async () => {
+    const r2 = await api.admin.setFeedbackStatus(b.dataset.fst, b.dataset.v);
+    toast(r2.status === 200 ? 'حُدّث' : (r2.data?.error || 'فشل'));
+    tabFeedback();
   });
   refreshIcons();
 }

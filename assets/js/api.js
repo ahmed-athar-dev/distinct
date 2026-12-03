@@ -79,6 +79,11 @@ export const api = {
   // مصادر المكتبة المضافة من الإدارة
   serverResources() { return this.req('GET', '/api/resources'); },
 
+  // ملاحظة أو بلاغ إلى صاحب المنصة (بديل مراسلته خارج المنصة)
+  feedback: {
+    send(kind, message, context) { const b = { kind, message }; if (context != null) b.context = context; return api.req('POST', '/api/feedback', b); },
+  },
+
   // مجموعات النقاش
   groups: {
     list() { return api.req('GET', '/api/groups'); },
@@ -97,6 +102,8 @@ export const api = {
     setTier(email, tier) { return api.req('POST', '/api/admin/users/tier', { email, tier }); },
     deleteUser(email) { return api.req('DELETE', '/api/admin/users', { email }); },
     reports() { return api.req('GET', '/api/admin/reports'); },
+    feedback() { return api.req('GET', '/api/admin/feedback'); },
+    setFeedbackStatus(id, status) { return api.req('POST', '/api/admin/feedback/status', { id, status }); },
     setReportStatus(id, status) { return api.req('POST', '/api/admin/reports/status', { id, status }); },
     groupReports() { return api.req('GET', '/api/admin/group-reports'); },
     resolveGroupReport(id, action) { return api.req('POST', `/api/admin/group-reports/${id}/resolve`, { action }); },

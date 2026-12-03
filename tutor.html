@@ -54,13 +54,17 @@
   </div>
   <div class="notice" id="tutor-notice" style="margin-top:18px"></div>
   <div class="notice" id="tutor-warning" style="margin-top:12px"><i data-lucide="shield-alert"></i><div><strong>تنبيه:</strong> المدرس الذكي برنامج ذكاء اصطناعي وقد يخطئ في أي مادة، في الحساب والعلوم واللغة والوقائع. لا تعتمد على إجابته وحدها؛ تحقق منها في الكتاب المدرسي أو من مصدر رسمي.</div></div>
-  <div class="notice" id="tutor-limits" style="margin-top:12px"><i data-lucide="info"></i><div><strong>مرحلة تجريبية وحدود الاستخدام:</strong> 10 أسئلة في اليوم لكل طالب. قد تتوقف الخدمة مؤقتًا لبقية اليوم إذا اكتمل الحد اليومي للمشروع كله، وتعود تلقائيًا في اليوم التالي. إذا لاحظت إجابة خاطئة أخبر صاحب المنصة على واتساب: <a href="https://wa.me/972567640452" target="_blank" rel="noopener" dir="ltr">+972567640452</a>.</div></div>
+  <div class="notice" id="tutor-limits" style="margin-top:12px"><i data-lucide="info"></i><div><strong>مرحلة تجريبية وحدود الاستخدام:</strong> 10 أسئلة في اليوم لكل طالب. قد تتوقف الخدمة مؤقتًا لبقية اليوم إذا اكتمل الحد اليومي للمشروع كله، وتعود تلقائيًا في اليوم التالي. إذا لاحظت إجابة خاطئة اضغط <button class="chip" id="fb-open" type="button">أبلغ عن خطأ</button> وسيُرفق آخر سؤال وجواب مع البلاغ تلقائيًا.</div></div>
 </main>
 <script src="assets/js/extract.js"></script>
 <script type="module">
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
 import { api } from './assets/js/api.js';
+import { openFeedback } from './assets/js/feedback.js';
 boot('tutor.html');
+
+let lastQA = null;
+document.getElementById('fb-open').addEventListener('click', () => openFeedback('tutor', lastQA));
 
 const MODES = {
   simple: 'اشرح بأبسط أسلوب ممكن وبجمل قصيرة جدًا.',
@@ -148,7 +152,7 @@ async function enableLive() {
     const stopWaiting = startWaiting(pending);
     const r = await api.tutor(q, MODES[mode]);
     stopWaiting();
-    if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; addSources(pending, r.data); document.getElementById('hist-box').style.display = ''; }
+    if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; lastQA = { question: q, answer: r.data.answer }; addSources(pending, r.data); document.getElementById('hist-box').style.display = ''; }
     else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
   });
@@ -189,6 +193,7 @@ async function enableLive() {
     stopWaiting();
     if (r.status === 200 && r.data?.answer) {
       pending.textContent = r.data.answer;
+      lastQA = { question: fq, answer: r.data.answer };
       const c = document.createElement('div'); c.className = 'muted'; c.style.cssText = 'margin-top:8px;font-size:.85rem';
       c.textContent = 'لا يوجد تحقق من أن الجواب مأخوذ من المقطع. قارنه بالمقطع المرسل وبالكتاب.';
       pending.appendChild(c);
