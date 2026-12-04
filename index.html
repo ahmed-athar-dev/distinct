@@ -66,6 +66,7 @@
     <div class="container">
       <div class="section-head"><h2>المراحل التعليمية</h2></div>
       <p class="sub">اختر مرحلتك وابدأ — البنية تقبل إضافة دول ومناهج جديدة.</p>
+      <div class="row" id="country-switch" style="margin-bottom:12px;gap:8px" aria-label="الدولة"></div>
       <div class="grid c4" id="stages"></div>
     </div>
   </section>
@@ -146,6 +147,8 @@ import { boot, refreshIcons, subjectCard, emptyState, initReveal } from './asset
 import { getCurriculum, getResources, getQuizzes, findSubject, allLessons } from './assets/js/data.js';
 import { runSearch, renderResults, suggest, SEARCH_FILTERS } from './assets/js/search.js';
 import { store } from './assets/js/store.js';
+import { mountCountrySwitch } from './assets/js/country.js';
+mountCountrySwitch(document.getElementById('country-switch'));
 
 boot('index.html');
 
@@ -205,7 +208,7 @@ document.getElementById('stages').innerHTML = cur.stages.map(s => {
   const subjAll = s.tracks.reduce((n,t)=>n+t.subjects.length,0);
     const subj = s.tracks.reduce((n,t)=>n+t.subjects.filter(x=>(x.topics||[]).some(tp=>(tp.lessons||[]).length)).length,0);
   return `<a class="card hover" href="subjects.html?stage=${s.id}">
-    <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--cyan-500));margin-bottom:12px"><i data-lucide="${s.icon}"></i></span>
+    <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--cyan-500));margin-bottom:12px">${s.iconSvg ? `<svg class="eg-ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${s.iconSvg}</svg>` : `<i data-lucide="${s.icon}"></i>`}</span>
     <h3 style="font-size:17px">${s.name}</h3>
     <p class="muted small">${s.country} · ${subj > 0 ? subj + ' مادة متاحة' + (subjAll > subj ? ' · ' + (subjAll - subj) + ' قيد الإعداد' : '') : 'المحتوى قيد الإضافة'}</p>
   </a>`;

@@ -2,7 +2,8 @@
 import fs from 'node:fs';
 const dir = process.argv[2], write = process.argv.includes('--write');
 const rd = f => JSON.parse(fs.readFileSync(f, 'utf8'));
-const cur = rd('data/curriculum.json'), qz = rd('data/quizzes.json'), res = rd('data/resources.json');
+const D = process.env.DATA_DIR || 'data'; // data (فلسطين) أو data/eg (مصر)
+const cur = rd(D+'/curriculum.json'), qz = rd(D+'/quizzes.json'), res = rd(D+'/resources.json');
 const B = rd(dir + '/lessons.json'), BQ = rd(dir + '/quizzes.json'), BR = rd(dir + '/resources.json');
 let subj; for (const st of cur.stages) for (const tr of st.tracks) for (const s of tr.subjects) if (s.id === B.subjectId) subj = s;
 if (!subj && B.newTrack) { const nt = B.newTrack; for (const st of cur.stages) if (st.id === nt.stageId && !st.tracks.some(t => t.id === nt.track.id)) { st.tracks.push({ ...nt.track, subjects: [] }); console.log('created track', nt.track.id); } }
@@ -21,4 +22,4 @@ for (const z of BQ.quizzes) { if (qIds.has(z.id)) { console.log('skip existing q
 const rIds = new Set(res.resources.map(r => r.id));
 for (const r of BR.resources) { if (rIds.has(r.id)) continue; res.resources.push(r); addR++; }
 console.log({ addL, addQ, addR });
-if (write) { fs.writeFileSync('data/curriculum.json', JSON.stringify(cur, null, 2) + '\n'); fs.writeFileSync('data/quizzes.json', JSON.stringify(qz, null, 2) + '\n'); fs.writeFileSync('data/resources.json', JSON.stringify(res, null, 2) + '\n'); }
+if (write) { fs.writeFileSync(D+'/curriculum.json', JSON.stringify(cur, null, 2) + '\n'); fs.writeFileSync(D+'/quizzes.json', JSON.stringify(qz, null, 2) + '\n'); fs.writeFileSync(D+'/resources.json', JSON.stringify(res, null, 2) + '\n'); }

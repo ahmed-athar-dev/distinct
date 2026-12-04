@@ -1,8 +1,9 @@
 // تحقق سلامة محتوى المنصة — يشغّل: node scripts/validate-content.mjs
 // يفحص: المراجع المتبادلة، إلزامية الشرح، صحة فهارس الإجابات، تغطية الاختبارات للدروس.
 import { readFileSync } from 'node:fs';
-const cur = JSON.parse(readFileSync('data/curriculum.json', 'utf8'));
-const qz = JSON.parse(readFileSync('data/quizzes.json', 'utf8'));
+const D = process.env.DATA_DIR || 'data'; // data (فلسطين) أو data/eg (مصر)
+const cur = JSON.parse(readFileSync(D+'/curriculum.json', 'utf8'));
+const qz = JSON.parse(readFileSync(D+'/quizzes.json', 'utf8'));
 
 let pass = 0, fail = 0;
 const t = (name, cond) => { cond ? pass++ : (fail++, console.log('FAIL ' + name)); };
@@ -18,6 +19,12 @@ for (const st of cur.stages)
       }
     }
 
+// فصل الدول: معرفات مصر كلها بـ eg- ولا معرف eg- في فلسطين
+{
+  const isEg = D.endsWith('/eg') || D === 'eg';
+  const ids = [...cur.stages.flatMap(s => [s.id, ...(s.tracks || []).flatMap(t => [t.id, ...(t.subjects || []).flatMap(u => [u.id, ...(u.topics || []).flatMap(tp => [tp.id, ...(tp.lessons || []).map(l => l.id)])])])]), ...qz.quizzes.map(z => z.id)];
+  for (const id of ids) t(`country prefix ${id}`, isEg ? id.startsWith('eg-') : !id.startsWith('eg-'));
+}
 // تفرد معرفات الدروس والاختبارات
 t('lesson ids unique', lessons.size === cur.stages.flatMap(s => s.tracks || []).flatMap(t => t.subjects || []).flatMap(s => s.topics || []).flatMap(t => t.lessons || []).length);
 t('quiz ids unique', new Set(qz.quizzes.map(z => z.id)).size === qz.quizzes.length);

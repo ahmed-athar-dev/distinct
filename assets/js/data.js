@@ -5,6 +5,15 @@ function shareReusedTopics(cur) {
 }
 // تحميل محتوى المنصة (بيانات JSON) مع تخزين مؤقت بالذاكرة
 const cache = {};
+// الدولة: ps (الافتراضي، فلسطين) أو eg (مصر). لكل دولة ملفات بيانات منفصلة؛ فلسطين في data/ كما هي، ومصر في data/eg/.
+export const COUNTRY_KEY = 'nabiq.country';
+export function getCountry() {
+  try { return localStorage.getItem(COUNTRY_KEY) === 'eg' ? 'eg' : 'ps'; } catch { return 'ps'; }
+}
+export function setCountry(c) {
+  try { localStorage.setItem(COUNTRY_KEY, c === 'eg' ? 'eg' : 'ps'); } catch {}
+}
+const dataPath = name => (getCountry() === 'eg' && name !== 'teachers') ? `data/eg/${name}.json` : `data/${name}.json`;
 // شريط تحميل ظاهر مع رسالة عند بطء الاتصال، وإعادة محاولة لكل طلب (اتصال ضعيف)
 let pending = 0, slowTimer = null;
 function bar(on) {
@@ -35,17 +44,18 @@ async function fetchRetry(url, tries = 4) {
   throw last || new Error('fetch failed');
 }
 const inflight = {};
-function load(name) {
+function load(name0) {
+  const path = dataPath(name0), name = path; // مفتاح الكاش هو المسار الكامل فلا تختلط الدولتان
   if (cache[name]) return Promise.resolve(cache[name]);
   if (inflight[name]) return inflight[name];
   pending++; window.__dlPending = pending; bar(true);
   inflight[name] = (async () => {
     try {
-      const res = await fetchRetry(`data/${name}.json`);
+      const res = await fetchRetry(path);
       cache[name] = await res.json();
-      if (name === 'curriculum.lite') shareReusedTopics(cache[name]);
+      if (name0 === 'curriculum.lite') shareReusedTopics(cache[name]);
       return cache[name];
-    } catch (e) { throw new Error(`تعذر تحميل data/${name}.json`); }
+    } catch (e) { throw new Error(`تعذر تحميل ${path}`); }
     finally { delete inflight[name]; if (--pending <= 0) { pending = 0; bar(false); setTimeout(() => window.__loadFonts && window.__loadFonts(), 200); } window.__dlPending = pending; }
   })();
   return inflight[name];

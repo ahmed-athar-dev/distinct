@@ -217,16 +217,19 @@ function flattenLessons(curr) {
   walk(curr, '');
   return out;
 }
-let _lessonCache = { at: 0, lessons: null };
-async function loadLessons(env) {
-  if (typeof env.LESSONS_LOADER === 'function') return flattenLessons(await env.LESSONS_LOADER());
+const _lessonCaches = { ps: { at: 0, lessons: null }, eg: { at: 0, lessons: null } };
+// الدولة: ps (افتراضي) أو eg. استرجاع المراجع يقتصر على دروس دولة المستخدم فقط (معرفات مصر تبدأ بـ eg-).
+async function loadLessons(env, country = 'ps') {
+  country = country === 'eg' ? 'eg' : 'ps';
+  if (typeof env.LESSONS_LOADER === 'function') return flattenLessons(await env.LESSONS_LOADER(country)).filter(l => country === 'eg' ? String(l.id).startsWith('eg-') : !String(l.id).startsWith('eg-'));
   const now = Date.now();
+  let _lessonCache = _lessonCaches[country];
   if (_lessonCache.lessons && now - _lessonCache.at < 10 * 60 * 1000) return _lessonCache.lessons;
   const base = String(env.SITE_BASE || 'https://ahmed-athar-dev.github.io/distinct').replace(/\/$/, '');
-  const res = await fetch(base + '/data/curriculum.json', { cf: { cacheTtl: 600 } });
+  const res = await fetch(base + (country === 'eg' ? '/data/eg/curriculum.json' : '/data/curriculum.json'), { cf: { cacheTtl: 600 } });
   if (!res.ok) throw new Error('curriculum_fetch_' + res.status);
   const lessons = flattenLessons(await res.json());
-  _lessonCache = { at: now, lessons };
+  _lessonCaches[country] = { at: now, lessons };
   return lessons;
 }
 function lessonText(l) {
@@ -554,7 +557,7 @@ const routes = {
     try {
       // سؤال متابعة قصير: نضيف السؤال السابق لاستعلام البحث فقط
       const rq = (arTokens(question).length < 2 && prior.length) ? prior[prior.length - 1].question + ' ' + question : question;
-      refs = retrieveLessons(rq, await loadLessons(env), asStr(body.lesson_id || '', 80));
+      refs = retrieveLessons(rq, await loadLessons(env, asStr(body.country || 'ps', 4)), asStr(body.lesson_id || '', 80));
     } catch (e) {
       retrievalOk = false;
       console.error('retrieval_failed', String(e && e.message || e).slice(0, 200));

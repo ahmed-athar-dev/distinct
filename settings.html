@@ -15,6 +15,8 @@
 <script type="module">
 import { boot, refreshIcons, toast, applyTheme, applyBg, BG_OPTIONS } from './assets/js/ui.js';
 import { store } from './assets/js/store.js';
+import { mountCountrySwitch } from './assets/js/country.js';
+mountCountrySwitch(document.getElementById('country-switch'));
 import { APP } from './assets/js/config.js';
 
 boot('settings.html');
@@ -27,6 +29,10 @@ app.innerHTML = `
     <div class="card between">
       <div><strong>المسار التعليمي</strong><div class="muted small">${p ? 'محفوظ — عدّله متى شئت' : 'لم يُحدد بعد'}</div></div>
       <a class="btn sm ghost" href="onboarding.html"><i data-lucide="route"></i> تعديل</a>
+    </div>
+    <div class="card between">
+      <div><strong>الدولة والمنهاج</strong><div class="muted small">يُحفظ اختيارك على هذا الجهاز</div></div>
+      <div class="row" id="country-switch"></div>
     </div>
     <div class="card between">
       <div><strong>المظهر</strong><div class="muted small">يُحفظ اختيارك على هذا الجهاز</div></div>

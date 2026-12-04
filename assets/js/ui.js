@@ -1,6 +1,7 @@
 // الواجهة المشتركة: الخلفية، الترويسة، التنقل، الثيم، الأيقونات، Toast
 import { APP, LS } from './config.js';
 import { store } from './store.js';
+import { maybeAskCountry } from './country.js';
 
 const NAV = [
   { href: 'index.html',     icon: 'home',            label: 'الرئيسية' },
@@ -325,6 +326,7 @@ export function boot(active) {
     location.href = 'onboarding.html?next=' + encodeURIComponent(page);
   }
   guardBlank();
+  if (['', 'index.html', 'onboarding.html'].includes(page)) maybeAskCountry();
   // الخط (83KB) يُحمَّل بعد ظهور المحتوى، كي لا ينافس البيانات على اتصال بطيء
   const loadFonts = () => { if (document.querySelector('link[data-cairo]')) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'assets/fonts/cairo.css'; l.dataset.cairo = '1'; document.head.appendChild(l); };
   window.__loadFonts = loadFonts;

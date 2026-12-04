@@ -419,3 +419,21 @@ svg.lucide{stroke-width:1.9}
 .more-grid .lucide{width:24px;height:24px}
 @media(min-width:900px){.more-sheet{display:none}}
 .track-head{grid-column:1/-1;margin:14px 0 2px}.track-head h2{font-size:20px;margin:0}
+
+/* ===== مظهر مصر: ألوان مستوحاة من العلم (أحمر/أبيض/أسود) مع ذهبي. لا أثر على فلسطين (الافتراضي). ===== */
+html[data-country="eg"]{
+  --indigo-600:#B3121F; --indigo-500:#CE1126; --indigo-400:#E5535E;
+  --cyan-400:#E8B923; --cyan-500:#C09300; --cyan-700:#8A6A00; --teal-600:#8A6A00; --teal-400:#E8B923; --purple-400:#2B2B30;
+}
+html[data-country="eg"][data-theme="dark"]{ --bg:#0E0B0B; --surface-solid:#1A1415; --glow1:rgba(206,17,38,.28); --glow2:rgba(232,185,35,.16); }
+html[data-country="eg"][data-theme="light"]{ --bg:#FBF7F0; --surface-solid:#FFFFFF; --surface-2:#F4ECDD; --glow1:rgba(206,17,38,.14); --glow2:rgba(192,147,0,.14); }
+html[data-country="eg"][data-bg="mesh"] body::before{background:
+  radial-gradient(at 18% 22%, rgba(206,17,38,.20), transparent 52%),
+  radial-gradient(at 82% 12%, rgba(232,185,35,.15), transparent 50%),
+  radial-gradient(at 62% 84%, rgba(30,30,34,.25), transparent 55%)}
+html[data-country="eg"][data-theme="dark"] a{color:#E8B923}
+html[data-country="eg"][data-theme="light"] a{color:#9F1220}
+html[data-country="eg"][data-theme="light"] a.btn{color:#fff}
+html[data-country="eg"][data-theme="light"] .chip.info,html[data-country="eg"][data-theme="light"] .bottomnav a.active{color:#9F1220}
+html[data-country="eg"][data-theme="dark"] .bottomnav a.active,html[data-country="eg"][data-theme="dark"] .chip.info{color:#E8B923}
+.eg-ico{display:block}
