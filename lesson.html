@@ -67,6 +67,7 @@ if (!found) {
       ${lesson.tier === 'pro' ? `<span class="chip warn">درس متعمّق · ضمن خطة PRO</span>` : ''}
       ${lesson.reviewStatus === 'original-intro' ? `<span class="chip warn">مادة تمهيدية أصلية · لم يراجعها معلم بعد</span>` : ''}
     </div>
+    ${/^les-isl-hs-/.test(lesson.id) ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="shield-alert"></i><div><strong>يحتاج مراجعة عالم شرعي:</strong> نصوص الأحاديث والآيات في هذا الدرس مدرجة آليًا من مصادر موثّقة، وشرح الدرس لم يراجعه عالم أو متخصص في علوم الحديث بعد. لا تعتمد عليه وحده.</div></div>` : ''}
     ${lesson.reviewStatus === 'original-intro' ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="info"></i><div>هذا الدرس شرح تمهيدي بصياغة أصلية، ولا يغطي كل أهداف المقرر الدراسي ولم يراجعه معلم بعد. ارجع إلى كتاب مقررك ومعلمك.</div></div>` : ''}
     ${reqs.length ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="git-fork"></i><div>قبل هذا الدرس يُفترض إتقان: ${reqs.map(r => `<a href="lesson.html?lesson=${r.lesson.id}">${md(r.lesson.title)}</a>`).join('، ')}</div></div>` : ''}
     <div class="card" style="margin-bottom:16px">

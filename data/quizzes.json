@@ -170871,6 +170871,274 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-med-mb-cell",
+      "lessonId": "les-med-mb-cell",
+      "topicId": "top-med-mb-1",
+      "subjectId": "subj-med-medbio",
+      "title": "اختبار: مكونات الخلية ووظائفها",
+      "questions": [
+        {
+          "id": "medmb11",
+          "type": "mcq",
+          "body": "أين ينتج معظم ATP في الخلية؟",
+          "choices": [
+            "الميتوكوندريا",
+            "النواة",
+            "الليزوسوم",
+            "غولجي"
+          ],
+          "answer": 0,
+          "explain": "عبر التنفس الهوائي.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb12",
+          "type": "mcq",
+          "body": "عضية تحوي إنزيمات هاضمة:",
+          "choices": [
+            "الليزوسوم",
+            "الريبوسوم",
+            "النواة",
+            "الميتوكوندريا"
+          ],
+          "answer": 0,
+          "explain": "تهضم المواد داخل الخلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb13",
+          "type": "tf",
+          "body": "الريبوسومات هي مواقع تصنيع البروتين.",
+          "answer": true,
+          "explain": "تترجم mRNA إلى بروتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb14",
+          "type": "mcq",
+          "body": "خلية تصنع بروتينات مفرزة كثيراً تحوي:",
+          "choices": [
+            "شبكة خشنة وغولجي وفيرة",
+            "نواة فقط",
+            "لا عضيات",
+            "ميتوكوندريا فقط"
+          ],
+          "answer": 0,
+          "explain": "مسار الإفراز.",
+          "difficulty": 2
+        },
+        {
+          "id": "medmb15",
+          "type": "written",
+          "body": "لماذا تحوي خلايا القلب ميتوكوندريا كثيرة؟",
+          "modelAnswer": "لأن القلب يعمل باستمرار ويحتاج كمية كبيرة من ATP الذي تنتجه الميتوكوندريا.",
+          "explain": "العلاقة بين البنية والوظيفة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-mb-mem",
+      "lessonId": "les-med-mb-mem",
+      "topicId": "top-med-mb-1",
+      "subjectId": "subj-med-medbio",
+      "title": "اختبار: الغشاء البلازمي والنقل عبره",
+      "questions": [
+        {
+          "id": "medmb21",
+          "type": "mcq",
+          "body": "عدد Na⁺ الخارجة في دورة المضخة:",
+          "choices": [
+            "3",
+            "2",
+            "1",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "ثلاثة أيونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb22",
+          "type": "mcq",
+          "body": "عدد K⁺ الداخلة:",
+          "choices": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "تدخل الخلية أيونان من البوتاسيوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb23",
+          "type": "tf",
+          "body": "النقل النشط يستهلك طاقة.",
+          "answer": true,
+          "explain": "ATP غالباً.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb24",
+          "type": "mcq",
+          "body": "الانتشار البسيط ينتقل من:",
+          "choices": [
+            "التركيز الأعلى إلى الأقل",
+            "الأقل إلى الأعلى",
+            "لا اتجاه",
+            "بطاقة ATP"
+          ],
+          "answer": 0,
+          "explain": "مع التدرج.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb25",
+          "type": "written",
+          "body": "ما الفرق بين النقل السلبي والنشط؟",
+          "modelAnswer": "السلبي مع تدرج التركيز بلا طاقة من الخلية، والنشط عكس التدرج ويستهلك طاقة كـ ATP.",
+          "explain": "فرق الطاقة والاتجاه.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-mb-dna",
+      "lessonId": "les-med-mb-dna",
+      "topicId": "top-med-mb-2",
+      "subjectId": "subj-med-medbio",
+      "title": "اختبار: بنية DNA والتضاعف",
+      "questions": [
+        {
+          "id": "medmb31",
+          "type": "mcq",
+          "body": "نسبة G إذا كانت A = 20%:",
+          "choices": [
+            "30%",
+            "20%",
+            "40%",
+            "60%"
+          ],
+          "answer": 0,
+          "explain": "الباقي 60% يقسم بين G وC.",
+          "difficulty": 2
+        },
+        {
+          "id": "medmb32",
+          "type": "mcq",
+          "body": "القاعدة المقترنة مع G:",
+          "choices": [
+            "C",
+            "A",
+            "T",
+            "U"
+          ],
+          "answer": 0,
+          "explain": "اقتران G-C.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb33",
+          "type": "tf",
+          "body": "التضاعف شبه محافظ.",
+          "answer": true,
+          "explain": "شريط قديم وشريط جديد.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb34",
+          "type": "mcq",
+          "body": "قواعد DNA هي:",
+          "choices": [
+            "A وT وG وC",
+            "A وU وG وC",
+            "A فقط",
+            "سكر وفوسفات فقط"
+          ],
+          "answer": 0,
+          "explain": "اليوراسيل في RNA.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb35",
+          "type": "written",
+          "body": "ماذا يعني أن التضاعف شبه محافظ؟",
+          "modelAnswer": "أن كل جزيء DNA ناتج يتكون من شريط قديم أصلي وشريط جديد مصنوع حديثاً.",
+          "explain": "التضاعف الذي يحفظ شريطاً واحداً قديماً.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-mb-dogma",
+      "lessonId": "les-med-mb-dogma",
+      "topicId": "top-med-mb-2",
+      "subjectId": "subj-med-medbio",
+      "title": "اختبار: النسخ والترجمة والطفرة",
+      "questions": [
+        {
+          "id": "medmb41",
+          "type": "mcq",
+          "body": "عدد الكودونات الممكنة:",
+          "choices": [
+            "64",
+            "20",
+            "16",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "4 مرفوعة للأس 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb42",
+          "type": "mcq",
+          "body": "mRNA الناتج عن القالب 3'-TACGGA-5':",
+          "choices": [
+            "5'-AUGCCU-3'",
+            "5'-TACGGA-3'",
+            "5'-UACGGA-3'",
+            "5'-ATGCCT-3'"
+          ],
+          "answer": 0,
+          "explain": "نكمل القواعد ونستبدل T بـ U.",
+          "difficulty": 3
+        },
+        {
+          "id": "medmb43",
+          "type": "mcq",
+          "body": "الكودون AUG يشفر:",
+          "choices": [
+            "الميثيونين",
+            "البرولين",
+            "الفالين",
+            "الغلوتامات"
+          ],
+          "answer": 0,
+          "explain": "كودون البدء.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb44",
+          "type": "tf",
+          "body": "الطفرة النقطية تغير قاعدة واحدة.",
+          "answer": true,
+          "explain": "قد تغير الحمض الأميني.",
+          "difficulty": 1
+        },
+        {
+          "id": "medmb45",
+          "type": "written",
+          "body": "ما الفرق بين النسخ والترجمة؟",
+          "modelAnswer": "النسخ يصنع RNA من قالب DNA، والترجمة تقرأ mRNA لبناء سلسلة بروتينية.",
+          "explain": "مرحلتا التعبير الجيني.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
