@@ -166944,6 +166944,268 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-ucas-ca-num",
+      "lessonId": "les-ucas-ca-num",
+      "topicId": "top-ucas-ca-1",
+      "subjectId": "subj-ucas-comp3314",
+      "title": "اختبار: الأنظمة العددية والمتمم الثنائي",
+      "questions": [
+        {
+          "id": "ucca11",
+          "type": "mcq",
+          "body": "45 بالثنائي:",
+          "choices": [
+            "101101",
+            "110101",
+            "101011",
+            "100101"
+          ],
+          "answer": 0,
+          "explain": "45 = 32 + 8 + 4 + 1 فتضبط البتات الموافقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucca12",
+          "type": "mcq",
+          "body": "255 بالست عشري:",
+          "choices": [
+            "FF",
+            "EE",
+            "F0",
+            "1F"
+          ],
+          "answer": 0,
+          "explain": "15×16+15 = 255.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucca13",
+          "type": "mcq",
+          "body": "-5 في 8 بتات بالمتمم الثنائي:",
+          "choices": [
+            "11111011",
+            "10000101",
+            "11111010",
+            "00000101"
+          ],
+          "answer": 0,
+          "explain": "قلب 00000101 ثم نضيف 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucca14",
+          "type": "tf",
+          "body": "مدى 8 بتات بالمتمم الثنائي هو -128 إلى 127.",
+          "answer": true,
+          "explain": "نصف القيم سالبة ونصفها غير سالبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucca15",
+          "type": "written",
+          "body": "لماذا يستعمل المتمم الثنائي للأعداد السالبة؟",
+          "modelAnswer": "لأن الجمع يعمل بالدائرة نفسها للأعداد الموجبة والسالبة وله تمثيل واحد للصفر.",
+          "explain": "تبسيط العتاد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-ca-perf",
+      "lessonId": "les-ucas-ca-perf",
+      "topicId": "top-ucas-ca-1",
+      "subjectId": "subj-ucas-comp3314",
+      "title": "اختبار: قياس الأداء وقانون أمدال",
+      "questions": [
+        {
+          "id": "ucca21",
+          "type": "mcq",
+          "body": "زمن المثال الأول:",
+          "choices": [
+            "1 ثانية",
+            "2 ثانية",
+            "0.5 ثانية",
+            "4 ثوان"
+          ],
+          "answer": 0,
+          "explain": "10^9×2÷2×10^9.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucca22",
+          "type": "mcq",
+          "body": "التسريع بقانون أمدال لـ p=0.8 وs=4:",
+          "choices": [
+            "2.5",
+            "3.2",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "1÷0.4 = 2.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucca23",
+          "type": "mcq",
+          "body": "الحد الأعلى عند p=0.8:",
+          "choices": [
+            "5",
+            "4",
+            "8",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "1÷0.2 = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucca24",
+          "type": "tf",
+          "body": "رفع التردد وحده يضمن أداءً أفضل دائماً.",
+          "answer": false,
+          "explain": "قد يزيد CPI أو عدد التعليمات.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucca25",
+          "type": "written",
+          "body": "ما الدرس الأساسي من قانون أمدال؟",
+          "modelAnswer": "أن الجزء الذي لا يتسارع يحدد الحد الأعلى للتسريع الكلي مهما كبر تسريع الجزء الآخر.",
+          "explain": "تحسين الجزء الأكبر أولاً.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-ca-cpu",
+      "lessonId": "les-ucas-ca-cpu",
+      "topicId": "top-ucas-ca-2",
+      "subjectId": "subj-ucas-comp3314",
+      "title": "اختبار: دورة جلب وفك وتنفيذ ومفهوم خط الأنابيب",
+      "questions": [
+        {
+          "id": "ucca31",
+          "type": "mcq",
+          "body": "زمن 100 تعليمة بخمس مراحل دون أعطال:",
+          "choices": [
+            "104 دورات",
+            "500 دورة",
+            "100 دورة",
+            "105 دورات"
+          ],
+          "answer": 0,
+          "explain": "5 دورات للأولى ثم 99 دورة للباقي.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucca32",
+          "type": "tf",
+          "body": "خط الأنابيب يقلل زمن تعليمة واحدة.",
+          "answer": false,
+          "explain": "يزيد الإنتاجية فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucca33",
+          "type": "mcq",
+          "body": "ALU يقوم بـ:",
+          "choices": [
+            "العمليات الحسابية والمنطقية",
+            "تخزين الملفات",
+            "الاتصال بالشبكة",
+            "عرض الصورة"
+          ],
+          "answer": 0,
+          "explain": "هذه وظيفته.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucca34",
+          "type": "tf",
+          "body": "السجلات أسرع من الذاكرة الرئيسية.",
+          "answer": true,
+          "explain": "تقع داخل المعالج.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucca35",
+          "type": "written",
+          "body": "ما المقصود بخطر الاعتماد في الأنبوب؟",
+          "modelAnswer": "أن تحتاج تعليمة إلى نتيجة تعليمة سابقة لم تكتمل بعد، فينتظر الخط أو يستخدم تمرير النتائج.",
+          "explain": "تأخير الخط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-ca-mem",
+      "lessonId": "les-ucas-ca-mem",
+      "topicId": "top-ucas-ca-2",
+      "subjectId": "subj-ucas-comp3314",
+      "title": "اختبار: هرمية الذاكرة والذاكرة المخبئية",
+      "questions": [
+        {
+          "id": "ucca41",
+          "type": "mcq",
+          "body": "AMAT في المثال الأول:",
+          "choices": [
+            "11 دورة",
+            "10 دورات",
+            "101 دورة",
+            "100 دورة"
+          ],
+          "answer": 0,
+          "explain": "AMAT = 1 + 0.1×100 = 11.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucca42",
+          "type": "mcq",
+          "body": "AMAT عند إخفاق 5%:",
+          "choices": [
+            "6 دورات",
+            "5 دورات",
+            "105 دورات",
+            "1 دورة"
+          ],
+          "answer": 0,
+          "explain": "1+0.05×100.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucca43",
+          "type": "tf",
+          "body": "المحلية المكانية: الوصول لعناصر مجاورة لما استخدم.",
+          "answer": true,
+          "explain": "مثل قراءة مصفوفة بالتتابع.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucca44",
+          "type": "mcq",
+          "body": "أسرع مستوى في الهرمية:",
+          "choices": [
+            "السجلات",
+            "القرص",
+            "الذاكرة الرئيسية",
+            "الشبكة"
+          ],
+          "answer": 0,
+          "explain": "داخل المعالج.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucca45",
+          "type": "written",
+          "body": "لماذا تنجح المخبئية رغم صغرها؟",
+          "modelAnswer": "لأن البرامج تعيد استخدام البيانات القريبة زمنياً ومكانياً فيكثر وجود المطلوب فيها.",
+          "explain": "تفسير الأداء بالمحلية الزمنية والمكانية.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
