@@ -17,6 +17,7 @@ export const LS = {
   googleClientId: '108799776756-8t2crs06j0g9qo52a6cmki66dq37b3be.apps.googleusercontent.com', // معرف عميل غوغل العلني للدخول بحساب غوغل (ليس سرًا)
   moderatorWhatsApp: '', // أُزيل رقم واتساب المشرف في 2026-12-03 بقرار المالك: استُبدل بصندوق «أبلغ عن خطأ» داخل المنصة (feedback.js)
   favs:    'nabiq.favs',
+  lab:     'nabiq.lab',      // تقدم تمارين المختبر (المرحلة G): {id:{solved,attempts,failed}}
   activity:'nabiq.activity',  // سجل التعلم: [{kind,id,title,subject,at}] — مفتاح مستقل جديد
   quizProgress: 'nabiq.quizprog.',  // بادئة: + quizId لكل اختبار
 };

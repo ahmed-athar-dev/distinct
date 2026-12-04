@@ -1,0 +1,249 @@
+{
+ "note": "تمارين Distinct المختبرية: أصلية، تُشغَّل في المتصفح داخل بيئة معزولة. الحقل solution للتحقق الآلي ويُعرض للطالب بعد 3 محاولات فاشلة.",
+ "exercises": [
+  {
+   "id": "lab-hello",
+   "level": "مبتدئ",
+   "title": "مرحبا بالعالم",
+   "task": "اطبع الجملة: مرحبا بالعالم",
+   "starter": "# اكتب الكود هنا\n",
+   "hint": "استخدم الدالة print مع النص بين علامتي اقتباس.",
+   "solution": "print(\"مرحبا بالعالم\")",
+   "tests": [
+    {
+     "expect": "مرحبا بالعالم"
+    }
+   ]
+  },
+  {
+   "id": "lab-sum",
+   "level": "مبتدئ",
+   "title": "جمع متغيرين",
+   "task": "المتغيران a و b معرّفان لك. اطبع مجموعهما.",
+   "starter": "a = 7\nb = 5\n# اطبع المجموع\n",
+   "hint": "print(a + b)",
+   "solution": "a = 7\nb = 5\nprint(a + b)",
+   "tests": [
+    {
+     "expect": "12"
+    }
+   ]
+  },
+  {
+   "id": "lab-input",
+   "level": "مبتدئ",
+   "title": "قراءة اسم",
+   "task": "اقرأ اسمًا بالدالة input() ثم اطبع: أهلًا ثم مسافة ثم الاسم.",
+   "starter": "name = input()\n# اطبع التحية\n",
+   "hint": "print(\"أهلًا\", name) تضع مسافة بينهما تلقائيًا.",
+   "solution": "name = input()\nprint(\"أهلًا\", name)",
+   "tests": [
+    {
+     "stdin": [
+      "سارة"
+     ],
+     "expect": "أهلًا سارة"
+    },
+    {
+     "stdin": [
+      "Ali"
+     ],
+     "expect": "أهلًا Ali"
+    }
+   ]
+  },
+  {
+   "id": "lab-even",
+   "level": "مبتدئ",
+   "title": "عدد زوجي",
+   "task": "اكتب دالة is_even(n) تعيد True إذا كان العدد زوجيًا وإلا False.",
+   "starter": "def is_even(n):\n    # اكتب الكود هنا\n    pass\n",
+   "hint": "استخدم باقي القسمة: n % 2 == 0",
+   "solution": "def is_even(n):\n    return n % 2 == 0",
+   "tests": [
+    {
+     "append": "print(is_even(4))",
+     "expect": "True"
+    },
+    {
+     "append": "print(is_even(7))",
+     "expect": "False"
+    },
+    {
+     "append": "print(is_even(0))",
+     "expect": "True"
+    }
+   ]
+  },
+  {
+   "id": "lab-loop",
+   "level": "مبتدئ",
+   "title": "العد من 1 إلى 5",
+   "task": "اطبع الأعداد من 1 إلى 5، كل عدد في سطر.",
+   "starter": "# استخدم حلقة for\n",
+   "hint": "for i in range(1, 6):",
+   "solution": "for i in range(1, 6):\n    print(i)",
+   "tests": [
+    {
+     "expect": "1\n2\n3\n4\n5"
+    }
+   ]
+  },
+  {
+   "id": "lab-sumlist",
+   "level": "مبتدئ",
+   "title": "مجموع قائمة",
+   "task": "اكتب دالة sum_list(xs) تعيد مجموع عناصر القائمة بدون استخدام sum().",
+   "starter": "def sum_list(xs):\n    total = 0\n    # اجمع العناصر\n    return total\n",
+   "hint": "مرّ على العناصر بحلقة for وأضفها إلى total.",
+   "solution": "def sum_list(xs):\n    total = 0\n    for x in xs:\n        total += x\n    return total",
+   "tests": [
+    {
+     "append": "print(sum_list([1, 2, 3, 4]))",
+     "expect": "10"
+    },
+    {
+     "append": "print(sum_list([]))",
+     "expect": "0"
+    },
+    {
+     "append": "print(sum_list([5, -6]))",
+     "expect": "-1"
+    }
+   ]
+  },
+  {
+   "id": "lab-max",
+   "level": "متوسط",
+   "title": "أكبر عنصر",
+   "task": "اكتب دالة find_max(xs) تعيد أكبر عنصر في قائمة غير فارغة بدون استخدام max().",
+   "starter": "def find_max(xs):\n    best = xs[0]\n    # قارن بقية العناصر\n    return best\n",
+   "hint": "إذا كان العنصر أكبر من best فحدّث best.",
+   "solution": "def find_max(xs):\n    best = xs[0]\n    for x in xs[1:]:\n        if x > best:\n            best = x\n    return best",
+   "tests": [
+    {
+     "append": "print(find_max([3, 9, 2]))",
+     "expect": "9"
+    },
+    {
+     "append": "print(find_max([-5, -1, -3]))",
+     "expect": "-1"
+    },
+    {
+     "append": "print(find_max([4]))",
+     "expect": "4"
+    }
+   ]
+  },
+  {
+   "id": "lab-vowels",
+   "level": "متوسط",
+   "title": "عدّ حروف العلة",
+   "task": "اكتب دالة count_vowels(s) تعيد عدد الحروف aeiou (بالإنجليزية، صغيرة أو كبيرة) في النص.",
+   "starter": "def count_vowels(s):\n    pass\n",
+   "hint": "حوّل النص إلى أحرف صغيرة بـ s.lower() ثم عدّ الحروف الموجودة في \"aeiou\".",
+   "solution": "def count_vowels(s):\n    return sum(1 for ch in s.lower() if ch in \"aeiou\")",
+   "tests": [
+    {
+     "append": "print(count_vowels(\"hello\"))",
+     "expect": "2"
+    },
+    {
+     "append": "print(count_vowels(\"AEIOU\"))",
+     "expect": "5"
+    },
+    {
+     "append": "print(count_vowels(\"rhythm\"))",
+     "expect": "0"
+    }
+   ]
+  },
+  {
+   "id": "lab-wordcount",
+   "level": "متوسط",
+   "title": "عدّ الكلمات",
+   "task": "اكتب دالة word_count(text) تعيد قاموسًا يربط كل كلمة بعدد مرات ظهورها (الكلمات مفصولة بمسافات).",
+   "starter": "def word_count(text):\n    counts = {}\n    # املأ القاموس\n    return counts\n",
+   "hint": "استخدم text.split() ثم counts.get(w, 0) + 1.",
+   "solution": "def word_count(text):\n    counts = {}\n    for w in text.split():\n        counts[w] = counts.get(w, 0) + 1\n    return counts",
+   "tests": [
+    {
+     "append": "print(sorted(word_count(\"a b a\").items()))",
+     "expect": "[('a', 2), ('b', 1)]"
+    },
+    {
+     "append": "print(sorted(word_count(\"\").items()))",
+     "expect": "[]"
+    }
+   ]
+  },
+  {
+   "id": "lab-fact",
+   "level": "متوسط",
+   "title": "المضروب بالتراجع",
+   "task": "اكتب دالة factorial(n) تعيد n! باستخدام الاستدعاء الذاتي (recursion).",
+   "starter": "def factorial(n):\n    pass\n",
+   "hint": "الحالة الأساسية: factorial(0) = 1. وإلا n * factorial(n - 1).",
+   "solution": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)",
+   "tests": [
+    {
+     "append": "print(factorial(0))",
+     "expect": "1"
+    },
+    {
+     "append": "print(factorial(5))",
+     "expect": "120"
+    },
+    {
+     "append": "print(factorial(10))",
+     "expect": "3628800"
+    }
+   ]
+  },
+  {
+   "id": "lab-fizz",
+   "level": "متوسط",
+   "title": "FizzBuzz",
+   "task": "اطبع الأعداد من 1 إلى 15، كل عدد في سطر. اطبع Fizz بدل مضاعفات 3، وBuzz بدل مضاعفات 5، وFizzBuzz بدل مضاعفات 15.",
+   "starter": "# اكتب الكود هنا\n",
+   "hint": "افحص مضاعفات 15 أولًا.",
+   "solution": "for i in range(1, 16):\n    if i % 15 == 0:\n        print(\"FizzBuzz\")\n    elif i % 3 == 0:\n        print(\"Fizz\")\n    elif i % 5 == 0:\n        print(\"Buzz\")\n    else:\n        print(i)",
+   "tests": [
+    {
+     "expect": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz"
+    }
+   ]
+  },
+  {
+   "id": "lab-prime",
+   "level": "متقدم",
+   "title": "عدد أولي",
+   "task": "اكتب دالة is_prime(n) تعيد True إذا كان العدد أوليًا. تذكّر أن 0 و1 ليسا أوليين.",
+   "starter": "def is_prime(n):\n    pass\n",
+   "hint": "جرّب القسمة على الأعداد من 2 حتى الجذر التربيعي لـ n.",
+   "solution": "def is_prime(n):\n    if n < 2:\n        return False\n    i = 2\n    while i * i <= n:\n        if n % i == 0:\n            return False\n        i += 1\n    return True",
+   "tests": [
+    {
+     "append": "print(is_prime(1))",
+     "expect": "False"
+    },
+    {
+     "append": "print(is_prime(2))",
+     "expect": "True"
+    },
+    {
+     "append": "print(is_prime(21))",
+     "expect": "False"
+    },
+    {
+     "append": "print(is_prime(97))",
+     "expect": "True"
+    },
+    {
+     "append": "print(is_prime(0))",
+     "expect": "False"
+    }
+   ]
+  }
+ ]
+}

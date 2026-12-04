@@ -72,6 +72,7 @@ if (!found) {
       <a class="btn sm ghost" href="map.html?subject=${subject.id}"><i data-lucide="git-fork"></i> خريطة المعرفة</a>
       <a class="btn sm ghost" href="library.html?subject=${subject.id}"><i data-lucide="library"></i> مصادر المادة</a>
       <a class="btn sm ghost" href="qbank.html?subject=${subject.id}"><i data-lucide="database"></i> بنك الأسئلة</a>
+      ${/prog|python|oop|dsai13|dsai23|dsai2301/i.test(subject.id) ? `<a class="btn sm ghost" href="lab.html"><i data-lucide="terminal"></i> مختبر بايثون</a>` : ''}
       <a class="btn sm ghost" href="#exams"><i data-lucide="file-clock"></i> امتحانات سابقة</a>
     </div>
     ${jhtml}
