@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المختبر — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.code{width:100%;box-sizing:border-box;direction:ltr;text-align:left;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.6;min-height:200px;padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);tab-size:4}
+.out{direction:ltr;text-align:left;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:rgba(15,23,42,.06);border-radius:10px;padding:10px;min-height:44px;margin:0;overflow-x:auto}
+.exl{display:flex;gap:8px;flex-wrap:wrap}
+.exl button{font-family:inherit}
+.trow{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--border);font-size:13px}
+.trow code{direction:ltr;display:inline-block}
+</style>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:820px"></main>
+<script type="module">
+import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { explainError, judge, loadLab, recordLab, canShowSolution } from './assets/js/lab.js';
+boot('dashboard.html');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const app = document.getElementById('app');
+let exercises = [];
+try { exercises = (await (await fetch('data/lab/exercises.json')).json()).exercises; } catch {}
+
+// ---- بيئة التشغيل المعزولة: iframe بـ sandbox="allow-scripts" فقط (أصل معتم: لا وصول لـ localStorage أو الكوكيز أو رمز الدخول) ----
+const IDX = 'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/';
+const SRI = 'sha384-90so5tCKvl0xs9agU29IMKlAVzhfzFX7QO//YxQkRhJG58bBZrFN+2ZTRB026X5X';
+// يعمل داخل Worker: حلقة لا نهائية تجمّد الـ Worker فقط، فيقتله الصفحة الأم بعد المهلة
+function workerMain() {
+  let py;
+  (async () => { try { py = await loadPyodide({ indexURL: IDX }); postMessage({ t: 'ready' }); } catch (e) { postMessage({ t: 'initfail', error: String((e && e.message) || e) }); } })();
+  onmessage = async ev => {
+    const m = ev.data; if (!m || m.t !== 'run' || !py) return;
+    let out = ''; const cap = 20000; const add = s => { if (out.length < cap) out += s + '\n'; };
+    py.setStdout({ batched: add }); py.setStderr({ batched: add });
+    const lines = (m.stdin || []).map(String); py.setStdin({ stdin: () => (lines.length ? lines.shift() : null) });
+    let ns;
+    try { ns = py.globals.get('dict')(); await py.runPythonAsync(String(m.code).slice(0, 50000), { globals: ns }); postMessage({ t: 'result', id: m.id, ok: true, stdout: out }); }
+    catch (e) { postMessage({ t: 'result', id: m.id, ok: false, stdout: out, error: String((e && e.message) || e) }); }
+    finally { try { ns && ns.destroy(); } catch {} }
+  };
+}
+// يعمل داخل iframe المعزول: يجلب pyodide ويتحقق من بصمته SHA-384 قبل تشغيله ثم يشغّله في Worker
+function frameMain() {
+  (async () => {
+    try {
+      const buf = await (await fetch(IDX + 'pyodide.js')).arrayBuffer();
+      const h = new Uint8Array(await crypto.subtle.digest('SHA-384', buf));
+      let bin = ''; h.forEach(x => bin += String.fromCharCode(x));
+      if ('sha384-' + btoa(bin) !== SRI) throw new Error('فشل التحقق من سلامة مكتبة بايثون');
+      const src = new TextDecoder('utf-8').decode(buf);
+      const code = 'const IDX=' + JSON.stringify(IDX) + ';\n' + src + '\n;(' + WORKER_FN + ')()';
+      const w = new Worker(URL.createObjectURL(new Blob([code], { type: 'text/javascript' })));
+      w.onmessage = e => parent.postMessage(e.data, '*');
+      w.onerror = e => parent.postMessage({ t: 'initfail', error: String(e.message || 'worker') }, '*');
+      onmessage = ev => w.postMessage(ev.data);
+    } catch (e) { parent.postMessage({ t: 'initfail', error: String((e && e.message) || e) }, '*'); }
+  })();
+}
+const SRC = '<!doctype html><meta charset="utf-8"><script>const IDX=' + JSON.stringify(IDX) + ',SRI=' + JSON.stringify(SRI) + ',WORKER_FN=' + JSON.stringify(workerMain.toString()) + ';(' + frameMain.toString() + ')()</' + 'script>';
+let frame = null, ready = false, nextId = 1; const waiters = {};
+let readyP = null;
+function boots() {
+  ready = false;
+  if (frame) frame.remove();
+  frame = document.createElement('iframe');
+  frame.setAttribute('sandbox', 'allow-scripts'); frame.style.display = 'none'; frame.srcdoc = SRC;
+  document.body.appendChild(frame);
+  readyP = new Promise((res, rej) => { waiters.ready = { res, rej }; setTimeout(() => rej(new Error('تعذّر تحميل بيئة بايثون. تحقق من الاتصال بالإنترنت.')), 90000); });
+  readyP.catch(() => {});
+}
+addEventListener('message', e => {
+  if (!frame || e.source !== frame.contentWindow) return;
+  const m = e.data || {};
+  if (m.t === 'ready') { ready = true; waiters.ready?.res(); }
+  else if (m.t === 'initfail') waiters.ready?.rej(new Error('تعذّر تحميل بيئة بايثون: ' + m.error));
+  else if (m.t === 'result' && waiters[m.id]) { waiters[m.id](m); delete waiters[m.id]; }
+});
+async function runCode(code, stdin = []) {
+  await readyP;
+  return new Promise(res => {
+    const id = nextId++;
+    const timer = setTimeout(() => { delete waiters[id]; boots(); res({ ok: false, stdout: '', error: 'TimeoutError: انتهت مهلة التشغيل' }); }, 8000);
+    waiters[id] = m => { clearTimeout(timer); res(m); };
+    frame.contentWindow.postMessage({ t: 'run', id, code, stdin }, '*');
+  });
+}
+boots();
+
+const state = { id: new URLSearchParams(location.search).get('ex') || '', code: {}, busy: false };
+const free = { id: '', title: 'مساحة حرة', level: '', task: 'اكتب أي كود بايثون وشغّله. إن استخدم الكود input() فاكتب المدخلات (سطر لكل مدخل) في الحقل أدناه.', starter: 'print("Hello")\n', tests: [] };
+const cur = () => exercises.find(e => e.id === state.id) || free;
+
+function paint(result) {
+  const lab = loadLab(), e = cur(), st = lab[e.id];
+  const code = state.code[e.id] ?? e.starter;
+  app.innerHTML = `<div class="between" style="gap:10px;flex-wrap:wrap"><h2>المختبر: بايثون</h2><a class="btn sm ghost" href="dashboard.html"><i data-lucide="layout-dashboard"></i> لوحتي</a></div>
+  <p class="sub">تدرّب على البرمجة بتمارين متدرجة. يُشغَّل الكود داخل متصفحك في بيئة معزولة لا تصل إلى بياناتك ولا إلى خادم الموقع.</p>
+  <div class="exl" style="margin:12px 0"><button class="chip ${e === free ? 'info' : ''}" data-ex="">مساحة حرة</button>${exercises.map((x, i) => `<button class="chip ${x.id === e.id ? 'info' : ''}" data-ex="${esc(x.id)}">${lab[x.id]?.solved ? '✓ ' : ''}${i + 1}. ${esc(x.title)}</button>`).join('')}</div>
+  <div class="card" style="margin-bottom:12px"><div class="between" style="gap:8px;flex-wrap:wrap"><strong>${esc(e.title)}</strong>${e.level ? `<span class="chip">${esc(e.level)}</span>` : ''}</div><p style="margin:8px 0 0">${esc(e.task)}</p>${st ? `<p class="muted small" style="margin:8px 0 0">${st.solved ? 'حللته سابقًا. ' : ''}المحاولات: ${st.attempts}</p>` : ''}</div>
+  <textarea class="code" id="code" spellcheck="false" aria-label="محرر الكود">${esc(code)}</textarea>
+  ${e === free ? '<label class="muted small" style="display:block;margin-top:8px">المدخلات (سطر لكل input)<textarea class="code" id="stdin" style="min-height:60px" spellcheck="false"></textarea></label>' : ''}
+  <div class="row" style="gap:8px;flex-wrap:wrap;margin:12px 0"><button class="btn sm" id="run">تشغيل</button>${e.tests?.length ? '<button class="btn sm teal" id="check">تحقق من الحل</button><button class="btn sm ghost" id="hint">تلميح</button>' : ''}${canShowSolution(st) ? '<button class="btn sm ghost" id="sol">اعرض الحل</button>' : e.tests?.length ? '<span class="muted small">الحل يظهر بعد 3 محاولات تحقق فاشلة</span>' : ''}<button class="btn sm ghost" id="reset">إعادة الكود الأصلي</button></div>
+  <div id="res">${result || ''}</div>`;
+  const ta = document.getElementById('code');
+  ta.addEventListener('input', () => { state.code[e.id] = ta.value; });
+  ta.addEventListener('keydown', ev => { if (ev.key === 'Tab') { ev.preventDefault(); const s = ta.selectionStart; ta.setRangeText('    ', s, ta.selectionEnd, 'end'); state.code[e.id] = ta.value; } });
+  app.querySelectorAll('[data-ex]').forEach(b => b.onclick = () => { state.id = b.dataset.ex; paint(); });
+  document.getElementById('run').onclick = () => doRun(e);
+  document.getElementById('check')?.addEventListener('click', () => doCheck(e));
+  document.getElementById('hint')?.addEventListener('click', () => { document.getElementById('res').innerHTML = `<div class="notice"><i data-lucide="lightbulb"></i><div>${esc(e.hint || 'لا تلميح لهذا التمرين.')}</div></div>`; refreshIcons(); });
+  document.getElementById('sol')?.addEventListener('click', () => { document.getElementById('res').innerHTML = `<div class="card"><strong>الحل المقترح</strong><pre class="out" style="margin-top:8px">${esc(e.solution)}</pre><p class="muted small" style="margin:8px 0 0">هناك أكثر من حل صحيح. جرّب فهم الحل ثم أعد كتابته بنفسك.</p></div>`; });
+  document.getElementById('reset').onclick = () => { delete state.code[e.id]; paint(); };
+  refreshIcons();
+}
+const errBox = (err) => { const x = explainError(err); if (!x) return ''; return `<div class="card" style="border-color:rgba(239,68,68,.5);margin-top:10px"><strong>${esc(x.type)}${x.line ? ' في السطر ' + x.line : ''}</strong>${x.message ? `<div class="muted small" dir="ltr" style="text-align:left">${esc(x.message)}</div>` : ''}<p style="margin:8px 0 0">${esc(x.explain)}</p></div>`; };
+const busy = on => { state.busy = on; app.querySelectorAll('button').forEach(b => { if (['run', 'check'].includes(b.id)) b.disabled = on; }); };
+async function doRun(e) {
+  if (state.busy) return; busy(true);
+  const res = document.getElementById('res'); res.innerHTML = '<p class="muted small">جارٍ التشغيل (أول مرة تستغرق تحميل بيئة بايثون)…</p>';
+  try {
+    const stdin = (document.getElementById('stdin')?.value || '').split('\n').filter((x, i, a) => x !== '' || i < a.length - 1);
+    const r = await runCode(document.getElementById('code').value, e === free ? stdin : (e.tests?.[0]?.stdin || []));
+    res.innerHTML = `<div class="muted small">الناتج:</div><pre class="out">${esc(r.stdout || (r.ok ? '(لا ناتج)' : ''))}</pre>${r.ok ? '' : errBox(r.error)}`;
+  } catch (err) { res.innerHTML = `<div class="notice"><div>${esc(err.message)}</div></div>`; }
+  busy(false);
+}
+async function doCheck(e) {
+  if (state.busy) return; busy(true);
+  const res = document.getElementById('res'); res.innerHTML = '<p class="muted small">جارٍ التحقق…</p>';
+  try {
+    const code = document.getElementById('code').value, results = [];
+    for (const t of e.tests) results.push(await runCode(code + '\n' + (t.append || ''), t.stdin || []));
+    const j = judge(e.tests, results), st = recordLab(e.id, j.ok);
+    const first = results.find(r => !r.ok);
+    res.innerHTML = `<div class="notice" style="border-color:${j.ok ? 'var(--success)' : 'var(--warning)'}"><div><strong>${j.ok ? 'أحسنت! اجتاز الحل كل الاختبارات' : 'اجتاز ' + j.passed + ' من ' + j.total + ' اختبارات'}</strong></div></div>
+    <div class="card" style="margin-top:10px">${j.rows.map((r, i) => `<div class="trow"><span>${r.pass ? '✓' : '✗'} اختبار ${i + 1}${r.shownInput ? ' <code>' + esc(r.shownInput) + '</code>' : ''}</span>${r.pass ? '' : `<span class="muted">المتوقع <code>${esc(r.want)}</code> · الناتج <code>${esc(r.got || '—')}</code></span>`}</div>`).join('')}</div>${first ? errBox(first.error) : ''}`;
+    if (!j.ok && canShowSolution(st)) paint(res.innerHTML);
+    else if (j.ok) { const keep = res.innerHTML; paint(keep); }
+  } catch (err) { res.innerHTML = `<div class="notice"><div>${esc(err.message)}</div></div>`; }
+  busy(false);
+}
+paint();
+</script>
+</body>
+</html>
