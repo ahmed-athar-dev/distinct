@@ -12437,6 +12437,531 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-math9-cartesian",
+      "lessonId": "eg-les-math9-cartesian",
+      "topicId": "eg-top-math9-t1-func",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: حاصل الضرب الديكارتي",
+      "questions": [
+        {
+          "id": "eg-egq11",
+          "type": "mcq",
+          "body": "إذا كان (س،4)=(2،ص) فإن:",
+          "choices": [
+            "س=2 وص=4",
+            "س=4 وص=2",
+            "س+ص=6",
+            "س=ص"
+          ],
+          "answer": 0,
+          "explain": "تساوي المركبات.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq12",
+          "type": "mcq",
+          "body": "ن(أ)=5 فن(أ×أ)=:",
+          "choices": [
+            "5",
+            "25",
+            "10",
+            "32"
+          ],
+          "answer": 1,
+          "explain": "مربع العدد.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq13",
+          "type": "mcq",
+          "body": "أ={1،3} فأ×أ يحتوي:",
+          "choices": [
+            "(3،4)",
+            "(3،1)",
+            "(2،3)",
+            "(1،2)"
+          ],
+          "answer": 1,
+          "explain": "العناصر من أ فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq14",
+          "type": "tf",
+          "body": "أ×ف = ف (المجموعة الخالية).",
+          "answer": true,
+          "explain": "لا أزواج بلا عناصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq15",
+          "type": "written",
+          "body": "أ={0،1}، ب={5}. اكتب أ×ب وب×أ وقارن بينهما.",
+          "modelAnswer": "أ×ب={(0،5)،(1،5)} وب×أ={(5،0)،(5،1)}؛ العدد متساوٍ والترتيب مختلف.",
+          "explain": "قلب المركبات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-relations",
+      "lessonId": "eg-les-math9-relations",
+      "topicId": "eg-top-math9-t1-func",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: العلاقات",
+      "questions": [
+        {
+          "id": "eg-egq21",
+          "type": "mcq",
+          "body": "العلاقة من أ إلى ب هي مجموعة جزئية من:",
+          "choices": [
+            "أ∩ب",
+            "ب فقط",
+            "أ∪ب",
+            "أ×ب"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: أ×ب. تعريفها.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq22",
+          "type": "mcq",
+          "body": "مدى العلاقة {(1،5)،(2،7)} هو:",
+          "choices": [
+            "{5،7}",
+            "{1،5}",
+            "{1،2}",
+            "{5،2}"
+          ],
+          "answer": 0,
+          "explain": "العناصر الثانية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq23",
+          "type": "mcq",
+          "body": "مجال علاقة «يضاعف» {(2،4)،(3،6)}:",
+          "choices": [
+            "{2،4}",
+            "{4،6}",
+            "{3،6}",
+            "{2،3}"
+          ],
+          "answer": 3,
+          "explain": "العناصر الأولى.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq24",
+          "type": "tf",
+          "body": "كل علاقة لها مجال ومدى.",
+          "answer": true,
+          "explain": "من تعريفها.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq25",
+          "type": "written",
+          "body": "أ={1،2،3}. اكتب علاقة «أكبر من أو يساوي» على أ كأزواج مرتبة.",
+          "modelAnswer": "{(1،1)،(2،1)،(2،2)،(3،1)،(3،2)،(3،3)}.",
+          "explain": "كل زوج أوله ≥ ثانيه.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-function",
+      "lessonId": "eg-les-math9-function",
+      "topicId": "eg-top-math9-t1-func",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الدالة (التطبيق)",
+      "questions": [
+        {
+          "id": "eg-egq31",
+          "type": "mcq",
+          "body": "أي علاقة دالة؟",
+          "choices": [
+            "{(1،2)،(3،4)}",
+            "{(1،1)،(1،2)}",
+            "{(1،2)،(2،2)،(1،4)}",
+            "{(1،2)،(1،3)}"
+          ],
+          "answer": 0,
+          "explain": "صورة واحدة لكل عنصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq32",
+          "type": "mcq",
+          "body": "إذا د(س)=3س-1 فد(2)=:",
+          "choices": [
+            "2",
+            "7",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 3×2-1.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq33",
+          "type": "mcq",
+          "body": "مجال دالة كثيرة الحدود هو:",
+          "choices": [
+            "الأعداد الموجبة",
+            "ح كلها",
+            "النسبية فقط",
+            "الصحيحة فقط"
+          ],
+          "answer": 1,
+          "explain": "لا مقامات ولا جذور.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq34",
+          "type": "tf",
+          "body": "يجوز أن يشترك عنصران من المجال في الصورة نفسها.",
+          "answer": true,
+          "explain": "مثل س² عند 2 و-2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq35",
+          "type": "written",
+          "body": "د(س)=س²-2س. أوجد د(3) ود(0).",
+          "modelAnswer": "د(3)=9-6=3، ود(0)=0.",
+          "explain": "عوّض في القاعدة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-polyfunc",
+      "lessonId": "eg-les-math9-polyfunc",
+      "topicId": "eg-top-math9-t1-func",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: دوال كثيرات الحدود",
+      "questions": [
+        {
+          "id": "eg-egq41",
+          "type": "mcq",
+          "body": "الدالة د(س)=2س²+س دالة:",
+          "choices": [
+            "تربيعية",
+            "تكعيبية",
+            "ثابتة",
+            "خطية"
+          ],
+          "answer": 0,
+          "explain": "أكبر أس 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq42",
+          "type": "mcq",
+          "body": "تمثيل الدالة التربيعية منحنى يسمى:",
+          "choices": [
+            "الدائرة",
+            "القطع المكافئ",
+            "المستقيم",
+            "الزائد"
+          ],
+          "answer": 1,
+          "explain": "شكل حرف U أو ∩.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq43",
+          "type": "mcq",
+          "body": "محور تماثل د(س)=س²-4س هو س=:",
+          "choices": [
+            "4",
+            "-2",
+            "2",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "-ب/(2أ)=4/2.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egq44",
+          "type": "mcq",
+          "body": "الدالة الثابتة د(س)=7 تمثل:",
+          "choices": [
+            "نقطة",
+            "مستقيمًا أفقيًا",
+            "مستقيمًا مائلًا",
+            "قطعًا مكافئًا"
+          ],
+          "answer": 1,
+          "explain": "لا تغير في ص.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq45",
+          "type": "tf",
+          "body": "د(س)=س³ دالة كثيرة حدود من الدرجة الثالثة.",
+          "answer": true,
+          "explain": "الأس الأكبر 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq46",
+          "type": "written",
+          "body": "كوّن جدول قيم للدالة د(س)=س²-2 عند س=-2،-1،0،1،2 وحدد رأس المنحنى.",
+          "modelAnswer": "القيم: 2،-1،-2،-1،2؛ الرأس (0،-2).",
+          "explain": "تماثل حول الصفر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-ratio9",
+      "lessonId": "eg-les-math9-ratio9",
+      "topicId": "eg-top-math9-t1-prop",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: النسبة",
+      "questions": [
+        {
+          "id": "eg-egq51",
+          "type": "mcq",
+          "body": "النسبة 24:36 بأبسط صورة:",
+          "choices": [
+            "1:2",
+            "4:6",
+            "2:3",
+            "3:4"
+          ],
+          "answer": 2,
+          "explain": "نقسم على 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq52",
+          "type": "mcq",
+          "body": "أي النسبتين أكبر: 3/5 أم 5/8؟",
+          "choices": [
+            "متساويتان",
+            "لا تقارن",
+            "5/8",
+            "3/5"
+          ],
+          "answer": 2,
+          "explain": "0.625 > 0.6.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq53",
+          "type": "mcq",
+          "body": "وزع 240 بالنسبة 1:3 فالنصيب الأكبر:",
+          "choices": [
+            "60",
+            "80",
+            "120",
+            "180"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 240×3/4.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq54",
+          "type": "mcq",
+          "body": "إذا أ:ب=2:5 وب:ج=5:7 فأ:ب:ج=:",
+          "choices": [
+            "2:5:7",
+            "2:7:5",
+            "5:2:7",
+            "10:5:7"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 2:5:7. ب موحدة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq55",
+          "type": "tf",
+          "body": "النسبة 3:4 تساوي النسبة 75:100.",
+          "answer": true,
+          "explain": "ضرب الطرفين في 25.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq56",
+          "type": "written",
+          "body": "ورث ثلاثة إخوة 900 جنيه بالنسبة 2:3:4. احسب نصيب كل منهم.",
+          "modelAnswer": "مجموع الأجزاء 9؛ الأنصبة: 200 و300 و400 جنيه.",
+          "explain": "اقسم ثم اضرب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-proportion9",
+      "lessonId": "eg-les-math9-proportion9",
+      "topicId": "eg-top-math9-t1-prop",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التناسب",
+      "questions": [
+        {
+          "id": "eg-egq61",
+          "type": "mcq",
+          "body": "الحد الرابع النسبي للأعداد 3،6،4 هو:",
+          "choices": [
+            "2",
+            "6",
+            "8",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 6×4÷3.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq62",
+          "type": "mcq",
+          "body": "الوسط النسبي بين 2 و18 هو:",
+          "choices": [
+            "36",
+            "9",
+            "6",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "الحساب: √36=6.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq63",
+          "type": "mcq",
+          "body": "إذا أ/ب=ج/د=2/5 فإن (أ+ج)/(ب+د)=:",
+          "choices": [
+            "2/5",
+            "5/2",
+            "أج/بد",
+            "4/10"
+          ],
+          "answer": 0,
+          "explain": "خاصية المجموع.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq64",
+          "type": "mcq",
+          "body": "التناسب المتسلسل يتطلب:",
+          "choices": [
+            "جمع النسب",
+            "تربيع كل حد",
+            "حذف الوسط",
+            "توحيد الحدود المشتركة"
+          ],
+          "answer": 3,
+          "explain": "كما في أ:ب وب:ج.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq65",
+          "type": "tf",
+          "body": "إذا أ:ب=ج:د فإن أ:ج=ب:د.",
+          "answer": true,
+          "explain": "تبادل الوسطين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq66",
+          "type": "written",
+          "body": "أوجد الوسط النسبي الموجب بين 4 و25.",
+          "modelAnswer": "ب²=4×25=100 فب=10.",
+          "explain": "جذر حاصل الضرب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-variation",
+      "lessonId": "eg-les-math9-variation",
+      "topicId": "eg-top-math9-t1-prop",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التغير الطردي والتغير العكسي",
+      "questions": [
+        {
+          "id": "eg-egq71",
+          "type": "mcq",
+          "body": "إذا كان ص=5س فالتغير:",
+          "choices": [
+            "عكسي",
+            "لا تغير",
+            "طردي بثابت س",
+            "طردي بثابت 5"
+          ],
+          "answer": 3,
+          "explain": "الحساب: ص/س=5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq72",
+          "type": "mcq",
+          "body": "في التغير العكسي يظل ثابتًا:",
+          "choices": [
+            "س-ص",
+            "س+ص",
+            "ص/س",
+            "س×ص"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: س×ص. تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq73",
+          "type": "mcq",
+          "body": "جدول: س=2،4،6 وص=6،12،18. نوع التغير:",
+          "choices": [
+            "تربيعي",
+            "لا علاقة",
+            "عكسي",
+            "طردي"
+          ],
+          "answer": 3,
+          "explain": "ص/س=3 ثابتة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq74",
+          "type": "mcq",
+          "body": "8 عمال ينهون عملًا في 6 أيام، فـ12 عاملًا ينهونه في:",
+          "choices": [
+            "3 أيام",
+            "6 أيام",
+            "9 أيام",
+            "4 أيام"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 48÷12.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egq75",
+          "type": "tf",
+          "body": "تمثيل التغير الطردي مستقيم يمر بنقطة الأصل.",
+          "answer": true,
+          "explain": "الحساب: ص=ك س.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egq76",
+          "type": "written",
+          "body": "سيارة تقطع 180 كم في 3 ساعات بسرعة ثابتة. كم تقطع في 5 ساعات؟",
+          "modelAnswer": "المعدل 60 كم/س؛ في 5 ساعات تقطع 300 كم (تغير طردي).",
+          "explain": "ثابت التغير 60.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
