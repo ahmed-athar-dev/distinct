@@ -113132,6 +113132,271 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-alg-complexity",
+      "lessonId": "les-alg-complexity",
+      "topicId": "top-alg-3",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: تحليل التعقيد والترميز O الكبير",
+      "questions": [
+        {
+          "id": "qalg61",
+          "type": "mcq",
+          "body": "تعقيد البحث الثنائي:",
+          "choices": [
+            "O(n^2)",
+            "O(1)",
+            "O(log n)",
+            "O(n)"
+          ],
+          "answer": 2,
+          "explain": "يقلص المجال للنصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg62",
+          "type": "mcq",
+          "body": "حلقتان متداخلتان على n عنصراً تعطيان:",
+          "choices": [
+            "O(n)",
+            "O(log n)",
+            "O(2^n)",
+            "O(n^2)"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: O(n^2). n مرة n.",
+          "difficulty": 2
+        },
+        {
+          "id": "qalg63",
+          "type": "tf",
+          "body": "الترميز O الكبير يهمل الثوابت والحدود الصغرى.",
+          "answer": true,
+          "explain": "يركز على النمو المهيمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg64",
+          "type": "written",
+          "body": "رتب التعقيدات التالية من الأسرع نمواً للأبطأ نمواً: O(n)، O(1)، O(n^2)، O(log n).",
+          "modelAnswer": "من الأبطأ (الأفضل) للأسرع (الأسوأ): O(1) ثم O(log n) ثم O(n) ثم O(n^2).",
+          "explain": "ترتيب الرتب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-sorting",
+      "lessonId": "les-alg-sorting",
+      "topicId": "top-alg-3",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: خوارزميات الترتيب: السريع والدمج والكومة",
+      "questions": [
+        {
+          "id": "qalg71",
+          "type": "mcq",
+          "body": "الخوارزمية المضمونة بزمن O(n log n) وذاكرة إضافية O(n):",
+          "choices": [
+            "الترتيب الفقاعي",
+            "الترتيب السريع",
+            "ترتيب الاختيار",
+            "ترتيب الدمج"
+          ],
+          "answer": 3,
+          "explain": "ضمان وذاكرة إضافية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg72",
+          "type": "mcq",
+          "body": "أسوأ حالة للترتيب السريع:",
+          "choices": [
+            "O(n^2)",
+            "O(log n)",
+            "O(n log n)",
+            "O(n)"
+          ],
+          "answer": 0,
+          "explain": "بمحاور غير متوازنة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qalg73",
+          "type": "tf",
+          "body": "ترتيب الإدخال فعال للقوائم شبه المرتبة.",
+          "answer": true,
+          "explain": "تحولات قليلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg74",
+          "type": "written",
+          "body": "اشرح فكرة ترتيب الدمج ولماذا زمنه O(n log n).",
+          "modelAnswer": "يقسم القائمة نصفين تكراراً حتى مفردات (log n مستوى)، ثم يدمج الأزواج مرتبة في O(n) لكل مستوى، فالإجمالي O(n log n).",
+          "explain": "الفكرة والتحليل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-graph",
+      "lessonId": "les-alg-graph",
+      "topicId": "top-alg-3",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: تمثيل الرسوم البيانية واجتيازها",
+      "questions": [
+        {
+          "id": "qalg81",
+          "type": "mcq",
+          "body": "ذاكرة قائمة المجاورة لرسم خفيف:",
+          "choices": [
+            "O(E^2)",
+            "O(V+E)",
+            "O(1)",
+            "O(V^2)"
+          ],
+          "answer": 1,
+          "explain": "مخزن بكل حافة مرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg82",
+          "type": "mcq",
+          "body": "الخوارزمية الأنسب لإيجاد أقصر مسار بعدد الحواف في رسم غير موزون:",
+          "choices": [
+            "الجشع",
+            "BFS",
+            "DFS",
+            "الديناميكي"
+          ],
+          "answer": 1,
+          "explain": "مستوى مستوى.",
+          "difficulty": 2
+        },
+        {
+          "id": "qalg83",
+          "type": "tf",
+          "body": "الشجرة رسم متصل بلا دورات.",
+          "answer": true,
+          "explain": "n عقدة وn-1 حافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg84",
+          "type": "written",
+          "body": "متى تفضل قائمة المجاورة ومتى مصفوفة المجاورة؟",
+          "modelAnswer": "القائمة للرسوم الخفيفة لأن ذاكرتها O(V+E) وتسرد الجيران بسرعة، والمصفوفة للرسوم الكثيفة أو عند الحاجة لفحص وجود حافة بين عقدتين فوراً بذاكرة O(V^2).",
+          "explain": "معيار الاختيار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-mst",
+      "lessonId": "les-alg-mst",
+      "topicId": "top-alg-3",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: أشجار التغطية الصغرى",
+      "questions": [
+        {
+          "id": "qalg91",
+          "type": "mcq",
+          "body": "كم حافة في MST لرسم من n عقدة؟",
+          "choices": [
+            "n^2",
+            "2n",
+            "n",
+            "n-1"
+          ],
+          "answer": 3,
+          "explain": "شجرة بلا دورات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg92",
+          "type": "mcq",
+          "body": "فكرة خوارزمية كروسكال:",
+          "choices": [
+            "إضافة الحواف تصاعدياً بلا دورات",
+            "اختيار أثقل حافة",
+            "عشوائية",
+            "حذف أخف حافة"
+          ],
+          "answer": 0,
+          "explain": "جشعة بالترتيب التصاعدي.",
+          "difficulty": 2
+        },
+        {
+          "id": "qalg93",
+          "type": "tf",
+          "body": "كروسكال وبريم كلتاهما تعطيان شجرة تغطية صغرى صحيحة.",
+          "answer": true,
+          "explain": "خوارزميتان جشعتان صحيحتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg94",
+          "type": "written",
+          "body": "اشرح خوارزمية كروسكال لإيجاد شجرة التغطية الصغرى.",
+          "modelAnswer": "ترتب الحواف تصاعدياً بالوزن، ثم تفحصها بالترتيب فتضيف كل حافة لا تكوّن دورة مع الحواف المختارة (بفحص union-find)، حتى تختار n-1 حافة تصل كل العقد بأقل مجموع أوزان.",
+          "explain": "خطوات كروسكال.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-alg-np",
+      "lessonId": "les-alg-np",
+      "topicId": "top-alg-3",
+      "subjectId": "subj-algorithms",
+      "title": "اختبار: الصعوبة الحسابية: P وNP",
+      "questions": [
+        {
+          "id": "qalg101",
+          "type": "mcq",
+          "body": "مسألة في P تعني:",
+          "choices": [
+            "تحل بزمن كثير حدود",
+            "لا تحل أبداً",
+            "بلا خوارزمية",
+            "تحتاج حاسوباً خارقاً"
+          ],
+          "answer": 0,
+          "explain": "حلول فعالة موجودة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg102",
+          "type": "mcq",
+          "body": "إذا حللت مسألة NP-كاملة بسرعة فـ:",
+          "choices": [
+            "أثبت أن P≠NP",
+            "لا شيء يتغير",
+            "حللت كل مسائل NP بسرعة",
+            "أبطلت التشفير فقط"
+          ],
+          "answer": 2,
+          "explain": "تكافؤ الصعوبة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qalg103",
+          "type": "tf",
+          "body": "مسألة البائع المتجول من المسائل NP-كاملة.",
+          "answer": true,
+          "explain": "مثال كلاسيكي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qalg104",
+          "type": "written",
+          "body": "ما الفرق بين P وNP؟",
+          "modelAnswer": "P مسائل تحل بخوارزمية بزمن كثير حدود، وNP مسائل يمكن التحقق من صحة حل مقترح لها بزمن كثير حدود. كل P داخل NP، ولا يعرف إن كانا متساويين.",
+          "explain": "الفرق بين الصنفين.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
