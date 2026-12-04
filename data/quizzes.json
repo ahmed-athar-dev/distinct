@@ -170268,6 +170268,274 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-med-gen-basic",
+      "lessonId": "les-med-gen-basic",
+      "topicId": "top-med-gen-1",
+      "subjectId": "subj-med-gen",
+      "title": "اختبار: الجينات والأليلات والنمط الجيني والظاهري",
+      "questions": [
+        {
+          "id": "medgen11",
+          "type": "mcq",
+          "body": "عدد الكروموسومات في خلية جسدية بشرية:",
+          "choices": [
+            "46",
+            "23",
+            "92",
+            "48"
+          ],
+          "answer": 0,
+          "explain": "ترث 23 كروموسوماً من كل والد فالمجموع 46.",
+          "difficulty": 1
+        },
+        {
+          "id": "medgen12",
+          "type": "mcq",
+          "body": "الفرد Aa:",
+          "choices": [
+            "متغاير اللواقح",
+            "متماثل سائد",
+            "متماثل متنحٍّ",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "أليلان مختلفان.",
+          "difficulty": 1
+        },
+        {
+          "id": "medgen13",
+          "type": "mcq",
+          "body": "2^23 تساوي:",
+          "choices": [
+            "8388608",
+            "46",
+            "529",
+            "4194304"
+          ],
+          "answer": 0,
+          "explain": "توافيق الأمشاج بلا عبور.",
+          "difficulty": 2
+        },
+        {
+          "id": "medgen14",
+          "type": "tf",
+          "body": "الأمشاج البشرية فيها 23 كروموسوماً.",
+          "answer": true,
+          "explain": "نتيجة الانقسام الاختزالي.",
+          "difficulty": 1
+        },
+        {
+          "id": "medgen15",
+          "type": "written",
+          "body": "ما الفرق بين النمط الجيني والظاهري؟",
+          "modelAnswer": "النمط الجيني تركيب الأليلات، والظاهري الصفة الملحوظة التي قد تتأثر بالسيادة والبيئة.",
+          "explain": "تعريفان مختلفان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-gen-punnett",
+      "lessonId": "les-med-gen-punnett",
+      "topicId": "top-med-gen-1",
+      "subjectId": "subj-med-gen",
+      "title": "اختبار: مربع بانيت والوراثة الجسدية المتنحية والسائدة",
+      "questions": [
+        {
+          "id": "medgen21",
+          "type": "mcq",
+          "body": "احتمال طفل مصاب من أبوين حاملين:",
+          "choices": [
+            "1/4",
+            "1/2",
+            "3/4",
+            "1/8"
+          ],
+          "answer": 0,
+          "explain": "aa من Aa×Aa.",
+          "difficulty": 1
+        },
+        {
+          "id": "medgen22",
+          "type": "mcq",
+          "body": "احتمال طفل حامل غير مصاب:",
+          "choices": [
+            "1/2",
+            "1/4",
+            "3/4",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "Aa اثنان من أربعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "medgen23",
+          "type": "mcq",
+          "body": "احتمال الإصابة في الحمل الثاني بعد مصاب أول:",
+          "choices": [
+            "1/4",
+            "1/2",
+            "1",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "الحمول مستقلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "medgen24",
+          "type": "mcq",
+          "body": "احتمال أن يكون طفل واحد بالضبط من ثلاثة مصاباً:",
+          "choices": [
+            "نحو 42%",
+            "25%",
+            "75%",
+            "نحو 6%"
+          ],
+          "answer": 0,
+          "explain": "3×0.25×0.5625.",
+          "difficulty": 3
+        },
+        {
+          "id": "medgen25",
+          "type": "written",
+          "body": "لماذا تنسب 3:1 للنمط الظاهري؟",
+          "modelAnswer": "لأن AA وAa يظهران الصفة السائدة بإجمالي ثلاثة أرباع، وaa المتنحي وحده ربع.",
+          "explain": "تجميع الأنماط الجينية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-gen-xl",
+      "lessonId": "les-med-gen-xl",
+      "topicId": "top-med-gen-2",
+      "subjectId": "subj-med-gen",
+      "title": "اختبار: الوراثة المرتبطة بالكروموسوم X",
+      "questions": [
+        {
+          "id": "medgen31",
+          "type": "mcq",
+          "body": "نسبة الأبناء الذكور المصابين من أم حاملة وأب سليم:",
+          "choices": [
+            "1/2",
+            "1/4",
+            "1",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "نصف الذكور يرث X^a.",
+          "difficulty": 2
+        },
+        {
+          "id": "medgen32",
+          "type": "mcq",
+          "body": "احتمال أن يكون الطفل ابناً مصاباً (من كل الأطفال):",
+          "choices": [
+            "1/4",
+            "1/2",
+            "1/8",
+            "3/4"
+          ],
+          "answer": 0,
+          "explain": "ربع الأنماط.",
+          "difficulty": 2
+        },
+        {
+          "id": "medgen33",
+          "type": "tf",
+          "body": "الأب المصاب بمرض متنحٍّ مرتبط بـ X ينقله لأبنائه الذكور.",
+          "answer": false,
+          "explain": "يعطيهم Y لا X.",
+          "difficulty": 2
+        },
+        {
+          "id": "medgen34",
+          "type": "tf",
+          "body": "تحتاج الأنثى إلى أليلين متنحيين لتظهر الصفة المرتبطة بـ X.",
+          "answer": true,
+          "explain": "وتكون ناقلة بأليل واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "medgen35",
+          "type": "written",
+          "body": "لماذا تصيب الأمراض المتنحية المرتبطة بـ X الذكور أكثر؟",
+          "modelAnswer": "لأن الذكر يملك X واحداً فيكفي أليل متنحٍّ واحد لإظهار الصفة، بينما تحتاج الأنثى أليلين.",
+          "explain": "هيمنة الأليل الوحيد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-gen-hw",
+      "lessonId": "les-med-gen-hw",
+      "topicId": "top-med-gen-2",
+      "subjectId": "subj-med-gen",
+      "title": "اختبار: وراثة السكان ومعادلة هاردي-واينبرغ",
+      "questions": [
+        {
+          "id": "medgen41",
+          "type": "mcq",
+          "body": "q إذا كان q² = 0.01:",
+          "choices": [
+            "0.1",
+            "0.01",
+            "0.001",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "الجذر التربيعي.",
+          "difficulty": 1
+        },
+        {
+          "id": "medgen42",
+          "type": "mcq",
+          "body": "تردد الحاملين 2pq في المثال:",
+          "choices": [
+            "0.18",
+            "0.09",
+            "0.81",
+            "0.01"
+          ],
+          "answer": 0,
+          "explain": "2×0.9×0.1.",
+          "difficulty": 2
+        },
+        {
+          "id": "medgen43",
+          "type": "mcq",
+          "body": "p² في المثال:",
+          "choices": [
+            "0.81",
+            "0.9",
+            "0.18",
+            "0.1"
+          ],
+          "answer": 0,
+          "explain": "0.9 تربيع.",
+          "difficulty": 2
+        },
+        {
+          "id": "medgen44",
+          "type": "tf",
+          "body": "تفترض المعادلة تزاوجاً عشوائياً وغياب الانتقاء.",
+          "answer": true,
+          "explain": "هذه شروط الاتزان.",
+          "difficulty": 1
+        },
+        {
+          "id": "medgen45",
+          "type": "written",
+          "body": "ما فائدة معادلة هاردي-واينبرغ طبياً؟",
+          "modelAnswer": "تقدر ترددات الأليلات والحاملين في السكان انطلاقاً من تردد المصابين بشروط افتراضية.",
+          "explain": "تقدير وبائي.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
