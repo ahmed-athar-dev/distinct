@@ -7,11 +7,13 @@ const cur = rd(D+'/curriculum.json'), qz = rd(D+'/quizzes.json');
 fs.rmSync(D+'/lessons', { recursive: true, force: true }); fs.rmSync(D+'/quizzes', { recursive: true, force: true });
 fs.mkdirSync(D+'/lessons'); fs.mkdirSync(D+'/quizzes');
 const lite = JSON.parse(JSON.stringify(cur));
+const terms = fs.existsSync(D + '/terms.json') ? rd(D + '/terms.json') : {}; // الفصل الدراسي لكل درس (فلسطين)
 for (const st of lite.stages) for (const tr of st.tracks) for (const s of tr.subjects) {
   const full = {};
   for (const t of s.topics || []) for (const l of t.lessons || []) {
     full[l.id] = { summary: l.summary, points: l.points, terms: l.terms, examples: l.examples };
     l.nPoints = (l.points || []).length;
+    if (l.id in terms) l.term = terms[l.id];
     delete l.summary; delete l.points; delete l.terms; delete l.examples;
   }
   if (Object.keys(full).length) fs.writeFileSync(`${D}/lessons/${s.id}.json`, JSON.stringify({ lessons: full }));
