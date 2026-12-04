@@ -8575,6 +8575,609 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-ar8-mu3rab-ism",
+      "lessonId": "eg-les-ar8-mu3rab-ism",
+      "topicId": "eg-top-ar8-t1-nahw",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: المعرب والمبني من الأسماء والحروف",
+      "questions": [
+        {
+          "id": "eg-egd11",
+          "type": "mcq",
+          "body": "أي اسم مبني؟",
+          "choices": [
+            "كتاب",
+            "مدرسة",
+            "هذا",
+            "معلم"
+          ],
+          "answer": 2,
+          "explain": "إشارة مبني.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd12",
+          "type": "mcq",
+          "body": "الحروف كلها:",
+          "choices": [
+            "منونة",
+            "مبنية",
+            "مضافة",
+            "معربة"
+          ],
+          "answer": 1,
+          "explain": "لا تعرب الحروف.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd13",
+          "type": "mcq",
+          "body": "المعرب هو ما:",
+          "choices": [
+            "يأتي فعلًا فقط",
+            "يلزم الضمة",
+            "لا يتغير أبدًا",
+            "يتغير آخره بتغير موقعه"
+          ],
+          "answer": 3,
+          "explain": "تعريف الإعراب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd14",
+          "type": "tf",
+          "body": "الضمائر كلها مبنية.",
+          "answer": true,
+          "explain": "مثل: هو، أنا، هم.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd15",
+          "type": "written",
+          "body": "صنّف إلى معرب ومبني: من، الذي، قلم، أنتَ، إلى.",
+          "modelAnswer": "مبني: من، الذي، أنتَ، إلى. معرب: قلم.",
+          "explain": "حروف وضمائر وموصولات مبنية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-ar8-mu3rab-fi3l",
+      "lessonId": "eg-les-ar8-mu3rab-fi3l",
+      "topicId": "eg-top-ar8-t1-nahw",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: المعرب والمبني من الأفعال",
+      "questions": [
+        {
+          "id": "eg-egd21",
+          "type": "mcq",
+          "body": "الفعل الماضي يكون دائمًا:",
+          "choices": [
+            "مبنيًا",
+            "منصوبًا",
+            "معربًا",
+            "مرفوعًا"
+          ],
+          "answer": 0,
+          "explain": "الماضي مبني.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd22",
+          "type": "mcq",
+          "body": "المضارع مبني إذا اتصل به:",
+          "choices": [
+            "الواو",
+            "الضمة",
+            "حرف جر",
+            "نون النسوة"
+          ],
+          "answer": 3,
+          "explain": "يشرحنَ مبني.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd23",
+          "type": "mcq",
+          "body": "\"يكتبُ\" فعل مضارع:",
+          "choices": [
+            "معرب مرفوع",
+            "مجزوم",
+            "منصوب",
+            "مبني"
+          ],
+          "answer": 0,
+          "explain": "لا ناصب ولا جازم.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd24",
+          "type": "tf",
+          "body": "لأدرسنَّ دروسي: أدرسنَّ مبني على الفتح لاتصاله بنون التوكيد.",
+          "answer": true,
+          "explain": "نون التوكيد تبني على الفتح.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd25",
+          "type": "written",
+          "body": "بيّن حكم إعراب المضارع مع مثال لكل حالة.",
+          "modelAnswer": "معرب إن لم تتصل به نون توكيد ولا نون نسوة (يكتبُ)؛ مبني على السكون مع نون النسوة (يكتبنَ)؛ مبني على الفتح مع نون التوكيد (ليكتبنَّ).",
+          "explain": "ثلاث حالات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-ar8-damair",
+      "lessonId": "eg-les-ar8-damair",
+      "topicId": "eg-top-ar8-t1-nahw",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: الضمائر البارزة والمستترة",
+      "questions": [
+        {
+          "id": "eg-egd31",
+          "type": "mcq",
+          "body": "الضمير في \"كتبتُ\" هو:",
+          "choices": [
+            "مستتر",
+            "لا ضمير",
+            "بارز متصل (التاء)",
+            "منفصل"
+          ],
+          "answer": 2,
+          "explain": "التاء بارزة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd32",
+          "type": "mcq",
+          "body": "الفاعل في \"أدرسُ\" ضمير:",
+          "choices": [
+            "مفصول",
+            "بارز",
+            "متصل",
+            "مستتر تقديره أنا"
+          ],
+          "answer": 3,
+          "explain": "لا يظهر كتابة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd33",
+          "type": "mcq",
+          "body": "الفاعل في فعل الأمر \"احترمْ والديك\":",
+          "choices": [
+            "مستتر تقديره أنتَ",
+            "الوالدين",
+            "بارز",
+            "واو الجماعة"
+          ],
+          "answer": 0,
+          "explain": "تقديره أنتَ.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd34",
+          "type": "tf",
+          "body": "لا يجوز إظهار الضمير المستتر.",
+          "answer": true,
+          "explain": "يقدر فقط ولا يكتب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd35",
+          "type": "written",
+          "body": "استخرج الضمائر وبيّن نوعها: \"كتبنا الدرسَ، وأنا سأراجعهُ\".",
+          "modelAnswer": "نا (في كتبنا): بارز متصل فاعل. أنا: بارز منفصل مبتدأ. هـ (في سأراجعه): بارز متصل مفعول به.",
+          "explain": "بارز منفصل ومتصل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-ar8-shart-jazim",
+      "lessonId": "eg-les-ar8-shart-jazim",
+      "topicId": "eg-top-ar8-t1-nahw",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: أسلوب الشرط: أدوات الشرط الجازمة",
+      "questions": [
+        {
+          "id": "eg-egd41",
+          "type": "mcq",
+          "body": "الأدوات الجازمة تجزم:",
+          "choices": [
+            "الماضي",
+            "اسمين",
+            "فعلًا واحدًا",
+            "فعلين مضارعين"
+          ],
+          "answer": 3,
+          "explain": "شرطًا وجوابًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd42",
+          "type": "mcq",
+          "body": "أي أداة شرط جازمة؟",
+          "choices": [
+            "لكن",
+            "كيْ",
+            "مَنْ",
+            "لو"
+          ],
+          "answer": 2,
+          "explain": "مَنْ جازمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd43",
+          "type": "mcq",
+          "body": "في \"مَنْ يزرعْ يحصدْ\" يحصدْ:",
+          "choices": [
+            "مبتدأ",
+            "جواب الشرط مجزوم",
+            "خبر",
+            "فعل الشرط"
+          ],
+          "answer": 1,
+          "explain": "جواب مجزوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd44",
+          "type": "tf",
+          "body": "إنْ الشرطية تختلف عن إنَّ الناسخة.",
+          "answer": true,
+          "explain": "الأولى شرطية جازمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd45",
+          "type": "written",
+          "body": "كوّن جملة شرط جازمة بأداة \"مهما\" وأعرب أفعالها.",
+          "modelAnswer": "مهما تعملْ بجدٍّ تصلْ إلى هدفِك: تعملْ فعل مضارع مجزوم لأنه فعل الشرط، تصلْ مجزوم لأنه جواب الشرط.",
+          "explain": "جزم الفعلين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-ar8-shart-ghayr",
+      "lessonId": "eg-les-ar8-shart-ghayr",
+      "topicId": "eg-top-ar8-t1-nahw",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: أسلوب الشرط: أدوات الشرط غير الجازمة",
+      "questions": [
+        {
+          "id": "eg-egd51",
+          "type": "mcq",
+          "body": "أي أداة شرط غير جازمة؟",
+          "choices": [
+            "مهما",
+            "إنْ",
+            "لو",
+            "مَنْ"
+          ],
+          "answer": 2,
+          "explain": "لو لا تجزم.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd52",
+          "type": "mcq",
+          "body": "تفيد \"لولا\" معنى:",
+          "choices": [
+            "الامتناع لوجود الشيء",
+            "المحال",
+            "التكرار",
+            "التحقق"
+          ],
+          "answer": 0,
+          "explain": "لولا الماء لمات الزرع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd53",
+          "type": "mcq",
+          "body": "\"كلما قرأتُ استفدتُ\" أداة الشرط تفيد:",
+          "choices": [
+            "الاستقبال",
+            "المحال",
+            "النداء",
+            "التكرار"
+          ],
+          "answer": 3,
+          "explain": "كلما للتكرار.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd54",
+          "type": "tf",
+          "body": "بعد \"لو\" يأتي الفعل الماضي غالبًا.",
+          "answer": true,
+          "explain": "مثال: لو نجحَ.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egd55",
+          "type": "written",
+          "body": "كوّن جملة بـ\"لولا\" وأخرى بـ\"كلما\".",
+          "modelAnswer": "لولا العملُ الجادُّ لما تقدمنا. كلما ساعدتُ غيري شعرتُ بالسعادة.",
+          "explain": "امتناع وتكرار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-ar8-alif-asma",
+      "lessonId": "eg-les-ar8-alif-asma",
+      "topicId": "eg-top-ar8-t1-imla",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: الألف اللينة في الأسماء",
+      "questions": [
+        {
+          "id": "eg-ege11",
+          "type": "mcq",
+          "body": "\"الفتى\" تكتب ألفها اللينة:",
+          "choices": [
+            "ياء (ى)",
+            "تاء",
+            "ألفًا (ا)",
+            "هاء"
+          ],
+          "answer": 0,
+          "explain": "أصلها ياء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege12",
+          "type": "mcq",
+          "body": "اختبار أصل الألف اللينة في الأسماء:",
+          "choices": [
+            "الوزن فقط",
+            "التصغير أو الجمع",
+            "الحذف",
+            "القلب"
+          ],
+          "answer": 1,
+          "explain": "فتيَّة تكشف الياء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege13",
+          "type": "mcq",
+          "body": "الكلمة ذات الأصل الواوي تكتب ألفها اللينة:",
+          "choices": [
+            "ساكنة",
+            "ياء (ى)",
+            "همزة",
+            "ألفًا (ا)"
+          ],
+          "answer": 3,
+          "explain": "الواو ألف.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege14",
+          "type": "tf",
+          "body": "\"موسى\" تكتب بالياء غير المنقوطة.",
+          "answer": true,
+          "explain": "أصلها ياء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege15",
+          "type": "written",
+          "body": "بيّن نوع الألف اللينة مع التعليل: هدى، العصا.",
+          "modelAnswer": "هدى: ياء لأن أصلها ياء. العصا: ألف لأن أصلها واو (عصوة).",
+          "explain": "ارجع للأصل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-ar8-alif-af3al",
+      "lessonId": "eg-les-ar8-alif-af3al",
+      "topicId": "eg-top-ar8-t1-imla",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: الألف اللينة في الأفعال",
+      "questions": [
+        {
+          "id": "eg-ege21",
+          "type": "mcq",
+          "body": "\"رمى-يرمي\" تكتب ألفه:",
+          "choices": [
+            "ألفًا (ا)",
+            "تاء",
+            "ياء (ى)",
+            "واو"
+          ],
+          "answer": 2,
+          "explain": "المضارع ياء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege22",
+          "type": "mcq",
+          "body": "\"دعا-يدعو\" تكتب ألفه:",
+          "choices": [
+            "تاء",
+            "ياء (ى)",
+            "همزة",
+            "ألفًا (ا)"
+          ],
+          "answer": 3,
+          "explain": "المضارع واو.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege23",
+          "type": "mcq",
+          "body": "الفعل غير الثلاثي \"أعطى\" ألفه:",
+          "choices": [
+            "ياء دائمًا",
+            "حسب المضارع",
+            "ألف دائمًا",
+            "همزة"
+          ],
+          "answer": 2,
+          "explain": "غير ثلاثي يرسم ألفًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege24",
+          "type": "tf",
+          "body": "\"سعى\" ثلاثي مضارعه يسعى فتكتب بالياء.",
+          "answer": true,
+          "explain": "مضارعه ياء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege25",
+          "type": "written",
+          "body": "بيّن نوع الألف اللينة مع السبب: بكى، نما، أهدى.",
+          "modelAnswer": "بكى (يبكي): ياء. نما (ينمو): ألف. أهدى: غير ثلاثي فتكتب ألفًا.",
+          "explain": "انظر للمضارع ثم الثلاثية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-ar8-alif-huruf",
+      "lessonId": "eg-les-ar8-alif-huruf",
+      "topicId": "eg-top-ar8-t1-imla",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: الألف اللينة في الحروف",
+      "questions": [
+        {
+          "id": "eg-ege31",
+          "type": "mcq",
+          "body": "\"حتى\" تكتب بـ:",
+          "choices": [
+            "واو",
+            "ألف (ا)",
+            "تاء",
+            "ياء (ى)"
+          ],
+          "answer": 3,
+          "explain": "حرف بالياء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege32",
+          "type": "mcq",
+          "body": "\"لدى\" معناها:",
+          "choices": [
+            "في",
+            "عند",
+            "إلى",
+            "عن"
+          ],
+          "answer": 1,
+          "explain": "ظرف بمعنى عند.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege33",
+          "type": "mcq",
+          "body": "أي كتابة صحيحة؟",
+          "choices": [
+            "إلا المدرسةِ",
+            "إلو المدرسةِ",
+            "ألَى المدرسةِ",
+            "إلى المدرسةِ"
+          ],
+          "answer": 3,
+          "explain": "إلى بالياء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege34",
+          "type": "tf",
+          "body": "\"على\" حرف جر يكتب بالياء.",
+          "answer": true,
+          "explain": "مثال: على اليمين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege35",
+          "type": "written",
+          "body": "اكتب جملة فيها \"حتى\" و\"لدى\" و\"على\".",
+          "modelAnswer": "سهرتُ حتى منتصفِ الليلِ أذاكرُ لدى أخي الجالسِ على المكتبِ.",
+          "explain": "ثلاثة بالياء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-ar8-taa3",
+      "lessonId": "eg-les-ar8-taa3",
+      "topicId": "eg-top-ar8-t1-imla",
+      "subjectId": "eg-subj-prep-arabic",
+      "title": "اختبار: التاء المربوطة والمفتوحة والهاء",
+      "questions": [
+        {
+          "id": "eg-ege41",
+          "type": "mcq",
+          "body": "كلمة \"كتبتْ\" تنتهي بـ:",
+          "choices": [
+            "ياء",
+            "تاء مفتوحة",
+            "تاء مربوطة",
+            "هاء"
+          ],
+          "answer": 1,
+          "explain": "فعل بتاء مفتوحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege42",
+          "type": "mcq",
+          "body": "كلمة \"مدرسة\" عند الوقف تنطق:",
+          "choices": [
+            "مدرس",
+            "مدرست",
+            "مدرسي",
+            "مدرسه"
+          ],
+          "answer": 3,
+          "explain": "ة تصبح هاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege43",
+          "type": "mcq",
+          "body": "كلمة \"بنت\" تكتب بـ:",
+          "choices": [
+            "ألف",
+            "تاء مربوطة",
+            "هاء",
+            "تاء مفتوحة"
+          ],
+          "answer": 3,
+          "explain": "من أسماء التاء المفتوحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege44",
+          "type": "tf",
+          "body": "نقول مدرستي عند الوصل فيظهر أصل التاء المربوطة.",
+          "answer": true,
+          "explain": "اختبار الوصل يكشف التاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-ege45",
+          "type": "written",
+          "body": "حدد الخاتمة الصحيحة مع السبب: قامَتِ الفتاةُ بزراعة شجر(ة/ت).",
+          "modelAnswer": "قامتِ: تاء مفتوحة لأنها فعل. شجرة: تاء مربوطة لأنها اسم مؤنث ينطق هاء عند الوقف.",
+          "explain": "التاء للفعل والمربوطة للاسم.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
