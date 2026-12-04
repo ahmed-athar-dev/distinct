@@ -35144,6 +35144,330 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pri5m-lcm-denom",
+      "lessonId": "eg-les-pri5m-lcm-denom",
+      "topicId": "eg-top-pri5-math-t2-frac",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: إيجاد كسور متحدة المقام باستخدام المضاعف المشترك الأصغر",
+      "questions": [
+        {
+          "id": "eg-pm761",
+          "type": "mcq",
+          "body": "المضاعف المشترك الأصغر لـ 4 و6:",
+          "choices": [
+            "10",
+            "24",
+            "2",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "12 أول مضاعف مشترك.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm762",
+          "type": "mcq",
+          "body": "الكسر المكافئ لـ 3/4 بمقام 12:",
+          "choices": [
+            "3/12",
+            "6/12",
+            "4/12",
+            "9/12"
+          ],
+          "answer": 3,
+          "explain": "نضرب البسط والمقام في 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm763",
+          "type": "mcq",
+          "body": "لجمع 1/2 و3/8 نستخدم المقام المشترك:",
+          "choices": [
+            "16",
+            "8",
+            "10",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "8 من مضاعفات 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm764",
+          "type": "mcq",
+          "body": "م.م.أ لـ 3 و5:",
+          "choices": [
+            "30",
+            "8",
+            "15",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "3 × 5 لأنهما أوليان.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm765",
+          "type": "tf",
+          "body": "1/6 = 2/12.",
+          "answer": true,
+          "explain": "نضرب البسط والمقام في 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm766",
+          "type": "written",
+          "body": "أعد كتابة الكسرين 5/6 و2/9 بمقام مشترك باستخدام م.م.أ، ووضح خطواتك.",
+          "modelAnswer": "مضاعفات 6: 6، 12، 18، 24 ومضاعفات 9: 9، 18، 27، فم.م.أ = 18. 5/6 = 15/18 (×3) و2/9 = 4/18 (×2).",
+          "explain": "مقام مشترك بالمضاعف المشترك الأصغر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-frac-models",
+      "lessonId": "eg-les-pri5m-frac-models",
+      "topicId": "eg-top-pri5-math-t2-frac",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: استخدام النماذج لجمع الكسور غير متحدة المقام وطرحها",
+      "questions": [
+        {
+          "id": "eg-pm771",
+          "type": "mcq",
+          "body": "1/2 + 1/4 =",
+          "choices": [
+            "1/6",
+            "2/4",
+            "2/6",
+            "3/4"
+          ],
+          "answer": 3,
+          "explain": "2/4 + 1/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm772",
+          "type": "mcq",
+          "body": "2/3 - 1/6 =",
+          "choices": [
+            "3/3",
+            "1/2",
+            "1/6",
+            "1/3"
+          ],
+          "answer": 1,
+          "explain": "4/6 - 1/6 = 3/6.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm773",
+          "type": "mcq",
+          "body": "لماذا لا نجمع 1/3 + 1/4 مباشرة؟",
+          "choices": [
+            "لأن القطع مختلفة الحجم",
+            "لأن الكسور لا تجمع",
+            "لأن البسطين صغيران",
+            "لأن الناتج أكبر من 1"
+          ],
+          "answer": 0,
+          "explain": "نحتاج مقامًا مشتركًا أولًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm774",
+          "type": "mcq",
+          "body": "بالنموذج الشريطي، 1/3 تساوي كم جزءًا من 12؟",
+          "choices": [
+            "2",
+            "4",
+            "6",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "الشريط 12 قسمًا: 12 ÷ 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm775",
+          "type": "tf",
+          "body": "النموذج يوضح أن 1/2 = 2/4 قبل الجمع.",
+          "answer": true,
+          "explain": "تكافؤ الكسور مرئيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm776",
+          "type": "written",
+          "body": "ارسم نموذجًا (أو صفه بالكلمات) لجمع 1/2 + 1/3، وحدد المقام المشترك والناتج.",
+          "modelAnswer": "المقام المشترك 6: نقسم المستطيل أسداسًا، 1/2 = 3/6 و1/3 = 2/6، والمجموع 5/6.",
+          "explain": "نموذج بمقام مشترك 6.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-frac-add",
+      "lessonId": "eg-les-pri5m-frac-add",
+      "topicId": "eg-top-pri5-math-t2-frac",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: جمع الكسور غير متحدة المقام وطرحها بالخوارزمية",
+      "questions": [
+        {
+          "id": "eg-pm781",
+          "type": "mcq",
+          "body": "1/4 + 1/6 =",
+          "choices": [
+            "7/12",
+            "2/10",
+            "5/12",
+            "1/5"
+          ],
+          "answer": 2,
+          "explain": "3/12 + 2/12.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm782",
+          "type": "mcq",
+          "body": "5/6 - 1/4 =",
+          "choices": [
+            "4/2",
+            "11/12",
+            "7/12",
+            "1/3"
+          ],
+          "answer": 2,
+          "explain": "10/12 - 3/12.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm783",
+          "type": "mcq",
+          "body": "1/2 + 1/10 =",
+          "choices": [
+            "3/5",
+            "6/12",
+            "1/5",
+            "2/12"
+          ],
+          "answer": 0,
+          "explain": "5/10 + 1/10 = 6/10.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm784",
+          "type": "mcq",
+          "body": "أكل كريم 3/8 البيتزا وأخته 1/4، فما المجموع؟",
+          "choices": [
+            "4/12",
+            "1/2",
+            "5/8",
+            "7/8"
+          ],
+          "answer": 2,
+          "explain": "3/8 + 2/8.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm785",
+          "type": "tf",
+          "body": "2/3 + 1/5 = 13/15.",
+          "answer": true,
+          "explain": "10/15 + 3/15.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm786",
+          "type": "written",
+          "body": "احسب 7/10 - 1/4 مع توضيح الخطوات الأربع.",
+          "modelAnswer": "م.م.أ لـ 10 و4 = 20. 7/10 = 14/20 و1/4 = 5/20. 14/20 - 5/20 = 9/20. لا يمكن تبسيطه أكثر.",
+          "explain": "خوارزمية كاملة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-frac-word",
+      "lessonId": "eg-les-pri5m-frac-word",
+      "topicId": "eg-top-pri5-math-t2-frac",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: مسائل متعددة الخطوات على جمع الكسور وطرحها",
+      "questions": [
+        {
+          "id": "eg-pm791",
+          "type": "mcq",
+          "body": "خزان ممتلئ استُهلك 1/3 ثم 1/4 منه، الباقي:",
+          "choices": [
+            "1/6",
+            "1/2",
+            "5/12",
+            "7/12"
+          ],
+          "answer": 2,
+          "explain": "1 - 4/12 - 3/12.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm792",
+          "type": "mcq",
+          "body": "قطعتا قماش 5/6 م و2/3 م، الفرق بينهما:",
+          "choices": [
+            "1/3 م",
+            "1/2 م",
+            "1/6 م",
+            "3/3 م"
+          ],
+          "answer": 2,
+          "explain": "5/6 - 4/6.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm793",
+          "type": "mcq",
+          "body": "سار تلميذ 3/4 كم ثم 1/2 كم، المسافة الكلية:",
+          "choices": [
+            "1 و1/4 كم",
+            "1 كم",
+            "4/6 كم",
+            "3/4 كم"
+          ],
+          "answer": 0,
+          "explain": "3/4 + 2/4 = 5/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm794",
+          "type": "mcq",
+          "body": "أنجزت ليلى 1/2 الواجب ثم 1/5 منه، المتبقي:",
+          "choices": [
+            "7/10",
+            "2/7",
+            "1/3",
+            "3/10"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 1 - 7/10.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm795",
+          "type": "tf",
+          "body": "1 - 2/5 - 1/10 = 1/2.",
+          "answer": true,
+          "explain": "10/10 - 4/10 - 1/10 = 5/10.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm796",
+          "type": "written",
+          "body": "اشترى محمد 2 كجم فاكهة؛ استهلكت الأسرة 3/4 كجم يوم السبت و2/5 كجم يوم الأحد. كم كيلوجرامًا بقي؟ وضح خطواتك.",
+          "modelAnswer": "المستهلك = 3/4 + 2/5 = 15/20 + 8/20 = 23/20 = 1 و3/20 كجم. الباقي = 2 - 23/20 = 40/20 - 23/20 = 17/20 كجم.",
+          "explain": "مسألة متعددة الخطوات.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
