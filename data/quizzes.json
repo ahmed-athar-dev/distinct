@@ -149701,6 +149701,408 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g8s-wavebasic",
+      "lessonId": "les-g8s-wavebasic",
+      "topicId": "top-g8s-wave",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: ما الموجة؟ الموجات المستعرضة والطولية",
+      "questions": [
+        {
+          "id": "qg8a-wavebasic-1",
+          "type": "mcq",
+          "body": "الموجة تنقل:",
+          "choices": [
+            "المادة فقط",
+            "الطاقة دون نقل المادة",
+            "المادة والطاقة",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "الوسط يهتز في مكانه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-wavebasic-2",
+          "type": "mcq",
+          "body": "موجة الحبل المشدود موجة:",
+          "choices": [
+            "طولية",
+            "مستعرضة",
+            "كهربائية",
+            "صوتية"
+          ],
+          "answer": 1,
+          "explain": "الحركة عمودية على الانتشار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-wavebasic-3",
+          "type": "mcq",
+          "body": "الموجة في النابض عند الدفع والسحب موجة:",
+          "choices": [
+            "مستعرضة",
+            "طولية",
+            "مائية",
+            "ضوئية"
+          ],
+          "answer": 1,
+          "explain": "تضاغطات وتخلخلات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-wavebasic-4",
+          "type": "tf",
+          "body": "جزيئات الماء تنتقل مع الموجة إلى الشاطئ.",
+          "answer": false,
+          "explain": "تهتز حول مواضعها فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-wavebasic-5",
+          "type": "written",
+          "body": "وضح الفرق بين الموجة المستعرضة والموجة الطولية.",
+          "modelAnswer": "في المستعرضة تتحرك جزيئات الوسط عموديًا على اتجاه انتشار الموجة، وفي الطولية تتحرك بموازاته.",
+          "explain": "اتجاه الحركة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-freqperiod",
+      "lessonId": "les-g8s-freqperiod",
+      "topicId": "top-g8s-wave",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الزمن الدوري والتردد",
+      "questions": [
+        {
+          "id": "qg8a-freqperiod-1",
+          "type": "mcq",
+          "body": "وحدة قياس التردد:",
+          "choices": [
+            "الثانية",
+            "المتر",
+            "الهيرتز",
+            "الواط"
+          ],
+          "answer": 2,
+          "explain": "عدد الدورات في الثانية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-freqperiod-2",
+          "type": "mcq",
+          "body": "موجة تكمل 8 دورات كل 4 ثوانٍ، ترددها:",
+          "choices": [
+            "0.5 Hz",
+            "2 Hz",
+            "4 Hz",
+            "32 Hz"
+          ],
+          "answer": 1,
+          "explain": "8 ÷ 4 = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-freqperiod-3",
+          "type": "mcq",
+          "body": "الزمن الدوري لموجة ترددها 5 Hz:",
+          "choices": [
+            "5 ثانية",
+            "0.2 ثانية",
+            "10 ثوانٍ",
+            "0.5 ثانية"
+          ],
+          "answer": 1,
+          "explain": "ن = 1 ÷ 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-freqperiod-4",
+          "type": "tf",
+          "body": "التردد هو مقلوب الزمن الدوري.",
+          "answer": true,
+          "explain": "التردد يساوي مقلوب الزمن الدوري.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-freqperiod-5",
+          "type": "written",
+          "body": "موجة تكمل 10 دورات كل 20 ثانية. احسب زمنها الدوري وترددها.",
+          "modelAnswer": "ن = 20 ÷ 10 = 2 ثانية، د = 1 ÷ 2 = 0.5 هيرتز.",
+          "explain": "تطبيق مباشر.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-wavespeed",
+      "lessonId": "les-g8s-wavespeed",
+      "topicId": "top-g8s-wave",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الطول الموجي وسرعة الموجة",
+      "questions": [
+        {
+          "id": "qg8a-wavespeed-1",
+          "type": "mcq",
+          "body": "موجة طولها الموجي 3 سم وزمنها الدوري 2 ث، سرعتها:",
+          "choices": [
+            "6 سم/ث",
+            "1.5 سم/ث",
+            "0.67 سم/ث",
+            "5 سم/ث"
+          ],
+          "answer": 1,
+          "explain": "ع = ل ÷ ن.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-wavespeed-2",
+          "type": "mcq",
+          "body": "العلاقة الصحيحة:",
+          "choices": [
+            "ع = ل ÷ د",
+            "ع = ل × د",
+            "ع = د ÷ ل",
+            "ع = ن × ل"
+          ],
+          "answer": 1,
+          "explain": "السرعة = الطول × التردد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-wavespeed-3",
+          "type": "mcq",
+          "body": "موجة ترددها 50 Hz وطولها 2 م، سرعتها:",
+          "choices": [
+            "25 م/ث",
+            "52 م/ث",
+            "100 م/ث",
+            "0.04 م/ث"
+          ],
+          "answer": 2,
+          "explain": "السرعة = 50 × 2 متر في الثانية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-wavespeed-4",
+          "type": "tf",
+          "body": "الطول الموجي هو المسافة بين قمتين متتاليتين.",
+          "answer": true,
+          "explain": "يمثل دورة كاملة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-wavespeed-5",
+          "type": "written",
+          "body": "موجة ترددها 20 Hz وطولها الموجي 0.5 م. احسب سرعتها.",
+          "modelAnswer": "ع = ل × د = 0.5 × 20 = 10 م/ث.",
+          "explain": "استخدام ع = ل د.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-soundvib",
+      "lessonId": "les-g8s-soundvib",
+      "topicId": "top-g8s-wave",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: الصوت ينتج من الاهتزاز",
+      "questions": [
+        {
+          "id": "qg8a-soundvib-1",
+          "type": "mcq",
+          "body": "ينتج الصوت عن:",
+          "choices": [
+            "سكون الجسم",
+            "اهتزاز الجسم",
+            "تسخين الجسم فقط",
+            "ضوء قوي"
+          ],
+          "answer": 1,
+          "explain": "الاهتزاز مصدر الصوت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-soundvib-2",
+          "type": "mcq",
+          "body": "عند الإمساك بفرعي الشوكة الرنانة:",
+          "choices": [
+            "يزداد الصوت",
+            "يتوقف الصوت",
+            "يتغير اللون",
+            "يصدر ضوء"
+          ],
+          "answer": 1,
+          "explain": "توقف الاهتزاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-soundvib-3",
+          "type": "mcq",
+          "body": "الجزء الذي يهتز أولًا في الأذن:",
+          "choices": [
+            "الدماغ",
+            "طبلة الأذن",
+            "العين",
+            "الأنف"
+          ],
+          "answer": 1,
+          "explain": "ثم الأذن الوسطى والداخلية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-soundvib-4",
+          "type": "tf",
+          "body": "موجات الصوت في الهواء طولية.",
+          "answer": true,
+          "explain": "تضاغطات وتخلخلات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-soundvib-5",
+          "type": "written",
+          "body": "فسر سماعنا لطنين الحشرات أثناء طيرانها.",
+          "modelAnswer": "لأن أجنحتها تهتز بسرعة فتحدث اهتزازًا في الهواء ينتقل إلى أذننا على شكل صوت.",
+          "explain": "الصوت من الاهتزاز.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-soundmedium",
+      "lessonId": "les-g8s-soundmedium",
+      "topicId": "top-g8s-wave",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: انتقال الصوت في الأوساط",
+      "questions": [
+        {
+          "id": "qg8a-soundmedium-1",
+          "type": "mcq",
+          "body": "لا ينتقل الصوت في:",
+          "choices": [
+            "الماء",
+            "الفراغ",
+            "الحديد",
+            "الهواء"
+          ],
+          "answer": 1,
+          "explain": "يحتاج وسطًا ماديًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-soundmedium-2",
+          "type": "mcq",
+          "body": "سرعة الصوت في الهواء تقريبًا:",
+          "choices": [
+            "34 م/ث",
+            "340 م/ث",
+            "3000 م/ث",
+            "300000 كم/ث"
+          ],
+          "answer": 1,
+          "explain": "حوالي 340 م/ث.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-soundmedium-3",
+          "type": "mcq",
+          "body": "وصل صوت بعد 3 ثوانٍ، المسافة:",
+          "choices": [
+            "113 م",
+            "340 م",
+            "1020 م",
+            "1360 م"
+          ],
+          "answer": 2,
+          "explain": "المسافة = 340 × 3 بالمتر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-soundmedium-4",
+          "type": "tf",
+          "body": "نسمع انفجارات الفضاء الخارجي لأن الصوت ينتقل في الفراغ.",
+          "answer": false,
+          "explain": "لا يوجد وسط ينقله.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-soundmedium-5",
+          "type": "written",
+          "body": "ماذا يحدث لصوت الجرس عند تفريغ الهواء من الناقوس؟ ولماذا؟",
+          "modelAnswer": "يضعف حتى ينعدم لأن الصوت يحتاج وسطًا ماديًا ولا ينتقل في الفراغ.",
+          "explain": "تجربة الناقوس.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g8s-wave-review",
+      "lessonId": "les-g8s-wave-review",
+      "topicId": "top-g8s-wave",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: مراجعة الحركة الموجية والصوت",
+      "questions": [
+        {
+          "id": "qg8a-wave-review-1",
+          "type": "mcq",
+          "body": "وحدة الزمن الدوري:",
+          "choices": [
+            "هيرتز",
+            "ثانية",
+            "متر",
+            "نيوتن"
+          ],
+          "answer": 1,
+          "explain": "زمن دورة كاملة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-wave-review-2",
+          "type": "mcq",
+          "body": "موجة طولها 2 م وترددها 170 Hz، سرعتها:",
+          "choices": [
+            "85 م/ث",
+            "172 م/ث",
+            "340 م/ث",
+            "0.01 م/ث"
+          ],
+          "answer": 2,
+          "explain": "السرعة = 2 × 170 متر في الثانية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg8a-wave-review-3",
+          "type": "mcq",
+          "body": "أي موجات من الأمثلة الطولية؟",
+          "choices": [
+            "الصوت",
+            "موجة الحبل",
+            "موجة الماء",
+            "موجة الشريط"
+          ],
+          "answer": 0,
+          "explain": "الصوت طولي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg8a-wave-review-4",
+          "type": "tf",
+          "body": "زيادة التردد مع ثبات السرعة تقلل الطول الموجي.",
+          "answer": true,
+          "explain": "ل = ع ÷ د.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg8a-wave-review-5",
+          "type": "written",
+          "body": "اذكر الخطوات الثلاث لحل مسألة موجية.",
+          "modelAnswer": "أكتب المعطيات والوحدات، أختار العلاقة المناسبة، ثم أعوض وأحسب مع الوحدة.",
+          "explain": "منهجية الحل.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
