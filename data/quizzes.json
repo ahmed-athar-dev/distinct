@@ -176718,6 +176718,2808 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-cssec-cia",
+      "lessonId": "les-cssec-cia",
+      "topicId": "top-cssec-1",
+      "subjectId": "subj-cs-sec",
+      "title": "اختبار: السرية والسلامة والتوفر والمخاطر",
+      "questions": [
+        {
+          "id": "cssec11",
+          "type": "mcq",
+          "body": "تعديل درجة دون تصريح يخل بـ:",
+          "choices": [
+            "السلامة",
+            "السرية",
+            "التوفر",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "تغيير البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec12",
+          "type": "mcq",
+          "body": "توقف خدمة عن العمل يخل بـ:",
+          "choices": [
+            "التوفر",
+            "السرية",
+            "السلامة",
+            "التشفير"
+          ],
+          "answer": 0,
+          "explain": "لا يستطيع المستخدمون الوصول.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec13",
+          "type": "tf",
+          "body": "الدفاع المتعدد الطبقات أفضل من الاعتماد على ضابط واحد.",
+          "answer": true,
+          "explain": "فشل ضابط لا يعني فشل الكل.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec14",
+          "type": "mcq",
+          "body": "النسخ الاحتياطي ضابط:",
+          "choices": [
+            "تصحيحي",
+            "وقائي فقط",
+            "هجومي",
+            "لا يؤثر"
+          ],
+          "answer": 0,
+          "explain": "يساعد في الاستعادة.",
+          "difficulty": 2
+        },
+        {
+          "id": "cssec15",
+          "type": "written",
+          "body": "ما الفرق بين التهديد والثغرة؟",
+          "modelAnswer": "التهديد جهة أو حدث قد يسبب ضرراً، والثغرة ضعف في النظام يمكن أن يستغله التهديد.",
+          "explain": "مفهومان مختلفان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cssec-crypto",
+      "lessonId": "les-cssec-crypto",
+      "topicId": "top-cssec-1",
+      "subjectId": "subj-cs-sec",
+      "title": "اختبار: أساسيات التشفير والتجزئة",
+      "questions": [
+        {
+          "id": "cssec21",
+          "type": "mcq",
+          "body": "HELLO بقيصر وإزاحة 3:",
+          "choices": [
+            "KHOOR",
+            "IFMMP",
+            "EBIIL",
+            "LIPPS"
+          ],
+          "answer": 0,
+          "explain": "نزيح كل حرف ثلاثة مواضع.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec22",
+          "type": "mcq",
+          "body": "طول ناتج SHA-256 بالرموز الست عشرية:",
+          "choices": [
+            "64",
+            "32",
+            "256",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "256 بتاً ÷ 4 بتات لكل رمز.",
+          "difficulty": 2
+        },
+        {
+          "id": "cssec23",
+          "type": "tf",
+          "body": "التشفير المتماثل يستعمل مفتاحاً واحداً.",
+          "answer": true,
+          "explain": "للتشفير وفكه.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec24",
+          "type": "tf",
+          "body": "شيفرة قيصر مناسبة لحماية بيانات حقيقية.",
+          "answer": false,
+          "explain": "عدد المفاتيح الممكنة صغير جداً.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec25",
+          "type": "written",
+          "body": "لماذا تضاف قيمة ملح قبل تجزئة كلمة المرور؟",
+          "modelAnswer": "لتختلف تجزئة كلمتين متطابقتين ولتصعب هجمات الجداول المحسوبة مسبقاً.",
+          "explain": "وظيفة الملح.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cssec-pass",
+      "lessonId": "les-cssec-pass",
+      "topicId": "top-cssec-2",
+      "subjectId": "subj-cs-sec",
+      "title": "اختبار: كلمات المرور وقوتها وتعدد العوامل",
+      "questions": [
+        {
+          "id": "cssec31",
+          "type": "mcq",
+          "body": "إنتروبيا 8 حروف صغيرة عشوائية تقريباً:",
+          "choices": [
+            "37.6 بتاً",
+            "8 بتات",
+            "26 بتاً",
+            "208 بتات"
+          ],
+          "answer": 0,
+          "explain": "نضرب الطول 8 في log2 26 تقريباً 4.7.",
+          "difficulty": 2
+        },
+        {
+          "id": "cssec32",
+          "type": "mcq",
+          "body": "إنتروبيا أربع كلمات من قائمة 2048:",
+          "choices": [
+            "44 بتاً",
+            "11 بتاً",
+            "2048 بتاً",
+            "8 بتات"
+          ],
+          "answer": 0,
+          "explain": "أربع كلمات كل منها 11 بتاً فالمجموع 44.",
+          "difficulty": 2
+        },
+        {
+          "id": "cssec33",
+          "type": "tf",
+          "body": "إضافة بت واحد من الإنتروبيا يضاعف التخمينات.",
+          "answer": true,
+          "explain": "2 مرفوعة للأس 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec34",
+          "type": "mcq",
+          "body": "أفضل ممارسة هي:",
+          "choices": [
+            "كلمة فريدة لكل حساب",
+            "نفس الكلمة للجميع",
+            "كلمة قصيرة",
+            "مشاركتها"
+          ],
+          "answer": 0,
+          "explain": "لتقليل أثر التسريب.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec35",
+          "type": "written",
+          "body": "لماذا يفيد تعدد العوامل حتى لو سرقت كلمة المرور؟",
+          "modelAnswer": "لأن المهاجم يحتاج أيضاً إلى العامل الثاني كرمز مؤقت على جهاز المستخدم فلا تكفي كلمة المرور وحدها.",
+          "explain": "طبقة إضافية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cssec-phish",
+      "lessonId": "les-cssec-phish",
+      "topicId": "top-cssec-2",
+      "subjectId": "subj-cs-sec",
+      "title": "اختبار: التصيد والهندسة الاجتماعية والحماية اليومية",
+      "questions": [
+        {
+          "id": "cssec41",
+          "type": "mcq",
+          "body": "من علامات التصيد:",
+          "choices": [
+            "الاستعجال وطلب كلمة المرور",
+            "عنوان رسمي مطابق وبلا طلبات",
+            "رسالة من صديق مؤكدة",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "خداع بضغط الوقت.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec42",
+          "type": "mcq",
+          "body": "الأفضل عند رسالة مشبوهة:",
+          "choices": [
+            "فتح الموقع الرسمي بنفسك",
+            "الضغط على الرابط",
+            "إرسال كلمة المرور",
+            "تجاهل كل الأمن"
+          ],
+          "answer": 0,
+          "explain": "لا تثق بالرابط.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec43",
+          "type": "tf",
+          "body": "لا يطلب مزود موثوق رمز التحقق عبر رسالة.",
+          "answer": true,
+          "explain": "يجب ألا يشارك الرمز.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec44",
+          "type": "tf",
+          "body": "التحديثات الأمنية تصلح ثغرات معروفة.",
+          "answer": true,
+          "explain": "تقلل فرص الاستغلال.",
+          "difficulty": 1
+        },
+        {
+          "id": "cssec45",
+          "type": "written",
+          "body": "كيف تتصرف إذا وصلتك رسالة تطلب كلمة مرورك؟",
+          "modelAnswer": "لا أجيب ولا أضغط الرابط، وأفتح الموقع الرسمي بنفسي أو أتصل بالجهة، وأبلغ الدعم.",
+          "explain": "التصرف الآمن.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medph2-vent",
+      "lessonId": "les-medph2-vent",
+      "topicId": "top-medph2-1",
+      "subjectId": "subj-med-phys2",
+      "title": "اختبار: التهوية الرئوية والحجوم",
+      "questions": [
+        {
+          "id": "medph211",
+          "type": "mcq",
+          "body": "التهوية الدقيقة في المثال:",
+          "choices": [
+            "6000 مل/د",
+            "4200 مل/د",
+            "500 مل/د",
+            "12 مل/د"
+          ],
+          "answer": 0,
+          "explain": "حجم جاري 500 مضروب في معدل 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph212",
+          "type": "mcq",
+          "body": "تهوية الحويصلات في المثال الأول:",
+          "choices": [
+            "4200 مل/د",
+            "6000 مل/د",
+            "350 مل/د",
+            "2400 مل/د"
+          ],
+          "answer": 0,
+          "explain": "الحجم الفعال 350 مضروب في 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph213",
+          "type": "mcq",
+          "body": "تهوية الحويصلات في المثال الثاني:",
+          "choices": [
+            "2400 مل/د",
+            "6000 مل/د",
+            "4200 مل/د",
+            "100 مل/د"
+          ],
+          "answer": 0,
+          "explain": "الحجم الفعال 100 مضروب في 24.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph214",
+          "type": "tf",
+          "body": "التنفس العميق البطيء أكثر فعالية في تبادل الغازات من السطحي السريع بالتهوية الدقيقة نفسها.",
+          "answer": true,
+          "explain": "لأن الحيز الميت ثابت تقريباً.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph215",
+          "type": "written",
+          "body": "لماذا لا تكفي التهوية الدقيقة وحدها؟",
+          "modelAnswer": "لأن جزءاً من الهواء يبقى في الحيز الميت ولا يتبادل الغازات، فالمهم ما يصل إلى الحويصلات.",
+          "explain": "أهمية تهوية الحويصلات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medph2-gas",
+      "lessonId": "les-medph2-gas",
+      "topicId": "top-medph2-1",
+      "subjectId": "subj-med-phys2",
+      "title": "اختبار: ضغوط الغازات ونقل الأكسجين",
+      "questions": [
+        {
+          "id": "medph221",
+          "type": "mcq",
+          "body": "PiO₂ عند مستوى البحر تقريباً:",
+          "choices": [
+            "150 مم زئبق",
+            "760 مم زئبق",
+            "47 مم زئبق",
+            "21 مم زئبق"
+          ],
+          "answer": 0,
+          "explain": "713 × 0.21.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph222",
+          "type": "mcq",
+          "body": "جزء الأكسجين في الهواء الجوي:",
+          "choices": [
+            "0.21",
+            "0.79",
+            "0.5",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "يشكل الأكسجين نحو 21% من الهواء.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph223",
+          "type": "tf",
+          "body": "يأخذ منحنى تفكك الهيموغلوبين شكل S.",
+          "answer": true,
+          "explain": "ارتباط تعاوني.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph224",
+          "type": "mcq",
+          "body": "عند ارتفاع شاهق ينخفض PiO₂ لأن:",
+          "choices": [
+            "ينخفض الضغط الجوي",
+            "ينقص جزء الأكسجين",
+            "تزيد الرطوبة فقط",
+            "لا ينخفض"
+          ],
+          "answer": 0,
+          "explain": "ينخفض الضغط الجوي PB فيقل PiO₂.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph225",
+          "type": "written",
+          "body": "كيف يحسب الضغط الجزئي لغاز في خليط؟",
+          "modelAnswer": "نضرب جزءه من الخليط في الضغط الكلي، وللهواء الرطب نطرح ضغط بخار الماء أولاً.",
+          "explain": "قانون دالتون.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medph2-gfr",
+      "lessonId": "les-medph2-gfr",
+      "topicId": "top-medph2-2",
+      "subjectId": "subj-med-phys2",
+      "title": "اختبار: الترشيح الكبيبي والتصفية",
+      "questions": [
+        {
+          "id": "medph231",
+          "type": "mcq",
+          "body": "GFR في المثال:",
+          "choices": [
+            "125 مل/د",
+            "1 مل/د",
+            "625 مل/د",
+            "20 مل/د"
+          ],
+          "answer": 0,
+          "explain": "125 × 1 ÷ 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph232",
+          "type": "mcq",
+          "body": "كسر الترشيح في المثال:",
+          "choices": [
+            "0.2",
+            "0.5",
+            "5",
+            "125"
+          ],
+          "answer": 0,
+          "explain": "125 ÷ 625.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph233",
+          "type": "tf",
+          "body": "الإينولين مناسب لقياس GFR لأنه يرشح ولا يمتص ولا يفرز.",
+          "answer": true,
+          "explain": "لذلك تصفيته تعبر عن الترشيح.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph234",
+          "type": "mcq",
+          "body": "صيغة التصفية:",
+          "choices": [
+            "UV/P",
+            "P/UV",
+            "U+V+P",
+            "UP/V"
+          ],
+          "answer": 0,
+          "explain": "التركيز البولي × التدفق ÷ تركيز البلازما.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph235",
+          "type": "written",
+          "body": "لماذا يستعمل الإينولين لقياس GFR؟",
+          "modelAnswer": "لأنه يرشح حراً ولا يمتص ولا يفرز بعد الترشيح فكل ما يظهر في البول جاء بالترشيح.",
+          "explain": "خصائص المرجع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medph2-ab",
+      "lessonId": "les-medph2-ab",
+      "topicId": "top-medph2-2",
+      "subjectId": "subj-med-phys2",
+      "title": "اختبار: التوازن الحمضي القاعدي ومعادلة هندرسون",
+      "questions": [
+        {
+          "id": "medph241",
+          "type": "mcq",
+          "body": "pH عند HCO₃⁻ = 24 وPCO₂ = 40:",
+          "choices": [
+            "7.40",
+            "6.10",
+            "8.00",
+            "7.00"
+          ],
+          "answer": 0,
+          "explain": "6.1 + 1.30.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph242",
+          "type": "mcq",
+          "body": "ارتفاع PCO₂ مع ثبات البيكربونات:",
+          "choices": [
+            "يخفض pH",
+            "يرفع pH",
+            "لا يغيره",
+            "يصفره"
+          ],
+          "answer": 0,
+          "explain": "تزيد الحموضة.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph243",
+          "type": "tf",
+          "body": "التنفس يغير PCO₂ بسرعة.",
+          "answer": true,
+          "explain": "تهوية أكثر تخفض PCO₂.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph244",
+          "type": "mcq",
+          "body": "تعديل الكلية للبيكربونات:",
+          "choices": [
+            "أبطأ من التنفس",
+            "أسرع من التنفس",
+            "فورية",
+            "غير موجودة"
+          ],
+          "answer": 0,
+          "explain": "يستغرق ساعات إلى أيام.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph245",
+          "type": "written",
+          "body": "كيف يتأثر pH إذا زادت التهوية؟",
+          "modelAnswer": "ينخفض PCO₂ فتزداد النسبة في معادلة هندرسون ويرتفع pH نحو القلوية.",
+          "explain": "أثر التنفس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medan2-cage",
+      "lessonId": "les-medan2-cage",
+      "topicId": "top-medan2-1",
+      "subjectId": "subj-med-anat2",
+      "title": "اختبار: القفص الصدري والحجاب الحاجز",
+      "questions": [
+        {
+          "id": "medan211",
+          "type": "mcq",
+          "body": "عدد أزواج الأضلاع:",
+          "choices": [
+            "12",
+            "10",
+            "14",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "7 حقيقية و3 كاذبة و2 عائمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan212",
+          "type": "mcq",
+          "body": "الأضلاع العائمة:",
+          "choices": [
+            "11 و12",
+            "8 إلى 10",
+            "1 إلى 7",
+            "1 و2"
+          ],
+          "answer": 0,
+          "explain": "بلا ارتباط أمامي.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan213",
+          "type": "mcq",
+          "body": "الأبهر يعبر الحجاب الحاجز عند:",
+          "choices": [
+            "T12",
+            "T8",
+            "T10",
+            "C3"
+          ],
+          "answer": 0,
+          "explain": "الفتحة الأبهرية.",
+          "difficulty": 2
+        },
+        {
+          "id": "medan214",
+          "type": "tf",
+          "body": "العصب الحجابي يعصب الحجاب الحاجز.",
+          "answer": true,
+          "explain": "من الجذور C3 إلى C5.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan215",
+          "type": "written",
+          "body": "ما أجزاء القص؟",
+          "modelAnswer": "المقبض والجسم والناتئ الخنجري من الأعلى إلى الأسفل.",
+          "explain": "ثلاثة أجزاء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medan2-lung",
+      "lessonId": "les-medan2-lung",
+      "topicId": "top-medan2-1",
+      "subjectId": "subj-med-anat2",
+      "title": "اختبار: الرئتان والغشاء الجنبي",
+      "questions": [
+        {
+          "id": "medan221",
+          "type": "mcq",
+          "body": "عدد فصوص الرئة اليمنى:",
+          "choices": [
+            "3",
+            "2",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "علوي وأوسط وسفلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan222",
+          "type": "mcq",
+          "body": "عدد فصوص الرئة اليسرى:",
+          "choices": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "علوي وسفلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan223",
+          "type": "tf",
+          "body": "القصبة الأيمن أقصر وأعرض وأكثر عمودية.",
+          "answer": true,
+          "explain": "يختلف عن الأيسر.",
+          "difficulty": 2
+        },
+        {
+          "id": "medan224",
+          "type": "mcq",
+          "body": "الطبقة الملتصقة بالرئة:",
+          "choices": [
+            "الجنب الحشوي",
+            "الجنب الجداري",
+            "التامور",
+            "البريتون"
+          ],
+          "answer": 0,
+          "explain": "تغطي سطح الرئة.",
+          "difficulty": 2
+        },
+        {
+          "id": "medan225",
+          "type": "written",
+          "body": "كم عدد الفصوص الكلي في الرئتين وكيف يوزع؟",
+          "modelAnswer": "خمسة فصوص: ثلاثة في اليمنى واثنان في اليسرى.",
+          "explain": "جمع ثلاثة وفصين يعطي خمسة فصوص.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medan2-heart",
+      "lessonId": "les-medan2-heart",
+      "topicId": "top-medan2-2",
+      "subjectId": "subj-med-anat2",
+      "title": "اختبار: حجرات القلب وصماماته",
+      "questions": [
+        {
+          "id": "medan231",
+          "type": "mcq",
+          "body": "الصمام بين الأذين والبطين الأيسرين:",
+          "choices": [
+            "التاجي",
+            "ثلاثي الشرفات",
+            "الرئوي",
+            "الأبهري"
+          ],
+          "answer": 0,
+          "explain": "ثنائي الشرفات.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan232",
+          "type": "mcq",
+          "body": "عدد الأوردة الرئوية الداخلة إلى الأذين الأيسر:",
+          "choices": [
+            "4",
+            "2",
+            "1",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "غالباً أربعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan233",
+          "type": "mcq",
+          "body": "الصمام الرئوي يفتح على:",
+          "choices": [
+            "الشريان الرئوي",
+            "الأبهر",
+            "الأذين الأيسر",
+            "الوريد الأجوف"
+          ],
+          "answer": 0,
+          "explain": "البطين الأيمن يضخ إلى الرئتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan234",
+          "type": "tf",
+          "body": "جدار البطين الأيسر أسمك من الأيمن.",
+          "answer": true,
+          "explain": "لضخ الدم للدورة الجهازية.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan235",
+          "type": "written",
+          "body": "لماذا جدار البطين الأيسر أسمك؟",
+          "modelAnswer": "لأنه يضخ الدم ضد مقاومة الدورة الجهازية الأعلى فيحتاج عضلة أقوى.",
+          "explain": "البنية تناسب الحمل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medan2-cor",
+      "lessonId": "les-medan2-cor",
+      "topicId": "top-medan2-2",
+      "subjectId": "subj-med-anat2",
+      "title": "اختبار: الشرايين التاجية والمنصف",
+      "questions": [
+        {
+          "id": "medan241",
+          "type": "mcq",
+          "body": "ينشأ الشريانان التاجيان من:",
+          "choices": [
+            "الأبهر الصاعد",
+            "الشريان الرئوي",
+            "الوريد الأجوف",
+            "الأذين"
+          ],
+          "answer": 0,
+          "explain": "فوق الصمام الأبهري.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan242",
+          "type": "mcq",
+          "body": "يقع القلب في المنصف:",
+          "choices": [
+            "الأوسط",
+            "الخلفي فقط",
+            "العلوي فقط",
+            "الأمامي فقط"
+          ],
+          "answer": 0,
+          "explain": "داخل التامور.",
+          "difficulty": 2
+        },
+        {
+          "id": "medan243",
+          "type": "tf",
+          "body": "ينقسم التاجي الأيسر إلى النازل الأمامي والملتف.",
+          "answer": true,
+          "explain": "من فروعه الرئيسة.",
+          "difficulty": 2
+        },
+        {
+          "id": "medan244",
+          "type": "mcq",
+          "body": "الكيس المحيط بالقلب:",
+          "choices": [
+            "التامور",
+            "الجنب",
+            "الصفاق",
+            "الغشاء القاعدي"
+          ],
+          "answer": 0,
+          "explain": "يحيط بالقلب وجذور الأوعية.",
+          "difficulty": 1
+        },
+        {
+          "id": "medan245",
+          "type": "written",
+          "body": "أين ينشأ الشريانان التاجيان وماذا يغذيان؟",
+          "modelAnswer": "من الأبهر الصاعد فوق الصمام الأبهري ويغذيان عضلة القلب نفسها.",
+          "explain": "تغذية القلب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unent-idea",
+      "lessonId": "les-unent-idea",
+      "topicId": "top-unent-1",
+      "subjectId": "subj-unib-entre",
+      "title": "اختبار: الفكرة والمشكلة والعميل",
+      "questions": [
+        {
+          "id": "unent11",
+          "type": "mcq",
+          "body": "نبدأ مشروعاً ناجحاً عادة من:",
+          "choices": [
+            "مشكلة حقيقية",
+            "شعار",
+            "مكتب فاخر",
+            "موقع إلكتروني فقط"
+          ],
+          "answer": 0,
+          "explain": "الحل يخدم مشكلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent12",
+          "type": "mcq",
+          "body": "الغرض من النموذج الأولي:",
+          "choices": [
+            "اختبار الفكرة بتكلفة قليلة",
+            "الإعلان فقط",
+            "تجنب العملاء",
+            "رفع السعر"
+          ],
+          "answer": 0,
+          "explain": "نتعلم قبل الإنفاق الكبير.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent13",
+          "type": "tf",
+          "body": "من الأفضل تحديد عميل مستهدف واضح.",
+          "answer": true,
+          "explain": "يسهل فهم حاجته.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent14",
+          "type": "mcq",
+          "body": "قبل البناء الكامل نفعل:",
+          "choices": [
+            "نختبر الفرضيات",
+            "نتجاهل الرأي",
+            "نوظف كثيراً",
+            "ننتظر سنة"
+          ],
+          "answer": 0,
+          "explain": "مقابلات ونماذج بسيطة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent15",
+          "type": "written",
+          "body": "لماذا نختبر الفكرة قبل إنفاق مبلغ كبير؟",
+          "modelAnswer": "لأن الاختبار المبكر يكشف الأخطاء بتكلفة أقل ويجنبنا بناء منتج لا يحتاجه أحد.",
+          "explain": "تقليل المخاطرة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unent-bmc",
+      "lessonId": "les-unent-bmc",
+      "topicId": "top-unent-1",
+      "subjectId": "subj-unib-entre",
+      "title": "اختبار: نموذج العمل ونقطة التعادل",
+      "questions": [
+        {
+          "id": "unent21",
+          "type": "mcq",
+          "body": "هامش المساهمة في المثال:",
+          "choices": [
+            "12",
+            "20",
+            "8",
+            "500"
+          ],
+          "answer": 0,
+          "explain": "السعر 20 ناقص التكلفة المتغيرة 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent22",
+          "type": "mcq",
+          "body": "وحدات التعادل:",
+          "choices": [
+            "500",
+            "800",
+            "12",
+            "6000"
+          ],
+          "answer": 0,
+          "explain": "6000 ÷ 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "unent23",
+          "type": "mcq",
+          "body": "الربح عند 800 وحدة:",
+          "choices": [
+            "3600",
+            "6000",
+            "9600",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "9600 - 6000.",
+          "difficulty": 2
+        },
+        {
+          "id": "unent24",
+          "type": "tf",
+          "body": "التكلفة الثابتة لا تتغير بعدد الوحدات ضمن مدى معين.",
+          "answer": true,
+          "explain": "مثل الإيجار.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent25",
+          "type": "written",
+          "body": "ما المقصود بنقطة التعادل؟",
+          "modelAnswer": "هي حجم المبيعات الذي تتساوى عنده الإيرادات مع التكاليف الكلية فلا ربح ولا خسارة.",
+          "explain": "تعريف نقطة التعادل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unent-cash",
+      "lessonId": "les-unent-cash",
+      "topicId": "top-unent-2",
+      "subjectId": "subj-unib-entre",
+      "title": "اختبار: التدفق النقدي والمدة المتاحة",
+      "questions": [
+        {
+          "id": "unent31",
+          "type": "mcq",
+          "body": "المدة المتاحة في المثال:",
+          "choices": [
+            "6 أشهر",
+            "5 أشهر",
+            "10 أشهر",
+            "30 شهراً"
+          ],
+          "answer": 0,
+          "explain": "30000 ÷ 5000.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent32",
+          "type": "mcq",
+          "body": "المدة بعد خفض الحرق إلى 3000:",
+          "choices": [
+            "10 أشهر",
+            "6 أشهر",
+            "3 أشهر",
+            "15 شهراً"
+          ],
+          "answer": 0,
+          "explain": "30000 ÷ 3000.",
+          "difficulty": 2
+        },
+        {
+          "id": "unent33",
+          "type": "tf",
+          "body": "الربح المحاسبي يعني بالضرورة توفر نقد كاف.",
+          "answer": false,
+          "explain": "قد تتأخر المدفوعات.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent34",
+          "type": "mcq",
+          "body": "التدفق النقدي الصافي:",
+          "choices": [
+            "الداخل ناقص الخارج",
+            "الخارج فقط",
+            "الداخل فقط",
+            "الربح السنوي"
+          ],
+          "answer": 0,
+          "explain": "خلال فترة محددة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unent35",
+          "type": "written",
+          "body": "لماذا يتابع صاحب المشروع المدة المتاحة؟",
+          "modelAnswer": "ليعرف كم يملك من الوقت قبل نفاد النقد فيخطط للتمويل أو لخفض التكاليف في الوقت المناسب.",
+          "explain": "تخطيط الاستمرار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unent-unit",
+      "lessonId": "les-unent-unit",
+      "topicId": "top-unent-2",
+      "subjectId": "subj-unib-entre",
+      "title": "اختبار: اقتصاديات العميل الواحد",
+      "questions": [
+        {
+          "id": "unent41",
+          "type": "mcq",
+          "body": "LTV في المثال:",
+          "choices": [
+            "160",
+            "8",
+            "10",
+            "40"
+          ],
+          "answer": 0,
+          "explain": "الإيراد الصافي 8 مقسوماً على 0.05.",
+          "difficulty": 2
+        },
+        {
+          "id": "unent42",
+          "type": "mcq",
+          "body": "النسبة LTV ÷ CAC عند CAC = 40:",
+          "choices": [
+            "4",
+            "1.6",
+            "160",
+            "0.25"
+          ],
+          "answer": 0,
+          "explain": "نقسم LTV على CAC أي 160 على 40.",
+          "difficulty": 2
+        },
+        {
+          "id": "unent43",
+          "type": "tf",
+          "body": "قاعدة 3 أو أكثر إرشادية وليست قانوناً.",
+          "answer": true,
+          "explain": "تعتمد على الافتراضات.",
+          "difficulty": 2
+        },
+        {
+          "id": "unent44",
+          "type": "mcq",
+          "body": "ارتفاع معدل الإلغاء:",
+          "choices": [
+            "يخفض LTV",
+            "يرفع LTV",
+            "لا أثر",
+            "يلغي CAC"
+          ],
+          "answer": 0,
+          "explain": "المقسوم عليه يكبر.",
+          "difficulty": 2
+        },
+        {
+          "id": "unent45",
+          "type": "written",
+          "body": "ما فائدة LTV ÷ CAC؟",
+          "modelAnswer": "تساعد على تقدير هل ما ينفق لاكتساب العميل أقل من القيمة المتوقعة منه، أي هل النمو مجد.",
+          "explain": "مؤشر جدوى النمو.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unit-hw",
+      "lessonId": "les-unit-hw",
+      "topicId": "top-unit-1",
+      "subjectId": "subj-unib-itskills",
+      "title": "اختبار: مكونات الحاسوب والبرمجيات",
+      "questions": [
+        {
+          "id": "unit11",
+          "type": "mcq",
+          "body": "أي مكون يحفظ الملفات بشكل دائم؟",
+          "choices": [
+            "وحدة التخزين",
+            "الذاكرة العشوائية",
+            "الشاشة",
+            "لوحة المفاتيح"
+          ],
+          "answer": 0,
+          "explain": "التخزين يبقى بعد الإطفاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit12",
+          "type": "mcq",
+          "body": "نظام التشغيل مثال على:",
+          "choices": [
+            "برمجيات",
+            "عتاد",
+            "أجهزة إخراج",
+            "كابل"
+          ],
+          "answer": 0,
+          "explain": "برنامج يدير الموارد.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit13",
+          "type": "tf",
+          "body": "الذاكرة العشوائية تفقد محتواها عند إيقاف التشغيل.",
+          "answer": true,
+          "explain": "ذاكرة مؤقتة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit14",
+          "type": "mcq",
+          "body": "لوحة المفاتيح جهاز:",
+          "choices": [
+            "إدخال",
+            "إخراج",
+            "تخزين",
+            "معالجة"
+          ],
+          "answer": 0,
+          "explain": "تدخل بها البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit15",
+          "type": "written",
+          "body": "اشرح الفرق بين الذاكرة العشوائية ووحدة التخزين.",
+          "modelAnswer": "العشوائية سريعة ومؤقتة تحمل ما يعمل عليه المعالج الآن وتفرغ عند الإطفاء، أما التخزين فيحفظ الملفات بشكل دائم وهو أبطأ عادة.",
+          "explain": "مؤقت مقابل دائم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unit-files",
+      "lessonId": "les-unit-files",
+      "topicId": "top-unit-1",
+      "subjectId": "subj-unib-itskills",
+      "title": "اختبار: الملفات والمجلدات والنسخ الاحتياطي",
+      "questions": [
+        {
+          "id": "unit21",
+          "type": "mcq",
+          "body": "الامتداد في report.pdf هو:",
+          "choices": [
+            "pdf",
+            "report",
+            "نقطة",
+            "لا يوجد"
+          ],
+          "answer": 0,
+          "explain": "ما بعد النقطة الأخيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit22",
+          "type": "mcq",
+          "body": "فائدة النسخ الاحتياطي:",
+          "choices": [
+            "حماية البيانات من الضياع",
+            "تسريع الإنترنت",
+            "تصغير الشاشة",
+            "حذف الملفات"
+          ],
+          "answer": 0,
+          "explain": "نسخة في مكان آخر.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit23",
+          "type": "tf",
+          "body": "الأفضل حفظ النسخة الاحتياطية على نفس القرص فقط.",
+          "answer": false,
+          "explain": "عطل القرص يفقد الاثنين.",
+          "difficulty": 2
+        },
+        {
+          "id": "unit24",
+          "type": "mcq",
+          "body": "المسار يحدد:",
+          "choices": [
+            "موقع الملف",
+            "لون الملف",
+            "سعره",
+            "حجم الشاشة"
+          ],
+          "answer": 0,
+          "explain": "عنوانه في المجلدات.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit25",
+          "type": "written",
+          "body": "لماذا ننظم الملفات في مجلدات بأسماء واضحة؟",
+          "modelAnswer": "لنجد الملفات بسرعة ونقلل الأخطاء كحذف ملف خطأ أو فقدان نسخة، ولتسهيل المشاركة والنسخ الاحتياطي.",
+          "explain": "التنظيم يوفر الوقت.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unit-sec",
+      "lessonId": "les-unit-sec",
+      "topicId": "top-unit-2",
+      "subjectId": "subj-unib-itskills",
+      "title": "اختبار: كلمات المرور والتصيد",
+      "questions": [
+        {
+          "id": "unit31",
+          "type": "mcq",
+          "body": "كلمة المرور الأقوى:",
+          "choices": [
+            "طويلة وفريدة",
+            "تاريخ الميلاد",
+            "1234",
+            "اسمك"
+          ],
+          "answer": 0,
+          "explain": "يصعب تخمينها.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit32",
+          "type": "mcq",
+          "body": "علامة من علامات التصيد:",
+          "choices": [
+            "استعجال وطلب كلمة المرور",
+            "رسالة من صديق معروف بلا روابط",
+            "إعلان عادي",
+            "تحديث بلا طلب"
+          ],
+          "answer": 0,
+          "explain": "الضغط والطلب.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit33",
+          "type": "tf",
+          "body": "استخدام كلمة مرور واحدة لكل المواقع آمن.",
+          "answer": false,
+          "explain": "تسريبها يكشف الجميع.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit34",
+          "type": "mcq",
+          "body": "التحقق بخطوتين يضيف:",
+          "choices": [
+            "طبقة حماية ثانية",
+            "سرعة",
+            "ذاكرة",
+            "شاشة"
+          ],
+          "answer": 0,
+          "explain": "غير كلمة المرور.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit35",
+          "type": "written",
+          "body": "كيف تتصرف إذا وصلتك رسالة مشبوهة تطلب كلمة مرورك؟",
+          "modelAnswer": "لا أنقر الرابط ولا أرسل شيئاً، وأفتح الموقع الرسمي بكتابة عنوانه بنفسي وأتأكد من الأمر هناك، وأبلغ عن الرسالة عند الحاجة.",
+          "explain": "تجنب الرابط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unit-search",
+      "lessonId": "les-unit-search",
+      "topicId": "top-unit-2",
+      "subjectId": "subj-unib-itskills",
+      "title": "اختبار: البحث على الإنترنت وتقييم المصادر",
+      "questions": [
+        {
+          "id": "unit41",
+          "type": "mcq",
+          "body": "من علامات المصدر الجيد:",
+          "choices": [
+            "ذكر الكاتب والمراجع",
+            "لا تاريخ",
+            "عنوان مثير فقط",
+            "لا جهة"
+          ],
+          "answer": 0,
+          "explain": "يمكن التحقق منه.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit42",
+          "type": "mcq",
+          "body": "العبارة بين علامتي اقتباس في البحث تطلب:",
+          "choices": [
+            "العبارة كما هي",
+            "كلمة عشوائية",
+            "صوراً فقط",
+            "حذفها"
+          ],
+          "answer": 0,
+          "explain": "مطابقة العبارة.",
+          "difficulty": 2
+        },
+        {
+          "id": "unit43",
+          "type": "tf",
+          "body": "كل ما يظهر أولاً في البحث صحيح.",
+          "answer": false,
+          "explain": "الترتيب لا يضمن الصحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit44",
+          "type": "mcq",
+          "body": "عند استخدام فقرة من مصدر:",
+          "choices": [
+            "نذكر المصدر",
+            "ننسبها لأنفسنا",
+            "نحذف الاسم",
+            "نغيرها سراً"
+          ],
+          "answer": 0,
+          "explain": "أمانة علمية.",
+          "difficulty": 1
+        },
+        {
+          "id": "unit45",
+          "type": "written",
+          "body": "لماذا نقارن المعلومة بأكثر من مصدر مستقل؟",
+          "modelAnswer": "لأن مصدراً واحداً قد يخطئ أو ينحاز، وتوافق مصادر مستقلة يزيد الثقة بصحة المعلومة.",
+          "explain": "تقليل الخطأ.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-aiin-what",
+      "lessonId": "les-aiin-what",
+      "topicId": "top-aiin-1",
+      "subjectId": "subj-cs-aiintro",
+      "title": "اختبار: تعريف الذكاء الاصطناعي وأنواعه",
+      "questions": [
+        {
+          "id": "aiin11",
+          "type": "mcq",
+          "body": "التعلم العميق هو:",
+          "choices": [
+            "فرع من التعلم الآلي",
+            "عتاد",
+            "لغة برمجة",
+            "قاعدة بيانات"
+          ],
+          "answer": 0,
+          "explain": "يعتمد شبكات متعددة الطبقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin12",
+          "type": "mcq",
+          "body": "الأنظمة الشائعة اليوم غالباً:",
+          "choices": [
+            "ضيقة لمهمة محددة",
+            "عامة لكل شيء",
+            "بلا بيانات",
+            "بشرية"
+          ],
+          "answer": 0,
+          "explain": "تتقن مهمة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin13",
+          "type": "tf",
+          "body": "في التعلم الآلي قد يتعلم النظام القواعد من البيانات.",
+          "answer": true,
+          "explain": "هذا فرقه عن القواعد اليدوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin14",
+          "type": "mcq",
+          "body": "مرشح الرسائل المزعجة مثال على:",
+          "choices": [
+            "تعلم من أمثلة",
+            "جهاز إدخال",
+            "شبكة كهرباء",
+            "نظام ملفات"
+          ],
+          "answer": 0,
+          "explain": "يتدرب على رسائل مصنفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin15",
+          "type": "written",
+          "body": "ما الفرق بين البرمجة التقليدية والتعلم الآلي؟",
+          "modelAnswer": "في التقليدية يكتب المبرمج القواعد صراحة، وفي التعلم الآلي يستخرج النظام القواعد أو النمط من البيانات والأمثلة.",
+          "explain": "القواعد مقابل البيانات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-aiin-search",
+      "lessonId": "les-aiin-search",
+      "topicId": "top-aiin-1",
+      "subjectId": "subj-cs-aiintro",
+      "title": "اختبار: البحث في فضاء الحالات",
+      "questions": [
+        {
+          "id": "aiin21",
+          "type": "mcq",
+          "body": "البحث العرضي يستكشف:",
+          "choices": [
+            "طبقة بعد طبقة",
+            "فرعاً واحداً أولاً",
+            "عشوائياً فقط",
+            "الهدف مباشرة"
+          ],
+          "answer": 0,
+          "explain": "يوسع الأقرب أولاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin22",
+          "type": "mcq",
+          "body": "الدالة الإرشادية:",
+          "choices": [
+            "تقدر القرب من الهدف",
+            "تحذف الحالات",
+            "ترسم الشاشة",
+            "تخزن الملفات"
+          ],
+          "answer": 0,
+          "explain": "توجه البحث.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin23",
+          "type": "tf",
+          "body": "البحث بالعمق يستهلك عادة ذاكرة أقل من العرضي.",
+          "answer": true,
+          "explain": "يحفظ مساراً واحداً غالباً.",
+          "difficulty": 2
+        },
+        {
+          "id": "aiin24",
+          "type": "mcq",
+          "body": "A* يستخدم:",
+          "choices": [
+            "تكلفة المسار وتقدير الهدف",
+            "العشوائية فقط",
+            "الطباعة",
+            "التشفير"
+          ],
+          "answer": 0,
+          "explain": "يجمع الاثنين.",
+          "difficulty": 2
+        },
+        {
+          "id": "aiin25",
+          "type": "written",
+          "body": "لماذا تحسن الدالة الإرشادية كفاءة البحث؟",
+          "modelAnswer": "لأنها توجه الخوارزمية نحو الحالات الواعدة فتقل الحالات التي تستكشفها دون فائدة.",
+          "explain": "تقليل الاستكشاف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-aiin-ml",
+      "lessonId": "les-aiin-ml",
+      "topicId": "top-aiin-2",
+      "subjectId": "subj-cs-aiintro",
+      "title": "اختبار: أنواع التعلم والتقييم",
+      "questions": [
+        {
+          "id": "aiin31",
+          "type": "mcq",
+          "body": "التصنيف بأمثلة معنونة هو تعلم:",
+          "choices": [
+            "خاضع للإشراف",
+            "معزز فقط",
+            "بلا بيانات",
+            "عتادي"
+          ],
+          "answer": 0,
+          "explain": "توجد إجابات صحيحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin32",
+          "type": "mcq",
+          "body": "لماذا نحتفظ ببيانات اختبار؟",
+          "choices": [
+            "لقياس الأداء على بيانات جديدة",
+            "لزيادة التدريب",
+            "لحذفها",
+            "للطباعة"
+          ],
+          "answer": 0,
+          "explain": "نكشف الإفراط في التلاؤم.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin33",
+          "type": "tf",
+          "body": "الدقة 45 من 50 تساوي 90٪.",
+          "answer": true,
+          "explain": "45÷50 = 0.9.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin34",
+          "type": "mcq",
+          "body": "التجميع مثال على:",
+          "choices": [
+            "تعلم غير خاضع للإشراف",
+            "تعلم معزز",
+            "تشفير",
+            "شبكة"
+          ],
+          "answer": 0,
+          "explain": "بلا إجابات.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin35",
+          "type": "written",
+          "body": "ما الإفراط في التلاؤم وكيف نكشفه؟",
+          "modelAnswer": "هو أن يحفظ النموذج بيانات التدريب فيؤدي جيداً عليها وسيئاً على الجديدة، ونكشفه بمقارنة الأداء على بيانات الاختبار.",
+          "explain": "تدريب مقابل اختبار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-aiin-ethics",
+      "lessonId": "les-aiin-ethics",
+      "topicId": "top-aiin-2",
+      "subjectId": "subj-cs-aiintro",
+      "title": "اختبار: أخلاقيات الذكاء الاصطناعي",
+      "questions": [
+        {
+          "id": "aiin41",
+          "type": "mcq",
+          "body": "من مصادر تحيز النموذج:",
+          "choices": [
+            "بيانات التدريب",
+            "لون الشاشة",
+            "حجم الملف فقط",
+            "الكابل"
+          ],
+          "answer": 0,
+          "explain": "يتعلم من البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin42",
+          "type": "mcq",
+          "body": "في القرارات المهمة نفضل:",
+          "choices": [
+            "مراجعة إنسان مسؤول",
+            "الثقة العمياء",
+            "إخفاء الحدود",
+            "حذف السجلات"
+          ],
+          "answer": 0,
+          "explain": "المسؤولية بشرية.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin43",
+          "type": "tf",
+          "body": "يمكن لمخرجات النموذج أن تكون خاطئة وتحتاج تحققاً.",
+          "answer": true,
+          "explain": "لا عصمة لها.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin44",
+          "type": "mcq",
+          "body": "قابلية التفسير تعني:",
+          "choices": [
+            "فهم سبب القرار",
+            "سرعة الطباعة",
+            "حجم الذاكرة",
+            "لون الواجهة"
+          ],
+          "answer": 0,
+          "explain": "لماذا اتخذ النموذج هذا القرار.",
+          "difficulty": 1
+        },
+        {
+          "id": "aiin45",
+          "type": "written",
+          "body": "كيف نقلل التحيز في نظام يتعلم من البيانات؟",
+          "modelAnswer": "نفحص تنوع البيانات وتمثيلها، ونختبر الأداء على فئات مختلفة، ونوثق الحدود ونبقي مراجعة بشرية.",
+          "explain": "فحص واختبار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-net2-ipv4",
+      "lessonId": "les-net2-ipv4",
+      "topicId": "top-net2-1",
+      "subjectId": "subj-cs-net2",
+      "title": "اختبار: عنوان IPv4 وقناع الشبكة",
+      "questions": [
+        {
+          "id": "net211",
+          "type": "mcq",
+          "body": "عدد بتات عنوان IPv4:",
+          "choices": [
+            "32",
+            "16",
+            "64",
+            "128"
+          ],
+          "answer": 0,
+          "explain": "أربعة أجزاء من 8 بتات.",
+          "difficulty": 1
+        },
+        {
+          "id": "net212",
+          "type": "mcq",
+          "body": "القناع /24 يعادل:",
+          "choices": [
+            "255.255.255.0",
+            "255.255.0.0",
+            "255.0.0.0",
+            "255.255.255.192"
+          ],
+          "answer": 0,
+          "explain": "24 بتاً من الواحدات.",
+          "difficulty": 1
+        },
+        {
+          "id": "net213",
+          "type": "tf",
+          "body": "عدد المضيفين الصالحين في /24 هو 254.",
+          "answer": true,
+          "explain": "256 ناقص عنوانين محجوزين.",
+          "difficulty": 1
+        },
+        {
+          "id": "net214",
+          "type": "mcq",
+          "body": "العنوان المحجوز في آخر الشبكة هو:",
+          "choices": [
+            "البث",
+            "المضيف الأول",
+            "البوابة دائماً",
+            "DNS"
+          ],
+          "answer": 0,
+          "explain": "يرسل للجميع.",
+          "difficulty": 2
+        },
+        {
+          "id": "net215",
+          "type": "written",
+          "body": "لماذا ينقص عدد المضيفين الصالحين عنواناً اثنين عن إجمالي العناوين؟",
+          "modelAnswer": "لأن أول عنوان يمثل الشبكة نفسها وآخر عنوان هو عنوان البث، ولا يعينان لجهاز.",
+          "explain": "عنوانان محجوزان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-net2-subnet",
+      "lessonId": "les-net2-subnet",
+      "topicId": "top-net2-1",
+      "subjectId": "subj-cs-net2",
+      "title": "اختبار: تقسيم الشبكات الفرعية",
+      "questions": [
+        {
+          "id": "net221",
+          "type": "mcq",
+          "body": "عدد العناوين في /26:",
+          "choices": [
+            "64",
+            "62",
+            "32",
+            "128"
+          ],
+          "answer": 0,
+          "explain": "عدد العناوين يساوي 2 أس 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "net222",
+          "type": "mcq",
+          "body": "القناع المقابل لـ /26:",
+          "choices": [
+            "255.255.255.192",
+            "255.255.255.0",
+            "255.255.255.128",
+            "255.255.255.224"
+          ],
+          "answer": 0,
+          "explain": "26 بتاً شبكة.",
+          "difficulty": 2
+        },
+        {
+          "id": "net223",
+          "type": "tf",
+          "body": "عنوان البث للشبكة 192.168.1.0/26 هو 192.168.1.63.",
+          "answer": true,
+          "explain": "آخر عنوان في الكتلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "net224",
+          "type": "mcq",
+          "body": "استعارة بت إضافي تجعل عدد الشبكات الفرعية:",
+          "choices": [
+            "يتضاعف",
+            "ينصف",
+            "يثبت",
+            "صفراً"
+          ],
+          "answer": 0,
+          "explain": "كل بت يضاعف.",
+          "difficulty": 2
+        },
+        {
+          "id": "net225",
+          "type": "written",
+          "body": "ما فوائد تقسيم الشبكة إلى شبكات فرعية؟",
+          "modelAnswer": "يحسن التنظيم ويقلل حركة البث ويسهل تطبيق سياسات الأمان ويستغل العناوين بكفاءة أكبر.",
+          "explain": "تنظيم وأمان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-net2-route",
+      "lessonId": "les-net2-route",
+      "topicId": "top-net2-2",
+      "subjectId": "subj-cs-net2",
+      "title": "اختبار: جداول التوجيه والبوابة الافتراضية",
+      "questions": [
+        {
+          "id": "net231",
+          "type": "mcq",
+          "body": "يختار الموجه السجل ذا:",
+          "choices": [
+            "أطول بادئة مطابقة",
+            "أقصر بادئة",
+            "أحدث اسم",
+            "أصغر رقم"
+          ],
+          "answer": 0,
+          "explain": "الأكثر تحديداً.",
+          "difficulty": 2
+        },
+        {
+          "id": "net232",
+          "type": "mcq",
+          "body": "المسار 0.0.0.0/0 يسمى:",
+          "choices": [
+            "المسار الافتراضي",
+            "البث",
+            "الحلقة الخلفية",
+            "القناع"
+          ],
+          "answer": 0,
+          "explain": "يطابق كل شيء.",
+          "difficulty": 1
+        },
+        {
+          "id": "net233",
+          "type": "tf",
+          "body": "البوابة الافتراضية ترسل إليها الحزم الخارجة عن الشبكة المحلية.",
+          "answer": true,
+          "explain": "مخرج الشبكة.",
+          "difficulty": 1
+        },
+        {
+          "id": "net234",
+          "type": "mcq",
+          "body": "التوجيه الديناميكي:",
+          "choices": [
+            "تتعلمه الموجهات بالبروتوكولات",
+            "يكتب يدوياً فقط",
+            "لا يستخدم",
+            "للكابلات"
+          ],
+          "answer": 0,
+          "explain": "مثل بروتوكولات التوجيه.",
+          "difficulty": 1
+        },
+        {
+          "id": "net235",
+          "type": "written",
+          "body": "لماذا يفضل الموجه السجل الأطول بادئة؟",
+          "modelAnswer": "لأنه أكثر تحديداً للوجهة، فيرسل الحزمة في المسار الأنسب بدل مسار عام.",
+          "explain": "الأدق أولاً.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mneu-neuron",
+      "lessonId": "les-mneu-neuron",
+      "topicId": "top-mneu-1",
+      "subjectId": "subj-med-neuro1",
+      "title": "اختبار: بنية العصبون وأنواع الخلايا الدبقية",
+      "questions": [
+        {
+          "id": "mneu11",
+          "type": "mcq",
+          "body": "الجزء الذي يستقبل الإشارات في العصبون:",
+          "choices": [
+            "التغصنات",
+            "المحور فقط",
+            "الميالين",
+            "النواة فقط"
+          ],
+          "answer": 0,
+          "explain": "تفرعات قصيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu12",
+          "type": "mcq",
+          "body": "تنتج الميالين في الجهاز العصبي المحيطي:",
+          "choices": [
+            "خلايا شوان",
+            "الخلايا قليلة التغصن",
+            "الخلايا النجمية",
+            "الصغيرة"
+          ],
+          "answer": 0,
+          "explain": "خلايا شوان.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu13",
+          "type": "tf",
+          "body": "الميالين يسرع التوصيل على المحور.",
+          "answer": true,
+          "explain": "عازل يزيد السرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu14",
+          "type": "mcq",
+          "body": "خلايا دبقية ذات دور مناعي:",
+          "choices": [
+            "الدبقية الصغيرة",
+            "شوان",
+            "العصبون الحركي",
+            "الخلية العضلية"
+          ],
+          "answer": 0,
+          "explain": "مناعة الجهاز المركزي.",
+          "difficulty": 2
+        },
+        {
+          "id": "mneu15",
+          "type": "written",
+          "body": "ما وظيفة المحور والميالين؟",
+          "modelAnswer": "المحور ينقل الإشارة بعيداً عن الجسم الخلوي، والميالين يعزله ويسرع التوصيل.",
+          "explain": "ناقل وعازل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mneu-ap",
+      "lessonId": "les-mneu-ap",
+      "topicId": "top-mneu-1",
+      "subjectId": "subj-med-neuro1",
+      "title": "اختبار: جهد الراحة وجهد الفعل",
+      "questions": [
+        {
+          "id": "mneu21",
+          "type": "mcq",
+          "body": "جهد الراحة التقريبي للعصبون:",
+          "choices": [
+            "-70 ملي فولت",
+            "+70 ملي فولت",
+            "صفر",
+            "+30 ملي فولت"
+          ],
+          "answer": 0,
+          "explain": "قيمة مرجعية تقريبية.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu22",
+          "type": "mcq",
+          "body": "زوال الاستقطاب يحدث بدخول:",
+          "choices": [
+            "الصوديوم",
+            "البوتاسيوم",
+            "الكلور فقط",
+            "الكالسيوم فقط"
+          ],
+          "answer": 0,
+          "explain": "قنوات الصوديوم تنفتح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu23",
+          "type": "tf",
+          "body": "جهد الفعل يتبع قانون الكل أو لا شيء.",
+          "answer": true,
+          "explain": "سعة ثابتة تقريباً.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu24",
+          "type": "mcq",
+          "body": "معاودة الاستقطاب تعتمد على خروج:",
+          "choices": [
+            "البوتاسيوم",
+            "الصوديوم",
+            "الماء",
+            "الميالين"
+          ],
+          "answer": 0,
+          "explain": "قنوات البوتاسيوم.",
+          "difficulty": 2
+        },
+        {
+          "id": "mneu25",
+          "type": "written",
+          "body": "كيف يرمز الجهاز العصبي لشدة المنبه إن كانت سعة جهد الفعل ثابتة؟",
+          "modelAnswer": "بتغير تردد جهود الفعل وبعدد الألياف المنشطة، فالمنبه الأقوى يعطي تردداً أعلى.",
+          "explain": "التردد يحمل الشدة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mneu-syn",
+      "lessonId": "les-mneu-syn",
+      "topicId": "top-mneu-2",
+      "subjectId": "subj-med-neuro1",
+      "title": "اختبار: النقل المشبكي الكيميائي",
+      "questions": [
+        {
+          "id": "mneu31",
+          "type": "mcq",
+          "body": "إطلاق الناقل يتطلب دخول:",
+          "choices": [
+            "الكالسيوم",
+            "الحديد",
+            "الماء",
+            "اليود"
+          ],
+          "answer": 0,
+          "explain": "يحفز اندماج الحويصلات.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu32",
+          "type": "mcq",
+          "body": "ينهي الأستيل كولين في الوصلة العضلية:",
+          "choices": [
+            "الأستيل كولين استراز",
+            "الميالين",
+            "الإنسولين",
+            "الهيموغلوبين"
+          ],
+          "answer": 0,
+          "explain": "ينهي أثر الناقل بتحليله.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu33",
+          "type": "tf",
+          "body": "الناقل العصبي قد ينبه أو يثبط بحسب المستقبل.",
+          "answer": true,
+          "explain": "المستقبل يحدد الأثر.",
+          "difficulty": 2
+        },
+        {
+          "id": "mneu34",
+          "type": "mcq",
+          "body": "الشق المشبكي هو:",
+          "choices": [
+            "فراغ بين الخليتين",
+            "نواة",
+            "ميتوكوندريا",
+            "غلاف الميالين"
+          ],
+          "answer": 0,
+          "explain": "يعبره الناقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "mneu35",
+          "type": "written",
+          "body": "لماذا ينتهي أثر الناقل العصبي بعد وقت قصير؟",
+          "modelAnswer": "لأنه يتحلل أو يعاد امتصاصه أو ينتشر بعيداً، فتتوقف تنبيهات مستمرة غير مرغوبة.",
+          "explain": "إنهاء الإشارة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-membr-fert",
+      "lessonId": "les-membr-fert",
+      "topicId": "top-membr-1",
+      "subjectId": "subj-med-embryo1",
+      "title": "اختبار: الإخصاب والانقسام والانغراس",
+      "questions": [
+        {
+          "id": "membr11",
+          "type": "mcq",
+          "body": "اللاقحة تحوي عدد كروموسومات:",
+          "choices": [
+            "46",
+            "23",
+            "92",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "من الأبوين.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr12",
+          "type": "mcq",
+          "body": "موضع الإخصاب المعتاد:",
+          "choices": [
+            "الأمبولة",
+            "المهبل",
+            "عنق الرحم",
+            "المبيض"
+          ],
+          "answer": 0,
+          "explain": "جزء من البوق.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr13",
+          "type": "tf",
+          "body": "الكتلة الخلوية الداخلية تكون الجنين.",
+          "answer": true,
+          "explain": "الأرومة المغذية تكون المشيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr14",
+          "type": "mcq",
+          "body": "تنغرس الكيسة الأريمية في:",
+          "choices": [
+            "بطانة الرحم",
+            "المبيض",
+            "المثانة",
+            "البوق"
+          ],
+          "answer": 0,
+          "explain": "جدار الرحم.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr15",
+          "type": "written",
+          "body": "ما الفرق بين الأرومة المغذية والكتلة الداخلية؟",
+          "modelAnswer": "الأرومة المغذية تكون الجزء الجنيني من المشيمة، بينما الكتلة الداخلية تكون الجنين نفسه.",
+          "explain": "المشيمة مقابل الجنين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-membr-gast",
+      "lessonId": "les-membr-gast",
+      "topicId": "top-membr-1",
+      "subjectId": "subj-med-embryo1",
+      "title": "اختبار: التكوّن الجنيني والطبقات الجرثومية",
+      "questions": [
+        {
+          "id": "membr21",
+          "type": "mcq",
+          "body": "يعطي الجهاز العصبي:",
+          "choices": [
+            "الأديم الظاهر",
+            "الباطن",
+            "المتوسط فقط",
+            "المشيمة"
+          ],
+          "answer": 0,
+          "explain": "الصفيحة العصبية.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr22",
+          "type": "mcq",
+          "body": "القلب ينشأ من:",
+          "choices": [
+            "الأديم المتوسط",
+            "الظاهر",
+            "الباطن",
+            "الحبل السري"
+          ],
+          "answer": 0,
+          "explain": "من المتوسط.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr23",
+          "type": "tf",
+          "body": "التكوّن الجنيني يحدث تقريباً في الأسبوع الثالث.",
+          "answer": true,
+          "explain": "ينتج ثلاث طبقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr24",
+          "type": "mcq",
+          "body": "بطانة الجهاز الهضمي تنشأ من:",
+          "choices": [
+            "الأديم الباطن",
+            "الظاهر",
+            "المتوسط",
+            "الدبقية"
+          ],
+          "answer": 0,
+          "explain": "بطانة الأنابيب من الأديم الباطن.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr25",
+          "type": "written",
+          "body": "ما الطبقات الجرثومية الثلاث ومثال من كل منها؟",
+          "modelAnswer": "الظاهر مثل البشرة والعصب، والمتوسط مثل العضلات والقلب، والباطن مثل بطانة الجهاز الهضمي.",
+          "explain": "ثلاث طبقات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-membr-neural",
+      "lessonId": "les-membr-neural",
+      "topicId": "top-membr-2",
+      "subjectId": "subj-med-embryo1",
+      "title": "اختبار: تكوّن الأنبوب العصبي",
+      "questions": [
+        {
+          "id": "membr31",
+          "type": "mcq",
+          "body": "الأنبوب العصبي ينتج:",
+          "choices": [
+            "الدماغ والنخاع",
+            "الكبد",
+            "الكلية",
+            "الجلد فقط"
+          ],
+          "answer": 0,
+          "explain": "الجهاز العصبي المركزي.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr32",
+          "type": "mcq",
+          "body": "ينغلق الأنبوب العصبي تقريباً في الأسبوع:",
+          "choices": [
+            "الرابع",
+            "الأول",
+            "العاشر",
+            "الأربعين"
+          ],
+          "answer": 0,
+          "explain": "قيمة تقريبية.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr33",
+          "type": "tf",
+          "body": "فشل انغلاق الأنبوب العصبي يسبب عيوباً خلقية.",
+          "answer": true,
+          "explain": "مثل السنسنة المشقوقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "membr34",
+          "type": "mcq",
+          "body": "الصفيحة العصبية أصلها:",
+          "choices": [
+            "الأديم الظاهر",
+            "الباطن",
+            "المتوسط",
+            "المشيمة"
+          ],
+          "answer": 0,
+          "explain": "يحثها الحبل الظهري.",
+          "difficulty": 2
+        },
+        {
+          "id": "membr35",
+          "type": "written",
+          "body": "ما أصل الجهاز العصبي المركزي في الجنين؟",
+          "modelAnswer": "ينشأ من الأديم الظاهر الذي يكون الصفيحة العصبية ثم ينطوي ليصير الأنبوب العصبي.",
+          "explain": "أديم ظاهر فأنبوب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mbc2-glyc",
+      "lessonId": "les-mbc2-glyc",
+      "topicId": "top-mbc2-1",
+      "subjectId": "subj-med-biochem2",
+      "title": "اختبار: تحلل الجلوكوز",
+      "questions": [
+        {
+          "id": "mbc211",
+          "type": "mcq",
+          "body": "موضع تحلل الجلوكوز:",
+          "choices": [
+            "العصارة الخلوية",
+            "الميتوكوندريا",
+            "النواة",
+            "الريبوسوم"
+          ],
+          "answer": 0,
+          "explain": "خارج الميتوكوندريا.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbc212",
+          "type": "mcq",
+          "body": "الناتج الصافي من ATP لكل جلوكوز:",
+          "choices": [
+            "2",
+            "4",
+            "36",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "ينتج 4 ويستهلك 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "mbc213",
+          "type": "tf",
+          "body": "خلايا الدم الحمراء تعتمد على التحلل لعدم وجود ميتوكوندريا.",
+          "answer": true,
+          "explain": "لا تؤكسد البيروفات.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbc214",
+          "type": "mcq",
+          "body": "سبب تكوين اللاكتات لاهوائياً:",
+          "choices": [
+            "تجديد NAD⁺",
+            "إنتاج الأكسجين",
+            "صنع الدهون",
+            "تحلل البروتين"
+          ],
+          "answer": 0,
+          "explain": "لاستمرار التحلل.",
+          "difficulty": 2
+        },
+        {
+          "id": "mbc215",
+          "type": "written",
+          "body": "ماذا يحدث للبيروفات بوجود الأكسجين وبغيابه؟",
+          "modelAnswer": "بوجوده يدخل الميتوكوندريا للأكسدة، وبغيابه يتحول إلى لاكتات لتجديد NAD⁺ واستمرار التحلل.",
+          "explain": "هوائي مقابل لاهوائي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mbc2-ox",
+      "lessonId": "les-mbc2-ox",
+      "topicId": "top-mbc2-1",
+      "subjectId": "subj-med-biochem2",
+      "title": "اختبار: دورة كريبس والفسفرة التأكسدية",
+      "questions": [
+        {
+          "id": "mbc221",
+          "type": "mcq",
+          "body": "موضع دورة كريبس:",
+          "choices": [
+            "مصفوفة الميتوكوندريا",
+            "العصارة",
+            "الغشاء البلازمي",
+            "النواة"
+          ],
+          "answer": 0,
+          "explain": "داخل الميتوكوندريا.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbc222",
+          "type": "mcq",
+          "body": "المستقبل النهائي للإلكترونات:",
+          "choices": [
+            "الأكسجين",
+            "الماء فقط",
+            "الجلوكوز",
+            "النيتروجين"
+          ],
+          "answer": 0,
+          "explain": "يتحول إلى ماء.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbc223",
+          "type": "tf",
+          "body": "ATP سينثاز يستفيد من تدفق البروتونات.",
+          "answer": true,
+          "explain": "يصنع ATP بتدفق البروتونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbc224",
+          "type": "mcq",
+          "body": "عدد ATP التقريبي من أكسدة جلوكوز كاملة:",
+          "choices": [
+            "30-32",
+            "2",
+            "100",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "قيمة تقريبية بحسب المراجع.",
+          "difficulty": 2
+        },
+        {
+          "id": "mbc225",
+          "type": "written",
+          "body": "كيف ترتبط سلسلة نقل الإلكترونات بإنتاج ATP؟",
+          "modelAnswer": "تضخ البروتونات عبر الغشاء الداخلي فتتكون تدرج، ويعود تدفقها عبر ATP سينثاز ليصنع ATP.",
+          "explain": "تدرج بروتوني.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mbc2-fat",
+      "lessonId": "les-mbc2-fat",
+      "topicId": "top-mbc2-2",
+      "subjectId": "subj-med-biochem2",
+      "title": "اختبار: أكسدة الأحماض الدهنية والكيتونات",
+      "questions": [
+        {
+          "id": "mbc231",
+          "type": "mcq",
+          "body": "أكسدة بيتا تقطع السلسلة:",
+          "choices": [
+            "كل مرة بكربونين",
+            "بكربون واحد",
+            "عشوائياً",
+            "بعشرة"
+          ],
+          "answer": 0,
+          "explain": "وحدات أسيتيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbc232",
+          "type": "mcq",
+          "body": "تنتج الأجسام الكيتونية في:",
+          "choices": [
+            "الكبد",
+            "العضلة الهيكلية",
+            "الدم الأحمر",
+            "العين"
+          ],
+          "answer": 0,
+          "explain": "من الأسيتيل CoA.",
+          "difficulty": 2
+        },
+        {
+          "id": "mbc233",
+          "type": "tf",
+          "body": "الحمض الدهني ذو 16 كربوناً يعطي 8 وحدات أسيتيل CoA.",
+          "answer": true,
+          "explain": "القسمة 16 على 2 تساوي 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbc234",
+          "type": "mcq",
+          "body": "موضع أكسدة بيتا:",
+          "choices": [
+            "الميتوكوندريا",
+            "النواة",
+            "الريبوسوم",
+            "الجسم الجولجي"
+          ],
+          "answer": 0,
+          "explain": "داخل الميتوكوندريا.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbc235",
+          "type": "written",
+          "body": "لماذا تزيد الكيتونات في الصيام الطويل؟",
+          "modelAnswer": "لأن الكبد يحول الأسيتيل CoA الناتج من أكسدة الدهون إلى كيتونات تستعملها الأنسجة وقوداً بديلاً.",
+          "explain": "وقود بديل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unew-tenses",
+      "lessonId": "les-unew-tenses",
+      "topicId": "top-unew-1",
+      "subjectId": "subj-unib-engwrite",
+      "title": "اختبار: Present simple, past simple and present continuous",
+      "questions": [
+        {
+          "id": "unew11",
+          "type": "mcq",
+          "body": "Choose the correct sentence:",
+          "choices": [
+            "She studies every day.",
+            "She study every day.",
+            "She studying every day.",
+            "She studied every days."
+          ],
+          "answer": 0,
+          "explain": "ضمير المفرد الغائب يأخذ s.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew12",
+          "type": "mcq",
+          "body": "ماضي الفعل go هو:",
+          "choices": [
+            "went",
+            "goed",
+            "gone only",
+            "goes"
+          ],
+          "answer": 0,
+          "explain": "go فعل شاذ ماضيه went.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew13",
+          "type": "tf",
+          "body": "Present Continuous يعبر عن حدث يجري الآن.",
+          "answer": true,
+          "explain": "am أو is أو are مع ing.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew14",
+          "type": "mcq",
+          "body": "Complete: He ___ reading now.",
+          "choices": [
+            "is",
+            "are",
+            "do",
+            "has"
+          ],
+          "answer": 0,
+          "explain": "الضمير he يأخذ is مع الفعل المستمر.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew15",
+          "type": "written",
+          "body": "متى نستخدم Present Simple ومتى Present Continuous؟",
+          "modelAnswer": "نستخدم البسيط للحقائق والعادات والمستمر لما يحدث لحظة الحديث، مع أمثلة لكل منهما.",
+          "explain": "عادة مقابل الآن.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unew-sv",
+      "lessonId": "les-unew-sv",
+      "topicId": "top-unew-1",
+      "subjectId": "subj-unib-engwrite",
+      "title": "اختبار: Subject-verb agreement and articles",
+      "questions": [
+        {
+          "id": "unew21",
+          "type": "mcq",
+          "body": "Choose: The students ___ in class.",
+          "choices": [
+            "are",
+            "is",
+            "was only",
+            "be"
+          ],
+          "answer": 0,
+          "explain": "الفاعل جمع فيأخذ الفعل are.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew22",
+          "type": "mcq",
+          "body": "الصحيح:",
+          "choices": [
+            "an hour",
+            "a hour",
+            "an book",
+            "a apple"
+          ],
+          "answer": 0,
+          "explain": "الصوت متحرك.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew23",
+          "type": "tf",
+          "body": "نقول an apple لأن الكلمة تبدأ بصوت متحرك.",
+          "answer": true,
+          "explain": "قاعدة a وan.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew24",
+          "type": "mcq",
+          "body": "نستخدم the عندما يكون الشيء:",
+          "choices": [
+            "معروفاً للطرفين",
+            "غير معروف",
+            "جمعاً عاماً",
+            "فعلاً"
+          ],
+          "answer": 0,
+          "explain": "مثل the door.",
+          "difficulty": 2
+        },
+        {
+          "id": "unew25",
+          "type": "written",
+          "body": "لماذا نقول an hour وليس a hour؟",
+          "modelAnswer": "لأن الكلمة تبدأ بصوت متحرك إذ لا يلفظ حرف h، والقاعدة تتبع الصوت لا الحرف.",
+          "explain": "الصوت لا الحرف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unew-para",
+      "lessonId": "les-unew-para",
+      "topicId": "top-unew-2",
+      "subjectId": "subj-unib-engwrite",
+      "title": "اختبار: Writing a clear paragraph",
+      "questions": [
+        {
+          "id": "unew31",
+          "type": "mcq",
+          "body": "الجملة التي تعلن الفكرة الرئيسة:",
+          "choices": [
+            "Topic Sentence",
+            "Concluding Sentence",
+            "Transition",
+            "Title only"
+          ],
+          "answer": 0,
+          "explain": "تبدأ بها الفقرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew32",
+          "type": "mcq",
+          "body": "كلمة ربط لإعطاء مثال:",
+          "choices": [
+            "For example",
+            "However always",
+            "Therefore only",
+            "Or else"
+          ],
+          "answer": 0,
+          "explain": "تقدم مثالاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew33",
+          "type": "tf",
+          "body": "الفقرة الجيدة تتناول فكرة رئيسة واحدة.",
+          "answer": true,
+          "explain": "وحدة الفكرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew34",
+          "type": "mcq",
+          "body": "وظيفة جملة الختام:",
+          "choices": [
+            "تلخيص الفكرة",
+            "فتح موضوع جديد",
+            "حذف الأمثلة",
+            "تغيير العنوان"
+          ],
+          "answer": 0,
+          "explain": "تغلق الفقرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unew35",
+          "type": "written",
+          "body": "ما أجزاء الفقرة الأساسية؟",
+          "modelAnswer": "جملة موضوع تعلن الفكرة، وجمل داعمة بأمثلة وأسباب، وجملة ختام تلخص.",
+          "explain": "ثلاثة أجزاء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unar-sent",
+      "lessonId": "les-unar-sent",
+      "topicId": "top-unar-1",
+      "subjectId": "subj-unib-arabic",
+      "title": "اختبار: الجملة الاسمية والجملة الفعلية",
+      "questions": [
+        {
+          "id": "unar11",
+          "type": "mcq",
+          "body": "الجملة الاسمية تبدأ بـ:",
+          "choices": [
+            "اسم",
+            "فعل",
+            "حرف جر فقط",
+            "نقطة"
+          ],
+          "answer": 0,
+          "explain": "مبتدأ وخبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar12",
+          "type": "mcq",
+          "body": "حكم الفاعل في الإعراب:",
+          "choices": [
+            "مرفوع",
+            "منصوب",
+            "مجرور",
+            "مجزوم"
+          ],
+          "answer": 0,
+          "explain": "علامته الأصلية الضمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar13",
+          "type": "tf",
+          "body": "المفعول به منصوب.",
+          "answer": true,
+          "explain": "علامة الفتحة الأصلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar14",
+          "type": "mcq",
+          "body": "علامة النصب الأصلية في الاسم المفرد:",
+          "choices": [
+            "الفتحة",
+            "الضمة",
+            "الكسرة",
+            "السكون"
+          ],
+          "answer": 0,
+          "explain": "علامة النصب الأصلية هي الفتحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar15",
+          "type": "written",
+          "body": "ما الفرق بين الجملة الاسمية والفعلية؟",
+          "modelAnswer": "الاسمية تبدأ باسم وتتكون من مبتدأ وخبر، والفعلية تبدأ بفعل وتتكون من فعل وفاعل وقد يليهما مفعول به.",
+          "explain": "البداية بالاسم أو الفعل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unar-tanween",
+      "lessonId": "les-unar-tanween",
+      "topicId": "top-unar-1",
+      "subjectId": "subj-unib-arabic",
+      "title": "اختبار: الاسم المنصوب والمجرور وحروف الجر",
+      "questions": [
+        {
+          "id": "unar21",
+          "type": "mcq",
+          "body": "الاسم بعد حرف الجر يكون:",
+          "choices": [
+            "مجروراً",
+            "مرفوعاً دائماً",
+            "منصوباً",
+            "مجزوماً"
+          ],
+          "answer": 0,
+          "explain": "علامته الكسرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar22",
+          "type": "mcq",
+          "body": "اسم إن حكمه:",
+          "choices": [
+            "منصوب",
+            "مرفوع",
+            "مجرور",
+            "مجزوم"
+          ],
+          "answer": 0,
+          "explain": "تنصب المبتدأ.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar23",
+          "type": "tf",
+          "body": "خبر كان منصوب.",
+          "answer": true,
+          "explain": "ترفع المبتدأ وتنصب الخبر.",
+          "difficulty": 2
+        },
+        {
+          "id": "unar24",
+          "type": "mcq",
+          "body": "من حروف الجر:",
+          "choices": [
+            "في",
+            "كتب",
+            "العلم",
+            "جميل"
+          ],
+          "answer": 0,
+          "explain": "كلمة في حرف جر.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar25",
+          "type": "written",
+          "body": "كيف تغير إن وكان إعراب المبتدأ والخبر؟",
+          "modelAnswer": "إن تنصب المبتدأ وترفع الخبر، وكان ترفع المبتدأ وتنصب الخبر.",
+          "explain": "عكس العمل بين إن وكان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-unar-write",
+      "lessonId": "les-unar-write",
+      "topicId": "top-unar-2",
+      "subjectId": "subj-unib-arabic",
+      "title": "اختبار: بناء الفقرة وعلامات الترقيم",
+      "questions": [
+        {
+          "id": "unar31",
+          "type": "mcq",
+          "body": "تقوم الفقرة على:",
+          "choices": [
+            "فكرة رئيسة واحدة",
+            "أفكار متفرقة كثيرة",
+            "عنوان فقط",
+            "أرقام فقط"
+          ],
+          "answer": 0,
+          "explain": "وحدة الفكرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar32",
+          "type": "mcq",
+          "body": "علامة تنهي الجملة التامة:",
+          "choices": [
+            "النقطة",
+            "الفاصلة",
+            "الاستفهام دائماً",
+            "الشرطة فقط"
+          ],
+          "answer": 0,
+          "explain": "تدل على تمام المعنى.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar33",
+          "type": "tf",
+          "body": "أدوات الربط تنظم الأفكار.",
+          "answer": true,
+          "explain": "تصل بين الجمل.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar34",
+          "type": "mcq",
+          "body": "نضع علامة الاستفهام بعد:",
+          "choices": [
+            "السؤال",
+            "التعجب",
+            "العنوان",
+            "النقطة"
+          ],
+          "answer": 0,
+          "explain": "تدل على الاستفهام.",
+          "difficulty": 1
+        },
+        {
+          "id": "unar35",
+          "type": "written",
+          "body": "لماذا نراجع النص قبل تسليمه؟",
+          "modelAnswer": "لنصحح الأخطاء الإملائية والنحوية ونحذف التكرار ونتأكد من وضوح الأفكار وترابطها.",
+          "explain": "المراجعة تحسن الجودة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
