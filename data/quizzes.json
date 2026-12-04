@@ -172680,6 +172680,2016 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g11p-ef-def",
+      "lessonId": "les-g11p-ef-def",
+      "topicId": "top-g11p-efield",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: تعريف المجال الكهربائي",
+      "questions": [
+        {
+          "id": "qg11c-ef-def-1",
+          "type": "mcq",
+          "body": "وحدة المجال الكهربائي:",
+          "choices": [
+            "N/C",
+            "C/N",
+            "N.m",
+            "J"
+          ],
+          "answer": 0,
+          "explain": "القوة على الشحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-def-2",
+          "type": "mcq",
+          "body": "اتجاه المجال هو اتجاه القوة على شحنة:",
+          "choices": [
+            "سالبة",
+            "موجبة",
+            "متعادلة",
+            "أي شحنة"
+          ],
+          "answer": 1,
+          "explain": "بالاتفاق شحنة موجبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-def-3",
+          "type": "mcq",
+          "body": "القوة على شحنة 3 C في مجال 4 N/C:",
+          "choices": [
+            "12 N",
+            "7 N",
+            "0.75 N",
+            "1 N"
+          ],
+          "answer": 0,
+          "explain": "F = qE. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-def-4",
+          "type": "tf",
+          "body": "المجال الكهربائي كمية قياسية.",
+          "answer": false,
+          "explain": "له اتجاه فهو متجه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-def-5",
+          "type": "written",
+          "body": "احسب القوة على شحنة 4 ميكروكولوم في مجال 6×10^4 نيوتن/كولوم.",
+          "modelAnswer": "F = qE = 4×10^-6 × 6×10^4 = 0.24 نيوتن.",
+          "explain": "نضرب الشحنة بالمجال.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-ef-point",
+      "lessonId": "les-g11p-ef-point",
+      "topicId": "top-g11p-efield",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مجال شحنة نقطية",
+      "questions": [
+        {
+          "id": "qg11c-ef-point-1",
+          "type": "mcq",
+          "body": "المجال حول شحنة نقطية يتناسب مع:",
+          "choices": [
+            "r",
+            "1/r²",
+            "r²",
+            "1/r"
+          ],
+          "answer": 1,
+          "explain": "E = kq/r².",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-point-2",
+          "type": "mcq",
+          "body": "إذا تضاعف البعد يصبح المجال:",
+          "choices": [
+            "ضعفين",
+            "النصف",
+            "الربع",
+            "لا يتغير"
+          ],
+          "answer": 2,
+          "explain": "عكسي مع مربع البعد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-point-3",
+          "type": "mcq",
+          "body": "المجال عند نقطة قرب شحنة سالبة يتجه:",
+          "choices": [
+            "مبتعدًا",
+            "نحوها",
+            "عموديًا",
+            "صفر"
+          ],
+          "answer": 1,
+          "explain": "نحو الشحنة السالبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-point-4",
+          "type": "tf",
+          "body": "شدة المجال تعتمد على شحنة الاختبار.",
+          "answer": false,
+          "explain": "تعتمد على الشحنة المولدة والبعد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-point-5",
+          "type": "written",
+          "body": "احسب المجال على بعد 0.1 م من شحنة 1 ميكروكولوم.",
+          "modelAnswer": "E = 9×10^9 × 10^-6 / 0.01 = 9×10^5 نيوتن/كولوم.",
+          "explain": "نعوض بالقانون.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-ef-two",
+      "lessonId": "les-g11p-ef-two",
+      "topicId": "top-g11p-efield",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مجال شحنتين",
+      "questions": [
+        {
+          "id": "qg11c-ef-two-1",
+          "type": "mcq",
+          "body": "تقع نقطة التعادل بين شحنتين متشابهتين:",
+          "choices": [
+            "قرب الأكبر",
+            "قرب الأصغر",
+            "خارجهما",
+            "في المنتصف دائمًا"
+          ],
+          "answer": 1,
+          "explain": "المجالان يتساويان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-two-2",
+          "type": "mcq",
+          "body": "شرط انعدام المجال بين شحنتين:",
+          "choices": [
+            "E1 = E2 بالمقدار وعكس الاتجاه",
+            "E1 = 2E2",
+            "q1 = 0",
+            "r = 0"
+          ],
+          "answer": 0,
+          "explain": "تتلاشى المحصلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-two-3",
+          "type": "mcq",
+          "body": "القوة على شحنة q في مجال E:",
+          "choices": [
+            "q/E",
+            "qE",
+            "E/q",
+            "q+E"
+          ],
+          "answer": 1,
+          "explain": "F = qE. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-two-4",
+          "type": "tf",
+          "body": "في المنتصف بين شحنتين متساويتين متشابهتين المجال صفر.",
+          "answer": true,
+          "explain": "المجالان متساويان ومتعاكسان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-two-5",
+          "type": "written",
+          "body": "شحنتان 3 و12 ميكروكولوم تبعدان 45 سم. أين ينعدم المجال؟",
+          "modelAnswer": "3/x² = 12/(45-x)² فينتج x = 15 سم من الشحنة 3 ميكروكولوم.",
+          "explain": "نساوي المجالين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-ef-lines",
+      "lessonId": "les-g11p-ef-lines",
+      "topicId": "top-g11p-efield",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: خطوط المجال الكهربائي",
+      "questions": [
+        {
+          "id": "qg11c-ef-lines-1",
+          "type": "mcq",
+          "body": "خطوط المجال لا تتقاطع لأن:",
+          "choices": [
+            "للمجال اتجاهًا واحدًا بالنقطة",
+            "المجال ضعيف",
+            "الشحنة صغيرة",
+            "المسافة كبيرة"
+          ],
+          "answer": 0,
+          "explain": "تقاطعها يعني اتجاهين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-lines-2",
+          "type": "mcq",
+          "body": "مكان تقارب الخطوط يدل على:",
+          "choices": [
+            "مجال ضعيف",
+            "مجال قوي",
+            "مجال صفر",
+            "شحنة سالبة"
+          ],
+          "answer": 1,
+          "explain": "الكثافة تدل على الشدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-lines-3",
+          "type": "mcq",
+          "body": "الخطوط المتوازية المتساوية البعد تمثل مجالًا:",
+          "choices": [
+            "منتظمًا",
+            "متغيرًا",
+            "صفرًا",
+            "نقطيًا"
+          ],
+          "answer": 0,
+          "explain": "ثابت الشدة والاتجاه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-lines-4",
+          "type": "tf",
+          "body": "خطوط المجال تدخل الشحنة الموجبة.",
+          "answer": false,
+          "explain": "تخرج من الموجبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-lines-5",
+          "type": "written",
+          "body": "ماذا تبين خطوط المجال؟",
+          "modelAnswer": "تبين اتجاه المجال بمماسها وشدته بكثافتها.",
+          "explain": "الاتجاه والشدة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-ef-motion",
+      "lessonId": "les-g11p-ef-motion",
+      "topicId": "top-g11p-efield",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: حركة شحنة في مجال منتظم",
+      "questions": [
+        {
+          "id": "qg11c-ef-motion-1",
+          "type": "mcq",
+          "body": "تسارع شحنة في مجال منتظم:",
+          "choices": [
+            "qE/m",
+            "m/qE",
+            "qEm",
+            "E/q"
+          ],
+          "answer": 0,
+          "explain": "من F = ma و F = qE.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-motion-2",
+          "type": "mcq",
+          "body": "الإلكترون في مجال منتظم يتسارع:",
+          "choices": [
+            "بعكس المجال",
+            "مع المجال",
+            "عموديًا",
+            "بلا تسارع"
+          ],
+          "answer": 0,
+          "explain": "شحنته سالبة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-motion-3",
+          "type": "mcq",
+          "body": "التسارع في المجال المنتظم:",
+          "choices": [
+            "متغير",
+            "ثابت",
+            "صفر",
+            "يتزايد"
+          ],
+          "answer": 1,
+          "explain": "القوة ثابتة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-motion-4",
+          "type": "tf",
+          "body": "يزداد التسارع كلما زادت كتلة الجسيم.",
+          "answer": false,
+          "explain": "التسارع يتناسب عكسيًا مع الكتلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-motion-5",
+          "type": "written",
+          "body": "احسب تسارع إلكترون في مجال 10^4 نيوتن/كولوم.",
+          "modelAnswer": "a = 1.6×10^-19 × 10^4 / 9.11×10^-31 = 1.76×10^15 م/ث².",
+          "explain": "نطبق a = qE/m.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-ef-review",
+      "lessonId": "les-g11p-ef-review",
+      "topicId": "top-g11p-efield",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مراجعة المجال الكهربائي",
+      "questions": [
+        {
+          "id": "qg11c-ef-review-1",
+          "type": "mcq",
+          "body": "المجال حول شحنة مضاعفة الشحنة:",
+          "choices": [
+            "مثلان",
+            "نصف",
+            "ثابت",
+            "ربع"
+          ],
+          "answer": 0,
+          "explain": "E تتناسب مع q.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-review-2",
+          "type": "mcq",
+          "body": "وحدة كل من E:",
+          "choices": [
+            "N/C",
+            "V",
+            "J",
+            "W"
+          ],
+          "answer": 0,
+          "explain": "نيوتن/كولوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-review-3",
+          "type": "mcq",
+          "body": "المجال منتظم عندما تكون خطوطه:",
+          "choices": [
+            "متوازية",
+            "متباعدة",
+            "منحنية",
+            "متقاطعة"
+          ],
+          "answer": 0,
+          "explain": "ثابتة الشدة والاتجاه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11c-ef-review-4",
+          "type": "tf",
+          "body": "المجال في منتصف شحنتين متماثلتين صفر.",
+          "answer": true,
+          "explain": "المجالان متعاكسان ومتساويان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11c-ef-review-5",
+          "type": "written",
+          "body": "اذكر ثلاث نقاط عن المجال الكهربائي.",
+          "modelAnswer": "متجه، وحدته N/C، وخطوطه تخرج من الموجبة وتدخل في السالبة.",
+          "explain": "مراجعة سريعة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-pot-energy",
+      "lessonId": "les-g11p-pot-energy",
+      "topicId": "top-g11p-potential",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: طاقة الوضع وفرق الجهد",
+      "questions": [
+        {
+          "id": "qg11d-pot-energy-1",
+          "type": "mcq",
+          "body": "وحدة فرق الجهد:",
+          "choices": [
+            "فولت",
+            "نيوتن",
+            "واط",
+            "أوم"
+          ],
+          "answer": 0,
+          "explain": "الفولت يساوي جول/كولوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-energy-2",
+          "type": "mcq",
+          "body": "الشغل لنقل شحنة q عبر فرق جهد V:",
+          "choices": [
+            "qV",
+            "q/V",
+            "V/q",
+            "q+V"
+          ],
+          "answer": 0,
+          "explain": "W = qV. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-energy-3",
+          "type": "mcq",
+          "body": "الجهد كمية:",
+          "choices": [
+            "قياسية",
+            "متجهة",
+            "قوة",
+            "سرعة"
+          ],
+          "answer": 0,
+          "explain": "ليس له اتجاه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-energy-4",
+          "type": "tf",
+          "body": "1 فولت يساوي 1 جول لكل كولوم.",
+          "answer": true,
+          "explain": "هذا تعريف الفولت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-energy-5",
+          "type": "written",
+          "body": "احسب الشغل لنقل شحنة 3.2×10^-19 C من نقطة جهدها 10 V إلى 20 V.",
+          "modelAnswer": "W = qΔV = 3.2×10^-19 × 10 = 32×10^-19 J.",
+          "explain": "نضرب الشحنة بفرق الجهد.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-pot-abs",
+      "lessonId": "les-g11p-pot-abs",
+      "topicId": "top-g11p-potential",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الجهد المطلق وطاقة الوضع",
+      "questions": [
+        {
+          "id": "qg11d-pot-abs-1",
+          "type": "mcq",
+          "body": "طاقة وضع شحنة عند جهد V:",
+          "choices": [
+            "qV",
+            "V/q",
+            "q/V",
+            "qV²"
+          ],
+          "answer": 0,
+          "explain": "U = qV. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-abs-2",
+          "type": "mcq",
+          "body": "الجهد عند اللانهاية:",
+          "choices": [
+            "صفر",
+            "1 V",
+            "مالانهاية",
+            "سالب"
+          ],
+          "answer": 0,
+          "explain": "نعده صفرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-abs-3",
+          "type": "mcq",
+          "body": "شحنة موجبة حرة تتحرك نحو:",
+          "choices": [
+            "جهد أقل",
+            "جهد أعلى",
+            "نفس الجهد",
+            "لا تتحرك"
+          ],
+          "answer": 0,
+          "explain": "طاقتها تتحول إلى حركية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11d-pot-abs-4",
+          "type": "tf",
+          "body": "شحنة سالبة حرة تتحرك نحو جهد أعلى.",
+          "answer": true,
+          "explain": "تقل طاقة وضعها.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11d-pot-abs-5",
+          "type": "written",
+          "body": "احسب طاقة وضع شحنة 5 ميكروكولوم عند جهد 100 V.",
+          "modelAnswer": "U = 5×10^-6 × 100 = 5×10^-4 جول.",
+          "explain": "نحول الميكرو.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-pot-uniform",
+      "lessonId": "les-g11p-pot-uniform",
+      "topicId": "top-g11p-potential",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الجهد في مجال منتظم",
+      "questions": [
+        {
+          "id": "qg11d-pot-uniform-1",
+          "type": "mcq",
+          "body": "في مجال منتظم Vab تساوي:",
+          "choices": [
+            "E d cosθ",
+            "E/d",
+            "d/E",
+            "E+d"
+          ],
+          "answer": 0,
+          "explain": "تعتمد على الإزاحة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11d-pot-uniform-2",
+          "type": "mcq",
+          "body": "1 إلكترون فولت يساوي:",
+          "choices": [
+            "1.6×10^-19 J",
+            "1.6×10^19 J",
+            "9×10^9 J",
+            "1 J"
+          ],
+          "answer": 0,
+          "explain": "طاقة الإلكترون عند 1 فولت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-uniform-3",
+          "type": "mcq",
+          "body": "الحركة المتعامدة مع المجال تغير الجهد بمقدار:",
+          "choices": [
+            "صفر",
+            "كبير",
+            "سالب",
+            "موجب"
+          ],
+          "answer": 0,
+          "explain": "cos90 = 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11d-pot-uniform-4",
+          "type": "tf",
+          "body": "نقاط السطح المتعامد مع المجال متساوية الجهد.",
+          "answer": true,
+          "explain": "لا شغل عند الانتقال عليه.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11d-pot-uniform-5",
+          "type": "written",
+          "body": "احسب سرعة بروتون اكتسب 6.4×10^-15 J (m=1.67×10^-27 kg).",
+          "modelAnswer": "v = √(2KE/m) = √(2×6.4×10^-15/1.67×10^-27) = 2.77×10^6 م/ث.",
+          "explain": "نستخدم الطاقة الحركية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-pot-point",
+      "lessonId": "les-g11p-pot-point",
+      "topicId": "top-g11p-potential",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: جهد شحنة نقطية",
+      "questions": [
+        {
+          "id": "qg11d-pot-point-1",
+          "type": "mcq",
+          "body": "الجهد حول شحنة نقطية يتناسب مع:",
+          "choices": [
+            "1/r",
+            "1/r²",
+            "r",
+            "r²"
+          ],
+          "answer": 0,
+          "explain": "V = kq/r. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-point-2",
+          "type": "mcq",
+          "body": "الجهد الكلي لعدة شحنات:",
+          "choices": [
+            "جمع جبري",
+            "جمع اتجاهي",
+            "جداء",
+            "فرق"
+          ],
+          "answer": 0,
+          "explain": "الجهد قياسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-point-3",
+          "type": "mcq",
+          "body": "جهد نقطة تبعد 0.1 م عن +1 ميكروكولوم:",
+          "choices": [
+            "9×10^4 V",
+            "9×10^9 V",
+            "9 V",
+            "10 V"
+          ],
+          "answer": 0,
+          "explain": "9×10^9×10^-6/0.1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11d-pot-point-4",
+          "type": "tf",
+          "body": "جهد شحنة سالبة قيمة سالبة.",
+          "answer": true,
+          "explain": "يحمل إشارة الشحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-point-5",
+          "type": "written",
+          "body": "احسب الجهد على بعد 0.1 م من شحنة +12 نانوكولوم.",
+          "modelAnswer": "V = 9×10^9 × 12×10^-9/0.1 = 1080 فولت.",
+          "explain": "نعوض بالقانون.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-pot-cons",
+      "lessonId": "les-g11p-pot-cons",
+      "topicId": "top-g11p-potential",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: حفظ الطاقة للشحنة المتحركة",
+      "questions": [
+        {
+          "id": "qg11d-pot-cons-1",
+          "type": "mcq",
+          "body": "القوة الكهربائية:",
+          "choices": [
+            "محافظة",
+            "احتكاكية",
+            "غير محافظة",
+            "معدومة"
+          ],
+          "answer": 0,
+          "explain": "شغلها لا يعتمد على المسار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-cons-2",
+          "type": "mcq",
+          "body": "طاقة حركية شحنة تحررت عبر فرق جهد V:",
+          "choices": [
+            "qV",
+            "V/q",
+            "q/V",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "تتحول طاقة الوضع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-cons-3",
+          "type": "mcq",
+          "body": "إلكترون عبر 50 V يكتسب:",
+          "choices": [
+            "50 eV",
+            "5 eV",
+            "500 eV",
+            "1 eV"
+          ],
+          "answer": 0,
+          "explain": "E = qV. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-cons-4",
+          "type": "tf",
+          "body": "في الحركة المحافظة تبقى الطاقة الميكانيكية ثابتة.",
+          "answer": true,
+          "explain": "لا فقد للطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-cons-5",
+          "type": "written",
+          "body": "احسب سرعة إلكترون سرع عبر 100 فولت.",
+          "modelAnswer": "KE = 1.6×10^-17 J فتكون v = √(2KE/m) = 5.9×10^6 م/ث.",
+          "explain": "نطبق حفظ الطاقة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-pot-review",
+      "lessonId": "les-g11p-pot-review",
+      "topicId": "top-g11p-potential",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مراجعة الجهد الكهربائي",
+      "questions": [
+        {
+          "id": "qg11d-pot-review-1",
+          "type": "mcq",
+          "body": "وحدة الجهد:",
+          "choices": [
+            "V",
+            "N/C",
+            "J",
+            "C"
+          ],
+          "answer": 0,
+          "explain": "فولت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-review-2",
+          "type": "mcq",
+          "body": "تتغير طاقة الوضع لشحنة بقدر:",
+          "choices": [
+            "qΔV",
+            "q/ΔV",
+            "ΔV/q",
+            "q"
+          ],
+          "answer": 0,
+          "explain": "ΔU = qΔV. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-review-3",
+          "type": "mcq",
+          "body": "جهد المنتصف بين +q و-q:",
+          "choices": [
+            "صفر",
+            "kq/r",
+            "2kq/r",
+            "سالب"
+          ],
+          "answer": 0,
+          "explain": "يلغي أحدهما الآخر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11d-pot-review-4",
+          "type": "tf",
+          "body": "الجهد كمية متجهة.",
+          "answer": false,
+          "explain": "كمية قياسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11d-pot-review-5",
+          "type": "written",
+          "body": "اشرح الفرق بين المجال والجهد.",
+          "modelAnswer": "المجال كمية متجهة قوة لوحدة الشحنة، والجهد كمية قياسية طاقة وضع لوحدة الشحنة.",
+          "explain": "فرق في النوع والتعريف.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-cap-def",
+      "lessonId": "les-g11p-cap-def",
+      "topicId": "top-g11p-cap",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: السعة الكهربائية",
+      "questions": [
+        {
+          "id": "qg11e-cap-def-1",
+          "type": "mcq",
+          "body": "وحدة السعة:",
+          "choices": [
+            "فاراد",
+            "فولت",
+            "أوم",
+            "هنري"
+          ],
+          "answer": 0,
+          "explain": "كولوم/فولت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-def-2",
+          "type": "mcq",
+          "body": "سعة موصل شحنته 6 C وجهده 3 V:",
+          "choices": [
+            "2 F",
+            "18 F",
+            "0.5 F",
+            "9 F"
+          ],
+          "answer": 0,
+          "explain": "C = q/V. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-def-3",
+          "type": "mcq",
+          "body": "تعتمد سعة الموصل الكروي على:",
+          "choices": [
+            "نصف قطره",
+            "شحنته",
+            "جهده",
+            "لونه"
+          ],
+          "answer": 0,
+          "explain": "C = 4πε0R.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11e-cap-def-4",
+          "type": "tf",
+          "body": "تتغير سعة الموصل بتغير شحنته.",
+          "answer": false,
+          "explain": "السعة ثابتة وتعتمد على الأبعاد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11e-cap-def-5",
+          "type": "written",
+          "body": "احسب سعة موصل شحنته 2.4×10^-6 C بجهد 40 V.",
+          "modelAnswer": "C = q/V = 2.4×10^-6/40 = 6×10^-8 F أي 0.06 ميكروفاراد.",
+          "explain": "نقسم الشحنة على الجهد.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-cap-cap",
+      "lessonId": "les-g11p-cap-cap",
+      "topicId": "top-g11p-cap",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: المواسع الكهربائي",
+      "questions": [
+        {
+          "id": "qg11e-cap-cap-1",
+          "type": "mcq",
+          "body": "يتكون المواسع من:",
+          "choices": [
+            "موصلين وعازل",
+            "عازلين فقط",
+            "موصل واحد",
+            "مغناطيس"
+          ],
+          "answer": 0,
+          "explain": "يفصل بينهما عازل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-cap-2",
+          "type": "mcq",
+          "body": "استخدام للمواسع:",
+          "choices": [
+            "الفلاش في الكاميرا",
+            "قياس الزمن",
+            "قياس الكتلة",
+            "التبريد"
+          ],
+          "answer": 0,
+          "explain": "يخزن الطاقة ثم يفرغها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-cap-3",
+          "type": "mcq",
+          "body": "المواسع يخزن:",
+          "choices": [
+            "شحنة وطاقة",
+            "كتلة",
+            "حرارة",
+            "ضوء"
+          ],
+          "answer": 0,
+          "explain": "طاقة كهربائية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-cap-4",
+          "type": "tf",
+          "body": "سعة المواسع قيمتها سالبة أحيانًا.",
+          "answer": false,
+          "explain": "السعة دائمًا موجبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-cap-5",
+          "type": "written",
+          "body": "اذكر تطبيقين للمواسعات.",
+          "modelAnswer": "وحدة الفلاش في التصوير، والوسادة الهوائية في السيارات.",
+          "explain": "من الكتاب.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-cap-charge",
+      "lessonId": "les-g11p-cap-charge",
+      "topicId": "top-g11p-cap",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: شحن المواسع وتفريغه",
+      "questions": [
+        {
+          "id": "qg11e-cap-charge-1",
+          "type": "mcq",
+          "body": "يتوقف شحن المواسع عند:",
+          "choices": [
+            "V المواسع = V البطارية",
+            "V = 0",
+            "q = 0",
+            "بعد ساعة"
+          ],
+          "answer": 0,
+          "explain": "لا يمر تيار بعدها.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11e-cap-charge-2",
+          "type": "mcq",
+          "body": "شحنتا لوحي المواسع:",
+          "choices": [
+            "متساويتان ومتعاكستان",
+            "متساويتان وموجبتان",
+            "مختلفتان",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "q و -q. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-charge-3",
+          "type": "mcq",
+          "body": "يفرغ المواسع بوصله:",
+          "choices": [
+            "بمقاومة",
+            "بعازل",
+            "ببطارية",
+            "بمغناطيس"
+          ],
+          "answer": 0,
+          "explain": "يمر تيار حتى تتلاشى الشحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-charge-4",
+          "type": "tf",
+          "body": "المواسع المشحون آمن بعد فصل البطارية دائمًا.",
+          "answer": false,
+          "explain": "قد يسبب صدمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-charge-5",
+          "type": "written",
+          "body": "اشرح كيف يشحن المواسع.",
+          "modelAnswer": "نصل لوحيه ببطارية فتنتقل الإلكترونات من اللوح الموجب للسالب حتى يتساوى الجهدان.",
+          "explain": "وصف الشحن.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-cap-parallel",
+      "lessonId": "les-g11p-cap-parallel",
+      "topicId": "top-g11p-cap",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: المواسع ذو اللوحين المتوازيين",
+      "questions": [
+        {
+          "id": "qg11e-cap-parallel-1",
+          "type": "mcq",
+          "body": "السعة تتناسب مع:",
+          "choices": [
+            "A/d",
+            "d/A",
+            "A·d",
+            "d"
+          ],
+          "answer": 0,
+          "explain": "C = ε0A/d.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-parallel-2",
+          "type": "mcq",
+          "body": "إذا تضاعفت المسافة بين اللوحين تصبح السعة:",
+          "choices": [
+            "نصفها",
+            "ضعفها",
+            "ثابتة",
+            "ربعها"
+          ],
+          "answer": 0,
+          "explain": "السعة تتناسب عكسيًا مع d.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11e-cap-parallel-3",
+          "type": "mcq",
+          "body": "المجال بين اللوحين:",
+          "choices": [
+            "منتظم",
+            "صفر",
+            "متغير",
+            "نقطي"
+          ],
+          "answer": 0,
+          "explain": "لوحان متوازيان قريبان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-parallel-4",
+          "type": "tf",
+          "body": "تزداد السعة بتصغير مساحة اللوحين.",
+          "answer": false,
+          "explain": "تقل السعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-parallel-5",
+          "type": "written",
+          "body": "احسب سعة مواسع A = 2×10^-4 م² و d = 1×10^-3 م.",
+          "modelAnswer": "C = 8.85×10^-12 × 2×10^-4 / 10^-3 = 1.77×10^-12 F.",
+          "explain": "نعوض بالعلاقة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-cap-calc",
+      "lessonId": "les-g11p-cap-calc",
+      "topicId": "top-g11p-cap",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: حسابات المواسع",
+      "questions": [
+        {
+          "id": "qg11e-cap-calc-1",
+          "type": "mcq",
+          "body": "شحنة مواسع 2 µF عند 10 V:",
+          "choices": [
+            "20 µC",
+            "0.2 µC",
+            "5 µC",
+            "12 µC"
+          ],
+          "answer": 0,
+          "explain": "Q = CV. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-calc-2",
+          "type": "mcq",
+          "body": "المجال بين لوحين بجهد 6 V وبعد 2 مم:",
+          "choices": [
+            "3000 V/m",
+            "12 V/m",
+            "0.33 V/m",
+            "300 V/m"
+          ],
+          "answer": 0,
+          "explain": "E = V/d. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11e-cap-calc-3",
+          "type": "mcq",
+          "body": "1 µF يساوي:",
+          "choices": [
+            "10^-6 F",
+            "10^-3 F",
+            "10^-9 F",
+            "10^-12 F"
+          ],
+          "answer": 0,
+          "explain": "ميكرو. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-calc-4",
+          "type": "tf",
+          "body": "Q = CV.",
+          "answer": true,
+          "explain": "من تعريف السعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-calc-5",
+          "type": "written",
+          "body": "احسب شحنة مواسع 5 µF موصول ببطارية 12 V.",
+          "modelAnswer": "Q = CV = 5×10^-6 × 12 = 6×10^-5 كولوم.",
+          "explain": "نضرب السعة بالجهد.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-cap-review",
+      "lessonId": "les-g11p-cap-review",
+      "topicId": "top-g11p-cap",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مراجعة السعة الكهربائية",
+      "questions": [
+        {
+          "id": "qg11e-cap-review-1",
+          "type": "mcq",
+          "body": "السعة تعتمد على:",
+          "choices": [
+            "الأبعاد والعازل",
+            "الشحنة فقط",
+            "الجهد فقط",
+            "الزمن"
+          ],
+          "answer": 0,
+          "explain": "خصائص هندسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-review-2",
+          "type": "mcq",
+          "body": "لزيادة السعة نزيد:",
+          "choices": [
+            "المساحة",
+            "المسافة",
+            "الجهد",
+            "الزمن"
+          ],
+          "answer": 0,
+          "explain": "C تتناسب مع A.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-review-3",
+          "type": "mcq",
+          "body": "1 pF يساوي:",
+          "choices": [
+            "10^-12 F",
+            "10^-9 F",
+            "10^-6 F",
+            "10^-3 F"
+          ],
+          "answer": 0,
+          "explain": "بيكو. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-review-4",
+          "type": "tf",
+          "body": "الفاراد وحدة صغيرة.",
+          "answer": false,
+          "explain": "وحدة كبيرة جدًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11e-cap-review-5",
+          "type": "written",
+          "body": "لخص كيف تتغير سعة المواسع المتوازي.",
+          "modelAnswer": "تزداد بزيادة مساحة اللوحين وبنقص المسافة بينهما.",
+          "explain": "من C = ε0A/d.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med-intro",
+      "lessonId": "les-g11p-med-intro",
+      "topicId": "top-g11p-med",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: التصوير الطبي",
+      "questions": [
+        {
+          "id": "qg11f-med-intro-1",
+          "type": "mcq",
+          "body": "جهاز فحص الحمل:",
+          "choices": [
+            "فوق الصوتية",
+            "الرنين",
+            "السينية",
+            "المقطعية"
+          ],
+          "answer": 0,
+          "explain": "آمن على الجنين نسبيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-intro-2",
+          "type": "mcq",
+          "body": "الأشعة السينية مناسبة لتشخيص:",
+          "choices": [
+            "الكسور",
+            "الحمل",
+            "الدماغ الناعم",
+            "الدم"
+          ],
+          "answer": 0,
+          "explain": "تظهر العظام بوضوح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-intro-3",
+          "type": "mcq",
+          "body": "فائدة التصوير الطبي:",
+          "choices": [
+            "تشخيص دون جراحة",
+            "زيادة الألم",
+            "استبدال العلاج",
+            "لا فائدة"
+          ],
+          "answer": 0,
+          "explain": "رؤية ما داخل الجسم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-intro-4",
+          "type": "tf",
+          "body": "تستخدم كل الفحوصات أشعة سينية.",
+          "answer": false,
+          "explain": "فوق الصوتية موجات ميكانيكية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-intro-5",
+          "type": "written",
+          "body": "اذكر استخدامين للتصوير الطبي.",
+          "modelAnswer": "تشخيص كسور العظام، ومتابعة الجنين أثناء الحمل.",
+          "explain": "من الفصل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med-xray",
+      "lessonId": "les-g11p-med-xray",
+      "topicId": "top-g11p-med",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الأشعة السينية",
+      "questions": [
+        {
+          "id": "qg11f-med-xray-1",
+          "type": "mcq",
+          "body": "الأشعة السينية:",
+          "choices": [
+            "موجات كهرومغناطيسية",
+            "موجات صوتية",
+            "جسيمات بطيئة",
+            "ضوء مرئي"
+          ],
+          "answer": 0,
+          "explain": "قصيرة الموجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-xray-2",
+          "type": "mcq",
+          "body": "سبب خطورة الأشعة السينية:",
+          "choices": [
+            "أنها مؤينة",
+            "أنها بطيئة",
+            "أنها مرئية",
+            "أنها ضعيفة"
+          ],
+          "answer": 0,
+          "explain": "تخترق وتؤين الخلايا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-xray-3",
+          "type": "mcq",
+          "body": "الوقاية من الأشعة السينية بـ:",
+          "choices": [
+            "الواقي الرصاصي",
+            "النظارة",
+            "القفاز القطني",
+            "الملح"
+          ],
+          "answer": 0,
+          "explain": "الرصاص يمتصها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-xray-4",
+          "type": "tf",
+          "body": "الأشعة السينية تخترق الأنسجة.",
+          "answer": true,
+          "explain": "لها طاقة عالية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-xray-5",
+          "type": "written",
+          "body": "لماذا يجب تقليل التعرض للأشعة السينية؟",
+          "modelAnswer": "لأنها أشعة مؤينة قد تضر الخلايا مع التكرار.",
+          "explain": "المخاطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med-prod",
+      "lessonId": "les-g11p-med-prod",
+      "topicId": "top-g11p-med",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: إنتاج الأشعة السينية",
+      "questions": [
+        {
+          "id": "qg11f-med-prod-1",
+          "type": "mcq",
+          "body": "المصعد في أنبوب الأشعة مصنوع من:",
+          "choices": [
+            "التنجستن",
+            "النحاس",
+            "البلاستيك",
+            "الزجاج"
+          ],
+          "answer": 0,
+          "explain": "يتحمل الحرارة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-prod-2",
+          "type": "mcq",
+          "body": "الجهد المستخدم لإنتاج الأشعة:",
+          "choices": [
+            "عالٍ جدًا",
+            "منخفض",
+            "صفر",
+            "1.5 V"
+          ],
+          "answer": 0,
+          "explain": "20-150 kV.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-prod-3",
+          "type": "mcq",
+          "body": "معظم طاقة الإلكترونات تتحول إلى:",
+          "choices": [
+            "حرارة",
+            "أشعة سينية",
+            "ضوء",
+            "صوت"
+          ],
+          "answer": 0,
+          "explain": "نحو 98% حرارة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-prod-4",
+          "type": "tf",
+          "body": "أنبوب الأشعة مليء بالهواء.",
+          "answer": false,
+          "explain": "مفرغ من الهواء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-prod-5",
+          "type": "written",
+          "body": "اشرح خطوات إنتاج الأشعة السينية.",
+          "modelAnswer": "تبعث الإلكترونات من المهبط وتسرع بجهد عالٍ نحو مصعد تنجستن فتصطدم به فتتولد أشعة سينية.",
+          "explain": "الآلية. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med-image",
+      "lessonId": "les-g11p-med-image",
+      "topicId": "top-g11p-med",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: صورة الأشعة السينية",
+      "questions": [
+        {
+          "id": "qg11f-med-image-1",
+          "type": "mcq",
+          "body": "تظهر العظام في صورة الأشعة:",
+          "choices": [
+            "بيضاء",
+            "سوداء",
+            "زرقاء",
+            "لا تظهر"
+          ],
+          "answer": 0,
+          "explain": "تمتص الأشعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-image-2",
+          "type": "mcq",
+          "body": "الأنسجة الرخوة تظهر:",
+          "choices": [
+            "داكنة",
+            "بيضاء",
+            "حمراء",
+            "لامعة"
+          ],
+          "answer": 0,
+          "explain": "تمر الأشعة خلالها.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-image-3",
+          "type": "mcq",
+          "body": "يتكون اختلاف الصورة بسبب:",
+          "choices": [
+            "اختلاف امتصاص الأشعة",
+            "اللون",
+            "الحرارة",
+            "الصوت"
+          ],
+          "answer": 0,
+          "explain": "كثافة الأنسجة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-image-4",
+          "type": "tf",
+          "body": "تمر الأشعة بنفس المقدار في كل الأنسجة.",
+          "answer": false,
+          "explain": "يختلف الامتصاص.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-image-5",
+          "type": "written",
+          "body": "لماذا تظهر العظام بيضاء؟",
+          "modelAnswer": "لأنها كثيفة فتمتص الأشعة السينية فلا تصل إلى الفيلم.",
+          "explain": "التفسير. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med-us",
+      "lessonId": "les-g11p-med-us",
+      "topicId": "top-g11p-med",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الموجات فوق الصوتية",
+      "questions": [
+        {
+          "id": "qg11f-med-us-1",
+          "type": "mcq",
+          "body": "الموجات فوق الصوتية ترددها:",
+          "choices": [
+            "فوق 20 kHz",
+            "أقل من 20 Hz",
+            "20-20k Hz",
+            "ضوئية"
+          ],
+          "answer": 0,
+          "explain": "فوق حد السمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-us-2",
+          "type": "mcq",
+          "body": "تعتمد الصورة على:",
+          "choices": [
+            "الصدى المرتد",
+            "الضوء",
+            "الحرارة",
+            "المغناطيس"
+          ],
+          "answer": 0,
+          "explain": "انعكاس الموجات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-us-3",
+          "type": "mcq",
+          "body": "سرعة الصوت في جسم الإنسان:",
+          "choices": [
+            "1540 m/s",
+            "340 m/s",
+            "3×10^8",
+            "1000 m/s"
+          ],
+          "answer": 0,
+          "explain": "وسط الأنسجة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-us-4",
+          "type": "tf",
+          "body": "فوق الصوتية أشعة مؤينة.",
+          "answer": false,
+          "explain": "موجات ميكانيكية آمنة نسبيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-us-5",
+          "type": "written",
+          "body": "اشرح كيف يحسب الجهاز عمق العضو.",
+          "modelAnswer": "من زمن عودة الصدى وسرعة الصوت في الجسم (1540 م/ث).",
+          "explain": "المبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med-review",
+      "lessonId": "les-g11p-med-review",
+      "topicId": "top-g11p-med",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مراجعة التشخيص الطبي",
+      "questions": [
+        {
+          "id": "qg11f-med-review-1",
+          "type": "mcq",
+          "body": "أي تقنية لا تستخدم أشعة مؤينة:",
+          "choices": [
+            "فوق الصوتية",
+            "السينية",
+            "المقطعية",
+            "السينية للأسنان"
+          ],
+          "answer": 0,
+          "explain": "موجات صوتية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-review-2",
+          "type": "mcq",
+          "body": "تنتج الأشعة السينية من اصطدام الإلكترونات بـ:",
+          "choices": [
+            "مصعد تنجستن",
+            "الهواء",
+            "المهبط",
+            "الزجاج"
+          ],
+          "answer": 0,
+          "explain": "الهدف المعدني.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11f-med-review-3",
+          "type": "mcq",
+          "body": "أفضل تصوير للحمل:",
+          "choices": [
+            "فوق الصوتية",
+            "السينية",
+            "المقطعية",
+            "الرنين"
+          ],
+          "answer": 0,
+          "explain": "أكثر أمانًا للجنين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-review-4",
+          "type": "tf",
+          "body": "الأشعة السينية موجات صوتية.",
+          "answer": false,
+          "explain": "كهرومغناطيسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11f-med-review-5",
+          "type": "written",
+          "body": "قارن بين الأشعة السينية وفوق الصوتية.",
+          "modelAnswer": "السينية كهرومغناطيسية مؤينة للكسور، وفوق الصوتية موجات صوتية آمنة نسبيًا للحمل.",
+          "explain": "مقارنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med2-mri",
+      "lessonId": "les-g11p-med2-mri",
+      "topicId": "top-g11p-med2",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: التصوير بالرنين المغناطيسي",
+      "questions": [
+        {
+          "id": "qg11g-med2-mri-1",
+          "type": "mcq",
+          "body": "الرنين المغناطيسي مناسب لـ:",
+          "choices": [
+            "الدماغ والأنسجة",
+            "الكسور فقط",
+            "الأسنان",
+            "العظام"
+          ],
+          "answer": 0,
+          "explain": "الأنسجة الرخوة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-mri-2",
+          "type": "mcq",
+          "body": "يعتمد الرنين على بروتونات:",
+          "choices": [
+            "الماء",
+            "الدهون",
+            "العظام",
+            "الهواء"
+          ],
+          "answer": 0,
+          "explain": "الهيدروجين في الماء.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-mri-3",
+          "type": "mcq",
+          "body": "يستخدم الرنين:",
+          "choices": [
+            "مجالًا مغناطيسيًا وموجات راديو",
+            "أشعة سينية",
+            "صوتًا فقط",
+            "حرارة"
+          ],
+          "answer": 0,
+          "explain": "لا أشعة مؤينة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-mri-4",
+          "type": "tf",
+          "body": "يستخدم الرنين أشعة سينية.",
+          "answer": false,
+          "explain": "موجات راديو ومجال مغناطيسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-mri-5",
+          "type": "written",
+          "body": "لماذا يفضل الرنين لأمراض الدماغ؟",
+          "modelAnswer": "لأنه يصور الأنسجة الرخوة بدقة دون أشعة مؤينة.",
+          "explain": "الفائدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med2-align",
+      "lessonId": "les-g11p-med2-align",
+      "topicId": "top-g11p-med2",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: محاذاة البروتونات",
+      "questions": [
+        {
+          "id": "qg11g-med2-align-1",
+          "type": "mcq",
+          "body": "بدون مجال تكون البروتونات:",
+          "choices": [
+            "عشوائية",
+            "مصطفة",
+            "ثابتة",
+            "معدومة"
+          ],
+          "answer": 0,
+          "explain": "لا اتجاه محدد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-align-2",
+          "type": "mcq",
+          "body": "ترفع طاقة البروتونات بـ:",
+          "choices": [
+            "نبضة راديو",
+            "تسخين",
+            "تبريد",
+            "ضوء"
+          ],
+          "answer": 0,
+          "explain": "موجات راديو.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-align-3",
+          "type": "mcq",
+          "body": "تلتقط الإشارة عند:",
+          "choices": [
+            "عودة البروتونات",
+            "بداية النبضة",
+            "نهاية الفحص",
+            "الدخول"
+          ],
+          "answer": 0,
+          "explain": "بعد انقطاع النبضة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11g-med2-align-4",
+          "type": "tf",
+          "body": "تصطف البروتونات مع المجال الخارجي.",
+          "answer": true,
+          "explain": "تميل للمحاذاة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-align-5",
+          "type": "written",
+          "body": "اشرح خطوات عمل الرنين.",
+          "modelAnswer": "تصطف البروتونات بالمجال، ترفع طاقتها بنبضة راديو، ثم تصدر إشارة عند عودتها.",
+          "explain": "الآلية. وهذا هو الجواب الصحيح.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med2-uses",
+      "lessonId": "les-g11p-med2-uses",
+      "topicId": "top-g11p-med2",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: استخدامات الرنين المغناطيسي",
+      "questions": [
+        {
+          "id": "qg11g-med2-uses-1",
+          "type": "mcq",
+          "body": "من استخدامات الرنين:",
+          "choices": [
+            "تصوير الأوعية",
+            "تصوير الأسنان فقط",
+            "قياس الحرارة",
+            "قياس الوزن"
+          ],
+          "answer": 0,
+          "explain": "الشرايين والأورام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-uses-2",
+          "type": "mcq",
+          "body": "ميزة الرنين:",
+          "choices": [
+            "دقة في الأنسجة الرخوة",
+            "سرعة فائقة",
+            "رخص",
+            "بساطة"
+          ],
+          "answer": 0,
+          "explain": "تفاصيل واضحة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-uses-3",
+          "type": "mcq",
+          "body": "الرنين لا يستخدم:",
+          "choices": [
+            "أشعة مؤينة",
+            "مجالًا",
+            "راديو",
+            "حاسوبًا"
+          ],
+          "answer": 0,
+          "explain": "آمن من الإشعاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-uses-4",
+          "type": "tf",
+          "body": "يستخدم الرنين لتشخيص أمراض القلب.",
+          "answer": true,
+          "explain": "من استخداماته.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-uses-5",
+          "type": "written",
+          "body": "اذكر ثلاثة استخدامات للرنين.",
+          "modelAnswer": "تصوير الدماغ والأوعية، كشف الأورام، وتشخيص الأربطة والمفاصل.",
+          "explain": "من الفصل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med2-safe",
+      "lessonId": "les-g11p-med2-safe",
+      "topicId": "top-g11p-med2",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: سلامة الرنين والتصوير",
+      "questions": [
+        {
+          "id": "qg11g-med2-safe-1",
+          "type": "mcq",
+          "body": "يجب إزالة المعادن قبل الرنين لأن:",
+          "choices": [
+            "المجال يجذبها",
+            "الصوت",
+            "الحرارة",
+            "الراديو"
+          ],
+          "answer": 0,
+          "explain": "خطر حركتها.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-safe-2",
+          "type": "mcq",
+          "body": "الرنين لا يحوي:",
+          "choices": [
+            "إشعاعًا مؤينًا",
+            "مجالًا",
+            "موجات",
+            "حاسوبًا"
+          ],
+          "answer": 0,
+          "explain": "بعكس السينية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-safe-3",
+          "type": "mcq",
+          "body": "يشعر المريض أثناء الفحص بـ:",
+          "choices": [
+            "أصوات عالية",
+            "ألم شديد",
+            "غثيان دائم",
+            "نعاس"
+          ],
+          "answer": 0,
+          "explain": "من الجهاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-safe-4",
+          "type": "tf",
+          "body": "يمكن لمن له شريحة معدنية إجراء الرنين بأمان دائمًا.",
+          "answer": false,
+          "explain": "قد تتحرك الشريحة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-safe-5",
+          "type": "written",
+          "body": "اذكر احتياطين قبل الرنين.",
+          "modelAnswer": "إزالة المعادن، والتأكد من عدم وجود شرائح معدنية مزروعة.",
+          "explain": "السلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med2-centrifuge",
+      "lessonId": "les-g11p-med2-centrifuge",
+      "topicId": "top-g11p-med2",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: جهاز الطرد المركزي",
+      "questions": [
+        {
+          "id": "qg11g-med2-centrifuge-1",
+          "type": "mcq",
+          "body": "يفصل الطرد المركزي حسب:",
+          "choices": [
+            "الكثافة",
+            "اللون",
+            "الرائحة",
+            "الشفافية"
+          ],
+          "answer": 0,
+          "explain": "الأثقل يبتعد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-centrifuge-2",
+          "type": "mcq",
+          "body": "تتجه الجسيمات الأثقل نحو:",
+          "choices": [
+            "الخارج",
+            "المركز",
+            "الأعلى",
+            "لا تتحرك"
+          ],
+          "answer": 0,
+          "explain": "قوة الطرد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-centrifuge-3",
+          "type": "mcq",
+          "body": "من استخداماته:",
+          "choices": [
+            "فصل مكونات الدم",
+            "قياس الضغط",
+            "قياس الحرارة",
+            "تصوير"
+          ],
+          "answer": 0,
+          "explain": "في المختبرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-centrifuge-4",
+          "type": "tf",
+          "body": "تبقى مكونات السائل مختلطة في الطرد المركزي.",
+          "answer": false,
+          "explain": "تنفصل حسب الكثافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-centrifuge-5",
+          "type": "written",
+          "body": "اشرح مبدأ الطرد المركزي.",
+          "modelAnswer": "يدور السائل بسرعة فتتجه الجسيمات الأثقل للخارج والأخف للداخل فتنفصل.",
+          "explain": "المبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-med2-review",
+      "lessonId": "les-g11p-med2-review",
+      "topicId": "top-g11p-med2",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مراجعة الرنين والطرد المركزي",
+      "questions": [
+        {
+          "id": "qg11g-med2-review-1",
+          "type": "mcq",
+          "body": "ميزة الرنين على السينية:",
+          "choices": [
+            "لا إشعاع مؤين",
+            "أسرع",
+            "أرخص",
+            "أبسط"
+          ],
+          "answer": 0,
+          "explain": "أكثر أمانًا للأنسجة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-review-2",
+          "type": "mcq",
+          "body": "يعتمد الرنين على:",
+          "choices": [
+            "بروتونات الهيدروجين",
+            "الكالسيوم",
+            "الحديد",
+            "الأكسجين"
+          ],
+          "answer": 0,
+          "explain": "في الماء. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11g-med2-review-3",
+          "type": "mcq",
+          "body": "يفصل الطرد المركزي:",
+          "choices": [
+            "مكونات الدم",
+            "الأشعة",
+            "الصوت",
+            "الحرارة"
+          ],
+          "answer": 0,
+          "explain": "بلازما وكريات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-review-4",
+          "type": "tf",
+          "body": "يحتاج الرنين إلى حجرة معتمة.",
+          "answer": false,
+          "explain": "يحتاج مجالًا مغناطيسيًا قويًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11g-med2-review-5",
+          "type": "written",
+          "body": "لخص مبدأي الرنين والطرد المركزي.",
+          "modelAnswer": "الرنين: إشارة بروتونات الماء بمجال مغناطيسي. الطرد: فصل المكونات بالدوران حسب الكثافة.",
+          "explain": "تلخيص. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
