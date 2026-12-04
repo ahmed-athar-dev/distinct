@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الأرقام والإحصائيات — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link href="assets/fonts/cairo.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:860px">
+
+  <div class="section-head"><h1 style="font-size:26px;margin:0">أرقام المنصة كما هي</h1></div>
+  <p class="muted" style="max-width:640px;margin-bottom:22px">كل الأرقام في هذه الصفحة تُحسب مباشرة من ملفات المحتوى نفسها عند فتح الصفحة، لا رقم فيها مكتوب باليد.</p>
+
+  <div class="stat-strip" id="totals" style="margin-bottom:22px"></div>
+
+  <div class="stack">
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:12px">التغطية حسب المرحلة</h2>
+      <div id="by-stage" class="stack" style="gap:10px"></div>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:12px">المواد حسب المرحلة</h2>
+      <div id="by-subject" class="stack" style="gap:14px"></div>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-bottom:8px">صراحة حالة المحتوى</h2>
+      <p class="muted" id="honesty" style="margin:0;font-size:14.5px;line-height:1.9"></p>
+    </div>
+    <a class="btn ghost" href="index.html"><i data-lucide="arrow-right"></i> العودة إلى الرئيسية</a>
+  </div>
+</main>
+
+<script type="module">
+import { boot } from './assets/js/ui.js';
+import { getCurriculum, getQuizzes, getResources } from './assets/js/data.js';
+boot('stats.html');
+
+const [cur, qz, res] = await Promise.all([getCurriculum(), getQuizzes(), getResources()]);
+
+const qByLesson = new Set(qz.quizzes.map(z => z.lessonId));
+const nQuestions = qz.quizzes.reduce((n, z) => n + (z.questions || []).length, 0);
+
+let totalLessons = 0, thin = 0;
+const stageRows = [], subjectRows = [];
+for (const st of cur.stages) {
+  let stLessons = 0; const subs = [];
+  for (const tr of st.tracks) for (const s of tr.subjects) {
+    const lessons = (s.topics || []).flatMap(t => t.lessons || []);
+    if (!lessons.length) continue;
+    stLessons += lessons.length;
+    subs.push({ name: s.name, track: tr.name || '', n: lessons.length });
+    for (const l of lessons) {
+      totalLessons++;
+      const summ = (l.summary || '').trim();
+      const pts = (l.points || []).length;
+      if (l.reviewStatus === 'original-intro' || summ.length < 120 || pts < 3) thin++;
+    }
+  }
+  stageRows.push({ name: st.name, subjects: subs.length, lessons: stLessons });
+  subjectRows.push({ stage: st.name, subs });
+}
+
+document.getElementById('totals').innerHTML = [
+  { n: totalLessons, t: 'درسًا' },
+  { n: qz.quizzes.length, t: 'اختبارًا' },
+  { n: nQuestions, t: 'سؤال اختبار' },
+  { n: res.resources.length, t: 'مصدرًا موثقًا' },
+].map(s => `<div class="stat"><b>${s.n}</b><span>${s.t}</span></div>`).join('');
+
+document.getElementById('by-stage').innerHTML = stageRows.map(r => `
+  <div class="row" style="justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <b>${r.name}</b>
+    <span class="muted" style="font-size:14px">${r.subjects} مادة · ${r.lessons} درسًا</span>
+  </div>`).join('');
+
+document.getElementById('by-subject').innerHTML = subjectRows.map(g => `
+  <div>
+    <h3 style="font-size:15.5px;margin:0 0 6px">${g.stage}</h3>
+    <div class="row" style="gap:6px;flex-wrap:wrap">${g.subs.map(s => `<span class="chip" style="font-size:13px">${s.name} · ${s.n}</span>`).join('')}</div>
+  </div>`).join('');
+
+document.getElementById('honesty').innerHTML =
+  'من أصل ' + totalLessons + ' درسًا، يحمل ' + thin + ' درسًا وسم «محتوى أصلي من تأليفنا يحتاج مراجعة معلم» أو شرحًا مختصرًا. ' +
+  'هذه الدروس كُتبت بصياغتنا مستندة إلى الكتب الرسمية ومصادر مفتوحة موثقة في المكتبة، ولم تُراجَع بعد من معلمي الاختصاص، فقارنها دائمًا بالكتاب المدرسي. ' +
+  'مصادر المكتبة (' + res.resources.length + ') تحمل تاريخ تحقق ونطاق قراءة صريحًا على كل بطاقة، بما فيه ما قُرئ جزئيًا فقط.';
+</script>
+</body>
+</html>

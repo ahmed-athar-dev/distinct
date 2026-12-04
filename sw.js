@@ -1,10 +1,10 @@
 // Distinct — Service Worker: تخزين مسبق للصفحات الأساسية وعمل دون اتصال
-const CACHE = 'distinct-v328';
+const CACHE = 'distinct-v330';
 const PRECACHE = [
   './', 'index.html', 'onboarding.html', 'dashboard.html', 'subjects.html',
   'subject.html', 'lesson.html', 'quiz.html', 'results.html', 'map.html',
   'planner.html', 'library.html', 'teachers.html', 'tutor.html', 'settings.html',
-  'account.html', 'admin.html', 'plans.html', 'custom-quiz.html', 'videos.html', 'video.html', 'about.html', 'groups.html', 'privacy.html',
+  'account.html', 'admin.html', 'plans.html', 'custom-quiz.html', 'videos.html', 'video.html', 'about.html', 'groups.html', 'privacy.html', 'stats.html',
   'assets/css/app.css', 'assets/img/logo.svg', 'assets/img/icon-192.png', 'assets/img/icon-512.png', 'assets/img/apple-touch-icon.png',
   'assets/fonts/cairo.css', 'assets/vendor/lucide.min.js',
   'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/ui.js', 'assets/js/search.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/voice.js',
