@@ -2260,6 +2260,609 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-math7-data",
+      "lessonId": "eg-les-math7-data",
+      "topicId": "eg-top-math7-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: تنظيم البيانات",
+      "questions": [
+        {
+          "id": "eg-egs11",
+          "type": "mcq",
+          "body": "تكرار القيمة هو:",
+          "choices": [
+            "عدد مرات ظهورها",
+            "مجموع القيم",
+            "أكبر قيمة",
+            "عدد الجداول"
+          ],
+          "answer": 0,
+          "explain": "عدد مرات الظهور.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egs12",
+          "type": "mcq",
+          "body": "في البيانات 2،3،2،4،2 تكرار القيمة 2:",
+          "choices": [
+            "1",
+            "4",
+            "2",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "ظهرت 3 مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egs13",
+          "type": "mcq",
+          "body": "مجموع التكرارات يساوي:",
+          "choices": [
+            "أكبر تكرار",
+            "عدد البيانات",
+            "عدد القيم المختلفة",
+            "صفرًا"
+          ],
+          "answer": 1,
+          "explain": "قاعدة أساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egs14",
+          "type": "tf",
+          "body": "يمكن تمثيل البيانات التكرارية بالأعمدة البيانية.",
+          "answer": true,
+          "explain": "طريقة عرض شائعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egs15",
+          "type": "written",
+          "body": "نظّم في جدول تكراري: 4،6،4،5،6،4.",
+          "modelAnswer": "4 تكرارها 3، 5 تكرارها 1، 6 تكرارها 2. مجموع التكرارات 6.",
+          "explain": "عدّ كل قيمة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-mean",
+      "lessonId": "eg-les-math7-mean",
+      "topicId": "eg-top-math7-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الوسط الحسابي",
+      "questions": [
+        {
+          "id": "eg-egs21",
+          "type": "mcq",
+          "body": "الوسط الحسابي لـ 3،5،7:",
+          "choices": [
+            "5",
+            "3",
+            "7",
+            "15"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 15÷3=5.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egs22",
+          "type": "mcq",
+          "body": "وسط 10 و20:",
+          "choices": [
+            "15",
+            "30",
+            "10",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 30÷2=15.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egs23",
+          "type": "mcq",
+          "body": "قيم 4(مرتان) و6(3 مرات)، الوسط=:",
+          "choices": [
+            "4.8",
+            "5.2",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "(8+18)÷5=26÷5=5.2.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egs24",
+          "type": "tf",
+          "body": "الوسط الحسابي قد لا يساوي أي قيمة من القيم.",
+          "answer": true,
+          "explain": "مثل وسط 1 و2 هو 1.5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egs25",
+          "type": "written",
+          "body": "احسب الوسط الحسابي لدرجات: 8،9،7،10،6.",
+          "modelAnswer": "المجموع 40، الوسط = 40÷5 = 8.",
+          "explain": "اجمع ثم اقسم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-pie",
+      "lessonId": "eg-les-math7-pie",
+      "topicId": "eg-top-math7-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: القطاعات الدائرية",
+      "questions": [
+        {
+          "id": "eg-egs31",
+          "type": "mcq",
+          "body": "فئة تكرارها نصف المجموع زاوية قطاعها:",
+          "choices": [
+            "45°",
+            "90°",
+            "360°",
+            "180°"
+          ],
+          "answer": 3,
+          "explain": "الحساب: نصف 360.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egs32",
+          "type": "mcq",
+          "body": "مجموع زوايا القطاعات في الدائرة:",
+          "choices": [
+            "270°",
+            "180°",
+            "90°",
+            "360°"
+          ],
+          "answer": 3,
+          "explain": "زاوية الدائرة كاملة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egs33",
+          "type": "mcq",
+          "body": "تكرار 10 من مجموع 50، الزاوية:",
+          "choices": [
+            "36°",
+            "72°",
+            "100°",
+            "50°"
+          ],
+          "answer": 1,
+          "explain": "10/50×360=72.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egs34",
+          "type": "tf",
+          "body": "كلما زاد التكرار زادت زاوية القطاع.",
+          "answer": true,
+          "explain": "تناسب طردي.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egs35",
+          "type": "written",
+          "body": "فصل فيه 30 طالبًا، 15 منهم يفضلون العلوم. احسب زاوية قطاعهم.",
+          "modelAnswer": "15/30×360 = 180°.",
+          "explain": "نصف الدائرة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-angles",
+      "lessonId": "eg-les-math7-angles",
+      "topicId": "eg-top-math7-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: أنواع الزوايا والعلاقات بينها",
+      "questions": [
+        {
+          "id": "eg-egg11",
+          "type": "mcq",
+          "body": "زاوية قياسها 120°:",
+          "choices": [
+            "قائمة",
+            "منفرجة",
+            "مستقيمة",
+            "حادة"
+          ],
+          "answer": 1,
+          "explain": "بين 90 و180.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg12",
+          "type": "mcq",
+          "body": "متممة زاوية 25°:",
+          "choices": [
+            "90°",
+            "155°",
+            "65°",
+            "75°"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 90-25=65.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egg13",
+          "type": "mcq",
+          "body": "مكملة زاوية 80°:",
+          "choices": [
+            "10°",
+            "180°",
+            "90°",
+            "100°"
+          ],
+          "answer": 3,
+          "explain": "180-80=100.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egg14",
+          "type": "tf",
+          "body": "الزاويتان المتقابلتان بالرأس متساويتان في القياس.",
+          "answer": true,
+          "explain": "خاصية أساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg15",
+          "type": "written",
+          "body": "زاويتان متكاملتان إحداهما 65°. أوجد الأخرى.",
+          "modelAnswer": "180-65=115°.",
+          "explain": "اطرح من 180.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-parallel",
+      "lessonId": "eg-les-math7-parallel",
+      "topicId": "eg-top-math7-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التوازي",
+      "questions": [
+        {
+          "id": "eg-egg21",
+          "type": "mcq",
+          "body": "المستقيمان المتوازيان:",
+          "choices": [
+            "يتعامدان",
+            "يتقاطعان بقائمة",
+            "لا يتقاطعان",
+            "يتطابقان دائمًا"
+          ],
+          "answer": 2,
+          "explain": "تعريف التوازي.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg22",
+          "type": "mcq",
+          "body": "بين متوازيين، الزاوية المناظرة لزاوية 55°:",
+          "choices": [
+            "90°",
+            "55°",
+            "125°",
+            "35°"
+          ],
+          "answer": 1,
+          "explain": "المتناظرة متساوية.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egg23",
+          "type": "mcq",
+          "body": "الزاويتان المتحالفتان مجموعهما:",
+          "choices": [
+            "360°",
+            "90°",
+            "180°",
+            "متساويتان فقط"
+          ],
+          "answer": 2,
+          "explain": "متكاملتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg24",
+          "type": "tf",
+          "body": "الزوايا المتبادلة بين مستقيمين متوازيين متساوية.",
+          "answer": true,
+          "explain": "خاصية القاطع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg25",
+          "type": "written",
+          "body": "قاطع يقطع مستقيمين متوازيين، زاوية قياسها 75°. أوجد متحالفتها.",
+          "modelAnswer": "180-75=105°.",
+          "explain": "المتحالفة متكاملة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-triangle",
+      "lessonId": "eg-les-math7-triangle",
+      "topicId": "eg-top-math7-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: المثلث",
+      "questions": [
+        {
+          "id": "eg-egg31",
+          "type": "mcq",
+          "body": "مجموع زوايا المثلث:",
+          "choices": [
+            "270°",
+            "90°",
+            "180°",
+            "360°"
+          ],
+          "answer": 2,
+          "explain": "نظرية أساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg32",
+          "type": "mcq",
+          "body": "مثلث زاويتاه 70° و40°، الثالثة:",
+          "choices": [
+            "70°",
+            "110°",
+            "80°",
+            "40°"
+          ],
+          "answer": 0,
+          "explain": "180-110=70.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egg33",
+          "type": "mcq",
+          "body": "المثلث متساوي الساقين فيه:",
+          "choices": [
+            "زاوية قائمة حتمًا",
+            "لا تساوي",
+            "ضلعان متساويان",
+            "كل الأضلاع متساوية"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: ضلعان متساويان. تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg34",
+          "type": "tf",
+          "body": "المثلث القائم يمكن أن يكون متساوي الساقين.",
+          "answer": true,
+          "explain": "زاويتاه 45 و45.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg35",
+          "type": "written",
+          "body": "مثلث زاوية خارجية قياسها 120° وإحدى الداخليتين البعيدتين 50°. أوجد الأخرى.",
+          "modelAnswer": "120-50=70°.",
+          "explain": "الخارجية = مجموع البعيدتين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-quad",
+      "lessonId": "eg-les-math7-quad",
+      "topicId": "eg-top-math7-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الأشكال الرباعية",
+      "questions": [
+        {
+          "id": "eg-egg41",
+          "type": "mcq",
+          "body": "مجموع زوايا الشكل الرباعي:",
+          "choices": [
+            "180°",
+            "360°",
+            "90°",
+            "270°"
+          ],
+          "answer": 1,
+          "explain": "(4-2)×180.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg42",
+          "type": "mcq",
+          "body": "أقطار أي شكل متساوية؟",
+          "choices": [
+            "متوازي الأضلاع",
+            "المستطيل",
+            "المعين",
+            "شبه المنحرف"
+          ],
+          "answer": 1,
+          "explain": "المستطيل والمربع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg43",
+          "type": "mcq",
+          "body": "المعين أقطاره:",
+          "choices": [
+            "متعامدة",
+            "متساوية فقط",
+            "متوازية",
+            "منصفة للأضلاع"
+          ],
+          "answer": 0,
+          "explain": "المعين أقطاره متعامدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg44",
+          "type": "tf",
+          "body": "كل مربع مستطيل، وليس كل مستطيل مربعًا.",
+          "answer": true,
+          "explain": "المربع أخص.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg45",
+          "type": "written",
+          "body": "شكل رباعي زواياه 90° و100° و80°. أوجد الرابعة.",
+          "modelAnswer": "360-(90+100+80)=90°.",
+          "explain": "اطرح من 360.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-polygon",
+      "lessonId": "eg-les-math7-polygon",
+      "topicId": "eg-top-math7-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: المضلعات",
+      "questions": [
+        {
+          "id": "eg-egg51",
+          "type": "mcq",
+          "body": "مجموع زوايا الخماسي الداخلية:",
+          "choices": [
+            "540°",
+            "360°",
+            "180°",
+            "720°"
+          ],
+          "answer": 0,
+          "explain": "(5-2)×180.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egg52",
+          "type": "mcq",
+          "body": "زاوية السداسي المنتظم الداخلية:",
+          "choices": [
+            "108°",
+            "135°",
+            "120°",
+            "90°"
+          ],
+          "answer": 2,
+          "explain": "720÷6=120.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egg53",
+          "type": "mcq",
+          "body": "مجموع الزوايا الخارجية لأي مضلع:",
+          "choices": [
+            "يتغير حسب ن",
+            "360°",
+            "540°",
+            "180°"
+          ],
+          "answer": 1,
+          "explain": "الحساب: ثابت 360.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg54",
+          "type": "tf",
+          "body": "المثلث المتساوي الأضلاع مضلع منتظم.",
+          "answer": true,
+          "explain": "أضلاعه وزواياه متساوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg55",
+          "type": "written",
+          "body": "احسب زاوية المضلع المنتظم ذي 10 أضلاع.",
+          "modelAnswer": "(10-2)×180÷10 = 1440÷10 = 144°.",
+          "explain": "طبق القانون.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-coord",
+      "lessonId": "eg-les-math7-coord",
+      "topicId": "eg-top-math7-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الإحداثيات",
+      "questions": [
+        {
+          "id": "eg-egg61",
+          "type": "mcq",
+          "body": "النقطة (3،-2) تقع في الربع:",
+          "choices": [
+            "الثاني",
+            "الثالث",
+            "الرابع",
+            "الأول"
+          ],
+          "answer": 2,
+          "explain": "س موجب وص سالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg62",
+          "type": "mcq",
+          "body": "نقطة الأصل هي:",
+          "choices": [
+            "(0،1)",
+            "(1،1)",
+            "(1،0)",
+            "(0،0)"
+          ],
+          "answer": 3,
+          "explain": "تقاطع المحورين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg63",
+          "type": "mcq",
+          "body": "في الزوج (5،2) العدد 5 يمثل:",
+          "choices": [
+            "الميل",
+            "البعد",
+            "الصادي",
+            "الإحداثي السيني"
+          ],
+          "answer": 3,
+          "explain": "الأول سيني.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg64",
+          "type": "tf",
+          "body": "النقطة (-3،-4) في الربع الثالث.",
+          "answer": true,
+          "explain": "سالب وسالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egg65",
+          "type": "written",
+          "body": "حدد ربع كل نقطة: (2،3)، (-1،4)، (-5،-2)، (6،-1).",
+          "modelAnswer": "أول، ثانٍ، ثالث، رابع على الترتيب.",
+          "explain": "انظر إشارتي س وص.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
