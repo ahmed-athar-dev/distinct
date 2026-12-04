@@ -24533,6 +24533,654 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pri4m-placevalue",
+      "lessonId": "eg-les-pri4m-placevalue",
+      "topicId": "eg-top-pri4-math-t1-placevalue",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: القيمة المكانية والأعداد الكبيرة",
+      "questions": [
+        {
+          "id": "eg-pm411",
+          "type": "mcq",
+          "body": "قيمة الرقم 4 في العدد 3 456 278 هي:",
+          "choices": [
+            "40 000",
+            "4 000",
+            "400",
+            "400 000"
+          ],
+          "answer": 3,
+          "explain": "يقع في خانة مئات الألوف.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm412",
+          "type": "mcq",
+          "body": "الصيغة التحليلية للعدد 5 302 هي:",
+          "choices": [
+            "5 000 + 300 + 2",
+            "5 000 + 30 + 2",
+            "5 + 3 + 2",
+            "500 + 30 + 2"
+          ],
+          "answer": 0,
+          "explain": "خمسة آلاف وثلاثمائة واثنان.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm413",
+          "type": "mcq",
+          "body": "عند ضرب عدد في 10 تنتقل كل خانة:",
+          "choices": [
+            "لا تتغير",
+            "خانة إلى اليمين",
+            "خانة واحدة إلى اليسار",
+            "خانتين لليسار"
+          ],
+          "answer": 2,
+          "explain": "فالقيمة تتضاعف عشر مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm414",
+          "type": "mcq",
+          "body": "تقريب العدد 6 748 لأقرب ألف هو:",
+          "choices": [
+            "7 000",
+            "6 700",
+            "6 000",
+            "6 800"
+          ],
+          "answer": 0,
+          "explain": "المئات 7 ≥ 5 نرفع الألف.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm415",
+          "type": "tf",
+          "body": "نبدأ مقارنة الأعداد الكبيرة من خانة الآحاد.",
+          "answer": false,
+          "explain": "نبدأ من أعلى خانة (اليسار).",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm416",
+          "type": "written",
+          "body": "اكتب العدد 2 635 419 بالصيغة اللفظية والتحليلية.",
+          "modelAnswer": "اللفظية: مليونان وستمائة وخمسة وثلاثون ألفًا وأربعمائة وتسعة عشر. التحليلية: 2 000 000 + 600 000 + 30 000 + 5 000 + 400 + 10 + 9.",
+          "explain": "صيغتا العدد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri4m-addsub",
+      "lessonId": "eg-les-pri4m-addsub",
+      "topicId": "eg-top-pri4-math-t1-addsub",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: استراتيجيات الجمع والطرح",
+      "questions": [
+        {
+          "id": "eg-pm421",
+          "type": "mcq",
+          "body": "ناتج 456 + 99 باستخدام التعويض هو:",
+          "choices": [
+            "555",
+            "565",
+            "556",
+            "545"
+          ],
+          "answer": 0,
+          "explain": "456 + 100 − 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm422",
+          "type": "mcq",
+          "body": "عند جمع 7 + 8 في خانة الآحاد نكتب 5 ونحمل:",
+          "choices": [
+            "1 إلى خانة المئات",
+            "1 إلى خانة العشرات",
+            "لا نحمل",
+            "2 إلى العشرات"
+          ],
+          "answer": 1,
+          "explain": "15 = 5 آحاد وعشرة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm423",
+          "type": "mcq",
+          "body": "التحقق من صحة 85 − 30 = 55 يكون بـ:",
+          "choices": [
+            "55 × 30",
+            "85 + 30 = 115",
+            "55 − 30 = 25",
+            "55 + 30 = 85"
+          ],
+          "answer": 3,
+          "explain": "الناتج + المطروح = المطروح منه.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm424",
+          "type": "mcq",
+          "body": "الجمع عملية إبدالية يعني أن:",
+          "choices": [
+            "ترتيب العددين لا يغير الناتج",
+            "الطرح مثله",
+            "لا نحتاج حملًا",
+            "الناتج دائمًا زوجي"
+          ],
+          "answer": 0,
+          "explain": "4 + 7 = 7 + 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm425",
+          "type": "tf",
+          "body": "الطرح عملية إبدالية مثل الجمع.",
+          "answer": false,
+          "explain": "5 − 3 ≠ 3 − 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm426",
+          "type": "written",
+          "body": "اشرح استراتيجية التفكيك لجمع 3 452 + 2 317.",
+          "modelAnswer": "نفكك: 3 452 = 3 000 + 400 + 50 + 2 و2 317 = 2 000 + 300 + 10 + 7، نجمع الخانات: 5 000 + 700 + 60 + 9 = 5 769.",
+          "explain": "تفكيك ثم جمع الخانات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri4m-measure",
+      "lessonId": "eg-les-pri4m-measure",
+      "topicId": "eg-top-pri4-math-t1-measure",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: مفاهيم القياس",
+      "questions": [
+        {
+          "id": "eg-pm431",
+          "type": "mcq",
+          "body": "1 كيلومتر يساوي:",
+          "choices": [
+            "100 متر",
+            "10000 متر",
+            "10 أمتار",
+            "1000 متر"
+          ],
+          "answer": 3,
+          "explain": "كيلو تعني ألف.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm432",
+          "type": "mcq",
+          "body": "3 لتر تساوي بالمليلتر:",
+          "choices": [
+            "30 مل",
+            "300 مل",
+            "30000 مل",
+            "3000 مل"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 3 × 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm433",
+          "type": "mcq",
+          "body": "أنسب وحدة لقياس كتلة حقيبة مدرسية هي:",
+          "choices": [
+            "الكيلوجرام",
+            "الجرام",
+            "المليمتر",
+            "اللتر"
+          ],
+          "answer": 0,
+          "explain": "كتلة متوسطة الحجم.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm434",
+          "type": "mcq",
+          "body": "لتحويل 500 سم إلى متر نحسب:",
+          "choices": [
+            "500 × 100",
+            "500 ÷ 10",
+            "500 × 10",
+            "500 ÷ 100 = 5 م"
+          ],
+          "answer": 3,
+          "explain": "من صغيرة لكبيرة بالقسمة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm435",
+          "type": "tf",
+          "body": "الساعة الواحدة تساوي 100 دقيقة.",
+          "answer": false,
+          "explain": "الحساب: 60 دقيقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm436",
+          "type": "written",
+          "body": "حوّل: 4 كم إلى متر، و2500 جم إلى كيلوجرام.",
+          "modelAnswer": "4 كم = 4 × 1000 = 4000 م. 2500 جم = 2500 ÷ 1000 = 2.5 كجم.",
+          "explain": "ضرب للتصغير وقسمة للتكبير.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri4m-area",
+      "lessonId": "eg-les-pri4m-area",
+      "topicId": "eg-top-pri4-math-t1-area",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: المساحة والمحيط",
+      "questions": [
+        {
+          "id": "eg-pm441",
+          "type": "mcq",
+          "body": "محيط مستطيل طوله 10 سم وعرضه 4 سم يساوي:",
+          "choices": [
+            "24 سم",
+            "28 سم",
+            "14 سم",
+            "40 سم"
+          ],
+          "answer": 1,
+          "explain": "2 × (10 + 4).",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm442",
+          "type": "mcq",
+          "body": "مساحة مربع طول ضلعه 7 سم تساوي:",
+          "choices": [
+            "21 سم²",
+            "14 سم²",
+            "28 سم²",
+            "49 سم²"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 7 × 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm443",
+          "type": "mcq",
+          "body": "وحدة قياس المساحة هي:",
+          "choices": [
+            "الجرام",
+            "السنتيمتر المربع",
+            "السنتيمتر",
+            "الكيلومتر"
+          ],
+          "answer": 1,
+          "explain": "المساحة بالوحدات المربعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm444",
+          "type": "mcq",
+          "body": "مساحة مستطيل طوله 9 م وعرضه 3 م:",
+          "choices": [
+            "24 م²",
+            "27 م²",
+            "12 م²",
+            "36 م²"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 9 × 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm445",
+          "type": "tf",
+          "body": "شكلان متساويان في المحيط لا بد أن يتساويا في المساحة.",
+          "answer": false,
+          "explain": "قد يختلفان في المساحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm446",
+          "type": "written",
+          "body": "مستطيل طوله 12 سم وعرضه 5 سم: احسب محيطه ومساحته.",
+          "modelAnswer": "المحيط = 2 × (12 + 5) = 34 سم. المساحة = 12 × 5 = 60 سم².",
+          "explain": "محيط ومساحة المستطيل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri4m-mult",
+      "lessonId": "eg-les-pri4m-mult",
+      "topicId": "eg-top-pri4-math-t1-mult",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الضرب كعلاقة",
+      "questions": [
+        {
+          "id": "eg-pm451",
+          "type": "mcq",
+          "body": "حاصل ضرب 7 × 8 يساوي:",
+          "choices": [
+            "48",
+            "54",
+            "56",
+            "63"
+          ],
+          "answer": 2,
+          "explain": "7 × 8 = 56.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm452",
+          "type": "mcq",
+          "body": "أي مما يلي يوضح خاصية التوزيع؟",
+          "choices": [
+            "6 × 13 = 6 × 10 + 6 × 3",
+            "6 × 0 = 0",
+            "6 × 1 = 6",
+            "6 × 13 = 13 × 6"
+          ],
+          "answer": 0,
+          "explain": "توزيع الضرب على الجمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm453",
+          "type": "mcq",
+          "body": "حاصل ضرب أي عدد في صفر يساوي:",
+          "choices": [
+            "1",
+            "10",
+            "صفرًا",
+            "العدد نفسه"
+          ],
+          "answer": 2,
+          "explain": "خاصية الصفر في الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm454",
+          "type": "mcq",
+          "body": "تقدير 4 × 58 بالتقريب هو نحو:",
+          "choices": [
+            "240",
+            "280",
+            "232",
+            "200"
+          ],
+          "answer": 0,
+          "explain": "58 ≈ 60 فالناتج ≈ 240.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm455",
+          "type": "tf",
+          "body": "الضرب عملية إبدالية مثل الجمع.",
+          "answer": true,
+          "explain": "3 × 5 = 5 × 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm456",
+          "type": "written",
+          "body": "اشرح كيف تحسب 5 × 14 بخاصية التوزيع.",
+          "modelAnswer": "5 × 14 = 5 × (10 + 4) = 5 × 10 + 5 × 4 = 50 + 20 = 70.",
+          "explain": "توزيع الضرب على الجمع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri4m-factors",
+      "lessonId": "eg-les-pri4m-factors",
+      "topicId": "eg-top-pri4-math-t1-factors",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: العوامل والمضاعفات",
+      "questions": [
+        {
+          "id": "eg-pm461",
+          "type": "mcq",
+          "body": "عوامل العدد 12 هي:",
+          "choices": [
+            "2، 4، 6 فقط",
+            "1، 12 فقط",
+            "1، 2، 3، 4، 6، 12",
+            "3، 4، 5"
+          ],
+          "answer": 2,
+          "explain": "ستة عوامل أزواجًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm462",
+          "type": "mcq",
+          "body": "أي عدد مما يلي أولي؟",
+          "choices": [
+            "13",
+            "15",
+            "21",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "عوامله 1 و13 فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm463",
+          "type": "mcq",
+          "body": "المضاعف المشترك الأصغر للعددين 3 و4 هو:",
+          "choices": [
+            "6",
+            "12",
+            "7",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "12 يقبل القسمة على 3 و4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm464",
+          "type": "mcq",
+          "body": "العدد 1 يعتبر:",
+          "choices": [
+            "مركبًا",
+            "لا أوليًا ولا مركبًا",
+            "أوليًا",
+            "زوجيًا أوليًا"
+          ],
+          "answer": 1,
+          "explain": "حالة خاصة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm465",
+          "type": "tf",
+          "body": "كل عدد زوجي أكبر من 2 عدد مركب.",
+          "answer": true,
+          "explain": "لأن 2 أحد عوامله.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm466",
+          "type": "written",
+          "body": "اكتب عوامل 18 وحدد أوليًا أم مركبًا، ثم اكتب أول 5 مضاعفات للعدد 6.",
+          "modelAnswer": "عوامل 18: 1، 2، 3، 6، 9، 18 فهو مركب. مضاعفات 6: 6، 12، 18، 24، 30.",
+          "explain": "عوامل ومضاعفات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri4m-multdiv",
+      "lessonId": "eg-les-pri4m-multdiv",
+      "topicId": "eg-top-pri4-math-t1-multdiv",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الضرب والقسمة: الحساب والعلاقات",
+      "questions": [
+        {
+          "id": "eg-pm471",
+          "type": "mcq",
+          "body": "ناتج 23 × 14 هو:",
+          "choices": [
+            "230",
+            "92",
+            "320",
+            "322"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 92 + 230.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm472",
+          "type": "mcq",
+          "body": "50 ÷ 7 ناتجها والباقي:",
+          "choices": [
+            "6 والباقي 8",
+            "8 والباقي 1",
+            "7 والباقي 1",
+            "7 والباقي 2"
+          ],
+          "answer": 2,
+          "explain": "7 × 7 = 49 ويبقى 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm473",
+          "type": "mcq",
+          "body": "التحقق من 42 ÷ 6 = 7 يكون بـ:",
+          "choices": [
+            "42 × 6",
+            "7 × 6 = 42",
+            "42 + 6",
+            "7 − 6"
+          ],
+          "answer": 1,
+          "explain": "ناتج القسمة × المقسوم عليه.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm474",
+          "type": "mcq",
+          "body": "معنى توزيع 12 حلوى بالتساوي على 4 أطفال هو عملية:",
+          "choices": [
+            "جمع",
+            "قسمة",
+            "طرح",
+            "ضرب"
+          ],
+          "answer": 1,
+          "explain": "12 ÷ 4 = 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm475",
+          "type": "tf",
+          "body": "في القسمة المطولة يجب أن يكون الباقي أصغر من المقسوم عليه.",
+          "answer": true,
+          "explain": "وإلا أمكن زيادة الناتج.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm476",
+          "type": "written",
+          "body": "احسب 34 × 12 بالضرب المطول وتحقق.",
+          "modelAnswer": "34 × 12 = 34 × 2 + 34 × 10 = 68 + 340 = 408.",
+          "explain": "نواتج جزئية ثم جمع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri4m-order",
+      "lessonId": "eg-les-pri4m-order",
+      "topicId": "eg-top-pri4-math-t1-order",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: ترتيب العمليات",
+      "questions": [
+        {
+          "id": "eg-pm481",
+          "type": "mcq",
+          "body": "ناتج 3 + 4 × 5 هو:",
+          "choices": [
+            "35",
+            "60",
+            "23",
+            "27"
+          ],
+          "answer": 2,
+          "explain": "الضرب قبل الجمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm482",
+          "type": "mcq",
+          "body": "ناتج (3 + 4) × 5 هو:",
+          "choices": [
+            "35",
+            "60",
+            "12",
+            "23"
+          ],
+          "answer": 0,
+          "explain": "الأقواس أولًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm483",
+          "type": "mcq",
+          "body": "ناتج 20 − 12 ÷ 4 هو:",
+          "choices": [
+            "8",
+            "2",
+            "17",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "12 ÷ 4 = 3 ثم 20 − 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm484",
+          "type": "mcq",
+          "body": "في المسألة 2 × 6 + 18 ÷ 3 نبدأ بـ:",
+          "choices": [
+            "الطرح",
+            "الأقواس",
+            "الضرب والقسمة",
+            "الجمع"
+          ],
+          "answer": 2,
+          "explain": "2 × 6 = 12 و18 ÷ 3 = 6 ثم نجمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm485",
+          "type": "tf",
+          "body": "الجمع والطرح لهما نفس الأولوية ونحسبهما من اليمين إلى اليسار.",
+          "answer": true,
+          "explain": "بعد الضرب والقسمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm486",
+          "type": "written",
+          "body": "احسب: 2 × (15 − 7) + 20 ÷ 4 مع بيان الخطوات.",
+          "modelAnswer": "الأقواس: 15 − 7 = 8، الضرب: 2 × 8 = 16، القسمة: 20 ÷ 4 = 5، الجمع: 16 + 5 = 21.",
+          "explain": "ترتيب العمليات خطوة خطوة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
