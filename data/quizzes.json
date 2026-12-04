@@ -168258,6 +168258,676 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g11p-static-charge",
+      "lessonId": "les-g11p-static-charge",
+      "topicId": "top-g11p-static",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الشحنة الكهربائية وخصائصها",
+      "questions": [
+        {
+          "id": "qg11b-static-charge-1",
+          "type": "mcq",
+          "body": "شحنة الإلكترون:",
+          "choices": [
+            "1.6×10^-19 C",
+            "1.6×10^19 C",
+            "9×10^9 C",
+            "1 C"
+          ],
+          "answer": 0,
+          "explain": "هذه هي الشحنة الأساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-charge-2",
+          "type": "mcq",
+          "body": "جسمان بشحنتين مختلفتين:",
+          "choices": [
+            "يتنافران",
+            "يتجاذبان",
+            "لا يتأثران",
+            "يتعادلان"
+          ],
+          "answer": 1,
+          "explain": "المختلفة تتجاذب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-charge-3",
+          "type": "mcq",
+          "body": "جسم فقد إلكترونات يصبح:",
+          "choices": [
+            "سالب الشحنة",
+            "موجب الشحنة",
+            "متعادلًا",
+            "بلا كتلة"
+          ],
+          "answer": 1,
+          "explain": "نقصت الشحنة السالبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-charge-4",
+          "type": "tf",
+          "body": "يمكن أن تكون شحنة جسم 0.5 e.",
+          "answer": false,
+          "explain": "الشحنة مضاعف صحيح لـ e.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-charge-5",
+          "type": "written",
+          "body": "احسب شحنة جسم فقد 100 إلكترون.",
+          "modelAnswer": "q = 100 × 1.6×10^-19 = 1.6×10^-17 كولوم موجبة.",
+          "explain": "نضرب العدد في e.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-static-methods",
+      "lessonId": "les-g11p-static-methods",
+      "topicId": "top-g11p-static",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: طرق الشحن",
+      "questions": [
+        {
+          "id": "qg11b-static-methods-1",
+          "type": "mcq",
+          "body": "الشحن بالتأثير يعطي الجسم شحنة:",
+          "choices": [
+            "مماثلة للمؤثرة",
+            "مخالفة للمؤثرة",
+            "صفر",
+            "غير ثابتة"
+          ],
+          "answer": 1,
+          "explain": "الجسم المتأثر يكتسب شحنة مخالفة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-methods-2",
+          "type": "mcq",
+          "body": "عند دلك الزجاج بالحرير تنتقل الإلكترونات:",
+          "choices": [
+            "من الحرير للزجاج",
+            "من الزجاج للحرير",
+            "لا تنتقل",
+            "للهواء"
+          ],
+          "answer": 1,
+          "explain": "الزجاج يصبح موجبًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-methods-3",
+          "type": "mcq",
+          "body": "الشحن باللمس يكسب شحنة:",
+          "choices": [
+            "مماثلة",
+            "مخالفة",
+            "متعادلة",
+            "متغيرة"
+          ],
+          "answer": 0,
+          "explain": "تنتقل الشحنة من الجسم المشحون.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-methods-4",
+          "type": "tf",
+          "body": "في الشحن بالدلك تتساوى شحنتا الجسمين في المقدار.",
+          "answer": true,
+          "explain": "الشحنة محفوظة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-methods-5",
+          "type": "written",
+          "body": "اشرح مبدأ حفظ الشحنة.",
+          "modelAnswer": "المجموع الجبري للشحنات في نظام معزول ثابت، فلا تفنى ولا تستحدث بل تنتقل.",
+          "explain": "هذا هو المبدأ.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-static-electroscope",
+      "lessonId": "les-g11p-static-electroscope",
+      "topicId": "top-g11p-static",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الكشاف الكهربائي",
+      "questions": [
+        {
+          "id": "qg11b-static-electroscope-1",
+          "type": "mcq",
+          "body": "سبب انفراج الورقتين:",
+          "choices": [
+            "تجاذب",
+            "تنافر",
+            "جاذبية",
+            "مغناطيس"
+          ],
+          "answer": 1,
+          "explain": "شحنتان متشابهتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-electroscope-2",
+          "type": "mcq",
+          "body": "كشاف سالب الشحنة نقص انفراجه عند تقريب جسم، شحنة الجسم:",
+          "choices": [
+            "سالبة",
+            "موجبة",
+            "متعادلة",
+            "لا يعرف"
+          ],
+          "answer": 1,
+          "explain": "المخالفة تقلل التنافر.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11b-static-electroscope-3",
+          "type": "mcq",
+          "body": "يستخدم الكشاف في:",
+          "choices": [
+            "الكشف عن الشحنة",
+            "قياس الزمن",
+            "قياس الكتلة",
+            "قياس الضغط"
+          ],
+          "answer": 0,
+          "explain": "وكذلك معرفة نوعها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-electroscope-4",
+          "type": "tf",
+          "body": "الورقتان في كشاف متعادل منفرجتان.",
+          "answer": false,
+          "explain": "في المتعادل تنطبقان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-electroscope-5",
+          "type": "written",
+          "body": "كيف نعرف نوع شحنة جسم بالكشاف؟",
+          "modelAnswer": "نشحن الكشاف بشحنة معلومة ونقرب الجسم، فإن زاد الانفراج فالشحنة مماثلة وإن نقص فمخالفة.",
+          "explain": "استخدام تغير الانفراج.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-static-coulomb",
+      "lessonId": "les-g11p-static-coulomb",
+      "topicId": "top-g11p-static",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: قانون كولوم",
+      "questions": [
+        {
+          "id": "qg11b-static-coulomb-1",
+          "type": "mcq",
+          "body": "القوة بين شحنتين تتناسب مع المسافة:",
+          "choices": [
+            "طرديًا",
+            "عكسيًا مع مربعها",
+            "عكسيًا",
+            "طرديًا مع مربعها"
+          ],
+          "answer": 1,
+          "explain": "F تتناسب مع 1/r².",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-coulomb-2",
+          "type": "mcq",
+          "body": "إذا تضاعفت المسافة تصبح القوة:",
+          "choices": [
+            "ضعفين",
+            "النصف",
+            "الربع",
+            "أربعة أمثال"
+          ],
+          "answer": 2,
+          "explain": "القوة تقل بمعامل 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-coulomb-3",
+          "type": "mcq",
+          "body": "قيمة k:",
+          "choices": [
+            "9×10^9",
+            "9×10^-9",
+            "1.6×10^-19",
+            "3×10^8"
+          ],
+          "answer": 0,
+          "explain": "وحدتها نيوتن.م²/كولوم².",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-coulomb-4",
+          "type": "tf",
+          "body": "إذا تضاعفت إحدى الشحنتين تتضاعف القوة.",
+          "answer": true,
+          "explain": "طردية مع حاصل الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-coulomb-5",
+          "type": "written",
+          "body": "احسب القوة بين شحنتين 2 و3 ميكروكولوم تبعدان 0.3 م.",
+          "modelAnswer": "F = 9×10^9 × 2×10^-6 × 3×10^-6 / 0.09 = 0.6 نيوتن.",
+          "explain": "نعوض بالقانون.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-static-superposition",
+      "lessonId": "les-g11p-static-superposition",
+      "topicId": "top-g11p-static",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: تطبيقات قانون كولوم",
+      "questions": [
+        {
+          "id": "qg11b-static-superposition-1",
+          "type": "mcq",
+          "body": "القوتان المتعاكستان على الخط المستقيم:",
+          "choices": [
+            "تجمعان",
+            "تطرحان",
+            "تضربان",
+            "تقسمان"
+          ],
+          "answer": 1,
+          "explain": "نطرح الأصغر من الأكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-superposition-2",
+          "type": "mcq",
+          "body": "محصلة قوتين متعامدتين 6 و8 N:",
+          "choices": [
+            "10 N",
+            "14 N",
+            "2 N",
+            "48 N"
+          ],
+          "answer": 0,
+          "explain": "√(36+64)=10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-superposition-3",
+          "type": "mcq",
+          "body": "القوة قيمة:",
+          "choices": [
+            "قياسية",
+            "متجهة",
+            "بلا اتجاه",
+            "ثابتة"
+          ],
+          "answer": 1,
+          "explain": "لها مقدار واتجاه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-superposition-4",
+          "type": "tf",
+          "body": "قوى كولوم تجمع جمعًا عدديًا دائمًا.",
+          "answer": false,
+          "explain": "تجمع اتجاهيًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-superposition-5",
+          "type": "written",
+          "body": "شحنة وضعت بين شحنتين، قوتان 5 و2 N متعاكستان. ما المحصلة؟",
+          "modelAnswer": "3 نيوتن بالاتجاه الأكبر.",
+          "explain": "نطرح القوتين.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-static-review",
+      "lessonId": "les-g11p-static-review",
+      "topicId": "top-g11p-static",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مراجعة الشحنة وقانون كولوم",
+      "questions": [
+        {
+          "id": "qg11b-static-review-1",
+          "type": "mcq",
+          "body": "1 ميكروكولوم يساوي:",
+          "choices": [
+            "10^-3 C",
+            "10^-6 C",
+            "10^-9 C",
+            "10^6 C"
+          ],
+          "answer": 1,
+          "explain": "ميكرو تعني جزء من مليون.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11b-static-review-2",
+          "type": "mcq",
+          "body": "الشحن بالتأثير ينتج شحنة:",
+          "choices": [
+            "مماثلة",
+            "مخالفة",
+            "صفر",
+            "غير محددة"
+          ],
+          "answer": 1,
+          "explain": "مخالفة للجسم المؤثر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-review-3",
+          "type": "mcq",
+          "body": "إذا تضاعفت الشحنتان معًا والمسافة ثابتة القوة:",
+          "choices": [
+            "×2",
+            "×4",
+            "×1",
+            "نصف"
+          ],
+          "answer": 1,
+          "explain": "تتناسب مع الحاصل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-review-4",
+          "type": "tf",
+          "body": "قوة كولوم تعتمد على الوسط.",
+          "answer": true,
+          "explain": "قيمة k تعتمد على الوسط.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11b-static-review-5",
+          "type": "written",
+          "body": "لخص قانون كولوم بكلماتك.",
+          "modelAnswer": "القوة بين شحنتين نقطيتين طردية مع حاصل ضرب شحنتيهما وعكسية مع مربع المسافة.",
+          "explain": "ملخص للعلاقة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-alg-big",
+      "lessonId": "les-ucas-alg-big",
+      "topicId": "top-ucas-alg-1",
+      "subjectId": "subj-ucas-dsai3307",
+      "title": "اختبار: تحليل التعقيد والرمز O",
+      "questions": [
+        {
+          "id": "ucalg11",
+          "type": "mcq",
+          "body": "3n²+5n+7 هي:",
+          "choices": [
+            "O(n²)",
+            "O(n)",
+            "O(n³)",
+            "O(1)"
+          ],
+          "answer": 0,
+          "explain": "الحد الأكبر نمواً هو n² ونتجاهل الثوابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucalg12",
+          "type": "mcq",
+          "body": "أقصى مقارنات للبحث الثنائي في 1000 عنصر:",
+          "choices": [
+            "10",
+            "1000",
+            "500",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "لأن 2^10 يساوي 1024.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg13",
+          "type": "tf",
+          "body": "O(n log n) أبطأ نمواً من O(n²).",
+          "answer": true,
+          "explain": "تنمو n log n أبطأ من n².",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg14",
+          "type": "mcq",
+          "body": "الرمز O يتجاهل:",
+          "choices": [
+            "الثوابت المضروبة",
+            "n نفسها",
+            "الدالة كلها",
+            "حجم المدخل"
+          ],
+          "answer": 0,
+          "explain": "يهتم بالنمو لا بالثوابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucalg15",
+          "type": "written",
+          "body": "لماذا نحلل الحالة الأسوأ؟",
+          "modelAnswer": "لأنها تعطي حداً مضموناً لزمن الخوارزمية على أي مدخل مهما كان.",
+          "explain": "ضمان الأداء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-alg-dc",
+      "lessonId": "les-ucas-alg-dc",
+      "topicId": "top-ucas-alg-1",
+      "subjectId": "subj-ucas-dsai3307",
+      "title": "اختبار: فرق تسد والعلاقات التكرارية",
+      "questions": [
+        {
+          "id": "ucalg21",
+          "type": "mcq",
+          "body": "علاقة الفرز بالدمج:",
+          "choices": [
+            "T(n)=2T(n/2)+n",
+            "T(n)=T(n-1)+1",
+            "T(n)=T(n/2)+1",
+            "T(n)=n²"
+          ],
+          "answer": 0,
+          "explain": "نصفان ودمج خطي.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg22",
+          "type": "mcq",
+          "body": "حل علاقة الفرز بالدمج:",
+          "choices": [
+            "O(n log n)",
+            "O(n²)",
+            "O(n)",
+            "O(log n)"
+          ],
+          "answer": 0,
+          "explain": "مستويات log n وكل منها n.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg23",
+          "type": "mcq",
+          "body": "مستويات التقسيم لـ n=8:",
+          "choices": [
+            "3",
+            "8",
+            "4",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "لأن log₂8 يساوي 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucalg24",
+          "type": "tf",
+          "body": "خطوة الدمج تأخذ زمناً خطياً.",
+          "answer": true,
+          "explain": "تمر على العنصرين مرة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucalg25",
+          "type": "written",
+          "body": "ما خطوات خوارزميات فرق تسد؟",
+          "modelAnswer": "نقسم المسألة إلى أجزاء أصغر ثم نحل كل جزء ثم ندمج حلولها في حل المسألة الأصلية.",
+          "explain": "التقسيم والحل والدمج.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-alg-dp",
+      "lessonId": "les-ucas-alg-dp",
+      "topicId": "top-ucas-alg-2",
+      "subjectId": "subj-ucas-dsai3307",
+      "title": "اختبار: البرمجة الديناميكية",
+      "questions": [
+        {
+          "id": "ucalg31",
+          "type": "mcq",
+          "body": "أقل عدد قطع للمبلغ 6 بفئات 1 و3 و4:",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "القطعتان 3 و3 تجمعان 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg32",
+          "type": "mcq",
+          "body": "الجشع في المثال يعطي:",
+          "choices": [
+            "3 قطع",
+            "2 قطعتين",
+            "6 قطع",
+            "قطعة"
+          ],
+          "answer": 0,
+          "explain": "يأخذ 4 ثم 1 ثم 1 فتصير ثلاث قطع.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg33",
+          "type": "mcq",
+          "body": "طول LCS للسلسلتين \"ABCBDAB\" و\"BDCABA\":",
+          "choices": [
+            "4",
+            "3",
+            "5",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "مثلاً BCBA.",
+          "difficulty": 3
+        },
+        {
+          "id": "ucalg34",
+          "type": "tf",
+          "body": "تستفيد البرمجة الديناميكية من تداخل المسائل الفرعية.",
+          "answer": true,
+          "explain": "تخزن النتائج.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucalg35",
+          "type": "written",
+          "body": "متى لا تصح الخوارزمية الجشعة؟",
+          "modelAnswer": "عندما لا يؤدي الاختيار الأفضل محلياً إلى حل أمثل عالمياً، كما في تغيير العملة بفئات 1 و3 و4.",
+          "explain": "مثال مضاد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-alg-graph",
+      "lessonId": "les-ucas-alg-graph",
+      "topicId": "top-ucas-alg-2",
+      "subjectId": "subj-ucas-dsai3307",
+      "title": "اختبار: أقصر المسارات: خوارزمية ديكسترا",
+      "questions": [
+        {
+          "id": "ucalg41",
+          "type": "mcq",
+          "body": "أقصر مسافة من A إلى D:",
+          "choices": [
+            "4",
+            "6",
+            "5",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "A-C-B-D بمجموع 1+2+1.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg42",
+          "type": "mcq",
+          "body": "أقصر مسافة من A إلى B:",
+          "choices": [
+            "3",
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "1+2 عبر C.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg43",
+          "type": "tf",
+          "body": "ديكسترا يتطلب أوزاناً غير سالبة.",
+          "answer": true,
+          "explain": "الأوزان السالبة تفسد الافتراض.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucalg44",
+          "type": "mcq",
+          "body": "أول عقدة تختار بعد A:",
+          "choices": [
+            "C",
+            "B",
+            "D",
+            "لا أحد"
+          ],
+          "answer": 0,
+          "explain": "مسافتها 1 الأصغر.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucalg45",
+          "type": "written",
+          "body": "لماذا تنجح ديكسترا باختيار الأصغر مسافة؟",
+          "modelAnswer": "لأن الأوزان غير سالبة فلا يمكن لمسار آخر عبر عقد أبعد أن يقصر مسافة العقدة المختارة.",
+          "explain": "سبب صحة الخوارزمية.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
