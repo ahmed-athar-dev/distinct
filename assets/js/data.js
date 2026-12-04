@@ -1,13 +1,55 @@
+// مادة تعيد استخدام وحدات مادة أخرى بالإشارة (reuseTopicsOf) بلا نسخ: تشير إلى كائنات الوحدات نفسها.
+function shareReusedTopics(cur) {
+  const subs = cur.stages.flatMap(st => st.tracks).flatMap(t => t.subjects);
+  for (const s of subs) if (s.reuseTopicsOf) { const src = subs.find(x => x.id === s.reuseTopicsOf); if (src) s.topics = src.topics; }
+}
 // تحميل محتوى المنصة (بيانات JSON) مع تخزين مؤقت بالذاكرة
 const cache = {};
-async function load(name) {
-  if (cache[name]) return cache[name];
-  const res = await fetch(`data/${name}.json`);
-  if (!res.ok) throw new Error(`تعذر تحميل data/${name}.json`);
-  cache[name] = await res.json();
-  return cache[name];
+// شريط تحميل ظاهر مع رسالة عند بطء الاتصال، وإعادة محاولة لكل طلب (اتصال ضعيف)
+let pending = 0, slowTimer = null;
+function bar(on) {
+  if (typeof document === 'undefined') return;
+  let el = document.getElementById('dl-bar');
+  if (on) {
+    if (!el) {
+      el = document.createElement('div'); el.id = 'dl-bar';
+      el.style.cssText = 'position:fixed;top:0;inset-inline:0;z-index:9998;height:3px;background:linear-gradient(90deg,#6366f1,#22d3ee);animation:dlbar 1.4s ease-in-out infinite';
+      el.innerHTML = '<style>@keyframes dlbar{0%{opacity:.35}50%{opacity:1}100%{opacity:.35}}</style><div id="dl-msg" style="display:none;position:fixed;top:8px;inset-inline:12px;margin-top:64px;background:#1e1b4b;color:#fff;border-radius:12px;padding:8px 12px;text-align:center;font-size:14px">جارٍ تحميل المحتوى… الاتصال بطيء، انتظر قليلًا</div>';
+      document.body.appendChild(el);
+    }
+    clearTimeout(slowTimer);
+    slowTimer = setTimeout(() => { const m = document.getElementById('dl-msg'); if (m) m.style.display = 'block'; }, 3500);
+  } else if (el) { clearTimeout(slowTimer); el.remove(); }
 }
-// البيانات خفيفة افتراضيًا (هيكل + عناوين) لتخفيف التحميل على الهاتف؛ المتن الكامل يُجلب عند الطلب.
+async function fetchRetry(url, tries = 4) {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) return res;
+      last = new Error(`HTTP ${res.status}`);
+      if (res.status === 404) break;
+    } catch (e) { last = e; }
+    await new Promise(r => setTimeout(r, 800 * (i + 1)));
+  }
+  throw last || new Error('fetch failed');
+}
+const inflight = {};
+function load(name) {
+  if (cache[name]) return Promise.resolve(cache[name]);
+  if (inflight[name]) return inflight[name];
+  pending++; bar(true);
+  inflight[name] = (async () => {
+    try {
+      const res = await fetchRetry(`data/${name}.json`);
+      cache[name] = await res.json();
+      if (name === 'curriculum.lite') shareReusedTopics(cache[name]);
+      return cache[name];
+    } catch (e) { throw new Error(`تعذر تحميل data/${name}.json`); }
+    finally { delete inflight[name]; if (--pending <= 0) { pending = 0; bar(false); } }
+  })();
+  return inflight[name];
+}
 export const getCurriculum = () => load('curriculum.lite');
 export const getCurriculumFull = () => load('curriculum');
 export const getLessonBodies = subjectId => load('lessons/' + subjectId);
@@ -64,6 +106,7 @@ export function allLessons(cur) {
   for (const stage of cur.stages)
     for (const track of stage.tracks)
       for (const sub of track.subjects)
+        if (!sub.reuseTopicsOf) // المادة المعاد استخدامها لا تُعدّ مرة ثانية
         for (const topic of sub.topics || [])
           for (const les of topic.lessons || [])
             out.push({ stage, track, subject: sub, topic, lesson: les });

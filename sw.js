@@ -1,18 +1,15 @@
 // Distinct — Service Worker: تخزين مسبق للصفحات الأساسية وعمل دون اتصال
-const CACHE = 'distinct-v347';
+const CACHE = 'distinct-v348';
+// قشرة خفيفة فقط تُخزَّن مسبقًا، كل ملف على حدة؛ أي انقطاع لا يُفشل التثبيت. البيانات والصفحات الأخرى تُخزَّن عند أول استخدام.
 const PRECACHE = [
-  './', 'index.html', 'onboarding.html', 'dashboard.html', 'subjects.html',
-  'subject.html', 'lesson.html', 'quiz.html', 'results.html', 'map.html',
-  'planner.html', 'library.html', 'teachers.html', 'tutor.html', 'settings.html',
-  'account.html', 'admin.html', 'plans.html', 'custom-quiz.html', 'videos.html', 'video.html', 'about.html', 'groups.html', 'privacy.html', 'stats.html',
-  'assets/css/app.css', 'assets/img/logo.svg', 'assets/img/icon-192.png', 'assets/img/icon-512.png', 'assets/img/apple-touch-icon.png',
-  'assets/fonts/cairo.css', 'assets/vendor/lucide.min.js',
-  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/ui.js', 'assets/js/search.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/voice.js',
-  'data/curriculum.lite.json', 'data/resources.json', 'data/quizzes.lite.json', 'data/teachers.json', 'data/videos.json',
+  './', 'index.html', 'assets/css/app.css', 'assets/fonts/cairo.css', 'assets/vendor/lucide.min.js',
+  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/ui.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/search.js',
+  'assets/img/logo.svg', 'data/curriculum.lite.json', 'data/quizzes.lite.json',
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(PRECACHE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  self.skipWaiting();
+  e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(PRECACHE.map(u => c.add(u)))));
 });
 self.addEventListener('activate', e => {
   let hadOld = false;
