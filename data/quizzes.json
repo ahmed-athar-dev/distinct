@@ -164532,6 +164532,408 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-g10p-heat-temp",
+      "lessonId": "les-g10p-heat-temp",
+      "topicId": "top-g10p-heat",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: درجة الحرارة وكمية الحرارة",
+      "questions": [
+        {
+          "id": "qg10a-heat-temp-1",
+          "type": "mcq",
+          "body": "وحدة قياس كمية الحرارة في النظام الدولي:",
+          "choices": [
+            "السيلزية",
+            "الجول",
+            "الواط",
+            "النيوتن"
+          ],
+          "answer": 1,
+          "explain": "الحرارة صورة من الطاقة وتقاس بالجول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-temp-2",
+          "type": "mcq",
+          "body": "الفرق بين الحرارة ودرجة الحرارة أن:",
+          "choices": [
+            "لا فرق",
+            "الحرارة طاقة منتقلة ودرجة الحرارة مقياس للسخونة",
+            "الحرارة تقاس بالمحرار",
+            "درجة الحرارة طاقة"
+          ],
+          "answer": 1,
+          "explain": "لكل منهما تعريف مختلف.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-temp-3",
+          "type": "mcq",
+          "body": "جهاز قياس درجة الحرارة:",
+          "choices": [
+            "الميزان",
+            "المحرار",
+            "المسطرة",
+            "الأميتر"
+          ],
+          "answer": 1,
+          "explain": "المحرار يقيس درجة الحرارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-temp-4",
+          "type": "tf",
+          "body": "يمكن لجسم أبرد أن يحوي كمية حرارة أكبر إذا كانت كتلته كبيرة.",
+          "answer": true,
+          "explain": "الكمية تعتمد على الكتلة أيضًا.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg10a-heat-temp-5",
+          "type": "written",
+          "body": "وضح الفرق بين درجة الحرارة وكمية الحرارة.",
+          "modelAnswer": "درجة الحرارة مقياس لسخونة الجسم، وكمية الحرارة طاقة تنتقل بين الأجسام بسبب فرق درجة الحرارة وتعتمد على الكتلة.",
+          "explain": "تمييز بين المفهومين.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g10p-heat-specific",
+      "lessonId": "les-g10p-heat-specific",
+      "topicId": "top-g10p-heat",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: السعة الحرارية والحرارة النوعية",
+      "questions": [
+        {
+          "id": "qg10a-heat-specific-1",
+          "type": "mcq",
+          "body": "السعة الحرارية لـ 3 كغم ماء (ح = 4186):",
+          "choices": [
+            "4186",
+            "12558",
+            "1395",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "3 × 4186 = 12558 جول/°س.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-specific-2",
+          "type": "mcq",
+          "body": "من المواد التالية أعلاها حرارة نوعية:",
+          "choices": [
+            "الحديد",
+            "النحاس",
+            "الماء",
+            "الرصاص"
+          ],
+          "answer": 2,
+          "explain": "الماء حرارته النوعية 4186.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-specific-3",
+          "type": "mcq",
+          "body": "يستخدم الماء لتبريد المحركات لأن:",
+          "choices": [
+            "حرارته النوعية كبيرة",
+            "كثافته صغيرة",
+            "لا يتبخر",
+            "لونه شفاف"
+          ],
+          "answer": 0,
+          "explain": "يمتص حرارة كبيرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-specific-4",
+          "type": "tf",
+          "body": "وحدة الحرارة النوعية جول لكل كيلوغرام درجة.",
+          "answer": true,
+          "explain": "هذه وحدة الحرارة النوعية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-specific-5",
+          "type": "written",
+          "body": "احسب السعة الحرارية لقطعة حديد كتلتها 2 كغم إذا كانت الحرارة النوعية 452 جول/كغم.°س.",
+          "modelAnswer": "السعة = 2 × 452 = 904 جول/°س.",
+          "explain": "السعة الحرارية تساوي الكتلة في الحرارة النوعية.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g10p-heat-calc",
+      "lessonId": "les-g10p-heat-calc",
+      "topicId": "top-g10p-heat",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: حساب كمية الحرارة",
+      "questions": [
+        {
+          "id": "qg10a-heat-calc-1",
+          "type": "mcq",
+          "body": "الحرارة اللازمة لتسخين 2 كغم ماء من 20 إلى 70 °س:",
+          "choices": [
+            "418600 جول",
+            "209300 جول",
+            "4186 جول",
+            "83720 جول"
+          ],
+          "answer": 0,
+          "explain": "2 × 4186 × 50.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-calc-2",
+          "type": "mcq",
+          "body": "القانون الصحيح لكمية الحرارة:",
+          "choices": [
+            "Q = ك + ح",
+            "Q = ك × ح × Δد",
+            "Q = ك ÷ ح",
+            "Q = ح ÷ Δد"
+          ],
+          "answer": 1,
+          "explain": "قانون الحرارة النوعية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-calc-3",
+          "type": "mcq",
+          "body": "تبريد 0.5 كغم حديد من 100 إلى 40 °س (ح 452):",
+          "choices": [
+            "13560 جول",
+            "27120 جول",
+            "452 جول",
+            "6780 جول"
+          ],
+          "answer": 0,
+          "explain": "0.5 × 452 × 60.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg10a-heat-calc-4",
+          "type": "tf",
+          "body": "عند مضاعفة الكتلة مع بقاء التغير في الدرجة تتضاعف كمية الحرارة.",
+          "answer": true,
+          "explain": "Q تتناسب طرديًا مع الكتلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-calc-5",
+          "type": "written",
+          "body": "كم جول يلزم لتسخين 0.2 كغم ماء من 25 إلى 75 °س؟",
+          "modelAnswer": "Q = 0.2 × 4186 × 50 = 41860 جول.",
+          "explain": "تطبيق مباشر على قانون الحرارة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g10p-heat-equil",
+      "lessonId": "les-g10p-heat-equil",
+      "topicId": "top-g10p-heat",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الاتزان الحراري",
+      "questions": [
+        {
+          "id": "qg10a-heat-equil-1",
+          "type": "mcq",
+          "body": "عند الاتزان الحراري:",
+          "choices": [
+            "تتوقف الحرارة عن الانتقال",
+            "يبرد الجسم الأسخن فقط",
+            "يسخن البارد فقط",
+            "تزداد الفروق"
+          ],
+          "answer": 0,
+          "explain": "درجتا الحرارة تتساويان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-equil-2",
+          "type": "mcq",
+          "body": "درجة اتزان 0.3 كغم ماء عند 80 مع 0.2 كغم ماء عند 20:",
+          "choices": [
+            "50",
+            "56",
+            "60",
+            "40"
+          ],
+          "answer": 1,
+          "explain": "(24 + 4) ÷ 0.5.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg10a-heat-equil-3",
+          "type": "mcq",
+          "body": "قاعدة المسعر:",
+          "choices": [
+            "المفقود = المكتسب",
+            "المفقود > المكتسب",
+            "المكتسب = صفر",
+            "لا علاقة"
+          ],
+          "answer": 0,
+          "explain": "حفظ الطاقة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-equil-4",
+          "type": "tf",
+          "body": "درجة الاتزان لماءين بكتلتين متساويتين هي المتوسط الحسابي للدرجتين.",
+          "answer": true,
+          "explain": "لأن الكتلتين والحرارة النوعية متساويتان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-equil-5",
+          "type": "written",
+          "body": "اشرح مبدأ الاتزان الحراري.",
+          "modelAnswer": "ينتقل من الجسم الساخن حرارة إلى البارد حتى تتساوى درجتا حرارتهما، وتكون الحرارة المفقودة مساوية للمكتسبة.",
+          "explain": "نص مبدأ الاتزان الحراري.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g10p-heat-latent",
+      "lessonId": "les-g10p-heat-latent",
+      "topicId": "top-g10p-heat",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الحرارة الكامنة للانصهار والتصعيد",
+      "questions": [
+        {
+          "id": "qg10a-heat-latent-1",
+          "type": "mcq",
+          "body": "أثناء انصهار الجليد درجة حرارته:",
+          "choices": [
+            "ترتفع",
+            "تبقى ثابتة",
+            "تنخفض",
+            "تتذبذب"
+          ],
+          "answer": 1,
+          "explain": "الحرارة تغير الحالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-latent-2",
+          "type": "mcq",
+          "body": "الحرارة اللازمة لصهر 0.5 كغم جليد (ل = 3.33×10^5):",
+          "choices": [
+            "166500 جول",
+            "333000 جول",
+            "66600 جول",
+            "1665 جول"
+          ],
+          "answer": 0,
+          "explain": "0.5 × 333000.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-latent-3",
+          "type": "mcq",
+          "body": "الحرارة اللازمة لتبخير 0.2 كغم ماء (ل = 2.26×10^6):",
+          "choices": [
+            "452000 جول",
+            "226000 جول",
+            "90400 جول",
+            "2260 جول"
+          ],
+          "answer": 0,
+          "explain": "0.2 × 2260000.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-latent-4",
+          "type": "tf",
+          "body": "الحرارة الكامنة للتصعيد للماء أكبر منها للانصهار.",
+          "answer": true,
+          "explain": "2.26×10^6 مقابل 3.33×10^5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-latent-5",
+          "type": "written",
+          "body": "لماذا لا ترتفع درجة حرارة الماء أثناء غليانه رغم استمرار التسخين؟",
+          "modelAnswer": "لأن الحرارة تستخدم في تحويل الماء من سائل إلى غاز وهي الحرارة الكامنة للتصعيد.",
+          "explain": "تفسير ثبات درجة الحرارة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g10p-heat-review",
+      "lessonId": "les-g10p-heat-review",
+      "topicId": "top-g10p-heat",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: مراجعة: الحرارة وأثرها على المواد",
+      "questions": [
+        {
+          "id": "qg10a-heat-review-1",
+          "type": "mcq",
+          "body": "كمية الحرارة لتغيير درجة الحرارة فقط:",
+          "choices": [
+            "ك × ل",
+            "ك × ح × Δد",
+            "ك ÷ ح",
+            "ح × Δد"
+          ],
+          "answer": 1,
+          "explain": "قانون التسخين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-review-2",
+          "type": "mcq",
+          "body": "كمية الحرارة لتغيير الحالة فقط:",
+          "choices": [
+            "ك × ح × Δد",
+            "ك × ل",
+            "ك + ل",
+            "ل ÷ ك"
+          ],
+          "answer": 1,
+          "explain": "القانون Q = ك ل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg10a-heat-review-3",
+          "type": "mcq",
+          "body": "أي مادة تسخن أسرع (لنفس الحرارة والكتلة)؟",
+          "choices": [
+            "الماء",
+            "الحديد",
+            "الزيت",
+            "لا فرق"
+          ],
+          "answer": 1,
+          "explain": "حرارتها النوعية أقل من الماء.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-review-4",
+          "type": "tf",
+          "body": "الحرارة النوعية تتغير بتغير الكتلة.",
+          "answer": false,
+          "explain": "خاصية للمادة لا تعتمد على الكتلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg10a-heat-review-5",
+          "type": "written",
+          "body": "جليد كتلته 1 كغم عند 0 °س: احسب الحرارة اللازمة لصهره فقط.",
+          "modelAnswer": "Q = 1 × 3.33 × 10^5 = 333000 جول.",
+          "explain": "تطبيق قانون الانصهار.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
