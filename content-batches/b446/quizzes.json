@@ -1,0 +1,272 @@
+{
+  "quizzes": [
+    {
+      "id": "q-ucas-dm-prep",
+      "lessonId": "les-ucas-dm-prep",
+      "topicId": "top-ucas-dm-1",
+      "subjectId": "subj-ucas-dsai2303",
+      "title": "اختبار: تهيئة البيانات: التنظيف والتطبيع",
+      "questions": [
+        {
+          "id": "ucdm11",
+          "type": "mcq",
+          "body": "تطبيع 30 في مجال 10 إلى 50:",
+          "choices": [
+            "0.5",
+            "0.3",
+            "0.6",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "الفرق 20 مقسوماً على المدى 40.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdm12",
+          "type": "mcq",
+          "body": "z للقيمة 9 في المثال تقريباً:",
+          "choices": [
+            "1.51",
+            "4",
+            "2.65",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "الانحراف عن المتوسط 4 مقسوماً على 2.65.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdm13",
+          "type": "tf",
+          "body": "التطبيع مهم للخوارزميات المعتمدة على المسافة.",
+          "answer": true,
+          "explain": "يمنع هيمنة سمة بمقياس كبير.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdm14",
+          "type": "mcq",
+          "body": "تطبيع min-max ينتج قيماً بين:",
+          "choices": [
+            "0 و1",
+            "-1 و1",
+            "0 و100",
+            "أي عدد"
+          ],
+          "answer": 0,
+          "explain": "من أصغر إلى أكبر قيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdm15",
+          "type": "written",
+          "body": "لماذا نطبع السمات قبل حساب المسافات؟",
+          "modelAnswer": "حتى لا تهيمن السمة ذات المقياس الأكبر على المسافة فتتأثر النتيجة بالوحدات لا بالمعنى.",
+          "explain": "عدالة السمات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-dm-class",
+      "lessonId": "les-ucas-dm-class",
+      "topicId": "top-ucas-dm-1",
+      "subjectId": "subj-ucas-dsai2303",
+      "title": "اختبار: التصنيف: أقرب الجيران وأشجار القرار والتقييم",
+      "questions": [
+        {
+          "id": "ucdm21",
+          "type": "mcq",
+          "body": "تصنيف (4,4) بـ k=3 في المثال:",
+          "choices": [
+            "A",
+            "B",
+            "تعادل",
+            "غير ممكن"
+          ],
+          "answer": 0,
+          "explain": "ثلاثة جيران: A وA وB.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdm22",
+          "type": "mcq",
+          "body": "الدقة في مثال المصفوفة:",
+          "choices": [
+            "0.7",
+            "0.8",
+            "0.67",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "(40+30)÷100.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdm23",
+          "type": "mcq",
+          "body": "الضبط في المثال:",
+          "choices": [
+            "0.8",
+            "0.7",
+            "0.67",
+            "0.4"
+          ],
+          "answer": 0,
+          "explain": "40 ÷ (40+10).",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdm24",
+          "type": "mcq",
+          "body": "إنتروبيا مجموعة 9 و5 قريبة من:",
+          "choices": [
+            "0.94",
+            "0.5",
+            "1.5",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "حساب الصيغة يعطي نحو 0.940.",
+          "difficulty": 3
+        },
+        {
+          "id": "ucdm25",
+          "type": "written",
+          "body": "ما الفرق بين الضبط والاسترجاع؟",
+          "modelAnswer": "الضبط يقيس صحة ما صنفه النموذج موجباً، والاسترجاع يقيس نسبة الموجبات الحقيقية التي عثر عليها.",
+          "explain": "تعريفان مختلفان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-dm-cluster",
+      "lessonId": "les-ucas-dm-cluster",
+      "topicId": "top-ucas-dm-2",
+      "subjectId": "subj-ucas-dsai2303",
+      "title": "اختبار: العنقدة: خوارزمية k-means",
+      "questions": [
+        {
+          "id": "ucdm31",
+          "type": "mcq",
+          "body": "المركز الجديد للعنقود {1,2,3}:",
+          "choices": [
+            "2",
+            "6",
+            "1",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "المتوسط 6 ÷ 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdm32",
+          "type": "mcq",
+          "body": "المركز الجديد للعنقود {10,11,12}:",
+          "choices": [
+            "11",
+            "10",
+            "12",
+            "33"
+          ],
+          "answer": 0,
+          "explain": "المجموع 33 مقسوماً على 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdm33",
+          "type": "tf",
+          "body": "k-means تعلم غير موجه.",
+          "answer": true,
+          "explain": "لا تحتاج فئات معلومة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdm34",
+          "type": "tf",
+          "body": "تتأثر k-means بالمراكز الأولية.",
+          "answer": true,
+          "explain": "قد تصل لحلول مختلفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdm35",
+          "type": "written",
+          "body": "متى تتوقف k-means؟",
+          "modelAnswer": "عندما لا يتغير إسناد النقاط إلى العناقيد بين تكرارين متتاليين أو يصل لحد أقصى من التكرارات.",
+          "explain": "معيار التوقف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-dm-assoc",
+      "lessonId": "les-ucas-dm-assoc",
+      "topicId": "top-ucas-dm-2",
+      "subjectId": "subj-ucas-dsai2303",
+      "title": "اختبار: قواعد الترابط: الدعم والثقة والرفع",
+      "questions": [
+        {
+          "id": "ucdm41",
+          "type": "mcq",
+          "body": "دعم (حفاض، بيرة) في المثال:",
+          "choices": [
+            "0.6",
+            "0.75",
+            "0.8",
+            "1.25"
+          ],
+          "answer": 0,
+          "explain": "ثلاث معاملات من خمس.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdm42",
+          "type": "mcq",
+          "body": "ثقة حفاض→بيرة:",
+          "choices": [
+            "0.75",
+            "0.6",
+            "1.25",
+            "0.8"
+          ],
+          "answer": 0,
+          "explain": "ثلاث معاملات من أربع فيها الحفاض.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdm43",
+          "type": "mcq",
+          "body": "الرفع في المثال:",
+          "choices": [
+            "1.25",
+            "0.75",
+            "0.6",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "0.6 ÷ 0.48.",
+          "difficulty": 3
+        },
+        {
+          "id": "ucdm44",
+          "type": "tf",
+          "body": "رفع أكبر من 1 يعني ترابطاً أقوى من الصدفة.",
+          "answer": true,
+          "explain": "مقارنة بالاستقلال.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdm45",
+          "type": "written",
+          "body": "ما فكرة Apriori في تقليص البحث؟",
+          "modelAnswer": "إذا لم تكن مجموعة متكررة فكل مجموعة تحويها غير متكررة، فنتجنب فحصها.",
+          "explain": "خاصية الرتابة.",
+          "difficulty": 3
+        }
+      ]
+    }
+  ]
+}
