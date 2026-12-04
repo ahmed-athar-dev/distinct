@@ -39,6 +39,10 @@ if (!found) {
          : `<span class="chip info">قيد التعلم ${m.pct}%</span>`;
   };
   // تجميع الوحدات حسب الصف عندما تحمل أسماؤها بادئة «الصف …:» لصفين أو أكثر (مثل علوم المرحلة الأساسية)
+  // الفصل الدراسي: l.term = 1 أو 2 أو 0 (السنة كاملة)؛ غائب = غير مصنّف بعد
+  const termLabel = v => v === 1 ? 'الفصل الأول' : v === 2 ? 'الفصل الثاني' : v === 0 ? 'السنة كاملة' : '';
+  const termChip = v => v === undefined ? '' : `<span class="chip ${v === 2 ? 'info' : v === 1 ? 'ok' : ''}" style="padding:1px 8px;font-size:11px">${termLabel(v)}</span>`;
+  const hasTerms = (subject.topics || []).some(t => (t.lessons || []).some(l => l.term === 1 || l.term === 2));
   const gradeOf = t => ((t.name || '').match(/^الصف\s+([^:]+):/) || [])[1]?.trim() || '';
   const gOrder = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر'];
   const rank = g => { const i = gOrder.indexOf(g); return i < 0 ? 99 : i; };
@@ -58,19 +62,20 @@ if (!found) {
       <a class="btn sm ghost" href="map.html?subject=${subject.id}"><i data-lucide="git-fork"></i> خريطة المعرفة</a>
       <a class="btn sm ghost" href="library.html?subject=${subject.id}"><i data-lucide="library"></i> مصادر المادة</a>
     </div>
+    ${hasTerms ? `<div class="row" id="term-bar" style="flex-wrap:wrap;gap:8px;margin-bottom:12px"><span class="muted small">الفصل الدراسي:</span>${[['all', 'الكل'], ['1', 'الفصل الأول'], ['2', 'الفصل الثاني']].map(([k, n]) => `<button class="chip ${k === 'all' ? 'info' : ''}" data-term="${k}" style="cursor:pointer;border:0">${n}</button>`).join('')}</div>` : ''}
     ${(subject.topics || []).length === 0 ? `<div class="card" style="text-align:center;padding:28px"><h3>محتوى هذه المادة قيد الإعداد</h3><p class="muted small">نعمل على إعداد دروس واختبارات هذه المادة ضمن خطة إضافة المواد، وستظهر هنا فور جاهزيتها.</p></div>` : ''}
     ${grouped ? `<div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:8px">${gradeSet.map(g => `<a class="chip info" href="#g-${rank(g)}">الصف ${g}</a>`).join('')}</div>` : ''}
     ${topics.map((t, ti) => `${grouped && (ti === 0 || gradeOf(topics[ti - 1]) !== gradeOf(t)) ? `<h2 id="g-${rank(gradeOf(t))}" style="margin:24px 0 10px;scroll-margin-top:80px">الصف ${gradeOf(t)}</h2>` : ''}
-      <div class="card" style="margin-bottom:16px">
+      <div class="card topic-card" style="margin-bottom:16px">
         <div class="between" style="margin-bottom:12px">
           <h3 style="font-size:18px">${t.name}</h3>${statusChip(t)}
         </div>
         <div class="stack">
           ${(t.lessons || []).map(l => {
             const quiz = qz.quizzes.find(q => q.lessonId === l.id);
-            return `<div class="between" style="padding:12px 14px;border:1px solid var(--border);border-radius:12px">
+            return `<div class="between lesson-row" data-term="${l.term ?? ''}" style="padding:12px 14px;border:1px solid var(--border);border-radius:12px">
               <div>
-                <a href="lesson.html?lesson=${l.id}" style="color:var(--text);font-weight:700">${l.title}</a>
+                <a href="lesson.html?lesson=${l.id}" style="color:var(--text);font-weight:700">${l.title}</a> ${termChip(l.term)}
                 <div class="muted small">نحو ${l.minutes} دقيقة (تقدير)${l.reviewStatus === 'original-intro' ? ' · تمهيدي أصلي، لم يُراجع بعد' : ''}${l.requires?.length ? ' · يتطلب دروسًا سابقة' : ''}${l.tier === 'pro' ? ' · <span class="chip warn" style="padding:1px 8px;font-size:11px">PRO</span>' : ''}</div>
               </div>
               <div class="row">
@@ -82,6 +87,13 @@ if (!found) {
         </div>
       </div>`).join('')}`;
 }
+document.getElementById('term-bar')?.addEventListener('click', e => {
+  const b = e.target.closest('[data-term]'); if (!b) return;
+  const k = b.dataset.term;
+  document.querySelectorAll('#term-bar [data-term]').forEach(x => x.classList.toggle('info', x === b));
+  document.querySelectorAll('.lesson-row').forEach(r => { r.style.display = (k === 'all' || r.dataset.term === k || r.dataset.term === '0') ? '' : 'none'; });
+  document.querySelectorAll('.topic-card').forEach(c => { c.style.display = [...c.querySelectorAll('.lesson-row')].some(r => r.style.display !== 'none') ? '' : 'none'; });
+});
 refreshIcons();
 if (location.hash) { try { document.querySelector(location.hash)?.scrollIntoView(); } catch {} }
 </script>

@@ -63,6 +63,7 @@ if (!found) {
     <div class="row" style="margin-bottom:20px;flex-wrap:wrap">
       <span class="chip"><i data-lucide="clock"></i> نحو ${lesson.minutes} دقيقة (تقدير)</span>
       <span class="chip info">${stage.name} · ${track.name}</span>
+      ${lesson.term === 1 || lesson.term === 2 ? `<span class="chip ${lesson.term === 2 ? 'info' : 'ok'}">${lesson.term === 1 ? 'الفصل الدراسي الأول' : 'الفصل الدراسي الثاني'}</span>` : lesson.term === 0 ? `<span class="chip">السنة كاملة</span>` : ''}
       ${lesson.tier === 'pro' ? `<span class="chip warn">درس متعمّق · ضمن خطة PRO</span>` : ''}
       ${lesson.reviewStatus === 'original-intro' ? `<span class="chip warn">مادة تمهيدية أصلية · لم يراجعها معلم بعد</span>` : ''}
     </div>
