@@ -133822,6 +133822,676 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-g9m-relation",
+      "lessonId": "les-g9m-relation",
+      "topicId": "top-g9m-rel",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: العلاقة وخواصها",
+      "questions": [
+        {
+          "id": "qrel11",
+          "type": "mcq",
+          "body": "مجال {(1،2)، (2،3)}:",
+          "choices": [
+            "{1،2،3}",
+            "{1،2}",
+            "{3}",
+            "{2،3}"
+          ],
+          "answer": 1,
+          "explain": "المسقط الأول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrel12",
+          "type": "mcq",
+          "body": "مدى {(1،2)، (2،3)}:",
+          "choices": [
+            "{2،3}",
+            "{1،3}",
+            "{1،2}",
+            "{1}"
+          ],
+          "answer": 0,
+          "explain": "المسقط الثاني.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrel13",
+          "type": "mcq",
+          "body": "العلاقة {(1،1)، (2،2)، (1،2)} على {1،2} ليست:",
+          "choices": [
+            "انعكاسية",
+            "تماثلية",
+            "علاقة",
+            "متعدية"
+          ],
+          "answer": 1,
+          "explain": "(2،1) غير موجود.",
+          "difficulty": 2
+        },
+        {
+          "id": "qrel14",
+          "type": "tf",
+          "body": "كل علاقة انعكاسية على أ تحتوي (س، س) لكل س في أ.",
+          "answer": true,
+          "explain": "تعريف الانعكاس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrel15",
+          "type": "written",
+          "body": "هل {(1،2)، (2،1)} تماثلية على {1،2}؟ ولماذا؟",
+          "modelAnswer": "نعم لأن لكل زوج (س، ص) موجود الزوج (ص، س).",
+          "explain": "تعريف التماثل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-freq",
+      "lessonId": "les-g9m-freq",
+      "topicId": "top-g9m-stat",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الجداول التكرارية",
+      "questions": [
+        {
+          "id": "qfr11",
+          "type": "mcq",
+          "body": "أصغر 10 وأكبر 50 و5 فئات، طول الفئة:",
+          "choices": [
+            "5",
+            "8",
+            "10",
+            "40"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 40÷5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qfr12",
+          "type": "mcq",
+          "body": "مركز الفئة 20 − 30:",
+          "choices": [
+            "20",
+            "25",
+            "50",
+            "30"
+          ],
+          "answer": 1,
+          "explain": "(20+30)/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qfr13",
+          "type": "mcq",
+          "body": "مجموع التكرارات 2+3+5 =",
+          "choices": [
+            "10",
+            "12",
+            "15",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "عدد القيم الكلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qfr14",
+          "type": "tf",
+          "body": "مجموع التكرارات يساوي عدد القيم.",
+          "answer": true,
+          "explain": "كل قيمة تقع في فئة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qfr15",
+          "type": "written",
+          "body": "مدى بيانات 4 وأصغر 6 وأكبر 46 و4 فئات. جد طول الفئة.",
+          "modelAnswer": "المدى 40 والطول 40 ÷ 4 = 10.",
+          "explain": "المدى على عدد الفئات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-central",
+      "lessonId": "les-g9m-central",
+      "topicId": "top-g9m-stat",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: مقاييس النزعة المركزية للبيانات المبوبة",
+      "questions": [
+        {
+          "id": "qce11",
+          "type": "mcq",
+          "body": "مج ت×م = 180 ومج ت = 10، الوسط:",
+          "choices": [
+            "180",
+            "10",
+            "1800",
+            "18"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 180÷10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qce12",
+          "type": "mcq",
+          "body": "مركز الفئة 10-20:",
+          "choices": [
+            "30",
+            "10",
+            "20",
+            "15"
+          ],
+          "answer": 3,
+          "explain": "(10+20)/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qce13",
+          "type": "mcq",
+          "body": "الفئة المنوالية للتكرارات 2،3،5 على الفئات الثلاث:",
+          "choices": [
+            "الثالثة",
+            "لا توجد",
+            "الثانية",
+            "الأولى"
+          ],
+          "answer": 0,
+          "explain": "أكبر تكرار 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qce14",
+          "type": "tf",
+          "body": "الوسط من الجدول المبوب قيمة تقديرية.",
+          "answer": true,
+          "explain": "نستخدم مراكز الفئات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qce15",
+          "type": "written",
+          "body": "فئتان مراكزهما 4 و8 وتكراراهما 3 و1. جد الوسط.",
+          "modelAnswer": "(3×4 + 1×8) ÷ 4 = 20 ÷ 4 = 5.",
+          "explain": "مج ت×م على مج ت.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-stddev",
+      "lessonId": "les-g9m-stddev",
+      "topicId": "top-g9m-stat",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الانحراف المعياري",
+      "questions": [
+        {
+          "id": "qsd11",
+          "type": "mcq",
+          "body": "وسط القيم 2،4،4،4،5،5،7،9:",
+          "choices": [
+            "5",
+            "4",
+            "40",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 40÷8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qsd12",
+          "type": "mcq",
+          "body": "تباين القيم نفسها:",
+          "choices": [
+            "2",
+            "32",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 32÷8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qsd13",
+          "type": "mcq",
+          "body": "الانحراف المعياري لها:",
+          "choices": [
+            "2",
+            "16",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "الحساب: √4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qsd14",
+          "type": "tf",
+          "body": "إضافة 10 لكل القيم تزيد الانحراف المعياري.",
+          "answer": false,
+          "explain": "التباعد لا يتغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qsd15",
+          "type": "written",
+          "body": "جد الانحراف المعياري للقيم 3 و5 و7.",
+          "modelAnswer": "الوسط 5، المربعات 4 و0 و4 مجموعها 8، التباين 8/3، والانحراف √(8/3) ≈ 1.63.",
+          "explain": "حسب الخطوات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-trig-secondary",
+      "lessonId": "les-g9m-trig-secondary",
+      "topicId": "top-g9m-trig2",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: النسب المثلثية الثانوية",
+      "questions": [
+        {
+          "id": "qts11",
+          "type": "mcq",
+          "body": "جا هـ = 3/5 فإن قتا هـ =",
+          "choices": [
+            "4/5",
+            "5/4",
+            "5/3",
+            "3/5"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 5/3. المقلوب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qts12",
+          "type": "mcq",
+          "body": "جتا هـ = 4/5 فإن قا هـ =",
+          "choices": [
+            "3/5",
+            "5/4",
+            "4/5",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 5/4. المقلوب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qts13",
+          "type": "mcq",
+          "body": "ظا هـ = 3/4 فإن ظتا هـ =",
+          "choices": [
+            "5/3",
+            "4/3",
+            "3/4",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 4/3. المقلوب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qts14",
+          "type": "tf",
+          "body": "قا هـ = 1/جا هـ.",
+          "answer": false,
+          "explain": "قا مقلوب جتا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qts15",
+          "type": "written",
+          "body": "مثلث قائم فيه المقابل 5 والمجاور 12 والوتر 13. جد قتا وقا وظتا.",
+          "modelAnswer": "قتا = 13/5 ، قا = 13/12 ، ظتا = 12/5.",
+          "explain": "نقلب النسب الأساسية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-trig-eq",
+      "lessonId": "les-g9m-trig-eq",
+      "topicId": "top-g9m-trig2",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المعادلات المثلثية",
+      "questions": [
+        {
+          "id": "qte11",
+          "type": "mcq",
+          "body": "جا س = 1/2 والزاوية حادة، س =",
+          "choices": [
+            "90°",
+            "45°",
+            "30°",
+            "60°"
+          ],
+          "answer": 2,
+          "explain": "قيمة خاصة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qte12",
+          "type": "mcq",
+          "body": "ظا س = 1 والزاوية حادة، س =",
+          "choices": [
+            "30°",
+            "60°",
+            "45°",
+            "90°"
+          ],
+          "answer": 2,
+          "explain": "قيمة خاصة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qte13",
+          "type": "mcq",
+          "body": "2 جتا س = 1، س =",
+          "choices": [
+            "30°",
+            "90°",
+            "45°",
+            "60°"
+          ],
+          "answer": 3,
+          "explain": "جتا س = 1/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qte14",
+          "type": "tf",
+          "body": "جا س = 2 لها حل حقيقي.",
+          "answer": false,
+          "explain": "جا لا تتجاوز 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qte15",
+          "type": "written",
+          "body": "حل 2 جا س − 1 = 0 للزاوية الحادة.",
+          "modelAnswer": "2 جا س = 1 ، جا س = 1/2 ، س = 30°.",
+          "explain": "عزل ثم قيمة خاصة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-intervals",
+      "lessonId": "les-g9m-intervals",
+      "topicId": "top-g9m-ineq2",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الفترات",
+      "questions": [
+        {
+          "id": "qiv11",
+          "type": "mcq",
+          "body": "2 ≤ س < 5 تكتب:",
+          "choices": [
+            "[2، 5)",
+            "(2، 5)",
+            "[2، 5]",
+            "(2، 5]"
+          ],
+          "answer": 0,
+          "explain": "يضم 2 ولا يضم 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qiv12",
+          "type": "mcq",
+          "body": "هل 5 ينتمي إلى [2، 5)؟",
+          "choices": [
+            "نعم",
+            "لا",
+            "غير معروف",
+            "أحيانًا"
+          ],
+          "answer": 1,
+          "explain": "القوس الدائري عند 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qiv13",
+          "type": "mcq",
+          "body": "[2، 5) ∩ (3، 8] =",
+          "choices": [
+            "[2، 8]",
+            "(3، 5]",
+            "(3، 5)",
+            "[3، 5)"
+          ],
+          "answer": 2,
+          "explain": "الجزء المشترك.",
+          "difficulty": 2
+        },
+        {
+          "id": "qiv14",
+          "type": "tf",
+          "body": "الفترة (1، 3) تضم العدد 1.",
+          "answer": false,
+          "explain": "فترة مفتوحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qiv15",
+          "type": "written",
+          "body": "جد (−1، 4) ∪ [3، 7].",
+          "modelAnswer": "الاتحاد هو الفترة (−1، 7] لأن الفترتين تتداخلان وتتصلان.",
+          "explain": "نتابع الفترتين معًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-ineq2var",
+      "lessonId": "les-g9m-ineq2var",
+      "topicId": "top-g9m-ineq2",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المتباينات الخطية بمتغيرين",
+      "questions": [
+        {
+          "id": "qin21",
+          "type": "mcq",
+          "body": "هل (0، 0) حل لـ ص > س + 1؟",
+          "choices": [
+            "لا",
+            "أحيانًا",
+            "نعم",
+            "لا يمكن الحكم"
+          ],
+          "answer": 0,
+          "explain": "0 > 1 خطأ.",
+          "difficulty": 1
+        },
+        {
+          "id": "qin22",
+          "type": "mcq",
+          "body": "المستقيم الحدودي للمتباينة ص ≥ 2س:",
+          "choices": [
+            "لا يُرسم",
+            "متصل",
+            "منحنٍ",
+            "متقطع"
+          ],
+          "answer": 1,
+          "explain": "≥ تشمل المستقيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qin23",
+          "type": "mcq",
+          "body": "هل (2، 5) حل لـ ص > س + 1؟",
+          "choices": [
+            "نعم",
+            "أحيانًا",
+            "لا",
+            "غير معروف"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 5 > 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qin24",
+          "type": "tf",
+          "body": "في المتباينة الصارمة تقع نقاط المستقيم الحدودي ضمن الحل.",
+          "answer": false,
+          "explain": "نرسمه متقطعًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qin25",
+          "type": "written",
+          "body": "اختبر النقطة (1، 4) في ص < 2س + 3.",
+          "modelAnswer": "4 < 5 صحيح، فالنقطة حل.",
+          "explain": "نعوض ونقارن.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-rational-func",
+      "lessonId": "les-g9m-rational-func",
+      "topicId": "top-g9m-poly",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الاقتران النسبي",
+      "questions": [
+        {
+          "id": "qrf11",
+          "type": "mcq",
+          "body": "مجال ق(س) = 1/(س − 2):",
+          "choices": [
+            "ح − {−2}",
+            "ح − {2}",
+            "ح − {0}",
+            "ح"
+          ],
+          "answer": 1,
+          "explain": "الحساب: س−2 ≠ 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrf12",
+          "type": "mcq",
+          "body": "أصفار المقام في (س+1)/(س²−4):",
+          "choices": [
+            "2 و −2",
+            "1",
+            "2 فقط",
+            "−2 فقط"
+          ],
+          "answer": 0,
+          "explain": "(س−2)(س+2).",
+          "difficulty": 1
+        },
+        {
+          "id": "qrf13",
+          "type": "mcq",
+          "body": "ق(س) = 5/س غير معرف عند:",
+          "choices": [
+            "1",
+            "0",
+            "5",
+            "−5"
+          ],
+          "answer": 1,
+          "explain": "المقام صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrf14",
+          "type": "tf",
+          "body": "الاقتران النسبي معرف على كل الأعداد دائمًا.",
+          "answer": false,
+          "explain": "يستثنى أصفار المقام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrf15",
+          "type": "written",
+          "body": "جد مجال ق(س) = س/(س² − 9).",
+          "modelAnswer": "س² − 9 = (س−3)(س+3) فالمجال ح − {3، −3}.",
+          "explain": "نستثني أصفار المقام.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9m-cyclic",
+      "lessonId": "les-g9m-cyclic",
+      "topicId": "top-g9m-circ",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الشكل الرباعي الدائري",
+      "questions": [
+        {
+          "id": "qcy11",
+          "type": "mcq",
+          "body": "زاوية في رباعي دائري 110°، المقابلة لها:",
+          "choices": [
+            "110°",
+            "250°",
+            "90°",
+            "70°"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 180−110.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcy12",
+          "type": "mcq",
+          "body": "مجموع زاويتين متقابلتين في رباعي دائري:",
+          "choices": [
+            "180°",
+            "90°",
+            "360°",
+            "270°"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 180°. خاصية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcy13",
+          "type": "mcq",
+          "body": "الزاوية الخارجية عند رأس 65° فالداخلية المقابلة للمجاورة:",
+          "choices": [
+            "115°",
+            "25°",
+            "180°",
+            "65°"
+          ],
+          "answer": 3,
+          "explain": "الخارجية = المقابلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qcy14",
+          "type": "tf",
+          "body": "كل متوازي أضلاع رباعي دائري.",
+          "answer": false,
+          "explain": "المتقابلتان فيه متساويتان لا متكاملتان إلا في المستطيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qcy15",
+          "type": "written",
+          "body": "رباعي دائري زواياه المتتالية س و2س و120° و ص. جد س وص.",
+          "modelAnswer": "س + 120° = 180° فـ س = 60° ، و 2س + ص = 180° فـ ص = 60°.",
+          "explain": "المتقابلتان متكاملتان.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

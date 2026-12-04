@@ -38,6 +38,13 @@ if (!found) {
          : m.status === 'review' ? `<span class="chip warn">يحتاج مراجعة ${m.pct}%</span>`
          : `<span class="chip info">قيد التعلم ${m.pct}%</span>`;
   };
+  // تجميع الوحدات حسب الصف عندما تحمل أسماؤها بادئة «الصف …:» لصفين أو أكثر (مثل علوم المرحلة الأساسية)
+  const gradeOf = t => ((t.name || '').match(/^الصف\s+([^:]+):/) || [])[1]?.trim() || '';
+  const gOrder = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر'];
+  const rank = g => { const i = gOrder.indexOf(g); return i < 0 ? 99 : i; };
+  const gradeSet = [...new Set((subject.topics || []).map(gradeOf).filter(Boolean))].sort((x, y) => rank(x) - rank(y));
+  const grouped = gradeSet.length >= 2;
+  const topics = grouped ? [...(subject.topics || [])].sort((x, y) => rank(gradeOf(x)) - rank(gradeOf(y))) : (subject.topics || []);
   app.innerHTML = `
     <div class="row" style="margin-bottom:8px">
       <span class="subject-icon" style="background:linear-gradient(135deg,${subject.color},${subject.color2})"><i data-lucide="${subject.icon}"></i></span>
@@ -52,7 +59,8 @@ if (!found) {
       <a class="btn sm ghost" href="library.html?subject=${subject.id}"><i data-lucide="library"></i> مصادر المادة</a>
     </div>
     ${(subject.topics || []).length === 0 ? `<div class="card" style="text-align:center;padding:28px"><h3>محتوى هذه المادة قيد الإعداد</h3><p class="muted small">نعمل على إعداد دروس واختبارات هذه المادة ضمن خطة إضافة المواد، وستظهر هنا فور جاهزيتها.</p></div>` : ''}
-    ${(subject.topics || []).map(t => `
+    ${grouped ? `<div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:8px">${gradeSet.map(g => `<a class="chip info" href="#g-${rank(g)}">الصف ${g}</a>`).join('')}</div>` : ''}
+    ${topics.map((t, ti) => `${grouped && (ti === 0 || gradeOf(topics[ti - 1]) !== gradeOf(t)) ? `<h2 id="g-${rank(gradeOf(t))}" style="margin:24px 0 10px;scroll-margin-top:80px">الصف ${gradeOf(t)}</h2>` : ''}
       <div class="card" style="margin-bottom:16px">
         <div class="between" style="margin-bottom:12px">
           <h3 style="font-size:18px">${t.name}</h3>${statusChip(t)}
@@ -75,6 +83,7 @@ if (!found) {
       </div>`).join('')}`;
 }
 refreshIcons();
+if (location.hash) { try { document.querySelector(location.hash)?.scrollIntoView(); } catch {} }
 </script>
 </body>
 </html>
