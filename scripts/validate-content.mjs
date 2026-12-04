@@ -44,10 +44,28 @@ for (const z of qz.quizzes) {
     t(`${z.id}/${q.id}: explain present`, typeof q.explain === 'string' && q.explain.length >= 10);
     if (q.type === 'mcq') t(`${z.id}/${q.id}: mcq answer index valid`, Array.isArray(q.choices) && q.choices.length >= 2 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length);
     if (q.type === 'tf') t(`${z.id}/${q.id}: tf answer boolean`, typeof q.answer === 'boolean');
-    if (q.type === 'written') t(`${z.id}/${q.id}: written has body and modelAnswer`, typeof q.body === 'string' && q.body.length >= 5 && typeof q.modelAnswer === 'string' && q.modelAnswer.length >= 10);
-    t(`${z.id}/${q.id}: type known`, ['mcq', 'tf', 'written'].includes(q.type));
+    if (q.type === 'written' || q.type === 'essay') t(`${z.id}/${q.id}: written has body and modelAnswer`, typeof q.body === 'string' && q.body.length >= 5 && typeof q.modelAnswer === 'string' && q.modelAnswer.length >= 10);
+    t(`${z.id}/${q.id}: type known`, ['mcq', 'tf', 'written', 'essay'].includes(q.type));
     t(`${z.id}/${q.id}: difficulty 1-3`, [1, 2, 3].includes(q.difficulty));
     if (q.type === 'mcq') t(`${z.id}/${q.id}: choices unique`, new Set(q.choices).size === q.choices.length);
+  }
+}
+
+// حقول اختيارية (المرحلة A): كلها اختيارية؛ الغائب لا يفشل. القيمة الافتراضية للعناصر القديمة: needs_teacher_review.
+const REVIEW = ['approved', 'needs_teacher_review', 'experimental'];
+const okSource = v => v === undefined || (typeof v === 'string' && v.length >= 3) || (v && typeof v === 'object' && !Array.isArray(v) && Object.values(v).every(x => typeof x === 'string' || typeof x === 'number'));
+for (const [id, l] of lessons) {
+  if (l.review_status !== undefined) t(`${id}: review_status valid`, REVIEW.includes(l.review_status));
+  t(`${id}: source valid`, okSource(l.source));
+}
+for (const z of qz.quizzes) {
+  if (z.review_status !== undefined) t(`${z.id}: review_status valid`, REVIEW.includes(z.review_status));
+  t(`${z.id}: source valid`, okSource(z.source));
+  for (const q of z.questions) {
+    if (q.review_status !== undefined) t(`${z.id}/${q.id}: review_status valid`, REVIEW.includes(q.review_status));
+    t(`${z.id}/${q.id}: source valid`, okSource(q.source));
+    if (q.lesson_id !== undefined) t(`${z.id}/${q.id}: lesson_id exists`, lessons.has(q.lesson_id));
+    if (q.unit_id !== undefined) t(`${z.id}/${q.id}: unit_id exists`, topics.has(q.unit_id));
   }
 }
 
