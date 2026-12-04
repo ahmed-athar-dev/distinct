@@ -171608,6 +171608,274 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-csos-proc",
+      "lessonId": "les-csos-proc",
+      "topicId": "top-csos-1",
+      "subjectId": "subj-cs-os",
+      "title": "اختبار: العمليات والخيوط وحالاتها",
+      "questions": [
+        {
+          "id": "csos11",
+          "type": "mcq",
+          "body": "العملية هي:",
+          "choices": [
+            "برنامج قيد التنفيذ",
+            "ملف على القرص",
+            "سلك شبكة",
+            "مرحلة في الأنبوب"
+          ],
+          "answer": 0,
+          "explain": "لها ذاكرة وحالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "csos12",
+          "type": "mcq",
+          "body": "الخيوط في العملية الواحدة تتشارك:",
+          "choices": [
+            "الذاكرة",
+            "المعالج الفيزيائي فقط",
+            "كلمة المرور",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "تشترك في فضاء العنوان.",
+          "difficulty": 1
+        },
+        {
+          "id": "csos13",
+          "type": "mcq",
+          "body": "عند انتظار عملية لعملية إدخال وإخراج تصبح حالتها:",
+          "choices": [
+            "منتظرة",
+            "جديدة",
+            "منتهية",
+            "جاهزة دائماً"
+          ],
+          "answer": 0,
+          "explain": "تنتظر اكتمال العملية.",
+          "difficulty": 1
+        },
+        {
+          "id": "csos14",
+          "type": "tf",
+          "body": "PCB تحفظ حالة العملية.",
+          "answer": true,
+          "explain": "تستعمل في تبديل السياق.",
+          "difficulty": 1
+        },
+        {
+          "id": "csos15",
+          "type": "written",
+          "body": "لماذا يعد تبديل الخيوط أرخص غالباً من تبديل العمليات؟",
+          "modelAnswer": "لأن الخيوط تتشارك فضاء الذاكرة فلا يحتاج النظام إلى تبديل كل بنية الذاكرة كما يفعل مع العمليات.",
+          "explain": "مشاركة الذاكرة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-csos-sched",
+      "lessonId": "les-csos-sched",
+      "topicId": "top-csos-1",
+      "subjectId": "subj-cs-os",
+      "title": "اختبار: خوارزميات الجدولة",
+      "questions": [
+        {
+          "id": "csos21",
+          "type": "mcq",
+          "body": "متوسط الانتظار بـ FCFS في المثال:",
+          "choices": [
+            "نحو 6.67",
+            "4",
+            "8",
+            "14"
+          ],
+          "answer": 0,
+          "explain": "مجموع الانتظار 20 مقسوماً على 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "csos22",
+          "type": "mcq",
+          "body": "متوسط الانتظار بـ SJF:",
+          "choices": [
+            "4",
+            "6.67",
+            "8",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "مجموع الانتظار 12 مقسوماً على 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "csos23",
+          "type": "mcq",
+          "body": "متوسط الانتظار بـ RR (q=4):",
+          "choices": [
+            "8",
+            "4",
+            "6.67",
+            "17"
+          ],
+          "answer": 0,
+          "explain": "مجموع الانتظار 24 مقسوماً على 3.",
+          "difficulty": 3
+        },
+        {
+          "id": "csos24",
+          "type": "tf",
+          "body": "SJF يعطي أقل متوسط انتظار عند معرفة الأزمنة.",
+          "answer": true,
+          "explain": "تقديم الأقصر يقلل الانتظار.",
+          "difficulty": 2
+        },
+        {
+          "id": "csos25",
+          "type": "written",
+          "body": "ما عيب SJF عملياً؟",
+          "modelAnswer": "أنه يتطلب معرفة زمن التنفيذ مسبقاً وقد يجوع العمليات الطويلة إذا توالت القصيرة.",
+          "explain": "مشكلة الجوع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-csos-page",
+      "lessonId": "les-csos-page",
+      "topicId": "top-csos-2",
+      "subjectId": "subj-cs-os",
+      "title": "اختبار: الذاكرة الافتراضية والتصفح",
+      "questions": [
+        {
+          "id": "csos31",
+          "type": "mcq",
+          "body": "رقم الصفحة للعنوان 10000 (صفحة 4096):",
+          "choices": [
+            "2",
+            "3",
+            "1",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "القسمة الصحيحة.",
+          "difficulty": 2
+        },
+        {
+          "id": "csos32",
+          "type": "mcq",
+          "body": "الإزاحة في المثال:",
+          "choices": [
+            "1808",
+            "4096",
+            "8192",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "10000 - 8192.",
+          "difficulty": 2
+        },
+        {
+          "id": "csos33",
+          "type": "mcq",
+          "body": "العنوان الفيزيائي إذا كان الإطار 5:",
+          "choices": [
+            "22288",
+            "20480",
+            "10000",
+            "1808"
+          ],
+          "answer": 0,
+          "explain": "20480 + 1808.",
+          "difficulty": 3
+        },
+        {
+          "id": "csos34",
+          "type": "tf",
+          "body": "خطأ الصفحة يعني غياب الصفحة عن الذاكرة.",
+          "answer": true,
+          "explain": "تجلب من القرص.",
+          "difficulty": 1
+        },
+        {
+          "id": "csos35",
+          "type": "written",
+          "body": "ما فائدة الذاكرة الافتراضية؟",
+          "modelAnswer": "تتيح تشغيل برامج أكبر من الذاكرة الفيزيائية وعزل فضاءات العمليات عن بعضها بربط الصفحات بالإطارات عند الحاجة.",
+          "explain": "عزل واتساع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-csos-sync",
+      "lessonId": "les-csos-sync",
+      "topicId": "top-csos-2",
+      "subjectId": "subj-cs-os",
+      "title": "اختبار: التزامن وشروط التشابك الميت",
+      "questions": [
+        {
+          "id": "csos41",
+          "type": "mcq",
+          "body": "النتيجة الصحيحة لعمليتي زيادة على 5:",
+          "choices": [
+            "7",
+            "6",
+            "5",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "5 + 1 + 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "csos42",
+          "type": "mcq",
+          "body": "النتيجة عند حالة سباق في المثال:",
+          "choices": [
+            "6",
+            "7",
+            "5",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "ضاع تحديث.",
+          "difficulty": 2
+        },
+        {
+          "id": "csos43",
+          "type": "mcq",
+          "body": "عدد شروط التشابك الميت:",
+          "choices": [
+            "أربعة",
+            "اثنان",
+            "ثلاثة",
+            "ستة"
+          ],
+          "answer": 0,
+          "explain": "يجب توفرها جميعاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "csos44",
+          "type": "tf",
+          "body": "كسر الانتظار الدائري يمنع التشابك الميت.",
+          "answer": true,
+          "explain": "كسر أي شرط يكفي.",
+          "difficulty": 2
+        },
+        {
+          "id": "csos45",
+          "type": "written",
+          "body": "كيف تمنع الأقفال حالة السباق؟",
+          "modelAnswer": "تسمح لعملية واحدة فقط بالدخول إلى الجزء الحرج من الشيفرة في كل مرة فتصير التحديثات متسلسلة.",
+          "explain": "استبعاد متبادل.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
