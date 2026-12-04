@@ -174690,6 +174690,2034 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-g11c-rate-def",
+      "lessonId": "les-g11c-rate-def",
+      "topicId": "top-g11c-rate",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: مفهوم سرعة التفاعل الكيميائي",
+      "questions": [
+        {
+          "id": "qg11h-rate-def-1",
+          "type": "mcq",
+          "body": "سرعة التفاعل هي:",
+          "choices": [
+            "التغير في كمية المادة خلال وحدة الزمن",
+            "كمية الناتج فقط",
+            "كتلة المتفاعلات",
+            "حرارة التفاعل"
+          ],
+          "answer": 0,
+          "explain": "تغير كمية مادة على الزمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11h-rate-def-2",
+          "type": "mcq",
+          "body": "وحدة قياس سرعة التفاعل:",
+          "choices": [
+            "مول/لتر.ثا",
+            "جرام فقط",
+            "لتر فقط",
+            "كلفن"
+          ],
+          "answer": 0,
+          "explain": "تركيز على زمن.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-def-3",
+          "type": "mcq",
+          "body": "من التفاعلات السريعة:",
+          "choices": [
+            "الانفجارات",
+            "صدأ الحديد",
+            "تكون الفحم",
+            "تآكل الصخور"
+          ],
+          "answer": 0,
+          "explain": "تحدث في لحظات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11h-rate-def-4",
+          "type": "tf",
+          "body": "كل التفاعلات الكيميائية تحدث بالسرعة نفسها.",
+          "answer": false,
+          "explain": "تختلف كثيرًا في سرعتها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11h-rate-def-5",
+          "type": "written",
+          "body": "عرّف سرعة التفاعل الكيميائي مع وحدتها.",
+          "modelAnswer": "هي مقدار التغير في كمية المادة المتفاعلة أو الناتجة في وحدة الزمن، ووحدتها مول/لتر.ثانية.",
+          "explain": "التعريف من الفصل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-rate-calc",
+      "lessonId": "les-g11c-rate-calc",
+      "topicId": "top-g11c-rate",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: حساب سرعة التفاعل من التراكيز",
+      "questions": [
+        {
+          "id": "qg11h-rate-calc-1",
+          "type": "mcq",
+          "body": "سرعة استهلاك المتفاعل تكتب:",
+          "choices": [
+            "بإشارة سالبة",
+            "بإشارة موجبة",
+            "بدون إشارة",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "لأن تركيزه يتناقص.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-calc-2",
+          "type": "mcq",
+          "body": "إذا نقص التركيز 0.045 مول/لتر في 300 ثا فالسرعة:",
+          "choices": [
+            "1.5×10⁻⁴ مول/لتر.ثا",
+            "45 مول/لتر.ثا",
+            "0.045 مول/لتر.ثا",
+            "300 مول/لتر.ثا"
+          ],
+          "answer": 0,
+          "explain": "نقسم التغير على الزمن.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11h-rate-calc-3",
+          "type": "mcq",
+          "body": "سرعة تكوّن الناتج تكون:",
+          "choices": [
+            "موجبة",
+            "سالبة",
+            "صفرًا",
+            "ثابتة دائمًا"
+          ],
+          "answer": 0,
+          "explain": "لأن تركيزه يزداد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11h-rate-calc-4",
+          "type": "tf",
+          "body": "تركيز المتفاعل يزداد مع مرور الزمن.",
+          "answer": false,
+          "explain": "ينقص مع تقدم التفاعل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11h-rate-calc-5",
+          "type": "written",
+          "body": "احسب سرعة استهلاك مادة تغير تركيزها من 0.10 إلى 0.06 مول/لتر في 200 ثانية.",
+          "modelAnswer": "السرعة = -(0.06-0.10)/200 = 0.04/200 = 2×10⁻⁴ مول/لتر.ثانية.",
+          "explain": "طبّق القانون.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-rate-stoich",
+      "lessonId": "les-g11c-rate-stoich",
+      "topicId": "top-g11c-rate",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: العلاقة بين سرعات المواد في المعادلة",
+      "questions": [
+        {
+          "id": "qg11h-rate-stoich-1",
+          "type": "mcq",
+          "body": "في aA ← cC سرعة التفاعل تساوي:",
+          "choices": [
+            "-(1/a)Δ[A]/Δt",
+            "-a×Δ[A]/Δt",
+            "Δ[A]/Δt فقط",
+            "a+c"
+          ],
+          "answer": 0,
+          "explain": "نقسم على المعامل.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11h-rate-stoich-2",
+          "type": "mcq",
+          "body": "في تفاعل 2A ← 4B إذا كانت سرعة استهلاك A تساوي 0.1 فسرعة تكوّن B:",
+          "choices": [
+            "0.2",
+            "0.05",
+            "0.1",
+            "0.4"
+          ],
+          "answer": 0,
+          "explain": "ضعف سرعة استهلاك A.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11h-rate-stoich-3",
+          "type": "mcq",
+          "body": "سرعات المواد في التفاعل الواحد:",
+          "choices": [
+            "تختلف حسب المعاملات",
+            "متساوية دائمًا",
+            "صفر",
+            "ثابتة مع الزمن"
+          ],
+          "answer": 0,
+          "explain": "تتناسب مع معاملاتها.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-stoich-4",
+          "type": "tf",
+          "body": "سرعة التفاعل قيمة واحدة مهما كانت المادة المقاسة بعد قسمتها على معاملها.",
+          "answer": true,
+          "explain": "هذا تعريف سرعة التفاعل العامة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-stoich-5",
+          "type": "written",
+          "body": "لماذا نقسم سرعة كل مادة على معاملها؟",
+          "modelAnswer": "لأن المواد تتفاعل بنسب مختلفة حسب معاملاتها، فالقسمة تعطي قيمة موحدة لسرعة التفاعل.",
+          "explain": "العلاقة العامة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-rate-inst",
+      "lessonId": "les-g11c-rate-inst",
+      "topicId": "top-g11c-rate",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: السرعة اللحظية والسرعة المتوسطة",
+      "questions": [
+        {
+          "id": "qg11h-rate-inst-1",
+          "type": "mcq",
+          "body": "السرعة اللحظية تساوي:",
+          "choices": [
+            "ميل مماس منحنى التركيز",
+            "التغير الكلي",
+            "متوسط السرعات",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "عند تلك النقطة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11h-rate-inst-2",
+          "type": "mcq",
+          "body": "تكون سرعة التفاعل أكبر ما يمكن:",
+          "choices": [
+            "في بداية التفاعل",
+            "في منتصفه",
+            "في نهايته",
+            "ثابتة"
+          ],
+          "answer": 0,
+          "explain": "تركيز المتفاعلات أعلى.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-inst-3",
+          "type": "mcq",
+          "body": "تتناقص سرعة التفاعل مع الزمن بسبب:",
+          "choices": [
+            "نقصان تركيز المتفاعلات",
+            "زيادة الحجم",
+            "نقص النواتج",
+            "ثبات الحرارة"
+          ],
+          "answer": 0,
+          "explain": "المتفاعلات تستهلك.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-inst-4",
+          "type": "tf",
+          "body": "السرعة المتوسطة تساوي السرعة اللحظية في كل الأزمنة.",
+          "answer": false,
+          "explain": "تختلفان عادة عن بعضهما.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-inst-5",
+          "type": "written",
+          "body": "كيف تحسب السرعة اللحظية من منحنى التركيز-الزمن؟",
+          "modelAnswer": "نرسم المماس للمنحنى عند الزمن المطلوب ونحسب ميله: فرق التراكيز على فرق الأزمنة.",
+          "explain": "خطوات الحساب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-rate-collision",
+      "lessonId": "les-g11c-rate-collision",
+      "topicId": "top-g11c-rate",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: نظرية التصادم وطاقة التنشيط",
+      "questions": [
+        {
+          "id": "qg11h-rate-collision-1",
+          "type": "mcq",
+          "body": "شرطا التصادم الفعال:",
+          "choices": [
+            "طاقة كافية واتجاه مناسب",
+            "حجم كبير فقط",
+            "لون الغاز",
+            "ضغط منخفض"
+          ],
+          "answer": 0,
+          "explain": "طاقة التنشيط والاتجاه.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-collision-2",
+          "type": "mcq",
+          "body": "طاقة التنشيط هي:",
+          "choices": [
+            "أقل طاقة لازمة لكسر الروابط وبدء التفاعل",
+            "طاقة النواتج",
+            "حرارة الغرفة",
+            "طاقة التبريد"
+          ],
+          "answer": 0,
+          "explain": "الحد الأدنى للطاقة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-collision-3",
+          "type": "mcq",
+          "body": "التصادم غير الفعال:",
+          "choices": [
+            "لا يكوّن نواتج",
+            "أسرع من الفعال",
+            "يكسر كل الروابط",
+            "يكوّن نواتج دائمًا"
+          ],
+          "answer": 0,
+          "explain": "ترتد الجسيمات دون تغير.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-collision-4",
+          "type": "tf",
+          "body": "كل تصادم بين الجسيمات المتفاعلة يكوّن نواتج.",
+          "answer": false,
+          "explain": "يجب توفر الطاقة والاتجاه المناسبين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11h-rate-collision-5",
+          "type": "written",
+          "body": "اشرح لماذا لا يؤدي كل تصادم إلى تفاعل.",
+          "modelAnswer": "لأن التفاعل يحتاج تصادمًا فعالًا: طاقة لا تقل عن طاقة التنشيط واتجاه مناسب للجسيمات.",
+          "explain": "من نظرية التصادم.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-rate-factors",
+      "lessonId": "les-g11c-rate-factors",
+      "topicId": "top-g11c-rate",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: العوامل المؤثرة في سرعة التفاعل",
+      "questions": [
+        {
+          "id": "qg11h-rate-factors-1",
+          "type": "mcq",
+          "body": "زيادة تركيز المتفاعلات:",
+          "choices": [
+            "تزيد السرعة لزيادة التصادمات",
+            "تنقص السرعة",
+            "لا تؤثر",
+            "توقف التفاعل"
+          ],
+          "answer": 0,
+          "explain": "تصادمات أكثر في الحجم نفسه.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-factors-2",
+          "type": "mcq",
+          "body": "احتراق نشارة الخشب أسرع من قطعة الخشب بسبب:",
+          "choices": [
+            "مساحة السطح الأكبر",
+            "التركيب المختلف",
+            "الكتلة الأقل",
+            "اللون"
+          ],
+          "answer": 0,
+          "explain": "تفتيت المادة يزيد السطح.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11h-rate-factors-3",
+          "type": "mcq",
+          "body": "ارتفاع درجة الحرارة يزيد السرعة لأنه:",
+          "choices": [
+            "يزيد الطاقة الحركية والتصادمات الفعالة",
+            "يقلل التصادمات",
+            "يغير نوع المواد",
+            "يزيد الحجم"
+          ],
+          "answer": 0,
+          "explain": "جسيمات أسرع وطاقة أعلى.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11h-rate-factors-4",
+          "type": "tf",
+          "body": "الحفاز مادة تستهلك أثناء التفاعل.",
+          "answer": false,
+          "explain": "يبقى دون أن يستهلك.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11h-rate-factors-5",
+          "type": "written",
+          "body": "اذكر العوامل الأربعة المؤثرة في سرعة التفاعل مع تفسير أحدها.",
+          "modelAnswer": "التركيز، مساحة السطح، درجة الحرارة، الحفازات؛ فزيادة التركيز مثلًا تزيد عدد التصادمات فتزداد السرعة.",
+          "explain": "من الفصل. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-equil-def",
+      "lessonId": "les-g11c-equil-def",
+      "topicId": "top-g11c-equil",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: مفهوم الاتزان الكيميائي",
+      "questions": [
+        {
+          "id": "qg11i-equil-def-1",
+          "type": "mcq",
+          "body": "الاتزان الكيميائي يحدث في:",
+          "choices": [
+            "التفاعلات الانعكاسية",
+            "التفاعلات التامة",
+            "الاحتراقات فقط",
+            "الانفجارات"
+          ],
+          "answer": 0,
+          "explain": "حيث التفاعلان متعاكسان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11i-equil-def-2",
+          "type": "mcq",
+          "body": "عند الاتزان تتساوى:",
+          "choices": [
+            "سرعتا التفاعلين الأمامي والعكسي",
+            "كتلتا المواد",
+            "حجما الغازات",
+            "درجات الحرارة"
+          ],
+          "answer": 0,
+          "explain": "هذا تعريف الاتزان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-def-3",
+          "type": "mcq",
+          "body": "من أمثلة الاتزان في حياتنا:",
+          "choices": [
+            "المحلول المشبع",
+            "احتراق الورق",
+            "انفجار المفرقعات",
+            "صدأ سريع"
+          ],
+          "answer": 0,
+          "explain": "ذوبان وترسيب متساويان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11i-equil-def-4",
+          "type": "tf",
+          "body": "تتوقف التفاعلات تمامًا عند بلوغ الاتزان.",
+          "answer": false,
+          "explain": "يستمر التفاعلان باتجاهين متساويين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-def-5",
+          "type": "written",
+          "body": "عرّف الاتزان الكيميائي.",
+          "modelAnswer": "حالة تتساوى فيها سرعة التفاعل الأمامي مع سرعة التفاعل العكسي فتثبت تراكيز المواد المتفاعلة والناتجة.",
+          "explain": "التعريف من الفصل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-equil-dynamic",
+      "lessonId": "les-g11c-equil-dynamic",
+      "topicId": "top-g11c-equil",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: الاتزان الديناميكي والتفاعلات الانعكاسية",
+      "questions": [
+        {
+          "id": "qg11i-equil-dynamic-1",
+          "type": "mcq",
+          "body": "التفاعل الانعكاسي:",
+          "choices": [
+            "يسير في الاتجاهين معًا",
+            "يتم بالكامل",
+            "لا يتزن أبدًا",
+            "يتوقف سريعًا"
+          ],
+          "answer": 0,
+          "explain": "يكوّن نواتج ويعيد المتفاعلات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11i-equil-dynamic-2",
+          "type": "mcq",
+          "body": "في بداية التفاعل تكون سرعة التفاعل العكسي:",
+          "choices": [
+            "صفرًا تقريبًا",
+            "أكبر من الأمامي",
+            "تساوي الأمامي",
+            "ثابتة"
+          ],
+          "answer": 0,
+          "explain": "لا توجد نواتج بعد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-dynamic-3",
+          "type": "mcq",
+          "body": "عند الاتزان الديناميكي:",
+          "choices": [
+            "التفاعلان مستمران والتراكيز ثابتة",
+            "التفاعلان متوقفان",
+            "النواتج تختفي",
+            "المتفاعلات تنتهي"
+          ],
+          "answer": 0,
+          "explain": "لهذا يسمى ديناميكيًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-dynamic-4",
+          "type": "tf",
+          "body": "في التفاعلات غير الانعكاسية تُستهلك المواد المتفاعلة كليًا.",
+          "answer": true,
+          "explain": "تسير باتجاه واحد حتى النهاية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11i-equil-dynamic-5",
+          "type": "written",
+          "body": "اشرح كيف يصل التفاعل الانعكاسي إلى حالة الاتزان.",
+          "modelAnswer": "تبدأ سرعة الأمامي كبيرة والعكسي صفرًا، ثم تتناقص الأولى وتزداد الثانية حتى تتساويا فيثبت التركيزان.",
+          "explain": "مسار الاتزان.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-equil-kc",
+      "lessonId": "les-g11c-equil-kc",
+      "topicId": "top-g11c-equil",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: ثابت الاتزان Kc",
+      "questions": [
+        {
+          "id": "qg11i-equil-kc-1",
+          "type": "mcq",
+          "body": "في تفاعل aA + bB ⇌ cC + dD قيمة Kc تساوي:",
+          "choices": [
+            "[C]^c[D]^d / [A]^a[B]^b",
+            "[A]^a[B]^b / [C]^c[D]^d",
+            "[C][D] / [A][B]",
+            "aA+bB"
+          ],
+          "answer": 0,
+          "explain": "نواتج على متفاعلات.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11i-equil-kc-2",
+          "type": "mcq",
+          "body": "المادة التي لا تظهر في صيغة Kc:",
+          "choices": [
+            "الصلبة النقية",
+            "الغازية",
+            "المائية الذائبة",
+            "كلها تظهر"
+          ],
+          "answer": 0,
+          "explain": "تركيزها ثابت.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-kc-3",
+          "type": "mcq",
+          "body": "لكل تفاعل قيمة Kc خاصة به عند:",
+          "choices": [
+            "درجة حرارة معينة",
+            "أي ضغط",
+            "أي حجم",
+            "أي لون"
+          ],
+          "answer": 0,
+          "explain": "يتغير بتغير الحرارة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-kc-4",
+          "type": "tf",
+          "body": "تظهر المواد الصلبة والسوائل النقية في صيغة ثابت الاتزان.",
+          "answer": false,
+          "explain": "تراكيزها ثابتة فتُهمل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-kc-5",
+          "type": "written",
+          "body": "اكتب صيغة ثابت الاتزان للتفاعل N2 + 3H2 ⇌ 2NH3.",
+          "modelAnswer": "Kc = [NH3]^2 / ([N2][H2]^3). النواتج في البسط مرفوعة لقوى معاملاتها والمتفاعلات في المقام.",
+          "explain": "طبّق القانون.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-equil-conc",
+      "lessonId": "les-g11c-equil-conc",
+      "topicId": "top-g11c-equil",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: مبدأ لوشاتلييه وأثر التركيز",
+      "questions": [
+        {
+          "id": "qg11i-equil-conc-1",
+          "type": "mcq",
+          "body": "مبدأ لوشاتلييه ينص على أن النظام المتزن:",
+          "choices": [
+            "يعدّل حالته لتقليل أثر المؤثر",
+            "يتوقف عند أي تغيير",
+            "يتفكك دائمًا",
+            "لا يتأثر"
+          ],
+          "answer": 0,
+          "explain": "يقاوم التغيير.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-conc-2",
+          "type": "mcq",
+          "body": "إضافة مادة متفاعلة لنظام متزن يؤدي إلى انحياز التفاعل نحو:",
+          "choices": [
+            "النواتج",
+            "المتفاعلات",
+            "لا شيء",
+            "التوقف"
+          ],
+          "answer": 0,
+          "explain": "لاستهلاك الزيادة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-conc-3",
+          "type": "mcq",
+          "body": "سحب الناتج من وعاء التفاعل:",
+          "choices": [
+            "يزيد النواتج بانحياز التفاعل للأمام",
+            "يوقف التفاعل",
+            "يقلل المتفاعلات فورًا",
+            "لا أثر"
+          ],
+          "answer": 0,
+          "explain": "لتعويض النقص.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11i-equil-conc-4",
+          "type": "tf",
+          "body": "تتغير قيمة Kc عند إضافة مادة متفاعلة عند ثبات الحرارة.",
+          "answer": false,
+          "explain": "تبقى ثابتة عند حرارة ثابتة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-conc-5",
+          "type": "written",
+          "body": "فسر بمبدأ لوشاتلييه ماذا يحدث عند إضافة ناتج إلى نظام متزن.",
+          "modelAnswer": "ينحاز التفاعل نحو المتفاعلات (الاتجاه العكسي) لاستهلاك الزيادة في تركيز الناتج والوصول إلى اتزان جديد بنفس Kc.",
+          "explain": "طبّق المبدأ.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-equil-temp",
+      "lessonId": "les-g11c-equil-temp",
+      "topicId": "top-g11c-equil",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: أثر درجة الحرارة على الاتزان",
+      "questions": [
+        {
+          "id": "qg11i-equil-temp-1",
+          "type": "mcq",
+          "body": "رفع درجة الحرارة في نظام متزن يسرّع التفاعل:",
+          "choices": [
+            "الماص للحرارة",
+            "الطارد للحرارة",
+            "كليهما بالتساوي",
+            "لا يؤثر"
+          ],
+          "answer": 0,
+          "explain": "لتقليل أثر الحرارة المضافة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-temp-2",
+          "type": "mcq",
+          "body": "العامل الوحيد الذي يغيّر قيمة Kc:",
+          "choices": [
+            "درجة الحرارة",
+            "التركيز",
+            "الضغط",
+            "الحفاز"
+          ],
+          "answer": 0,
+          "explain": "الباقي يغيّر موضع الاتزان فقط.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11i-equil-temp-3",
+          "type": "mcq",
+          "body": "في تفاعل ماص تزداد قيمة Kc عند:",
+          "choices": [
+            "ارتفاع درجة الحرارة",
+            "انخفاضها",
+            "زيادة الضغط",
+            "إضافة ناتج"
+          ],
+          "answer": 0,
+          "explain": "تنحاز النواتج للأمام.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11i-equil-temp-4",
+          "type": "tf",
+          "body": "خفض درجة الحرارة يفيد التفاعل الطارد للحرارة.",
+          "answer": true,
+          "explain": "يزيح الاتزان نحو النواتج.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-temp-5",
+          "type": "written",
+          "body": "فسر لماذا تتغير قيمة Kc بتغير درجة الحرارة ولا تتغير بتغير التركيز.",
+          "modelAnswer": "لأن الحرارة تغيّر النسبة الفعلية بين سرعتي التفاعلين فتصل لاتزان جديد بنسبة تراكيز جديدة، بينما تغيير التركيز يعيد النظام لنفس نسبة Kc.",
+          "explain": "قارن الأثرين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-equil-pressure",
+      "lessonId": "les-g11c-equil-pressure",
+      "topicId": "top-g11c-equil",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: أثر الضغط على الاتزان الغازي",
+      "questions": [
+        {
+          "id": "qg11i-equil-pressure-1",
+          "type": "mcq",
+          "body": "زيادة الضغط على نظام غازي متزن يزيح الاتزان نحو:",
+          "choices": [
+            "الطرف الأقل مولات غازية",
+            "الطرف الأكثر مولات",
+            "النواتج دائمًا",
+            "لا أثر"
+          ],
+          "answer": 0,
+          "explain": "لتقليل أثر الضغط.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-pressure-2",
+          "type": "mcq",
+          "body": "في تفاعل N2 + 3H2 ⇌ 2NH3 زيادة الضغط تزيد:",
+          "choices": [
+            "إنتاج الأمونيا",
+            "تحلل الأمونيا",
+            "المولات الكلية",
+            "الحجم"
+          ],
+          "answer": 0,
+          "explain": "الطرف الأقل مولات.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11i-equil-pressure-3",
+          "type": "mcq",
+          "body": "لا يؤثر الضغط في الاتزان عندما:",
+          "choices": [
+            "تتساوى مولات الغاز في الطرفين",
+            "يكون التفاعل طاردًا",
+            "يكون ماصًا",
+            "يوجد حفاز"
+          ],
+          "answer": 0,
+          "explain": "لا طرف مفضل.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11i-equil-pressure-4",
+          "type": "tf",
+          "body": "يؤثر الضغط في اتزان التفاعلات التي لا تحتوي مواد غازية.",
+          "answer": false,
+          "explain": "أثره في الغازات فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11i-equil-pressure-5",
+          "type": "written",
+          "body": "فسر بمبدأ لوشاتلييه أثر زيادة الضغط على تفاعل فيه 4 مولات غازية متفاعلة ومولان ناتجان.",
+          "modelAnswer": "ينحاز التفاعل نحو النواتج لأنها الطرف الأقل في مجموع المولات الغازية، فيقل أثر الضغط المضاف.",
+          "explain": "طبّق القاعدة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-hydro-class",
+      "lessonId": "les-g11c-hydro-class",
+      "topicId": "top-g11c-hydro",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: تصنيف الهيدروكربونات",
+      "questions": [
+        {
+          "id": "qg11j-hydro-class-1",
+          "type": "mcq",
+          "body": "الهيدروكربونات تتكون من:",
+          "choices": [
+            "كربون وهيدروجين فقط",
+            "كربون وأكسجين",
+            "هيدروجين ونيتروجين",
+            "كربون فقط"
+          ],
+          "answer": 0,
+          "explain": "عنصران فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11j-hydro-class-2",
+          "type": "mcq",
+          "body": "الهيدروكربون المشبع يحتوي:",
+          "choices": [
+            "روابط أحادية فقط",
+            "رابطة ثنائية",
+            "رابطة ثلاثية",
+            "حلقة بنزين"
+          ],
+          "answer": 0,
+          "explain": "كل الروابط أحادية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-class-3",
+          "type": "mcq",
+          "body": "الهيدروكربونات الأليفاتية غير الحلقية تكون سلسلة:",
+          "choices": [
+            "مستقيمة أو متفرعة",
+            "حلقية فقط",
+            "أروماتية",
+            "مشبعة دائمًا"
+          ],
+          "answer": 0,
+          "explain": "قد تتفرع. وهذا هو الجواب الصحيح.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-class-4",
+          "type": "tf",
+          "body": "كل الهيدروكربونات الحلقية أروماتية.",
+          "answer": false,
+          "explain": "منها حلقية أليفاتية كالسايكلو ألكانات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-class-5",
+          "type": "written",
+          "body": "صنّف الهيدروكربونات تصنيفًا عامًا.",
+          "modelAnswer": "أليفاتية (سلسلة مشبعة ألكانات، غير مشبعة ألكينات وألكاينات، وحلقية) وأروماتية مثل البنزين.",
+          "explain": "مخطط التصنيف.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-hydro-iupac",
+      "lessonId": "les-g11c-hydro-iupac",
+      "topicId": "top-g11c-hydro",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: أسس تسمية الألكانات حسب الأيوياك",
+      "questions": [
+        {
+          "id": "qg11j-hydro-iupac-1",
+          "type": "mcq",
+          "body": "الأيوياك هو:",
+          "choices": [
+            "الاتحاد الدولي للكيمياء البحتة والتطبيقية",
+            "منظمة الصحة العالمية",
+            "مختبر نووي",
+            "جامعة"
+          ],
+          "answer": 0,
+          "explain": "وضع نظام التسمية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11j-hydro-iupac-2",
+          "type": "mcq",
+          "body": "السلسلة الرئيسة في التسمية هي:",
+          "choices": [
+            "أطول سلسلة كربونية متواصلة",
+            "أقصر سلسلة",
+            "أي سلسلة",
+            "السلسلة المستقيمة فقط"
+          ],
+          "answer": 0,
+          "explain": "تُعدّ أساس الاسم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-iupac-3",
+          "type": "mcq",
+          "body": "نرقّم السلسلة من الطرف الذي يعطي:",
+          "choices": [
+            "أقل مجموع أرقام للتفرعات",
+            "أكبر مجموع",
+            "أكثر هيدروجين",
+            "أطول مسافة"
+          ],
+          "answer": 0,
+          "explain": "قاعدة الترقيم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-iupac-4",
+          "type": "tf",
+          "body": "مجموعة الميثيل هي CH3 متفرعة عن السلسلة الرئيسة.",
+          "answer": true,
+          "explain": "أبسط مجموعة ألكيلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11j-hydro-iupac-5",
+          "type": "written",
+          "body": "اذكر خطوات تسمية ألكان متفرع.",
+          "modelAnswer": "نحدد أطول سلسلة متواصلة، نرقّمها من الطرف الأقرب للتفرع، نسمّي المجموعات الألكيلية مع مواقعها ثم اسم الألكان.",
+          "explain": "قواعد الأيوياك.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-hydro-branched",
+      "lessonId": "les-g11c-hydro-branched",
+      "topicId": "top-g11c-hydro",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: تسمية الألكانات المتفرعة",
+      "questions": [
+        {
+          "id": "qg11j-hydro-branched-1",
+          "type": "mcq",
+          "body": "في الاسم 2،2،5-ثلاثي ميثيل هكسان عدد ذرات كربون السلسلة الرئيسة:",
+          "choices": [
+            "6",
+            "2",
+            "5",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "الهكسان ست كربونات.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11j-hydro-branched-2",
+          "type": "mcq",
+          "body": "عند تكرار مجموعتي ميثيل نستخدم المقطع:",
+          "choices": [
+            "ثنائي",
+            "ثلاثي",
+            "رباعي",
+            "أحادي"
+          ],
+          "answer": 0,
+          "explain": "للتكرار مرتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11j-hydro-branched-3",
+          "type": "mcq",
+          "body": "عند اختلاف المجموعات الألكيلية ترتب:",
+          "choices": [
+            "هجائيًا باللغة الإنجليزية",
+            "حسب الكتلة",
+            "عشوائيًا",
+            "حسب اللون"
+          ],
+          "answer": 0,
+          "explain": "قاعدة الأيوياك.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11j-hydro-branched-4",
+          "type": "tf",
+          "body": "تفصل الفاصلة بين الأرقام المتتالية في اسم المركب.",
+          "answer": true,
+          "explain": "مثل 2،2 في ثنائي ميثيل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-branched-5",
+          "type": "written",
+          "body": "سمِّ المركب CH3CH(CH3)CH2CH3 حسب الأيوياك.",
+          "modelAnswer": "أطول سلسلة أربع ذرات كربون (بيوتان) وعلى ذرة الكربون الثانية مجموعة ميثيل، فيكون الاسم 2-ميثيل بيوتان.",
+          "explain": "طبّق القواعد.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-hydro-cyclo",
+      "lessonId": "les-g11c-hydro-cyclo",
+      "topicId": "top-g11c-hydro",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: تسمية الألكانات والألكينات الحلقية",
+      "questions": [
+        {
+          "id": "qg11j-hydro-cyclo-1",
+          "type": "mcq",
+          "body": "الصيغة العامة للألكانات الحلقية:",
+          "choices": [
+            "CnH2n",
+            "CnH2n+2",
+            "CnH2n-2",
+            "CnHn"
+          ],
+          "answer": 0,
+          "explain": "مثل الألكينات غير الحلقية.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11j-hydro-cyclo-2",
+          "type": "mcq",
+          "body": "نضيف المقطع سايكلو:",
+          "choices": [
+            "قبل اسم الألكان للمركبات الحلقية",
+            "بعد الاسم",
+            "للألكينات فقط",
+            "للأروماتية"
+          ],
+          "answer": 0,
+          "explain": "يدل على الحلقة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-cyclo-3",
+          "type": "mcq",
+          "body": "التفرع الواحد على الحلقة:",
+          "choices": [
+            "لا يأخذ رقمًا",
+            "يأخذ الرقم 2",
+            "يأخذ الرقم 3 دائمًا",
+            "يرقّم عشوائيًا"
+          ],
+          "answer": 0,
+          "explain": "موقعه معلوم وحيد.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11j-hydro-cyclo-4",
+          "type": "tf",
+          "body": "سايكلو بروبان حلقة من أربع ذرات كربون.",
+          "answer": false,
+          "explain": "من ثلاث ذرات كربون.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11j-hydro-cyclo-5",
+          "type": "written",
+          "body": "سمِّ المركب الحلقي C6H12 المشبع.",
+          "modelAnswer": "هو سايكلو هكسان: حلقة مشبعة من ست ذرات كربون، نضيف سايكلو قبل اسم الألكان هكسان.",
+          "explain": "من الجدول.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-hydro-alkenes",
+      "lessonId": "les-g11c-hydro-alkenes",
+      "topicId": "top-g11c-hydro",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: تسمية الألكينات غير الحلقية",
+      "questions": [
+        {
+          "id": "qg11j-hydro-alkenes-1",
+          "type": "mcq",
+          "body": "الصيغة العامة للألكينات غير الحلقية:",
+          "choices": [
+            "CnH2n",
+            "CnH2n+2",
+            "CnH2n-2",
+            "CnH2n+4"
+          ],
+          "answer": 0,
+          "explain": "مثل الألكانات الحلقية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-alkenes-2",
+          "type": "mcq",
+          "body": "نستبدل في اسم الألكين المقطع (ان) بـ:",
+          "choices": [
+            "ين",
+            "اين",
+            "ول",
+            "ويك"
+          ],
+          "answer": 0,
+          "explain": "إيثين بدل إيثان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11j-hydro-alkenes-3",
+          "type": "mcq",
+          "body": "نرقّم سلسلة الألكين من الطرف:",
+          "choices": [
+            "الأقرب للرابطة الثنائية",
+            "الأقرب للتفرع دائمًا",
+            "الأبعد عن الرابطة",
+            "عشوائيًا"
+          ],
+          "answer": 0,
+          "explain": "للرابطة أقل رقم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-alkenes-4",
+          "type": "tf",
+          "body": "لا يوجد 1-ميثين لأن الميثان لا يحمل رابطة ثنائية.",
+          "answer": true,
+          "explain": "أبسط ألكين هو الإيثين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-alkenes-5",
+          "type": "written",
+          "body": "سمِّ المركب CH3CH=CH2 حسب الأيوياك.",
+          "modelAnswer": "سلسلة من ثلاث ذرات كربون فيها رابطة ثنائية عند الكربون 1، فيكون الاسم 1-بروبين (بروبين).",
+          "explain": "طبّق قاعدة التسمية.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-hydro-alkynes",
+      "lessonId": "les-g11c-hydro-alkynes",
+      "topicId": "top-g11c-hydro",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: تسمية الألكاينات",
+      "questions": [
+        {
+          "id": "qg11j-hydro-alkynes-1",
+          "type": "mcq",
+          "body": "الصيغة العامة للألكاينات غير الحلقية:",
+          "choices": [
+            "CnH2n-2",
+            "CnH2n",
+            "CnH2n+2",
+            "CnH2n-4"
+          ],
+          "answer": 0,
+          "explain": "أقل هيدروجين من الألكين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-alkynes-2",
+          "type": "mcq",
+          "body": "نستبدل في اسم الألكاين المقطع (ان) بـ:",
+          "choices": [
+            "اين",
+            "ين",
+            "ول",
+            "ال"
+          ],
+          "answer": 0,
+          "explain": "إيثاين بدل إيثان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11j-hydro-alkynes-3",
+          "type": "mcq",
+          "body": "نرقّم سلسلة الألكاين من الطرف الأقرب إلى:",
+          "choices": [
+            "الرابطة الثلاثية",
+            "التفرع دائمًا",
+            "نهاية السلسلة",
+            "المجموعة الأثقل"
+          ],
+          "answer": 0,
+          "explain": "للرابطة أقل رقم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-alkynes-4",
+          "type": "tf",
+          "body": "المركب C4H6 قد يكون ألكاينًا غير حلقي.",
+          "answer": true,
+          "explain": "يطابق CnH2n-2 عند n=4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11j-hydro-alkynes-5",
+          "type": "written",
+          "body": "قارن بين ألكان وألكين وألكاين لها أربع ذرات كربون بالصيغة والاسم.",
+          "modelAnswer": "البيوتان C4H10 مشبع، 1-بيوتين C4H8 برابطة ثنائية، 1-بيوتاين C4H6 برابطة ثلاثية.",
+          "explain": "قارن العائلات الثلاث.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-func-fg",
+      "lessonId": "les-g11c-func-fg",
+      "topicId": "top-g11c-func",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: المجموعة الوظيفية وتصنيف المركبات العضوية",
+      "questions": [
+        {
+          "id": "qg11k-func-fg-1",
+          "type": "mcq",
+          "body": "المجموعة الوظيفية هي:",
+          "choices": [
+            "ذرة أو مجموعة ذرات تحدد صفات المركب العضوي",
+            "أي ذرة كربون",
+            "السلسلة الرئيسة",
+            "الهيدروجين فقط"
+          ],
+          "answer": 0,
+          "explain": "تحدد الصفات الفيزيائية والكيميائية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11k-func-fg-2",
+          "type": "mcq",
+          "body": "من المركبات التي تحتوي مجموعة وظيفية فيها أكسجين:",
+          "choices": [
+            "الكحولات",
+            "الألكانات",
+            "الألكينات",
+            "الألكاينات"
+          ],
+          "answer": 0,
+          "explain": "مجموعة الهيدروكسيل OH.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-fg-3",
+          "type": "mcq",
+          "body": "مجموعة الكربونيل هي:",
+          "choices": [
+            "C=O",
+            "OH",
+            "COOH",
+            "C≡C"
+          ],
+          "answer": 0,
+          "explain": "كربون مرتبط بأكسجين برابطة ثنائية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-fg-4",
+          "type": "tf",
+          "body": "تصنف المركبات العضوية حسب مجموعاتها الوظيفية.",
+          "answer": true,
+          "explain": "كالهاليدات والكحولات والألدهيدات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11k-func-fg-5",
+          "type": "written",
+          "body": "عرّف المجموعة الوظيفية واذكر ثلاث عائلات عضوية.",
+          "modelAnswer": "ذرة أو مجموعة ذرات في المركب العضوي مسؤولة عن صفاته الفيزيائية والكيميائية؛ من العائلات: الهاليدات والكحولات والحموض الكربوكسيلية.",
+          "explain": "التعريف من الدرس.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-func-halides",
+      "lessonId": "les-g11c-func-halides",
+      "topicId": "top-g11c-func",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: الهاليدات: تصنيفها وتسميتها",
+      "questions": [
+        {
+          "id": "qg11k-func-halides-1",
+          "type": "mcq",
+          "body": "الهاليدات مركبات استُبدلت فيها:",
+          "choices": [
+            "ذرة هالوجين بإحدى ذرات الهيدروجين",
+            "أكسجين مكان كربون",
+            "هيدروجين مكان كربون",
+            "نيتروجين مكان هيدروجين"
+          ],
+          "answer": 0,
+          "explain": "تعريف الهاليد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11k-func-halides-2",
+          "type": "mcq",
+          "body": "الهاليد الثالثي رمزه العام:",
+          "choices": [
+            "R3CX",
+            "RCH2X",
+            "R2CHX",
+            "CH3X"
+          ],
+          "answer": 0,
+          "explain": "كربونه متصل بثلاث ذرات كربون.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11k-func-halides-3",
+          "type": "mcq",
+          "body": "نسمي الهاليد بإضافة مقطع الهالوجين:",
+          "choices": [
+            "قبل اسم الهيدروكربون مع رقم موقعه",
+            "بعد الاسم دون رقم",
+            "في نهاية الاسم فقط",
+            "دون تغيير"
+          ],
+          "answer": 0,
+          "explain": "كـ2-كلورو بروبان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-halides-4",
+          "type": "tf",
+          "body": "في الهاليد الأولي ترتبط ذرة الهالوجين بذرة كربون متصلة بذرة كربون واحدة.",
+          "answer": true,
+          "explain": "صيغته RCH2X.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-halides-5",
+          "type": "written",
+          "body": "صنّف هاليدات الألكيل مع صيغتها العامة.",
+          "modelAnswer": "أولية RCH2X وثانوية R2CHX وثالثية R3CX حسب عدد ذرات الكربون المتصلة بكربون الهالوجين.",
+          "explain": "ثلاثة أنواع.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-func-halide-props",
+      "lessonId": "les-g11c-func-halide-props",
+      "topicId": "top-g11c-func",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: الخواص الفيزيائية للهاليدات وتطبيقاتها",
+      "questions": [
+        {
+          "id": "qg11k-func-halide-props-1",
+          "type": "mcq",
+          "body": "أعلى المركبات غليانًا:",
+          "choices": [
+            "أيودو ميثان",
+            "فلورو ميثان",
+            "كلورو ميثان",
+            "برومو ميثان"
+          ],
+          "answer": 0,
+          "explain": "أثقل ذرة هالوجين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-halide-props-2",
+          "type": "mcq",
+          "body": "تزداد درجة غليان الهاليدات بزيادة:",
+          "choices": [
+            "عدد ذرات الهالوجين وطول السلسلة",
+            "الهيدروجين فقط",
+            "القطبية",
+            "الذائبية"
+          ],
+          "answer": 0,
+          "explain": "عاملان مؤثران.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-halide-props-3",
+          "type": "mcq",
+          "body": "معظم هاليدات الألكيل:",
+          "choices": [
+            "ضعيفة الذوبان في الماء",
+            "تذوب تمامًا في الماء",
+            "غازات دائمًا",
+            "قطبية جدًا"
+          ],
+          "answer": 0,
+          "explain": "لأنها غير قطبية غالبًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-halide-props-4",
+          "type": "tf",
+          "body": "الفريون مركب استُخدم مادة تبريد في الثلاجات.",
+          "answer": true,
+          "explain": "ثلاثي كلورو فلورو ميثان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11k-func-halide-props-5",
+          "type": "written",
+          "body": "فسّر لماذا تذوب الهاليدات في البنزين ولا تذوب جيدًا في الماء.",
+          "modelAnswer": "لأن معظمها غير قطبية، والشبيه يذيب الشبيه؛ البنزين غير قطبي فيذيبها، والماء قطبي فلا يذيبها جيدًا.",
+          "explain": "قاعدة الذوبان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-func-alcohols",
+      "lessonId": "les-g11c-func-alcohols",
+      "topicId": "top-g11c-func",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: الكحولات: تصنيفها وتسميتها",
+      "questions": [
+        {
+          "id": "qg11k-func-alcohols-1",
+          "type": "mcq",
+          "body": "الصيغة العامة للكحولات:",
+          "choices": [
+            "ROH",
+            "RCOOH",
+            "RCHO",
+            "RX"
+          ],
+          "answer": 0,
+          "explain": "مجموعة ألكيل وهيدروكسيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11k-func-alcohols-2",
+          "type": "mcq",
+          "body": "الكحول الثانوي صيغته:",
+          "choices": [
+            "R2CHOH",
+            "RCH2OH",
+            "R3COH",
+            "RCOOH"
+          ],
+          "answer": 0,
+          "explain": "كربون الهيدروكسيل متصل بكربونتين.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11k-func-alcohols-3",
+          "type": "mcq",
+          "body": "عند تسمية الكحول نضيف المقطع:",
+          "choices": [
+            "ول",
+            "ال",
+            "ون",
+            "ويك"
+          ],
+          "answer": 0,
+          "explain": "إيثانول مثلًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11k-func-alcohols-4",
+          "type": "tf",
+          "body": "يعطى أقل رقم لمجموعة الهيدروكسيل عند ترقيم الكحول.",
+          "answer": true,
+          "explain": "لها أولوية الترقيم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-alcohols-5",
+          "type": "written",
+          "body": "سمِّ المركب CH3CH(OH)CH3 حسب الأيوياك وصنّفه.",
+          "modelAnswer": "أطول سلسلة ثلاث ذرات كربون وOH على الكربون الثانية: 2-بروبانول، وهو كحول ثانوي لاتصال كربون الهيدروكسيل بكربونتين.",
+          "explain": "طبّق الخطوات.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-func-alcohol-props",
+      "lessonId": "les-g11c-func-alcohol-props",
+      "topicId": "top-g11c-func",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: الخواص الفيزيائية للكحولات وتطبيقاتها",
+      "questions": [
+        {
+          "id": "qg11k-func-alcohol-props-1",
+          "type": "mcq",
+          "body": "ترتفع درجة غليان الكحولات عن الألكانات المقابلة بسبب:",
+          "choices": [
+            "الروابط الهيدروجينية بين جزيئاتها",
+            "كثافتها",
+            "لونها",
+            "ذوبانها"
+          ],
+          "answer": 0,
+          "explain": "مجموعة OH القطبية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-alcohol-props-2",
+          "type": "mcq",
+          "body": "أعلى الكحولات غليانًا لنفس الصيغة الجزيئية:",
+          "choices": [
+            "الأولي",
+            "الثانوي",
+            "الثالثي",
+            "متساوية"
+          ],
+          "answer": 0,
+          "explain": "الترتيب أولي ثم ثانوي ثم ثالثي.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11k-func-alcohol-props-3",
+          "type": "mcq",
+          "body": "ذائبية الكحولات في الماء:",
+          "choices": [
+            "تقل بزيادة طول السلسلة",
+            "تزداد بطول السلسلة",
+            "ثابتة",
+            "معدومة"
+          ],
+          "answer": 0,
+          "explain": "1-بيوتانول أقل ذوبانًا من الإيثانول.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-alcohol-props-4",
+          "type": "tf",
+          "body": "الإيثيلين جلايكول يستخدم مادة مانعة للتجمد في مبرّد السيارات.",
+          "answer": true,
+          "explain": "من تطبيقات الكحولات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11k-func-alcohol-props-5",
+          "type": "written",
+          "body": "فسّر امتزاج الإيثانول بالماء بكل نسبة.",
+          "modelAnswer": "مجموعة الهيدروكسيل القطبية في الإيثانول تكوّن روابط هيدروجينية مع جزيئات الماء، وسلسلته القصيرة فتمتزج به تمامًا.",
+          "explain": "الرابطة الهيدروجينية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-func-aldket-acids",
+      "lessonId": "les-g11c-func-aldket-acids",
+      "topicId": "top-g11c-func",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: الألدهيدات والكيتونات والحموض الكربوكسيلية",
+      "questions": [
+        {
+          "id": "qg11k-func-aldket-acids-1",
+          "type": "mcq",
+          "body": "توجد مجموعة الكربونيل في الألدهيدات:",
+          "choices": [
+            "في نهاية السلسلة",
+            "في وسط السلسلة",
+            "على أي موقع",
+            "لا توجد"
+          ],
+          "answer": 0,
+          "explain": "على كربون طرفية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-aldket-acids-2",
+          "type": "mcq",
+          "body": "يُسمى الكيتون بإضافة المقطع:",
+          "choices": [
+            "ون",
+            "ال",
+            "ول",
+            "ويك"
+          ],
+          "answer": 0,
+          "explain": "بروبانون مثلًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11k-func-aldket-acids-3",
+          "type": "mcq",
+          "body": "درجات غليان الألدهيدات والكيتونات:",
+          "choices": [
+            "أعلى من الهيدروكربونات وأقل من الكحولات",
+            "أقل من الهيدروكربونات",
+            "أعلى من الكحولات",
+            "تساوي الكحولات"
+          ],
+          "answer": 0,
+          "explain": "قطبية بلا روابط هيدروجينية بين جزيئاتها.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11k-func-aldket-acids-4",
+          "type": "tf",
+          "body": "ذرة كربون مجموعة الكربوكسيل تأخذ الرقم واحد دائمًا في التسمية.",
+          "answer": true,
+          "explain": "لأنها في نهاية السلسلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11k-func-aldket-acids-5",
+          "type": "written",
+          "body": "ميّز بين الألدهيد والكيتون والحمض الكربوكسيلي بالمجموعة الوظيفية.",
+          "modelAnswer": "الألدهيد كربونيل طرفية CHO، والكيتون كربونيل وسطية CO بين مجموعتين، والحمض الكربوكسيلي مجموعة كربوكسيل COOH تجمع كربونيل وهيدروكسيل.",
+          "explain": "قارن المجموعات الثلاث.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-redox-concept",
+      "lessonId": "les-g11c-redox-concept",
+      "topicId": "top-g11c-redox",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: مفهوم التأكسد والاختزال",
+      "questions": [
+        {
+          "id": "qg11l-redox-concept-1",
+          "type": "mcq",
+          "body": "حسب المفهوم الحديث، التأكسد هو:",
+          "choices": [
+            "فقد المادة إلكترونًا أو أكثر",
+            "كسب المادة إلكترونًا أو أكثر",
+            "الاتحاد مع الهيدروجين",
+            "إزالة الهيدروجين"
+          ],
+          "answer": 0,
+          "explain": "المفهوم الحديث يعتمد على انتقال الإلكترونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11l-redox-concept-2",
+          "type": "mcq",
+          "body": "حسب المفهوم القديم، الاختزال هو:",
+          "choices": [
+            "إزالة الأكسجين من المركب",
+            "الاتحاد مع الأكسجين",
+            "فقد الإلكترونات",
+            "كسب البروتونات"
+          ],
+          "answer": 0,
+          "explain": "مثل اختزال أكسيد النحاس بالهيدروجين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-concept-3",
+          "type": "mcq",
+          "body": "في التفاعل 2Mg + O2 → 2MgO حسب المفهوم القديم، المغنيسيوم:",
+          "choices": [
+            "تأكسد لأنه اتحد مع الأكسجين",
+            "اختزل لأنه فقد الأكسجين",
+            "لم يتغير",
+            "كسب إلكترونات"
+          ],
+          "answer": 0,
+          "explain": "اتحد مع الأكسجين مكوّنًا أكسيد المغنيسيوم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-concept-4",
+          "type": "tf",
+          "body": "تفاعلات التأكسد والاختزال متلازمة، تحدثان معًا في التفاعل نفسه.",
+          "answer": true,
+          "explain": "ما تفقده مادة من إلكترونات تكسبه مادة أخرى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11l-redox-concept-5",
+          "type": "written",
+          "body": "قارن بين مفهومي التأكسد والاختزال القديم والحديث مع مثال.",
+          "modelAnswer": "قديمًا: التأكسد اتحاد مع الأكسجين (2Mg + O2 → 2MgO) والاختزال إزالة الأكسجين (CuO + H2 → Cu + H2O). حديثًا: التأكسد فقد إلكترونات والاختزال كسب إلكترونات.",
+          "explain": "الفكرة من تعريفات الدرس.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-redox-oxnumbers",
+      "lessonId": "les-g11c-redox-oxnumbers",
+      "topicId": "top-g11c-redox",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: أعداد التأكسد وقواعد حسابها",
+      "questions": [
+        {
+          "id": "qg11l-redox-oxnumbers-1",
+          "type": "mcq",
+          "body": "عدد تأكسد العنصر الحر مثل O2 وK:",
+          "choices": [
+            "صفر",
+            "+1",
+            "-1",
+            "+2"
+          ],
+          "answer": 0,
+          "explain": "قاعدة أساسية في حساب أعداد التأكسد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11l-redox-oxnumbers-2",
+          "type": "mcq",
+          "body": "عدد تأكسد الأكسجين في معظم مركباته:",
+          "choices": [
+            "-2",
+            "-1",
+            "+2",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "إلا في فوق الأكاسيد حيث يساوي -1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-oxnumbers-3",
+          "type": "mcq",
+          "body": "عدد تأكسد الهيدروجين في هيدريدات الفلزات مثل NaH:",
+          "choices": [
+            "-1",
+            "+1",
+            "صفر",
+            "+2"
+          ],
+          "answer": 0,
+          "explain": "استثناء عن القاعدة العامة +1.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11l-redox-oxnumbers-4",
+          "type": "mcq",
+          "body": "عدد تأكسد الكروم في دايكرومات البوتاسيوم K2Cr2O7:",
+          "choices": [
+            "+6",
+            "+3",
+            "+7",
+            "+2"
+          ],
+          "answer": 0,
+          "explain": "من 2(+1) + 2س + 7(-2) = 0 فإن س = +6.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11l-redox-oxnumbers-5",
+          "type": "written",
+          "body": "احسب عدد تأكسد الكبريت في أيون الثيوكبريتات S2O3^2- موضحًا خطوات الحل.",
+          "modelAnswer": "الأكسجين -2 والمجموع الجبري يساوي شحنة الأيون -2، إذن 2س + 3(-2) = -2، فـ 2س = +4، ومنه س = +2.",
+          "explain": "تطبيق قاعدة المجموع الجبري.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-redox-agents",
+      "lessonId": "les-g11c-redox-agents",
+      "topicId": "top-g11c-redox",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: العوامل المؤكسدة والعوامل المختزلة",
+      "questions": [
+        {
+          "id": "qg11l-redox-agents-1",
+          "type": "mcq",
+          "body": "العامل المؤكسد هو المادة التي:",
+          "choices": [
+            "يحدث لها اختزال فتسبب أكسدة لغيرها",
+            "يحدث لها تأكسد فتسبب اختزالًا لغيرها",
+            "لا تتغير أعداد تأكسدها",
+            "تفقد إلكترونات"
+          ],
+          "answer": 0,
+          "explain": "تكسب إلكترونات فينقص عدد تأكسدها.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-agents-2",
+          "type": "mcq",
+          "body": "في تفاعل احتراق الميثان CH4 + 2O2 → CO2 + 2H2O، العامل المختزل هو:",
+          "choices": [
+            "الميثان لأن عدد تأكسد كربونه ازداد من -4 إلى +4",
+            "الأكسجين لأنه كسب إلكترونات",
+            "ثاني أكسيد الكربون",
+            "الماء"
+          ],
+          "answer": 0,
+          "explain": "الكربون تأكسد فسبب اختزال الأكسجين.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11l-redox-agents-3",
+          "type": "mcq",
+          "body": "أيون البيرمنغنات في الوسط الحمضي يتحول إلى:",
+          "choices": [
+            "Mn2+ ويتغير عدد تأكسده من +7 إلى +2",
+            "MnO2",
+            "MnO4^2-",
+            "Mn فلز"
+          ],
+          "answer": 0,
+          "explain": "لذلك يُعد عاملًا مؤكسدًا قويًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-agents-4",
+          "type": "mcq",
+          "body": "تفاعل التأكسد والاختزال الذاتي هو تفاعل:",
+          "choices": [
+            "تتأكسد فيه ذرات من عنصر وتُختزل ذرات أخرى من العنصر نفسه",
+            "لا ينتقل فيه إلكترونات",
+            "يحدث فيه تأكسد فقط",
+            "يحدث بين عنصرين مختلفين دائمًا"
+          ],
+          "answer": 0,
+          "explain": "مثل Cl2 + 2NaOH → NaCl + NaOCl + H2O.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-agents-5",
+          "type": "written",
+          "body": "بيّن لماذا يُعد تفاعل 2H2O2 → 2H2O + O2 تفاعل تأكسد واختزال ذاتي.",
+          "modelAnswer": "لأن الأكسجين في فوق أكسيد الهيدروجين عدد تأكسده -1، فتتأكسد بعض ذراته إلى 0 في O2 وتُختزل ذرات أخرى منه إلى -2 في H2O، أي إن العنصر نفسه تأكسد واختزل في التفاعل نفسه.",
+          "explain": "من تعريف الاختزال الذاتي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-redox-activity",
+      "lessonId": "les-g11c-redox-activity",
+      "topicId": "top-g11c-redox",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: سلسلة النشاط الكيميائي للعناصر",
+      "questions": [
+        {
+          "id": "qg11l-redox-activity-1",
+          "type": "mcq",
+          "body": "العنصر الأعلى في سلسلة النشاط الكيميائي:",
+          "choices": [
+            "يحل محل أيون العنصر الأدنى منه في محلوله",
+            "لا يتفاعل أبدًا",
+            "أقل العناصر نشاطًا",
+            "يحل محل العناصر الأعلى منه فقط"
+          ],
+          "answer": 0,
+          "explain": "كالكالسيوم مع أيون الصوديوم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-activity-2",
+          "type": "mcq",
+          "body": "أنشط العناصر الآتية حسب سلسلة النشاط:",
+          "choices": [
+            "البوتاسيوم",
+            "النحاس",
+            "الحديد",
+            "الفضة"
+          ],
+          "answer": 0,
+          "explain": "يقع قرب قمة السلسلة مع الفلزات القلوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11l-redox-activity-3",
+          "type": "mcq",
+          "body": "عند وضع صفيحة خارصين في محلول كبريتات النحاس:",
+          "choices": [
+            "يتأكسد الخارصين ويترسب النحاس لأن الخارصين أنشط",
+            "لا يحدث تفاعل",
+            "يتأكسد النحاس ويختزل الخارصين",
+            "يذوب المحلول فقط"
+          ],
+          "answer": 0,
+          "explain": "الخارصين أعلى من النحاس في السلسلة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11l-redox-activity-4",
+          "type": "tf",
+          "body": "يستطيع الكالسيوم اختزال أيون الليثيوم Li+ في المحلول.",
+          "answer": false,
+          "explain": "الليثيوم أعلى من الكالسيوم في سلسلة النشاط، فلا يستطيع الكالسيوم إحلاله.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-activity-5",
+          "type": "written",
+          "body": "رتّب الفلزات الافتراضية X وY وZ حسب نشاطها إذا علمت أن X + YSO4 لا يحدث تفاعل، وأن Z + YSO4 ينتج Y + ZSO4.",
+          "modelAnswer": "عدم تفاعل X مع YSO4 يدل على أن X أقل نشاطًا من Y، وحدوث تفاعل Z مع YSO4 يدل على أن Z أنشط من Y، فيكون الترتيب X أقل من Y أقل من Z.",
+          "explain": "منطق التنبؤ من سلسلة النشاط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-redox-balancing",
+      "lessonId": "les-g11c-redox-balancing",
+      "topicId": "top-g11c-redox",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: موازنة معادلات التأكسد والاختزال بطريقة أيون-إلكترون",
+      "questions": [
+        {
+          "id": "qg11l-redox-balancing-1",
+          "type": "mcq",
+          "body": "عند موازنة تفاعل في الوسط الحمضي نوازن ذرات الأكسجين بإضافة:",
+          "choices": [
+            "جزيئات الماء إلى الطرف الناقص",
+            "أيونات الهيدروجين",
+            "أيونات الهيدروكسيد",
+            "غاز الأكسجين"
+          ],
+          "answer": 0,
+          "explain": "ثم نوازن الهيدروجين بأيونات H+.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-balancing-2",
+          "type": "mcq",
+          "body": "نوازن الشحنات الكهربائية في نصف التفاعل بإضافة:",
+          "choices": [
+            "الإلكترونات",
+            "البروتونات",
+            "النيوترونات",
+            "جزيئات الماء"
+          ],
+          "answer": 0,
+          "explain": "مثل إضافة 6e- لنصف اختزال الدايكرومات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11l-redox-balancing-3",
+          "type": "mcq",
+          "body": "في الوسط القاعدي، بعد الموازنة كما في الوسط الحمضي نضيف إلى طرفي المعادلة:",
+          "choices": [
+            "عددًا من أيونات OH- مساويًا لعدد أيونات H+",
+            "مزيدًا من أيونات H+",
+            "إلكترونات إضافية",
+            "جزيئات أكسجين"
+          ],
+          "answer": 0,
+          "explain": "ثم تتكون جزيئات ماء من H+ و OH-.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11l-redox-balancing-4",
+          "type": "tf",
+          "body": "في نصف تفاعل التأكسد تُضاف الإلكترونات إلى الطرف الأيمن من المعادلة (النواتج).",
+          "answer": true,
+          "explain": "لأن المادة تفقد الإلكترونات في التأكسد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-balancing-5",
+          "type": "written",
+          "body": "اكتب الخطوات الرئيسة لموازنة معادلة تأكسد واختزال بطريقة أيون-إلكترون في الوسط الحمضي.",
+          "modelAnswer": "تحديد أعداد التأكسد، تقسيم المعادلة إلى نصفين، موازنة العناصر عدا O وH، موازنة الأكسجين بالماء، موازنة الهيدروجين بأيونات H+، موازنة الشحنة بالإلكترونات، مساواة الإلكترونات المفقودة بالمكتسبة، جمع النصفين وحذف المتماثلات، ثم التحقق من حفظ المادة والشحنة.",
+          "explain": "ترتيب خطوات الطريقة من الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11c-redox-applications",
+      "lessonId": "les-g11c-redox-applications",
+      "topicId": "top-g11c-redox",
+      "subjectId": "subj-sec-chem",
+      "title": "اختبار: التطبيقات العملية لتفاعلات التأكسد والاختزال",
+      "questions": [
+        {
+          "id": "qg11l-redox-applications-1",
+          "type": "mcq",
+          "body": "من المواد المضادة للأكسدة المفيدة صحيًا والموجودة في الأطعمة:",
+          "choices": [
+            "الموجودة في التوت البري والحمضيات",
+            "هيبوكلوريت الكالسيوم",
+            "غاز ثاني أكسيد الكبريت",
+            "كبريتيد الرصاص"
+          ],
+          "answer": 0,
+          "explain": "تحمي الجسم من الجلطات وأمراض الشيخوخة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11l-redox-applications-2",
+          "type": "mcq",
+          "body": "في تفاعل الثيرمايت يتفاعل الألمنيوم مع:",
+          "choices": [
+            "أكسيد الحديد(III) منتجًا حرارة عالية تصل نحو 2400 س",
+            "أكسيد النحاس",
+            "الماء البارد",
+            "هيدروكسيد الصوديوم"
+          ],
+          "answer": 0,
+          "explain": "ويُستخدم في لحام السكك الحديدية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-applications-3",
+          "type": "mcq",
+          "body": "في الحماية المهبطية يُستخدم الخارصين أو المغنيسيوم بوصفه:",
+          "choices": [
+            "قطب تضحية (مصعدًا) يتأكسد بدلًا من الحديد",
+            "مهبطًا محميًا",
+            "عاملًا مؤكسدًا",
+            "مادة عازلة"
+          ],
+          "answer": 0,
+          "explain": "لأنهما أنشط من الحديد في سلسلة النشاط.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg11l-redox-applications-4",
+          "type": "mcq",
+          "body": "من العوامل التي تزيد سرعة تكوّن صدأ الحديد:",
+          "choices": [
+            "نسبة الرطوبة وحموضة الوسط ووجود الأملاح",
+            "البرودة الشديدة",
+            "غياب الأكسجين",
+            "الجفاف التام"
+          ],
+          "answer": 0,
+          "explain": "إضافة إلى ارتفاع درجة الحرارة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11l-redox-applications-5",
+          "type": "written",
+          "body": "فسّر كيف تحمي الحماية المهبطية الأنابيب المعدنية المدفونة في الأرض من الصدأ.",
+          "modelAnswer": "تُوصل الأنابيب بأقطاب تضحية من معدن أنشط من الحديد كالمغنيسيوم أو الخارصين، فتتكوّن خلية جلفانية يعمل فيها المعدن الأنشط مصعدًا يتأكسد، بينما يعمل الحديد مهبطًا يحدث عنده الاختزال فلا يتآكل ولا يصدأ.",
+          "explain": "مبدأ أقطاب التضحية.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
