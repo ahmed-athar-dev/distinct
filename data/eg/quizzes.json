@@ -34901,6 +34901,249 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pri5m-order2",
+      "lessonId": "eg-les-pri5m-order2",
+      "topicId": "eg-top-pri5-math-t1-expr",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: ترتيب العمليات مع الأقواس",
+      "questions": [
+        {
+          "id": "eg-pm731",
+          "type": "mcq",
+          "body": "2 + 3 × 4 =",
+          "choices": [
+            "24",
+            "14",
+            "20",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "الضرب أولًا: 2 + 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm732",
+          "type": "mcq",
+          "body": "(2 + 3) × 4 =",
+          "choices": [
+            "14",
+            "24",
+            "20",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "الأقواس أولًا: 5 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm733",
+          "type": "mcq",
+          "body": "30 - 5 × 4 =",
+          "choices": [
+            "20",
+            "10",
+            "25",
+            "100"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 30 - 20.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm734",
+          "type": "mcq",
+          "body": "24 ÷ (6 - 2) =",
+          "choices": [
+            "6",
+            "8",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 24 ÷ 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm735",
+          "type": "tf",
+          "body": "10 - 6 ÷ 3 = 8.",
+          "answer": true,
+          "explain": "القسمة أولًا: 10 - 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm736",
+          "type": "written",
+          "body": "اشترى سامي 4 كراسات بـ 6 جنيهات للكراسة وقلمًا بـ 3 جنيهات. اكتب تعبيرًا عدديًا لما دفعه ثم احسبه.",
+          "modelAnswer": "4 × 6 + 3 = 24 + 3 = 27 جنيهًا.",
+          "explain": "تعبير من موقف وحساب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-expr2",
+      "lessonId": "eg-les-pri5m-expr2",
+      "topicId": "eg-top-pri5-math-t1-expr",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: كتابة وتفسير التعبيرات العددية",
+      "questions": [
+        {
+          "id": "eg-pm741",
+          "type": "mcq",
+          "body": "«أضف 3 إلى ضعف 5» تعني:",
+          "choices": [
+            "2 × 5 + 3",
+            "2 × (5 + 3)",
+            "5 × 2 - 3",
+            "(2 + 5) × 3"
+          ],
+          "answer": 0,
+          "explain": "الضعف ثم الإضافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm742",
+          "type": "mcq",
+          "body": "«أربعة أمثال مجموع 2 و3» تساوي:",
+          "choices": [
+            "24",
+            "20",
+            "11",
+            "14"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 4 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm743",
+          "type": "mcq",
+          "body": "أي تعبير يعني «اطرح 4 من حاصل ضرب 6 في 5»؟",
+          "choices": [
+            "(6 - 4) × 5",
+            "6 × 5 - 4",
+            "6 × (5 - 4)",
+            "6 - 5 × 4"
+          ],
+          "answer": 1,
+          "explain": "الضرب ثم الطرح.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm744",
+          "type": "mcq",
+          "body": "أيهما أكبر: 5 × (10 + 2) أم 5 × 10 + 2؟",
+          "choices": [
+            "الأول",
+            "الثاني",
+            "لا يمكن الجزم",
+            "متساويان"
+          ],
+          "answer": 0,
+          "explain": "5 × 2 أكبر من 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm745",
+          "type": "tf",
+          "body": "2 × (6 + 4) = 2 × 6 + 4.",
+          "answer": false,
+          "explain": "الأيسر 20 والأيمن 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm746",
+          "type": "written",
+          "body": "اكتب تعبيرًا عدديًا: «اشترت نور 3 أكياس في كل كيس 8 تفاحات، وأكلت 5 تفاحات»، ثم احسب عدد التفاحات المتبقي.",
+          "modelAnswer": "3 × 8 - 5 = 24 - 5 = 19 تفاحة.",
+          "explain": "تعبير من موقف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-patterns",
+      "lessonId": "eg-les-pri5m-patterns",
+      "topicId": "eg-top-pri5-math-t1-expr",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الأنماط العددية والعلاقات بين نمطين",
+      "questions": [
+        {
+          "id": "eg-pm751",
+          "type": "mcq",
+          "body": "أكمل النمط: 5، 9، 13، 17، ....",
+          "choices": [
+            "21",
+            "20",
+            "22",
+            "19"
+          ],
+          "answer": 0,
+          "explain": "الحساب: أضف 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm752",
+          "type": "mcq",
+          "body": "أكمل: 2، 6، 18، 54، ....",
+          "choices": [
+            "162",
+            "72",
+            "58",
+            "108"
+          ],
+          "answer": 0,
+          "explain": "اضرب في 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm753",
+          "type": "mcq",
+          "body": "نمط أ: 1، 2، 3، 4 ونمط ب: 7، 14، 21، 28، فالعلاقة:",
+          "choices": [
+            "ب = 7 × أ",
+            "ب = أ + 7",
+            "ب = 2 × أ",
+            "ب = أ × 3"
+          ],
+          "answer": 0,
+          "explain": "كل حد سبعة أمثال مناظره.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm754",
+          "type": "mcq",
+          "body": "بالقاعدة «اضرب في 4 واطرح 2»، المدخل 5 يعطي:",
+          "choices": [
+            "13",
+            "18",
+            "22",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 20 - 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm755",
+          "type": "tf",
+          "body": "النمط 3، 6، 9، 12 قاعدته: اضرب في 2.",
+          "answer": false,
+          "explain": "قاعدته: أضف 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm756",
+          "type": "written",
+          "body": "بالقاعدة «اضرب في 2 ثم أضف 5»: أوجد مخرجات المدخلات 1 و2 و3، ثم أوجد المدخل الذي يعطي المخرج 15.",
+          "modelAnswer": "المدخل 1 يعطي 7، و2 يعطي 9، و3 يعطي 11. للمخرج 15: اطرح 5 ثم اقسم على 2: 10 ÷ 2 = 5، فالمدخل 5.",
+          "explain": "قاعدة مباشرة ومعكوسة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
