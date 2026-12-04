@@ -12962,6 +12962,626 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-math9-datacollect",
+      "lessonId": "eg-les-math9-datacollect",
+      "topicId": "eg-top-math9-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: جمع البيانات",
+      "questions": [
+        {
+          "id": "eg-egr9a1",
+          "type": "mcq",
+          "body": "أسرع طريقة لجمع بيانات عن مجتمع كبير:",
+          "choices": [
+            "العينة",
+            "الحصر الشامل",
+            "التخمين",
+            "تعداد كل فرد"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: العينة. جزء ممثل.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9a2",
+          "type": "mcq",
+          "body": "لون العين بيانات:",
+          "choices": [
+            "مستمرة",
+            "عددية",
+            "وصفية",
+            "كمية"
+          ],
+          "answer": 2,
+          "explain": "لا تقاس عدديًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9a3",
+          "type": "mcq",
+          "body": "من عيوب الحصر الشامل:",
+          "choices": [
+            "عدم الدقة دائمًا",
+            "صغر المجال",
+            "التكلفة العالية والوقت",
+            "سهولته"
+          ],
+          "answer": 2,
+          "explain": "يحتاج موارد ضخمة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9a4",
+          "type": "mcq",
+          "body": "الاستبيان الجيد يتطلب أسئلة:",
+          "choices": [
+            "متحيزة",
+            "طويلة معقدة",
+            "مفتوحة دائمًا",
+            "محايدة وواضحة"
+          ],
+          "answer": 3,
+          "explain": "الحياد يمنع التوجيه.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9a5",
+          "type": "tf",
+          "body": "الوزن بيانات كمية.",
+          "answer": true,
+          "explain": "يقاس عدديًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9a6",
+          "type": "written",
+          "body": "صمم سؤالين لاستبيان عن العادات الغذائية لتلاميذ مدرسة، وحدد نوع بياناتهما.",
+          "modelAnswer": "مثال: كم وجبة تتناول يوميًا؟ (كمية) وما نوع فطورك المعتاد؟ (وصفية).",
+          "explain": "سؤال واضح محايد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-dispersion",
+      "lessonId": "eg-les-math9-dispersion",
+      "topicId": "eg-top-math9-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التشتت: المدى والانحراف المعياري",
+      "questions": [
+        {
+          "id": "eg-egr9b1",
+          "type": "mcq",
+          "body": "مدى القيم 3،9،5،12 هو:",
+          "choices": [
+            "12",
+            "9",
+            "8",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 12-3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9b2",
+          "type": "mcq",
+          "body": "إذا كان الانحراف المعياري صغيرًا فالبيانات:",
+          "choices": [
+            "متباعدة",
+            "سالبة",
+            "كبيرة",
+            "متجانسة"
+          ],
+          "answer": 3,
+          "explain": "قريبة من وسطها.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9b3",
+          "type": "mcq",
+          "body": "التباين هو متوسط:",
+          "choices": [
+            "الانحرافات المطلقة",
+            "المدى",
+            "القيم",
+            "مربعات الانحرافات عن الوسط"
+          ],
+          "answer": 3,
+          "explain": "قبل الجذر.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9b4",
+          "type": "mcq",
+          "body": "القيم 5،5،5 انحرافها المعياري:",
+          "choices": [
+            "1",
+            "صفر",
+            "5",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: صفر. لا تشتت.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9b5",
+          "type": "tf",
+          "body": "المدى يتأثر بالقيم المتطرفة.",
+          "answer": true,
+          "explain": "يعتمد على طرفي البيانات فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9b6",
+          "type": "written",
+          "body": "احسب المدى والتباين للقيم: 1،3،5.",
+          "modelAnswer": "المدى 4؛ الوسط 3؛ التباين = (4+0+4)÷3 = 8/3 ≈ 2.67.",
+          "explain": "وسط ثم مربعات ثم متوسط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-trig1",
+      "lessonId": "eg-les-math9-trig1",
+      "topicId": "eg-top-math9-t1-trig",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: النسب المثلثية الأساسية للزاوية الحادة",
+      "questions": [
+        {
+          "id": "eg-egr9c1",
+          "type": "mcq",
+          "body": "في مثلث قائم، جا الزاوية يساوي:",
+          "choices": [
+            "المقابل/الوتر",
+            "المجاور/الوتر",
+            "المقابل/المجاور",
+            "الوتر/المقابل"
+          ],
+          "answer": 0,
+          "explain": "تعريف الجيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9c2",
+          "type": "mcq",
+          "body": "ظا س تساوي:",
+          "choices": [
+            "1 - جا س",
+            "جتا س ÷ جا س",
+            "جا س ÷ جتا س",
+            "جا س × جتا س"
+          ],
+          "answer": 2,
+          "explain": "نسبة الجيبين.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9c3",
+          "type": "mcq",
+          "body": "مثلث قائم وتره 10 ومقابل الزاوية 6، فجاها:",
+          "choices": [
+            "0.75",
+            "0.6",
+            "1.67",
+            "0.8"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 6/10.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9c4",
+          "type": "mcq",
+          "body": "جا² س + جتا² س =:",
+          "choices": [
+            "1",
+            "س",
+            "0",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "متطابقة أساسية.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9c5",
+          "type": "tf",
+          "body": "جا 30° = جتا 60°.",
+          "answer": true,
+          "explain": "زاويتان متتمتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9c6",
+          "type": "written",
+          "body": "مثلث قائم أضلاعه 5،12،13. أوجد جا وجتا وظا الزاوية المقابلة للضلع 12.",
+          "modelAnswer": "جا=12/13، جتا=5/13، ظا=12/5.",
+          "explain": "حدد المقابل والمجاور والوتر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-trig2",
+      "lessonId": "eg-les-math9-trig2",
+      "topicId": "eg-top-math9-t1-trig",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: النسب المثلثية لبعض الزوايا الخاصة",
+      "questions": [
+        {
+          "id": "eg-egr9d1",
+          "type": "mcq",
+          "body": "جا 30° تساوي:",
+          "choices": [
+            "1/2",
+            "√2/2",
+            "1",
+            "√3/2"
+          ],
+          "answer": 0,
+          "explain": "قيمة محفوظة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9d2",
+          "type": "mcq",
+          "body": "ظا 45° تساوي:",
+          "choices": [
+            "√3",
+            "1/2",
+            "√2/2",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "مقابل = مجاور.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9d3",
+          "type": "mcq",
+          "body": "جتا 60° تساوي:",
+          "choices": [
+            "√2/2",
+            "√3",
+            "√3/2",
+            "1/2"
+          ],
+          "answer": 3,
+          "explain": "متممة جا 30°.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9d4",
+          "type": "mcq",
+          "body": "عمود ظله يساوي طوله، فزاوية ارتفاع الشمس:",
+          "choices": [
+            "30°",
+            "90°",
+            "60°",
+            "45°"
+          ],
+          "answer": 3,
+          "explain": "الحساب: ظا=1.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9d5",
+          "type": "tf",
+          "body": "جا 60° = جتا 30°.",
+          "answer": true,
+          "explain": "زاويتان متتمتان مجموعهما 90 درجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9d6",
+          "type": "written",
+          "body": "سلم يلامس قمة جدار ارتفاعه 6 م ويميل على الأرض بزاوية 60°. أوجد طول السلم.",
+          "modelAnswer": "جا 60° = 6/طول فيكون الطول = 6÷(√3/2) = 12/√3 = 4√3 ≈ 6.93 م.",
+          "explain": "مقابل على وتر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-distance9",
+      "lessonId": "eg-les-math9-distance9",
+      "topicId": "eg-top-math9-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: البعد بين نقطتين",
+      "questions": [
+        {
+          "id": "eg-egr9e1",
+          "type": "mcq",
+          "body": "البعد بين (3،0) و(-2،0) يساوي:",
+          "choices": [
+            "1",
+            "√5",
+            "25",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "فرق سينات مطلق.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9e2",
+          "type": "mcq",
+          "body": "بعد النقطة (5،12) عن الأصل:",
+          "choices": [
+            "60",
+            "13",
+            "√17",
+            "17"
+          ],
+          "answer": 1,
+          "explain": "√(25+144)=13.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9e3",
+          "type": "mcq",
+          "body": "مثلث رؤوسه أ(0،0)، ب(3،0)، ج(0،4) هو:",
+          "choices": [
+            "قائم في أ",
+            "متساوي ساقين فقط",
+            "منفرج",
+            "متساوي أضلاع"
+          ],
+          "answer": 0,
+          "explain": "أب=3، أج=4، بج=5.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egr9e4",
+          "type": "tf",
+          "body": "البعد كمية غير سالبة دائمًا.",
+          "answer": true,
+          "explain": "البعد طول قطعة مستقيمة فلا يسالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9e5",
+          "type": "written",
+          "body": "أثبت أن النقطة (2،3) تبعد عن الأصل بعدًا يساوي √13.",
+          "modelAnswer": "√(2²+3²) = √(4+9) = √13.",
+          "explain": "طبّق القانون.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-midpoint",
+      "lessonId": "eg-les-math9-midpoint",
+      "topicId": "eg-top-math9-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: إحداثيا منتصف قطعة مستقيمة",
+      "questions": [
+        {
+          "id": "eg-egr9f1",
+          "type": "mcq",
+          "body": "منتصف القطعة بين (0،0) و(6،4) هو:",
+          "choices": [
+            "(3،2)",
+            "(6،4)",
+            "(2،3)",
+            "(12،8)"
+          ],
+          "answer": 0,
+          "explain": "متوسط الإحداثيات.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9f2",
+          "type": "mcq",
+          "body": "مركز دائرة قطرها من (2،3) إلى (8،9) هو:",
+          "choices": [
+            "(10،12)",
+            "(3،5)",
+            "(6،6)",
+            "(5،6)"
+          ],
+          "answer": 3,
+          "explain": "(10/2،12/2).",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9f3",
+          "type": "mcq",
+          "body": "في متوازي الأضلاع، القطران:",
+          "choices": [
+            "لا يتقاطعان",
+            "يتنصفان",
+            "متساويان دائمًا",
+            "متعامدان دائمًا"
+          ],
+          "answer": 1,
+          "explain": "لهما نفس المنتصف.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9f4",
+          "type": "tf",
+          "body": "منتصف القطعة يبعد عن طرفيها بعدًا متساويًا.",
+          "answer": true,
+          "explain": "تعريف المنتصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9f5",
+          "type": "written",
+          "body": "متوازي أضلاع رؤوسه المتتالية أ(0،0)، ب(4،0)، ج(5،3). أوجد الرأس الرابع د مستعينًا بالمنتصف.",
+          "modelAnswer": "منتصف أج = (2.5،1.5) = منتصف بد، فد = (2×2.5-4، 2×1.5-0) = (1،3).",
+          "explain": "القطران يتنصفان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-slope9",
+      "lessonId": "eg-les-math9-slope9",
+      "topicId": "eg-top-math9-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: ميل الخط المستقيم",
+      "questions": [
+        {
+          "id": "eg-egr9g1",
+          "type": "mcq",
+          "body": "ميل المستقيم المار بـ(1،1) و(3،9):",
+          "choices": [
+            "2",
+            "4",
+            "1/4",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "(9-1)/(3-1).",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9g2",
+          "type": "mcq",
+          "body": "مستقيمان متعامدان ميل أحدهما 2/3 فميل الآخر:",
+          "choices": [
+            "3/2",
+            "-3/2",
+            "-2/3",
+            "2/3"
+          ],
+          "answer": 1,
+          "explain": "العكسي السالب.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9g3",
+          "type": "mcq",
+          "body": "إذا كانت زاوية ميل مستقيم 45° فميله:",
+          "choices": [
+            "1",
+            "√3",
+            "غير معرف",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "الحساب: ظا 45°=1.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9g4",
+          "type": "mcq",
+          "body": "المستقيم الرأسي ميله غير معرف لأن:",
+          "choices": [
+            "فرق الصادات صفر",
+            "ظا 90° صفر",
+            "فرق السينات صفر",
+            "لا يوجد سبب"
+          ],
+          "answer": 2,
+          "explain": "القسمة على صفر.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9g5",
+          "type": "tf",
+          "body": "المستقيمان المتوازيان لهما الميل نفسه.",
+          "answer": true,
+          "explain": "تساوي ظل زاويتي الميل.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9g6",
+          "type": "written",
+          "body": "هل المستقيمان المار أحدهما بـ(0،0) و(2،4) والآخر بـ(1،1) و(3،5) متوازيان؟",
+          "modelAnswer": "ميل الأول 4/2=2 وميل الثاني 4/2=2؛ نعم متوازيان.",
+          "explain": "قارن الميلين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-lineeq",
+      "lessonId": "eg-les-math9-lineeq",
+      "topicId": "eg-top-math9-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: معادلة الخط المستقيم بمعلومية ميله والجزء المقطوع من محور الصادات",
+      "questions": [
+        {
+          "id": "eg-egr9h1",
+          "type": "mcq",
+          "body": "معادلة مستقيم ميله 3 وجزؤه المقطوع من الصادات 2:",
+          "choices": [
+            "ص=3س+2",
+            "س=3ص+2",
+            "ص=3س-2",
+            "ص=2س+3"
+          ],
+          "answer": 0,
+          "explain": "الحساب: ص=مس+ج.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9h2",
+          "type": "mcq",
+          "body": "في ص=5س-1 الجزء المقطوع من محور الصادات:",
+          "choices": [
+            "س",
+            "1",
+            "-1",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: -1. قيمة ج.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9h3",
+          "type": "mcq",
+          "body": "مستقيم يمر بـ(0،1) و(2،5) معادلته:",
+          "choices": [
+            "ص=2س-1",
+            "ص=4س+1",
+            "ص=س+2",
+            "ص=2س+1"
+          ],
+          "answer": 3,
+          "explain": "م=2 ثم ج=1.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egr9h4",
+          "type": "mcq",
+          "body": "معادلة المستقيم الأفقي المار بـ(3،7):",
+          "choices": [
+            "س=7",
+            "ص=3",
+            "س=3",
+            "ص=7"
+          ],
+          "answer": 3,
+          "explain": "صادة ثابتة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr9h5",
+          "type": "tf",
+          "body": "المستقيم المار بنقطة الأصل معادلته ص=م س دون حد ثابت.",
+          "answer": true,
+          "explain": "الحساب: ج=0.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr9h6",
+          "type": "written",
+          "body": "أوجد معادلة المستقيم الذي ميله -2 ويمر بالنقطة (1،1).",
+          "modelAnswer": "1=-2×1+ج فج=3، والمعادلة ص=-2س+3.",
+          "explain": "عوّض لإيجاد ج.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
