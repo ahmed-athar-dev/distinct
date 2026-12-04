@@ -35468,6 +35468,573 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pri5m-mixed-like",
+      "lessonId": "eg-les-pri5m-mixed-like",
+      "topicId": "eg-top-pri5-math-t2-mixed",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: جمع الأعداد الكسرية متحدة المقام وطرحها",
+      "questions": [
+        {
+          "id": "eg-pm801",
+          "type": "mcq",
+          "body": "2 و1/5 + 3 و2/5 =",
+          "choices": [
+            "5 و1/5",
+            "6 و3/5",
+            "5 و2/25",
+            "5 و3/5"
+          ],
+          "answer": 3,
+          "explain": "الصحيح مع الصحيح والكسر مع الكسر.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm802",
+          "type": "mcq",
+          "body": "4 و3/5 - 2 و1/5 =",
+          "choices": [
+            "2 و2/5",
+            "6 و4/5",
+            "2 و1/5",
+            "2 و4/5"
+          ],
+          "answer": 0,
+          "explain": "4-2=2 و3/5-1/5=2/5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm803",
+          "type": "mcq",
+          "body": "1 و3/4 + 2 و2/4 =",
+          "choices": [
+            "3 و5/4",
+            "4 و3/4",
+            "3 و1/2",
+            "4 و1/4"
+          ],
+          "answer": 3,
+          "explain": "5/4 = 1 و1/4 ثم نجمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm804",
+          "type": "mcq",
+          "body": "5 و1/4 - 2 و3/4 =",
+          "choices": [
+            "2 و1/2",
+            "3",
+            "2 و3/4",
+            "3 و1/2"
+          ],
+          "answer": 0,
+          "explain": "إعادة تجميع: 4 و5/4 - 2 و3/4.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm805",
+          "type": "tf",
+          "body": "العدد 6 و2/8 يساوي 6 و1/4.",
+          "answer": true,
+          "explain": "تبسيط الكسر.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm806",
+          "type": "written",
+          "body": "اشرح كيف تحسب 6 و1/3 - 2 و2/3 بإعادة التجميع خطوة بخطوة.",
+          "modelAnswer": "1/3 أصغر من 2/3 فنستلف 1 من الـ 6: 6 و1/3 = 5 و4/3. 5 و4/3 - 2 و2/3 = 3 و2/3.",
+          "explain": "استلاف الواحد الصحيح.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-mixed-unlike",
+      "lessonId": "eg-les-pri5m-mixed-unlike",
+      "topicId": "eg-top-pri5-math-t2-mixed",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: توحيد مقامات الأعداد الكسرية وجمعها وطرحها",
+      "questions": [
+        {
+          "id": "eg-pm811",
+          "type": "mcq",
+          "body": "1 و1/2 + 2 و1/3 =",
+          "choices": [
+            "3 و2/5",
+            "4 و1/6",
+            "3 و5/6",
+            "3 و1/6"
+          ],
+          "answer": 2,
+          "explain": "مقام مشترك 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm812",
+          "type": "mcq",
+          "body": "العدد الكسري 2 و1/3 ككسر غير فعلي:",
+          "choices": [
+            "5/3",
+            "6/3",
+            "7/3",
+            "8/3"
+          ],
+          "answer": 2,
+          "explain": "2 × 3 + 1 = 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm813",
+          "type": "mcq",
+          "body": "3 و1/4 - 1 و1/3 =",
+          "choices": [
+            "2 و1/6",
+            "1 و11/12",
+            "2 و1/12",
+            "1 و1/12"
+          ],
+          "answer": 1,
+          "explain": "توحيد ثم إعادة تجميع.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm814",
+          "type": "mcq",
+          "body": "المقام المشترك الأصغر لـ 1/6 و1/8:",
+          "choices": [
+            "14",
+            "24",
+            "48",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "مضاعفات 6: 6،12،18،24 و8: 8،16،24.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm815",
+          "type": "tf",
+          "body": "1 و1/2 + 1 و1/2 = 3.",
+          "answer": true,
+          "explain": "1+1=2 و1/2+1/2=1.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm816",
+          "type": "written",
+          "body": "احسب 4 و1/6 - 1 و3/4 موضحًا: المقام المشترك، إعادة التجميع، والناتج المبسط.",
+          "modelAnswer": "م.م.أ = 12: 4 و2/12 - 1 و9/12. نعيد التجميع: 4 و2/12 = 3 و14/12. 3 و14/12 - 1 و9/12 = 2 و5/12.",
+          "explain": "ثلاث خطوات مرتبة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-mixed-word",
+      "lessonId": "eg-les-pri5m-mixed-word",
+      "topicId": "eg-top-pri5-math-t2-mixed",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: مسائل كلامية بها أعداد كسرية",
+      "questions": [
+        {
+          "id": "eg-pm821",
+          "type": "mcq",
+          "body": "وصفة تحتاج 2 و1/2 كوب دقيق و1 و3/4 كوب سكر، المجموع:",
+          "choices": [
+            "3 و5/4 أكواب دون تجميع",
+            "4 أكواب",
+            "3 و3/4 كوب",
+            "4 و1/4 كوب"
+          ],
+          "answer": 3,
+          "explain": "3 و5/4 = 4 و1/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm822",
+          "type": "mcq",
+          "body": "شريطان 3 و1/3 م و2 و1/2 م، الفرق:",
+          "choices": [
+            "5/6 م",
+            "1 و1/6 م",
+            "1/3 م",
+            "1/6 م"
+          ],
+          "answer": 0,
+          "explain": "3 و2/6 - 2 و3/6 مع إعادة تجميع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm823",
+          "type": "mcq",
+          "body": "قضى عمر 1 و1/2 ساعة مذاكرة و3/4 ساعة قراءة، المجموع:",
+          "choices": [
+            "2 ساعة",
+            "1 و5/4 ساعات",
+            "2 و1/4 ساعة",
+            "2 و1/2 ساعة"
+          ],
+          "answer": 2,
+          "explain": "1 و2/4 + 3/4 = 2 و1/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm824",
+          "type": "mcq",
+          "body": "أطول: 1 و2/5 م أم 1 و1/2 م؟",
+          "choices": [
+            "1 و1/2",
+            "1 و2/5",
+            "متساويان",
+            "لا يمكن الجزم"
+          ],
+          "answer": 0,
+          "explain": "5/10 أكبر من 4/10.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm825",
+          "type": "tf",
+          "body": "2 × 1 و3/10 = 2 و6/10.",
+          "answer": true,
+          "explain": "توزيع الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm826",
+          "type": "written",
+          "body": "مع سلمى 5 أمتار قماش؛ استخدمت 1 و3/4 م لفستان و2 و1/2 م لستارة. كم مترًا بقي؟ اشرح خطواتك.",
+          "modelAnswer": "المستخدم = 1 و3/4 + 2 و1/2 = 1 و3/4 + 2 و2/4 = 3 و5/4 = 4 و1/4 م. الباقي = 5 - 4 و1/4 = 3/4 م.",
+          "explain": "جمع ثم طرح من الكل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-fracmul-int",
+      "lessonId": "eg-les-pri5m-fracmul-int",
+      "topicId": "eg-top-pri5-math-t2-fracmul",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: ضرب الكسور والأعداد الكسرية في عدد صحيح بالنماذج",
+      "questions": [
+        {
+          "id": "eg-pm831",
+          "type": "mcq",
+          "body": "3 × 1/4 =",
+          "choices": [
+            "1/12",
+            "3/4",
+            "4/3",
+            "3/12"
+          ],
+          "answer": 1,
+          "explain": "البسط × 3 والمقام يبقى.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm832",
+          "type": "mcq",
+          "body": "6 × 2/3 =",
+          "choices": [
+            "6/3",
+            "2",
+            "12/3 غير مبسطة فقط",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 12/3 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm833",
+          "type": "mcq",
+          "body": "2 و1/3 × 2 =",
+          "choices": [
+            "2 و2/3",
+            "7/6",
+            "4 و2/3",
+            "4 و1/3"
+          ],
+          "answer": 2,
+          "explain": "7/3 × 2 = 14/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm834",
+          "type": "mcq",
+          "body": "يحتاج كل طفل 2/5 م شريط، فكم يحتاج 5 أطفال؟",
+          "choices": [
+            "متران",
+            "5/2 م",
+            "2/25 م",
+            "متر واحد"
+          ],
+          "answer": 0,
+          "explain": "5 × 2/5 = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm835",
+          "type": "tf",
+          "body": "4 × 3/8 = 1 و1/2.",
+          "answer": true,
+          "explain": "12/8 = 3/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm836",
+          "type": "written",
+          "body": "احسب 3 و1/2 × 4 بطريقة الكسر غير الفعلي، ثم تحقق بالتقدير.",
+          "modelAnswer": "3 و1/2 = 7/2، 7/2 × 4 = 28/2 = 14. التقدير: 3.5 × 4 = 14، مطابق.",
+          "explain": "كسر غير فعلي وتقدير.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-fracmul-frac",
+      "lessonId": "eg-les-pri5m-fracmul-frac",
+      "topicId": "eg-top-pri5-math-t2-fracmul",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: ضرب كسر في كسر وكسر في عدد كسري",
+      "questions": [
+        {
+          "id": "eg-pm841",
+          "type": "mcq",
+          "body": "1/2 × 1/3 =",
+          "choices": [
+            "1/6",
+            "2/5",
+            "2/6",
+            "1/5"
+          ],
+          "answer": 0,
+          "explain": "جزء من جزء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm842",
+          "type": "mcq",
+          "body": "2/3 × 4/5 =",
+          "choices": [
+            "6/8",
+            "6/15",
+            "8/15",
+            "8/8"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 2×4 و3×5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm843",
+          "type": "mcq",
+          "body": "2/3 × 1 و1/2 =",
+          "choices": [
+            "1",
+            "1 و1/2",
+            "3/2",
+            "2/3"
+          ],
+          "answer": 0,
+          "explain": "2/3 × 3/2 = 6/6.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm844",
+          "type": "mcq",
+          "body": "3/4 × 2/7 بعد التبسيط الكامل:",
+          "choices": [
+            "6/28",
+            "3/14",
+            "5/11",
+            "3/28"
+          ],
+          "answer": 1,
+          "explain": "نقسم 2 و4 على 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm845",
+          "type": "tf",
+          "body": "ناتج ضرب كسرين فعليين أصغر من كل منهما.",
+          "answer": true,
+          "explain": "جزء من جزء.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm846",
+          "type": "written",
+          "body": "مزرعة مساحتها 4/5 فدان، زُرع 3/4 منها قمحًا. ما مساحة القمح؟ اشرح بالنموذج أو القاعدة.",
+          "modelAnswer": "3/4 × 4/5 = 12/20 = 3/5 فدان. بالنموذج: نظلل 4/5 ثم نأخذ 3/4 المظلل فيبقى 3/5 من الكل.",
+          "explain": "ضرب كسر في كسر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-fracmul-mixed",
+      "lessonId": "eg-les-pri5m-fracmul-mixed",
+      "topicId": "eg-top-pri5-math-t2-fracmul",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: ضرب الأعداد الكسرية باستخدام الكسور غير الفعلية",
+      "questions": [
+        {
+          "id": "eg-pm851",
+          "type": "mcq",
+          "body": "2 و3/5 ككسر غير فعلي:",
+          "choices": [
+            "10/3",
+            "6/5",
+            "13/5",
+            "11/5"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 2×5+3=13.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm852",
+          "type": "mcq",
+          "body": "1 و1/2 × 2 و1/3 =",
+          "choices": [
+            "2 و1/6",
+            "3 و1/2",
+            "2 و5/6",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "3/2 × 7/3 = 21/6.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm853",
+          "type": "mcq",
+          "body": "الكسر 14/3 كعدد كسري:",
+          "choices": [
+            "4 و2/3",
+            "5 و1/3",
+            "4 و1/3",
+            "3 و2/3"
+          ],
+          "answer": 0,
+          "explain": "14 ÷ 3 = 4 باقي 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm854",
+          "type": "mcq",
+          "body": "غرفة 3 و1/2 م × 2 و1/4 م، مساحتها:",
+          "choices": [
+            "6 و1/8 م²",
+            "7 م²",
+            "7 و7/8 م²",
+            "63/4 م²"
+          ],
+          "answer": 2,
+          "explain": "7/2 × 9/4 = 63/8.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm855",
+          "type": "tf",
+          "body": "2 و1/4 × 1 و1/3 = 3.",
+          "answer": true,
+          "explain": "9/4 × 4/3 = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm856",
+          "type": "written",
+          "body": "لماذا لا يصح ضرب 1 و1/2 × 2 و1/3 بضرب الصحيحين والكسرين منفصلين؟ اشرح بالنموذج أو بالناتج الصحيح.",
+          "modelAnswer": "الطريقة المنفصلة تعطي 2 و1/6 لكنها تهمل حاصل ضرب الصحيح في كسر العدد الآخر. الصواب بالتحويل: 3/2 × 7/3 = 21/6 = 3 و1/2، ونموذج المساحة يظهر أربعة أجزاء: صحيح×صحيح وصحيح×كسر وكسر×صحيح وكسر×كسر.",
+          "explain": "تحليل خطأ شائع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-unitfrac-div",
+      "lessonId": "eg-les-pri5m-unitfrac-div",
+      "topicId": "eg-top-pri5-math-t2-fracmul",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: قسمة كسور الوحدة والأعداد الصحيحة",
+      "questions": [
+        {
+          "id": "eg-pm861",
+          "type": "mcq",
+          "body": "1/3 ÷ 2 =",
+          "choices": [
+            "2/3",
+            "6",
+            "1/5",
+            "1/6"
+          ],
+          "answer": 3,
+          "explain": "الضرب في مقلوب 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm862",
+          "type": "mcq",
+          "body": "3 ÷ 1/4 =",
+          "choices": [
+            "3/4",
+            "12",
+            "4/3",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 3 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm863",
+          "type": "mcq",
+          "body": "1/2 ÷ 4 =",
+          "choices": [
+            "8",
+            "1/8",
+            "2",
+            "1/6"
+          ],
+          "answer": 1,
+          "explain": "1/2 × 1/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm864",
+          "type": "mcq",
+          "body": "5 لترات تعبأ في زجاجات سعة 1/4 لتر، عدد الزجاجات:",
+          "choices": [
+            "20",
+            "9",
+            "5/4",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "5 ÷ 1/4 = 20.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm865",
+          "type": "tf",
+          "body": "2 ÷ 1/5 = 10.",
+          "answer": true,
+          "explain": "الحساب: 2 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm866",
+          "type": "written",
+          "body": "اشرح بنموذج أو كلمات لماذا 4 ÷ 1/2 = 8 وليس 2.",
+          "modelAnswer": "السؤال: كم نصفًا في 4 وحدات كاملة؟ كل وحدة فيها نصفان، ففي 4 وحدات 4 × 2 = 8 أنصاف. القسمة على كسر وحدة تعني عد الأجزاء وليس التجزئة.",
+          "explain": "معنى القسمة على كسر وحدة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
