@@ -61,6 +61,7 @@ if (!found) {
       ${placement ? `<a class="btn sm teal" href="quiz.html?quiz=${placement.id}"><i data-lucide="target"></i> اختبار تحديد المستوى</a>` : ''}
       <a class="btn sm ghost" href="map.html?subject=${subject.id}"><i data-lucide="git-fork"></i> خريطة المعرفة</a>
       <a class="btn sm ghost" href="library.html?subject=${subject.id}"><i data-lucide="library"></i> مصادر المادة</a>
+      <a class="btn sm ghost" href="#exams"><i data-lucide="file-clock"></i> امتحانات سابقة</a>
     </div>
     ${hasTerms ? `<div class="row" id="term-bar" style="flex-wrap:wrap;gap:8px;margin-bottom:12px"><span class="muted small">الفصل الدراسي:</span>${[['all', 'الكل'], ['1', 'الفصل الأول'], ['2', 'الفصل الثاني']].map(([k, n]) => `<button class="chip ${k === 'all' ? 'info' : ''}" data-term="${k}" style="cursor:pointer;border:0">${n}</button>`).join('')}</div>` : ''}
     ${(subject.topics || []).length === 0 ? `<div class="card" style="text-align:center;padding:28px"><h3>محتوى هذه المادة قيد الإعداد</h3><p class="muted small">نعمل على إعداد دروس واختبارات هذه المادة ضمن خطة إضافة المواد، وستظهر هنا فور جاهزيتها.</p></div>` : ''}
@@ -86,6 +87,20 @@ if (!found) {
           }).join('')}
         </div>
       </div>`).join('')}`;
+}
+// امتحانات سابقة: بيانات اختيارية؛ غيابها أو فشل تحميلها يعرض «قريبًا» ولا يظهر أي خطأ
+if (found) {
+  let exams = [];
+  try { const r = await fetch('data/exams.json'); if (r.ok) exams = ((await r.json()).subjects || {})[found.subject.id] || []; } catch {}
+  const safe = u => /^https?:\/\//i.test(u || '') ? u : null;
+  const esc = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const termName = t => t === 1 || t === '1' ? 'الفصل الأول' : t === 2 || t === '2' ? 'الفصل الثاني' : 'امتحان شامل';
+  const list = exams.filter(e => e && e.title && safe(e.source_url)).sort((a, b) => (b.year || 0) - (a.year || 0));
+  app.insertAdjacentHTML('beforeend', `<section id="exams" style="margin-top:28px;scroll-margin-top:80px">
+    <h3 style="margin-bottom:12px"><i data-lucide="file-clock"></i> امتحانات سابقة</h3>
+    ${list.length ? `<div class="stack">${list.map(e => `<div class="card" style="padding:14px"><div class="between" style="gap:10px;flex-wrap:wrap"><div><strong>${esc(e.title)}</strong><div class="muted small">${esc(e.year || '')} · ${termName(e.term)}</div></div><div class="row" style="gap:8px;flex-wrap:wrap"><a class="btn sm ghost" href="${esc(safe(e.source_url))}" target="_blank" rel="noopener"><i data-lucide="file-text"></i> الامتحان</a>${safe(e.solution_url) ? `<a class="btn sm ghost" href="${esc(safe(e.solution_url))}" target="_blank" rel="noopener"><i data-lucide="check-circle-2"></i> الحل الرسمي</a>` : ''}</div></div></div>`).join('')}</div>`
+      : `<div class="card" style="text-align:center;padding:24px"><i data-lucide="clock"></i><h3 style="margin:8px 0 4px">قريبًا</h3><p class="muted small" style="margin:0">نجهز الامتحانات السابقة لهذه المادة من مصادر رسمية، وستظهر هنا فور جاهزيتها.</p></div>`}
+  </section>`);
 }
 document.getElementById('term-bar')?.addEventListener('click', e => {
   const b = e.target.closest('[data-term]'); if (!b) return;
