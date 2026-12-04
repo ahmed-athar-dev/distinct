@@ -16,6 +16,7 @@
 import { boot, refreshIcons, emptyState, md } from './assets/js/ui.js';
 import { getQuizzes, getSubjectQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
+import { scheduleReview } from './assets/js/journey.js';
 
 boot('quiz.html');
 const qz = await getQuizzes();
@@ -271,7 +272,7 @@ function runQuiz(quiz, resume) {
     } else {
       store.addResult({ quizId: quiz.id, attemptId, lessonId: quiz.lessonId, topicId: quiz.topicId, subjectId: quiz.subjectId, score, total, answers, durationSec });
       // تقدّم الطالب (المرحلة A): محاولات الأسئلة، وإكمال الدرس = إنهاء اختباره
-      try { answers.forEach(a => a && a.qId && store.recordAttempt(quiz.id, a.qId, a.correct, a.chosen ?? null)); if (quiz.lessonId) store.markLesson(quiz.lessonId, 'completed'); } catch {}
+      try { answers.forEach(a => a && a.qId && store.recordAttempt(quiz.id, a.qId, a.correct, a.chosen ?? null)); if (quiz.lessonId) { store.markLesson(quiz.lessonId, 'completed'); scheduleReview(quiz.lessonId, pct); } } catch {}
     }
     store.logActivity({ kind: 'quiz', id: quiz.id, title: quiz.title, subject: subjName(quiz.subjectId), score, total, pct });
     const verdict = pct >= 80 ? 'ممتاز — مستوى قوي' : pct >= 60 ? 'جيد — راجع النقاط المشروحة' : 'يحتاج مراجعة — ابدأ بالدرس ثم أعد المحاولة';

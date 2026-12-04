@@ -14,8 +14,9 @@
 <main class="container section" id="app"></main>
 <script type="module">
 import { boot, refreshIcons, subjectCard, arCount } from './assets/js/ui.js';
-import { getCurriculum, findSubject, findLesson } from './assets/js/data.js';
+import { getCurriculum, getQuizzes, findSubject, findLesson } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
+import { buildJourney, nextAcross } from './assets/js/journey.js';
 
 boot('dashboard.html');
 const cur = await getCurriculum();
@@ -66,6 +67,14 @@ if (weak) {
     if (!results.some(r => r.lessonId === l.id)) { rec = { title: 'ابدأ درس «' + l.title + '»', href: 'lesson.html?lesson=' + l.id, why: sub.name + ' — لم تختبره بعد' }; break outer; }
 }
 
+// الخطوة التالية من رحلة الإتقان تحل محل التوصية القديمة عند توفر بيانات كافية
+try {
+  const qzl = (await getQuizzes()).quizzes;
+  const ctx = { results, progress: store.getProgress(), activity, quizzes: qzl.filter(q => !q.placement), now: Date.now() };
+  const ns = nextAcross(mySubjects, ctx, s => qzl.find(q => q.subjectId === s.id && q.placement) || null);
+  if (ns) rec = { title: ns.title + ' — ' + ns.subject, href: ns.href, why: ns.why, journey: 'journey.html?subject=' + ns.subjectId };
+} catch {}
+
 app.innerHTML = `
   <div class="between" style="margin-bottom:6px">
     <h2>أهلًا ${profile?.name ? 'بك يا ' + profile.name : 'بك'} في لوحتك</h2>
@@ -85,7 +94,7 @@ app.innerHTML = `
     <p class="muted small" style="margin:0">${testedCount} من ${myLessons.length} درسًا لها نتيجة اختبار مسجلة — فتح الدرس للمشاهدة لا يُحسب إنجازًا ولا إتقانًا · ${viewedCount === 0 ? 'لم تشاهد دروسًا بعد' : 'شاهدت ' + arCount(viewedCount, 'درسًا واحدًا', 'درسين', 'دروس', 'درسًا')} (مشاهدة فقط)</p>
   </div>` : ''}
   ${lastAct ? `<p class="muted small" style="margin-bottom:16px">آخر نشاط: ${kindLabel[lastAct.kind] || lastAct.kind} «${lastAct.title}» ${relTime(lastAct.at)}</p>` : ''}
-  ${rec ? `<div class="notice" style="margin-bottom:20px;border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.07)"><i data-lucide="compass" style="color:var(--cyan-500)"></i><div><strong>توصيتك الآن:</strong> <a href="${rec.href}">${rec.title}</a> <span class="muted">(${rec.why})</span></div></div>` : ''}
+  ${rec ? `<div class="notice" style="margin-bottom:20px;border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.07)"><i data-lucide="compass" style="color:var(--cyan-500)"></i><div><strong>توصيتك الآن:</strong> <a href="${rec.href}">${rec.title}</a> <span class="muted">(${rec.why})</span>${rec.journey ? ` <a class="chip info" href="${rec.journey}">رحلتي في المادة</a>` : ''}</div></div>` : ''}
 
   <div class="grid c2" style="align-items:start">
     <div>

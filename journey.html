@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رحلة الإتقان — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.jstep{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.jdot{width:9px;height:9px;border-radius:50%;background:var(--border);display:inline-block}
+.jstats .card{padding:12px 6px}
+@media(max-width:560px){.jstats{grid-template-columns:repeat(2,1fr)!important}}
+.jdot.on{background:var(--success)} .jdot.warn{background:var(--warning)}
+.jnode{padding:12px 14px;border:1px solid var(--border);border-radius:12px;gap:10px;flex-wrap:wrap}
+.jnode.next{border-color:var(--cyan-500);box-shadow:0 0 0 2px rgba(34,211,238,.18)}
+.jhero{border-color:rgba(34,211,238,.45);background:rgba(34,211,238,.07)}
+details.jtopic>summary{cursor:pointer;list-style:none}
+details.jtopic>summary::-webkit-details-marker{display:none}
+</style>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
+import { getCurriculum, getQuizzes, findSubject } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+import { buildJourney, nextStep, summarize, STATES, RULES } from './assets/js/journey.js';
+
+boot('subjects.html');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const app = document.getElementById('app');
+const cur = await getCurriculum();
+const qz = await getQuizzes();
+const id = new URLSearchParams(location.search).get('subject');
+const found = id && findSubject(cur, id);
+
+if (!found) {
+  const profile = store.getProfile();
+  const stage = cur.stages.find(s => s.id === profile?.stageId);
+  const track = stage?.tracks?.find(t => t.id === profile?.trackId);
+  const mine = (track?.subjects || []).filter(s => profile?.subjects?.includes(s.id) && (s.topics || []).length);
+  app.innerHTML = `<h2 style="margin-bottom:6px">رحلة الإتقان</h2><p class="sub">اختر مادة لترى مسارك فيها وخطوتك التالية.</p>` +
+    (mine.length ? `<div class="stack">${mine.map(s => `<a class="card hover row" style="color:var(--text);gap:12px" href="journey.html?subject=${esc(s.id)}"><span class="subject-icon" style="background:linear-gradient(135deg,${s.color},${s.color2})"><i data-lucide="${s.icon}"></i></span><strong>${esc(s.name)}</strong></a>`).join('')}</div>`
+      : emptyState('compass', 'لم تختر مواد بعد', 'اختر مادتك من صفحة المواد ثم افتح رحلتها.') + `<div style="text-align:center"><a class="btn" href="subjects.html">كل المواد</a></div>`);
+  refreshIcons();
+} else {
+  const { subject, stage, track } = found;
+  const placement = qz.quizzes.find(q => q.subjectId === subject.id && q.placement);
+  const lessonQuizzes = qz.quizzes.filter(q => q.subjectId === subject.id && !q.placement);
+  const day = iso => iso ? new Date(iso).toLocaleDateString('ar', { day: 'numeric', month: 'long' }) : '';
+  const chipCls = { new: '', studied: 'info', review: 'warn', practice: 'info', almost: 'ok', mastered: 'ok' };
+
+  function render() {
+    const items = buildJourney(subject, { results: store.getResults(), progress: store.getProgress(), activity: store.getActivity(), quizzes: lessonQuizzes });
+    const sum = summarize(items);
+    const ns = nextStep(subject, items, { placement });
+    const nextId = ns?.lessonId;
+    const topics = [];
+    for (const it of items) { let g = topics[topics.length - 1]; if (!g || g.topic.id !== it.topic.id) topics.push(g = { topic: it.topic, items: [] }); g.items.push(it); }
+    const dots = it => {
+      const studied = it.state !== 'new', tested = it.attempts > 0;
+      return `<span class="jstep" title="الشرح، الاختبار، الإتقان، المراجعة"><span class="jdot ${studied ? 'on' : ''}"></span><span class="jdot ${tested ? 'on' : ''}"></span><span class="jdot ${it.state === 'mastered' ? 'on' : it.state === 'review' ? 'warn' : ''}"></span><span class="jdot ${it.nextReviewAt ? 'on' : ''}"></span></span>`;
+    };
+    app.innerHTML = `
+    <div class="between" style="margin-bottom:8px;gap:10px;flex-wrap:wrap">
+      <div class="row" style="gap:12px"><span class="subject-icon" style="background:linear-gradient(135deg,${subject.color},${subject.color2})"><i data-lucide="${subject.icon}"></i></span>
+        <div><h2>رحلة الإتقان: ${esc(subject.name)}</h2><p class="muted small" style="margin:0">${esc(stage.name)} · ${esc(track.name)}</p></div></div>
+      <a class="btn sm ghost" href="subject.html?subject=${esc(subject.id)}"><i data-lucide="book-open"></i> صفحة المادة</a>
+    </div>
+    ${!items.length ? emptyState('hourglass', 'محتوى هذه المادة قيد الإعداد', 'عند إضافة الدروس سيظهر مسارك هنا.') : `
+    ${ns ? `<div class="notice jhero" style="margin:16px 0"><i data-lucide="compass" style="color:var(--cyan-500)"></i><div style="flex:1"><strong>خطوتك التالية: ${esc(ns.title)}</strong><p class="muted small" style="margin:4px 0 10px">${esc(ns.why)}</p>${ns.href ? `<a class="btn sm" href="${esc(ns.href)}">${esc(ns.cta)}</a>` : ''}</div></div>` : ''}
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px" class="jstats">
+      <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--success)">${sum.mastered}</div><div class="muted small">متقن</div></div>
+      <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--cyan-500)">${sum.practice + sum.almost + sum.studied}</div><div class="muted small">قيد التعلم</div></div>
+      <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--warning)">${sum.review}</div><div class="muted small">يحتاج مراجعة</div></div>
+      <div class="card" style="text-align:center"><div class="stat-v">${sum.new}</div><div class="muted small">لم تبدأ</div></div>
+    </div>
+    <div class="card" style="margin-bottom:16px">
+      <div class="between" style="margin-bottom:8px"><strong>الإتقان في المادة</strong><span class="chip ok">${sum.masteredPct}%</span></div>
+      <div class="progress"><span style="width:${sum.masteredPct}%"></span></div>
+      <p class="muted small" style="margin:8px 0 0">${sum.mastered} من ${sum.total} درسًا متقنًا${sum.due ? ' · ' + sum.due + ' مراجعة مستحقة' : ''}. لا يُحسب فتح الدرس إتقانًا.</p>
+    </div>
+    <details class="card" style="margin-bottom:16px"><summary style="cursor:pointer;font-weight:700">كيف نحسب حالة كل درس؟</summary>
+      <ul class="muted small" style="margin:10px 0 0;padding-inline-start:18px;line-height:1.9">
+        <li>الحالة تأتي من نتائج اختباراتك الفعلية فقط.</li>
+        <li><strong>يحتاج مراجعة:</strong> آخر نتيجة أقل من ${RULES.weak}%.</li>
+        <li><strong>قيد التدريب:</strong> آخر نتيجة بين ${RULES.weak}% و${RULES.mastered - 1}%.</li>
+        <li><strong>قوي:</strong> ${RULES.mastered}% فأكثر في محاولة واحدة. <strong>متقن:</strong> ${RULES.mastered}% فأكثر في محاولتين على الأقل.</li>
+        <li><strong>شاهدت الشرح:</strong> فتحت الدرس ولم تختبره، وهذا لا يعني أنك فهمته.</li>
+        <li>بعد كل اختبار نجدول موعد مراجعة: يوم بعد النتيجة الضعيفة، يومان بعد المتوسطة، ثم 3 أيام أو أكثر بعد الجيدة وتزداد مع كل نجاح.</li>
+        <li>النقاط الأربع بجانب الدرس: الشرح، الاختبار، الإتقان، موعد المراجعة.</li>
+      </ul></details>
+    <div class="stack">${topics.map(g => {
+      const open = g.items.some(i => i.lesson.id === nextId || i.attempts || i.state !== 'new');
+      const m = g.items.filter(i => i.state === 'mastered').length;
+      return `<details class="jtopic card" ${open ? 'open' : ''}><summary class="between"><h3 style="font-size:17px">${esc(g.topic.name)}</h3><span class="chip ${m === g.items.length ? 'ok' : ''}">${m}/${g.items.length} متقن</span></summary>
+        <div class="stack" style="margin-top:12px">${g.items.map(it => `
+          <div class="between jnode ${it.lesson.id === nextId ? 'next' : ''}">
+            <div style="min-width:0;flex:1 1 220px">
+              <a href="lesson.html?lesson=${esc(it.lesson.id)}" style="color:var(--text);font-weight:700">${esc(it.lesson.title)}</a>
+              <div class="muted small row" style="gap:8px;flex-wrap:wrap;margin-top:4px">${dots(it)}
+                <span class="chip ${chipCls[it.state]}" style="padding:1px 8px;font-size:11px">${STATES[it.state]}${it.pct != null ? ' ' + it.pct + '%' : ''}</span>
+                ${it.attempts ? `<span>${it.attempts === 1 ? 'محاولة واحدة' : it.attempts === 2 ? 'محاولتان' : it.attempts + ' محاولات'}</span>` : ''}
+                ${it.wrong ? `<span>${it.wrong === 1 ? 'سؤال خاطئ' : it.wrong + ' أسئلة خاطئة'} في آخر إجابة</span>` : ''}
+                ${it.due ? '<span class="chip warn" style="padding:1px 8px;font-size:11px">مراجعة مستحقة</span>' : it.nextReviewAt ? `<span>المراجعة القادمة ${day(it.nextReviewAt)}</span>` : ''}
+                ${it.prereqMissing.length && it.state === 'new' ? '<span>يُفضّل إكمال دروس سابقة</span>' : ''}
+              </div>
+            </div>
+            <div class="row">${it.quiz ? `<a class="btn sm ghost" href="quiz.html?quiz=${esc(it.quiz.id)}"><i data-lucide="clipboard-check"></i> اختبار</a>` : ''}<a class="btn sm" href="lesson.html?lesson=${esc(it.lesson.id)}">ادرس</a></div>
+          </div>`).join('')}</div></details>`;
+    }).join('')}</div>`}`;
+    refreshIcons();
+  }
+  render();
+}
+</script>
+</body>
+</html>
