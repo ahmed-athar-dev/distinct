@@ -8039,6 +8039,542 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-math8-congruence",
+      "lessonId": "eg-les-math8-congruence",
+      "topicId": "eg-top-math8-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التطابق",
+      "questions": [
+        {
+          "id": "eg-egk11",
+          "type": "mcq",
+          "body": "مسلمة التطابق بضلعين وزاوية محصورة:",
+          "choices": [
+            "س س س",
+            "ض ز ض",
+            "و ض",
+            "ز ض ز"
+          ],
+          "answer": 1,
+          "explain": "زاوية محصورة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk12",
+          "type": "mcq",
+          "body": "يكفي لتطابق مثلثين معرفة:",
+          "choices": [
+            "مساحتين",
+            "زاوية واحدة",
+            "ثلاثة أضلاع متساوية",
+            "ضلع واحد"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: ثلاثة أضلاع متساوية. س س س.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk13",
+          "type": "mcq",
+          "body": "في المثلث القائم تكفي لمسلمة خاصة:",
+          "choices": [
+            "الوتر فقط",
+            "الوتر وضلع",
+            "زاويتان حادتان",
+            "الضلعان القائمان فقط"
+          ],
+          "answer": 1,
+          "explain": "مسلمة و ض.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk14",
+          "type": "tf",
+          "body": "المثلثان المتطابقان لهما المساحة نفسها.",
+          "answer": true,
+          "explain": "تطابق تام.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk15",
+          "type": "written",
+          "body": "مثلثان: أ ب=د هـ=5سم، ب ج=هـ و=7سم، والزاوية المحصورة ب = هـ. هل يتطابقان؟ ولماذا؟",
+          "modelAnswer": "نعم، بمسلمة ضلعين وزاوية محصورة (ض ز ض)، وتستنتج تساوي باقي العناصر المتناظرة.",
+          "explain": "سمّ المسلمة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-pythag",
+      "lessonId": "eg-les-math8-pythag",
+      "topicId": "eg-top-math8-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: نظرية فيثاغورس وعكسها",
+      "questions": [
+        {
+          "id": "eg-egk21",
+          "type": "mcq",
+          "body": "مثلث قائم ضلعاه 6 و8، الوتر =:",
+          "choices": [
+            "100",
+            "14",
+            "10",
+            "√14"
+          ],
+          "answer": 2,
+          "explain": "√(36+64)=10.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egk22",
+          "type": "mcq",
+          "body": "مثلث أضلاعه 5،12،13 هو مثلث:",
+          "choices": [
+            "حاد",
+            "منفرج",
+            "قائم",
+            "متساوي أضلاع"
+          ],
+          "answer": 2,
+          "explain": "25+144=169.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egk23",
+          "type": "mcq",
+          "body": "الوتر هو الضلع المقابل لـ:",
+          "choices": [
+            "الحادة",
+            "الرأس",
+            "الزاوية القائمة",
+            "القاعدة"
+          ],
+          "answer": 2,
+          "explain": "تعريف الوتر.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk24",
+          "type": "tf",
+          "body": "مثلث أضلاعه 2،3،4 ليس قائمًا.",
+          "answer": true,
+          "explain": "4+9=13≠16.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk25",
+          "type": "written",
+          "body": "مثلث قائم وتره 13سم وضلع 5سم. أوجد الضلع الآخر.",
+          "modelAnswer": "√(169-25)=√144=12سم.",
+          "explain": "اطرح المربعين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-parallelapp",
+      "lessonId": "eg-les-math8-parallelapp",
+      "topicId": "eg-top-math8-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: تطبيقات التوازي",
+      "questions": [
+        {
+          "id": "eg-egk31",
+          "type": "mcq",
+          "body": "الواصلة بين منتصفي ضلعي مثلث:",
+          "choices": [
+            "تعامد الثالث",
+            "تساوي الثالث",
+            "ضعفه",
+            "توازي الثالث ونصفه"
+          ],
+          "answer": 3,
+          "explain": "نظرية أساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk32",
+          "type": "mcq",
+          "body": "إذا كانت قاعدة مثلث 12سم فالواصلة بين منتصفي الضلعين الآخرين:",
+          "choices": [
+            "24سم",
+            "12سم",
+            "3سم",
+            "6سم"
+          ],
+          "answer": 3,
+          "explain": "الحساب: نصف 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egk33",
+          "type": "mcq",
+          "body": "المستقيم المار بمنتصف ضلع والموازي لضلع آخر:",
+          "choices": [
+            "لا أثر",
+            "يصنع قائمة",
+            "ينصف الضلع الثالث",
+            "يعامده"
+          ],
+          "answer": 2,
+          "explain": "عكس النظرية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk34",
+          "type": "tf",
+          "body": "قطعة المنتصفين في المثلث موازية للضلع الثالث.",
+          "answer": true,
+          "explain": "تعريف النظرية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk35",
+          "type": "written",
+          "body": "في مثلث أ ب ج: د منتصف أ ب، هـ منتصف أ ج، ب ج=18سم. أوجد د هـ.",
+          "modelAnswer": "د هـ = 18÷2 = 9سم.",
+          "explain": "نصف الضلع الثالث.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-medians",
+      "lessonId": "eg-les-math8-medians",
+      "topicId": "eg-top-math8-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: متوسطات المثلث",
+      "questions": [
+        {
+          "id": "eg-egk41",
+          "type": "mcq",
+          "body": "عدد متوسطات المثلث:",
+          "choices": [
+            "أربعة",
+            "ثلاثة",
+            "واحد",
+            "اثنان"
+          ],
+          "answer": 1,
+          "explain": "لكل رأس متوسط.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk42",
+          "type": "mcq",
+          "body": "تقسم نقطة تقاطع المتوسطات كل متوسط بنسبة:",
+          "choices": [
+            "3:1",
+            "1:2 من الرأس",
+            "1:1",
+            "2:1 من الرأس"
+          ],
+          "answer": 3,
+          "explain": "ثلثا المتوسط من الرأس.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk43",
+          "type": "mcq",
+          "body": "متوسط طوله 15سم، الجزء من الرأس للمركز:",
+          "choices": [
+            "10سم",
+            "3سم",
+            "5سم",
+            "7.5سم"
+          ],
+          "answer": 0,
+          "explain": "2/3×15=10.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egk44",
+          "type": "tf",
+          "body": "متوسطات المثلث الثلاثة تتقاطع في نقطة واحدة.",
+          "answer": true,
+          "explain": "مركز المثلث.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk45",
+          "type": "written",
+          "body": "متوسط طوله 21سم. احسب طولي جزأيه من المركز.",
+          "modelAnswer": "من الرأس: 14سم، ومن القاعدة: 7سم.",
+          "explain": "الحساب: 2:1.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-isosceles",
+      "lessonId": "eg-les-math8-isosceles",
+      "topicId": "eg-top-math8-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: المثلث المتساوي الساقين",
+      "questions": [
+        {
+          "id": "eg-egk51",
+          "type": "mcq",
+          "body": "زاويتا قاعدة المثلث المتساوي الساقين:",
+          "choices": [
+            "متكاملتان دائمًا",
+            "متساويتان",
+            "منفردتان",
+            "قائمتان"
+          ],
+          "answer": 1,
+          "explain": "خاصية أساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk52",
+          "type": "mcq",
+          "body": "مثلث فيه زاويتان 50° و50° فهو:",
+          "choices": [
+            "قائم فقط",
+            "منفرج",
+            "متساوي الساقين",
+            "مختلف الأضلاع"
+          ],
+          "answer": 2,
+          "explain": "عكس الخاصية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk53",
+          "type": "mcq",
+          "body": "متوسط الرأس في متساوي الساقين يكون:",
+          "choices": [
+            "منصفًا وعمودًا",
+            "موازيًا للقاعدة",
+            "مساويًا لها",
+            "خارجيًا"
+          ],
+          "answer": 0,
+          "explain": "خواص مجتمعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk54",
+          "type": "tf",
+          "body": "كل مثلث متساوي الأضلاع متساوي الساقين.",
+          "answer": true,
+          "explain": "حالة خاصة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk55",
+          "type": "written",
+          "body": "مثلث متساوي الساقين زاوية رأسه 40°. أوجد زاويتي قاعدته.",
+          "modelAnswer": "(180-40)÷2 = 70° لكل زاوية.",
+          "explain": "اقسم الباقي بالتساوي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-polyangles",
+      "lessonId": "eg-les-math8-polyangles",
+      "topicId": "eg-top-math8-t1-geo",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الزوايا الداخلة والخارجة للمضلعات",
+      "questions": [
+        {
+          "id": "eg-egk61",
+          "type": "mcq",
+          "body": "مجموع زوايا السداسي الداخلية:",
+          "choices": [
+            "540°",
+            "360°",
+            "720°",
+            "900°"
+          ],
+          "answer": 2,
+          "explain": "(6-2)×180.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egk62",
+          "type": "mcq",
+          "body": "الزاوية الخارجة للمضلع المنتظم ذي 9 أضلاع:",
+          "choices": [
+            "60°",
+            "40°",
+            "36°",
+            "45°"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 360÷9=40.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egk63",
+          "type": "mcq",
+          "body": "مجموع الزوايا الخارجة لأي مضلع محدب:",
+          "choices": [
+            "540°",
+            "180°",
+            "يعتمد على ن",
+            "360°"
+          ],
+          "answer": 3,
+          "explain": "ثابت دائمًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk64",
+          "type": "tf",
+          "body": "الزاوية الداخلة والخارجة عند رأس واحد متكاملتان (180°).",
+          "answer": true,
+          "explain": "على استقامة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk65",
+          "type": "written",
+          "body": "مضلع منتظم زاويته الخارجة 30°. كم عدد أضلاعه؟",
+          "modelAnswer": "360÷30 = 12 ضلعًا (اثنا عشري).",
+          "explain": "الحساب: اقسم 360.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-cumfreq",
+      "lessonId": "eg-les-math8-cumfreq",
+      "topicId": "eg-top-math8-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الجدول التكراري المتجمع الصاعد وتمثيله بيانيًا",
+      "questions": [
+        {
+          "id": "eg-egk71",
+          "type": "mcq",
+          "body": "التكرار المتجمع الصاعد عند حد معين يعني:",
+          "choices": [
+            "مجموع التكرارات حتى ذلك الحد",
+            "تكرار الفئة نفسها",
+            "نصف المجموع",
+            "أكبر تكرار"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: مجموع التكرارات حتى ذلك الحد. تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk72",
+          "type": "mcq",
+          "body": "تكرارات ثلاث فئات: 4،6،5. المتجمع عند نهاية الثانية:",
+          "choices": [
+            "15",
+            "10",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 4+6=10.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egk73",
+          "type": "mcq",
+          "body": "منحنى التكرار المتجمع الصاعد دائمًا:",
+          "choices": [
+            "أفقي",
+            "صاعد",
+            "دائري",
+            "هابط"
+          ],
+          "answer": 1,
+          "explain": "تراكمي يزيد.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk74",
+          "type": "tf",
+          "body": "آخر قيمة في المتجمع الصاعد تساوي مجموع التكرارات كلها.",
+          "answer": true,
+          "explain": "نهاية التراكم.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk75",
+          "type": "written",
+          "body": "فئات تكراراتها 5،8،7. كوّن تكرارها المتجمع الصاعد.",
+          "modelAnswer": "5، 13، 20. مجموع الكل 20.",
+          "explain": "اجمع تراكميًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-central",
+      "lessonId": "eg-les-math8-central",
+      "topicId": "eg-top-math8-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: مقاييس النزعة المركزية للجدول التكراري ذي المجموعات",
+      "questions": [
+        {
+          "id": "eg-egk81",
+          "type": "mcq",
+          "body": "مركز الفئة 20-30 هو:",
+          "choices": [
+            "50",
+            "30",
+            "25",
+            "20"
+          ],
+          "answer": 2,
+          "explain": "(20+30)÷2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk82",
+          "type": "mcq",
+          "body": "المنوال في جدول الفئات هو الفئة ذات:",
+          "choices": [
+            "أوسع مدى",
+            "أكبر تكرار",
+            "أصغر مركز",
+            "آخر فئة"
+          ],
+          "answer": 1,
+          "explain": "تعريف المنوال.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk83",
+          "type": "mcq",
+          "body": "فئتان 0-10 (تكرار 4) و10-20 (تكرار 6)، الوسط التقريبي:",
+          "choices": [
+            "11",
+            "15",
+            "10",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "(5×4+15×6)÷10=110÷10=11.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egk84",
+          "type": "tf",
+          "body": "الوسيط يقابل التكرار المتجمع ن/2.",
+          "answer": true,
+          "explain": "منتصف البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egk85",
+          "type": "written",
+          "body": "احسب الوسط التقريبي لفئتين: 10-20 (تكرار 2)، 20-30 (تكرار 3).",
+          "modelAnswer": "(15×2+25×3)÷5 = (30+75)÷5 = 105÷5 = 21.",
+          "explain": "مركز في تكرار.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
