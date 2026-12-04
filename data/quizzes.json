@@ -130874,6 +130874,408 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g7m-pyr-intro",
+      "lessonId": "les-g7m-pyr-intro",
+      "topicId": "top-g7m-solid",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الهرم الرباعي",
+      "questions": [
+        {
+          "id": "qpy11",
+          "type": "mcq",
+          "body": "عدد الأوجه الكلي للهرم الرباعي هو:",
+          "choices": [
+            "4",
+            "8",
+            "6",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "قاعدة واحدة وأربعة مثلثات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy12",
+          "type": "mcq",
+          "body": "عدد أحرف الهرم الرباعي:",
+          "choices": [
+            "10",
+            "8",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "4 في القاعدة و4 جانبية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy13",
+          "type": "mcq",
+          "body": "الأوجه الجانبية للهرم أشكالها:",
+          "choices": [
+            "مربعات",
+            "معينات",
+            "دوائر",
+            "مثلثات"
+          ],
+          "answer": 3,
+          "explain": "تلتقي في الرأس فهي مثلثات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy14",
+          "type": "tf",
+          "body": "ارتفاع الهرم هو نفسه الارتفاع الجانبي دائمًا.",
+          "answer": false,
+          "explain": "الارتفاع الجانبي أطول من ارتفاع الهرم عادة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy15",
+          "type": "written",
+          "body": "صف الهرم الرباعي المنتظم واذكر عدد أوجهه ورؤوسه.",
+          "modelAnswer": "قاعدته مربع وأوجهه الجانبية أربعة مثلثات متطابقة تلتقي في الرأس، فله 5 أوجه و5 رؤوس.",
+          "explain": "وصف الهرم وعد عناصره.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-pyr-area",
+      "lessonId": "les-g7m-pyr-area",
+      "topicId": "top-g7m-solid",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: المساحة الجانبية والكلية للهرم الرباعي المنتظم",
+      "questions": [
+        {
+          "id": "qpy21",
+          "type": "mcq",
+          "body": "هرم رباعي منتظم ضلع قاعدته 6 سم وارتفاعه الجانبي 5 سم، مساحته الجانبية:",
+          "choices": [
+            "120",
+            "60",
+            "30",
+            "90"
+          ],
+          "answer": 1,
+          "explain": "2×6×5 = 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy22",
+          "type": "mcq",
+          "body": "المساحة الكلية للهرم نفسه:",
+          "choices": [
+            "66",
+            "120",
+            "96",
+            "60"
+          ],
+          "answer": 2,
+          "explain": "36 + 60 = 96.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy23",
+          "type": "mcq",
+          "body": "ارتفاع الهرم 4 سم وضلع القاعدة 6 سم، الارتفاع الجانبي:",
+          "choices": [
+            "7",
+            "5",
+            "3",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "√(16+9) = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpy24",
+          "type": "tf",
+          "body": "المساحة الكلية أكبر من المساحة الجانبية دائمًا.",
+          "answer": true,
+          "explain": "لأنها تضيف مساحة القاعدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy25",
+          "type": "written",
+          "body": "احسب المساحة الكلية لهرم رباعي منتظم ضلع قاعدته 10 سم وارتفاعه الجانبي 13 سم.",
+          "modelAnswer": "الجانبية = 2×10×13 = 260 سم²، والقاعدة = 100 سم²، فالكلية = 360 سم².",
+          "explain": "الجانبية 260 والقاعدة 100.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-pyr-vol",
+      "lessonId": "les-g7m-pyr-vol",
+      "topicId": "top-g7m-solid",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: حجم الهرم الرباعي القائم",
+      "questions": [
+        {
+          "id": "qpy31",
+          "type": "mcq",
+          "body": "حجم هرم مساحة قاعدته 36 سم² وارتفاعه 4 سم:",
+          "choices": [
+            "144",
+            "48",
+            "24",
+            "72"
+          ],
+          "answer": 1,
+          "explain": "(1/3)×36×4 = 48.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy32",
+          "type": "mcq",
+          "body": "حجم هرم قاعدته مربعة ضلعها 3 سم وارتفاعه 10 سم:",
+          "choices": [
+            "90",
+            "30",
+            "15",
+            "45"
+          ],
+          "answer": 1,
+          "explain": "(1/3)×9×10 = 30.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpy33",
+          "type": "mcq",
+          "body": "الوحدة المناسبة للحجم:",
+          "choices": [
+            "سم",
+            "سم²",
+            "سم³",
+            "درجة"
+          ],
+          "answer": 2,
+          "explain": "الحجم بوحدات مكعبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy34",
+          "type": "tf",
+          "body": "حجم الهرم يساوي حجم المنشور الذي له القاعدة والارتفاع نفسهما.",
+          "answer": false,
+          "explain": "حجم الهرم ثلثه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy35",
+          "type": "written",
+          "body": "احسب حجم هرم قاعدته مستطيل 5 سم في 6 سم وارتفاعه 9 سم.",
+          "modelAnswer": "مساحة القاعدة 30 سم²، الحجم = (1/3)×30×9 = 90 سم³.",
+          "explain": "القاعدة 30 ثم الثلث في الارتفاع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-cuboid-vol",
+      "lessonId": "les-g7m-cuboid-vol",
+      "topicId": "top-g7m-solid",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: حجم متوازي المستطيلات والمكعب",
+      "questions": [
+        {
+          "id": "qpy41",
+          "type": "mcq",
+          "body": "حجم متوازي مستطيلات أبعاده 5 و4 و3 سم:",
+          "choices": [
+            "47",
+            "120",
+            "12",
+            "60"
+          ],
+          "answer": 3,
+          "explain": "5×4×3 = 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy42",
+          "type": "mcq",
+          "body": "حجم مكعب طول ضلعه 4 سم:",
+          "choices": [
+            "48",
+            "16",
+            "64",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "4×4×4 = 64.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy43",
+          "type": "mcq",
+          "body": "حجم مكعب 27 سم³، طول ضلعه:",
+          "choices": [
+            "9",
+            "27",
+            "6",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "3×3×3 = 27.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpy44",
+          "type": "tf",
+          "body": "حجم المكعب يساوي أ × 3.",
+          "answer": false,
+          "explain": "الصحيح أ³.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy45",
+          "type": "written",
+          "body": "خزان أبعاده 2 م و1.5 م و1 م. احسب حجمه.",
+          "modelAnswer": "الحجم = 2×1.5×1 = 3 م³.",
+          "explain": "ضرب الأبعاد الثلاثة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-prop-scale",
+      "lessonId": "les-g7m-prop-scale",
+      "topicId": "top-g7m-prop",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: مقياس الرسم",
+      "questions": [
+        {
+          "id": "qpy51",
+          "type": "mcq",
+          "body": "مقياس 1 : 1000 يعني أن 1 سم يمثل:",
+          "choices": [
+            "1 م فقط",
+            "10 سم",
+            "100 سم",
+            "1000 سم"
+          ],
+          "answer": 3,
+          "explain": "مقام المقياس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy52",
+          "type": "mcq",
+          "body": "بمقياس 1 : 50000 تمثل 4 سم على الخريطة:",
+          "choices": [
+            "0.2 كم",
+            "20 كم",
+            "200 م",
+            "2 كم"
+          ],
+          "answer": 3,
+          "explain": "200000 سم = 2 كم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpy53",
+          "type": "mcq",
+          "body": "مسافة حقيقية 5 كم بمقياس 1 : 100000، طولها على الخريطة:",
+          "choices": [
+            "50 سم",
+            "5 سم",
+            "0.5 سم",
+            "500 سم"
+          ],
+          "answer": 1,
+          "explain": "500000 ÷ 100000 = 5.",
+          "difficulty": 3
+        },
+        {
+          "id": "qpy54",
+          "type": "tf",
+          "body": "مقياس الرسم تطبيق على التناسب الطردي.",
+          "answer": true,
+          "explain": "الطول في الرسم يتناسب مع الحقيقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy55",
+          "type": "written",
+          "body": "خريطة مقياسها 1 : 25000. كم كيلومترًا يمثل 6 سم عليها؟",
+          "modelAnswer": "6×25000 = 150000 سم = 1.5 كم.",
+          "explain": "نضرب ثم نحول إلى كم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g7m-ang-ext",
+      "lessonId": "les-g7m-ang-ext",
+      "topicId": "top-g7m-angles",
+      "subjectId": "subj-prep-math",
+      "title": "اختبار: الزوايا الخارجية للمضلع",
+      "questions": [
+        {
+          "id": "qpy61",
+          "type": "mcq",
+          "body": "مجموع الزوايا الخارجية لمضلع محدب:",
+          "choices": [
+            "720°",
+            "360°",
+            "180°",
+            "540°"
+          ],
+          "answer": 1,
+          "explain": "قاعدة ثابتة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy62",
+          "type": "mcq",
+          "body": "الزاوية الخارجية في مثمن منتظم:",
+          "choices": [
+            "60°",
+            "45°",
+            "30°",
+            "40°"
+          ],
+          "answer": 1,
+          "explain": "360÷8 = 45.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpy63",
+          "type": "mcq",
+          "body": "زاوية داخلية 120° فخارجيتها:",
+          "choices": [
+            "30°",
+            "120°",
+            "90°",
+            "60°"
+          ],
+          "answer": 3,
+          "explain": "180−120 = 60.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpy64",
+          "type": "tf",
+          "body": "الزاوية الخارجية في المضلع المنتظم تقل كلما زاد عدد الأضلاع.",
+          "answer": true,
+          "explain": "360 ÷ ن تصغر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpy65",
+          "type": "written",
+          "body": "مضلع منتظم زاويته الخارجية 36°. كم ضلعًا له؟",
+          "modelAnswer": "ن = 360 ÷ 36 = 10 أضلاع.",
+          "explain": "نقسم 360 على الخارجية.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
