@@ -84,8 +84,9 @@ if (!quizId) {
           <p class="muted small" style="margin:0">${md(q.explain)}</p>
         </div>`).join('')}</div>` : '') +
     Object.entries(groups).map(([sid, qs]) => `
-      <h3 style="margin:18px 0 10px">${subjName(sid)}</h3>
-      <div class="stack">${qs.map(q => `
+      <details class="qgroup" data-sid="${sid}" style="margin:14px 0"><summary style="cursor:pointer;font-weight:700;font-size:17px;padding:8px 0">${subjName(sid)} <span class="chip">${qs.length}</span></summary>
+      <div class="stack" data-lazy="${sid}"></div></details>`).join('');
+  const cardsFor = qs => `${qs.map(q => `
         <div class="card hover between">
           <div><strong>${q.title}</strong><div class="muted small">${q.questions.length} أسئلة${q.placement ? ' · تحديد مستوى' : ''}${diffRange(q.questions)}${bestLine(q.id)}</div></div>
           <div class="row" style="gap:8px;align-items:center">
@@ -94,11 +95,20 @@ if (!quizId) {
             </select>
             <a class="btn sm" href="quiz.html?quiz=${q.id}">ابدأ</a>
           </div>
-        </div>`).join('')}</div>`).join('');
-  refreshIcons();
-  document.querySelectorAll('.timer-sel').forEach(s => s.addEventListener('change', () => {
+        </div>`).join('')}`;
+  const bindTimers = root => root.querySelectorAll('.timer-sel').forEach(s => s.addEventListener('change', () => {
     if (s.value) location.href = 'quiz.html?quiz=' + s.dataset.quiz + '&timer=' + s.value;
   }));
+  // الأقسام مطوية وتُرسم عند الفتح فقط — لتجنب آلاف العناصر دفعة واحدة على الهاتف
+  document.querySelectorAll('.qgroup').forEach(d => d.addEventListener('toggle', () => {
+    const box = d.querySelector('[data-lazy]');
+    if (d.open && !box.dataset.done) {
+      box.dataset.done = '1';
+      box.innerHTML = cardsFor(groups[d.dataset.sid]);
+      bindTimers(box); refreshIcons();
+    }
+  }));
+  refreshIcons();
 } else if (quizId === '__custom__') {
   let quiz = null;
   try { quiz = JSON.parse(sessionStorage.getItem('distinct.customQuiz') || 'null'); } catch {}

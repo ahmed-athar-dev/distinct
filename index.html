@@ -194,7 +194,7 @@ if (results.length) {
 }
 
 // الدروس المتاحة الآن — بلا ادعاء جِدّة زمنية (لا تواريخ إضافة في البيانات)
-document.getElementById('lessons').innerHTML = lessons.map(x => `
+document.getElementById('lessons').innerHTML = lessons.slice(0, 12).map(x => `
   <a class="card hover" href="lesson.html?lesson=${x.lesson.id}">
     <span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--indigo-500),var(--purple-400));margin-bottom:12px"><i data-lucide="book-open"></i></span>
     <h3 style="font-size:16px;margin-bottom:4px">${x.lesson.title}</h3>
@@ -231,7 +231,7 @@ document.getElementById('featured-subjects').innerHTML =
   : emptyState('book-open','لا مواد منشورة بعد','سيُضاف المحتوى تباعًا.');
 
 // الاختبارات المتاحة
-document.getElementById('quizzes').innerHTML = quizzesData.quizzes.map(q => {
+document.getElementById('quizzes').innerHTML = quizzesData.quizzes.slice(0, 12).map(q => {
   const found = q.subjectId ? findSubject(cur, q.subjectId) : null;
   return `<a class="card hover" href="quiz.html?quiz=${q.id}">
     <span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--cyan-500),var(--teal-400));margin-bottom:12px"><i data-lucide="clipboard-check"></i></span>
