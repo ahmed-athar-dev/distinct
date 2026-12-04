@@ -167206,6 +167206,796 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-self-py-1",
+      "lessonId": "les-self-py-1",
+      "topicId": "top-self-py-start",
+      "subjectId": "subj-self-python",
+      "title": "اختبار: أول برنامج",
+      "questions": [
+        {
+          "id": "q-self-py-1-1",
+          "type": "mcq",
+          "body": "أي سطر يطبع كلمة سلام؟",
+          "choices": [
+            "print(\"سلام\")",
+            "Print(\"سلام\")",
+            "echo \"سلام\"",
+            "say(\"سلام\")"
+          ],
+          "answer": 0,
+          "explain": "الدالة تكتب print بحروف صغيرة.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-1",
+          "unit_id": "top-self-py-start"
+        },
+        {
+          "id": "q-self-py-1-2",
+          "type": "tf",
+          "body": "السطر الذي يبدأ بـ # ينفذ ويطبع نفسه.",
+          "answer": false,
+          "explain": "هو تعليق تتجاهله بايثون.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-1",
+          "unit_id": "top-self-py-start"
+        },
+        {
+          "id": "q-self-py-1-3",
+          "type": "mcq",
+          "body": "ما ناتج print(2 + 3)؟",
+          "choices": [
+            "5",
+            "23",
+            "\"2 + 3\"",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "يحسب الجمع ثم يطبع الناتج.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-1",
+          "unit_id": "top-self-py-start"
+        }
+      ]
+    },
+    {
+      "id": "q-self-py-2",
+      "lessonId": "les-self-py-2",
+      "topicId": "top-self-py-start",
+      "subjectId": "subj-self-python",
+      "title": "اختبار: المتغيرات",
+      "questions": [
+        {
+          "id": "q-self-py-2-1",
+          "type": "mcq",
+          "body": "ما نوع القيمة \"5\"؟",
+          "choices": [
+            "str",
+            "int",
+            "float",
+            "bool"
+          ],
+          "answer": 0,
+          "explain": "ما بين علامتي التنصيص نص.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-2",
+          "unit_id": "top-self-py-start"
+        },
+        {
+          "id": "q-self-py-2-2",
+          "type": "mcq",
+          "body": "بعد x = 3 ثم x = x + 1 ما قيمة x؟",
+          "choices": [
+            "4",
+            "3",
+            "31",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "تحسب الطرف الأيمن بالقيمة الحالية ثم تسندها.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-2",
+          "unit_id": "top-self-py-start"
+        },
+        {
+          "id": "q-self-py-2-3",
+          "type": "tf",
+          "body": "اسم المتغير 2x صالح في بايثون.",
+          "answer": false,
+          "explain": "الاسم لا يبدأ برقم.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-2",
+          "unit_id": "top-self-py-start"
+        }
+      ]
+    },
+    {
+      "id": "q-self-py-3",
+      "lessonId": "les-self-py-3",
+      "topicId": "top-self-py-start",
+      "subjectId": "subj-self-python",
+      "title": "اختبار: العمليات",
+      "questions": [
+        {
+          "id": "q-self-py-3-1",
+          "type": "mcq",
+          "body": "ما ناتج 7 // 2؟",
+          "choices": [
+            "3",
+            "3.5",
+            "4",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "// قسمة صحيحة.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-3",
+          "unit_id": "top-self-py-start"
+        },
+        {
+          "id": "q-self-py-3-2",
+          "type": "mcq",
+          "body": "ما ناتج 10 % 3؟",
+          "choices": [
+            "1",
+            "3",
+            "0",
+            "3.3"
+          ],
+          "answer": 0,
+          "explain": "10 = 3×3 + 1.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-3",
+          "unit_id": "top-self-py-start"
+        },
+        {
+          "id": "q-self-py-3-3",
+          "type": "mcq",
+          "body": "ما ناتج \"ه\" * 3؟",
+          "choices": [
+            "ههه",
+            "ه3",
+            "خطأ",
+            "3ه"
+          ],
+          "answer": 0,
+          "explain": "تكرار النص.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-3",
+          "unit_id": "top-self-py-start"
+        },
+        {
+          "id": "q-self-py-3-4",
+          "type": "tf",
+          "body": "الدالة input تعيد عددًا صحيحًا مباشرة.",
+          "answer": false,
+          "explain": "تعيد نصًا ونحوله بـ int.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-3",
+          "unit_id": "top-self-py-start"
+        }
+      ]
+    },
+    {
+      "id": "q-self-py-4",
+      "lessonId": "les-self-py-4",
+      "topicId": "top-self-py-flow",
+      "subjectId": "subj-self-python",
+      "title": "اختبار: الشرط",
+      "questions": [
+        {
+          "id": "q-self-py-4-1",
+          "type": "mcq",
+          "body": "ما العلامة المستعملة للمقارنة بالتساوي؟",
+          "choices": [
+            "==",
+            "=",
+            "=>",
+            "!!"
+          ],
+          "answer": 0,
+          "explain": "= للإسناد.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-4",
+          "unit_id": "top-self-py-flow"
+        },
+        {
+          "id": "q-self-py-4-2",
+          "type": "mcq",
+          "body": "عند mark = 65 في مثال الدرس ماذا يطبع؟",
+          "choices": [
+            "ناجح",
+            "ممتاز",
+            "أعد المحاولة",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "65 >= 60 وليس >= 90.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-4",
+          "unit_id": "top-self-py-flow"
+        },
+        {
+          "id": "q-self-py-4-3",
+          "type": "tf",
+          "body": "يجب أن ينتهي سطر if بنقطتين.",
+          "answer": true,
+          "explain": "ثم تأتي الكتلة بإزاحة.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-4",
+          "unit_id": "top-self-py-flow"
+        }
+      ]
+    },
+    {
+      "id": "q-self-py-5",
+      "lessonId": "les-self-py-5",
+      "topicId": "top-self-py-flow",
+      "subjectId": "subj-self-python",
+      "title": "اختبار: التكرار",
+      "questions": [
+        {
+          "id": "q-self-py-5-1",
+          "type": "mcq",
+          "body": "ما قيم i في for i in range(3)؟",
+          "choices": [
+            "0 و1 و2",
+            "1 و2 و3",
+            "0 و1 و2 و3",
+            "3 فقط"
+          ],
+          "answer": 0,
+          "explain": "range(n) تنتهي قبل n.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-5",
+          "unit_id": "top-self-py-flow"
+        },
+        {
+          "id": "q-self-py-5-2",
+          "type": "mcq",
+          "body": "ما الأمر الذي يخرج من الحلقة فورًا؟",
+          "choices": [
+            "break",
+            "continue",
+            "pass",
+            "stop"
+          ],
+          "answer": 0,
+          "explain": "break توقف الحلقة.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-5",
+          "unit_id": "top-self-py-flow"
+        },
+        {
+          "id": "q-self-py-5-3",
+          "type": "tf",
+          "body": "حلقة while True بلا break تنتهي وحدها.",
+          "answer": false,
+          "explain": "شرطها صحيح دائمًا.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-5",
+          "unit_id": "top-self-py-flow"
+        }
+      ]
+    },
+    {
+      "id": "q-self-py-6",
+      "lessonId": "les-self-py-6",
+      "topicId": "top-self-py-flow",
+      "subjectId": "subj-self-python",
+      "title": "اختبار: القوائم والدوال",
+      "questions": [
+        {
+          "id": "q-self-py-6-1",
+          "type": "mcq",
+          "body": "إذا كانت nums = [4, 7, 9] فما nums[1]؟",
+          "choices": [
+            "7",
+            "4",
+            "9",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "الترقيم يبدأ من 0.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-6",
+          "unit_id": "top-self-py-flow"
+        },
+        {
+          "id": "q-self-py-6-2",
+          "type": "mcq",
+          "body": "أي أمر يضيف عنصرًا لنهاية القائمة؟",
+          "choices": [
+            "append",
+            "add",
+            "push",
+            "insert_end"
+          ],
+          "answer": 0,
+          "explain": "append. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-6",
+          "unit_id": "top-self-py-flow"
+        },
+        {
+          "id": "q-self-py-6-3",
+          "type": "mcq",
+          "body": "ماذا تعيد def f(x): return x * 2 عند f(4)؟",
+          "choices": [
+            "8",
+            "4",
+            "2",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "4×2. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-6",
+          "unit_id": "top-self-py-flow"
+        },
+        {
+          "id": "q-self-py-6-4",
+          "type": "tf",
+          "body": "len([1, 2, 3]) تعطي 3.",
+          "answer": true,
+          "explain": "عدد العناصر.",
+          "difficulty": 1,
+          "lesson_id": "les-self-py-6",
+          "unit_id": "top-self-py-flow"
+        }
+      ]
+    },
+    {
+      "id": "q-self-web-1",
+      "lessonId": "les-self-web-1",
+      "topicId": "top-self-web-html",
+      "subjectId": "subj-self-web",
+      "title": "اختبار: أساسيات HTML",
+      "questions": [
+        {
+          "id": "q-self-web-1-1",
+          "type": "mcq",
+          "body": "أي وسم يمثل أكبر عنوان؟",
+          "choices": [
+            "h1",
+            "h6",
+            "title",
+            "head"
+          ],
+          "answer": 0,
+          "explain": "h1 الأكبر.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-1",
+          "unit_id": "top-self-web-html"
+        },
+        {
+          "id": "q-self-web-1-2",
+          "type": "mcq",
+          "body": "أين يوضع محتوى الصفحة المرئي؟",
+          "choices": [
+            "body",
+            "head",
+            "title",
+            "meta"
+          ],
+          "answer": 0,
+          "explain": "body. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-1",
+          "unit_id": "top-self-web-html"
+        },
+        {
+          "id": "q-self-web-1-3",
+          "type": "tf",
+          "body": "الملف يحفظ بامتداد .html ليعمل كصفحة.",
+          "answer": true,
+          "explain": "ثم يفتح بالمتصفح.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-1",
+          "unit_id": "top-self-web-html"
+        }
+      ]
+    },
+    {
+      "id": "q-self-web-2",
+      "lessonId": "les-self-web-2",
+      "topicId": "top-self-web-html",
+      "subjectId": "subj-self-web",
+      "title": "اختبار: الروابط والصور",
+      "questions": [
+        {
+          "id": "q-self-web-2-1",
+          "type": "mcq",
+          "body": "أي خاصية تحدد وجهة الرابط؟",
+          "choices": [
+            "href",
+            "src",
+            "alt",
+            "link"
+          ],
+          "answer": 0,
+          "explain": "href. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-2",
+          "unit_id": "top-self-web-html"
+        },
+        {
+          "id": "q-self-web-2-2",
+          "type": "mcq",
+          "body": "ما فائدة alt في الصورة؟",
+          "choices": [
+            "وصف نصي لمن لا يرى الصورة",
+            "تغيير الحجم",
+            "تغيير اللون",
+            "تحديد المسار"
+          ],
+          "answer": 0,
+          "explain": "تسهل الوصول وتظهر عند فشل التحميل.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-2",
+          "unit_id": "top-self-web-html"
+        },
+        {
+          "id": "q-self-web-2-3",
+          "type": "mcq",
+          "body": "أي وسم يمثل بند قائمة؟",
+          "choices": [
+            "li",
+            "ul",
+            "ol",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "li. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-2",
+          "unit_id": "top-self-web-html"
+        }
+      ]
+    },
+    {
+      "id": "q-self-web-3",
+      "lessonId": "les-self-web-3",
+      "topicId": "top-self-web-css",
+      "subjectId": "subj-self-web",
+      "title": "اختبار: CSS",
+      "questions": [
+        {
+          "id": "q-self-web-3-1",
+          "type": "mcq",
+          "body": "ماذا تفعل p { color: red; }؟",
+          "choices": [
+            "تلون نص كل الفقرات بالأحمر",
+            "تلون الخلفية",
+            "تحذف الفقرات",
+            "تكبر الخط"
+          ],
+          "answer": 0,
+          "explain": "color لون النص.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-3",
+          "unit_id": "top-self-web-css"
+        },
+        {
+          "id": "q-self-web-3-2",
+          "type": "mcq",
+          "body": "كيف يبدأ محدد الـ class؟",
+          "choices": [
+            "بنقطة",
+            "بعلامة #",
+            "بنجمة",
+            "بشرطة"
+          ],
+          "answer": 0,
+          "explain": ".note. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-3",
+          "unit_id": "top-self-web-css"
+        },
+        {
+          "id": "q-self-web-3-3",
+          "type": "tf",
+          "body": "كل خاصية في CSS تنتهي بفاصلة منقوطة.",
+          "answer": true,
+          "explain": "الفاصلة المنقوطة تفصل بين الخصائص.",
+          "difficulty": 1,
+          "lesson_id": "les-self-web-3",
+          "unit_id": "top-self-web-css"
+        }
+      ]
+    },
+    {
+      "id": "q-self-en-1",
+      "lessonId": "les-self-en-1",
+      "topicId": "top-self-en-basics",
+      "subjectId": "subj-self-english",
+      "title": "اختبار: الضمائر وto be",
+      "questions": [
+        {
+          "id": "q-self-en-1-1",
+          "type": "mcq",
+          "body": "اختر الصحيح: She ___ a student.",
+          "choices": [
+            "is",
+            "am",
+            "are",
+            "be"
+          ],
+          "answer": 0,
+          "explain": "مع she نستعمل is.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-1",
+          "unit_id": "top-self-en-basics"
+        },
+        {
+          "id": "q-self-en-1-2",
+          "type": "mcq",
+          "body": "اختر الصحيح: They ___ friends.",
+          "choices": [
+            "are",
+            "is",
+            "am",
+            "be"
+          ],
+          "answer": 0,
+          "explain": "مع they نستعمل are.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-1",
+          "unit_id": "top-self-en-basics"
+        },
+        {
+          "id": "q-self-en-1-3",
+          "type": "tf",
+          "body": "نقول I is happy.",
+          "answer": false,
+          "explain": "الصحيح I am happy.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-1",
+          "unit_id": "top-self-en-basics"
+        }
+      ]
+    },
+    {
+      "id": "q-self-en-2",
+      "lessonId": "les-self-en-2",
+      "topicId": "top-self-en-basics",
+      "subjectId": "subj-self-english",
+      "title": "اختبار: الجمع والأدوات",
+      "questions": [
+        {
+          "id": "q-self-en-2-1",
+          "type": "mcq",
+          "body": "جمع box:",
+          "choices": [
+            "boxes",
+            "boxs",
+            "boxies",
+            "boxen"
+          ],
+          "answer": 0,
+          "explain": "بعد x نضيف es.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-2",
+          "unit_id": "top-self-en-basics"
+        },
+        {
+          "id": "q-self-en-2-2",
+          "type": "mcq",
+          "body": "اختر: ___ apple",
+          "choices": [
+            "an",
+            "a",
+            "the a",
+            "أي منها"
+          ],
+          "answer": 0,
+          "explain": "apple تبدأ بصوت متحرك.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-2",
+          "unit_id": "top-self-en-basics"
+        },
+        {
+          "id": "q-self-en-2-3",
+          "type": "mcq",
+          "body": "جمع child:",
+          "choices": [
+            "children",
+            "childs",
+            "childrens",
+            "childes"
+          ],
+          "answer": 0,
+          "explain": "جمع شاذ. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-2",
+          "unit_id": "top-self-en-basics"
+        }
+      ]
+    },
+    {
+      "id": "q-self-en-3",
+      "lessonId": "les-self-en-3",
+      "topicId": "top-self-en-basics",
+      "subjectId": "subj-self-english",
+      "title": "اختبار: المضارع البسيط",
+      "questions": [
+        {
+          "id": "q-self-en-3-1",
+          "type": "mcq",
+          "body": "He ___ football every day.",
+          "choices": [
+            "plays",
+            "play",
+            "playing",
+            "is play"
+          ],
+          "answer": 0,
+          "explain": "مع he نضيف s.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-3",
+          "unit_id": "top-self-en-basics"
+        },
+        {
+          "id": "q-self-en-3-2",
+          "type": "mcq",
+          "body": "She does not ___ tea.",
+          "choices": [
+            "like",
+            "likes",
+            "liking",
+            "liked"
+          ],
+          "answer": 0,
+          "explain": "بعد does not يعود الفعل لأصله.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-3",
+          "unit_id": "top-self-en-basics"
+        },
+        {
+          "id": "q-self-en-3-3",
+          "type": "mcq",
+          "body": "___ you study at night؟",
+          "choices": [
+            "Do",
+            "Does",
+            "Are",
+            "Is"
+          ],
+          "answer": 0,
+          "explain": "مع you نستعمل Do.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-3",
+          "unit_id": "top-self-en-basics"
+        },
+        {
+          "id": "q-self-en-3-4",
+          "type": "tf",
+          "body": "نقول He don't like coffee.",
+          "answer": false,
+          "explain": "الصحيح He doesn't like.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-3",
+          "unit_id": "top-self-en-basics"
+        }
+      ]
+    },
+    {
+      "id": "q-self-en-4",
+      "lessonId": "les-self-en-4",
+      "topicId": "top-self-en-tenses",
+      "subjectId": "subj-self-english",
+      "title": "اختبار: المضارع المستمر",
+      "questions": [
+        {
+          "id": "q-self-en-4-1",
+          "type": "mcq",
+          "body": "I am ___ now.",
+          "choices": [
+            "reading",
+            "read",
+            "reads",
+            "to read"
+          ],
+          "answer": 0,
+          "explain": "am + ing. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-4",
+          "unit_id": "top-self-en-tenses"
+        },
+        {
+          "id": "q-self-en-4-2",
+          "type": "mcq",
+          "body": "They ___ playing today.",
+          "choices": [
+            "are",
+            "is",
+            "am",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "مع they نستعمل are.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-4",
+          "unit_id": "top-self-en-tenses"
+        },
+        {
+          "id": "q-self-en-4-3",
+          "type": "tf",
+          "body": "الصيغة are + ing تصف ما يحدث الآن.",
+          "answer": true,
+          "explain": "هذا هو المضارع المستمر.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-4",
+          "unit_id": "top-self-en-tenses"
+        }
+      ]
+    },
+    {
+      "id": "q-self-en-5",
+      "lessonId": "les-self-en-5",
+      "topicId": "top-self-en-tenses",
+      "subjectId": "subj-self-english",
+      "title": "اختبار: الماضي البسيط",
+      "questions": [
+        {
+          "id": "q-self-en-5-1",
+          "type": "mcq",
+          "body": "ماضي go:",
+          "choices": [
+            "went",
+            "goed",
+            "gone",
+            "going"
+          ],
+          "answer": 0,
+          "explain": "فعل شاذ. راجع الدرس.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-5",
+          "unit_id": "top-self-en-tenses"
+        },
+        {
+          "id": "q-self-en-5-2",
+          "type": "mcq",
+          "body": "Did she ___ yesterday؟",
+          "choices": [
+            "go",
+            "went",
+            "goes",
+            "going"
+          ],
+          "answer": 0,
+          "explain": "بعد Did يعود الفعل لأصله.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-5",
+          "unit_id": "top-self-en-tenses"
+        },
+        {
+          "id": "q-self-en-5-3",
+          "type": "mcq",
+          "body": "ماضي walk:",
+          "choices": [
+            "walked",
+            "walk",
+            "walken",
+            "walks"
+          ],
+          "answer": 0,
+          "explain": "منتظم بإضافة ed.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-5",
+          "unit_id": "top-self-en-tenses"
+        },
+        {
+          "id": "q-self-en-5-4",
+          "type": "tf",
+          "body": "I didn't went to school صحيحة.",
+          "answer": false,
+          "explain": "الصحيح I didn't go.",
+          "difficulty": 1,
+          "lesson_id": "les-self-en-5",
+          "unit_id": "top-self-en-tenses"
+        }
+      ]
     }
   ]
 }

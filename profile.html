@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ملفي — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app"></main>
+<script type="module">
+import { boot, refreshIcons, arCount } from './assets/js/ui.js';
+import { getCurriculum } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+import { buildProfile } from './assets/js/progress.js';
+
+boot('dashboard.html');
+const cur = await getCurriculum();
+const app = document.getElementById('app');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const day = iso => iso ? new Date(iso).toLocaleDateString('ar', { day: 'numeric', month: 'long' }) : '';
+const empty = (icon, t) => `<div class="card row muted small" style="gap:10px"><i data-lucide="${icon}"></i><span>${t}</span></div>`;
+const bar = (pct, color) => `<div class="progress"><span style="width:${pct}%;${color ? 'background:' + color : ''}"></span></div>`;
+
+function render() {
+  const d = buildProfile(cur);
+  const p = d.profile || {};
+  app.innerHTML = `
+  <div class="between" style="margin-bottom:6px"><h2>ملفي</h2><a class="btn ghost sm" href="dashboard.html"><i data-lucide="layout-dashboard"></i> لوحتي</a></div>
+  <div class="card" style="margin-bottom:20px">
+    <strong style="font-size:1.1rem">${esc(p.name || 'طالب')}</strong>
+    <p class="muted small" style="margin:4px 0 10px">${d.stage ? esc(d.stage.name) + (d.track ? ' · ' + esc(d.track.name) : '') : 'لم تحدد صفك أو مسارك بعد'}</p>
+    <div class="row" style="flex-wrap:wrap;gap:8px">${d.mySubjects.length ? d.mySubjects.map(s => `<a class="chip info" href="subject.html?subject=${esc(s.id)}">${esc(s.name)}</a>`).join('') : '<a href="onboarding.html" class="muted small">اختر موادك</a>'}</div>
+  </div>
+
+  <div class="grid c3" style="margin-bottom:20px">
+    <div class="card" style="text-align:center"><div class="stat-v">${d.completed.length}</div><div class="muted small">درسًا مكتملًا</div></div>
+    <div class="card" style="text-align:center"><div class="stat-v">${d.attemptCount}</div><div class="muted small">اختبارًا مكتملًا</div></div>
+    <div class="card" style="text-align:center"><div class="stat-v" style="color:var(--success)">${d.strengths.length}</div><div class="muted small">موضوعًا متقنًا</div></div>
+  </div>
+
+  <div class="grid c2" style="align-items:start">
+    <div>
+      <h3 style="margin-bottom:12px">الدروس المكتملة</h3>
+      <div class="stack">${d.completed.length ? d.completed.slice(0, 10).map(c => `<a class="card hover row" style="color:var(--text);gap:10px" href="lesson.html?lesson=${esc(c.id)}"><i data-lucide="check-circle-2" style="color:var(--success)"></i><span style="flex:1"><strong>${esc(c.title)}</strong> <span class="muted small">· ${esc(c.subject)}</span></span><span class="muted small">${day(c.at)}</span></a>`).join('') : empty('book-open', 'لا دروس مكتملة بعد. يُحسب الدرس مكتملًا عند إنهاء اختباره.')}</div>
+
+      <h3 style="margin:20px 0 12px">نتائج الاختبارات</h3>
+      <div class="stack">${d.quizRows.length ? d.quizRows.map(q => `<div class="card" style="padding:12px"><div class="between"><strong>${esc(q.title)}</strong><span class="chip ${q.pct >= 80 ? 'ok' : q.pct >= 60 ? 'info' : 'warn'}">${q.pct}%</span></div><div class="muted small">${q.score} من ${q.total} · ${day(q.at)}</div></div>`).join('') : empty('clipboard-check', 'لم تنهِ أي اختبار بعد.')}</div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px">الإتقان لكل درس</h3>
+      <div class="stack">${d.lessonMastery.length ? d.lessonMastery.slice(0, 10).map(l => `<div class="card" style="padding:12px"><div class="between" style="margin-bottom:6px"><span><strong>${esc(l.title)}</strong> <span class="muted small">· ${arCount(l.attempts, 'محاولة', 'محاولتان', 'محاولات', 'محاولة')}</span></span><span class="muted small">${l.pct}%</span></div>${bar(l.pct)}</div>`).join('') : empty('chart-no-axes-combined', 'يظهر إتقانك لكل درس بعد أول اختبار له.')}</div>
+
+      <h3 style="margin:20px 0 12px">نقاط القوة</h3>
+      <div class="stack">${d.strengths.length ? d.strengths.map(t => `<div class="card row" style="gap:10px"><i data-lucide="trending-up" style="color:var(--success)"></i><span style="flex:1">${esc(t.name)} <span class="muted small">· ${esc(t.subject)}</span></span><span class="chip ok">${t.pct}%</span></div>`).join('') : empty('trending-up', 'لا نقاط قوة مؤكدة بعد. تحتاج محاولتين على الأقل في موضوع بنتيجة 80% أو أكثر.')}</div>
+      <h3 style="margin:20px 0 12px">يحتاج مراجعة</h3>
+      <div class="stack">${d.weaknesses.length ? d.weaknesses.map(t => `<div class="card row" style="gap:10px"><i data-lucide="trending-down" style="color:var(--warning)"></i><span style="flex:1">${esc(t.name)} <span class="muted small">· ${esc(t.subject)}</span></span><span class="chip warn">${t.pct}%</span></div>`).join('') : empty('trending-down', 'لا مواضيع تحتاج مراجعة حاليًا.')}</div>
+    </div>
+  </div>
+
+  <h3 style="margin:24px 0 12px">أهدافي</h3>
+  <div class="stack" id="goals">${d.goals.length ? d.goals.map(g => `<div class="card row" style="gap:10px"><input type="checkbox" data-goal="${esc(g.id)}" ${g.done ? 'checked' : ''} aria-label="منجز"><span style="flex:1;${g.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(g.text)}${g.targetDate ? ` <span class="muted small">· حتى ${day(g.targetDate)}</span>` : ''}</span><button class="btn ghost sm" data-del="${esc(g.id)}" aria-label="حذف"><i data-lucide="trash-2"></i></button></div>`).join('') : empty('target', 'لم تضف أهدافًا بعد.')}</div>
+  <form id="goalForm" class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap">
+    <input class="input" name="text" maxlength="300" placeholder="هدف جديد، مثل: أنهي وحدة الجبر" required style="flex:1;min-width:200px">
+    <input class="input" name="date" type="date" aria-label="تاريخ الهدف">
+    <button class="btn sm" type="submit"><i data-lucide="plus"></i> أضف</button>
+  </form>
+
+  <h3 style="margin:24px 0 12px">الإنجازات</h3>
+  <div class="grid c3">${d.achievements.map(a => `<div class="card" style="text-align:center;${a.done ? '' : 'opacity:.5'}"><i data-lucide="${a.done ? 'award' : 'lock'}" style="${a.done ? 'color:var(--warning)' : ''}"></i><div><strong>${a.title}</strong></div><div class="muted small">${a.desc}</div></div>`).join('')}</div>
+  ${d.achievements.some(a => a.done) ? '' : '<p class="muted small" style="margin-top:8px">تُفتح الإنجازات عند حدوثها فعلًا في دراستك.</p>'}`;
+  refreshIcons();
+  app.querySelectorAll('[data-goal]').forEach(el => el.onchange = () => { const g = store.getGoals().find(x => x.id === el.dataset.goal); if (g) { store.saveGoal({ ...g, done: el.checked }); render(); } });
+  app.querySelectorAll('[data-del]').forEach(el => el.onclick = () => { store.deleteGoal(el.dataset.del); render(); });
+  document.getElementById('goalForm').onsubmit = e => { e.preventDefault(); const f = e.target; store.saveGoal({ text: f.text.value.trim(), targetDate: f.date.value || null }); render(); };
+}
+render();
+</script>
+</body>
+</html>

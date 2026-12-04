@@ -49,5 +49,22 @@ store.clearQuizProgress('q-a');
 t('clear only target quiz', store.getQuizProgress('q-a') === null && store.getQuizProgress('q-b') !== null);
 t('progress keys distinct in storage', mem.has('nabiq.quizprog.q-b') && !mem.has('nabiq.quizprog.q-a'));
 
+
+// ---- تقدّم الطالب (المرحلة A) ----
+reset();
+t('progress empty default', store.getProgress().attempts.length === 0 && Object.keys(store.getProgress().lessons).length === 0);
+store.markLesson('l1'); store.markLesson('l1', 'started');
+t('lesson completed never regresses', store.getProgress().lessons.l1.status === 'completed');
+t('markLesson rejects bad status', store.markLesson('l2', 'x') === null);
+store.recordAttempt('q1', 'qq1', true, 2); store.recordAttempt('q1', 'qq2', false);
+t('attempts recorded', store.getProgress().attempts.length === 2 && store.getProgress().attempts[0].correct === true);
+store.saveReviewItem('l1', { dueAt: '2026-12-10' });
+t('review item saved', store.getProgress().review.l1.ease === 2.5);
+const g = store.saveGoal({ text: 'هدف' }); store.saveGoal({ ...g, done: true });
+t('goal upsert', store.getGoals().length === 1 && store.getGoals()[0].done === true);
+store.deleteGoal(g.id); t('goal delete', store.getGoals().length === 0);
+t('existing results untouched by progress', store.getResults().length === 0);
+store.resetAll(); t('resetAll clears progress', store.getProgress().attempts.length === 0);
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

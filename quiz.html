@@ -270,6 +270,8 @@ function runQuiz(quiz, resume) {
         store.addResult({ quizId: quiz.id, attemptId, lessonId: null, topicId, subjectId: quiz.subjectId, score: t.score, total: t.total, answers: [], durationSec });
     } else {
       store.addResult({ quizId: quiz.id, attemptId, lessonId: quiz.lessonId, topicId: quiz.topicId, subjectId: quiz.subjectId, score, total, answers, durationSec });
+      // تقدّم الطالب (المرحلة A): محاولات الأسئلة، وإكمال الدرس = إنهاء اختباره
+      try { answers.forEach(a => a && a.qId && store.recordAttempt(quiz.id, a.qId, a.correct, a.chosen ?? null)); if (quiz.lessonId) store.markLesson(quiz.lessonId, 'completed'); } catch {}
     }
     store.logActivity({ kind: 'quiz', id: quiz.id, title: quiz.title, subject: subjName(quiz.subjectId), score, total, pct });
     const verdict = pct >= 80 ? 'ممتاز — مستوى قوي' : pct >= 60 ? 'جيد — راجع النقاط المشروحة' : 'يحتاج مراجعة — ابدأ بالدرس ثم أعد المحاولة';

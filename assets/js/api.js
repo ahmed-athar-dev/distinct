@@ -114,6 +114,12 @@ export const api = {
   },
 };
 
+// دفع تقدّم الطالب (المرحلة A) إلى /api/progress — صامت، ويفشل بهدوء بلا خادم
+export function pushProgress(payload) {
+  if (!api.loggedIn()) return;
+  api.req('POST', '/api/progress', payload).catch(() => {});
+}
+
 // دفع صامت للمزامنة — لا يعطّل الواجهة أبدًا ويفشل بهدوء دون خادم
 export function pushSilently(payload) {
   if (!api.loggedIn()) return;

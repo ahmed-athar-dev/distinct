@@ -1,7 +1,7 @@
 // طبقة البيانات القابلة للتبديل — LocalAdapter (الإصدار 1)
 // عند الانتقال إلى Supabase: نفّذ نفس الدوال بمحول جديد واستبدل السطر الأخير فقط.
 import { LS } from './config.js';
-import { pushSilently } from './api.js';
+import { pushSilently, pushProgress } from './api.js';
 
 function read(key, fallback) {
   try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
@@ -98,6 +98,51 @@ export const store = {
     if (i >= 0) all.splice(i, 1); else all.push({ ...item, at: new Date().toISOString() });
     write(LS.favs, all);
     return i < 0;
+  },
+
+
+  // ---- تقدّم الطالب (المرحلة A): يُكتب محليًا دائمًا، ويُدفع إلى /api/progress عند تسجيل الدخول ----
+  getProgress() {
+    const p = read(LS.progress, null) || {};
+    return { lessons: p.lessons || {}, attempts: p.attempts || [], review: p.review || {}, goals: p.goals || [] };
+  },
+  markLesson(lessonId, status = 'completed') {
+    if (!lessonId || !['started', 'completed'].includes(status)) return null;
+    const p = this.getProgress(), cur = p.lessons[lessonId];
+    if (cur?.status === 'completed') return cur;
+    const rec = { status, completedAt: status === 'completed' ? new Date().toISOString() : null };
+    p.lessons[lessonId] = rec; write(LS.progress, p);
+    pushProgress({ lesson_progress: [{ lesson_id: lessonId, status, completed_at: rec.completedAt }] });
+    return rec;
+  },
+  recordAttempt(quizId, questionId, correct, chosen = null) {
+    if (!quizId || !questionId) return null;
+    const p = this.getProgress();
+    const a = { id: 'qa-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8), quizId, questionId, correct: !!correct, chosen: chosen == null ? null : String(chosen).slice(0, 200), ts: new Date().toISOString() };
+    p.attempts.push(a); if (p.attempts.length > 2000) p.attempts.splice(0, p.attempts.length - 2000);
+    write(LS.progress, p);
+    pushProgress({ question_attempts: [{ id: a.id, quiz_id: quizId, question_id: questionId, correct: a.correct ? 1 : 0, chosen: a.chosen, ts: a.ts }] });
+    return a;
+  },
+  saveReviewItem(itemId, { dueAt, intervalDays = 1, ease = 2.5, reps = 0 }) {
+    if (!itemId || !dueAt) return null;
+    const p = this.getProgress(); p.review[itemId] = { dueAt, intervalDays, ease, reps }; write(LS.progress, p);
+    pushProgress({ review_queue: [{ item_id: itemId, due_at: dueAt, interval_days: intervalDays, ease, reps }] });
+    return p.review[itemId];
+  },
+  getGoals() { return this.getProgress().goals; },
+  saveGoal(g) {
+    if (!g || !g.text) return null;
+    const p = this.getProgress();
+    const goal = { id: g.id || 'goal-' + Date.now().toString(36), text: String(g.text).slice(0, 300), targetDate: g.targetDate || null, done: !!g.done };
+    const i = p.goals.findIndex(x => x.id === goal.id); if (i >= 0) p.goals[i] = goal; else p.goals.push(goal);
+    write(LS.progress, p);
+    pushProgress({ goals: [{ id: goal.id, text: goal.text, target_date: goal.targetDate, done: goal.done ? 1 : 0 }] });
+    return goal;
+  },
+  deleteGoal(id) {
+    const p = this.getProgress(); p.goals = p.goals.filter(x => x.id !== id); write(LS.progress, p);
+    pushProgress({ goals: [{ id, deleted: true }] });
   },
 
   resetAll() { Object.values(LS).forEach(k => localStorage.removeItem(k)); },

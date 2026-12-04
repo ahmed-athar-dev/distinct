@@ -8,6 +8,7 @@ export const APP = {
 };
 export const LS = {
   profile: 'nabiq.profile',
+  progress: 'nabiq.progress',   // {lessons:{id:{status,completedAt}}, attempts:[], review:{}, goals:[]}
   results: 'nabiq.results',     // [{attempt}]
   planner: 'nabiq.planner',     // {sessions:[], exams:[], goals:[]}
   reports: 'nabiq.reports',     // بلاغات الروابط

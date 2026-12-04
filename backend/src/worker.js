@@ -484,6 +484,69 @@ const routes = {
     await audit(env, u, 'phone', u.email, phone ? 'set' : 'cleared');
     return json(env, { ok: true, user: { ...u, phone: phone || null } });
   },
+  // ---------- تقدّم الطالب (المرحلة A) ----------
+  // كل المسارات خاصة بالمستخدم المسجّل فقط؛ حدود: 50 عنصرًا لكل نوع في الطلب، 200 كتابة/دقيقة، 64KB للجسم.
+  'GET /api/progress': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const [lp, qa, rq, gl] = await Promise.all([
+      env.DB.prepare('SELECT lesson_id, status, completed_at, updated_at FROM lesson_progress WHERE user_id = ? ORDER BY updated_at DESC LIMIT 2000').bind(u.id).all(),
+      env.DB.prepare('SELECT id, quiz_id, question_id, correct, chosen, ts FROM question_attempts WHERE user_id = ? ORDER BY ts DESC LIMIT 1000').bind(u.id).all(),
+      env.DB.prepare('SELECT item_id, due_at, interval_days, ease, reps FROM review_queue WHERE user_id = ? ORDER BY due_at LIMIT 2000').bind(u.id).all(),
+      env.DB.prepare('SELECT id, text, target_date, done FROM goals WHERE user_id = ? LIMIT 200').bind(u.id).all(),
+    ]);
+    return json(env, { lesson_progress: lp.results || [], question_attempts: qa.results || [], review_queue: rq.results || [], goals: gl.results || [] });
+  },
+  'POST /api/progress': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const arr = k => (body[k] === undefined ? [] : Array.isArray(body[k]) ? body[k] : null);
+    const LP = arr('lesson_progress'), QA = arr('question_attempts'), RQ = arr('review_queue'), GL = arr('goals');
+    if (!LP || !QA || !RQ || !GL) return json(env, { error: 'صيغة غير صالحة' }, 400);
+    if ([LP, QA, RQ, GL].some(a => a.length > 50)) return json(env, { error: 'عناصر أكثر من المسموح في الطلب (50)' }, 413);
+    const total = LP.length + QA.length + RQ.length + GL.length;
+    if (!total) return json(env, { error: 'طلب فارغ' }, 400);
+    const since = new Date(Date.now() - 60e3).toISOString().replace('T', ' ').slice(0, 19);
+    const recent = await env.DB.prepare('SELECT (SELECT COUNT(*) FROM question_attempts WHERE user_id = ? AND ts > ?) + (SELECT COUNT(*) FROM lesson_progress WHERE user_id = ? AND updated_at > ?) AS c')
+      .bind(u.id, since, u.id, since).first();
+    if ((recent?.c || 0) + total > 200) return json(env, { error: 'كتابات كثيرة في وقت قصير — أعد المحاولة بعد دقيقة' }, 429);
+    const idOk = v => asStr(v, 100) && !String(v).startsWith('__');
+    const num = (v, lo, hi) => typeof v === 'number' && Number.isFinite(v) && v >= lo && v <= hi;
+    const date = v => v == null || (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}([T ][\d:.]+Z?)?$/.test(v) && v.length <= 30);
+    const stmts = [];
+    for (const x of LP) {
+      if (!x || !idOk(x.lesson_id) || !['started', 'completed'].includes(x.status) || !date(x.completed_at)) return json(env, { error: 'تقدّم درس غير صالح' }, 400);
+      stmts.push(env.DB.prepare(`INSERT INTO lesson_progress (user_id, lesson_id, status, completed_at, updated_at) VALUES (?,?,?,?,datetime('now'))
+        ON CONFLICT(user_id, lesson_id) DO UPDATE SET
+          status = CASE WHEN lesson_progress.status = 'completed' THEN 'completed' ELSE excluded.status END,
+          completed_at = COALESCE(lesson_progress.completed_at, excluded.completed_at), updated_at = excluded.updated_at`)
+        .bind(u.id, x.lesson_id, x.status, x.status === 'completed' ? (x.completed_at || new Date().toISOString()) : null));
+    }
+    for (const x of QA) {
+      if (!x || !idOk(x.id) || !idOk(x.quiz_id) || !idOk(x.question_id) || !(x.correct === 0 || x.correct === 1 || typeof x.correct === 'boolean') || (x.chosen != null && (typeof x.chosen !== 'string' || x.chosen.length > 200)) || !date(x.ts))
+        return json(env, { error: 'محاولة غير صالحة' }, 400);
+      stmts.push(env.DB.prepare(`INSERT OR IGNORE INTO question_attempts (id, user_id, quiz_id, question_id, correct, chosen, ts) VALUES (?,?,?,?,?,?,COALESCE(?, datetime('now')))`)
+        .bind(x.id, u.id, x.quiz_id, x.question_id, x.correct ? 1 : 0, x.chosen ?? null, x.ts ?? null));
+    }
+    for (const x of RQ) {
+      if (!x || !idOk(x.item_id) || typeof x.due_at !== 'string' || !date(x.due_at) || !num(x.interval_days, 0, 3650) || !num(x.ease, 1.3, 4) || !Number.isInteger(x.reps) || x.reps < 0 || x.reps > 10000)
+        return json(env, { error: 'عنصر مراجعة غير صالح' }, 400);
+      stmts.push(env.DB.prepare(`INSERT INTO review_queue (user_id, item_id, due_at, interval_days, ease, reps) VALUES (?,?,?,?,?,?)
+        ON CONFLICT(user_id, item_id) DO UPDATE SET due_at=excluded.due_at, interval_days=excluded.interval_days, ease=excluded.ease, reps=excluded.reps`)
+        .bind(u.id, x.item_id, x.due_at, x.interval_days, x.ease, x.reps));
+    }
+    for (const x of GL) {
+      if (!x || !idOk(x.id) || !date(x.target_date)) return json(env, { error: 'هدف غير صالح' }, 400);
+      if (x.deleted === true) { stmts.push(env.DB.prepare('DELETE FROM goals WHERE user_id = ? AND id = ?').bind(u.id, x.id)); continue; }
+      if (!asStr(x.text, 300)) return json(env, { error: 'نص الهدف غير صالح' }, 400);
+      stmts.push(env.DB.prepare(`INSERT INTO goals (id, user_id, text, target_date, done) VALUES (?,?,?,?,?)
+        ON CONFLICT(user_id, id) DO UPDATE SET text=excluded.text, target_date=excluded.target_date, done=excluded.done`)
+        .bind(x.id, u.id, x.text, x.target_date ?? null, x.done ? 1 : 0));
+    }
+    if (env.DB.batch) await env.DB.batch(stmts); else for (const st of stmts) await st.run();
+    return json(env, { ok: true, written: total });
+  },
   'GET /api/sync': async (request, env) => {
     const u = await getUser(request, env);
     if (!u) return json(env, { error: 'غير مسجل' }, 401);
