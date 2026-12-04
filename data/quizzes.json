@@ -160975,6 +160975,810 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-med-ph-homeo",
+      "lessonId": "les-med-ph-homeo",
+      "topicId": "top-med-ph1-1",
+      "subjectId": "subj-med-phys1",
+      "title": "اختبار: الاتزان الداخلي والتغذية الراجعة",
+      "questions": [
+        {
+          "id": "medph111",
+          "type": "mcq",
+          "body": "التغذية الراجعة السلبية:",
+          "choices": [
+            "تعيد المتغير نحو نقطة الضبط",
+            "تضخم التغير دائماً",
+            "لا أثر لها",
+            "تلغي الاستتباب"
+          ],
+          "answer": 0,
+          "explain": "هي الآلية الأكثر شيوعاً للتحكم.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph112",
+          "type": "mcq",
+          "body": "التعرق عند ارتفاع الحرارة مثال على:",
+          "choices": [
+            "تغذية سلبية",
+            "تغذية إيجابية",
+            "لا شيء",
+            "نقص حركي"
+          ],
+          "answer": 0,
+          "explain": "يخفض الحرارة فتعود للضبط.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph113",
+          "type": "tf",
+          "body": "الولادة مثال على تغذية راجعة إيجابية.",
+          "answer": true,
+          "explain": "تتضخم التقلصات حتى تتم.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph114",
+          "type": "mcq",
+          "body": "مكونات دارة التحكم:",
+          "choices": [
+            "مستقبل ومركز ومنفذ",
+            "خلية فقط",
+            "دم فقط",
+            "عظم"
+          ],
+          "answer": 0,
+          "explain": "ثلاثة عناصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph115",
+          "type": "written",
+          "body": "ما الاستتباب ولماذا هو مهم؟",
+          "modelAnswer": "ثبات البيئة الداخلية كالحرارة والسكر والحموضة ضمن حدود ضيقة، وهو ضروري لعمل الخلايا والإنزيمات بشكل سليم.",
+          "explain": "الخلايا تعمل في نطاق ضيق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-ph-trans",
+      "lessonId": "les-med-ph-trans",
+      "topicId": "top-med-ph1-1",
+      "subjectId": "subj-med-phys1",
+      "title": "اختبار: النقل عبر غشاء الخلية",
+      "questions": [
+        {
+          "id": "medph121",
+          "type": "mcq",
+          "body": "النقل النشط يحتاج إلى:",
+          "choices": [
+            "ATP",
+            "لا شيء",
+            "ضوء",
+            "تبريد"
+          ],
+          "answer": 0,
+          "explain": "لأنه عكس التدرج.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph122",
+          "type": "mcq",
+          "body": "مضخة Na/K تخرج من الخلية:",
+          "choices": [
+            "3 صوديوم",
+            "2 صوديوم",
+            "3 بوتاسيوم",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "تخرج 3 وتدخل 2 بوتاسيوم.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph123",
+          "type": "tf",
+          "body": "التناضح هو حركة الماء عبر غشاء.",
+          "answer": true,
+          "explain": "نحو التركيز الأعلى للذائبات.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph124",
+          "type": "mcq",
+          "body": "الانتشار البسيط يتم:",
+          "choices": [
+            "من الأعلى تركيزاً للأقل",
+            "عكس التدرج",
+            "بطاقة ATP",
+            "بلا غشاء"
+          ],
+          "answer": 0,
+          "explain": "حسب تدرج التركيز.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph125",
+          "type": "written",
+          "body": "ما الفرق بين النقل السلبي والنشط؟",
+          "modelAnswer": "السلبي يتبع تدرج التركيز دون طاقة، والنشط يعاكسه ويستهلك ATP.",
+          "explain": "الفرق في الطاقة والاتجاه.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-ph-ap",
+      "lessonId": "les-med-ph-ap",
+      "topicId": "top-med-ph1-1",
+      "subjectId": "subj-med-phys1",
+      "title": "اختبار: جهد الغشاء وجهد الفعل",
+      "questions": [
+        {
+          "id": "medph131",
+          "type": "mcq",
+          "body": "جهد الراحة للخلية العصبية تقريباً:",
+          "choices": [
+            "-70 mV",
+            "+70 mV",
+            "0",
+            "-20 mV"
+          ],
+          "answer": 0,
+          "explain": "قيمة مرجعية تقريبية.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph132",
+          "type": "mcq",
+          "body": "السبب في زوال الاستقطاب:",
+          "choices": [
+            "دخول Na+",
+            "خروج Na+ فقط",
+            "دخول K+",
+            "ماء"
+          ],
+          "answer": 0,
+          "explain": "تنفتح قنوات الصوديوم.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph133",
+          "type": "tf",
+          "body": "جهد الفعل يتبع مبدأ الكل أو لا شيء.",
+          "answer": true,
+          "explain": "عند بلوغ العتبة ينشأ كاملاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph134",
+          "type": "mcq",
+          "body": "إعادة الاستقطاب سببها:",
+          "choices": [
+            "خروج K+",
+            "دخول Na+",
+            "دخول Ca",
+            "توقف الدم"
+          ],
+          "answer": 0,
+          "explain": "خروج البوتاسيوم يعيد السلبية.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph135",
+          "type": "written",
+          "body": "لماذا لا ينشأ جهد فعل عند تنبيه أضعف من العتبة؟",
+          "modelAnswer": "لأن قنوات الصوديوم المعتمدة على الجهد لا تنفتح بالقدر الكافي لتغذية الصعود الذاتي، فيعود الجهد للراحة.",
+          "explain": "العتبة شرط للانفتاح الكافي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-ph-musc",
+      "lessonId": "les-med-ph-musc",
+      "topicId": "top-med-ph1-2",
+      "subjectId": "subj-med-phys1",
+      "title": "اختبار: آلية انقباض العضلة الهيكلية",
+      "questions": [
+        {
+          "id": "medph141",
+          "type": "mcq",
+          "body": "الأيون المحرر الذي يبدأ الانقباض:",
+          "choices": [
+            "Ca2+",
+            "Na+",
+            "Cl-",
+            "Fe"
+          ],
+          "answer": 0,
+          "explain": "يرتبط بالتروبونين.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph142",
+          "type": "mcq",
+          "body": "الخيط السميك:",
+          "choices": [
+            "الميوسين",
+            "الأكتين",
+            "الكولاجين",
+            "الدم"
+          ],
+          "answer": 0,
+          "explain": "له رؤوس تشكل الجسور.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph143",
+          "type": "tf",
+          "body": "تقصر القسيمة أثناء الانقباض.",
+          "answer": true,
+          "explain": "تنزلق الخيوط فتقترب الخطوط Z.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph144",
+          "type": "mcq",
+          "body": "ATP يلزم ل:",
+          "choices": [
+            "حركة الجسور وإفلاتها",
+            "تلوين العضلة",
+            "تشكيل العظم",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "يحرر الرأس من الأكتين.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph145",
+          "type": "written",
+          "body": "اشرح نظرية الخيوط المنزلقة بإيجاز.",
+          "modelAnswer": "ينزلق الأكتين فوق الميوسين بفعل جسور الميوسين فتقصر القسيمة دون أن تتغير أطوال الخيوط.",
+          "explain": "الانزلاق هو أساس الانقباض.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-ph-blood",
+      "lessonId": "les-med-ph-blood",
+      "topicId": "top-med-ph1-2",
+      "subjectId": "subj-med-phys1",
+      "title": "اختبار: مكونات الدم ووظائفه",
+      "questions": [
+        {
+          "id": "medph151",
+          "type": "mcq",
+          "body": "الكريات الحمراء تنقل:",
+          "choices": [
+            "الأكسجين",
+            "الأجسام المضادة فقط",
+            "الحرارة فقط",
+            "الغذاء"
+          ],
+          "answer": 0,
+          "explain": "بواسطة الهيموغلوبين.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph152",
+          "type": "mcq",
+          "body": "الصفائح الدموية تشارك في:",
+          "choices": [
+            "التخثر",
+            "نقل الأكسجين",
+            "الهضم",
+            "البصر"
+          ],
+          "answer": 0,
+          "explain": "تسد الجروح.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph153",
+          "type": "tf",
+          "body": "نسبة البلازما من حجم الدم نحو 55%.",
+          "answer": true,
+          "explain": "قيمة مرجعية.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph154",
+          "type": "mcq",
+          "body": "الكريات البيضاء وظيفتها:",
+          "choices": [
+            "الدفاع المناعي",
+            "نقل أكسجين",
+            "تخثر",
+            "هضم"
+          ],
+          "answer": 0,
+          "explain": "تحارب العدوى.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph155",
+          "type": "written",
+          "body": "اذكر ثلاثة مكونات للدم ووظيفة كل منها.",
+          "modelAnswer": "الكريات الحمراء لنقل الأكسجين، والبيضاء للدفاع، والصفائح للتخثر، والبلازما لنقل المواد.",
+          "explain": "تنوع المكونات يخدم وظائف متعددة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-med-ph-co",
+      "lessonId": "les-med-ph-co",
+      "topicId": "top-med-ph1-2",
+      "subjectId": "subj-med-phys1",
+      "title": "اختبار: القلب والنتاج القلبي",
+      "questions": [
+        {
+          "id": "medph161",
+          "type": "mcq",
+          "body": "CO تساوي:",
+          "choices": [
+            "HR × SV",
+            "HR + SV",
+            "HR ÷ SV",
+            "SV فقط"
+          ],
+          "answer": 0,
+          "explain": "نبض × حجم الضربة.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph162",
+          "type": "mcq",
+          "body": "نبض 70 وحجم ضربة 70 مل ينتج:",
+          "choices": [
+            "4.9 لتر/د",
+            "7 لتر/د",
+            "0.49 لتر/د",
+            "49 لتر/د"
+          ],
+          "answer": 0,
+          "explain": "4900 مل = 4.9 لتر.",
+          "difficulty": 2
+        },
+        {
+          "id": "medph163",
+          "type": "tf",
+          "body": "للقلب أربع حجرات.",
+          "answer": true,
+          "explain": "أذينان وبطينان.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph164",
+          "type": "mcq",
+          "body": "وظيفة الصمامات:",
+          "choices": [
+            "منع رجوع الدم",
+            "تخزين",
+            "تحويل الدم لسائل",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "توجه الجريان باتجاه واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "medph165",
+          "type": "written",
+          "body": "احسب النتاج القلبي لنبض 80 وحجم ضربة 60 مل.",
+          "modelAnswer": "80 × 60 = 4800 مل/د أي 4.8 لتر/د.",
+          "explain": "تطبيق مباشر للمعادلة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-db-model",
+      "lessonId": "les-ucas-db-model",
+      "topicId": "top-ucas-db-1",
+      "subjectId": "subj-ucas-comp2313",
+      "title": "اختبار: النموذج العلائقي والمفاتيح",
+      "questions": [
+        {
+          "id": "ucdb11",
+          "type": "mcq",
+          "body": "المفتاح الأساسي يتميز بأنه:",
+          "choices": [
+            "فريد لكل صف",
+            "يتكرر",
+            "فارغ دائماً",
+            "نصي فقط"
+          ],
+          "answer": 0,
+          "explain": "يحدد السجل.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb12",
+          "type": "mcq",
+          "body": "المفتاح الأجنبي يستخدم لـ:",
+          "choices": [
+            "ربط جدولين",
+            "حذف جدول",
+            "تشفير",
+            "ترتيب"
+          ],
+          "answer": 0,
+          "explain": "يشير إلى مفتاح في جدول آخر.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb13",
+          "type": "tf",
+          "body": "الصف في الجدول يسمى أيضاً سجلاً.",
+          "answer": true,
+          "explain": "السجل صف كامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb14",
+          "type": "mcq",
+          "body": "من وظائف DBMS:",
+          "choices": [
+            "إدارة التخزين والاستعلام",
+            "طباعة فقط",
+            "تصميم أجهزة",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "يدير الوصول للبيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb15",
+          "type": "written",
+          "body": "لماذا نستخدم مفتاحاً أجنبياً؟",
+          "modelAnswer": "لربط السجلات بين الجداول دون تكرار البيانات ولضمان أن القيمة المشار إليها موجودة فعلاً.",
+          "explain": "يحفظ سلامة الارتباط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-db-er",
+      "lessonId": "les-ucas-db-er",
+      "topicId": "top-ucas-db-1",
+      "subjectId": "subj-ucas-comp2313",
+      "title": "اختبار: تصميم المخطط: الكيانات والعلاقات",
+      "questions": [
+        {
+          "id": "ucdb21",
+          "type": "mcq",
+          "body": "علاقة طالب ومقرر نوعها:",
+          "choices": [
+            "متعدد لمتعدد",
+            "واحد لواحد فقط",
+            "لا علاقة",
+            "واحد لمتعدد فقط"
+          ],
+          "answer": 0,
+          "explain": "الطالب يسجل مقررات والمقرر فيه طلاب.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb22",
+          "type": "mcq",
+          "body": "تحل علاقة M:N بـ:",
+          "choices": [
+            "جدول وسيط",
+            "عمود واحد",
+            "حذف",
+            "ترتيب"
+          ],
+          "answer": 0,
+          "explain": "جدول بمفتاحين أجنبيين.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb23",
+          "type": "tf",
+          "body": "في علاقة 1:N نضع المفتاح الأجنبي في جانب N.",
+          "answer": true,
+          "explain": "مثل dept_id في الطلاب.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdb24",
+          "type": "mcq",
+          "body": "الكيان مثل:",
+          "choices": [
+            "طالب",
+            "سطر طباعة",
+            "لون",
+            "شاشة"
+          ],
+          "answer": 0,
+          "explain": "شيء نخزن بياناته.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb25",
+          "type": "written",
+          "body": "ارسم بكلمات علاقة بين الأستاذ والمقرر (أستاذ يدرس عدة مقررات ولكل مقرر أستاذ واحد).",
+          "modelAnswer": "علاقة 1:N، فنضع instructor_id كمفتاح أجنبي في جدول المقررات.",
+          "explain": "المفتاح الأجنبي في جانب المتعدد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-db-norm",
+      "lessonId": "les-ucas-db-norm",
+      "topicId": "top-ucas-db-1",
+      "subjectId": "subj-ucas-comp2313",
+      "title": "اختبار: التطبيع",
+      "questions": [
+        {
+          "id": "ucdb31",
+          "type": "mcq",
+          "body": "1NF تتطلب:",
+          "choices": [
+            "قيماً ذرية في كل خلية",
+            "مفتاحاً أجنبياً",
+            "فهرساً",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "خلية بقيمة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb32",
+          "type": "mcq",
+          "body": "الاعتماد المتعدي يعالج في:",
+          "choices": [
+            "3NF",
+            "1NF",
+            "لا شيء",
+            "4NF فقط"
+          ],
+          "answer": 0,
+          "explain": "الصيغة الثالثة.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdb33",
+          "type": "tf",
+          "body": "التطبيع يقلل التكرار.",
+          "answer": true,
+          "explain": "تقليل التكرار هو الهدف الأساسي من التطبيع.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb34",
+          "type": "mcq",
+          "body": "عمود \"0591,0592\" يخالف:",
+          "choices": [
+            "1NF",
+            "3NF فقط",
+            "لا شيء",
+            "المفتاح"
+          ],
+          "answer": 0,
+          "explain": "القيمة ليست ذرية.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdb35",
+          "type": "written",
+          "body": "لماذا يسبب تكرار مدينة العميل في كل طلب مشكلة؟",
+          "modelAnswer": "لأن تحديثها يتطلب تعديل صفوف كثيرة وقد يحدث تناقض إن نسي صف، فنخزنها مرة واحدة في جدول العملاء.",
+          "explain": "شذوذ التحديث.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-db-select",
+      "lessonId": "les-ucas-db-select",
+      "topicId": "top-ucas-db-2",
+      "subjectId": "subj-ucas-comp2313",
+      "title": "اختبار: الاستعلام بـ SELECT",
+      "questions": [
+        {
+          "id": "ucdb41",
+          "type": "mcq",
+          "body": "لترشيح الصفوف قبل التجميع نستخدم:",
+          "choices": [
+            "WHERE",
+            "HAVING",
+            "GROUP",
+            "ORDER"
+          ],
+          "answer": 0,
+          "explain": "WHERE قبل التجميع.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdb42",
+          "type": "mcq",
+          "body": "متوسط 80 و60 و90:",
+          "choices": [
+            "76.67",
+            "80",
+            "70",
+            "75"
+          ],
+          "answer": 0,
+          "explain": "230 ÷ 3 = 76.67.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdb43",
+          "type": "tf",
+          "body": "HAVING يرشح المجموعات.",
+          "answer": true,
+          "explain": "بعد GROUP BY.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdb44",
+          "type": "mcq",
+          "body": "ORDER BY يفيد في:",
+          "choices": [
+            "ترتيب النتيجة",
+            "حذف",
+            "إنشاء جدول",
+            "تشفير"
+          ],
+          "answer": 0,
+          "explain": "يرتب الصفوف.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb45",
+          "type": "written",
+          "body": "ما الفرق بين WHERE وHAVING؟",
+          "modelAnswer": "WHERE يرشح الصفوف قبل التجميع، وHAVING يرشح المجموعات الناتجة بعده وغالباً بشرط على دالة مجمعة.",
+          "explain": "الترتيب هو الفرق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-db-join",
+      "lessonId": "les-ucas-db-join",
+      "topicId": "top-ucas-db-2",
+      "subjectId": "subj-ucas-comp2313",
+      "title": "اختبار: الربط JOIN وتعديل البيانات",
+      "questions": [
+        {
+          "id": "ucdb51",
+          "type": "mcq",
+          "body": "INNER JOIN في المثال يعيد:",
+          "choices": [
+            "صفين",
+            "3 صفوف",
+            "صفاً",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "عمر بلا قسم مطابق.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdb52",
+          "type": "mcq",
+          "body": "LEFT JOIN في المثال يعيد:",
+          "choices": [
+            "3 صفوف",
+            "صفين",
+            "صفاً",
+            "4 صفوف"
+          ],
+          "answer": 0,
+          "explain": "كل صفوف جدول الطلاب.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdb53",
+          "type": "tf",
+          "body": "UPDATE بدون WHERE يغير كل الصفوف.",
+          "answer": true,
+          "explain": "هذا خطر شائع.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb54",
+          "type": "mcq",
+          "body": "INSERT تستخدم لـ:",
+          "choices": [
+            "إضافة صف",
+            "حذف",
+            "تغيير نوع",
+            "فهرسة"
+          ],
+          "answer": 0,
+          "explain": "تضيف سجلاً جديداً.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb55",
+          "type": "written",
+          "body": "متى تستخدم LEFT JOIN بدل INNER JOIN؟",
+          "modelAnswer": "عندما نريد كل صفوف الجدول الأيسر حتى التي لا مقابل لها في الأيمن، مثل عرض كل الطلاب مع أقسامهم إن وجدت.",
+          "explain": "يحفظ الصفوف غير المتطابقة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-db-tx",
+      "lessonId": "les-ucas-db-tx",
+      "topicId": "top-ucas-db-2",
+      "subjectId": "subj-ucas-comp2313",
+      "title": "اختبار: المعاملات وخصائص ACID",
+      "questions": [
+        {
+          "id": "ucdb61",
+          "type": "mcq",
+          "body": "الحرف A في ACID يعني:",
+          "choices": [
+            "الذرية",
+            "الإضافة",
+            "التحليل",
+            "الفهرس"
+          ],
+          "answer": 0,
+          "explain": "كل أو لا شيء.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb62",
+          "type": "mcq",
+          "body": "ROLLBACK تفعل:",
+          "choices": [
+            "تلغي التغييرات",
+            "تثبتها",
+            "تنشئ جدولاً",
+            "تحذف قاعدة"
+          ],
+          "answer": 0,
+          "explain": "تعيد الحالة السابقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb63",
+          "type": "tf",
+          "body": "الاستمرارية تعني بقاء النتائج المثبتة بعد الأعطال.",
+          "answer": true,
+          "explain": "هذه Durability.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb64",
+          "type": "mcq",
+          "body": "تحويل مالي يحتاج:",
+          "choices": [
+            "معاملة",
+            "استعلاماً واحداً فقط",
+            "لا شيء",
+            "فهرساً"
+          ],
+          "answer": 0,
+          "explain": "الخصم والإضافة معاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdb65",
+          "type": "written",
+          "body": "اشرح الذرية بمثال.",
+          "modelAnswer": "في تحويل مبلغ إن نجح الخصم وفشلت الإضافة تُلغى العملية كلها حتى لا يختفي المبلغ، فإما تنجح الخطوتان أو لا ينفذ شيء.",
+          "explain": "الذرية تمنع الحالات المعلقة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
