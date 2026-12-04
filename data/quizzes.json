@@ -147490,6 +147490,676 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-parab5-jumla-is",
+      "lessonId": "les-parab5-jumla-is",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: الجملة الاسمية",
+      "questions": [
+        {
+          "id": "q5a11",
+          "type": "mcq",
+          "body": "الجملة الاسمية تبدأ بـ:",
+          "choices": [
+            "عدد",
+            "اسم",
+            "فعل",
+            "حرف"
+          ],
+          "answer": 1,
+          "explain": "تبدأ باسم.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a12",
+          "type": "mcq",
+          "body": "في جملة \"العلمُ نورٌ\" المبتدأ هو:",
+          "choices": [
+            "لا مبتدأ",
+            "الجملة كلها",
+            "العلمُ",
+            "نورٌ"
+          ],
+          "answer": 2,
+          "explain": "الاسم الأول.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a13",
+          "type": "mcq",
+          "body": "ركنا الجملة الاسمية هما:",
+          "choices": [
+            "المبتدأ والخبر",
+            "الحرف والاسم",
+            "الخبر والمفعول",
+            "الفعل والفاعل"
+          ],
+          "answer": 0,
+          "explain": "مبتدأ وخبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a14",
+          "type": "tf",
+          "body": "الحديقةُ واسعةٌ جملة اسمية.",
+          "answer": true,
+          "explain": "تبدأ باسم.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a15",
+          "type": "written",
+          "body": "كوّن جملة اسمية وحدد مبتدأها وخبرها.",
+          "modelAnswer": "الكتابُ مفيدٌ: الكتاب مبتدأ، مفيد خبر.",
+          "explain": "اسم + خبر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-jumla-fi",
+      "lessonId": "les-parab5-jumla-fi",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: الجملة الفعلية",
+      "questions": [
+        {
+          "id": "q5a21",
+          "type": "mcq",
+          "body": "الجملة الفعلية تبدأ بـ:",
+          "choices": [
+            "حرف جر",
+            "ضمير",
+            "اسم",
+            "فعل"
+          ],
+          "answer": 3,
+          "explain": "تبدأ بفعل.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a22",
+          "type": "mcq",
+          "body": "في \"كتبَ الطالبُ الدرسَ\" الفاعل هو:",
+          "choices": [
+            "الدرسَ",
+            "الطالبُ",
+            "لا فاعل",
+            "كتبَ"
+          ],
+          "answer": 1,
+          "explain": "من قام بالفعل.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a23",
+          "type": "mcq",
+          "body": "أي جملة فعلية؟",
+          "choices": [
+            "يلعبُ الأولادُ",
+            "العلمُ نورٌ",
+            "الجوُّ صحوٌ",
+            "الحديقةُ جميلةٌ"
+          ],
+          "answer": 0,
+          "explain": "تبدأ بفعل يلعب.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a24",
+          "type": "tf",
+          "body": "قرأتُ القصةَ جملة فعلية.",
+          "answer": true,
+          "explain": "تبدأ بفعل.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a25",
+          "type": "written",
+          "body": "حوّل الجملة الاسمية \"الحديقةُ جميلةٌ\" إلى جملة فعلية.",
+          "modelAnswer": "تبدو الحديقةُ جميلةً. (جملة تبدأ بفعل)",
+          "explain": "ابدأ بفعل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-azmina",
+      "lessonId": "les-parab5-azmina",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: أقسام الفعل من حيث الزمن",
+      "questions": [
+        {
+          "id": "q5a31",
+          "type": "mcq",
+          "body": "\"كتبَ\" فعل:",
+          "choices": [
+            "مضارع",
+            "أمر",
+            "اسم",
+            "ماضٍ"
+          ],
+          "answer": 3,
+          "explain": "حدث انتهى.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a32",
+          "type": "mcq",
+          "body": "\"تقرأُ\" فعل:",
+          "choices": [
+            "جامد",
+            "أمر",
+            "مضارع",
+            "ماضٍ"
+          ],
+          "answer": 2,
+          "explain": "يبدأ بحرف من أنيت.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a33",
+          "type": "mcq",
+          "body": "أي فعل أمر؟",
+          "choices": [
+            "احترمَ",
+            "يحترمُ",
+            "احترمْ والديك",
+            "الاحترام"
+          ],
+          "answer": 2,
+          "explain": "طلب القيام بالفعل.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a34",
+          "type": "tf",
+          "body": "الفعل المضارع يبدأ بأحد حروف أنيت.",
+          "answer": true,
+          "explain": "أ، ن، ي، ت.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a35",
+          "type": "written",
+          "body": "أعط مثالًا لكل قسم من أقسام الفعل.",
+          "modelAnswer": "ماضٍ: شربَ الماءَ. مضارع: يشربُ الماءَ. أمر: اشربْ الماءَ.",
+          "explain": "ثلاثة أقسام.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-lam",
+      "lessonId": "les-parab5-lam",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: اللام الشمسية واللام القمرية",
+      "questions": [
+        {
+          "id": "q5a41",
+          "type": "mcq",
+          "body": "في \"الشَّمس\" لام التعريف:",
+          "choices": [
+            "قمرية",
+            "شمسية",
+            "زائدة",
+            "زائدة لفظًا"
+          ],
+          "answer": 1,
+          "explain": "لا تلفظ والشين مشددة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a42",
+          "type": "mcq",
+          "body": "في \"الكتاب\" لام التعريف:",
+          "choices": [
+            "شمسية",
+            "قمرية",
+            "ساكنة",
+            "محذوفة"
+          ],
+          "answer": 1,
+          "explain": "تلفظ واضحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a43",
+          "type": "mcq",
+          "body": "أي كلمة لامها شمسية؟",
+          "choices": [
+            "البيت",
+            "الجبل",
+            "القلم",
+            "النَّهر"
+          ],
+          "answer": 3,
+          "explain": "النون من حروف الشمسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a44",
+          "type": "tf",
+          "body": "اللام القمرية تكتب وتلفظ.",
+          "answer": true,
+          "explain": "تعريف اللام القمرية: تُلفظ واضحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a45",
+          "type": "written",
+          "body": "صنّف: الورد، الشجر، القمر، النور إلى شمسية أو قمرية.",
+          "modelAnswer": "شمسية: الوردُ (الوَرْد خطأ - الصواب الوَرد قمرية)، الشَّجر شمسية، القمر قمرية، النُّور شمسية. الصواب: الوَرد قمرية، الشَّجر شمسية.",
+          "explain": "الشين والنون شمسيتان والواو والقاف قمريتان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-asm",
+      "lessonId": "les-parab5-asm",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: أنواع الاسم: العلم والضمير",
+      "questions": [
+        {
+          "id": "q5a51",
+          "type": "mcq",
+          "body": "\"نابلس\" اسم:",
+          "choices": [
+            "ضمير",
+            "علم",
+            "فعل",
+            "حرف"
+          ],
+          "answer": 1,
+          "explain": "مدينة معينة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a52",
+          "type": "mcq",
+          "body": "أي كلمة ضمير؟",
+          "choices": [
+            "مدرسة",
+            "يلعب",
+            "كتاب",
+            "نحن"
+          ],
+          "answer": 3,
+          "explain": "ضمير متكلم جمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a53",
+          "type": "mcq",
+          "body": "\"هي\" ضمير للـ:",
+          "choices": [
+            "غائب",
+            "متكلم",
+            "مخاطب",
+            "مثنى"
+          ],
+          "answer": 0,
+          "explain": "ضمير غائب مؤنث.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a54",
+          "type": "tf",
+          "body": "فلسطين اسم علم.",
+          "answer": true,
+          "explain": "مكان معين.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a55",
+          "type": "written",
+          "body": "اكتب جملة فيها اسم علم وجملة فيها ضمير.",
+          "modelAnswer": "زارَ محمدٌ الخليلَ. هو يحبُّ مدينتَه.",
+          "explain": "علم + ضمير.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-i3rab",
+      "lessonId": "les-parab5-i3rab",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: علامات الإعراب الأصلية",
+      "questions": [
+        {
+          "id": "q5a61",
+          "type": "mcq",
+          "body": "علامة الرفع الأصلية:",
+          "choices": [
+            "الفتحة",
+            "الكسرة",
+            "الضمة",
+            "السكون"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: الضمة. الضمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a62",
+          "type": "mcq",
+          "body": "علامة النصب الأصلية:",
+          "choices": [
+            "الشدة",
+            "الكسرة",
+            "الضمة",
+            "الفتحة"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: الفتحة. الفتحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a63",
+          "type": "mcq",
+          "body": "في \"ذهبتُ إلى المدرسةِ\" كلمة المدرسةِ:",
+          "choices": [
+            "مجزومة",
+            "منصوبة",
+            "مجرورة",
+            "مرفوعة"
+          ],
+          "answer": 2,
+          "explain": "بعد حرف الجر.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a64",
+          "type": "tf",
+          "body": "السكون علامة الجزم الأصلية.",
+          "answer": true,
+          "explain": "مثال: لم يكتبْ مجزوم بالسكون.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a65",
+          "type": "written",
+          "body": "أعرب آخر كل كلمة: يقرأُ الطالبُ الكتابَ في المكتبةِ.",
+          "modelAnswer": "الطالبُ: مرفوع بالضمة. الكتابَ: منصوب بالفتحة. المكتبةِ: مجرور بالكسرة.",
+          "explain": "ضمة فتحة كسرة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-taa",
+      "lessonId": "les-parab5-taa",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: الإملاء: التاء المربوطة والتاء المفتوحة",
+      "questions": [
+        {
+          "id": "q5a71",
+          "type": "mcq",
+          "body": "كلمة \"مدرسة\" تنتهي بـ:",
+          "choices": [
+            "تاء مفتوحة",
+            "ألف",
+            "هاء",
+            "تاء مربوطة"
+          ],
+          "answer": 3,
+          "explain": "اسم ينتهي بـ ة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a72",
+          "type": "mcq",
+          "body": "كلمة \"كتبتْ\" تنتهي بـ:",
+          "choices": [
+            "هاء",
+            "تاء مفتوحة",
+            "نون",
+            "تاء مربوطة"
+          ],
+          "answer": 1,
+          "explain": "فعل ينتهي بـ ت.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a73",
+          "type": "mcq",
+          "body": "عند الوقف على \"شجرة\" ننطقها:",
+          "choices": [
+            "شجر",
+            "شجرت",
+            "شجرة كما هي",
+            "شجره"
+          ],
+          "answer": 3,
+          "explain": "ة عند الوقف هاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a74",
+          "type": "tf",
+          "body": "بنتٌ تكتب بالتاء المفتوحة.",
+          "answer": true,
+          "explain": "من المستثنيات.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a75",
+          "type": "written",
+          "body": "اكتب جملة فيها تاء مربوطة وأخرى فيها تاء مفتوحة.",
+          "modelAnswer": "الزهرةُ جميلةٌ. رسمتْ أختي لوحةً.",
+          "explain": "ة للاسم وت للفعل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-noon",
+      "lessonId": "les-parab5-noon",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: الإملاء: النون والتنوين",
+      "questions": [
+        {
+          "id": "q5a81",
+          "type": "mcq",
+          "body": "التنوين هو:",
+          "choices": [
+            "حرف مد",
+            "نون ساكنة زائدة",
+            "همزة",
+            "شدة"
+          ],
+          "answer": 1,
+          "explain": "نون لا تكتب حرفًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a82",
+          "type": "mcq",
+          "body": "الألف تزاد مع تنوين:",
+          "choices": [
+            "الكسر",
+            "السكون",
+            "الضم",
+            "الفتح"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: الفتح. كتابًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a83",
+          "type": "mcq",
+          "body": "أي كتابة صحيحة؟",
+          "choices": [
+            "قلمٌ",
+            "قلُم",
+            "قلمًاٌ",
+            "قلمٌن"
+          ],
+          "answer": 0,
+          "explain": "قلمٌ بتنوين الضم.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a84",
+          "type": "tf",
+          "body": "نقول كتابًا بالألف مع تنوين الفتح.",
+          "answer": true,
+          "explain": "قاعدة الألف.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a85",
+          "type": "written",
+          "body": "اكتب كلمة \"بستان\" بالتنوينات الثلاثة.",
+          "modelAnswer": "بستانٌ، بستانًا، بستانٍ.",
+          "explain": "ضم فتح كسر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-alif",
+      "lessonId": "les-parab5-alif",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: الإملاء: الألف في أول الكلمة",
+      "questions": [
+        {
+          "id": "q5a91",
+          "type": "mcq",
+          "body": "\"أحمد\" تبدأ بهمزة:",
+          "choices": [
+            "مد",
+            "قطع",
+            "وصل",
+            "لين"
+          ],
+          "answer": 1,
+          "explain": "تنطق دائمًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a92",
+          "type": "mcq",
+          "body": "في \"الكتاب\" همزة الـ (ال):",
+          "choices": [
+            "وصل",
+            "مفتوحة",
+            "مدغمة",
+            "قطع"
+          ],
+          "answer": 0,
+          "explain": "تسقط: والكتاب.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a93",
+          "type": "mcq",
+          "body": "أي كلمة تبدأ بهمزة قطع؟",
+          "choices": [
+            "أسد",
+            "استمع",
+            "القلم",
+            "اقرأ"
+          ],
+          "answer": 0,
+          "explain": "أسد تنطق الهمزة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a94",
+          "type": "tf",
+          "body": "همزة الوصل تنطق إذا بدأنا بها الكلام.",
+          "answer": true,
+          "explain": "تنطق عند البدء.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a95",
+          "type": "written",
+          "body": "حدد نوع الهمزة في: إيمان، اكتب، العلم.",
+          "modelAnswer": "إيمان: همزة قطع. اكتب: همزة وصل. العلم: همزة وصل.",
+          "explain": "قطع تنطق دائمًا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab5-huroof",
+      "lessonId": "les-parab5-huroof",
+      "topicId": "top-parab5-grammar",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: دخول حروف الجر والواو والفاء على الاسم المعرف بـ (ال)",
+      "questions": [
+        {
+          "id": "q5a101",
+          "type": "mcq",
+          "body": "أي تركيب صحيح؟",
+          "choices": [
+            "بـ الـ قلم منفصلة",
+            "قلم ال ب",
+            "بالقلمِ",
+            "ال ب القلم"
+          ],
+          "answer": 2,
+          "explain": "ب + ال + قلم.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a102",
+          "type": "mcq",
+          "body": "في \"وكالبيتِ\" الترتيب:",
+          "choices": [
+            "واو + اسم فقط",
+            "واو + كاف + ال + اسم",
+            "ال + واو + كاف",
+            "كاف + واو + اسم"
+          ],
+          "answer": 1,
+          "explain": "و + ك + ال + بيت.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a103",
+          "type": "mcq",
+          "body": "\"للشجرةِ\" حرف الجر هو:",
+          "choices": [
+            "اللام",
+            "الكاف",
+            "الواو",
+            "الباء"
+          ],
+          "answer": 0,
+          "explain": "لام التعليل.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a104",
+          "type": "tf",
+          "body": "الكاف حرف جر يفيد التشبيه.",
+          "answer": true,
+          "explain": "الكاف حرف جر، مثال: كالبيتِ.",
+          "difficulty": 1
+        },
+        {
+          "id": "q5a105",
+          "type": "written",
+          "body": "أدخل الواو ثم الباء على \"العلم\" وضعها في جملة.",
+          "modelAnswer": "وبالعلمِ: وبالعلمِ نبني وطنَنا.",
+          "explain": "و + ب + ال + علم.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
