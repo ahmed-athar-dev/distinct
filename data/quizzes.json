@@ -135765,6 +135765,743 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g9s-starcomp",
+      "lessonId": "les-g9s-starcomp",
+      "topicId": "top-g9s-sky",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: النجوم وتركيبها وطيفها",
+      "questions": [
+        {
+          "id": "qg9f-starcomp-1",
+          "type": "mcq",
+          "body": "أهم الغازات المكونة للنجوم:",
+          "choices": [
+            "الأكسجين والنيتروجين",
+            "الهيدروجين والهيليوم",
+            "الميثان والأرجون",
+            "الكلور والنيون"
+          ],
+          "answer": 1,
+          "explain": "هما أكثر عنصرين في النجوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-starcomp-2",
+          "type": "mcq",
+          "body": "جهاز تحليل ضوء النجم إلى ألوانه:",
+          "choices": [
+            "المجهر",
+            "المطياف",
+            "الميزان",
+            "الأميتر"
+          ],
+          "answer": 1,
+          "explain": "يعطي طيف النجم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-starcomp-3",
+          "type": "mcq",
+          "body": "الخطوط السوداء في الطيف سببها:",
+          "choices": [
+            "انعدام الضوء",
+            "امتصاص غاز ألوانًا محددة",
+            "انكسار الضوء",
+            "حرارة الجهاز"
+          ],
+          "answer": 1,
+          "explain": "الغاز يمتص ألوانًا معينة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9f-starcomp-4",
+          "type": "tf",
+          "body": "طيف الامتصاص يختلف من عنصر لآخر.",
+          "answer": true,
+          "explain": "لكل عنصر خطوطه الخاصة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-starcomp-5",
+          "type": "written",
+          "body": "كيف يتعرف العلماء على العناصر المكونة للنجم؟",
+          "modelAnswer": "يحللون ضوءه بالمطياف ويقارنون خطوط الامتصاص في طيفه بأطياف العناصر المعروفة.",
+          "explain": "فكرة التحليل الطيفي.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g9s-stardist",
+      "lessonId": "les-g9s-stardist",
+      "topicId": "top-g9s-sky",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: قياس المسافات إلى النجوم",
+      "questions": [
+        {
+          "id": "qg9f-stardist-1",
+          "type": "mcq",
+          "body": "السنة الضوئية وحدة لقياس:",
+          "choices": [
+            "الزمن",
+            "المسافة",
+            "السرعة",
+            "الكتلة"
+          ],
+          "answer": 1,
+          "explain": "مسافة يقطعها الضوء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-stardist-2",
+          "type": "mcq",
+          "body": "أقرب نجم إلينا بعد الشمس:",
+          "choices": [
+            "الشعرى",
+            "ألفا قنطورس",
+            "سهيل",
+            "القلب"
+          ],
+          "answer": 1,
+          "explain": "يبعد 4.5 سنة ضوئية تقريبًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-stardist-3",
+          "type": "mcq",
+          "body": "كلما بعد الجسم المراد دراسته فإن زاوية اختلاف المنظر:",
+          "choices": [
+            "تزداد",
+            "تقل",
+            "لا تتغير",
+            "تنعدم دائمًا"
+          ],
+          "answer": 1,
+          "explain": "علاقة عكسية مع المسافة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9f-stardist-4",
+          "type": "tf",
+          "body": "السنة الضوئية تساوي نحو 9.5×10¹² كم.",
+          "answer": true,
+          "explain": "3×10⁸ م/ث × 3.15×10⁷ ث.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9f-stardist-5",
+          "type": "written",
+          "body": "احسب المسافة بالكيلومتر إلى نجم يبعد 4.5 سنة ضوئية، علمًا أن السنة الضوئية 9.5×10¹² كم.",
+          "modelAnswer": "4.5 × 9.5×10¹² ≈ 4.3×10¹³ كم.",
+          "explain": "ضرب العدد في السنة الضوئية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g9s-starclass",
+      "lessonId": "les-g9s-starclass",
+      "topicId": "top-g9s-sky",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: تصنيف النجوم: اللمعان ودرجة الحرارة",
+      "questions": [
+        {
+          "id": "qg9f-starclass-1",
+          "type": "mcq",
+          "body": "أي النجوم ألمع؟",
+          "choices": [
+            "قدر 6",
+            "قدر 3",
+            "قدر 1",
+            "قدر 5"
+          ],
+          "answer": 2,
+          "explain": "الأقل رقمًا الأشد لمعانًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-starclass-2",
+          "type": "mcq",
+          "body": "النجم الأزرق مقارنة بالأحمر:",
+          "choices": [
+            "أبرد",
+            "أسخن",
+            "مثله",
+            "لا حرارة له"
+          ],
+          "answer": 1,
+          "explain": "اللون يدل على الحرارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-starclass-3",
+          "type": "mcq",
+          "body": "إذا تضاعفت المسافة عن المصدر الضوئي فإن الإضاءة:",
+          "choices": [
+            "تتضاعف",
+            "تقل للنصف",
+            "تقل للربع",
+            "لا تتغير"
+          ],
+          "answer": 2,
+          "explain": "تتناسب الإضاءة عكسيًا مع مربع المسافة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9f-starclass-4",
+          "type": "tf",
+          "body": "سهيل (قدر -0.74) ألمع من السماك (قدر 1).",
+          "answer": true,
+          "explain": "الرقم الأصغر أشد لمعانًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9f-starclass-5",
+          "type": "written",
+          "body": "اذكر العوامل التي تؤثر في لمعان النجم.",
+          "modelAnswer": "درجة حرارته وحجمه، وبعده عنا.",
+          "explain": "عوامل اللمعان.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g9s-starlife",
+      "lessonId": "les-g9s-starlife",
+      "topicId": "top-g9s-sky",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: دورة حياة النجم وموته",
+      "questions": [
+        {
+          "id": "qg9f-starlife-1",
+          "type": "mcq",
+          "body": "مصدر طاقة النجم:",
+          "choices": [
+            "الاحتراق الكيميائي",
+            "الاندماج النووي",
+            "الاحتكاك",
+            "الرياح"
+          ],
+          "answer": 1,
+          "explain": "اندماج الهيدروجين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-starlife-2",
+          "type": "mcq",
+          "body": "مصير نجم متوسط مثل الشمس:",
+          "choices": [
+            "ثقب أسود",
+            "نجم نيوتروني",
+            "قزم أبيض",
+            "مستعر أعظم"
+          ],
+          "answer": 2,
+          "explain": "بعد العملاق الأحمر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9f-starlife-3",
+          "type": "mcq",
+          "body": "يتحول النجم الضخم بعد انفجاره إلى ثقب أسود إذا كانت كتلة الباقي:",
+          "choices": [
+            "أقل من 1.4 كتلة شمس",
+            "أكثر من 3 أضعاف كتلة الشمس",
+            "تساوي كتلة الأرض",
+            "صفرًا"
+          ],
+          "answer": 1,
+          "explain": "الجاذبية تغلب.",
+          "difficulty": 3
+        },
+        {
+          "id": "qg9f-starlife-4",
+          "type": "tf",
+          "body": "الثقب الأسود تسمح جاذبيته بإفلات الضوء.",
+          "answer": false,
+          "explain": "جاذبيته شديدة جدًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-starlife-5",
+          "type": "written",
+          "body": "رتب مراحل حياة نجم متوسط الكتلة.",
+          "modelAnswer": "سحابة غازية، نجم أولي، نجم مستقر، عملاق أحمر، سديم كوكبي وقزم أبيض، ثم قزم أسود.",
+          "explain": "ترتيب المراحل.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g9s-galaxies",
+      "lessonId": "les-g9s-galaxies",
+      "topicId": "top-g9s-sky",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: المجرات وأنواعها",
+      "questions": [
+        {
+          "id": "qg9f-galaxies-1",
+          "type": "mcq",
+          "body": "القوة التي تربط أجزاء المجرة:",
+          "choices": [
+            "المغناطيسية",
+            "الجاذبية",
+            "الاحتكاك",
+            "الكهربائية"
+          ],
+          "answer": 1,
+          "explain": "تتجاذب الأجرام.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-galaxies-2",
+          "type": "mcq",
+          "body": "أي مما يلي ليس نوعًا من المجرات؟",
+          "choices": [
+            "حلزونية",
+            "إهليجية",
+            "غير منتظمة",
+            "مثلثة منتظمة"
+          ],
+          "answer": 3,
+          "explain": "ثلاثة أنواع فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-galaxies-3",
+          "type": "mcq",
+          "body": "مجرتنا درب التبانة من النوع:",
+          "choices": [
+            "الإهليجي",
+            "الحلزوني",
+            "غير المنتظم",
+            "الدائري"
+          ],
+          "answer": 1,
+          "explain": "لها أذرع حلزونية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9f-galaxies-4",
+          "type": "tf",
+          "body": "المجرات كلها بحجم واحد.",
+          "answer": false,
+          "explain": "منها قزمة وعملاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-galaxies-5",
+          "type": "written",
+          "body": "لماذا تظهر بعض المجرات بشكل غير منتظم؟",
+          "modelAnswer": "لأنها كانت حلزونية أو إهليجية وشوهتها عوامل الجذب بين المجرات.",
+          "explain": "تفسير الشكل.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g9s-universe",
+      "lessonId": "les-g9s-universe",
+      "topicId": "top-g9s-sky",
+      "subjectId": "subj-prep-science",
+      "title": "اختبار: نشأة الكون ومراجعة الوحدة",
+      "questions": [
+        {
+          "id": "qg9f-universe-1",
+          "type": "mcq",
+          "body": "نظرية نشأة الكون المعتمدة في الكتاب:",
+          "choices": [
+            "الانفجار العظيم",
+            "التطور",
+            "الفقاعة",
+            "المد والجزر"
+          ],
+          "answer": 0,
+          "explain": "تفسر البداية والتمدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-universe-2",
+          "type": "mcq",
+          "body": "يعرّف الكون بأنه:",
+          "choices": [
+            "المجموعة الشمسية فقط",
+            "كل المادة والطاقة",
+            "الأرض والقمر",
+            "المجرات القزمة"
+          ],
+          "answer": 1,
+          "explain": "يشمل كل شيء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-universe-3",
+          "type": "mcq",
+          "body": "أي الترتيب صحيح من الأصغر للأكبر؟",
+          "choices": [
+            "مجرة، نجم، عنقود",
+            "نجم، مجرة، عنقود",
+            "عنقود، نجم، مجرة",
+            "نجم، عنقود، مجرة"
+          ],
+          "answer": 1,
+          "explain": "النجوم تكوّن المجرات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg9f-universe-4",
+          "type": "tf",
+          "body": "الكون يتمدد حسب الرصد.",
+          "answer": true,
+          "explain": "المجرات تتباعد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg9f-universe-5",
+          "type": "written",
+          "body": "لخص نظرية الانفجار العظيم في جملتين.",
+          "modelAnswer": "بدأ الكون من حالة شديدة الحرارة والكثافة ثم اتسع وبرد وتكونت النجوم والمجرات، وما زال يتمدد.",
+          "explain": "فكرة النظرية.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-par9-majrur",
+      "lessonId": "les-par9-majrur",
+      "topicId": "top-par-g9b",
+      "subjectId": "subj-prep-arabic",
+      "title": "اختبار: الاسم المجرور",
+      "questions": [
+        {
+          "id": "qpmj11",
+          "type": "mcq",
+          "body": "علامة جر الاسم المفرد المنصرف:",
+          "choices": [
+            "الفتحة",
+            "الضمة",
+            "الكسرة",
+            "السكون"
+          ],
+          "answer": 2,
+          "explain": "الكسرة هي العلامة الأصلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpmj12",
+          "type": "mcq",
+          "body": "في جملة \"مررتُ بالمعلمَين\" علامة جر المعلمَين:",
+          "choices": [
+            "الألف",
+            "الكسرة",
+            "الياء",
+            "الفتحة"
+          ],
+          "answer": 2,
+          "explain": "المثنى يجر بالياء.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpmj13",
+          "type": "mcq",
+          "body": "أي مما يلي حرف جر؟",
+          "choices": [
+            "إلى",
+            "لكن",
+            "ثم",
+            "قد"
+          ],
+          "answer": 0,
+          "explain": "إلى من حروف الجر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpmj14",
+          "type": "tf",
+          "body": "الممنوع من الصرف يُجر بالكسرة دائمًا.",
+          "answer": false,
+          "explain": "يجر بالفتحة نيابة عن الكسرة إلا إذا دخلت عليه أل أو أضيف.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpmj15",
+          "type": "written",
+          "body": "أعرب الكلمة المسطرة: \"جلستُ في الحديقةِ\".",
+          "modelAnswer": "الحديقةِ: اسم مجرور بحرف الجر في وعلامة جره الكسرة الظاهرة.",
+          "explain": "نبين سبب الجر والعلامة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-par9-idafa",
+      "lessonId": "les-par9-idafa",
+      "topicId": "top-par-g9b",
+      "subjectId": "subj-prep-arabic",
+      "title": "اختبار: الجر بالإضافة",
+      "questions": [
+        {
+          "id": "qpid11",
+          "type": "mcq",
+          "body": "المضاف إليه في \"باب البيتِ\":",
+          "choices": [
+            "باب",
+            "الباء",
+            "لا يوجد",
+            "البيت"
+          ],
+          "answer": 3,
+          "explain": "الثاني هو المضاف إليه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpid12",
+          "type": "mcq",
+          "body": "حكم المضاف إليه:",
+          "choices": [
+            "مرفوع دائمًا",
+            "مجرور دائمًا",
+            "منصوب دائمًا",
+            "مبني فقط"
+          ],
+          "answer": 1,
+          "explain": "الجر حكمه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpid13",
+          "type": "mcq",
+          "body": "الصواب عند الإضافة:",
+          "choices": [
+            "معلمان المدرسةِ",
+            "معلمين المدرسةِ",
+            "معلما المدرسةِ",
+            "معلمانِ المدرسةِ"
+          ],
+          "answer": 2,
+          "explain": "تحذف النون وتبقى الألف في حالة الرفع.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpid14",
+          "type": "tf",
+          "body": "المضاف يجوز أن تدخل عليه أل التعريف.",
+          "answer": false,
+          "explain": "لا تدخل أل على المضاف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpid15",
+          "type": "written",
+          "body": "كوّن جملتين فيهما مضاف ومضاف إليه، وعيّن كلًا منهما.",
+          "modelAnswer": "قرأتُ كتابَ الطالبِ. كتابَ مضاف والطالبِ مضاف إليه. فتحَ المعلمُ بابَ الصفِّ. بابَ مضاف والصفِّ مضاف إليه.",
+          "explain": "نحدد المضاف والمضاف إليه.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-par9-mazid",
+      "lessonId": "les-par9-mazid",
+      "topicId": "top-par-g9",
+      "subjectId": "subj-prep-arabic",
+      "title": "اختبار: الفعل المزيد الثلاثي: أوزانه ومعانيه",
+      "questions": [
+        {
+          "id": "qpmz11",
+          "type": "mcq",
+          "body": "وزن الفعل \"اجتمع\":",
+          "choices": [
+            "انفعل",
+            "افتعل",
+            "استفعل",
+            "تفعّل"
+          ],
+          "answer": 1,
+          "explain": "ا + ج + ت + م + ع: افتعل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpmz12",
+          "type": "mcq",
+          "body": "وزن \"علّم\":",
+          "choices": [
+            "فعّل",
+            "تفعّل",
+            "أفعل",
+            "فاعل"
+          ],
+          "answer": 0,
+          "explain": "تضعيف العين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpmz13",
+          "type": "mcq",
+          "body": "الفعل \"استغفر\" يدل غالبًا على:",
+          "choices": [
+            "المشاركة",
+            "المطاوعة",
+            "الطلب",
+            "التكثير"
+          ],
+          "answer": 2,
+          "explain": "استفعل للطلب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpmz14",
+          "type": "tf",
+          "body": "وزن \"قاتل\" هو فاعل ويفيد المشاركة.",
+          "answer": true,
+          "explain": "يشارك الفاعل غيره في الفعل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpmz15",
+          "type": "written",
+          "body": "اذكر وزن كل فعل: أكرم، انكسر، تعلّم.",
+          "modelAnswer": "أكرم على وزن أفعل، انكسر على وزن انفعل، تعلّم على وزن تفعّل.",
+          "explain": "نقابل الأحرف بالميزان الصرفي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-par9-masader",
+      "lessonId": "les-par9-masader",
+      "topicId": "top-par-g9",
+      "subjectId": "subj-prep-arabic",
+      "title": "اختبار: المصادر",
+      "questions": [
+        {
+          "id": "qpms11",
+          "type": "mcq",
+          "body": "مصدر \"أكرم\":",
+          "choices": [
+            "تكريم فقط",
+            "كرم",
+            "إكرام",
+            "مكارمة"
+          ],
+          "answer": 2,
+          "explain": "أفعل يأتي مصدره على إفعال.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpms12",
+          "type": "mcq",
+          "body": "مصدر \"علّم\":",
+          "choices": [
+            "إعلام",
+            "تعلّم",
+            "علم فقط",
+            "تعليم"
+          ],
+          "answer": 3,
+          "explain": "فعّل مصدره تفعيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpms13",
+          "type": "mcq",
+          "body": "مصدر \"استخرج\":",
+          "choices": [
+            "استخراج",
+            "تخريج",
+            "إخراج",
+            "خروج"
+          ],
+          "answer": 0,
+          "explain": "استفعل مصدره استفعال.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpms14",
+          "type": "tf",
+          "body": "مصادر الأفعال الثلاثية كلها قياسية.",
+          "answer": false,
+          "explain": "هي في الغالب سماعية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpms15",
+          "type": "written",
+          "body": "اكتب مصدر كل فعل: قاتل، انتصر، تعلّم.",
+          "modelAnswer": "قاتل: مقاتلة، انتصر: انتصار، تعلّم: تعلّم.",
+          "explain": "نطبق الأوزان القياسية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-par9-itnab",
+      "lessonId": "les-par9-itnab",
+      "topicId": "top-par-g9",
+      "subjectId": "subj-prep-arabic",
+      "title": "اختبار: الإطناب",
+      "questions": [
+        {
+          "id": "qpit11",
+          "type": "mcq",
+          "body": "الإطناب هو:",
+          "choices": [
+            "قلة اللفظ مع وفاء المعنى",
+            "تشبيه شيء بشيء",
+            "زيادة اللفظ على المعنى لفائدة",
+            "حذف اللفظ"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: زيادة اللفظ على المعنى لفائدة. تعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpit12",
+          "type": "mcq",
+          "body": "\"حضر الضيوف وعلي\" من:",
+          "choices": [
+            "الجناس",
+            "ذكر الخاص بعد العام",
+            "ذكر العام بعد الخاص",
+            "الإيجاز"
+          ],
+          "answer": 1,
+          "explain": "علي واحد من الضيوف.",
+          "difficulty": 2
+        },
+        {
+          "id": "qpit13",
+          "type": "mcq",
+          "body": "تكرار الكلمة لتأكيد المعنى من صور:",
+          "choices": [
+            "الطباق",
+            "الإطناب",
+            "التقسيم",
+            "الإيجاز"
+          ],
+          "answer": 1,
+          "explain": "التكرار صورة من الإطناب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpit14",
+          "type": "tf",
+          "body": "كل زيادة في الكلام تسمى إطنابًا.",
+          "answer": false,
+          "explain": "الإطناب زيادة لفائدة، وبلا فائدة تسمى حشوًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qpit15",
+          "type": "written",
+          "body": "ما الفرق بين الإطناب والإيجاز؟",
+          "modelAnswer": "الإيجاز قلة اللفظ مع وفاء المعنى، والإطناب زيادة اللفظ لفائدة بلاغية.",
+          "explain": "المقارنة بين قلة اللفظ وزيادته.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
