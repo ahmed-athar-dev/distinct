@@ -166542,6 +166542,408 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-g11p-light-em",
+      "lessonId": "les-g11p-light-em",
+      "topicId": "top-g11p-light",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الموجات الكهرومغناطيسية",
+      "questions": [
+        {
+          "id": "qg11a-light-em-1",
+          "type": "mcq",
+          "body": "سرعة الضوء في الفراغ:",
+          "choices": [
+            "3×10^6 م/ث",
+            "3×10^8 م/ث",
+            "3×10^10 م/ث",
+            "340 م/ث"
+          ],
+          "answer": 1,
+          "explain": "سرعة الضوء 3×10^8 م/ث.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-em-2",
+          "type": "mcq",
+          "body": "العلاقة بين السرعة والتردد والطول الموجي:",
+          "choices": [
+            "c = λ/f",
+            "c = λf",
+            "c = f/λ",
+            "c = λ+f"
+          ],
+          "answer": 1,
+          "explain": "السرعة تساوي الطول الموجي مضروبًا في التردد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-em-3",
+          "type": "mcq",
+          "body": "الموجة الكهرومغناطيسية تنتشر:",
+          "choices": [
+            "في الفراغ",
+            "في وسط مادي فقط",
+            "في الماء فقط",
+            "في الهواء فقط"
+          ],
+          "answer": 0,
+          "explain": "لا تحتاج وسطًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-em-4",
+          "type": "tf",
+          "body": "المجالان الكهربائي والمغناطيسي في الموجة متوازيان.",
+          "answer": false,
+          "explain": "المجالان متعامدان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-em-5",
+          "type": "written",
+          "body": "احسب تردد موجة ضوئية طولها 500 نانومتر.",
+          "modelAnswer": "f = c/λ = 3×10^8 ÷ 500×10^-9 = 6×10^14 هرتز.",
+          "explain": "نقسم السرعة على الطول الموجي.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-light-spectrum",
+      "lessonId": "les-g11p-light-spectrum",
+      "topicId": "top-g11p-light",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الطيف الكهرومغناطيسي",
+      "questions": [
+        {
+          "id": "qg11a-light-spectrum-1",
+          "type": "mcq",
+          "body": "الأعلى طاقة:",
+          "choices": [
+            "الراديو",
+            "المرئي",
+            "جاما",
+            "الميكروويف"
+          ],
+          "answer": 2,
+          "explain": "جاما أعلى تردد وطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-spectrum-2",
+          "type": "mcq",
+          "body": "تستخدم في التصوير الحراري:",
+          "choices": [
+            "السينية",
+            "تحت الحمراء",
+            "فوق البنفسجية",
+            "الراديو"
+          ],
+          "answer": 1,
+          "explain": "الأجسام الساخنة تبعث تحت الحمراء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-spectrum-3",
+          "type": "mcq",
+          "body": "أطول طول موجي:",
+          "choices": [
+            "الراديو",
+            "جاما",
+            "السينية",
+            "المرئي"
+          ],
+          "answer": 0,
+          "explain": "موجات الراديو الأطول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-spectrum-4",
+          "type": "tf",
+          "body": "كلما زاد التردد زاد الطول الموجي.",
+          "answer": false,
+          "explain": "العلاقة عكسية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-spectrum-5",
+          "type": "written",
+          "body": "اذكر استخدامين للأشعة السينية وفوق البنفسجية.",
+          "modelAnswer": "السينية لتصوير العظام وفحص الحقائب، وفوق البنفسجية لتعقيم المياه والأدوات.",
+          "explain": "استخدامات من الكتاب.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-light-function",
+      "lessonId": "les-g11p-light-function",
+      "topicId": "top-g11p-light",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الدالة الرياضية للموجة الكهرومغناطيسية",
+      "questions": [
+        {
+          "id": "qg11a-light-function-1",
+          "type": "mcq",
+          "body": "العدد الموجي k يساوي:",
+          "choices": [
+            "2πλ",
+            "2π/λ",
+            "λ/2π",
+            "πλ"
+          ],
+          "answer": 1,
+          "explain": "العدد الموجي يساوي k = 2π/λ.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-function-2",
+          "type": "mcq",
+          "body": "النسبة Em/Bm تساوي:",
+          "choices": [
+            "c",
+            "f",
+            "λ",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "النسبة تساوي سرعة الضوء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-function-3",
+          "type": "mcq",
+          "body": "وحدة B:",
+          "choices": [
+            "فولت/م",
+            "تسلا",
+            "هرتز",
+            "واط"
+          ],
+          "answer": 1,
+          "explain": "وحدة المجال المغناطيسي هي تسلا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-function-4",
+          "type": "tf",
+          "body": "المجالان E و B في نفس الطور.",
+          "answer": true,
+          "explain": "يصلان القيمة العظمى معًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-function-5",
+          "type": "written",
+          "body": "احسب Bm إذا كانت Em = 6 فولت/م.",
+          "modelAnswer": "Bm = Em/c = 6 ÷ 3×10^8 = 2×10^-8 تسلا.",
+          "explain": "نقسم على c.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-light-matter",
+      "lessonId": "les-g11p-light-matter",
+      "topicId": "top-g11p-light",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: تفاعل الضوء مع المادة",
+      "questions": [
+        {
+          "id": "qg11a-light-matter-1",
+          "type": "mcq",
+          "body": "الزجاج لا ينفذ:",
+          "choices": [
+            "المرئي",
+            "فوق البنفسجية",
+            "الحمراء فقط",
+            "الراديو"
+          ],
+          "answer": 1,
+          "explain": "تمتصها ذراته.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-matter-2",
+          "type": "mcq",
+          "body": "سبب انعكاس الفلزات للضوء:",
+          "choices": [
+            "إلكترونات حرة",
+            "نواة كبيرة",
+            "اللون",
+            "السمك"
+          ],
+          "answer": 0,
+          "explain": "الإلكترونات الحرة تعيد بث الضوء.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-matter-3",
+          "type": "mcq",
+          "body": "المادة المعتمة:",
+          "choices": [
+            "تنفذ الضوء كاملًا",
+            "لا تنفذ الضوء",
+            "لا تتسخن",
+            "تضيء"
+          ],
+          "answer": 1,
+          "explain": "تمتص أو تعكس الضوء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-matter-4",
+          "type": "tf",
+          "body": "تقل سرعة الضوء في الزجاج عنها في الفراغ.",
+          "answer": true,
+          "explain": "بسبب التأخير الزمني في إعادة البث.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-matter-5",
+          "type": "written",
+          "body": "لماذا يسخن الجسم المعتم تحت الشمس؟",
+          "modelAnswer": "لأن طاقة الضوء الممتصة تتحول إلى طاقة حركة للجزيئات فترتفع حرارته.",
+          "explain": "انتقال الطاقة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-light-snell",
+      "lessonId": "les-g11p-light-snell",
+      "topicId": "top-g11p-light",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الانعكاس والانكسار وقانون سنل",
+      "questions": [
+        {
+          "id": "qg11a-light-snell-1",
+          "type": "mcq",
+          "body": "قانون سنل:",
+          "choices": [
+            "n1 sinθ1 = n2 sinθ2",
+            "n1 θ1 = n2 θ2",
+            "n1/θ1 = n2/θ2",
+            "sinθ1 = θ2"
+          ],
+          "answer": 0,
+          "explain": "هذه صيغة القانون.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-snell-2",
+          "type": "mcq",
+          "body": "معامل انكسار الفراغ:",
+          "choices": [
+            "صفر",
+            "1",
+            "1.33",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "سرعته c فتكون النسبة 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-snell-3",
+          "type": "mcq",
+          "body": "من الهواء إلى الماء ينكسر الشعاع:",
+          "choices": [
+            "مبتعدًا عن العمود",
+            "نحو العمود",
+            "لا ينكسر",
+            "يرتد"
+          ],
+          "answer": 1,
+          "explain": "الماء أكبر معامل انكسار.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-snell-4",
+          "type": "tf",
+          "body": "معامل الانكسار يمكن أن يكون أقل من 1.",
+          "answer": false,
+          "explain": "سرعة الضوء في الوسط لا تزيد عن c.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-snell-5",
+          "type": "written",
+          "body": "احسب زاوية الانكسار: من الهواء n=1 إلى ماء n=1.33 بزاوية سقوط 30°.",
+          "modelAnswer": "sinθ2 = 0.5/1.33 = 0.376 فتكون θ2 نحو 22°.",
+          "explain": "نطبق قانون سنل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-g11p-light-tir",
+      "lessonId": "les-g11p-light-tir",
+      "topicId": "top-g11p-light",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الانعكاس الداخلي الكلي",
+      "questions": [
+        {
+          "id": "qg11a-light-tir-1",
+          "type": "mcq",
+          "body": "زاوية الانكسار عند الزاوية الحرجة:",
+          "choices": [
+            "0",
+            "45°",
+            "90°",
+            "180°"
+          ],
+          "answer": 2,
+          "explain": "ينتشر الشعاع على السطح الفاصل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-tir-2",
+          "type": "mcq",
+          "body": "الانعكاس الكلي يحدث عند الانتقال من:",
+          "choices": [
+            "الهواء إلى الماء",
+            "الماء إلى الهواء",
+            "الفراغ إلى الزجاج",
+            "الهواء إلى الزجاج"
+          ],
+          "answer": 1,
+          "explain": "من الأكثف إلى الأقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg11a-light-tir-3",
+          "type": "mcq",
+          "body": "sinθc تساوي:",
+          "choices": [
+            "n1/n2",
+            "n2/n1",
+            "n1 n2",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "n2 هو معامل الوسط الأقل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-tir-4",
+          "type": "tf",
+          "body": "الانعكاس الكلي ممكن عند الانتقال من الهواء إلى الزجاج.",
+          "answer": false,
+          "explain": "يلزم الانتقال لوسط أقل معامل انكسار.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg11a-light-tir-5",
+          "type": "written",
+          "body": "احسب الزاوية الحرجة بين زجاج n=1.5 وهواء.",
+          "modelAnswer": "sinθc = 1/1.5 = 0.667 فتكون θc نحو 41.8°.",
+          "explain": "نطبق العلاقة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
