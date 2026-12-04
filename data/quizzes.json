@@ -110482,6 +110482,324 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-web-how",
+      "lessonId": "les-web-how",
+      "topicId": "top-web-1",
+      "subjectId": "subj-webdev",
+      "title": "اختبار: كيف يعمل الويب",
+      "questions": [
+        {
+          "id": "qweb11",
+          "type": "mcq",
+          "body": "من يحول اسم الموقع إلى عنوان IP؟",
+          "choices": [
+            "CSS",
+            "HTML",
+            "DOM",
+            "DNS"
+          ],
+          "answer": 3,
+          "explain": "خدمة أسماء النطاقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb12",
+          "type": "mcq",
+          "body": "البروتوكول المستخدم لطلب صفحة ويب:",
+          "choices": [
+            "TCP",
+            "FTP",
+            "SMTP",
+            "HTTP"
+          ],
+          "answer": 3,
+          "explain": "طلب واستجابة بين العميل والخادم.",
+          "difficulty": 2
+        },
+        {
+          "id": "qweb13",
+          "type": "tf",
+          "body": "DOM تمثيل شجري لعناصر الصفحة في المتصفح.",
+          "answer": true,
+          "explain": "يبنيه المتصفح من HTML.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb14",
+          "type": "written",
+          "body": "رتب خطوات فتح صفحة ويب من كتابة العنوان حتى عرضها.",
+          "modelAnswer": "يحول DNS الاسم إلى IP، فيتصل المتصفح بالخادم ويرسل طلب HTTP، ويستقبل ملف HTML وملحقاته، ثم يبني DOM ويطبق CSS ويشغل جافاسكربت.",
+          "explain": "الخطوات بالترتيب من الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-web-html",
+      "lessonId": "les-web-html",
+      "topicId": "top-web-1",
+      "subjectId": "subj-webdev",
+      "title": "اختبار: أساسيات HTML: البنية والعناصر",
+      "questions": [
+        {
+          "id": "qweb21",
+          "type": "mcq",
+          "body": "أين توضع بيانات الصفحة الوصفية كالعنوان والترميز؟",
+          "choices": [
+            "في ol",
+            "في footer",
+            "في head",
+            "في body"
+          ],
+          "answer": 2,
+          "explain": "head للبيانات الوصفية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb22",
+          "type": "mcq",
+          "body": "الوسم الصحيح لقائمة غير مرتبة:",
+          "choices": [
+            "li",
+            "ul",
+            "list",
+            "ol"
+          ],
+          "answer": 1,
+          "explain": "ul قائمة نقطية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qweb23",
+          "type": "tf",
+          "body": "السمة id تكتب داخل وسم الفتح.",
+          "answer": true,
+          "explain": "مثل <p id=\"x\">.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb24",
+          "type": "written",
+          "body": "اكتب بنية مستند HTML أولي يحوي عنواناً وفقرة.",
+          "modelAnswer": "<!DOCTYPE html> ثم <html> بداخله <head> للعنوان والترميز و<body> بداخله <h1> للعنوان و<p> للفقرة.",
+          "explain": "بنية المستند الأساسية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-web-links",
+      "lessonId": "les-web-links",
+      "topicId": "top-web-1",
+      "subjectId": "subj-webdev",
+      "title": "اختبار: الروابط والصور والنماذج في HTML",
+      "questions": [
+        {
+          "id": "qweb31",
+          "type": "mcq",
+          "body": "ما وظيفة سمة alt في الصورة؟",
+          "choices": [
+            "نص بديل يظهر ويقرأ عند تعذر عرض الصورة",
+            "تنسيق الصورة",
+            "تحميل الصورة",
+            "تكبير الصورة"
+          ],
+          "answer": 0,
+          "explain": "مهمة لإمكانية الوصول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb32",
+          "type": "mcq",
+          "body": "العنصر المستخدم لإنشاء رابط:",
+          "choices": [
+            "a",
+            "href",
+            "img",
+            "link"
+          ],
+          "answer": 0,
+          "explain": "a مع سمة href.",
+          "difficulty": 2
+        },
+        {
+          "id": "qweb33",
+          "type": "tf",
+          "body": "label يرتبط بالحقل عبر for وid.",
+          "answer": true,
+          "explain": "لتحسين الوصول والنقر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb34",
+          "type": "written",
+          "body": "لماذا يعد النص البديل للصور مهماً؟",
+          "modelAnswer": "لأنه يقرأ لذوي الإعاقة البصرية عبر قارئات الشاشة، ويظهر عند فشل تحميل الصورة، ويحسن فهم محتوى الصفحة.",
+          "explain": "أسباب الوصول.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-web-css",
+      "lessonId": "les-web-css",
+      "topicId": "top-web-1",
+      "subjectId": "subj-webdev",
+      "title": "اختبار: أساسيات CSS: المحددات والخصائص",
+      "questions": [
+        {
+          "id": "qweb41",
+          "type": "mcq",
+          "body": "المحدد .note يستهدف:",
+          "choices": [
+            "أول فقرة",
+            "كل العناصر التي تحمل class=\"note\"",
+            "عنصر id=\"note\"",
+            "كل عناصر note"
+          ],
+          "answer": 1,
+          "explain": "النقطة للأصناف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb42",
+          "type": "mcq",
+          "body": "الطريقة الأفضل لإضافة CSS لموقع كامل:",
+          "choices": [
+            "سمة style على كل عنصر",
+            "لا شيء",
+            "ورقة أنماط خارجية مربوطة بـ link",
+            "وسم style لكل صفحة"
+          ],
+          "answer": 2,
+          "explain": "فصل المحتوى عن التنسيق.",
+          "difficulty": 2
+        },
+        {
+          "id": "qweb43",
+          "type": "tf",
+          "body": "الإعلان في CSS يتكون من خاصية وقيمة.",
+          "answer": true,
+          "explain": "مثل color: blue.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb44",
+          "type": "written",
+          "body": "اكتب قاعدة تجعل كل العناوين h1 حمراء بحجم 32px.",
+          "modelAnswer": "h1 { color: red; font-size: 32px; }",
+          "explain": "قاعدة محدد عنصر وإعلانان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-web-box",
+      "lessonId": "les-web-box",
+      "topicId": "top-web-1",
+      "subjectId": "subj-webdev",
+      "title": "اختبار: النموذج الصندوقي والتخطيط في CSS",
+      "questions": [
+        {
+          "id": "qweb51",
+          "type": "mcq",
+          "body": "أي جزء من الصندوق هو الفراغ خارج الحد؟",
+          "choices": [
+            "content",
+            "border",
+            "margin",
+            "padding"
+          ],
+          "answer": 2,
+          "explain": "الهامش الخارجي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb52",
+          "type": "mcq",
+          "body": "لترتيب عناصر في صف مرن نستخدم:",
+          "choices": [
+            "float",
+            "@media",
+            "Flexbox",
+            "font-size"
+          ],
+          "answer": 2,
+          "explain": "تخطيط أحادي الاتجاه مرن.",
+          "difficulty": 2
+        },
+        {
+          "id": "qweb53",
+          "type": "tf",
+          "body": "box-sizing: border-box يجعل العرض يشمل الحشوة والحد.",
+          "answer": true,
+          "explain": "يسهل الحساب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb54",
+          "type": "written",
+          "body": "اشرح مكونات النموذج الصندوقي من الداخل إلى الخارج.",
+          "modelAnswer": "المحتوى ثم الحشوة الداخلية padding ثم الحد border ثم الهامش الخارجي margin.",
+          "explain": "الترتيب من الداخل للخارج.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-web-js",
+      "lessonId": "les-web-js",
+      "topicId": "top-web-1",
+      "subjectId": "subj-webdev",
+      "title": "اختبار: أساسيات جافاسكربت والتفاعل مع الصفحة",
+      "questions": [
+        {
+          "id": "qweb61",
+          "type": "mcq",
+          "body": "الكلمة المفتاحية لتعريف ثابت:",
+          "choices": [
+            "const",
+            "def",
+            "var",
+            "let"
+          ],
+          "answer": 0,
+          "explain": "const للثوابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb62",
+          "type": "mcq",
+          "body": "أي دالة تربط نقرة زر بدالة؟",
+          "choices": [
+            "querySelector",
+            "addEventListener",
+            "getElementById",
+            "alert"
+          ],
+          "answer": 1,
+          "explain": "تسجل معالج الحدث.",
+          "difficulty": 2
+        },
+        {
+          "id": "qweb63",
+          "type": "tf",
+          "body": "السمة defer تؤخر تنفيذ السكربت حتى اكتمال تحليل الصفحة.",
+          "answer": true,
+          "explain": "تمنع حجب العرض.",
+          "difficulty": 1
+        },
+        {
+          "id": "qweb64",
+          "type": "written",
+          "body": "اكتب سكربتاً يغير نص عنصر معرفه demo إلى \"تم\".",
+          "modelAnswer": "document.querySelector(\"#demo\").textContent = \"تم\";",
+          "explain": "الوصول عبر DOM وتغيير النص.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
