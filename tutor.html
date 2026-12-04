@@ -61,6 +61,7 @@
 import { boot, refreshIcons, toast } from './assets/js/ui.js';
 import { api } from './assets/js/api.js';
 import { openFeedback } from './assets/js/feedback.js';
+import { attachVoiceButton, stopVoice } from './assets/js/voice.js';
 boot('tutor.html');
 
 let lastQA = null;
@@ -147,12 +148,13 @@ async function enableLive() {
     if (!q) return;
     if (q.length > 2000) { toast('السؤال أطول من 2000 حرف'); return; }
     input.value = '';
+    stopVoice();
     addMsg(q, 'user');
     const pending = addMsg('يكتب المدرس…', 'ai');
     const stopWaiting = startWaiting(pending);
     const r = await api.tutor(q, MODES[mode]);
     stopWaiting();
-    if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; lastQA = { question: q, answer: r.data.answer }; addSources(pending, r.data); document.getElementById('hist-box').style.display = ''; }
+    if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; lastQA = { question: q, answer: r.data.answer }; addSources(pending, r.data); attachVoiceButton(pending, r.data.answer); document.getElementById('hist-box').style.display = ''; }
     else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
   });
@@ -194,6 +196,7 @@ async function enableLive() {
     if (r.status === 200 && r.data?.answer) {
       pending.textContent = r.data.answer;
       lastQA = { question: fq, answer: r.data.answer };
+      attachVoiceButton(pending, r.data.answer);
       const c = document.createElement('div'); c.className = 'muted'; c.style.cssText = 'margin-top:8px;font-size:.85rem';
       c.textContent = 'لا يوجد تحقق من أن الجواب مأخوذ من المقطع. قارنه بالمقطع المرسل وبالكتاب.';
       pending.appendChild(c);
