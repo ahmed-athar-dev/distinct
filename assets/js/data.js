@@ -7,9 +7,19 @@ async function load(name) {
   cache[name] = await res.json();
   return cache[name];
 }
-export const getCurriculum = () => load('curriculum');
+// البيانات خفيفة افتراضيًا (هيكل + عناوين) لتخفيف التحميل على الهاتف؛ المتن الكامل يُجلب عند الطلب.
+export const getCurriculum = () => load('curriculum.lite');
+export const getCurriculumFull = () => load('curriculum');
+export const getLessonBodies = subjectId => load('lessons/' + subjectId);
+export const getSubjectQuizzes = subjectId => load('quizzes/' + subjectId);
+// يُرجع الدرس كاملًا (ملخص ونقاط ومصطلحات وأمثلة) بدمجه في كائن الدرس الخفيف
+export async function hydrateLesson(subjectId, lesson) {
+  try { const b = (await getLessonBodies(subjectId)).lessons[lesson.id]; if (b) Object.assign(lesson, b); } catch (e) { throw e; }
+  return lesson;
+}
 export const getResources  = () => load('resources');
-export const getQuizzes    = () => load('quizzes');
+export const getQuizzes    = () => load('quizzes.lite'); // أسئلة مختصرة: id والصعوبة والنوع فقط
+export const getQuizzesFull = () => load('quizzes');
 export const getTeachers   = () => load('teachers');
 export const getVideos     = () => load('videos');
 

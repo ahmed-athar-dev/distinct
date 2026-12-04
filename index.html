@@ -198,7 +198,7 @@ document.getElementById('lessons').innerHTML = lessons.slice(0, 12).map(x => `
   <a class="card hover" href="lesson.html?lesson=${x.lesson.id}">
     <span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--indigo-500),var(--purple-400));margin-bottom:12px"><i data-lucide="book-open"></i></span>
     <h3 style="font-size:16px;margin-bottom:4px">${x.lesson.title}</h3>
-    <p class="muted small">${x.subject.name} · ${x.lesson.minutes} دقيقة · ${x.lesson.points.length} نقاط أساسية</p></a>`).join('');
+    <p class="muted small">${x.subject.name} · ${x.lesson.minutes} دقيقة · ${x.lesson.nPoints} نقاط أساسية</p></a>`).join('');
 
 // المراحل
 document.getElementById('stages').innerHTML = cur.stages.map(s => {

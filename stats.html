@@ -37,7 +37,7 @@
 
 <script type="module">
 import { boot } from './assets/js/ui.js';
-import { getCurriculum, getQuizzes, getResources } from './assets/js/data.js';
+import { getCurriculumFull as getCurriculum, getQuizzesFull as getQuizzes, getResources } from './assets/js/data.js';
 boot('stats.html');
 
 const [cur, qz, res] = await Promise.all([getCurriculum(), getQuizzes(), getResources()]);

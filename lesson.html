@@ -14,7 +14,7 @@
 <main class="container section" style="max-width:760px" id="app"></main>
 <script type="module">
 import { boot, refreshIcons, emptyState, toast, md } from './assets/js/ui.js';
-import { getCurriculum, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl } from './assets/js/data.js';
+import { getCurriculum, hydrateLesson, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 import { attachVoiceButton } from './assets/js/voice.js';
 
@@ -28,6 +28,7 @@ if (!found) {
   app.innerHTML = emptyState('circle-alert', 'الدرس غير موجود', '') ;
 } else {
   const { stage, track, subject, topic, lesson } = found;
+  await hydrateLesson(subject.id, lesson);
   const qz = await getQuizzes();
   const res = await getResources();
   const vids = videosForLesson(await getVideos(), lesson.id);

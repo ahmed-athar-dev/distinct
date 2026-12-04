@@ -14,7 +14,7 @@
 <main class="container section" style="max-width:720px" id="app"></main>
 <script type="module">
 import { boot, refreshIcons, emptyState, md } from './assets/js/ui.js';
-import { getQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
+import { getQuizzes, getSubjectQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 
 boot('quiz.html');
@@ -56,8 +56,16 @@ if (!quizId) {
   const latest = {};
   for (const r of store.getResults()) latest[r.quizId] = r;
   const wrong = [];
+  // نص الأسئلة الكامل يُجلب لمواد الاختبارات التي فيها أخطاء فقط
+  const fullQuiz = {};
+  const needSubj = new Set();
   for (const [qid, r] of Object.entries(latest)) {
-    const quiz = qz.quizzes.find(q => q.id === qid);
+    if (!(r.answers || []).some(x => !x.correct)) continue;
+    const lq = qz.quizzes.find(q => q.id === qid); if (lq) needSubj.add(lq.subjectId || '_');
+  }
+  await Promise.all([...needSubj].map(async sid => { try { for (const q of (await getSubjectQuizzes(sid)).quizzes) fullQuiz[q.id] = q; } catch {} }));
+  for (const [qid, r] of Object.entries(latest)) {
+    const quiz = fullQuiz[qid];
     if (!quiz || !Array.isArray(r.answers) || !r.answers.length) continue;
     for (const a of r.answers) {
       if (a.correct) continue;
@@ -117,7 +125,9 @@ if (!quizId) {
     refreshIcons();
   } else runQuiz(quiz);
 } else {
-  const quiz = qz.quizzes.find(q => q.id === quizId);
+  const liteQuiz = qz.quizzes.find(q => q.id === quizId);
+  let quiz = null;
+  if (liteQuiz) { try { quiz = (await getSubjectQuizzes(liteQuiz.subjectId || '_')).quizzes.find(q => q.id === quizId) || null; } catch { quiz = null; } }
   if (!quiz) { app.innerHTML = emptyState('circle-alert', 'الاختبار غير موجود', ''); refreshIcons(); }
   else {
     const saved = store.getQuizProgress(quiz.id);
