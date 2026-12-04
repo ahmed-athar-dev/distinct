@@ -34253,6 +34253,654 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pri5m-div-model",
+      "lessonId": "eg-les-pri5m-div-model",
+      "topicId": "eg-top-pri5-math-t1-div",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: القسمة بنموذج مساحة المستطيل وتقدير خارج القسمة",
+      "questions": [
+        {
+          "id": "eg-pm651",
+          "type": "mcq",
+          "body": "152 ÷ 8 =",
+          "choices": [
+            "19",
+            "21",
+            "18",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "(80+72)÷8 = 10+9.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm652",
+          "type": "mcq",
+          "body": "تقدير مناسب لـ 358 ÷ 6 هو:",
+          "choices": [
+            "60",
+            "30",
+            "6",
+            "600"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 360 ÷ 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm653",
+          "type": "mcq",
+          "body": "الباقي في عملية القسمة يجب أن يكون:",
+          "choices": [
+            "أصغر من المقسوم عليه",
+            "أكبر من المقسوم",
+            "مساويًا للخارج",
+            "صفرًا دائمًا"
+          ],
+          "answer": 0,
+          "explain": "شرط أساسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm654",
+          "type": "mcq",
+          "body": "التحقق من 96 ÷ 4 = 24 يكون بـ:",
+          "choices": [
+            "24 ÷ 4",
+            "96 + 24",
+            "24 × 4 = 96",
+            "96 × 4"
+          ],
+          "answer": 2,
+          "explain": "الضرب عكس القسمة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm655",
+          "type": "tf",
+          "body": "274 ÷ 3 ≈ 90 تقدير جيد لأن 270 ÷ 3 = 90.",
+          "answer": true,
+          "explain": "نقرب لأقرب عدد سهل القسمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm656",
+          "type": "written",
+          "body": "قدّر ثم احسب 245 ÷ 7 بطريقة تحليل الأجزاء.",
+          "modelAnswer": "التقدير: 245 ÷ 7 = 35 بالضبط لأن 7 × 35 = 245. التحليل: (210 + 35) ÷ 7 = 30 + 5 = 35.",
+          "explain": "تحليل أجزاء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-div-algo",
+      "lessonId": "eg-les-pri5m-div-algo",
+      "topicId": "eg-top-pri5-math-t1-div",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: خوارزمية القسمة على عدد مكون من رقمين وعلاقتها بالضرب",
+      "questions": [
+        {
+          "id": "eg-pm661",
+          "type": "mcq",
+          "body": "672 ÷ 21 =",
+          "choices": [
+            "42",
+            "32",
+            "23",
+            "36"
+          ],
+          "answer": 1,
+          "explain": "21 × 32 = 672.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm662",
+          "type": "mcq",
+          "body": "التحقق من 500 ÷ 13 = 38 باقي 6 يكون بـ:",
+          "choices": [
+            "13 × 6 + 38",
+            "38 × 13 - 6",
+            "38 × 13 + 6 = 500",
+            "500 × 13"
+          ],
+          "answer": 2,
+          "explain": "خارج × مقسوم عليه + باقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm663",
+          "type": "mcq",
+          "body": "624 ÷ 3 =",
+          "choices": [
+            "28",
+            "208",
+            "24",
+            "218"
+          ],
+          "answer": 1,
+          "explain": "لا تنس صفر الخارج في المنتصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm664",
+          "type": "mcq",
+          "body": "تقدير 672 ÷ 21 الأقرب هو:",
+          "choices": [
+            "40",
+            "30",
+            "20",
+            "60"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 630 ÷ 21.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm665",
+          "type": "tf",
+          "body": "في القسمة المطولة نبدأ من أعلى منزلة في المقسوم.",
+          "answer": true,
+          "explain": "من اليسار إلى اليمين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm666",
+          "type": "written",
+          "body": "احسب 768 ÷ 24 بالقسمة المطولة وتحقق بالضرب.",
+          "modelAnswer": "24 × 3 = 72، 76 - 72 = 4، ننزل 8: 48، 24 × 2 = 48، الباقي صفر. الناتج 32. التحقق: 32 × 24 = 768.",
+          "explain": "اقسم اضرب اطرح أنزل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-div-word",
+      "lessonId": "eg-les-pri5m-div-word",
+      "topicId": "eg-top-pri5-math-t1-div",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: مسائل كلامية متعددة الخطوات على الضرب والقسمة",
+      "questions": [
+        {
+          "id": "eg-pm671",
+          "type": "mcq",
+          "body": "840 كتابًا على 12 رفًا بالتساوي ثم أضفنا 5 لكل رف. على كل رف الآن:",
+          "choices": [
+            "65 كتابًا",
+            "80 كتابًا",
+            "70 كتابًا",
+            "75 كتابًا"
+          ],
+          "answer": 3,
+          "explain": "840÷12=70 ثم +5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm672",
+          "type": "mcq",
+          "body": "235 تلميذًا وحافلة تسع 40. عدد الحافلات اللازمة:",
+          "choices": [
+            "4",
+            "35",
+            "6",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "5×40=200 والباقي 35 يحتاج حافلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm673",
+          "type": "mcq",
+          "body": "تاجر: 25 كرتونة × 24 زجاجة، باع 300. الباقي:",
+          "choices": [
+            "900 زجاجة",
+            "300 زجاجة",
+            "600 زجاجة",
+            "324 زجاجة"
+          ],
+          "answer": 1,
+          "explain": "600 - 300.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm674",
+          "type": "mcq",
+          "body": "متى نهمل الباقي في مسألة قسمة؟",
+          "choices": [
+            "عندما يسأل: كم حافلة للجميع",
+            "أبدًا",
+            "دائمًا نهمله",
+            "عندما يسأل: كم مجموعة كاملة"
+          ],
+          "answer": 3,
+          "explain": "حسب معنى السؤال.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm675",
+          "type": "tf",
+          "body": "في مسألة متعددة الخطوات نبدأ الحساب قبل فهم المطلوب.",
+          "answer": false,
+          "explain": "الفهم أولًا ثم الخطة ثم الحل.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm676",
+          "type": "written",
+          "body": "مدرسة رصّت 648 كرسيًا في 18 صفًا بالتساوي، ثم أزالت 3 كراسي من كل صف للصيانة. كم كرسيًا بقي في كل صف؟",
+          "modelAnswer": "648 ÷ 18 = 36 كرسيًا في الصف، ثم 36 - 3 = 33 كرسيًا.",
+          "explain": "قسمة ثم طرح.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-pow10",
+      "lessonId": "eg-les-pri5m-pow10",
+      "topicId": "eg-top-pri5-math-t1-decops",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الضرب والقسمة في قوى العدد 10 والأنماط",
+      "questions": [
+        {
+          "id": "eg-pm681",
+          "type": "mcq",
+          "body": "0.47 × 100 =",
+          "choices": [
+            "470",
+            "0.047",
+            "47",
+            "4.7"
+          ],
+          "answer": 2,
+          "explain": "إزاحة خانة يمينًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm682",
+          "type": "mcq",
+          "body": "6.3 ÷ 100 =",
+          "choices": [
+            "0.063",
+            "63",
+            "630",
+            "0.63"
+          ],
+          "answer": 0,
+          "explain": "إزاحة خانتين يسارًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm683",
+          "type": "mcq",
+          "body": "10³ يساوي:",
+          "choices": [
+            "30",
+            "10000",
+            "1000",
+            "100"
+          ],
+          "answer": 2,
+          "explain": "ثلاثة أصفار.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm684",
+          "type": "mcq",
+          "body": "2.4 كيلومتر يساوي كم مترًا؟",
+          "choices": [
+            "2400 متر",
+            "24 مترًا",
+            "240 متر",
+            "24000 متر"
+          ],
+          "answer": 0,
+          "explain": "الحساب: × 1000.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm685",
+          "type": "tf",
+          "body": "0.5 × 10 = 5 و0.5 × 100 = 50.",
+          "answer": true,
+          "explain": "إزاحة خانة وخانتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm686",
+          "type": "written",
+          "body": "أكمل النمط: 0.9 × 10 = ....، 0.9 × 100 = ....، 0.9 × 1000 = .... ثم اكتب القاعدة.",
+          "modelAnswer": "9، 90، 900. القاعدة: كل صفر في قوة العشرة يحرك العلامة العشرية خانة واحدة إلى اليمين.",
+          "explain": "نمط الإزاحة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-decmul-int",
+      "lessonId": "eg-les-pri5m-decmul-int",
+      "topicId": "eg-top-pri5-math-t1-decops",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: ضرب الكسور العشرية في أعداد صحيحة",
+      "questions": [
+        {
+          "id": "eg-pm691",
+          "type": "mcq",
+          "body": "0.4 × 5 =",
+          "choices": [
+            "2",
+            "2.5",
+            "0.2",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "4 × 5 = 20 ثم خانة عشرية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm692",
+          "type": "mcq",
+          "body": "0.12 × 4 =",
+          "choices": [
+            "48",
+            "0.048",
+            "4.8",
+            "0.48"
+          ],
+          "answer": 3,
+          "explain": "12 × 4 = 48 وخانتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm693",
+          "type": "mcq",
+          "body": "2.3 × 3 =",
+          "choices": [
+            "69",
+            "6.3",
+            "6.9",
+            "0.69"
+          ],
+          "answer": 2,
+          "explain": "23 × 3 = 69 ثم خانة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm694",
+          "type": "mcq",
+          "body": "ثمن 6 دفاتر سعر الدفتر 3.5 جنيه:",
+          "choices": [
+            "210 جنيهات",
+            "21 جنيهًا",
+            "18 جنيهًا",
+            "24 جنيهًا"
+          ],
+          "answer": 1,
+          "explain": "3.5 × 6 = 21.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm695",
+          "type": "tf",
+          "body": "0.7 + 0.7 + 0.7 = 0.7 × 3 = 2.1.",
+          "answer": true,
+          "explain": "الضرب جمع متكرر.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm696",
+          "type": "written",
+          "body": "احسب 0.45 × 6 بطريقتين: الجمع المتكرر وطريقة الخانات العشرية.",
+          "modelAnswer": "الجمع المتكرر: 0.45 + 0.45 + 0.45 + 0.45 + 0.45 + 0.45 = 2.7. الخانات: 45 × 6 = 270 وخانتان عشريتان فالناتج 2.70 = 2.7.",
+          "explain": "طريقتان بناتج واحد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-decmul-dec",
+      "lessonId": "eg-les-pri5m-decmul-dec",
+      "topicId": "eg-top-pri5-math-t1-decops",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: ضرب كسر عشري في كسر عشري بنموذج المساحة",
+      "questions": [
+        {
+          "id": "eg-pm701",
+          "type": "mcq",
+          "body": "0.6 × 0.4 =",
+          "choices": [
+            "2.4",
+            "0.24",
+            "0.024",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "6 × 4 = 24 وخانتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm702",
+          "type": "mcq",
+          "body": "0.8 × 0.5 =",
+          "choices": [
+            "0.04",
+            "0.45",
+            "4",
+            "0.4"
+          ],
+          "answer": 3,
+          "explain": "8 × 5 = 40 وخانتان ف0.40.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm703",
+          "type": "mcq",
+          "body": "1.3 × 0.2 =",
+          "choices": [
+            "0.026",
+            "26",
+            "2.6",
+            "0.26"
+          ],
+          "answer": 3,
+          "explain": "13 × 2 = 26 وخانتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm704",
+          "type": "mcq",
+          "body": "ناتج 0.5 × 0.5 =",
+          "choices": [
+            "0.25",
+            "0.1",
+            "1",
+            "2.5"
+          ],
+          "answer": 0,
+          "explain": "نصف النصف ربع.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm705",
+          "type": "tf",
+          "body": "عند ضرب كسرين عشريين أقل من واحد يكون الناتج أصغر من كليهما.",
+          "answer": true,
+          "explain": "جزء من جزء أصغر.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm706",
+          "type": "written",
+          "body": "احسب 0.7 × 0.6 بنموذج المساحة ثم بالقاعدة، واشرح سبب صغر الناتج.",
+          "modelAnswer": "بالنموذج: تقاطع 7 أعمدة و6 صفوف = 42 مربعًا من مئة. بالقاعدة: 7 × 6 = 42 وخانتان: 0.42. الناتج أصغر من 0.7 و0.6 لأننا نأخذ جزءًا من جزء.",
+          "explain": "نموذج وقاعدة وتفسير.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-dec-metric",
+      "lessonId": "eg-les-pri5m-dec-metric",
+      "topicId": "eg-top-pri5-math-t1-decops",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الكسور العشرية والنظام المتري والقياس",
+      "questions": [
+        {
+          "id": "eg-pm711",
+          "type": "mcq",
+          "body": "1.5 كجم تساوي:",
+          "choices": [
+            "1500 جم",
+            "1050 جم",
+            "150 جم",
+            "15 جم"
+          ],
+          "answer": 0,
+          "explain": "الحساب: × 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm712",
+          "type": "mcq",
+          "body": "750 ملليلتر تساوي كم لترًا؟",
+          "choices": [
+            "75 لترًا",
+            "0.075 لتر",
+            "0.75 لتر",
+            "7.5 لتر"
+          ],
+          "answer": 2,
+          "explain": "الحساب: ÷ 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm713",
+          "type": "mcq",
+          "body": "طول طاولة 1.25 متر يعني:",
+          "choices": [
+            "مترًا وربع كم",
+            "مترًا و25 سم",
+            "125 مترًا",
+            "1 متر و25 مم"
+          ],
+          "answer": 1,
+          "explain": "0.25 م = 25 سم.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm714",
+          "type": "mcq",
+          "body": "سلك 0.8 م قُصّ إلى 4 قطع متساوية، طول كل قطعة:",
+          "choices": [
+            "4 سم",
+            "0.2 مم",
+            "20 سم",
+            "2 سم"
+          ],
+          "answer": 2,
+          "explain": "0.8 ÷ 4 = 0.2 م.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm715",
+          "type": "tf",
+          "body": "3.05 كم = 3050 متر.",
+          "answer": true,
+          "explain": "الحساب: × 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm716",
+          "type": "written",
+          "body": "حوّل وقارن: أيهما أطول: 2.35 م أم 245 سم؟ وضح.",
+          "modelAnswer": "2.35 م = 235 سم (× 100)، و235 سم أقل من 245 سم، إذن 245 سم أطول بـ 10 سم.",
+          "explain": "تحويل ثم مقارنة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pri5m-decdiv",
+      "lessonId": "eg-les-pri5m-decdiv",
+      "topicId": "eg-top-pri5-math-t1-decops",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: قسمة الكسور العشرية على أعداد صحيحة وعلى كسور عشرية",
+      "questions": [
+        {
+          "id": "eg-pm721",
+          "type": "mcq",
+          "body": "0.9 ÷ 3 =",
+          "choices": [
+            "3",
+            "0.3",
+            "0.03",
+            "0.9"
+          ],
+          "answer": 1,
+          "explain": "9 ÷ 3 = 3 مع خانة عشرية.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm722",
+          "type": "mcq",
+          "body": "0.8 ÷ 0.2 =",
+          "choices": [
+            "40",
+            "0.04",
+            "4",
+            "0.4"
+          ],
+          "answer": 2,
+          "explain": "8 ÷ 2 بعد الإزاحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm723",
+          "type": "mcq",
+          "body": "شريط 1.2 م قُطع قطعًا طولها 0.3 م، عدد القطع:",
+          "choices": [
+            "12",
+            "6",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "1.2 ÷ 0.3 = 12 ÷ 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm724",
+          "type": "mcq",
+          "body": "0.45 ÷ 0.05 =",
+          "choices": [
+            "0.9",
+            "9",
+            "90",
+            "4.5"
+          ],
+          "answer": 1,
+          "explain": "45 ÷ 5 بعد الضرب في 100.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-pm725",
+          "type": "tf",
+          "body": "عند القسمة على عدد أصغر من واحد يكون الناتج أكبر من المقسوم.",
+          "answer": true,
+          "explain": "0.6 ÷ 0.2 = 3 أكبر من 0.6.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-pm726",
+          "type": "written",
+          "body": "وزعت أم 2.5 لتر عصير على 5 أكواب بالتساوي. كم لترًا في كل كوب؟ ثم أجب: لو كان الكوب 0.25 لتر فكم كوبًا يملأ اللتران والنصف؟",
+          "modelAnswer": "2.5 ÷ 5 = 0.5 لتر لكل كوب. 2.5 ÷ 0.25 = 250 ÷ 25 = 10 أكواب.",
+          "explain": "قسمة على صحيح وعلى عشري.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
