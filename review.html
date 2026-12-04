@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المراجعة الذكية — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.fc{min-height:170px;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:10px}
+.rt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.ch{display:block;width:100%;text-align:start;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);font-family:inherit;cursor:pointer;margin-top:8px}
+.ch.ok{border-color:var(--success);background:rgba(34,197,94,.12)} .ch.bad{border-color:#ef4444;background:rgba(239,68,68,.1)}
+.rs{width:100%;max-width:100%;box-sizing:border-box}
+</style>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:760px"></main>
+<script type="module">
+import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { getCurriculum, getQuizzes, getLessonBodies, getSubjectQuizzes } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+import { buildDeck, pickSession, currentMistakes, scheduleSummary, saveCardRating, RATINGS } from './assets/js/review.js';
+
+boot('dashboard.html');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const app = document.getElementById('app');
+const cur = await getCurriculum();
+const lite = (await getQuizzes()).quizzes;
+const quizSubject = {}; for (const q of lite) quizSubject[q.id] = q.subjectId;
+const subjects = [];
+for (const st of cur.stages) for (const tr of st.tracks || []) for (const s of tr.subjects || [])
+  if (!s.sharedAlias && (s.topics || []).some(t => (t.lessons || []).length)) subjects.push({ s, st, tr });
+const subjName = id => subjects.find(x => x.s.id === id)?.s.name || id;
+const lessonTitle = {}; for (const x of subjects) for (const t of x.s.topics) for (const l of t.lessons) lessonTitle[l.id] = l.title;
+const profile = store.getProfile();
+const params = new URLSearchParams(location.search);
+const state = { tab: params.get('tab') || 'cards', subject: params.get('subject') || (profile?.subjects || []).find(id => subjects.some(x => x.s.id === id)) || '' };
+const day = iso => new Date(iso).toLocaleDateString('ar', { day: 'numeric', month: 'long' });
+
+function header() {
+  const rv = store.getProgress().review, sc = scheduleSummary(rv), mis = currentMistakes(store.getProgress().attempts);
+  return `<div class="between" style="gap:10px;flex-wrap:wrap"><h2>المراجعة الذكية</h2><a class="btn sm ghost" href="dashboard.html"><i data-lucide="layout-dashboard"></i> لوحتي</a></div>
+  <p class="sub">راجع في الموعد المناسب لتثبّت ما تعلمته: بطاقات مصطلحات بمراجعة متباعدة، وأسئلة أخطأت فيها، وجدول مراجعاتك.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+    <div class="card" style="text-align:center;padding:12px 6px"><div class="stat-v" style="color:var(--warning)">${sc.dueCards.length}</div><div class="muted small">بطاقة مستحقة</div></div>
+    <div class="card" style="text-align:center;padding:12px 6px"><div class="stat-v" style="color:var(--warning)">${sc.dueLessons.length}</div><div class="muted small">درس للمراجعة</div></div>
+    <div class="card" style="text-align:center;padding:12px 6px"><div class="stat-v" style="color:#ef4444">${mis.length}</div><div class="muted small">سؤال خاطئ</div></div>
+  </div>
+  <div class="tabs">${[['cards', 'البطاقات'], ['mistakes', 'سجل الأخطاء'], ['schedule', 'جدولي']].map(([k, n]) => `<button class="btn sm ${state.tab === k ? '' : 'ghost'}" data-tab="${k}">${n}</button>`).join('')}</div><div id="pane"></div>`;
+}
+function paint() {
+  app.innerHTML = header();
+  app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { state.tab = b.dataset.tab; paint(); });
+  ({ cards: cardsTab, mistakes: mistakesTab, schedule: scheduleTab })[state.tab]();
+  refreshIcons();
+}
+
+// ---- بطاقات المصطلحات ----
+let session = null;
+async function cardsTab() {
+  const pane = document.getElementById('pane');
+  const opts = subjects.map(x => `<option value="${esc(x.s.id)}" ${x.s.id === state.subject ? 'selected' : ''}>${esc(x.s.name)} (${esc(x.st.name)})</option>`).join('');
+  pane.innerHTML = `<label class="muted small">المادة<select class="rs" id="sub"><option value="">اختر مادة…</option>${opts}</select></label><div id="deck" style="margin-top:14px"></div>`;
+  document.getElementById('sub').onchange = e => { state.subject = e.target.value; session = null; cardsTab(); };
+  const deckEl = document.getElementById('deck');
+  if (!state.subject) { deckEl.innerHTML = '<div class="card muted" style="text-align:center">اختر مادة لتبدأ جلسة مراجعة بطاقاتها.</div>'; return; }
+  deckEl.innerHTML = '<div class="card muted" style="text-align:center">جارٍ التحميل…</div>';
+  let lessons;
+  try {
+    const bodies = (await getLessonBodies(state.subject)).lessons;
+    const sub = subjects.find(x => x.s.id === state.subject).s;
+    lessons = sub.topics.flatMap(t => t.lessons).map(l => ({ id: l.id, title: l.title, terms: bodies[l.id]?.terms || [] }));
+  } catch { deckEl.innerHTML = '<div class="card muted" style="text-align:center">تعذّر تحميل البطاقات. تحقق من الاتصال وحاول مجددًا.</div>'; return; }
+  const cards = buildDeck(lessons);
+  if (!cards.length) { deckEl.innerHTML = '<div class="card muted" style="text-align:center">لا توجد مصطلحات لهذه المادة بعد.</div>'; return; }
+  const rv = store.getProgress().review;
+  if (!session) session = { ...pickSession(cards, rv), i: 0, done: 0, shown: false };
+  const s = session;
+  if (!s.cards.length) { deckEl.innerHTML = `<div class="card" style="text-align:center"><strong>لا بطاقات مستحقة الآن</strong><p class="muted small">${s.scheduled} بطاقة مجدولة لموعد لاحق. عُد لاحقًا أو راجع مادة أخرى.</p></div>`; return; }
+  if (s.i >= s.cards.length) { deckEl.innerHTML = `<div class="card" style="text-align:center"><strong>أنهيت جلسة اليوم</strong><p class="muted small">راجعت ${s.done} بطاقة. جدولنا موعد المراجعة القادمة لكل بطاقة حسب تقييمك.</p><button class="btn" id="again">جلسة جديدة</button></div>`; document.getElementById('again').onclick = () => { session = null; cardsTab(); }; return; }
+  const c = s.cards[s.i];
+  deckEl.innerHTML = `<p class="muted small">البطاقة ${s.i + 1} من ${s.cards.length} · مستحقة ${s.due} · جديدة ${s.fresh}</p>
+  <div class="progress" style="margin-bottom:12px"><span style="width:${Math.round(100 * s.i / s.cards.length)}%"></span></div>
+  <div class="card fc"><div class="muted small">${esc(c.lessonTitle)}</div><div style="font-size:1.25rem;font-weight:800">${md(c.term)}</div>
+    ${s.shown ? `<div style="border-top:1px solid var(--border);padding-top:10px">${md(c.def)}</div>` : '<button class="btn sm ghost" id="rev" style="align-self:center">اعرض التعريف</button>'}</div>
+  ${s.shown ? `<div class="rt">${Object.entries(RATINGS).map(([k, n]) => `<button class="btn sm ${k === 'good' ? 'teal' : 'ghost'}" data-r="${k}">${n}</button>`).join('')}</div>` : ''}`;
+  document.getElementById('rev')?.addEventListener('click', () => { s.shown = true; cardsTab(); });
+  deckEl.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { saveCardRating(c.id, b.dataset.r); store.logActivity({ kind: 'review', id: c.id, title: c.term, subject: subjName(state.subject) }); s.i++; s.done++; s.shown = false; cardsTab(); });
+}
+
+// ---- سجل الأخطاء ----
+async function mistakesTab() {
+  const pane = document.getElementById('pane');
+  const mis = currentMistakes(store.getProgress().attempts);
+  if (!mis.length) { pane.innerHTML = '<div class="card muted" style="text-align:center">لا أخطاء مسجلة حاليًا. الأسئلة التي تخطئ فيها في الاختبارات وبنك الأسئلة تظهر هنا، وتختفي عندما تجيب عنها صحيحًا.</div>'; return; }
+  pane.innerHTML = '<div class="card muted" style="text-align:center">جارٍ التحميل…</div>';
+  const subs = [...new Set(mis.map(m => quizSubject[m.quizId]).filter(Boolean))].slice(0, 8);
+  const qmap = {};
+  await Promise.all(subs.map(async sid => { try { for (const q of (await getSubjectQuizzes(sid)).quizzes) for (const x of q.questions || []) qmap[q.id + '|' + x.id] = { ...x, quizId: q.id, lessonId: q.lessonId, subjectId: sid }; } catch {} }));
+  const items = mis.map(m => qmap[m.quizId + '|' + m.questionId]).filter(Boolean).slice(0, 40);
+  const hidden = mis.length - items.length;
+  if (!items.length) { pane.innerHTML = '<div class="card muted" style="text-align:center">تعذّر تحميل نصوص الأسئلة الخاطئة. تحقق من الاتصال.</div>'; return; }
+  pane.innerHTML = `<p class="muted small">${mis.length} سؤالًا خاطئًا. أجب عن السؤال مجددًا؛ الإجابة الصحيحة تزيله من القائمة.</p>` + items.map((q, i) => `<div class="card" data-i="${i}" style="margin-bottom:12px"><div class="muted small" style="margin-bottom:6px">${esc(subjName(q.subjectId))}${q.lessonId ? ' · ' + esc(lessonTitle[q.lessonId] || '') : ''}</div><div style="font-weight:700">${md(String(q.body))}</div>${q.type === 'mcq' ? (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${md(String(c))}</button>`).join('') : q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>' : `<button class="btn sm ghost show" style="margin-top:8px">اعرض الإجابة النموذجية</button>`}<div class="fb" style="margin-top:10px"></div></div>`).join('') + (hidden > 0 ? `<p class="muted small">${hidden} سؤالًا آخر لم يُعرض (حد الجلسة 40 أو تعذّر تحميله).</p>` : '');
+  pane.onclick = e => {
+    const card = e.target.closest('[data-i]'); if (!card) return;
+    const q = items[+card.dataset.i], fb = card.querySelector('.fb'), ch = e.target.closest('.ch');
+    if (ch && !card.dataset.done) {
+      card.dataset.done = '1';
+      const ok = q.type === 'tf' ? String(q.answer) === ch.dataset.k : Number(ch.dataset.k) === Number(q.answer);
+      card.querySelectorAll('.ch').forEach(b => { const r = q.type === 'tf' ? String(q.answer) === b.dataset.k : Number(b.dataset.k) === Number(q.answer); if (r) b.classList.add('ok'); else if (b === ch) b.classList.add('bad'); });
+      fb.innerHTML = `<strong style="color:var(--${ok ? 'success' : 'warning'})">${ok ? 'صحيح، أُزيل من سجل الأخطاء' : 'ما زالت خاطئة، سنبقيها في القائمة'}</strong>${q.explain ? `<div class="muted small" style="margin-top:6px">${md(String(q.explain))}</div>` : ''}`;
+      try { store.recordAttempt(q.quizId, q.id, ok, ch.dataset.k); } catch {}
+    } else if (e.target.closest('.show')) {
+      e.target.closest('.show').remove();
+      fb.innerHTML = `<div class="notice"><div><strong>الإجابة النموذجية</strong><div class="muted small" style="margin-top:6px">${md(String(q.modelAnswer || q.explain || ''))}</div><div class="row" style="gap:8px;margin-top:10px"><button class="btn sm ghost self" data-v="1">أجبت بشكل صحيح</button><button class="btn sm ghost self" data-v="0">ما زلت أحتاج مراجعة</button></div></div></div>`;
+    } else if (e.target.closest('.self')) {
+      const v = e.target.closest('.self').dataset.v === '1';
+      try { store.recordAttempt(q.quizId, q.id, v, 'self'); } catch {}
+      card.querySelectorAll('.self').forEach(b => b.disabled = true);
+      e.target.closest('.self').textContent = v ? 'سُجّلت: أجبت صحيحًا' : 'سُجّلت: تحتاج مراجعة';
+    }
+  };
+}
+
+// ---- الجدول ----
+function scheduleTab() {
+  const pane = document.getElementById('pane');
+  const sc = scheduleSummary(store.getProgress().review);
+  const lessons = sc.rows.filter(r => r.kind === 'lesson');
+  const cards = sc.rows.filter(r => r.kind === 'card');
+  const lessonRow = r => { const id = r.id.slice(7), q = lite.find(x => x.lessonId === id && !x.placement); return `<div class="between card" style="padding:12px;margin-bottom:8px;gap:8px;flex-wrap:wrap"><div><strong>${esc(lessonTitle[id] || id)}</strong><div class="muted small">${r.due ? '<span class="chip warn" style="padding:1px 8px;font-size:11px">مستحقة الآن</span>' : 'الموعد ' + day(r.dueAt)}</div></div><div class="row"><a class="btn sm" href="${q ? 'quiz.html?quiz=' + esc(q.id) : 'lesson.html?lesson=' + esc(id)}">راجع</a></div></div>`; };
+  pane.innerHTML = (lessons.length ? '<h3 style="margin-bottom:10px">مراجعات الدروس</h3>' + lessons.slice(0, 30).map(lessonRow).join('') : '<div class="card muted" style="text-align:center;margin-bottom:12px">لا مراجعات دروس مجدولة بعد. تُجدول تلقائيًا بعد كل اختبار درس.</div>')
+    + `<div class="card muted small">بطاقات مجدولة: ${cards.length} (مستحقة الآن: ${sc.dueCards.length}). فاصل المراجعة يطول مع كل تقييم «أعرفها» ويعود ليومٍ واحد عند «لا أعرفها».</div>`;
+}
+paint();
+</script>
+</body>
+</html>
