@@ -110,7 +110,7 @@ if (!found) {
                 ${it.prereqMissing.length && it.state === 'new' ? '<span>يُفضّل إكمال دروس سابقة</span>' : ''}
               </div>
             </div>
-            <div class="row">${it.quiz ? `<a class="btn sm ghost" href="quiz.html?quiz=${esc(it.quiz.id)}"><i data-lucide="clipboard-check"></i> اختبار</a>` : ''}<a class="btn sm" href="lesson.html?lesson=${esc(it.lesson.id)}">ادرس</a></div>
+            <div class="row">${it.quiz ? `<a class="btn sm ghost" href="quiz.html?quiz=${esc(it.quiz.id)}"><i data-lucide="clipboard-check"></i> اختبار</a>` : ''}<a class="btn sm" href="lesson.html?lesson=${esc(it.lesson.id)}">ادرس</a><a class="btn sm ghost" href="tutor.html?lesson=${esc(it.lesson.id)}">اسأل المدرس</a></div>
           </div>`).join('')}</div></details>`;
     }).join('')}</div>`}`;
     refreshIcons();

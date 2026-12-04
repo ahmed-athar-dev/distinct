@@ -17,6 +17,7 @@
     <div><h2 style="font-size:24px">المدرس الذكي</h2><p class="muted small">مدرس شخصي بأنماط تدريس سبعة</p></div>
   </div>
 
+  <div class="card" id="ctx-card" style="display:none;margin:12px 0"></div>
   <div class="row" style="flex-wrap:wrap;gap:8px;margin:14px 0" id="modes">
     <button class="chip mode-pill active" data-mode="simple">مبسط جدًا</button>
     <button class="chip mode-pill" data-mode="beginner">من الصفر</button>
@@ -24,6 +25,7 @@
     <button class="chip mode-pill" data-mode="practice">تدريب</button>
     <button class="chip mode-pill" data-mode="exam">محاكاة امتحان</button>
     <button class="chip mode-pill" data-mode="review">مراجعة وتلخيص</button>
+    <button class="chip mode-pill" data-mode="stepwise">خطوة بخطوة</button>
     <button class="chip mode-pill" data-mode="socratic">سقراطي (تلميحات بلا حل)</button>
   </div>
 
@@ -62,6 +64,9 @@ import { boot, refreshIcons, toast } from './assets/js/ui.js';
 import { api } from './assets/js/api.js';
 import { openFeedback } from './assets/js/feedback.js';
 import { attachVoiceButton, stopVoice } from './assets/js/voice.js';
+import { getCurriculum, findLesson } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+import { buildContext, STEP_MODE, QUICK } from './assets/js/tutor-ctx.js';
 boot('tutor.html');
 
 let lastQA = null;
@@ -74,6 +79,7 @@ const MODES = {
   practice: 'أعط تدريبات وأسئلة تطبيقية على الموضوع مع الحلول.',
   exam: 'حاكي أسلوب أسئلة الامتحان على هذا الموضوع مع إجابات نموذجية.',
   review: 'لخّص الموضوع في نقاط مركزة للمراجعة السريعة.',
+  stepwise: STEP_MODE,
   socratic: 'لا تعط الإجابة مباشرة؛ وجّه السائل بتلميحات وأسئلة تقوده للحل.',
 };
 let mode = 'simple';
@@ -85,6 +91,25 @@ document.querySelectorAll('.mode-pill').forEach(b => b.addEventListener('click',
   else toast('سيُستخدم نمط «' + b.textContent.trim() + '» عند تسجيل الدخول');
 }));
 
+// سياق الدرس (المرحلة F): ?lesson=ID يربط الأسئلة بدرس محدد ومستوى الطالب فيه. لا يُرسل اسم الطالب ولا بياناته الشخصية.
+const ctxLessonId = new URLSearchParams(location.search).get('lesson') || '';
+let ctxInfo = null;
+if (ctxLessonId) {
+  try {
+    const cur = await getCurriculum(), hit = findLesson(cur, ctxLessonId);
+    if (hit) {
+      ctxInfo = { lessonId: ctxLessonId, lessonTitle: hit.lesson.title, subjectName: hit.subject?.name || '', stageName: hit.stage?.name || '' };
+    }
+  } catch {}
+}
+const withCtx = instruction => ctxInfo ? buildContext({ instruction, ...ctxInfo, results: store.getResults() }) : instruction;
+const ctxExtra = () => (ctxInfo ? { lesson_id: ctxInfo.lessonId } : undefined);
+if (ctxInfo) {
+  const cc = document.getElementById('ctx-card');
+  cc.style.display = '';
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  cc.innerHTML = '<div class="between" style="gap:8px;flex-wrap:wrap"><div><strong>أنت تسأل عن: ' + esc(ctxInfo.lessonTitle) + '</strong><div class="muted small">' + esc(ctxInfo.subjectName) + (ctxInfo.stageName ? ' · ' + esc(ctxInfo.stageName) : '') + '</div></div><a class="chip" href="tutor.html">إلغاء السياق</a></div><div class="row" id="quick" style="flex-wrap:wrap;gap:8px;margin-top:10px">' + QUICK.map((x, i) => '<button class="chip" data-i="' + i + '" type="button">' + x.label + '</button>').join('') + '</div><p class="muted small" style="margin:8px 0 0">يعرف المدرس اسم الدرس ومرحلتك ونتيجتك الأخيرة فيه فقط، دون اسمك أو بياناتك الشخصية.</p>';
+}
 const chat = document.getElementById('chat');
 const form = document.getElementById('ask');
 const input = document.getElementById('q');
@@ -152,13 +177,32 @@ async function enableLive() {
     addMsg(q, 'user');
     const pending = addMsg('يكتب المدرس…', 'ai');
     const stopWaiting = startWaiting(pending);
-    const r = await api.tutor(q, MODES[mode]);
+    const r = await api.tutor(q, withCtx(MODES[mode]), ctxExtra());
     stopWaiting();
     if (r.status === 200 && r.data?.answer) { pending.textContent = r.data.answer; lastQA = { question: q, answer: r.data.answer }; addSources(pending, r.data); attachVoiceButton(pending, r.data.answer); document.getElementById('hist-box').style.display = ''; }
     else if (r.status === 401) { pending.textContent = 'انتهت الجلسة — سجل الدخول مجددًا من صفحة حسابي.'; setTimeout(() => location.href = 'account.html', 1600); }
     else pending.textContent = r.data?.error || 'تعذر الاتصال بالخادم';
   });
 
+  document.getElementById('quick')?.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (!b) return; input.value = QUICK[+b.dataset.i].q; form.requestSubmit(); });
+  // محادثاتي السابقة: من سجل الخادم الخاص بحساب الطالب فقط
+  document.getElementById('hist-box').insertAdjacentHTML('beforeend', ' <button class="btn sm ghost" id="hist-show" type="button">محادثاتي السابقة</button><div id="hist-list" style="margin-top:10px"></div>');
+  document.getElementById('hist-show').addEventListener('click', async () => {
+    const box = document.getElementById('hist-list'); box.textContent = 'جارٍ التحميل…';
+    const r = await api.req('GET', '/api/ai/history');
+    const rows = r.status === 200 ? (r.data?.history || []).slice(0, 10) : null;
+    if (!rows) { box.textContent = r.data?.error || 'تعذر تحميل السجل الآن.'; return; }
+    if (!rows.length) { box.textContent = 'لا محادثات سابقة بعد.'; return; }
+    box.innerHTML = '';
+    rows.forEach(h => {
+      const d = document.createElement('details'); d.className = 'card'; d.style.cssText = 'margin-bottom:8px;padding:10px';
+      const sm = document.createElement('summary'); sm.style.cursor = 'pointer'; sm.textContent = h.question.slice(0, 90);
+      const a = document.createElement('div'); a.style.cssText = 'margin-top:8px;white-space:pre-wrap'; a.textContent = h.answer;
+      const src = document.createElement('div'); src.className = 'muted small'; src.style.marginTop = '6px';
+      src.textContent = h.grounded && h.sources?.length ? 'اعتمد على دروس: ' + h.sources.map(s => s.title).join('، ') : 'جواب عام غير موثّق من المنهاج';
+      d.append(sm, a, src); box.appendChild(d);
+    });
+  });
   document.getElementById('hist-del').addEventListener('click', async () => {
     if (!confirm('سيُحذف سجل محادثاتك مع المدرس نهائيًا من الخادم. هل تريد المتابعة؟')) return;
     const st = document.getElementById('hist-stat');
@@ -191,7 +235,7 @@ async function enableLive() {
     addMsg((ex.whole ? 'أُرسل نص الملف كاملًا (' + ex.excerpt.length + ' حرفًا).' : 'أُرسل مقطع واحد فقط (' + ex.excerpt.length + ' من ' + extracted.total_chars + ' حرفًا) اختير بمطابقة كلمات السؤال حرفيًا، وقد لا يكون فيه الجواب.') + ' بداية المقطع المرسل: «' + prev.slice(0, 160) + (prev.length > 160 ? '…' : '') + '»', 'ai').style.fontSize = '.88rem';
     const pending = addMsg('يكتب المدرس…', 'ai');
     const stopWaiting = startWaiting(pending);
-    const r = await api.tutor(q, MODES[mode]);
+    const r = await api.tutor(q, withCtx(MODES[mode]), ctxExtra());
     stopWaiting();
     if (r.status === 200 && r.data?.answer) {
       pending.textContent = r.data.answer;

@@ -113,7 +113,7 @@ if (!found) {
     <div class="row" style="flex-wrap:wrap;margin-bottom:24px">
       ${quiz ? `<a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبر نفسك في هذا الدرس</a>` : ''}
       ${mainVid ? `<a class="btn teal" href="${videoUrl(mainVid.video)}"><i data-lucide="play"></i> شاهد شرح الفيديو</a>` : ''}
-      <a class="btn ghost" href="tutor.html"><i data-lucide="bot"></i> اسأل المدرس الذكي</a>
+      <a class="btn ghost" href="tutor.html?lesson=${encodeURIComponent(lesson.id)}"><i data-lucide="bot"></i> اسأل المدرس الذكي</a>
     </div>
     ${subjVids.length ? `<h3 style="margin-bottom:6px">فيديوهات في مادة ${subject.name}</h3>
     <p class="muted small" style="margin-bottom:12px">لا يوجد بعد فيديو مرتبط بهذا الدرس تحديدًا. هذه فيديوهات عامة من المادة نفسها، قد لا تغطي موضوع هذا الدرس.</p>

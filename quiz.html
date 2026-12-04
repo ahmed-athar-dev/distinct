@@ -294,7 +294,7 @@ function runQuiz(quiz, resume) {
           const lessons = tp ? (tp.lessons || []) : [];
           return `<div style="padding:10px 0;border-top:1px solid var(--border)">
             <div style="font-weight:700">${tp ? tp.name : 'موضوع يحتاج مراجعة'} <span class="muted small">(${qs.length === 1 ? 'سؤال واحد خاطئ' : qs.length + ' أسئلة خاطئة'})</span></div>
-            ${lessons.map(l => `<a href="lesson.html?lesson=${l.id}" style="display:block;margin-top:6px;color:var(--indigo-400);font-size:14px">ادرس: ${l.title}</a>`).join('')}
+            ${lessons.map(l => `<a href="lesson.html?lesson=${l.id}" style="display:block;margin-top:6px;color:var(--indigo-400);font-size:14px">ادرس: ${l.title}</a><a href="tutor.html?lesson=${l.id}" style="display:block;margin-top:2px;color:var(--text-dim,var(--indigo-400));font-size:13px">اسأل المدرس عن: ${l.title}</a>`).join('')}
           </div>`;
         }).join('')}
         <a class="btn sm ghost" href="planner.html" style="margin-top:12px"><i data-lucide="calendar-days"></i> ولّد خطة مراجعة من نتائجي</a>
