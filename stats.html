@@ -50,6 +50,7 @@ const stageRows = [], subjectRows = [];
 for (const st of cur.stages) {
   let stLessons = 0; const subs = [];
   for (const tr of st.tracks) for (const s of tr.subjects) {
+    if (s.sharedAlias) continue;
     const lessons = (s.topics || []).flatMap(t => t.lessons || []);
     if (!lessons.length) continue;
     stLessons += lessons.length;

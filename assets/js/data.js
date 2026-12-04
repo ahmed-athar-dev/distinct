@@ -1,7 +1,15 @@
 // مادة تعيد استخدام وحدات مادة أخرى بالإشارة (reuseTopicsOf) بلا نسخ: تشير إلى كائنات الوحدات نفسها.
 function shareReusedTopics(cur) {
   const subs = cur.stages.flatMap(st => st.tracks).flatMap(t => t.subjects);
-  for (const s of subs) if (s.reuseTopicsOf) { const src = subs.find(x => x.id === s.reuseTopicsOf); if (src) s.topics = src.topics; }
+  // sharedSubjects: مسار يعرض مواد يملكها مسار آخر بالمعرّف دون تكرار. تُضاف نسخة إشارة (sharedAlias) بنفس المعرّف وتشترك في الوحدات نفسها؛ لا تُعدّ في الإحصاء والبحث.
+  for (const st of cur.stages) for (const tr of st.tracks) if (Array.isArray(tr.sharedSubjects) && !tr.__shared) {
+    tr.__shared = true;
+    for (const id of tr.sharedSubjects) {
+      const src = subs.find(x => x.id === id && !x.sharedAlias);
+      if (src && !tr.subjects.some(x => x.id === id)) tr.subjects.push({ ...src, sharedAlias: true, reuseTopicsOf: id });
+    }
+  }
+  for (const s of cur.stages.flatMap(st => st.tracks).flatMap(t => t.subjects)) if (s.reuseTopicsOf) { const src = subs.find(x => x.id === s.reuseTopicsOf); if (src) s.topics = src.topics; }
 }
 // تحميل محتوى المنصة (بيانات JSON) مع تخزين مؤقت بالذاكرة
 const cache = {};
@@ -53,7 +61,7 @@ function load(name0) {
     try {
       const res = await fetchRetry(path);
       cache[name] = await res.json();
-      if (name0 === 'curriculum.lite') shareReusedTopics(cache[name]);
+      if (name0 === 'curriculum.lite' || name0 === 'curriculum') shareReusedTopics(cache[name]);
       return cache[name];
     } catch (e) { throw new Error(`تعذر تحميل ${path}`); }
     finally { delete inflight[name]; if (--pending <= 0) { pending = 0; bar(false); setTimeout(() => window.__loadFonts && window.__loadFonts(), 200); } window.__dlPending = pending; }

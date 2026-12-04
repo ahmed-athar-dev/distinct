@@ -52,8 +52,9 @@ async function corpus() {
   for (const stage of cur.stages)
     for (const track of stage.tracks)
       for (const sub of track.subjects) {
+        if (sub.sharedAlias) continue;
         items.push({ type: 'subject', title: sub.name, sub: stage.name, href: `subject.html?subject=${sub.id}`, hay: norm(`${sub.name} ${stage.name}`) });
-        for (const tp of sub.topics || [])
+        if (!sub.sharedAlias) for (const tp of sub.topics || [])
           for (const les of tp.lessons || [])
             items.push({ type: 'lesson', title: les.title, sub: `${sub.name} · ${tp.name}`, href: `lesson.html?lesson=${les.id}`, hay: norm(`${les.title} ${les.summary || ''} ${tp.name} ${sub.name}`) });
       }

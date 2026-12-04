@@ -26,6 +26,7 @@
       </form>
       <div id="suggest-box" class="suggest-box" hidden></div>
       <div id="search-results" class="container" style="max-width:640px;text-align:start"></div>
+      <div class="row" id="country-switch-top" style="justify-content:center;gap:8px;margin:0 0 14px" aria-label="الدولة"></div>
       <div class="hero-actions">
         <a class="btn" href="subjects.html"><i data-lucide="play"></i> ابدأ التعلم</a>
         <a class="btn ghost" href="tutor.html"><i data-lucide="brain-circuit"></i> المدرس الذكي</a>
@@ -149,6 +150,7 @@ import { runSearch, renderResults, suggest, SEARCH_FILTERS } from './assets/js/s
 import { store } from './assets/js/store.js';
 import { mountCountrySwitch } from './assets/js/country.js';
 mountCountrySwitch(document.getElementById('country-switch'));
+mountCountrySwitch(document.getElementById('country-switch-top'));
 
 boot('index.html');
 
@@ -158,7 +160,7 @@ const cur = await getCurriculum();
 const lessons = allLessons(cur);
 const quizzesData = await getQuizzes();
 const resourcesData = await getResources();
-const withContent = cur.stages.reduce((n, s) => n + s.tracks.reduce((m, t) => m + t.subjects.filter(sub => (sub.topics||[]).some(tp => (tp.lessons||[]).length)).length, 0), 0);
+const withContent = cur.stages.reduce((n, s) => n + s.tracks.reduce((m, t) => m + t.subjects.filter(sub => !sub.sharedAlias && (sub.topics||[]).some(tp => (tp.lessons||[]).length)).length, 0), 0);
 document.getElementById('stats').innerHTML = [
   { n: lessons.length, t: 'درسًا متاحًا' },
   { n: quizzesData.quizzes.length, t: 'اختبارًا حقيقيًا' },
@@ -205,8 +207,8 @@ document.getElementById('lessons').innerHTML = lessons.slice(0, 12).map(x => `
 
 // المراحل
 document.getElementById('stages').innerHTML = cur.stages.map(s => {
-  const subjAll = s.tracks.reduce((n,t)=>n+t.subjects.length,0);
-    const subj = s.tracks.reduce((n,t)=>n+t.subjects.filter(x=>(x.topics||[]).some(tp=>(tp.lessons||[]).length)).length,0);
+  const subjAll = s.tracks.reduce((n,t)=>n+t.subjects.filter(x=>!x.sharedAlias).length,0);
+    const subj = s.tracks.reduce((n,t)=>n+t.subjects.filter(x=>!x.sharedAlias&&(x.topics||[]).some(tp=>(tp.lessons||[]).length)).length,0);
   return `<a class="card hover" href="subjects.html?stage=${s.id}">
     <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--cyan-500));margin-bottom:12px">${s.iconSvg ? `<svg class="eg-ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${s.iconSvg}</svg>` : `<i data-lucide="${s.icon}"></i>`}</span>
     <h3 style="font-size:17px">${s.name}</h3>
@@ -217,7 +219,7 @@ document.getElementById('stages').innerHTML = cur.stages.map(s => {
 // المواد: الأكثر استخدامًا على هذا الجهاز إن وُجد نشاط، وإلا أبرز المتاح
 const withLessons = [];
 for (const s of cur.stages) for (const t of s.tracks) for (const sub of t.subjects) {
-  if ((sub.topics||[]).some(tp => (tp.lessons||[]).length)) withLessons.push(sub);
+  if (!sub.sharedAlias && (sub.topics||[]).some(tp => (tp.lessons||[]).length)) withLessons.push(sub);
 }
 let ordered = withLessons;
 if (results.length) {
