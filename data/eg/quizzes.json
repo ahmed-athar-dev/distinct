@@ -7422,6 +7422,623 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-math8-real",
+      "lessonId": "eg-les-math8-real",
+      "topicId": "eg-top-math8-t1-real",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الأعداد الحقيقية",
+      "questions": [
+        {
+          "id": "eg-egr11",
+          "type": "mcq",
+          "body": "أي عدد غير نسبي؟",
+          "choices": [
+            "3/4",
+            "-7",
+            "√2",
+            "0.5"
+          ],
+          "answer": 2,
+          "explain": "لا يكتب كسرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr12",
+          "type": "mcq",
+          "body": "العدد 0.666... عدد:",
+          "choices": [
+            "صحيح سالب",
+            "غير حقيقي",
+            "نسبي دوري",
+            "غير نسبي"
+          ],
+          "answer": 2,
+          "explain": "دوري = 2/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr13",
+          "type": "mcq",
+          "body": "الأعداد الحقيقية تنقسم إلى:",
+          "choices": [
+            "صحيحة فقط",
+            "زوجية وفردية",
+            "نسبية وغير نسبية",
+            "موجبة وسالبة فقط"
+          ],
+          "answer": 2,
+          "explain": "التقسيم الأساسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr14",
+          "type": "tf",
+          "body": "كل عدد صحيح هو عدد نسبي.",
+          "answer": true,
+          "explain": "مثل 5=5/1.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr15",
+          "type": "written",
+          "body": "صنّف الأعداد: -3، 0.25، √5، 7/2.",
+          "modelAnswer": "-3 نسبي صحيح؛ 0.25 نسبي منتهٍ؛ √5 غير نسبي؛ 7/2 نسبي (3.5).",
+          "explain": "نسبي أو غير نسبي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-intervals",
+      "lessonId": "eg-les-math8-intervals",
+      "topicId": "eg-top-math8-t1-real",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الفترات والعمليات عليها",
+      "questions": [
+        {
+          "id": "eg-egr21",
+          "type": "mcq",
+          "body": "الفترة [2،5] تعني:",
+          "choices": [
+            "س > 2",
+            "2 < س < 5",
+            "2 ≤ س ≤ 5",
+            "س < 5"
+          ],
+          "answer": 2,
+          "explain": "مغلقة تضم الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr22",
+          "type": "mcq",
+          "body": "[1،4] ∩ [3،6] =:",
+          "choices": [
+            "(1،4)",
+            "[3،4]",
+            "[1،6]",
+            "∅"
+          ],
+          "answer": 1,
+          "explain": "الجزء المشترك.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr23",
+          "type": "mcq",
+          "body": "(0،2) ∪ [2،5] =:",
+          "choices": [
+            "[0،5]",
+            "(0،5]",
+            "(0،5)",
+            "[2،5]"
+          ],
+          "answer": 1,
+          "explain": "اتحاد متصل.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr24",
+          "type": "tf",
+          "body": "الفترة المفتوحة لا تضم طرفيها.",
+          "answer": true,
+          "explain": "الفترة المفتوحة (أ، ب) لا تضم أ ولا ب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr25",
+          "type": "written",
+          "body": "أوجد [-1،3] ∩ (1،∞) واكتب الناتج بترميز الفترات.",
+          "modelAnswer": "(1،3]: أكبر من 1 وأصغر من أو يساوي 3.",
+          "explain": "مشترك الفترتين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-realops",
+      "lessonId": "eg-les-math8-realops",
+      "topicId": "eg-top-math8-t1-real",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: العمليات على الأعداد الحقيقية",
+      "questions": [
+        {
+          "id": "eg-egr31",
+          "type": "mcq",
+          "body": "4√2+3√2 =:",
+          "choices": [
+            "7√2",
+            "√14",
+            "12√2",
+            "7√4"
+          ],
+          "answer": 0,
+          "explain": "متشابهة تجمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr32",
+          "type": "mcq",
+          "body": "√3×√12 =:",
+          "choices": [
+            "6",
+            "√15",
+            "3√4",
+            "36"
+          ],
+          "answer": 0,
+          "explain": "الحساب: √36=6.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr33",
+          "type": "mcq",
+          "body": "خاصية أ(ب+ج)=أب+أج تسمى:",
+          "choices": [
+            "التجميع",
+            "الدمج",
+            "التوزيع",
+            "الإبدال"
+          ],
+          "answer": 2,
+          "explain": "توزيع الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr34",
+          "type": "tf",
+          "body": "√2+√3 لا تساوي √5.",
+          "answer": true,
+          "explain": "جذور مختلفة لا تجمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr35",
+          "type": "written",
+          "body": "بسّط: 5√3 - 2√3 + √3×√12.",
+          "modelAnswer": "3√3 + √36 = 3√3 + 6.",
+          "explain": "اجمع المتشابهة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-rootrules",
+      "lessonId": "eg-les-math8-rootrules",
+      "topicId": "eg-top-math8-t1-real",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: قوانين الجذور التربيعية والتكعيبية",
+      "questions": [
+        {
+          "id": "eg-egr41",
+          "type": "mcq",
+          "body": "√72 =:",
+          "choices": [
+            "8√3",
+            "6√2",
+            "36√2",
+            "2√6"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 72=36×2.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr42",
+          "type": "mcq",
+          "body": "1/√3 بعد إنطاق المقام:",
+          "choices": [
+            "√3",
+            "√3/3",
+            "3√3",
+            "1/3"
+          ],
+          "answer": 1,
+          "explain": "اضرب في √3/√3.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr43",
+          "type": "mcq",
+          "body": "∛-8 =:",
+          "choices": [
+            "2",
+            "غير معرف",
+            "-4",
+            "-2"
+          ],
+          "answer": 3,
+          "explain": "الحساب: (-2)³=-8.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr44",
+          "type": "tf",
+          "body": "(√7)² = 7.",
+          "answer": true,
+          "explain": "تعريف الجذر.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr45",
+          "type": "written",
+          "body": "بسّط: √200 + √8 - 10/√2.",
+          "modelAnswer": "10√2+2√2-5√2 = 7√2.",
+          "explain": "بسّط كل حد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-exproots",
+      "lessonId": "eg-les-math8-exproots",
+      "topicId": "eg-top-math8-t1-real",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: قوانين الأسس في الأعداد الحقيقية",
+      "questions": [
+        {
+          "id": "eg-egr51",
+          "type": "mcq",
+          "body": "16^(1/2) =:",
+          "choices": [
+            "4",
+            "2",
+            "16",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "جذر تربيعي.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr52",
+          "type": "mcq",
+          "body": "27^(2/3) =:",
+          "choices": [
+            "9",
+            "18",
+            "81",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "(∛27)²=3²=9.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egr53",
+          "type": "mcq",
+          "body": "5⁻² =:",
+          "choices": [
+            "-10",
+            "-25",
+            "1/10",
+            "1/25"
+          ],
+          "answer": 3,
+          "explain": "مقلوب القوة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr54",
+          "type": "mcq",
+          "body": "√7 كقوة كسرية:",
+          "choices": [
+            "7^(2/1)",
+            "7^(1/2)",
+            "7^(-2)",
+            "7^2"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 7^(1/2). نصف أس.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr55",
+          "type": "tf",
+          "body": "أ^(1/3) هو الجذر التكعيبي لـ أ.",
+          "answer": true,
+          "explain": "تعريف الأس الكسري.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr56",
+          "type": "written",
+          "body": "احسب: 25^(1/2) + 8^(1/3) - 4^(-1/2).",
+          "modelAnswer": "5+2-1/2 = 6.5 = 13/2.",
+          "explain": "جذور ومقلوب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-gcf",
+      "lessonId": "eg-les-math8-gcf",
+      "topicId": "eg-top-math8-t1-factor",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التحليل بإخراج العامل المشترك الأكبر",
+      "questions": [
+        {
+          "id": "eg-egr61",
+          "type": "mcq",
+          "body": "حلل: 8س²+12س =:",
+          "choices": [
+            "8س(س+3)",
+            "2س(4س+6)",
+            "4س(2س+3)",
+            "4س(2س+12)"
+          ],
+          "answer": 2,
+          "explain": "ع.م.أ = 4س.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr62",
+          "type": "mcq",
+          "body": "ع.م.أ للحدين 6أ³ و9أ² هو:",
+          "choices": [
+            "3أ",
+            "3أ²",
+            "أ",
+            "6أ³"
+          ],
+          "answer": 1,
+          "explain": "أكبر قاسم وأصغر أس.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr63",
+          "type": "mcq",
+          "body": "التحقق من التحليل يكون بـ:",
+          "choices": [
+            "التعويض فقط",
+            "الرسم",
+            "القسمة",
+            "إعادة الضرب"
+          ],
+          "answer": 3,
+          "explain": "نوزع العامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr64",
+          "type": "tf",
+          "body": "10أب+5أ = 5أ(2ب+1).",
+          "answer": true,
+          "explain": "تحليل صحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr65",
+          "type": "written",
+          "body": "حلل تحليلًا تامًا: 14س³-21س²+7س.",
+          "modelAnswer": "7س(2س²-3س+1).",
+          "explain": "ع.م.أ = 7س.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-trinomial",
+      "lessonId": "eg-les-math8-trinomial",
+      "topicId": "eg-top-math8-t1-factor",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: تحليل ثلاثية الحدود",
+      "questions": [
+        {
+          "id": "eg-egr71",
+          "type": "mcq",
+          "body": "حلل: س²+8س+15 =:",
+          "choices": [
+            "(س+3)(س+5)",
+            "(س-3)(س-5)",
+            "(س+1)(س+15)",
+            "(س+8)(س+15)"
+          ],
+          "answer": 0,
+          "explain": "3×5=15 و3+5=8.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr72",
+          "type": "mcq",
+          "body": "حلل: س²-2س-15 =:",
+          "choices": [
+            "(س+5)(س+3)",
+            "(س-15)(س+1)",
+            "(س+5)(س-3)",
+            "(س-5)(س+3)"
+          ],
+          "answer": 3,
+          "explain": "-5×3=-15 و-5+3=-2.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr73",
+          "type": "mcq",
+          "body": "إذا كان الحد المطلق سالبًا فالعاملان:",
+          "choices": [
+            "موجبان",
+            "سالبان",
+            "متساويان",
+            "مختلفا الإشارة"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: مختلفا الإشارة. ضرب سالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr74",
+          "type": "tf",
+          "body": "س²-9=(س+3)(س-3) حالة خاصة (فرق بين مربعين).",
+          "answer": true,
+          "explain": "ن=-9 وم=0.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr75",
+          "type": "written",
+          "body": "حلل: س²+س-20.",
+          "modelAnswer": "(س+5)(س-4) لأن 5×(-4)=-20 و5+(-4)=1.",
+          "explain": "ابحث عن العددين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-special",
+      "lessonId": "eg-les-math8-special",
+      "topicId": "eg-top-math8-t1-factor",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: تحليل الحالات الخاصة",
+      "questions": [
+        {
+          "id": "eg-egr81",
+          "type": "mcq",
+          "body": "حلل: س²-36 =:",
+          "choices": [
+            "(س+6)(س-6)",
+            "(س-36)(س+1)",
+            "(س-6)²",
+            "(س+6)²"
+          ],
+          "answer": 0,
+          "explain": "فرق بين مربعين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr82",
+          "type": "mcq",
+          "body": "س²+14س+49 =:",
+          "choices": [
+            "(س-7)²",
+            "(س+7)(س-7)",
+            "(س+7)²",
+            "(س+14)²"
+          ],
+          "answer": 2,
+          "explain": "مربع كامل.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr83",
+          "type": "mcq",
+          "body": "حلل: س³-27 =:",
+          "choices": [
+            "(س-3)³",
+            "(س-3)(س²+9)",
+            "(س+3)(س²-9)",
+            "(س-3)(س²+3س+9)"
+          ],
+          "answer": 3,
+          "explain": "فرق بين مكعبين.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egr84",
+          "type": "tf",
+          "body": "4س²-9=(2س+3)(2س-3).",
+          "answer": true,
+          "explain": "مربعا 2س و3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr85",
+          "type": "written",
+          "body": "حلل: 9س²-16.",
+          "modelAnswer": "(3س+4)(3س-4) لأنه فرق بين مربعي 3س و4.",
+          "explain": "فرق بين مربعين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-grouping",
+      "lessonId": "eg-les-math8-grouping",
+      "topicId": "eg-top-math8-t1-factor",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التحليل بالتقسيم",
+      "questions": [
+        {
+          "id": "eg-egr91",
+          "type": "mcq",
+          "body": "حلل: أس+بس+أص+بص =:",
+          "choices": [
+            "لا يحلل",
+            "(س+ص)(أ+ب)",
+            "(س+أ)(ص+ب)",
+            "(س+ب)(ص+أ)"
+          ],
+          "answer": 1,
+          "explain": "قوسان متماثلان.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr92",
+          "type": "mcq",
+          "body": "خطوة بعد 2س(س+3)+5(س+3):",
+          "choices": [
+            "(س+3)+(2س+5)",
+            "(س+3)(2س+5)",
+            "2س+5",
+            "(2س+3)(س+5)"
+          ],
+          "answer": 1,
+          "explain": "إخراج القوس المشترك.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egr93",
+          "type": "mcq",
+          "body": "التحليل بالتقسيم يناسب مقادير ذات:",
+          "choices": [
+            "ثلاثة فقط",
+            "أربعة حدود",
+            "حد واحد",
+            "حدين"
+          ],
+          "answer": 1,
+          "explain": "زوجان من الحدود.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr94",
+          "type": "tf",
+          "body": "س²+2س+3س+6=(س+2)(س+3).",
+          "answer": true,
+          "explain": "س(س+2)+3(س+2).",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egr95",
+          "type": "written",
+          "body": "حلل بالتقسيم: 3أ²+6أ+أب+2ب.",
+          "modelAnswer": "3أ(أ+2)+ب(أ+2) = (أ+2)(3أ+ب).",
+          "explain": "زوجان ثم قوس مشترك.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
