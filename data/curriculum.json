@@ -15970,6 +15970,222 @@
                       "refs": [
                         "res-moe-g12-english"
                       ]
+                    },
+                    {
+                      "id": "les-englit-unfamiliar-vocab",
+                      "title": "التعامل مع المفردات غير المألوفة أثناء القراءة",
+                      "minutes": 35,
+                      "requires": [
+                        "les-englit-reading"
+                      ],
+                      "summary": "مهارة Reading Plus الأولى: عند مصادفة كلمة مجهولة لا تتوقف فوراً ولا تفتح القاموس، بل واصل القراءة أولاً فقد يتضح المعنى أو تكون الكلمة غير ضرورية للفهم العام. استراتيجية التخمين المرتبة: اقرأ الجملة كاملة والجملة قبلها وبعدها، وحدد نوع الكلمة نحوياً (اسم أم فعل أم صفة) من موقعها، وابحث عن قرائن السياق: تعريف مضمّن أو إعادة صياغة (that is, in other words)، أو مثال (such as)، أو مرادف قريب، أو ضد (unlike, but, whereas)، أو منطق الموقف العام. افكك الكلمة: بادئة وجذر ولاحقة (un-read-able)، فالبادئات الشائعة un- وre- وmis- وover- واللواحق -tion و-ous و-ly تكشف جزءاً من المعنى. خمن ثم تحقق: هل التخمين ينسجم مع بقية النص؟ في الامتحان، القاموس غير متاح فهذه المهارة حاسمة، لكن في التعلم المنزلي دوّن الكلمة وتحقق لاحقاً.",
+                      "points": [
+                        "واصل القراءة أولاً ولا تتوقف.",
+                        "حدد نوع الكلمة من موقعها.",
+                        "قرائن: تعريف ومثال ومرادف وضد.",
+                        "فكك البادئة والجذر واللاحقة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "قرينة السياق",
+                          "d": "دليل في النص يكشف معنى كلمة"
+                        },
+                        {
+                          "t": "restatement",
+                          "d": "إعادة صياغة تشرح معنى"
+                        },
+                        {
+                          "t": "word parts",
+                          "d": "بادئة وجذر ولاحقة تكشف المعنى"
+                        }
+                      ],
+                      "examples": [
+                        "The boy was reluctant to join, but his eager sister ran ahead. كلمة reluctant مجهولة، لكن but تعارضها مع eager (المتحمسة)، فتعني متردداً أو متمنعاً."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-eng12rp"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-ever",
+                      "title": "كلمات السؤال بلاحقة -ever",
+                      "minutes": 30,
+                      "requires": [
+                        "les-englit-unfamiliar-vocab"
+                      ],
+                      "summary": "إضافة -ever لكلمات السؤال تنتج كلمات ذات معانٍ مميزة في Reading Plus: whoever أيّاً كان الشخص (Whoever finishes first wins = أيّاً كان من ينهي أولاً يفوز)، وwhatever أيّاً كان الشيء (Take whatever you need)، وwhenever في أي وقت (Come whenever you like)، وwherever في أي مكان (Sit wherever you want)، وwhichever أيّاً كان الاختيار من محدود (Choose whichever book you prefer)، وhowever بأي طريقة كانت أو مهما (However hard it is, keep trying = مهما كان صعباً). تنقسم وظيفياً: someها تفتتح جملاً اسمية تعمّم المعنى (مهما/أيّاً كان)، وتعمل أحياناً للتعبير عن اللامبالاة (Whatever! أيّاً كان الأمر!). however لها استخدام ثانٍ شائع كرابط تعارض بمعنى \"ومع ذلك\" تليها فاصلة (It was raining. However, we went out). السياق يحدد أي معنى يقصد.",
+                      "points": [
+                        "whoever/whatever: أيّاً كان الشخص/الشيء.",
+                        "whenever/wherever: أي وقت/مكان.",
+                        "however + صفة: مهما كان.",
+                        "however كرابط مستقل: ومع ذلك."
+                      ],
+                      "terms": [
+                        {
+                          "t": "-ever words",
+                          "d": "كلمات سؤال بلاحقة تعميم المعنى"
+                        },
+                        {
+                          "t": "whoever",
+                          "d": "أيّاً كان الشخص"
+                        },
+                        {
+                          "t": "however",
+                          "d": "مهما كان، أو ومع ذلك كرابط"
+                        }
+                      ],
+                      "examples": [
+                        "Whoever wrote this note has beautiful handwriting (أيّاً كان الكاتب). However busy you are, call your mother (مهما كنت مشغولاً). It rained; however, we played (ومع ذلك لعبنا)."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-eng12rp"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-compound-adj",
+                      "title": "الصفات والأفعال المركبة",
+                      "minutes": 30,
+                      "requires": [
+                        "les-englit-ever"
+                      ],
+                      "summary": "الصفة المركبة Compound adjective تتكون من كلمتين أو أكثر تربطها واصلة وتعمل معاً وصفاً واحداً قبل الاسم: a well-known author (كاتب معروف)، a ten-year-old boy (ولد في العاشرة)، a fast-growing city (مدينة سريعة النمو)، a hard-working student (طالب مجتهد)، a middle-aged man (رجل متوسط العمر). قواعدها: الواصلة hyphens بين أجزائها إجبارية قبل الاسم، والاسم داخلها يبقى مفرداً حتى مع عدد (a five-minute walk لا five-minutes)، وبعد الاسم غالباً تفكك الواصلة (The boy is ten years old). الأفعال المركبة بالمعنى الآخر تتكون من فعل وحرف جر أو ظرف يغير المعنى كلياً: look after يعتني بـ، وlook forward to يتطلع لـ، وput off يؤجل، وtake off يقلع أو يخلع. تحفظ كوحدات معجمية كاملة لأن معناها لا يستنتج من أجزائها دائماً.",
+                      "points": [
+                        "واصلة بين الأجزاء قبل الاسم.",
+                        "الاسم داخل الصفة المركبة يبقى مفرداً.",
+                        "a ten-year-old boy مقابل he is ten years old.",
+                        "الأفعال المركبة وحدات معجمية محفوظة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Compound adjective",
+                          "d": "كلمات موصولة تعمل صفة واحدة"
+                        },
+                        {
+                          "t": "hyphen",
+                          "d": "الواصلة بين أجزاء المركب"
+                        },
+                        {
+                          "t": "phrasal verb",
+                          "d": "فعل مع حرف جر بمعنى جديد"
+                        }
+                      ],
+                      "examples": [
+                        "صواب: a five-year-old child. خطأ: a five-years-old child. الاسم داخل المركب لا يجمع لأنه جزء من صفة لا عدد مستقل."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-eng12rp"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-synonyms",
+                      "title": "المرادفات والدقة المعجمية",
+                      "minutes": 30,
+                      "requires": [
+                        "les-englit-compound-adj"
+                      ],
+                      "summary": "المرادفات Synonyms كلمات متقاربة المعنى لكنها نادراً متطابقة تماماً؛ الدقة المعجمية تعني اختيار الأنسب للسياق. تتمايز المرادفات في: الرسمية (commence رسمي مقابل begin عادي، وpurchase مقابل buy)، وشدة المعنى (big ثم huge ثم enormous تدرجاً)، والدلالة الانفعالية connotation (slim مدح مقابل skinny ذم لنحافة، وeconomical توفيري مقابل stingy بخيل)، والاقتران النحوي collocation (نقول make a decision لا do a decision، وstrong tea لا powerful tea). في نصوص القراءة تخدم المرادفات التنويع وتفادي التكرار: قد تذكر الفقرة money ثم تشير إليها cash وwealth وfunds، وفهم أنها إحالات لشيء واحد ضروري لتتبع النص. في الامتحان، سؤال \"اكتب مرادفاً من النص\" يتطلب مطابقة المعنى والنوع النحوي معاً.",
+                      "points": [
+                        "المرادفات تتمايز ولا تتطابق.",
+                        "الرسمية والشدة والدلالة الانفعالية.",
+                        "collocation: اقترانات ثابتة.",
+                        "النصوص تشير للشيء الواحد بمرادفاته."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Synonym",
+                          "d": "كلمة قريبة المعنى من أخرى"
+                        },
+                        {
+                          "t": "connotation",
+                          "d": "الدلالة الانفعالية المصاحبة للكلمة"
+                        },
+                        {
+                          "t": "collocation",
+                          "d": "اقتران نحوي معتاد بين كلمتين"
+                        }
+                      ],
+                      "examples": [
+                        "تدرج الشدة: angry غاضب، furious شديد الغضب. تدرج الرسمية: ask عادي، request رسمي. اقتران: heavy rain لا strong rain."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-eng12rp"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-the-adj",
+                      "title": "عبارات the مع الصفة للدلالة على فئة",
+                      "minutes": 30,
+                      "requires": [
+                        "les-englit-synonyms"
+                      ],
+                      "summary": "بنية the + adjective تحول الصفة إلى اسم جمع عام يدل على فئة من الناس: the rich الأغنياء، the poor الفقراء، the young الشباب، the elderly كبار السن، the unemployed العاطلون عن العمل، the disabled ذوو الإعاقة، the blind المكفوفون. قواعدها: الفعل بعدها جمع دائماً لأنها فئة (The poor need help لا needs)، ولا تضاف s للصفة (the poors خطأ)، وهي عامة شاملة فلا تصلح لفرد واحد (لفرد نقول a rich man لا a rich). تميز عن the + nationality adjective للجنسيات المنتهية بـ -sh أو -ch أو -ese كـ the English وthe French وthe Chinese بنفس معنى الشعب كله. استخدمتها نصوص Reading Plus في مناقشة الفجوة بين the rich وthe poor، وهي شائعة في مقالات القضايا الاجتماعية في الامتحانات.",
+                      "points": [
+                        "the + صفة = فئة من الناس.",
+                        "الفعل بعدها جمع دائماً.",
+                        "لا s على الصفة ولا تصلح لفرد.",
+                        "الجنسيات -sh/-ch/-ese بنفس القاعدة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the + adjective",
+                          "d": "صفة مسبوقة بـ the تدل على فئة"
+                        },
+                        {
+                          "t": "the rich",
+                          "d": "الأغنياء كفئة عامة"
+                        },
+                        {
+                          "t": "the elderly",
+                          "d": "كبار السن بأسلوب مهذب"
+                        }
+                      ],
+                      "examples": [
+                        "The elderly often need special care (كبار السن كفئة، والفعل need جمع). لشخص واحد: an elderly man."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-eng12rp"
+                      ]
+                    },
+                    {
+                      "id": "les-englit-figurative",
+                      "title": "اللغة المجازية وغير الحرفية",
+                      "minutes": 35,
+                      "requires": [
+                        "les-englit-reading"
+                      ],
+                      "summary": "اللغة المجازية Figurative language تقول أكثر من المعنى الحرفي، وفهمها ضروري لنصوص Reading Plus الأدبية والتاريخية. أشكالها: التشبيه Simile بأداة مثل like أو as (as brave as a lion شجاع كأسد)، والاستعارة Metaphor بمساواة مباشرة بلا أداة (He is a rock في مواقف الشدة)، والتجسيد Personification بإسناد صفات بشرية لغير البشر (The wind whispered الريح تهمس)، والمبالغة Hyperbole للتأكيد (I have told you a million times)، والكناية Idiom بمعنى غير قابل للاستنتاج الحرفي (It is raining cats and dogs تمطر بغزارة). التمييز بين الحرفي والمجازي يعتمد السياق: الجملة المستحيلة حرفياً مجازية غالباً. في الفهم القرائي اسأل: ما الصورة التي يرسمها الكاتب ولماذا اختارها؟ المجاز يكثف المعنى والانفعال، ونقله حرفياً للعربية يفسده غالباً فانقل الصورة أو المعنى المقصود.",
+                      "points": [
+                        "Simile بأداة، Metaphor بلا أداة.",
+                        "Personification: صفات بشرية لغير البشر.",
+                        "Hyperbole للمبالغة، Idiom بمعنى غير حرفي.",
+                        "السياق يحسم الحرفي من المجازي."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Simile",
+                          "d": "تشبيه بأداة like أو as"
+                        },
+                        {
+                          "t": "Metaphor",
+                          "d": "استعارة بمساواة مباشرة"
+                        },
+                        {
+                          "t": "Idiom",
+                          "d": "كناية بمعنى غير مستنتج حرفياً"
+                        }
+                      ],
+                      "examples": [
+                        "My grandfather is a mountain of wisdom: استعارة تقيس الحكمة بالجبل. The city sleeps: تجسيد، فالمدن لا تنام حرفياً."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-moe-eng12rp"
+                      ]
                     }
                   ]
                 },
