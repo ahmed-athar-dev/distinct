@@ -6,8 +6,10 @@
 (async () => {
   const s = document.getElementById('s');
   try {
-    if ('serviceWorker' in navigator) { const rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.map(r => r.unregister())); }
-    if (window.caches) { const ks = await caches.keys(); await Promise.all(ks.map(k => caches.delete(k))); }
+    // فقط ما يخص Distinct: تسجيلات ضمن مسار هذا التطبيق وكاشات تبدأ بـ distinct- (تطبيقات أخرى على النطاق نفسه لا تُمسّ)
+    const base = new URL('./', location.href).href;
+    if ('serviceWorker' in navigator) { const rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.filter(r => r.scope.startsWith(base)).map(r => r.unregister())); }
+    if (window.caches) { const ks = await caches.keys(); await Promise.all(ks.filter(k => k.startsWith('distinct-')).map(k => caches.delete(k))); }
     s.textContent = 'تم. سيفتح الموقع الآن…';
   } catch (e) { s.textContent = 'تعذر المسح الكامل، سيُفتح الموقع على أي حال.'; }
   setTimeout(() => { location.replace('index.html?fresh=' + Date.now()); }, 800);

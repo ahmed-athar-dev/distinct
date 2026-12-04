@@ -335,8 +335,9 @@ export function boot(active) {
 // حارس الصفحة الفارغة: خطأ برمجي أو تأخر التحميل يُظهران رسالة وزر «إعادة تحميل» بدل صفحة فارغة
 async function hardReload() {
   try {
-    if ('serviceWorker' in navigator) (await navigator.serviceWorker.getRegistrations()).forEach(r => r.unregister());
-    if (window.caches) await Promise.all((await caches.keys()).map(k => caches.delete(k)));
+    const base = new URL('./', location.href).href; // نطاق Distinct فقط
+    if ('serviceWorker' in navigator) (await navigator.serviceWorker.getRegistrations()).filter(r => r.scope.startsWith(base)).forEach(r => r.unregister());
+    if (window.caches) await Promise.all((await caches.keys()).filter(k => k.startsWith('distinct-')).map(k => caches.delete(k)));
   } catch {}
   location.reload();
 }

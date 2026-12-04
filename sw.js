@@ -1,5 +1,5 @@
 // Distinct — Service Worker: تخزين مسبق للصفحات الأساسية وعمل دون اتصال
-const CACHE = 'distinct-v361';
+const CACHE = 'distinct-v362';
 // قشرة خفيفة فقط تُخزَّن مسبقًا، كل ملف على حدة؛ أي انقطاع لا يُفشل التثبيت. البيانات والصفحات الأخرى تُخزَّن عند أول استخدام.
 const PRECACHE = [
   './', 'index.html', 'assets/css/app.css', 'assets/vendor/lucide.min.js',
@@ -13,7 +13,7 @@ self.addEventListener('install', e => {
 });
 self.addEventListener('activate', e => {
   let hadOld = false;
-  e.waitUntil(caches.keys().then(keys => { hadOld = keys.some(k => k !== CACHE); return Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))); }).then(() => self.clients.claim()).then(() => self.clients.matchAll({ type: 'window' })).then(cs => hadOld && cs.forEach(c => { try { if (!/reset\.html/.test(c.url)) c.navigate(c.url); } catch {} })));
+  e.waitUntil(caches.keys().then(keys => { hadOld = keys.some(k => k.startsWith('distinct-') && k !== CACHE); return Promise.all(keys.filter(k => k.startsWith('distinct-') && k !== CACHE).map(k => caches.delete(k))); }).then(() => self.clients.claim()).then(() => self.clients.matchAll({ type: 'window' })).then(cs => hadOld && cs.forEach(c => { try { if (!/reset\.html/.test(c.url)) c.navigate(c.url); } catch {} })));
 });
 // شبكة أولًا للبيانات، كاش أولًا للأصول الثابتة
 self.addEventListener('fetch', e => {
