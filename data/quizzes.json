@@ -157205,6 +157205,877 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-ucas-ic-hw",
+      "lessonId": "les-ucas-ic-hw",
+      "topicId": "top-ucas-ic-1",
+      "subjectId": "subj-ucas-dsai1203",
+      "title": "اختبار: مكونات الحاسوب: العتاد والبرمجيات",
+      "questions": [
+        {
+          "id": "ucic11",
+          "type": "mcq",
+          "body": "أي جزء ينفذ تعليمات البرامج؟",
+          "choices": [
+            "المعالج CPU",
+            "الشاشة",
+            "الطابعة",
+            "لوحة المفاتيح"
+          ],
+          "answer": 0,
+          "explain": "المعالج هو منفذ التعليمات.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic12",
+          "type": "mcq",
+          "body": "ذاكرة RAM تتميز بأنها:",
+          "choices": [
+            "مؤقتة وسريعة",
+            "دائمة وبطيئة",
+            "لا تخزن",
+            "للإخراج فقط"
+          ],
+          "answer": 0,
+          "explain": "تفقد محتواها عند انقطاع الكهرباء.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic13",
+          "type": "tf",
+          "body": "الطابعة جهاز إخراج.",
+          "answer": true,
+          "explain": "تخرج النتائج على ورق.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic14",
+          "type": "mcq",
+          "body": "البايت الواحد يساوي:",
+          "choices": [
+            "8 بتات",
+            "4 بتات",
+            "10 بتات",
+            "2 بت"
+          ],
+          "answer": 0,
+          "explain": "التعريف القياسي للبايت 8 بتات.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucic15",
+          "type": "written",
+          "body": "اشرح الفرق بين RAM والقرص الصلب.",
+          "modelAnswer": "RAM سريعة ومؤقتة تحفظ ما يعمل عليه الحاسوب الآن وتمحى عند الإطفاء، أما القرص فأبطأ ويحفظ الملفات بشكل دائم.",
+          "explain": "التمييز بين التخزين المؤقت والدائم أساس فهم الحاسوب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-ic-bin",
+      "lessonId": "les-ucas-ic-bin",
+      "topicId": "top-ucas-ic-1",
+      "subjectId": "subj-ucas-dsai1203",
+      "title": "اختبار: النظام الثنائي وتمثيل البيانات",
+      "questions": [
+        {
+          "id": "ucic21",
+          "type": "mcq",
+          "body": "العدد الثنائي 101 يساوي عشرياً:",
+          "choices": [
+            "5",
+            "3",
+            "7",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "4 + 0 + 1 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic22",
+          "type": "mcq",
+          "body": "العدد 8 عشري بالثنائي:",
+          "choices": [
+            "1000",
+            "1100",
+            "0111",
+            "1010"
+          ],
+          "answer": 0,
+          "explain": "8 = 2 أس 3 فتكتب 1000.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucic23",
+          "type": "tf",
+          "body": "الحاسوب يستعمل النظام الثنائي لأن الدوائر الإلكترونية تميز حالتين.",
+          "answer": true,
+          "explain": "حالتان تقابلان 0 و1.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic24",
+          "type": "mcq",
+          "body": "كم قيمة الموضع الرابع من اليمين في الثنائي؟",
+          "choices": [
+            "8",
+            "4",
+            "16",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "المواضع: 1 ثم 2 ثم 4 ثم 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucic25",
+          "type": "written",
+          "body": "حوّل العدد 6 إلى ثنائي مع الخطوات.",
+          "modelAnswer": "6÷2=3 باق 0، 3÷2=1 باق 1، 1÷2=0 باق 1، فنقرأ من الأسفل: 110.",
+          "explain": "طريقة القسمة المتكررة تعطي الباقي بترتيب معكوس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-ic-os",
+      "lessonId": "les-ucas-ic-os",
+      "topicId": "top-ucas-ic-1",
+      "subjectId": "subj-ucas-dsai1203",
+      "title": "اختبار: نظام التشغيل وإدارة الملفات",
+      "questions": [
+        {
+          "id": "ucic31",
+          "type": "mcq",
+          "body": "أي مما يلي نظام تشغيل؟",
+          "choices": [
+            "Linux",
+            "Excel",
+            "Chrome",
+            "PDF"
+          ],
+          "answer": 0,
+          "explain": "لينكس نظام تشغيل والباقي تطبيقات أو صيغة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic32",
+          "type": "mcq",
+          "body": "الامتداد pdf يدل على:",
+          "choices": [
+            "نوع الملف",
+            "حجمه",
+            "مالكه",
+            "تاريخه"
+          ],
+          "answer": 0,
+          "explain": "الامتداد يحدد نوع الملف.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic33",
+          "type": "tf",
+          "body": "نظام التشغيل يدير الذاكرة والمعالج.",
+          "answer": true,
+          "explain": "هذه من وظائفه الأساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic34",
+          "type": "mcq",
+          "body": "أفضل حماية من فقدان الملفات:",
+          "choices": [
+            "نسخ احتياطي",
+            "حذفها",
+            "عدم حفظها",
+            "تسميتها بأرقام"
+          ],
+          "answer": 0,
+          "explain": "النسخة الاحتياطية تسمح بالاسترجاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic35",
+          "type": "written",
+          "body": "اذكر ثلاث وظائف لنظام التشغيل.",
+          "modelAnswer": "يدير المعالج والذاكرة، ويدير الملفات والتخزين، ويشغل البرامج ويوفر واجهة المستخدم ويتحكم بالأجهزة.",
+          "explain": "معرفة الوظائف تفرق نظام التشغيل عن التطبيقات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-ic-net",
+      "lessonId": "les-ucas-ic-net",
+      "topicId": "top-ucas-ic-2",
+      "subjectId": "subj-ucas-dsai1203",
+      "title": "اختبار: الشبكات والإنترنت",
+      "questions": [
+        {
+          "id": "ucic41",
+          "type": "mcq",
+          "body": "وظيفة DNS:",
+          "choices": [
+            "تحويل اسم الموقع إلى IP",
+            "تسريع الكهرباء",
+            "طباعة",
+            "تشفير الملفات"
+          ],
+          "answer": 0,
+          "explain": "يربط الأسماء بالعناوين.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic42",
+          "type": "tf",
+          "body": "الراوتر يوجه الحزم بين الشبكات.",
+          "answer": true,
+          "explain": "هذا دوره الأساسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic43",
+          "type": "mcq",
+          "body": "البروتوكول الأكثر أماناً للويب:",
+          "choices": [
+            "HTTPS",
+            "HTTP",
+            "FTP بلا تشفير",
+            "Telnet"
+          ],
+          "answer": 0,
+          "explain": "HTTPS مشفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic44",
+          "type": "mcq",
+          "body": "شبكة داخل مبنى واحد تسمى:",
+          "choices": [
+            "LAN",
+            "WAN",
+            "GPS",
+            "PDF"
+          ],
+          "answer": 0,
+          "explain": "LAN شبكة محلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic45",
+          "type": "written",
+          "body": "ماذا يحدث عند كتابة عنوان موقع في المتصفح؟",
+          "modelAnswer": "يسأل المتصفح خادم DNS عن عنوان IP للموقع، ثم يرسل طلب HTTP أو HTTPS إلى الخادم فيرد بالصفحة وتعرض.",
+          "explain": "فهم تسلسل الطلب يوضح دور DNS والخادم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-ic-sec",
+      "lessonId": "les-ucas-ic-sec",
+      "topicId": "top-ucas-ic-2",
+      "subjectId": "subj-ucas-dsai1203",
+      "title": "اختبار: أساسيات الأمان الرقمي",
+      "questions": [
+        {
+          "id": "ucic51",
+          "type": "mcq",
+          "body": "أفضل كلمة مرور:",
+          "choices": [
+            "طويلة وفريدة",
+            "اسمك",
+            "123456",
+            "واحدة لكل المواقع"
+          ],
+          "answer": 0,
+          "explain": "الطول والتفرد يصعبان التخمين.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic52",
+          "type": "tf",
+          "body": "التحقق بخطوتين يزيد الأمان.",
+          "answer": true,
+          "explain": "يحتاج المهاجم عاملاً ثانياً.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic53",
+          "type": "mcq",
+          "body": "رسالة تطلب كلمة مرورك عبر رابط مجهول:",
+          "choices": [
+            "تصيد محتمل",
+            "ينبغي الرد",
+            "هدية",
+            "تحديث رسمي"
+          ],
+          "answer": 0,
+          "explain": "الجهات الموثوقة لا تطلب ذلك.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic54",
+          "type": "mcq",
+          "body": "تحديث البرامج مهم لأنه:",
+          "choices": [
+            "يسد ثغرات",
+            "يمحو الملفات",
+            "يبطئ",
+            "لا فائدة"
+          ],
+          "answer": 0,
+          "explain": "التحديثات تصحح الثغرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic55",
+          "type": "written",
+          "body": "كيف تتعرف على رسالة تصيد؟",
+          "modelAnswer": "ترسل باسم جهة موثوقة وتستعجل وتطلب بيانات سرية أو رابطاً مريباً، وغالباً عنوان المرسل أو الرابط لا يطابق الجهة الحقيقية.",
+          "explain": "التعرف على علامات التصيد يحمي الحساب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-ic-cloud",
+      "lessonId": "les-ucas-ic-cloud",
+      "topicId": "top-ucas-ic-2",
+      "subjectId": "subj-ucas-dsai1203",
+      "title": "اختبار: الحوسبة السحابية وأدوات العمل المشتركة",
+      "questions": [
+        {
+          "id": "ucic61",
+          "type": "mcq",
+          "body": "من مزايا السحابة:",
+          "choices": [
+            "الوصول من أي جهاز",
+            "لا تحتاج إنترنت",
+            "لا خصوصية",
+            "تعطل الملفات"
+          ],
+          "answer": 0,
+          "explain": "الملفات متاحة عبر الحساب.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic62",
+          "type": "tf",
+          "body": "Google Drive مثال على خدمة تخزين سحابية.",
+          "answer": true,
+          "explain": "يحفظ الملفات على خوادم.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic63",
+          "type": "mcq",
+          "body": "صلاحية عرض فقط تعني:",
+          "choices": [
+            "لا تعديل",
+            "تعديل كامل",
+            "حذف",
+            "نشر"
+          ],
+          "answer": 0,
+          "explain": "العرض لا يسمح بالتعديل.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucic64",
+          "type": "mcq",
+          "body": "عند مشاركة ملف مهم يجب:",
+          "choices": [
+            "ضبط الصلاحيات",
+            "نشر الرابط للجميع",
+            "حذف كلمة المرور",
+            "تعطيل الحماية"
+          ],
+          "answer": 0,
+          "explain": "للتحكم بمن يصل.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucic65",
+          "type": "written",
+          "body": "اذكر ميزة وتحدياً للحوسبة السحابية.",
+          "modelAnswer": "الميزة سهولة الوصول والتعاون من أي مكان، والتحدي الحاجة للإنترنت ومخاطر الخصوصية إن ضبطت الصلاحيات بشكل خاطئ.",
+          "explain": "الموازنة بين الفوائد والمخاطر جزء من الثقافة الرقمية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-py-vars",
+      "lessonId": "les-ucas-py-vars",
+      "topicId": "top-ucas-py-1",
+      "subjectId": "subj-ucas-dsai1302",
+      "title": "اختبار: المتغيرات والتعبيرات والإدخال والإخراج",
+      "questions": [
+        {
+          "id": "ucpy11",
+          "type": "mcq",
+          "body": "ناتج 17 % 5:",
+          "choices": [
+            "2",
+            "3",
+            "12",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "الباقي بعد القسمة 17 على 5 هو 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy12",
+          "type": "mcq",
+          "body": "input تعيد قيمة من النوع:",
+          "choices": [
+            "نص str",
+            "عدد صحيح",
+            "منطقي",
+            "قائمة"
+          ],
+          "answer": 0,
+          "explain": "تعيد نصاً ويلزم التحويل.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy13",
+          "type": "tf",
+          "body": "السطر x = 5 يسند القيمة 5 إلى x.",
+          "answer": true,
+          "explain": "هذا معنى الإسناد.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy14",
+          "type": "mcq",
+          "body": "ناتج 2 + 3 * 4:",
+          "choices": [
+            "14",
+            "20",
+            "24",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "الضرب قبل الجمع: 2 + 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpy15",
+          "type": "written",
+          "body": "لماذا نكتب int(input()) عند قراءة عدد؟",
+          "modelAnswer": "لأن input تعيد نصاً، وint تحوله إلى عدد صحيح لنتمكن من الحساب عليه.",
+          "explain": "بدون التحويل يتحول الجمع إلى دمج نصوص.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-py-if",
+      "lessonId": "les-ucas-py-if",
+      "topicId": "top-ucas-py-1",
+      "subjectId": "subj-ucas-dsai1302",
+      "title": "اختبار: القرارات: if وelif وelse",
+      "questions": [
+        {
+          "id": "ucpy21",
+          "type": "mcq",
+          "body": "للمقارنة بالمساواة نستخدم:",
+          "choices": [
+            "==",
+            "=",
+            "=>",
+            "!!"
+          ],
+          "answer": 0,
+          "explain": "== مقارنة و= إسناد.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy22",
+          "type": "mcq",
+          "body": "عند mark = 85 في المثال المحلول يطبع:",
+          "choices": [
+            "B",
+            "A",
+            "C",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "85 لا تحقق >=90 وتحقق >=80.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpy23",
+          "type": "tf",
+          "body": "else تنفذ حين لا يتحقق أي شرط سابق.",
+          "answer": true,
+          "explain": "هذه وظيفتها.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy24",
+          "type": "mcq",
+          "body": "True and False تساوي:",
+          "choices": [
+            "False",
+            "True",
+            "1",
+            "خطأ بناء"
+          ],
+          "answer": 0,
+          "explain": "and تتطلب الطرفين صحيحين.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy25",
+          "type": "written",
+          "body": "ما أثر الإزاحة في بايثون؟",
+          "modelAnswer": "تحدد الكتلة التابعة للشرط أو الحلقة؛ الأسطر المزاحة بنفس المقدار تنفذ معاً وأي خطأ فيها يسبب خطأ صيغة.",
+          "explain": "بايثون تعتمد الإزاحة بدل الأقواس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-py-loop",
+      "lessonId": "les-ucas-py-loop",
+      "topicId": "top-ucas-py-1",
+      "subjectId": "subj-ucas-dsai1302",
+      "title": "اختبار: الحلقات: for وwhile",
+      "questions": [
+        {
+          "id": "ucpy31",
+          "type": "mcq",
+          "body": "range(3) تنتج:",
+          "choices": [
+            "0 1 2",
+            "1 2 3",
+            "0 1 2 3",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "تبدأ من الصفر وتتوقف قبل 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy32",
+          "type": "mcq",
+          "body": "ناتج مجموع المثال المحلول:",
+          "choices": [
+            "10",
+            "15",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "1+2+3+4 = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy33",
+          "type": "tf",
+          "body": "while True بلا break حلقة لانهائية.",
+          "answer": true,
+          "explain": "الشرط دائماً صحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy34",
+          "type": "mcq",
+          "body": "break تفعل:",
+          "choices": [
+            "تخرج من الحلقة",
+            "تتخطى دورة",
+            "تعيد البدء",
+            "تحذف المتغير"
+          ],
+          "answer": 0,
+          "explain": "تنهي الحلقة فوراً.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy35",
+          "type": "written",
+          "body": "متى نفضل while على for؟",
+          "modelAnswer": "عندما لا نعرف عدد التكرارات مسبقاً ويعتمد التوقف على شرط، كقراءة مدخلات حتى يكتب المستخدم كلمة خروج.",
+          "explain": "for للعد المعلوم وwhile للشرط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-py-func",
+      "lessonId": "les-ucas-py-func",
+      "topicId": "top-ucas-py-2",
+      "subjectId": "subj-ucas-dsai1302",
+      "title": "اختبار: الدوال والبرمجة المنظمة",
+      "questions": [
+        {
+          "id": "ucpy41",
+          "type": "mcq",
+          "body": "الكلمة التي تعرف دالة:",
+          "choices": [
+            "def",
+            "func",
+            "fun",
+            "define"
+          ],
+          "answer": 0,
+          "explain": "بايثون تستعمل def.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy42",
+          "type": "mcq",
+          "body": "ناتج area(3, 4) في المثال:",
+          "choices": [
+            "12",
+            "7",
+            "34",
+            "يخطئ"
+          ],
+          "answer": 0,
+          "explain": "ناتج 3 ضرب 4 يساوي 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy43",
+          "type": "tf",
+          "body": "المتغير المحلي داخل دالة لا يمكن استخدامه خارجها مباشرة.",
+          "answer": true,
+          "explain": "نطاقه الدالة فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpy44",
+          "type": "mcq",
+          "body": "return تفعل:",
+          "choices": [
+            "تعيد قيمة وتنهي الدالة",
+            "تطبع فقط",
+            "تحذف الدالة",
+            "تكرر"
+          ],
+          "answer": 0,
+          "explain": "تعيد النتيجة للمستدعي.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy45",
+          "type": "written",
+          "body": "اذكر فائدتين لتقسيم البرنامج إلى دوال.",
+          "modelAnswer": "إعادة الاستخدام دون تكرار الشيفرة، وسهولة الاختبار والقراءة وتحديد مكان الخطأ.",
+          "explain": "التجزئة أساس البرمجة المنظمة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-py-coll",
+      "lessonId": "les-ucas-py-coll",
+      "topicId": "top-ucas-py-2",
+      "subjectId": "subj-ucas-dsai1302",
+      "title": "اختبار: القوائم والقواميس والنصوص",
+      "questions": [
+        {
+          "id": "ucpy51",
+          "type": "mcq",
+          "body": "فهرس أول عنصر في القائمة:",
+          "choices": [
+            "0",
+            "1",
+            "-1",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "العد يبدأ من الصفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy52",
+          "type": "mcq",
+          "body": "a[1:3] للقائمة [10,20,30,40]:",
+          "choices": [
+            "[20, 30]",
+            "[10, 20, 30]",
+            "[20, 30, 40]",
+            "[10, 20]"
+          ],
+          "answer": 0,
+          "explain": "تبدأ من 1 وتتوقف قبل 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpy53",
+          "type": "tf",
+          "body": "القاموس يخزن أزواج مفتاح وقيمة.",
+          "answer": true,
+          "explain": "هذا تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy54",
+          "type": "mcq",
+          "body": "append تفيد في:",
+          "choices": [
+            "إضافة عنصر للنهاية",
+            "حذف الكل",
+            "ترتيب فقط",
+            "قراءة ملف"
+          ],
+          "answer": 0,
+          "explain": "تضيف عنصراً في نهاية القائمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy55",
+          "type": "written",
+          "body": "ما الفرق بين القائمة والقاموس؟",
+          "modelAnswer": "القائمة تصل عناصرها بالفهرس الرقمي المرتب، أما القاموس فبمفاتيح معرفة مثل الأسماء مما يفيد في ربط البيانات.",
+          "explain": "اختيار البنية يؤثر في وضوح الشيفرة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-py-file",
+      "lessonId": "les-ucas-py-file",
+      "topicId": "top-ucas-py-2",
+      "subjectId": "subj-ucas-dsai1302",
+      "title": "اختبار: الملفات والاستثناءات",
+      "questions": [
+        {
+          "id": "ucpy61",
+          "type": "mcq",
+          "body": "نمط \"w\" في open:",
+          "choices": [
+            "يكتب ويمحو القديم",
+            "يقرأ فقط",
+            "يضيف",
+            "يحذف الملف"
+          ],
+          "answer": 0,
+          "explain": "يعيد إنشاء الملف فارغاً.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpy62",
+          "type": "mcq",
+          "body": "فائدة with:",
+          "choices": [
+            "إغلاق الملف تلقائياً",
+            "تسريع المعالج",
+            "تشفير",
+            "إنشاء دالة"
+          ],
+          "answer": 0,
+          "explain": "يضمن الإغلاق حتى عند الخطأ.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy63",
+          "type": "tf",
+          "body": "except تعالج خطأ حدث في كتلة try.",
+          "answer": true,
+          "explain": "هذا دورها.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy64",
+          "type": "mcq",
+          "body": "ZeroDivisionError يحدث عند:",
+          "choices": [
+            "القسمة على صفر",
+            "فتح ملف",
+            "كتابة نص",
+            "طباعة"
+          ],
+          "answer": 0,
+          "explain": "اسمه يدل على سببه.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy65",
+          "type": "written",
+          "body": "لماذا نستخدم try وexcept عند قراءة ملف؟",
+          "modelAnswer": "لأن الملف قد لا يوجد أو لا يمكن فتحه، فنعالج FileNotFoundError ونعرض رسالة مناسبة بدل أن ينهار البرنامج.",
+          "explain": "المعالجة تجعل البرنامج أكثر موثوقية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-py-class",
+      "lessonId": "les-ucas-py-class",
+      "topicId": "top-ucas-py-2",
+      "subjectId": "subj-ucas-dsai1302",
+      "title": "اختبار: مدخل إلى الأصناف والكائنات",
+      "questions": [
+        {
+          "id": "ucpy71",
+          "type": "mcq",
+          "body": "__init__ تستعمل:",
+          "choices": [
+            "لتهيئة الكائن",
+            "لحذفه",
+            "للطباعة فقط",
+            "للحلقات"
+          ],
+          "answer": 0,
+          "explain": "تنفذ عند الإنشاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy72",
+          "type": "mcq",
+          "body": "الكائن هو:",
+          "choices": [
+            "نسخة من صنف",
+            "ملف",
+            "حلقة",
+            "متغير نصي فقط"
+          ],
+          "answer": 0,
+          "explain": "الصنف قالب والكائن نسخة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy73",
+          "type": "tf",
+          "body": "self داخل الطريقة تشير إلى الكائن نفسه.",
+          "answer": true,
+          "explain": "تصل للخصائص عبره.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpy74",
+          "type": "mcq",
+          "body": "ناتج s.hello() في المثال:",
+          "choices": [
+            "Hi Ali",
+            "Ali",
+            "Hi",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "تدمج Hi مع الاسم المخزن.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpy75",
+          "type": "written",
+          "body": "اشرح الفرق بين الصنف والكائن بمثال.",
+          "modelAnswer": "الصنف Student قالب يحدد الخصائص مثل الاسم، والكائن s = Student(\"Ali\") حالة محددة منه باسم Ali.",
+          "explain": "التمييز يوضح فكرة إعادة استخدام القوالب.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
