@@ -4580,6 +4580,475 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-math7-powers",
+      "lessonId": "eg-les-math7-powers",
+      "topicId": "eg-top-math7-t2-powers",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: القوى والأسس",
+      "questions": [
+        {
+          "id": "eg-egp11",
+          "type": "mcq",
+          "body": "3⁴ =:",
+          "choices": [
+            "81",
+            "27",
+            "12",
+            "64"
+          ],
+          "answer": 0,
+          "explain": "3×3×3×3=81.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp12",
+          "type": "mcq",
+          "body": "5³×5² =:",
+          "choices": [
+            "5⁵",
+            "5⁹",
+            "5⁶",
+            "25⁵"
+          ],
+          "answer": 0,
+          "explain": "نجمع الأسس: 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp13",
+          "type": "mcq",
+          "body": "7⁹÷7⁵ =:",
+          "choices": [
+            "7¹⁴",
+            "1",
+            "7⁴",
+            "7⁴٫٥"
+          ],
+          "answer": 2,
+          "explain": "نطرح الأسس: 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp14",
+          "type": "tf",
+          "body": "9⁰ = 1.",
+          "answer": true,
+          "explain": "أي أساس غير صفري أس صفر = 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp15",
+          "type": "written",
+          "body": "بسّط: 2³×2⁴÷2⁵.",
+          "modelAnswer": "2³⁺⁴⁻⁵ = 2² = 4.",
+          "explain": "اجمع واطرح الأسس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-sciform",
+      "lessonId": "eg-les-math7-sciform",
+      "topicId": "eg-top-math7-t2-powers",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الصيغة العلمية",
+      "questions": [
+        {
+          "id": "eg-egp21",
+          "type": "mcq",
+          "body": "450000 بالصيغة العلمية:",
+          "choices": [
+            "4.5×10⁵",
+            "4.5×10⁻⁵",
+            "0.45×10⁶",
+            "45×10⁴"
+          ],
+          "answer": 0,
+          "explain": "أ بين 1 و10.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp22",
+          "type": "mcq",
+          "body": "0.0072 بالصيغة العلمية:",
+          "choices": [
+            "7.2×10⁻²",
+            "7.2×10³",
+            "7.2×10⁻³",
+            "72×10⁻⁴"
+          ],
+          "answer": 2,
+          "explain": "تحريك 3 يمينًا: أس -3.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp23",
+          "type": "mcq",
+          "body": "في الصيغة العلمية يجب أن يكون أ:",
+          "choices": [
+            "سالبًا دائمًا",
+            "أكبر من 10",
+            "بين 1 و10",
+            "عددًا صحيحًا"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 1≤أ<10.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp24",
+          "type": "tf",
+          "body": "2×10⁴ = 20000.",
+          "answer": true,
+          "explain": "تحريك 4 خانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp25",
+          "type": "written",
+          "body": "اكتب 3600000 بالصيغة العلمية.",
+          "modelAnswer": "3600000 = 3.6×10⁶.",
+          "explain": "علامة بعد أول رقم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-roots",
+      "lessonId": "eg-les-math7-roots",
+      "topicId": "eg-top-math7-t2-powers",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الجذور التربيعية والتكعيبية",
+      "questions": [
+        {
+          "id": "eg-egp31",
+          "type": "mcq",
+          "body": "√49 =:",
+          "choices": [
+            "7",
+            "49",
+            "8",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 7×7=49.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp32",
+          "type": "mcq",
+          "body": "∛64 =:",
+          "choices": [
+            "21",
+            "6",
+            "8",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 4³=64.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp33",
+          "type": "mcq",
+          "body": "√18 تبسط إلى:",
+          "choices": [
+            "6",
+            "2√3",
+            "9√2",
+            "3√2"
+          ],
+          "answer": 3,
+          "explain": "18=9×2، √9=3.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egp34",
+          "type": "tf",
+          "body": "√100 = 10.",
+          "answer": true,
+          "explain": "الحساب: 10²=100.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp35",
+          "type": "written",
+          "body": "أوجد: √144 و∛1000 و√(9×16).",
+          "modelAnswer": "12 و10 و√9×√16=3×4=12.",
+          "explain": "مربعات ومكعبات كاملة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-ineq",
+      "lessonId": "eg-les-math7-ineq",
+      "topicId": "eg-top-math7-t2-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: المتباينات",
+      "questions": [
+        {
+          "id": "eg-egp41",
+          "type": "mcq",
+          "body": "حل س+2>5:",
+          "choices": [
+            "س>3",
+            "س<3",
+            "س>7",
+            "س=3"
+          ],
+          "answer": 0,
+          "explain": "اطرح 2 من الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp42",
+          "type": "mcq",
+          "body": "حل -3س<9:",
+          "choices": [
+            "س>3",
+            "س>-3",
+            "س<-3",
+            "س<-27"
+          ],
+          "answer": 1,
+          "explain": "اقسم على -3 واعكس العلامة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp43",
+          "type": "mcq",
+          "body": "علامة ≥ تعني:",
+          "choices": [
+            "يساوي فقط",
+            "أصغر من",
+            "أكبر تمامًا",
+            "أكبر من أو يساوي"
+          ],
+          "answer": 3,
+          "explain": "تعريف العلامة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp44",
+          "type": "tf",
+          "body": "حل 2س<10 هو س<5.",
+          "answer": true,
+          "explain": "قسمة على موجب بلا عكس.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp45",
+          "type": "written",
+          "body": "حل المتباينة 4س-1≥11 ومثل حلها.",
+          "modelAnswer": "4س≥12، س≥3. الحل كل الأعداد الأكبر من أو تساوي 3.",
+          "explain": "اقسم على موجب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-mult1",
+      "lessonId": "eg-les-math7-mult1",
+      "topicId": "eg-top-math7-t2-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: ضرب حد جبري في حد جبري أو مقدار جبري",
+      "questions": [
+        {
+          "id": "eg-egp51",
+          "type": "mcq",
+          "body": "2س×3س² =:",
+          "choices": [
+            "5س³",
+            "6س⁵",
+            "6س³",
+            "6س²"
+          ],
+          "answer": 2,
+          "explain": "6 وس⁽¹⁺²⁾.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp52",
+          "type": "mcq",
+          "body": "3(س+4) =:",
+          "choices": [
+            "3س+12",
+            "س+12",
+            "3س+4",
+            "3س+7"
+          ],
+          "answer": 0,
+          "explain": "الحساب: وزع 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp53",
+          "type": "mcq",
+          "body": "-2ص(ص-5) =:",
+          "choices": [
+            "-2ص²+10ص",
+            "-2ص²+5ص",
+            "-2ص²-10ص",
+            "2ص²-10ص"
+          ],
+          "answer": 0,
+          "explain": "-2ص×-5=10ص.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp54",
+          "type": "tf",
+          "body": "س(س+1)=س²+س.",
+          "answer": true,
+          "explain": "توزيع صحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp55",
+          "type": "written",
+          "body": "بسّط: 4أ(2أ-3)+6أ.",
+          "modelAnswer": "8أ²-12أ+6أ = 8أ²-6أ.",
+          "explain": "وزع ثم اجمع المتشابهة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-mult2",
+      "lessonId": "eg-les-math7-mult2",
+      "topicId": "eg-top-math7-t2-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: ضرب المقادير الجبرية",
+      "questions": [
+        {
+          "id": "eg-egp61",
+          "type": "mcq",
+          "body": "(س+2)(س+3) =:",
+          "choices": [
+            "س²+6س+5",
+            "س²+5س+6",
+            "س²+6",
+            "س²+5س+5"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 3س+2س=5س.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp62",
+          "type": "mcq",
+          "body": "(س+5)² =:",
+          "choices": [
+            "س²+10س+25",
+            "س²+5س+25",
+            "س²+10س+10",
+            "س²+25"
+          ],
+          "answer": 0,
+          "explain": "مربع كامل.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp63",
+          "type": "mcq",
+          "body": "(س+3)(س-3) =:",
+          "choices": [
+            "س²-6س+9",
+            "س²",
+            "س²+9",
+            "س²-9"
+          ],
+          "answer": 3,
+          "explain": "فرق بين مربعين.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp64",
+          "type": "tf",
+          "body": "(س-2)²=س²-4س+4.",
+          "answer": true,
+          "explain": "مربع كامل بسالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp65",
+          "type": "written",
+          "body": "بسّط: (س+4)(س+2) - (س²+3س).",
+          "modelAnswer": "س²+6س+8-س²-3س = 3س+8.",
+          "explain": "افتح ثم اجمع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-div",
+      "lessonId": "eg-les-math7-div",
+      "topicId": "eg-top-math7-t2-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: قسمة الحدود والمقادير الجبرية",
+      "questions": [
+        {
+          "id": "eg-egp71",
+          "type": "mcq",
+          "body": "15س⁴÷5س =:",
+          "choices": [
+            "3س³",
+            "3س⁵",
+            "3س⁴",
+            "10س³"
+          ],
+          "answer": 0,
+          "explain": "قسمة معامل وطرح أس.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp72",
+          "type": "mcq",
+          "body": "(4س²+8س)÷4س =:",
+          "choices": [
+            "س²+2س",
+            "4س+2",
+            "س+2",
+            "س+8"
+          ],
+          "answer": 2,
+          "explain": "اقسم كل حد.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egp73",
+          "type": "mcq",
+          "body": "(س²+7س+12)÷(س+3) =:",
+          "choices": [
+            "س+12",
+            "س-4",
+            "س+3",
+            "س+4"
+          ],
+          "answer": 3,
+          "explain": "12=3×4 و7=3+4.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egp74",
+          "type": "tf",
+          "body": "6س³÷2س=3س².",
+          "answer": true,
+          "explain": "6÷2=3 وس³÷س=س².",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egp75",
+          "type": "written",
+          "body": "بسّط: (10أ³-15أ²)÷5أ².",
+          "modelAnswer": "10أ³÷5أ²=2أ، -15أ²÷5أ²=-3، الناتج 2أ-3.",
+          "explain": "اقسم كل حد.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
