@@ -112867,6 +112867,271 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-dm-relations",
+      "lessonId": "les-dm-relations",
+      "topicId": "top-dm-3",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: العلاقات وأنواعها",
+      "questions": [
+        {
+          "id": "qdm61",
+          "type": "mcq",
+          "body": "علاقة انعكاسية ومتماثلة ومتعدية تسمى:",
+          "choices": [
+            "ترتيباً جزئياً",
+            "دالة",
+            "علاقة تكافؤ",
+            "تباديل"
+          ],
+          "answer": 2,
+          "explain": "الخصائص الثلاث.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm62",
+          "type": "mcq",
+          "body": "علاقة القسمة على الأعداد الصحيحة مثال على:",
+          "choices": [
+            "الدالة الثابتة",
+            "التكافؤ",
+            "الترتيب الجزئي",
+            "التباديل"
+          ],
+          "answer": 2,
+          "explain": "انعكاسية ولا متماثلة ومتعدية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm63",
+          "type": "tf",
+          "body": "أصناف التكافؤ متقاطعة (لا تتداخل).",
+          "answer": true,
+          "explain": "تقسم المجموعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm64",
+          "type": "written",
+          "body": "عرّف الخصائص الثلاث للعلاقات مع مثال لكل.",
+          "modelAnswer": "الانعكاسية: كل عنصر يرتبط بنفسه كالتساوي، والمتماثلة: ارتباط a بـ b يستلزم العكس كعلاقة الأخوة، والمتعدية: aRb وbRc يستلزمان aRc كعلاقة أكبر من.",
+          "explain": "الخصائص بالأمثلة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-permcomb",
+      "lessonId": "les-dm-permcomb",
+      "topicId": "top-dm-3",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: التباديل والتوافيق",
+      "questions": [
+        {
+          "id": "qdm71",
+          "type": "mcq",
+          "body": "C(5,2) يساوي:",
+          "choices": [
+            "10",
+            "20",
+            "25",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "5!/(2!3!)=10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm72",
+          "type": "mcq",
+          "body": "P(4,2) يساوي:",
+          "choices": [
+            "8",
+            "24",
+            "6",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 4×3=12.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm73",
+          "type": "tf",
+          "body": "C(n,k) = C(n,n-k).",
+          "answer": true,
+          "explain": "خاصية التماثل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm74",
+          "type": "written",
+          "body": "كم طريقة لاختيار لجنة من 4 أشخاص بين 10؟",
+          "modelAnswer": "الاختيار بلا ترتيب: C(10,4) = 10!/(4!6!) = 210 طرق.",
+          "explain": "حساب التوافيق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-pigeon",
+      "lessonId": "les-dm-pigeon",
+      "topicId": "top-dm-3",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: مبدأ برج الحمام ومبدأ الشمول والاستبعاد",
+      "questions": [
+        {
+          "id": "qdm81",
+          "type": "mcq",
+          "body": "كم عدداً من 1 إلى 100 يقبل القسمة على 3 أو 5؟",
+          "choices": [
+            "20",
+            "47",
+            "33",
+            "53"
+          ],
+          "answer": 1,
+          "explain": "33+20-6=47.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm82",
+          "type": "mcq",
+          "body": "توزيع 10 أشياء على 3 صناديق يضمن صندوقاً فيه على الأقل:",
+          "choices": [
+            "10",
+            "4",
+            "3",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "الحساب: ⌈10/3⌉=4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm83",
+          "type": "tf",
+          "body": "|A∪B| = |A|+|B|.",
+          "answer": false,
+          "explain": "ينقص التقاطع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm84",
+          "type": "written",
+          "body": "برهن بمبدأ برج الحمام أن بين أي 13 شخصاً اثنان ولدا في الشهر نفسه.",
+          "modelAnswer": "الأشخاص 13 عنصراً والأشهر 12 صندوقاً، وبما أن 13 > 12 فيوجد صندوق (شهر) يحوي عنصرين على الأقل، أي شخصان يشتركان في شهر الميلاد.",
+          "explain": "البرهنة بالمبدأ.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-numtheory",
+      "lessonId": "les-dm-numtheory",
+      "topicId": "top-dm-3",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: مدخل لنظرية الأعداد: القسمة والقواسم المشتركة",
+      "questions": [
+        {
+          "id": "qdm91",
+          "type": "mcq",
+          "body": "GCD(48,18) يساوي:",
+          "choices": [
+            "9",
+            "3",
+            "6",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "بخوارزمية إقليدس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm92",
+          "type": "mcq",
+          "body": "عددان أوليان فيما بينهما قاسمهما المشترك الأكبر:",
+          "choices": [
+            "2",
+            "صفر",
+            "أكبرهما",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "لا قاسم غير الواحد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm93",
+          "type": "tf",
+          "body": "كل عدد أكبر من 1 يتحلل لجداء أولي بشكل وحيد.",
+          "answer": true,
+          "explain": "النظرية الأساسية في الحساب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm94",
+          "type": "written",
+          "body": "احسب GCD(56,24) بخوارزمية إقليدس.",
+          "modelAnswer": "56 = 2×24 + 8، ثم 24 = 3×8 + 0، فالباقي الأخير غير الصفري 8 هو القاسم المشترك الأكبر.",
+          "explain": "خطوات إقليدس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dm-modular",
+      "lessonId": "les-dm-modular",
+      "topicId": "top-dm-3",
+      "subjectId": "subj-discrete",
+      "title": "اختبار: الحساب التوافقي (باقي القسمة)",
+      "questions": [
+        {
+          "id": "qdm101",
+          "type": "mcq",
+          "body": "(17 × 23) mod 5 يساوي:",
+          "choices": [
+            "1",
+            "4",
+            "3",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "(2×3) mod 5 = 6 mod 5 = 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm102",
+          "type": "mcq",
+          "body": "الساعة 10 بعد 7 ساعات:",
+          "choices": [
+            "17",
+            "5",
+            "3",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "17 mod 12 = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qdm103",
+          "type": "tf",
+          "body": "إذا كان a ≡ b (mod n) فإن n تقسم a-b.",
+          "answer": true,
+          "explain": "تعريف التوافق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qdm104",
+          "type": "written",
+          "body": "احسب (9 + 8 × 5) mod 7.",
+          "modelAnswer": "8 × 5 = 40 ≡ 5 (mod 7)، فيصبح 9 + 5 = 14 ≡ 0 (mod 7). النتيجة 0.",
+          "explain": "الحساب التوافقي خطوة بخطوة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
