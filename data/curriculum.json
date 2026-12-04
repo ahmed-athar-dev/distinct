@@ -95952,12 +95952,12 @@
                       "title": "أول برنامج: الطباعة والتعليقات",
                       "minutes": 20,
                       "requires": [],
-                      "summary": "هدف الدرس: أن تكتب برنامج بايثون يطبع نصًا ويحمل تعليقًا. تعمل بايثون على الأوامر سطرًا بعد سطر. الدالة print تعرض ما بين قوسيها على الشاشة، والنص يوضع بين علامتي تنصيص. أي سطر يبدأ بعلامة # تهمله بايثون وهو للقارئ فقط.",
+                      "summary": "هدف الدرس: أن تكتب برنامج بايثون يطبع نصًا ويحمل تعليقًا. تعمل بايثون على الأوامر سطرًا بعد سطر. الدالة print تعرض ما بين قوسيها على الشاشة، والنص يوضع بين علامتي تنصيص. أي سطر يبدأ بعلامة `#` تهمله بايثون وهو للقارئ فقط.",
                       "points": [
-                        "print(\"مرحبا\") تعرض مرحبا على الشاشة.",
+                        "`print(\"مرحبا\")` تعرض مرحبا على الشاشة.",
                         "النص (string) يكتب بين \" \" أو بين ' '.",
-                        "التعليق يبدأ بـ # ولا ينفذ.",
-                        "يمكن طباعة أكثر من قيمة: print(\"العمر\", 17) تعرض القيمتين بينهما فراغ.",
+                        "التعليق يبدأ بـ `#` ولا ينفذ.",
+                        "يمكن طباعة أكثر من قيمة: `print(\"العمر\", 17)` تعرض القيمتين بينهما فراغ.",
                         "بايثون تفرق بين الحروف الكبيرة والصغيرة: Print خطأ و print صحيح."
                       ],
                       "terms": [
@@ -95975,8 +95975,8 @@
                         }
                       ],
                       "examples": [
-                        "# يطبع تحية\nprint(\"أهلا بك\")\nالناتج: أهلا بك",
-                        "print(\"2 + 3 =\", 2 + 3)\nالناتج: 2 + 3 = 5"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`# يطبع تحية`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(\"أهلا بك\")`</span><span style=\"display:block;margin-top:6px\">الناتج: أهلا بك</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`print(\"2 + 3 =\", 2 + 3)`</span><span style=\"display:block;margin-top:6px\">الناتج: 2 `+` 3 `=` 5</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -95992,13 +95992,13 @@
                       "requires": [
                         "les-self-py-1"
                       ],
-                      "summary": "هدف الدرس: أن تخزن قيمًا في متغيرات وتعرف أنواعها الأساسية. المتغير اسم يشير إلى قيمة. نكتب الاسم ثم = ثم القيمة. للقيم أنواع: عدد صحيح int، عدد عشري float، نص str، ومنطقي bool وقيمه True وFalse. الدالة type تكشف النوع.",
+                      "summary": "هدف الدرس: أن تخزن قيمًا في متغيرات وتعرف أنواعها الأساسية. المتغير اسم يشير إلى قيمة. نكتب الاسم ثم `=` ثم القيمة. للقيم أنواع: عدد صحيح int، عدد عشري float، نص str، ومنطقي bool وقيمه True وFalse. الدالة type تكشف النوع.",
                       "points": [
-                        "x = 5 يجعل الاسم x يشير إلى العدد 5.",
+                        "`x = 5` يجعل الاسم x يشير إلى العدد 5.",
                         "يمكن تغيير قيمة المتغير بإسناد جديد.",
                         "أسماء المتغيرات تبدأ بحرف أو _ ولا تحوي فراغات.",
                         "5 عدد صحيح و5.0 عدد عشري و\"5\" نص.",
-                        "type(x) تعيد نوع القيمة."
+                        "`type(x)` تعيد نوع القيمة."
                       ],
                       "terms": [
                         {
@@ -96019,8 +96019,8 @@
                         }
                       ],
                       "examples": [
-                        "age = 17\nname = \"سلمى\"\nprint(name, age)\nالناتج: سلمى 17",
-                        "price = 4.5\nprint(type(price))\nالناتج: <class 'float'>"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`age = 17`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`name = \"سلمى\"`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(name, age)`</span><span style=\"display:block;margin-top:6px\">الناتج: سلمى 17</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`price = 4.5`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(type(price))`</span><span style=\"display:block;margin-top:6px\">الناتج: <class 'float'`&gt;`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96036,27 +96036,27 @@
                       "requires": [
                         "les-self-py-2"
                       ],
-                      "summary": "هدف الدرس: أن تجري عمليات حسابية وتدمج النصوص. العمليات: + جمع، - طرح، * ضرب، / قسمة تعطي عددًا عشريًا، // قسمة صحيحة، % باقي القسمة، ** أس. للنصوص: + يدمجها و* يكررها. الدالة input تقرأ نصًا من المستخدم، ولتحويله إلى عدد نستعمل int.",
+                      "summary": "هدف الدرس: أن تجري عمليات حسابية وتدمج النصوص. العمليات: `+` جمع، `-` طرح، `*` ضرب، `/` قسمة تعطي عددًا عشريًا، `//` قسمة صحيحة، `%` باقي القسمة، `**` أس. للنصوص: `+` يدمجها و`*` يكررها. الدالة input تقرأ نصًا من المستخدم، ولتحويله إلى عدد نستعمل int.",
                       "points": [
-                        "7 / 2 تعطي 3.5 بينما 7 // 2 تعطي 3.",
-                        "7 % 2 تعطي 1، وهي باقي القسمة.",
-                        "2 ** 3 تعطي 8.",
-                        "\"أ\" + \"ب\" تعطي \"أب\" و\"ه\" * 3 تعطي \"ههه\".",
-                        "input تعيد دائمًا نصًا، فنحوله: int(input())."
+                        "7 `/` 2 تعطي 3.5 بينما 7 `//` 2 تعطي 3.",
+                        "7 `%` 2 تعطي 1، وهي باقي القسمة.",
+                        "2 `**` 3 تعطي 8.",
+                        "\"أ\" `+` \"ب\" تعطي \"أب\" و\"ه\" `*` 3 تعطي \"ههه\".",
+                        "input تعيد دائمًا نصًا، فنحوله: `int(input())`."
                       ],
                       "terms": [
                         {
                           "t": "باقي القسمة",
-                          "d": "ناتج % وهو ما يتبقى بعد القسمة الصحيحة"
+                          "d": "ناتج `%` وهو ما يتبقى بعد القسمة الصحيحة"
                         },
                         {
                           "t": "دمج النصوص",
-                          "d": "وصل نصين بعلامة +"
+                          "d": "وصل نصين بعلامة `+`"
                         }
                       ],
                       "examples": [
-                        "n = int(input(\"عدد: \"))\nprint(n * 2)\nإذا أدخلت 4 يطبع 8",
-                        "print(\"ب\" + \"ا\" * 2)\nالناتج: باا"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`n = int(input(\"عدد: \"))`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(n * 2)`</span><span style=\"display:block;margin-top:6px\">إذا أدخلت 4 يطبع 8</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`print(\"ب\" + \"ا\" * 2)`</span><span style=\"display:block;margin-top:6px\">الناتج: باا</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96073,14 +96073,14 @@
                   "lessons": [
                     {
                       "id": "les-self-py-4",
-                      "title": "الشرط: if وelif وelse",
+                      "title": "القرارات في بايثون (الشرط)",
                       "minutes": 25,
                       "requires": [
                         "les-self-py-3"
                       ],
-                      "summary": "هدف الدرس: أن تجعل البرنامج يختار بين مسارين أو أكثر. تقارن بايثون القيم بـ == و!= و< و> و<= و>=، وتنتج True أو False. جملة if تنفذ كتلتها إذا تحقق الشرط. تنتهي سطر if بنقطتين، والكتلة تزاح أربع مسافات. elif تضيف شرطًا آخر وelse تنفذ إذا فشلت كل الشروط.",
+                      "summary": "هدف الدرس: أن تجعل البرنامج يختار بين مسارين أو أكثر. تقارن بايثون القيم بـ `==` و`!=` و`&lt;` و`&gt;` و`&lt;=` و`&gt;=`، وتنتج True أو False. جملة if تنفذ كتلتها إذا تحقق الشرط. تنتهي سطر if بنقطتين، والكتلة تزاح أربع مسافات. elif تضيف شرطًا آخر وelse تنفذ إذا فشلت كل الشروط.",
                       "points": [
-                        "== للمقارنة بالتساوي، و= للإسناد.",
+                        "`==` للمقارنة بالتساوي، و`=` للإسناد.",
                         "بعد if والشرط نقطتان :",
                         "الكتلة التابعة لـ if تكتب بإزاحة ثابتة (4 مسافات).",
                         "يمكن الجمع بين الشروط بـ and وor وnot.",
@@ -96101,7 +96101,7 @@
                         }
                       ],
                       "examples": [
-                        "mark = 72\nif mark >= 90:\n    print(\"ممتاز\")\nelif mark >= 60:\n    print(\"ناجح\")\nelse:\n    print(\"أعد المحاولة\")\nالناتج: ناجح"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`mark = 72`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`if mark &gt;= 90:`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    print(\"ممتاز\")`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`elif mark &gt;= 60:`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    print(\"ناجح\")`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`else:`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    print(\"أعد المحاولة\")`</span><span style=\"display:block;margin-top:6px\">الناتج: ناجح</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96112,15 +96112,15 @@
                     },
                     {
                       "id": "les-self-py-5",
-                      "title": "التكرار: while وfor",
+                      "title": "التكرار في بايثون (الحلقات)",
                       "minutes": 30,
                       "requires": [
                         "les-self-py-4"
                       ],
-                      "summary": "هدف الدرس: أن تكرر عملًا عدة مرات بحلقة. حلقة while تكرر كتلتها ما دام الشرط صحيحًا، فلا بد أن يتغير شيء داخلها حتى تنتهي. حلقة for تمر على عناصر مجموعة، والدالة range(n) تعطي الأعداد من 0 إلى n-1. break توقف الحلقة وcontinue تنتقل للدورة التالية.",
+                      "summary": "هدف الدرس: أن تكرر عملًا عدة مرات بحلقة. حلقة while تكرر كتلتها ما دام الشرط صحيحًا، فلا بد أن يتغير شيء داخلها حتى تنتهي. حلقة for تمر على عناصر مجموعة، والدالة `range(n)` تعطي الأعداد من 0 إلى n-1. break توقف الحلقة وcontinue تنتقل للدورة التالية.",
                       "points": [
-                        "for i in range(3) تعطي 0 ثم 1 ثم 2.",
-                        "range(1, 4) تعطي 1 و2 و3.",
+                        "for i in `range(3)` تعطي 0 ثم 1 ثم 2.",
+                        "`range(1, 4)` تعطي 1 و2 و3.",
                         "while تحتاج شرطًا يصبح خاطئًا يومًا ما وإلا لا تنتهي.",
                         "break تخرج من الحلقة فورًا.",
                         "continue تتخطى بقية الدورة الحالية."
@@ -96140,8 +96140,8 @@
                         }
                       ],
                       "examples": [
-                        "total = 0\nfor i in range(1, 5):\n    total += i\nprint(total)\nالناتج: 10 (1+2+3+4)",
-                        "n = 3\nwhile n > 0:\n    print(n)\n    n -= 1\nالناتج: 3 ثم 2 ثم 1"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`total = 0`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`for i in range(1, 5):`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    total += i`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(total)`</span><span style=\"display:block;margin-top:6px\">الناتج: 10 (1+2+3+4)</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`n = 3`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`while n &gt; 0:`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    print(n)`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    n -= 1`</span><span style=\"display:block;margin-top:6px\">الناتج: 3 ثم 2 ثم 1</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96152,16 +96152,16 @@
                     },
                     {
                       "id": "les-self-py-6",
-                      "title": "القوائم والدوال",
+                      "title": "القوائم والدوال في بايثون",
                       "minutes": 35,
                       "requires": [
                         "les-self-py-5"
                       ],
                       "summary": "هدف الدرس: أن تخزن عدة قيم في قائمة وتعرف دالة خاصة بك. القائمة list تحفظ قيمًا مرتبة بين [ ]، ويبدأ ترقيمها من 0. نضيف بـ append ونعرف الطول بـ len. الدالة التي نعرفها نبدأها بـ def ثم الاسم والمعاملات ونعيد نتيجتها بـ return، فنستعملها كلما احتجناها.",
                       "points": [
-                        "nums = [4, 7, 9] وnums[0] هي 4.",
-                        "nums.append(1) تضيف عنصرًا في النهاية.",
-                        "len(nums) عدد العناصر.",
+                        "nums `=` [4, 7, 9] و`nums[0]` هي 4.",
+                        "`nums.append(1)` تضيف عنصرًا في النهاية.",
+                        "`len(nums)` عدد العناصر.",
                         "def تعرف دالة، وreturn تعيد قيمة لمن استدعاها.",
                         "الدوال تمنع تكرار الكود وتجعله أوضح."
                       ],
@@ -96180,8 +96180,8 @@
                         }
                       ],
                       "examples": [
-                        "def square(x):\n    return x * x\nprint(square(5))\nالناتج: 25",
-                        "nums = [3, 8, 5]\nprint(max(nums), len(nums))\nالناتج: 8 3"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`def square(x):`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    return x * x`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(square(5))`</span><span style=\"display:block;margin-top:6px\">الناتج: 25</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`nums = [3, 8, 5]`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(max(nums), len(nums))`</span><span style=\"display:block;margin-top:6px\">الناتج: 8 3</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96212,7 +96212,7 @@
                       "requires": [],
                       "summary": "هدف الدرس: أن تفهم الوسوم وتكتب صفحة بسيطة. HTML لغة وصف تحدد أجزاء الصفحة: عناوين وفقرات وروابط وصور. يتكون العنصر من وسم فتح ومحتوى ووسم إغلاق. تبدأ الصفحة بـ html وتحوي head للمعلومات وbody لما يظهر للزائر.",
                       "points": [
-                        "العنصر: <p>نص</p>.",
+                        "العنصر: `&lt;p&gt;`نص`&lt;/p&gt;`.",
                         "العناوين من h1 (الأكبر) إلى h6.",
                         "head يحوي العنوان title ولا يظهر في الصفحة نفسها.",
                         "body يحوي المحتوى المرئي.",
@@ -96221,7 +96221,7 @@
                       "terms": [
                         {
                           "t": "وسم",
-                          "d": "كلمة بين < > تحدد نوع العنصر"
+                          "d": "كلمة بين `&lt;` `&gt;` تحدد نوع العنصر"
                         },
                         {
                           "t": "عنصر",
@@ -96233,7 +96233,7 @@
                         }
                       ],
                       "examples": [
-                        "<!DOCTYPE html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><title>صفحتي</title></head>\n<body>\n<h1>مرحبا</h1>\n<p>هذه أول فقرة.</p>\n</body>\n</html>"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;!DOCTYPE html&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;html lang=\"ar\" dir=\"rtl\"&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;head&gt;&lt;title&gt;صفحتي&lt;/title&gt;&lt;/head&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;body&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;h1&gt;مرحبا&lt;/h1&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;p&gt;هذه أول فقرة.&lt;/p&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;/body&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;/html&gt;`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96251,11 +96251,11 @@
                       ],
                       "summary": "هدف الدرس: أن تضيف روابط وصورًا وقوائم إلى صفحتك. الرابط يستعمل a مع الخاصية href لعنوان الوجهة. الصورة تستعمل img مع src لمسارها وalt لوصف نصي مهم لمن لا يرى الصورة. القوائم: ul للنقطية وol للمرقمة، وكل بند داخل li.",
                       "points": [
-                        "<a href=\"https://example.com\">نص الرابط</a>.",
+                        "`&lt;a href=\"https://example.com\"&gt;`نص الرابط`&lt;/a&gt;`.",
                         "img لا تحتاج وسم إغلاق ويلزمها alt.",
                         "ul قائمة نقطية وol قائمة مرقمة.",
                         "كل بند في القائمة داخل li.",
-                        "الخاصية تكتب داخل وسم الفتح بصيغة اسم=\"قيمة\"."
+                        "الخاصية تكتب داخل وسم الفتح بصيغة اسم`=`\"قيمة\"."
                       ],
                       "terms": [
                         {
@@ -96272,8 +96272,8 @@
                         }
                       ],
                       "examples": [
-                        "<ul>\n<li>بايثون</li>\n<li>جافاسكربت</li>\n</ul>",
-                        "<img src=\"logo.png\" alt=\"شعار المدرسة\">"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;ul&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;li&gt;بايثون&lt;/li&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;li&gt;جافاسكربت&lt;/li&gt;`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;/ul&gt;`</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`&lt;img src=\"logo.png\" alt=\"شعار المدرسة\"&gt;`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96318,7 +96318,7 @@
                         }
                       ],
                       "examples": [
-                        "h1 { color: #4F46E5; }\n.note { background-color: #fff3cd; font-size: 18px; }"
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`h1 { color: #4F46E5; }`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`.note { background-color: #fff3cd; font-size: 18px; }`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96355,9 +96355,9 @@
                       "requires": [],
                       "summary": "هدف الدرس: أن تكتب جملًا بسيطة تعرّف بها نفسك. الضمائر: I أنا، you أنت، he هو، she هي، it لغير العاقل، we نحن، they هم. فعل to be له ثلاث صور في المضارع: am مع I وis مع he وshe وit وare مع you وwe وthey. ننفي بإضافة not ونسأل بتقديم الفعل.",
                       "points": [
-                        "I am Sara. = أنا سارة.",
-                        "He is a student. = هو طالب.",
-                        "They are friends. = هم أصدقاء.",
+                        "I am Sara. `=` أنا سارة.",
+                        "He is a student. `=` هو طالب.",
+                        "They are friends. `=` هم أصدقاء.",
                         "النفي: She is not (isn't) tired.",
                         "السؤال: Are you ready؟ والجواب Yes, I am."
                       ],
@@ -96372,8 +96372,8 @@
                         }
                       ],
                       "examples": [
-                        "I am from Nablus. = أنا من نابلس.",
-                        "Is she a teacher؟ No, she isn't. = هل هي معلمة؟ لا."
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`I am from Nablus. = أنا من نابلس.`</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`Is she a teacher؟ No, she isn't. = هل هي معلمة؟ لا.`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96412,8 +96412,8 @@
                         }
                       ],
                       "examples": [
-                        "I have a pen and two books.",
-                        "She ate an apple. The apple was sweet."
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`I have a pen and two books.`</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`She ate an apple. The apple was sweet.`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96448,8 +96448,8 @@
                         }
                       ],
                       "examples": [
-                        "She usually drinks tea in the morning.",
-                        "Does he live in Gaza؟ No, he doesn't."
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`She usually drinks tea in the morning.`</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`Does he live in Gaza؟ No, he doesn't.`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96490,8 +96490,8 @@
                         }
                       ],
                       "examples": [
-                        "Look! It is raining.",
-                        "We are studying English at the moment."
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`Look! It is raining.`</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`We are studying English at the moment.`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
@@ -96513,7 +96513,7 @@
                         "go → went، eat → ate، see → saw.",
                         "She did not go. بعد did not يعود الفعل لأصله.",
                         "Did you finish؟ Yes, I did.",
-                        "two days ago = قبل يومين."
+                        "two days `ago = قبل` يومين."
                       ],
                       "terms": [
                         {
@@ -96526,8 +96526,8 @@
                         }
                       ],
                       "examples": [
-                        "We visited my aunt last week.",
-                        "He went to Ramallah and saw his friend."
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`We visited my aunt last week.`</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`He went to Ramallah and saw his friend.`</span>"
                       ],
                       "reviewStatus": "original-intro",
                       "review_status": "needs_teacher_review",
