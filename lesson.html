@@ -99,6 +99,15 @@ if (!found) {
         <div class="between"><strong>${r.title}</strong><span class="chip small"><i data-lucide="map-pin"></i> فحص الفهرس فقط ${r.verified_at}</span></div>
         <p class="muted small">${r.description}</p></a>`).join('')}</div>
     </div>` : ''}
+    ${mainVid ? `<div class="card" id="lesson-video" style="margin-bottom:20px" data-yt="${mainVid.video.yt}">
+      <div class="between" style="margin-bottom:10px"><h3 style="font-size:17px"><i data-lucide="play-circle"></i> شرح الدرس بالفيديو</h3><span class="chip small">${(mainVid.video.channel || '').replace(/</g, '&lt;')}</span></div>
+      <button type="button" id="lv-play" aria-label="تشغيل الفيديو" style="all:unset;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;width:100%;aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#1e1b4b,#0e7490);color:#fff;text-align:center;box-sizing:border-box;padding:12px">
+        <span style="width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center"><i data-lucide="play" style="width:30px;height:30px"></i></span>
+        <span style="font-weight:700">اضغط لتشغيل الفيديو</span>
+        <span class="small" style="opacity:.85">لا يُحمَّل شيء من يوتيوب إلا بعد الضغط</span>
+      </button>
+      <p class="muted small" style="margin-top:8px">${(mainVid.video.title || '').replace(/</g, '&lt;')} · <a href="https://www.youtube.com/watch?v=${mainVid.video.yt}" target="_blank" rel="noopener">افتح على يوتيوب</a></p>
+    </div>` : ''}
     <div class="row" style="flex-wrap:wrap;margin-bottom:24px">
       ${quiz ? `<a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبر نفسك في هذا الدرس</a>` : ''}
       ${mainVid ? `<a class="btn teal" href="${videoUrl(mainVid.video)}"><i data-lucide="play"></i> شاهد شرح الفيديو</a>` : ''}
@@ -116,6 +125,10 @@ if (!found) {
         <div class="between"><strong>${r.title}</strong><span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${r.verified_at}</span></div>
         <p class="muted small">${r.description}</p>
       </a>`).join('')}</div>` : ''}`;
+  document.getElementById('lv-play')?.addEventListener('click', () => {
+    const box = document.getElementById('lesson-video'), yt = box.dataset.yt;
+    box.querySelector('#lv-play').outerHTML = `<div style="position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?rel=0&modestbranding=1&autoplay=1" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen title="فيديو الدرس" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>`;
+  });
   document.getElementById('fav').addEventListener('click', () => {
     const added = store.toggleFav({ kind: 'lesson', id: lesson.id, title: lesson.title, subject: subject.name });
     toast(added ? 'أُضيف إلى مفضلتك' : 'أُزيل من المفضلة');
