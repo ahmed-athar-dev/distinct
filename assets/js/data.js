@@ -38,7 +38,7 @@ const inflight = {};
 function load(name) {
   if (cache[name]) return Promise.resolve(cache[name]);
   if (inflight[name]) return inflight[name];
-  pending++; bar(true);
+  pending++; window.__dlPending = pending; bar(true);
   inflight[name] = (async () => {
     try {
       const res = await fetchRetry(`data/${name}.json`);
@@ -46,7 +46,7 @@ function load(name) {
       if (name === 'curriculum.lite') shareReusedTopics(cache[name]);
       return cache[name];
     } catch (e) { throw new Error(`تعذر تحميل data/${name}.json`); }
-    finally { delete inflight[name]; if (--pending <= 0) { pending = 0; bar(false); } }
+    finally { delete inflight[name]; if (--pending <= 0) { pending = 0; bar(false); setTimeout(() => window.__loadFonts && window.__loadFonts(), 200); } window.__dlPending = pending; }
   })();
   return inflight[name];
 }

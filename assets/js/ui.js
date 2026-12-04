@@ -325,6 +325,11 @@ export function boot(active) {
     location.href = 'onboarding.html?next=' + encodeURIComponent(page);
   }
   guardBlank();
+  // الخط (83KB) يُحمَّل بعد ظهور المحتوى، كي لا ينافس البيانات على اتصال بطيء
+  const loadFonts = () => { if (document.querySelector('link[data-cairo]')) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'assets/fonts/cairo.css'; l.dataset.cairo = '1'; document.head.appendChild(l); };
+  window.__loadFonts = loadFonts;
+  setTimeout(loadFonts, 12000);
+  window.addEventListener('load', () => setTimeout(() => { if (!window.__dlPending) loadFonts(); }, 400));
 }
 
 // حارس الصفحة الفارغة: خطأ برمجي أو تأخر التحميل يُظهران رسالة وزر «إعادة تحميل» بدل صفحة فارغة
