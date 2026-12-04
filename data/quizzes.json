@@ -148629,6 +148629,475 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-parab4-tathkir",
+      "lessonId": "les-parab4-tathkir",
+      "topicId": "top-parab4-lang",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: التذكير والتأنيث",
+      "questions": [
+        {
+          "id": "q4a11",
+          "type": "mcq",
+          "body": "كلمة \"مدرسة\":",
+          "choices": [
+            "حرف",
+            "فعل",
+            "مذكرة",
+            "مؤنثة"
+          ],
+          "answer": 3,
+          "explain": "تنتهي بتاء مربوطة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a12",
+          "type": "mcq",
+          "body": "أي كلمة مذكرة؟",
+          "choices": [
+            "بنت",
+            "قلم",
+            "حديقة",
+            "شجرة"
+          ],
+          "answer": 1,
+          "explain": "قلم بلا علامة تأنيث.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a13",
+          "type": "mcq",
+          "body": "من علامات التأنيث:",
+          "choices": [
+            "التاء المربوطة",
+            "المد",
+            "الضمة",
+            "الشدة"
+          ],
+          "answer": 0,
+          "explain": "ة من علاماته.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a14",
+          "type": "tf",
+          "body": "شمس اسم مؤنث بلا علامة تأنيث.",
+          "answer": true,
+          "explain": "مؤنث سماعي.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a15",
+          "type": "written",
+          "body": "صنّف إلى مذكر ومؤنث: رجل، أرض، قمر، زهرة.",
+          "modelAnswer": "مذكر: رجل، قمر. مؤنث: أرض، زهرة.",
+          "explain": "ذكر وأنثى.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab4-damair",
+      "lessonId": "les-parab4-damair",
+      "topicId": "top-parab4-lang",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: الضمائر",
+      "questions": [
+        {
+          "id": "q4a21",
+          "type": "mcq",
+          "body": "\"نحن\" ضمير:",
+          "choices": [
+            "غائب",
+            "مخاطب",
+            "متكلم جمع",
+            "مفرد"
+          ],
+          "answer": 2,
+          "explain": "نحن للمتكلمين.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a22",
+          "type": "mcq",
+          "body": "\"هي\" ضمير:",
+          "choices": [
+            "جمع",
+            "مخاطب",
+            "متكلم",
+            "غائب مؤنث"
+          ],
+          "answer": 3,
+          "explain": "غائب مؤنث.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a23",
+          "type": "mcq",
+          "body": "أي ضمير مخاطب؟",
+          "choices": [
+            "هو",
+            "أنا",
+            "هم",
+            "أنتَ"
+          ],
+          "answer": 3,
+          "explain": "أنتَ تخاطب به.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a24",
+          "type": "tf",
+          "body": "\"أنا\" ضمير متكلم مفرد.",
+          "answer": true,
+          "explain": "تعريف أنا.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a25",
+          "type": "written",
+          "body": "اكتب جملة فيها ضمير غائب وجملة فيها ضمير متكلم.",
+          "modelAnswer": "هو يساعد أصدقاءه. أنا أحترم والديّ.",
+          "explain": "غائب ومتكلم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab4-istifham",
+      "lessonId": "les-parab4-istifham",
+      "topicId": "top-parab4-lang",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: أدوات الاستفهام",
+      "questions": [
+        {
+          "id": "q4a31",
+          "type": "mcq",
+          "body": "نسأل عن المكان بـ:",
+          "choices": [
+            "أين",
+            "متى",
+            "مَن",
+            "كم"
+          ],
+          "answer": 0,
+          "explain": "أين للمكان.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a32",
+          "type": "mcq",
+          "body": "\"مَن قدم؟\" نسأل بها عن:",
+          "choices": [
+            "المكان",
+            "العدد",
+            "العاقل",
+            "الزمان"
+          ],
+          "answer": 2,
+          "explain": "مَن للعاقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a33",
+          "type": "mcq",
+          "body": "أداة السؤال عن العدد:",
+          "choices": [
+            "كم",
+            "هل",
+            "ما",
+            "كيف"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: كم. كم للعدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a34",
+          "type": "tf",
+          "body": "هل و(أ) للسؤال الذي جوابه نعم أو لا.",
+          "answer": true,
+          "explain": "هل والهمزة للتصديق.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a35",
+          "type": "written",
+          "body": "ضع أداة استفهام مناسبة: \"... تذهب إلى المدرسة؟ في الصباح.\"",
+          "modelAnswer": "متى تذهب إلى المدرسة؟",
+          "explain": "متى للزمان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab4-jarr",
+      "lessonId": "les-parab4-jarr",
+      "topicId": "top-parab4-lang",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: حروف الجر",
+      "questions": [
+        {
+          "id": "q4a41",
+          "type": "mcq",
+          "body": "أي كلمة حرف جر؟",
+          "choices": [
+            "إلى",
+            "جميل",
+            "ولد",
+            "يكتب"
+          ],
+          "answer": 0,
+          "explain": "إلى حرف جر.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a42",
+          "type": "mcq",
+          "body": "الاسم بعد حرف الجر يكون:",
+          "choices": [
+            "مجرورًا",
+            "مرفوعًا",
+            "منصوبًا",
+            "مجزومًا"
+          ],
+          "answer": 0,
+          "explain": "يجر بالكسرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a43",
+          "type": "mcq",
+          "body": "في \"كتبتُ بالقلمِ\" حرف الجر:",
+          "choices": [
+            "في",
+            "اللام",
+            "الباء",
+            "الكاف"
+          ],
+          "answer": 2,
+          "explain": "باء الاستعانة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a44",
+          "type": "tf",
+          "body": "\"على\" حرف جر.",
+          "answer": true,
+          "explain": "من حروف الجر.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a45",
+          "type": "written",
+          "body": "اكتب جملة فيها حرفا جر مختلفان.",
+          "modelAnswer": "ذهبتُ من البيتِ إلى الحديقةِ.",
+          "explain": "حرفا الجر: من وإلى.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab4-lam4",
+      "lessonId": "les-parab4-lam4",
+      "topicId": "top-parab4-lang",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: اللام القمرية واللام الشمسية",
+      "questions": [
+        {
+          "id": "q4a51",
+          "type": "mcq",
+          "body": "في \"الشَّمس\" اللام:",
+          "choices": [
+            "شمسية",
+            "قمرية",
+            "محذوفة كتابة",
+            "زائدة"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: شمسية. لا تنطق.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a52",
+          "type": "mcq",
+          "body": "في \"الكتاب\" اللام:",
+          "choices": [
+            "منونة",
+            "شمسية",
+            "قمرية",
+            "مشددة"
+          ],
+          "answer": 2,
+          "explain": "تنطق واضحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a53",
+          "type": "mcq",
+          "body": "أي حرف شمسي؟",
+          "choices": [
+            "القاف",
+            "الراء",
+            "الباء",
+            "الكاف"
+          ],
+          "answer": 1,
+          "explain": "الراء من حروف الشمسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a54",
+          "type": "tf",
+          "body": "الجيم حرف قمري.",
+          "answer": true,
+          "explain": "الجبل: اللام تنطق.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a55",
+          "type": "written",
+          "body": "ضع (ال) قبل: شجرة، بيت، ولفظ اللام بيّن نوعها.",
+          "modelAnswer": "الشَّجرة: شمسية. البيت: قمرية.",
+          "explain": "الشين شمسية والباء قمرية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab4-alif",
+      "lessonId": "les-parab4-alif",
+      "topicId": "top-parab4-lang",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: الإملاء: الألف الفارقة",
+      "questions": [
+        {
+          "id": "q4a61",
+          "type": "mcq",
+          "body": "الألف في \"كتبوا\":",
+          "choices": [
+            "زائدة خطأ",
+            "تنطق مدًا",
+            "همزة",
+            "فارقة لا تنطق"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: فارقة لا تنطق. فارقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a62",
+          "type": "mcq",
+          "body": "أي كلمة تكتب بالألف الفارقة؟",
+          "choices": [
+            "حلو",
+            "هم",
+            "غزو",
+            "لعبوا"
+          ],
+          "answer": 3,
+          "explain": "واو جماعة في فعل.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a63",
+          "type": "mcq",
+          "body": "كلمة \"حلو\" لا تكتب ألفًا لأن واوها:",
+          "choices": [
+            "فارقة",
+            "أصلية",
+            "قلب",
+            "جماعة"
+          ],
+          "answer": 1,
+          "explain": "واو أصلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a64",
+          "type": "tf",
+          "body": "ذهب الأولادُ = ذهبوا بالألف الفارقة.",
+          "answer": true,
+          "explain": "واو جماعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a65",
+          "type": "written",
+          "body": "اكتب ثلاثة أفعال بواو الجماعة والألف الفارقة.",
+          "modelAnswer": "شربوا، سافروا، فهموا.",
+          "explain": "فعل ماض + واو الجماعة + ألف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-parab4-tanwin",
+      "lessonId": "les-parab4-tanwin",
+      "topicId": "top-parab4-lang",
+      "subjectId": "subj-prim-arabic",
+      "title": "اختبار: الإملاء: النون الساكنة والتنوين",
+      "questions": [
+        {
+          "id": "q4a71",
+          "type": "mcq",
+          "body": "التنوين نون ساكنة:",
+          "choices": [
+            "شدة",
+            "همزة",
+            "تكتب دائمًا نونًا",
+            "زائدة لا تكتب حرفًا"
+          ],
+          "answer": 3,
+          "explain": "تلفظ ولا تكتب.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a72",
+          "type": "mcq",
+          "body": "تنوين الفتح تكتب معه:",
+          "choices": [
+            "نون",
+            "تاء",
+            "ألف",
+            "هاء"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: ألف. كتابًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a73",
+          "type": "mcq",
+          "body": "النون في \"مِنْ\":",
+          "choices": [
+            "لا نون",
+            "زائدة",
+            "تنوين",
+            "أصلية تكتب"
+          ],
+          "answer": 3,
+          "explain": "نون أصلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a74",
+          "type": "tf",
+          "body": "كتابٌ تنوينه بالضم.",
+          "answer": true,
+          "explain": "علامته ضمتان: ٌ.",
+          "difficulty": 1
+        },
+        {
+          "id": "q4a75",
+          "type": "written",
+          "body": "اكتب \"بستان\" بالتنوينات الثلاثة.",
+          "modelAnswer": "بستانٌ، بستانًا، بستانٍ.",
+          "explain": "ضم وفتح وكسر.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
