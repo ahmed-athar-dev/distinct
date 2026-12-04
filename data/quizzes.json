@@ -146016,6 +146016,408 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-math-rolle-mvt",
+      "lessonId": "les-math-rolle-mvt",
+      "topicId": "top-math-diff-ext",
+      "subjectId": "subj-math",
+      "title": "اختبار: نظريتا رول والقيمة المتوسطة",
+      "questions": [
+        {
+          "id": "qrolle1",
+          "type": "mcq",
+          "body": "في نظرية رول يجب أن يتحقق عند الطرفين:",
+          "choices": [
+            "ق(ب) = أ",
+            "ق(أ) = 0",
+            "ق′(أ) = ق′(ب)",
+            "ق(أ) = ق(ب)"
+          ],
+          "answer": 3,
+          "explain": "تساوي قيمة الاقتران عند الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrolle2",
+          "type": "mcq",
+          "body": "ق(س)=س² على [1،3]: قيمة ج في نظرية القيمة المتوسطة هي:",
+          "choices": [
+            "1.5",
+            "2",
+            "3",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "(9-1)/(3-1)=4 و2ج=4 فيكون ج=2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrolle3",
+          "type": "mcq",
+          "body": "نظرية القيمة المتوسطة تربط بين ميل المماس وميل:",
+          "choices": [
+            "الوتر",
+            "المحور",
+            "المقارب",
+            "العمودي"
+          ],
+          "answer": 0,
+          "explain": "ميل الوتر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrolle4",
+          "type": "tf",
+          "body": "نظرية رول حالة خاصة من نظرية القيمة المتوسطة.",
+          "answer": true,
+          "explain": "عندما يساوي ميل الوتر صفرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qrolle5",
+          "type": "written",
+          "body": "تحقق من نظرية رول للاقتران ق(س)=س²-6س على [0،6] وجد ج.",
+          "modelAnswer": "ق(0)=0 وق(6)=36-36=0 فيتساوى الطرفان، والاقتران متصل وقابل للاشتقاق. ق′(س)=2س-6، فق′(ج)=0 تعطي 2ج-6=0 أي ج=3 وهي في (0،6).",
+          "explain": "تحقق من الشروط ثم حل ق′(ج)=0.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-math12-exp-eq",
+      "lessonId": "les-math12-exp-eq",
+      "topicId": "top-math12-adabi",
+      "subjectId": "subj-math",
+      "title": "اختبار: المعادلات الأسية",
+      "questions": [
+        {
+          "id": "qexp1",
+          "type": "mcq",
+          "body": "حل المعادلة 3^س = 27:",
+          "choices": [
+            "س = 27",
+            "س = 9",
+            "س = 3",
+            "س = 1"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 27 = 3³.",
+          "difficulty": 1
+        },
+        {
+          "id": "qexp2",
+          "type": "mcq",
+          "body": "حل 2^(س+1) = 16:",
+          "choices": [
+            "س = 15",
+            "س = 3",
+            "س = 7",
+            "س = 4"
+          ],
+          "answer": 1,
+          "explain": "الحساب: س+1 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qexp3",
+          "type": "mcq",
+          "body": "قيمة 5^0 تساوي:",
+          "choices": [
+            "غير معرفة",
+            "5",
+            "1",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "أي عدد أس صفر يساوي واحدًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qexp4",
+          "type": "tf",
+          "body": "إذا تساوى الأساسان تساوت الأسس.",
+          "answer": true,
+          "explain": "شرط أن يكون الأساس موجبًا غير 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qexp5",
+          "type": "written",
+          "body": "حل المعادلة 4^س = 64.",
+          "modelAnswer": "64 = 4³، فبتوحيد الأساس نحصل على س = 3.",
+          "explain": "وحّد الأساس وساوِ الأسس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-math12-log-eq",
+      "lessonId": "les-math12-log-eq",
+      "topicId": "top-math12-adabi",
+      "subjectId": "subj-math",
+      "title": "اختبار: المعادلات اللوغاريتمية",
+      "questions": [
+        {
+          "id": "qlog1",
+          "type": "mcq",
+          "body": "لو_2(س) = 5 فإن س = :",
+          "choices": [
+            "32",
+            "7",
+            "10",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2⁵ = 32.",
+          "difficulty": 1
+        },
+        {
+          "id": "qlog2",
+          "type": "mcq",
+          "body": "لو(أ×ب) = :",
+          "choices": [
+            "(لو أ)ب",
+            "لو أ + لو ب",
+            "لو أ × لو ب",
+            "لو أ - لو ب"
+          ],
+          "answer": 1,
+          "explain": "الجداء يتحول إلى جمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qlog3",
+          "type": "mcq",
+          "body": "حل لو(س)+لو(س-3)=1 هو:",
+          "choices": [
+            "س = 2",
+            "س = 5",
+            "س = 10",
+            "س = -2"
+          ],
+          "answer": 1,
+          "explain": "س²-3س-10=0 ونقبل الموجب فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qlog4",
+          "type": "tf",
+          "body": "يجب أن يكون العدد داخل اللوغاريتم موجبًا.",
+          "answer": true,
+          "explain": "شرط وجود اللوغاريتم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qlog5",
+          "type": "written",
+          "body": "حل المعادلة لو_3(س) = 4.",
+          "modelAnswer": "بالتعريف س = 3⁴ = 81، والعدد موجب فيقبل الحل.",
+          "explain": "حوّل إلى الصورة الأسية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-math12-arith-seq",
+      "lessonId": "les-math12-arith-seq",
+      "topicId": "top-math12-adabi",
+      "subjectId": "subj-math",
+      "title": "اختبار: المتسلسلة الحسابية",
+      "questions": [
+        {
+          "id": "qseq1",
+          "type": "mcq",
+          "body": "في المتتابعة 3، 7، 11، ... قيمة د = :",
+          "choices": [
+            "3",
+            "4",
+            "7",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 7-3 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qseq2",
+          "type": "mcq",
+          "body": "الحد العاشر للمتتابعة 3، 7، 11، ... هو:",
+          "choices": [
+            "39",
+            "40",
+            "35",
+            "43"
+          ],
+          "answer": 0,
+          "explain": "3 + 9×4 = 39.",
+          "difficulty": 1
+        },
+        {
+          "id": "qseq3",
+          "type": "mcq",
+          "body": "مجموع الحدود العشرة الأولى للمتتابعة نفسها:",
+          "choices": [
+            "390",
+            "210",
+            "195",
+            "105"
+          ],
+          "answer": 1,
+          "explain": "5 × (3+39) = 210.",
+          "difficulty": 1
+        },
+        {
+          "id": "qseq4",
+          "type": "tf",
+          "body": "المتسلسلة هي مجموع حدود المتتابعة.",
+          "answer": true,
+          "explain": "تعريف المتسلسلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qseq5",
+          "type": "written",
+          "body": "جد الحد الخامس عشر والمجموع للمتتابعة 2، 6، 10، ...",
+          "modelAnswer": "أ=2 ود=4: ح_15 = 2 + 14×4 = 58، وج_15 = 15/2 × (2+58) = 15 × 30 = 450.",
+          "explain": "طبّق القانونين مباشرة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-math12-zscore",
+      "lessonId": "les-math12-zscore",
+      "topicId": "top-math12-adabi",
+      "subjectId": "subj-math",
+      "title": "اختبار: العلامة المعيارية",
+      "questions": [
+        {
+          "id": "qz1",
+          "type": "mcq",
+          "body": "إذا كان م = 70 وع = 10 فإن z للقيمة 85 تساوي:",
+          "choices": [
+            "1.5",
+            "-1.5",
+            "0.15",
+            "15"
+          ],
+          "answer": 0,
+          "explain": "(85-70)/10 = 1.5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qz2",
+          "type": "mcq",
+          "body": "قيمة z سالبة تعني أن القيمة:",
+          "choices": [
+            "خطأ",
+            "فوق الوسط",
+            "تحت الوسط الحسابي",
+            "تساوي الوسط"
+          ],
+          "answer": 2,
+          "explain": "سالب = أقل من الوسط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qz3",
+          "type": "mcq",
+          "body": "عندما تساوي القيمة الوسط الحسابي فإن z = :",
+          "choices": [
+            "1",
+            "ع",
+            "-1",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "البسط صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qz4",
+          "type": "tf",
+          "body": "العلامة المعيارية كمية بلا وحدات.",
+          "answer": true,
+          "explain": "نسبة بين فرق وانحراف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qz5",
+          "type": "written",
+          "body": "احسب العلامة المعيارية لطالب درجته 62 إذا كان الوسط 70 والانحراف المعياري 8، وفسّر الناتج.",
+          "modelAnswer": "z = (62-70)/8 = -8/8 = -1، أي درجة الطالب أقل من الوسط الحسابي بمقدار انحراف معياري واحد.",
+          "explain": "طبّق القانون ثم فسّر الإشارة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-math12-normal",
+      "lessonId": "les-math12-normal",
+      "topicId": "top-math12-adabi",
+      "subjectId": "subj-math",
+      "title": "اختبار: التوزيع الطبيعي المعياري",
+      "questions": [
+        {
+          "id": "qnorm1",
+          "type": "mcq",
+          "body": "التوزيع الطبيعي المعياري وسطه وانحرافه:",
+          "choices": [
+            "1 و 0",
+            "0 و 0",
+            "1 و 1",
+            "0 و 1"
+          ],
+          "answer": 3,
+          "explain": "وسط صفر وانحراف واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnorm2",
+          "type": "mcq",
+          "body": "ضمن انحرافين معياريين من الوسط تقع نحو:",
+          "choices": [
+            "99.7%",
+            "68%",
+            "50%",
+            "95%"
+          ],
+          "answer": 3,
+          "explain": "قاعدة 95%.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnorm3",
+          "type": "mcq",
+          "body": "منحنى التوزيع الطبيعي شكله:",
+          "choices": [
+            "مثلث قائم",
+            "جرس متماثل",
+            "خط مستقيم",
+            "قطع مكافئ"
+          ],
+          "answer": 1,
+          "explain": "شكل الجرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnorm4",
+          "type": "tf",
+          "body": "نحول أي قيمة إلى التوزيع المعياري باستخدام z = (س-م)/ع.",
+          "answer": true,
+          "explain": "خطوة التوحيد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qnorm5",
+          "type": "written",
+          "body": "أطوال نباتات توزع طبيعيًا بوسط 40 سم وانحراف معياري 4 سم. بين أي قيمتين تقع نحو 99.7% من الأطوال؟",
+          "modelAnswer": "ضمن 3 انحرافات: 40 ± 3×4 = 40 ± 12، أي بين 28 سم و52 سم.",
+          "explain": "وسط ± ثلاثة انحرافات.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

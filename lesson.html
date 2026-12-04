@@ -14,7 +14,7 @@
 <main class="container section" style="max-width:760px" id="app"></main>
 <script type="module">
 import { boot, refreshIcons, emptyState, toast, md } from './assets/js/ui.js';
-import { getCurriculum, hydrateLesson, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl } from './assets/js/data.js';
+import { getCurriculum, hydrateLesson, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl, allVideos } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 import { attachVoiceButton } from './assets/js/voice.js';
 
@@ -32,6 +32,16 @@ if (!found) {
   const qz = await getQuizzes();
   const res = await getResources();
   const vids = videosForLesson(await getVideos(), lesson.id);
+  // لا فيديو مربوطًا بهذا الدرس: نقترح فيديوهات من المادة نفسها، مع تنبيه صريح أنها عامة وغير مرتبطة بهذا الدرس تحديدًا
+  let subjVids = [];
+  if (!vids.length) {
+    const topicLessons = new Set((topic.lessons || []).map(l => l.id));
+    const grade = t => ((t || '').match(/الصف [^:]+:/) || [''])[0];
+    const g = grade(topic.name) || grade(lesson.title);
+    // لا نعرض فيديو من صف مختلف عن صف الدرس إن كان الصفان معروفين
+    const pool = allVideos(await getVideos()).filter(o => o.subject.id === subject.id && (!g || !grade(o.video.title) || grade(o.video.title) === g));
+    subjVids = [...pool.filter(o => (o.video.lessons || []).some(id => topicLessons.has(id))), ...pool.filter(o => !(o.video.lessons || []).some(id => topicLessons.has(id)))].slice(0, 4);
+  }
   const mainVid = vids.find(o => o.video.kind === 'شرح') || vids[0];
   const quiz = qz.quizzes.find(q => q.lessonId === lesson.id);
   const refIds = Array.isArray(lesson.refs) ? lesson.refs : [];
@@ -94,6 +104,11 @@ if (!found) {
       ${mainVid ? `<a class="btn teal" href="${videoUrl(mainVid.video)}"><i data-lucide="play"></i> شاهد شرح الفيديو</a>` : ''}
       <a class="btn ghost" href="tutor.html"><i data-lucide="bot"></i> اسأل المدرس الذكي</a>
     </div>
+    ${subjVids.length ? `<h3 style="margin-bottom:6px">فيديوهات في مادة ${subject.name}</h3>
+    <p class="muted small" style="margin-bottom:12px">لا يوجد بعد فيديو مرتبط بهذا الدرس تحديدًا. هذه فيديوهات عامة من المادة نفسها، قد لا تغطي موضوع هذا الدرس.</p>
+    <div class="grid c2" style="margin-bottom:24px">${subjVids.map(o => `
+      <a class="card hover" href="${videoUrl(o.video)}"><div class="between"><strong>${o.video.title}</strong><span class="chip small"><i data-lucide="play"></i> ${o.video.dur || ''}</span></div>
+      <p class="muted small">${o.video.channel || ''}${o.video.kind ? ' · ' + o.video.kind : ''}</p></a>`).join('')}</div>` : ''}
     ${srcs.length ? `<h3 style="margin-bottom:6px">مصادر عامة للتعمق في المادة</h3>
     <p class="muted small" style="margin-bottom:12px">قائمة عامة للمادة كلها. وجودها هنا لا يعني أنها قورنت بنص هذا الدرس.</p>
     <div class="grid c2">${srcs.map(r => `
