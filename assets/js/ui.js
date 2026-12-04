@@ -324,6 +324,33 @@ export function boot(active) {
   if (!store.getProfile() && !['onboarding.html', 'index.html', 'settings.html', 'plans.html', 'about.html', 'stats.html'].includes(page)) {
     location.href = 'onboarding.html?next=' + encodeURIComponent(page);
   }
+  guardBlank();
+}
+
+// حارس الصفحة الفارغة: خطأ برمجي أو تأخر التحميل يُظهران رسالة وزر «إعادة تحميل» بدل صفحة فارغة
+async function hardReload() {
+  try {
+    if ('serviceWorker' in navigator) (await navigator.serviceWorker.getRegistrations()).forEach(r => r.unregister());
+    if (window.caches) await Promise.all((await caches.keys()).map(k => caches.delete(k)));
+  } catch {}
+  location.reload();
+}
+function guardBlank() {
+  let shown = false;
+  const show = msg => {
+    if (shown || document.getElementById('blank-guard')) return; shown = true;
+    const d = document.createElement('div'); d.id = 'blank-guard';
+    d.style.cssText = 'position:fixed;inset-inline:12px;top:76px;z-index:9999;background:#1e1b4b;color:#fff;border:1px solid #6366f1;border-radius:14px;padding:14px;box-shadow:0 8px 30px #0008;text-align:center';
+    d.innerHTML = `<div style="margin-bottom:10px">${msg}</div><button type="button" style="background:#4f46e5;color:#fff;border:0;border-radius:10px;padding:8px 16px;font:inherit;cursor:pointer">إعادة تحميل</button>`;
+    d.querySelector('button').addEventListener('click', hardReload);
+    document.body.appendChild(d);
+  };
+  window.addEventListener('error', e => { if (e.message && !/ResizeObserver/.test(e.message)) show('حدث خطأ أثناء تحميل الصفحة.'); });
+  window.addEventListener('unhandledrejection', () => show('تعذّر تحميل البيانات. تحقق من الاتصال ثم أعد التحميل.'));
+  setTimeout(() => {
+    const m = document.querySelector('main');
+    if (m && (m.innerText || '').trim().length < 40) show('الصفحة تأخرت في التحميل.');
+  }, 10000);
 }
 
 // بيانات التثبيت على الهاتف: لون المتصفح وأيقونة الشاشة الرئيسية (iOS يحتاج PNG)

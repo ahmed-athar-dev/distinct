@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>إعادة ضبط — Distinct</title>
+<style>body{font-family:system-ui,sans-serif;background:#0f1330;color:#fff;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;text-align:center;padding:24px}a{color:#67e8f9}</style></head>
+<body><div><h2>جارٍ إعادة ضبط التطبيق…</h2><p id="s">يُمسح التخزين المؤقت القديم فقط. تقدّمك ونتائجك محفوظة على جهازك.</p><p><a href="index.html">افتح الصفحة الرئيسية</a></p></div>
+<script>
+(async () => {
+  const s = document.getElementById('s');
+  try {
+    if ('serviceWorker' in navigator) { const rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.map(r => r.unregister())); }
+    if (window.caches) { const ks = await caches.keys(); await Promise.all(ks.map(k => caches.delete(k))); }
+    s.textContent = 'تم. سيفتح الموقع الآن…';
+  } catch (e) { s.textContent = 'تعذر المسح الكامل، سيُفتح الموقع على أي حال.'; }
+  setTimeout(() => { location.replace('index.html?fresh=' + Date.now()); }, 800);
+})();
+</script></body></html>
