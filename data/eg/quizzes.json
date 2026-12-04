@@ -9636,6 +9636,503 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-math8-ratio",
+      "lessonId": "eg-les-math8-ratio",
+      "topicId": "eg-top-math8-t2-prop",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: النسبة والتناسب",
+      "questions": [
+        {
+          "id": "eg-egm11",
+          "type": "mcq",
+          "body": "إذا كان أ/ب = ج/د فإن:",
+          "choices": [
+            "أ×ج = ب×د",
+            "أ+د = ب+ج",
+            "أ×ب = ج×د",
+            "أ×د = ب×ج"
+          ],
+          "answer": 3,
+          "explain": "ضرب الطرفين = ضرب الوسطين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm12",
+          "type": "mcq",
+          "body": "س/9 = 4/3 فإن س =:",
+          "choices": [
+            "13",
+            "3",
+            "6",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "9×4÷3 = 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm13",
+          "type": "mcq",
+          "body": "النسبة 6:8 بأبسط صورة:",
+          "choices": [
+            "6:8",
+            "3:4",
+            "4:3",
+            "2:3"
+          ],
+          "answer": 1,
+          "explain": "نقسم على 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm14",
+          "type": "tf",
+          "body": "إذا أ/ب=ج/د فإن ب/أ=د/ج.",
+          "answer": true,
+          "explain": "خاصية المقلوب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm15",
+          "type": "written",
+          "body": "أوجد س: 7/س = 21/27.",
+          "modelAnswer": "س = 7×27÷21 = 189÷21 = 9.",
+          "explain": "اضرب الطرفين واقسم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-propprop",
+      "lessonId": "eg-les-math8-propprop",
+      "topicId": "eg-top-math8-t2-prop",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: خواص التناسب",
+      "questions": [
+        {
+          "id": "eg-egm21",
+          "type": "mcq",
+          "body": "إذا أ/2 = ج/6 = 3 فإن (أ+ج)/(2+6) =:",
+          "choices": [
+            "8",
+            "6",
+            "3",
+            "24"
+          ],
+          "answer": 2,
+          "explain": "خاصية المجموع.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm22",
+          "type": "mcq",
+          "body": "إذا أ/ب = ج/د فإن (أ-ج)/(ب-د) =:",
+          "choices": [
+            "أ/ب",
+            "ب/أ",
+            "أج/بد",
+            "أب/جد"
+          ],
+          "answer": 0,
+          "explain": "خاصية الفرق.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm23",
+          "type": "mcq",
+          "body": "أ/4 = ج/8 = 2. قيمة أ + ج =:",
+          "choices": [
+            "12",
+            "8",
+            "16",
+            "24"
+          ],
+          "answer": 3,
+          "explain": "أ=8، ج=16.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm24",
+          "type": "tf",
+          "body": "إذا أ/ب=ج/د=هـ/و فإن (أ+ج+هـ)/(ب+د+و)=أ/ب.",
+          "answer": true,
+          "explain": "خاصية جمع المقدمات.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm25",
+          "type": "written",
+          "body": "إذا كان أ:ب = 3:5 وأ + ب = 40 فأوجد أ و ب.",
+          "modelAnswer": "أ = 40×3/8 = 15، ب = 40×5/8 = 25.",
+          "explain": "وزّع بالنسبة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-contprop",
+      "lessonId": "eg-les-math8-contprop",
+      "topicId": "eg-top-math8-t2-prop",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التناسب المتسلسل",
+      "questions": [
+        {
+          "id": "eg-egm31",
+          "type": "mcq",
+          "body": "إذا أ:ب=2:3 وب:ج=3:7 فأ:ب:ج =:",
+          "choices": [
+            "2:3:7",
+            "3:2:7",
+            "2:7:3",
+            "6:3:7"
+          ],
+          "answer": 0,
+          "explain": "ب موحدة أصلًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm32",
+          "type": "mcq",
+          "body": "الوسط النسبي بين 4 و 9 هو:",
+          "choices": [
+            "5",
+            "6",
+            "13",
+            "36"
+          ],
+          "answer": 1,
+          "explain": "الحساب: √(4×9)=6.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm33",
+          "type": "mcq",
+          "body": "إذا أ:ب=1:4 وب:ج=2:3 فأ:ب:ج =:",
+          "choices": [
+            "2:4:3",
+            "1:4:6",
+            "1:8:3",
+            "4:1:3"
+          ],
+          "answer": 1,
+          "explain": "نوحد ب: 1:4 و4:6.",
+          "difficulty": 3
+        },
+        {
+          "id": "eg-egm34",
+          "type": "tf",
+          "body": "5 وسط نسبي بين 5 و5.",
+          "answer": true,
+          "explain": "5²=25=5×5.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm35",
+          "type": "written",
+          "body": "وزع 210 جنيهًا على ثلاثة أشخاص بالنسبة 2:3:5.",
+          "modelAnswer": "المجموع 10 أسهم؛ 42 و63 و105 جنيهًا.",
+          "explain": "كل سهم 21.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-cartesian",
+      "lessonId": "eg-les-math8-cartesian",
+      "topicId": "eg-top-math8-t2-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الضرب الديكارتي",
+      "questions": [
+        {
+          "id": "eg-egm41",
+          "type": "mcq",
+          "body": "إذا ن(أ)=3 ون(ب)=4 فن(أ×ب)=:",
+          "choices": [
+            "12",
+            "3",
+            "7",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "نضرب العددين.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm42",
+          "type": "mcq",
+          "body": "الزوجان (2،5) و(5،2):",
+          "choices": [
+            "كلاهما من أ×أ",
+            "لا يوجدان",
+            "متساويان",
+            "مختلفان"
+          ],
+          "answer": 3,
+          "explain": "الترتيب يغير الزوج.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm43",
+          "type": "mcq",
+          "body": "أ={1،2}، ب={س}: فأ×ب =:",
+          "choices": [
+            "{(س،1)،(س،2)}",
+            "{(1،س)،(2،س)}",
+            "{1،2،س}",
+            "{(1،2)}"
+          ],
+          "answer": 1,
+          "explain": "الأول من أ والثاني من ب.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm44",
+          "type": "tf",
+          "body": "أ×ب = ب×أ لأي مجموعتين.",
+          "answer": false,
+          "explain": "لا يتساويان إلا في حالات خاصة مثل أ=ب.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm45",
+          "type": "written",
+          "body": "إذا أ={0،1} فاكتب عناصر أ×أ.",
+          "modelAnswer": "{(0،0)،(0،1)،(1،0)،(1،1)}: أربعة أزواج.",
+          "explain": "ن(أ×أ)=2×2=4.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-relation",
+      "lessonId": "eg-les-math8-relation",
+      "topicId": "eg-top-math8-t2-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: العلاقة والدالة",
+      "questions": [
+        {
+          "id": "eg-egm51",
+          "type": "mcq",
+          "body": "أي علاقة تمثل دالة؟",
+          "choices": [
+            "{(1،3)،(1،5)}",
+            "{(1،3)،(2،5)}",
+            "{((3،1))}",
+            "{(1،3)،(2،3)،(1،5)}"
+          ],
+          "answer": 1,
+          "explain": "كل عنصر صورة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm52",
+          "type": "mcq",
+          "body": "مجال العلاقة {(2،7)،(4،9)} هو:",
+          "choices": [
+            "{2،7}",
+            "{4،9}",
+            "{2،4}",
+            "{7،9}"
+          ],
+          "answer": 2,
+          "explain": "العناصر الأولى.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm53",
+          "type": "mcq",
+          "body": "مدى العلاقة {(1،6)،(3،6)} هو:",
+          "choices": [
+            "{6}",
+            "{1،3}",
+            "{1،6}",
+            "{3،6}"
+          ],
+          "answer": 0,
+          "explain": "الصورة واحدة مكررة.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm54",
+          "type": "tf",
+          "body": "يجوز في الدالة أن يكون لعنصرين مختلفين الصورة نفسها.",
+          "answer": true,
+          "explain": "مثل (1،2) و(3،2).",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm55",
+          "type": "written",
+          "body": "العلاقة س = {(1،2)،(2،4)،(3،4)}. هل هي دالة؟ وما مجالها ومداها؟",
+          "modelAnswer": "نعم دالة؛ المجال {1،2،3} والمدى {2،4}.",
+          "explain": "عنصر واحد لكل مدخل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-linearfunc",
+      "lessonId": "eg-les-math8-linearfunc",
+      "topicId": "eg-top-math8-t2-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الدالة الخطية",
+      "questions": [
+        {
+          "id": "eg-egm61",
+          "type": "mcq",
+          "body": "ميل الدالة د(س)=5س-2 هو:",
+          "choices": [
+            "5",
+            "2",
+            "س",
+            "-2"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 5. معامل س.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm62",
+          "type": "mcq",
+          "body": "الدالة د(س)=س+4 تقطع محور الصادات عند:",
+          "choices": [
+            "(0،0)",
+            "(4،0)",
+            "(0،4)",
+            "(-4،0)"
+          ],
+          "answer": 2,
+          "explain": "الحساب: عند س=0.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm63",
+          "type": "mcq",
+          "body": "د(س)=2س-8 تقطع محور السينات عند س=:",
+          "choices": [
+            "-4",
+            "8",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 2س=8.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm64",
+          "type": "mcq",
+          "body": "إذا كان ميل دالة خطية سالبًا فالخط المستقيم:",
+          "choices": [
+            "يهابط",
+            "رأسي",
+            "أفقي",
+            "يصعد"
+          ],
+          "answer": 0,
+          "explain": "الحساب: أ<0.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm65",
+          "type": "tf",
+          "body": "د(س)=7 دالة ثابتة وليست خطية.",
+          "answer": true,
+          "explain": "الخطية تشترط أ≠0.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm66",
+          "type": "written",
+          "body": "مثل بيانيًا د(س)=س-2 بذكر ثلاث نقط.",
+          "modelAnswer": "(0،-2) و(2،0) و(1،-1) تقع على مستقيم واحد.",
+          "explain": "جدول قيم ثم وصل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-lineq",
+      "lessonId": "eg-les-math8-lineq",
+      "topicId": "eg-top-math8-t2-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: معادلات ومتباينات الدرجة الأولى في ح",
+      "questions": [
+        {
+          "id": "eg-egm71",
+          "type": "mcq",
+          "body": "حل المعادلة 4س-8=0 هو س=:",
+          "choices": [
+            "-2",
+            "2",
+            "8",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "الحساب: س=8÷4.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm72",
+          "type": "mcq",
+          "body": "حل المتباينة -3س<12 هو:",
+          "choices": [
+            "س<-4",
+            "س>4",
+            "س>-4",
+            "س<4"
+          ],
+          "answer": 2,
+          "explain": "عكسنا الإشارة للقسمة على -3.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm73",
+          "type": "mcq",
+          "body": "تمثيل س≤2 على خط الأعداد بدائرة:",
+          "choices": [
+            "مفتوحة عند 2",
+            "مفتوحة عند -2",
+            "مغلقة عند 2",
+            "مغلقة عند -2"
+          ],
+          "answer": 2,
+          "explain": "≤ تعني ضم الطرف.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm74",
+          "type": "mcq",
+          "body": "مجموعة حل 2س+3≥9 هي:",
+          "choices": [
+            "[3، ∞)",
+            "(3، ∞)",
+            "[6، ∞)",
+            "(-∞، 3]"
+          ],
+          "answer": 0,
+          "explain": "الحساب: س≥3.",
+          "difficulty": 2
+        },
+        {
+          "id": "eg-egm75",
+          "type": "tf",
+          "body": "عند ضرب طرفي متباينة في عدد موجب لا تتغير إشارتها.",
+          "answer": true,
+          "explain": "التغيير للسالب فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "eg-egm76",
+          "type": "written",
+          "body": "حل المتباينة 3س-5>7 واكتب مجموعة الحل بترميز الفترات.",
+          "modelAnswer": "3س>12 فس>4، ومجموعة الحل (4، ∞).",
+          "explain": "اقسم على 3 الموجب.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
