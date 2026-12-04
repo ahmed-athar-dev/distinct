@@ -96647,6 +96647,173 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "subj-ucas-dsai1201",
+              "name": "UCAS DSAI 1201: الإنجليزية التخصصية (2)",
+              "icon": "languages",
+              "color": "#22D3EE",
+              "color2": "#6366F1",
+              "topics": [
+                {
+                  "id": "top-uceng-1",
+                  "name": "Unit 1: Technical Vocabulary and Reading",
+                  "lessons": [
+                    {
+                      "id": "les-uceng-vocab",
+                      "title": "Technical vocabulary and word formation",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "تتكون كثير من المفردات التقنية بإضافة لواحق إلى جذر: -er/-or تدل على فاعل أو أداة (compute → computer، process → processor)، و-tion/-ment تكوّن اسماً من فعل (instruct → instruction، develop → development)، و-able تدل على إمكانية (read → readable)، والسابقة un-/in- للنفي (stable → unstable)، وre- للتكرار (start → restart). معرفة الجذر واللاحقة تساعد على تخمين معنى كلمة جديدة. للمراجعة من معلم مختص: محتوى تعليمي أصلي مبني على وصف المساق في الخطة الرسمية، وليس نصاً رسمياً من الكلية.",
+                      "points": [
+                        "لواحق الاسم.",
+                        "لاحقة able.",
+                        "سوابق النفي.",
+                        "تخمين المعنى."
+                      ],
+                      "terms": [
+                        {
+                          "t": "root",
+                          "d": "the base of a word"
+                        },
+                        {
+                          "t": "suffix",
+                          "d": "ending added to a word"
+                        },
+                        {
+                          "t": "prefix",
+                          "d": "beginning added to a word"
+                        }
+                      ],
+                      "examples": [
+                        "develop → developer (person who develops) → development (the process).",
+                        "stable → unstable (not stable); start → restart (start again); read → readable (can be read)."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-wikipedia-cs"
+                      ]
+                    },
+                    {
+                      "id": "les-uceng-read",
+                      "title": "Reading technical articles: skimming and scanning",
+                      "minutes": 35,
+                      "requires": [
+                        "les-uceng-vocab"
+                      ],
+                      "summary": "Skimming means reading quickly to get the main idea: read the title, the first sentence of each paragraph and the conclusion. Scanning means looking for a specific detail such as a number, name or date without reading everything. Good readers first predict the topic from the title and headings, then read in detail only the parts they need. Taking notes (keywords, short phrases, symbols) helps remember the article. للمراجعة من معلم مختص: محتوى تعليمي أصلي مبني على وصف المساق في الخطة الرسمية، وليس نصاً رسمياً من الكلية.",
+                      "points": [
+                        "Skimming.",
+                        "Scanning.",
+                        "Predicting.",
+                        "Note taking."
+                      ],
+                      "terms": [
+                        {
+                          "t": "skim",
+                          "d": "read fast for the main idea"
+                        },
+                        {
+                          "t": "scan",
+                          "d": "look for a specific detail"
+                        },
+                        {
+                          "t": "main idea",
+                          "d": "the central point of a text"
+                        }
+                      ],
+                      "examples": [
+                        "To find the year a standard was published, scan the text for numbers; do not read every sentence.",
+                        "To decide whether an article is useful, skim the title, the abstract and the first lines of paragraphs."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-wikipedia-cs"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-uceng-2",
+                  "name": "Unit 2: Writing and Speaking",
+                  "lessons": [
+                    {
+                      "id": "les-uceng-process",
+                      "title": "Describing a process: sequence words and passive voice",
+                      "minutes": 35,
+                      "requires": [
+                        "les-uceng-read"
+                      ],
+                      "summary": "To describe a process we use sequence words (first, next, then, after that, finally) and often the passive voice, formed with be + past participle: \"The data is collected\", \"The code was tested\". We use the passive when the action or the result matters more than who did it. Keep one tense through the description (usually present simple for general processes). للمراجعة من معلم مختص: محتوى تعليمي أصلي مبني على وصف المساق في الخطة الرسمية، وليس نصاً رسمياً من الكلية.",
+                      "points": [
+                        "Sequence words.",
+                        "be + past participle.",
+                        "Focus on the action.",
+                        "Consistent tense."
+                      ],
+                      "terms": [
+                        {
+                          "t": "passive voice",
+                          "d": "be + past participle"
+                        },
+                        {
+                          "t": "sequence word",
+                          "d": "a word showing order"
+                        },
+                        {
+                          "t": "past participle",
+                          "d": "third form of the verb"
+                        }
+                      ],
+                      "examples": [
+                        "First, the data is collected. Next, it is cleaned. Then, the model is trained. Finally, the results are evaluated.",
+                        "Active: The engineer tests the program. Passive: The program is tested."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-wikipedia-cs"
+                      ]
+                    },
+                    {
+                      "id": "les-uceng-email",
+                      "title": "Writing a clear technical email and report",
+                      "minutes": 35,
+                      "requires": [
+                        "les-uceng-process"
+                      ],
+                      "summary": "A professional email has a clear subject line, a greeting, a short purpose sentence, the details in short paragraphs or a list, a request or next step, and a polite closing. Use simple, precise sentences and avoid slang. A short technical report usually contains a title, an introduction (purpose), a method, the results and a conclusion. Always check spelling and the numbers before sending. للمراجعة من معلم مختص: محتوى تعليمي أصلي مبني على وصف المساق في الخطة الرسمية، وليس نصاً رسمياً من الكلية.",
+                      "points": [
+                        "Subject line.",
+                        "Purpose first.",
+                        "Short paragraphs.",
+                        "Report structure."
+                      ],
+                      "terms": [
+                        {
+                          "t": "subject line",
+                          "d": "the title of an email"
+                        },
+                        {
+                          "t": "conclusion",
+                          "d": "the final summary of a report"
+                        },
+                        {
+                          "t": "method",
+                          "d": "how the work was done"
+                        }
+                      ],
+                      "examples": [
+                        "Subject: Request for lab access on Tuesday. Dear Dr. Ali, I am writing to ask for access to the network lab on Tuesday at 10:00 to finish my project. Thank you for your time. Best regards, Sara.",
+                        "A report outline: 1. Introduction 2. Method 3. Results 4. Conclusion."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-wikipedia-cs"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
