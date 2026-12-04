@@ -158545,6 +158545,810 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-ucas-c1-lim",
+      "lessonId": "les-ucas-c1-lim",
+      "topicId": "top-ucas-c1-1",
+      "subjectId": "subj-ucas-math1303",
+      "title": "اختبار: مفهوم النهاية وقوانينها",
+      "questions": [
+        {
+          "id": "ucc111",
+          "type": "mcq",
+          "body": "lim (x→2) (x²-4)/(x-2) تساوي:",
+          "choices": [
+            "4",
+            "0",
+            "2",
+            "غير موجودة"
+          ],
+          "answer": 0,
+          "explain": "بعد التحليل تصبح x+2 فتعطي 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc112",
+          "type": "tf",
+          "body": "التعويض 0/0 يعني النهاية غير موجودة.",
+          "answer": false,
+          "explain": "صيغة غير معينة تحتاج تبسيطاً ولا تدل على عدم الوجود.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc113",
+          "type": "mcq",
+          "body": "lim (x→3) (2x+1):",
+          "choices": [
+            "7",
+            "6",
+            "3",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "التعويض المباشر يعطي 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc114",
+          "type": "mcq",
+          "body": "النهاية تهتم بـ:",
+          "choices": [
+            "سلوك الدالة قرب a",
+            "قيمة f(a) فقط",
+            "الرسم فقط",
+            "الصفر فقط"
+          ],
+          "answer": 0,
+          "explain": "تدرس الاقتراب من a.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc115",
+          "type": "written",
+          "body": "احسب lim (x→1) (x²-1)/(x-1) مع الخطوات.",
+          "modelAnswer": "التعويض يعطي 0/0، نحلل البسط (x-1)(x+1) ونختصر (x-1) فتبقى x+1، وعند x=1 تساوي 2.",
+          "explain": "التحليل والاختصار يحل الصيغة غير المعينة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-c1-cont",
+      "lessonId": "les-ucas-c1-cont",
+      "topicId": "top-ucas-c1-1",
+      "subjectId": "subj-ucas-math1303",
+      "title": "اختبار: الاتصال والنهايات اللانهائية",
+      "questions": [
+        {
+          "id": "ucc121",
+          "type": "mcq",
+          "body": "من شروط الاتصال عند a:",
+          "choices": [
+            "النهاية موجودة وتساوي f(a)",
+            "f(a) غير معرفة",
+            "النهاية لانهائية",
+            "لا شرط"
+          ],
+          "answer": 0,
+          "explain": "الشروط الثلاثة معاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc122",
+          "type": "tf",
+          "body": "كثيرات الحدود متصلة في كل الأعداد الحقيقية.",
+          "answer": true,
+          "explain": "لا انقطاع فيها.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc123",
+          "type": "mcq",
+          "body": "lim (x→∞) (3x²+1)/(x²+5):",
+          "choices": [
+            "3",
+            "0",
+            "∞",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "نسبة المعاملين الرئيسيين 3/1.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc124",
+          "type": "mcq",
+          "body": "اختلاف النهاية اليمنى عن اليسرى يعني:",
+          "choices": [
+            "انفصال قفزة",
+            "اتصال",
+            "ثقباً فقط",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "النهاية غير موجودة.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc125",
+          "type": "written",
+          "body": "اذكر نوعين من الانفصال مع مثال.",
+          "modelAnswer": "الثقب مثل (x²-1)/(x-1) عند 1 والخط الرأسي مثل 1/x عند 0، والقفزة في الدوال المتشعبة.",
+          "explain": "الأنواع تختلف بسلوك النهاية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-c1-der",
+      "lessonId": "les-ucas-c1-der",
+      "topicId": "top-ucas-c1-2",
+      "subjectId": "subj-ucas-math1303",
+      "title": "اختبار: تعريف المشتقة ومعناها",
+      "questions": [
+        {
+          "id": "ucc131",
+          "type": "mcq",
+          "body": "مشتقة x² هي:",
+          "choices": [
+            "2x",
+            "x",
+            "x²",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "من التعريف بالنهاية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc132",
+          "type": "mcq",
+          "body": "المشتقة هندسياً تمثل:",
+          "choices": [
+            "ميل المماس",
+            "المساحة",
+            "الطول",
+            "الصفر"
+          ],
+          "answer": 0,
+          "explain": "ميل الخط المماس.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc133",
+          "type": "tf",
+          "body": "الدالة القابلة للاشتقاق عند نقطة متصلة عندها.",
+          "answer": true,
+          "explain": "الاشتقاق يستلزم الاتصال.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc134",
+          "type": "mcq",
+          "body": "ميل المماس لـ x² عند x=3:",
+          "choices": [
+            "6",
+            "3",
+            "9",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "2x عند 3 تساوي 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc135",
+          "type": "written",
+          "body": "اشتق f(x)=x² من التعريف.",
+          "modelAnswer": "نحسب [(x+h)²-x²]/h = (2xh+h²)/h = 2x+h ثم نأخذ h→0 فنحصل على 2x.",
+          "explain": "الطريقة توضح أصل القواعد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-c1-rules",
+      "lessonId": "les-ucas-c1-rules",
+      "topicId": "top-ucas-c1-2",
+      "subjectId": "subj-ucas-math1303",
+      "title": "اختبار: قواعد الاشتقاق: القوة والضرب والقسمة",
+      "questions": [
+        {
+          "id": "ucc141",
+          "type": "mcq",
+          "body": "مشتقة 3x⁴:",
+          "choices": [
+            "12x³",
+            "3x³",
+            "12x⁴",
+            "4x³"
+          ],
+          "answer": 0,
+          "explain": "3 ضرب 4 وننقص القوة 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc142",
+          "type": "mcq",
+          "body": "مشتقة x/(x+1):",
+          "choices": [
+            "1/(x+1)²",
+            "1",
+            "x",
+            "(x+1)²"
+          ],
+          "answer": 0,
+          "explain": "من قاعدة القسمة بالتبسيط.",
+          "difficulty": 3
+        },
+        {
+          "id": "ucc143",
+          "type": "tf",
+          "body": "مشتقة الثابت 5 تساوي صفراً.",
+          "answer": true,
+          "explain": "لا تتغير قيمته.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc144",
+          "type": "mcq",
+          "body": "مشتقة sin x:",
+          "choices": [
+            "cos x",
+            "-cos x",
+            "sin x",
+            "-sin x"
+          ],
+          "answer": 0,
+          "explain": "مشتقة الجيب جيب التمام.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc145",
+          "type": "written",
+          "body": "اشتق x²·sin x بقاعدة الضرب.",
+          "modelAnswer": "u=x² وv=sin x فـ u'=2x وv'=cos x، فالناتج 2x sin x + x² cos x.",
+          "explain": "تطبيق القاعدة خطوة بخطوة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-c1-chain",
+      "lessonId": "les-ucas-c1-chain",
+      "topicId": "top-ucas-c1-2",
+      "subjectId": "subj-ucas-math1303",
+      "title": "اختبار: قاعدة السلسلة",
+      "questions": [
+        {
+          "id": "ucc151",
+          "type": "mcq",
+          "body": "مشتقة (3x+1)^5:",
+          "choices": [
+            "15(3x+1)^4",
+            "5(3x+1)^4",
+            "3(3x+1)^5",
+            "(3x+1)^4"
+          ],
+          "answer": 0,
+          "explain": "نضرب في مشتقة الداخلية 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc152",
+          "type": "mcq",
+          "body": "مشتقة sin(x²):",
+          "choices": [
+            "2x cos(x²)",
+            "cos(x²)",
+            "2x sin(x²)",
+            "-cos(x²)"
+          ],
+          "answer": 0,
+          "explain": "cos(x²) ضرب 2x.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc153",
+          "type": "tf",
+          "body": "في قاعدة السلسلة نضرب بمشتقة الدالة الداخلية.",
+          "answer": true,
+          "explain": "هذا نص القاعدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc154",
+          "type": "mcq",
+          "body": "الدالة الداخلية في (x²+1)^3:",
+          "choices": [
+            "x²+1",
+            "3",
+            "x",
+            "u^3"
+          ],
+          "answer": 0,
+          "explain": "ما بين الأقواس.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc155",
+          "type": "written",
+          "body": "اشتق (2x-5)^4.",
+          "modelAnswer": "الخارجية u^4 مشتقتها 4u^3 والداخلية 2x-5 مشتقتها 2، فالناتج 8(2x-5)^3.",
+          "explain": "نضرب 4 في 2 فنحصل على 8.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-c1-app",
+      "lessonId": "les-ucas-c1-app",
+      "topicId": "top-ucas-c1-3",
+      "subjectId": "subj-ucas-math1303",
+      "title": "اختبار: تطبيقات المشتقة: المماس والقيم العظمى والمعدلات المرتبطة",
+      "questions": [
+        {
+          "id": "ucc161",
+          "type": "mcq",
+          "body": "مماس y=x² عند x=1:",
+          "choices": [
+            "y = 2x - 1",
+            "y = x",
+            "y = 2x + 1",
+            "y = 1"
+          ],
+          "answer": 0,
+          "explain": "الميل 2 ويمر بـ (1,1).",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc162",
+          "type": "mcq",
+          "body": "أكبر مساحة لمستطيل محيطه 20 هي:",
+          "choices": [
+            "25",
+            "20",
+            "100",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "عند x=5 تكون المساحة 5×5.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc163",
+          "type": "tf",
+          "body": "النقاط الحرجة تحدث حيث f' = 0 أو غير معرفة.",
+          "answer": true,
+          "explain": "من تعريفها.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc164",
+          "type": "mcq",
+          "body": "dA/dt للدائرة عند r=5 وdr/dt=2:",
+          "choices": [
+            "20π",
+            "10π",
+            "5π",
+            "25π"
+          ],
+          "answer": 0,
+          "explain": "2π·5·2 = 20π.",
+          "difficulty": 3
+        },
+        {
+          "id": "ucc165",
+          "type": "written",
+          "body": "لماذا يكون المربع أكبر مساحة بين المستطيلات ذات المحيط 20؟",
+          "modelAnswer": "لأن A=10x-x² مشتقتها 10-2x تنعدم عند x=5 وهي قيمة عظمى، فيكون الطول والعرض 5 أي مربع.",
+          "explain": "اختبار المشتقة يثبت العظمى.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-c1-int",
+      "lessonId": "les-ucas-c1-int",
+      "topicId": "top-ucas-c1-3",
+      "subjectId": "subj-ucas-math1303",
+      "title": "اختبار: مدخل إلى التكامل: المشتقة العكسية والمساحة",
+      "questions": [
+        {
+          "id": "ucc171",
+          "type": "mcq",
+          "body": "∫(3x²+2)dx تساوي:",
+          "choices": [
+            "x³ + 2x + C",
+            "6x + C",
+            "x³ + C",
+            "3x³ + 2x"
+          ],
+          "answer": 0,
+          "explain": "نكامل كل حد ونضيف C.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc172",
+          "type": "mcq",
+          "body": "∫ من 1 إلى 3 للمقدار 2x dx:",
+          "choices": [
+            "8",
+            "9",
+            "6",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "9 - 1 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc173",
+          "type": "tf",
+          "body": "نضيف الثابت C في التكامل غير المحدد.",
+          "answer": true,
+          "explain": "لأن عدة دوال تشترك بنفس المشتقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucc174",
+          "type": "mcq",
+          "body": "مساحة تحت y=x من 0 إلى 4:",
+          "choices": [
+            "8",
+            "16",
+            "4",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "[x²/2] من 0 إلى 4 تساوي 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucc175",
+          "type": "written",
+          "body": "احسب ∫ من 0 إلى 2 للمقدار 3x² dx.",
+          "modelAnswer": "المشتقة العكسية x³، فالقيمة 2³ - 0³ = 8.",
+          "explain": "تطبيق النظرية الأساسية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-dsp-np",
+      "lessonId": "les-ucas-dsp-np",
+      "topicId": "top-ucas-dsp-1",
+      "subjectId": "subj-ucas-dsai1303",
+      "title": "اختبار: مصفوفات NumPy: الإنشاء والعمليات",
+      "questions": [
+        {
+          "id": "ucdsp11",
+          "type": "mcq",
+          "body": "np.array([1,2,3,4]) * 2 تعطي:",
+          "choices": [
+            "[2 4 6 8]",
+            "[1 2 3 4 1 2 3 4]",
+            "10",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "الضرب يطبق على كل عنصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp12",
+          "type": "mcq",
+          "body": "متوسط [2,4,6,8]:",
+          "choices": [
+            "5",
+            "4",
+            "6",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "المجموع 20 ÷ 4 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp13",
+          "type": "tf",
+          "body": "عناصر مصفوفة NumPy من نوع واحد.",
+          "answer": true,
+          "explain": "هذا ما يمنحها السرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp14",
+          "type": "mcq",
+          "body": "reshape(2,3) على 6 عناصر تعطي شكلاً:",
+          "choices": [
+            "2 صفين و3 أعمدة",
+            "3 صفوف و2 عمود",
+            "6 صفوف",
+            "عموداً واحداً"
+          ],
+          "answer": 0,
+          "explain": "الشكل (2,3) صفان وثلاثة أعمدة.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdsp15",
+          "type": "written",
+          "body": "لماذا تفضل مصفوفات NumPy على القوائم في الحسابات؟",
+          "modelAnswer": "لأنها تجري العمليات على كل العناصر مباشرة بسرعة ودون حلقات صريحة، وبشيفرة أقصر وأوضح.",
+          "explain": "الفرق في السرعة والوضوح.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-dsp-axis",
+      "lessonId": "les-ucas-dsp-axis",
+      "topicId": "top-ucas-dsp-1",
+      "subjectId": "subj-ucas-dsai1303",
+      "title": "اختبار: الفهرسة والمحاور والبث",
+      "questions": [
+        {
+          "id": "ucdsp21",
+          "type": "mcq",
+          "body": "a.sum(axis=0) للمصفوفة [[0,1,2],[3,4,5]]:",
+          "choices": [
+            "[3 5 7]",
+            "[3 12]",
+            "15",
+            "[0 3]"
+          ],
+          "answer": 0,
+          "explain": "نجمع كل عمود.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdsp22",
+          "type": "mcq",
+          "body": "a.sum(axis=1) لنفس المصفوفة:",
+          "choices": [
+            "[3 12]",
+            "[3 5 7]",
+            "15",
+            "[1 2]"
+          ],
+          "answer": 0,
+          "explain": "نجمع كل صف: 0+1+2 و3+4+5.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdsp23",
+          "type": "tf",
+          "body": "الفهرسة المنطقية تختار عناصر تحقق شرطاً.",
+          "answer": true,
+          "explain": "مثل b[b>2].",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp24",
+          "type": "mcq",
+          "body": "b[b > 2] للمصفوفة [1,5,3,8]:",
+          "choices": [
+            "[5 3 8]",
+            "[1]",
+            "[3 8]",
+            "[5 8]"
+          ],
+          "answer": 0,
+          "explain": "العناصر الأكبر من 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdsp25",
+          "type": "written",
+          "body": "ما المقصود بالبث في NumPy؟",
+          "modelAnswer": "هو تنفيذ العمليات بين مصفوفتين مختلفتي الحجم بتوسيع الأصغر ضمنياً ليتوافق، مثل إضافة متجه لكل صف في مصفوفة.",
+          "explain": "البث يختصر الحلقات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-dsp-pd",
+      "lessonId": "les-ucas-dsp-pd",
+      "topicId": "top-ucas-dsp-2",
+      "subjectId": "subj-ucas-dsai1303",
+      "title": "اختبار: إطار البيانات DataFrame في pandas",
+      "questions": [
+        {
+          "id": "ucdsp31",
+          "type": "mcq",
+          "body": "متوسط الدرجات 80 و60 و90 و70:",
+          "choices": [
+            "75",
+            "70",
+            "80",
+            "300"
+          ],
+          "answer": 0,
+          "explain": "300 ÷ 4 = 75.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp32",
+          "type": "mcq",
+          "body": "DataFrame هو:",
+          "choices": [
+            "جدول بصفوف وأعمدة",
+            "عدد واحد",
+            "ملف صوت",
+            "رسم"
+          ],
+          "answer": 0,
+          "explain": "بنية جدولية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp33",
+          "type": "tf",
+          "body": "read_csv تقرأ ملف CSV إلى DataFrame.",
+          "answer": true,
+          "explain": "هذه وظيفتها.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp34",
+          "type": "mcq",
+          "body": "df[df.score >= 75] في المثال تعيد:",
+          "choices": [
+            "صفين: A وC",
+            "أربعة صفوف",
+            "B فقط",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "الدرجتان 80 و90.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdsp35",
+          "type": "written",
+          "body": "اذكر ثلاث دوال لاستكشاف DataFrame.",
+          "modelAnswer": "head لعرض أول الصفوف، وinfo لأنواع الأعمدة والقيم الناقصة، وdescribe لملخص إحصائي.",
+          "explain": "الاستكشاف الأولي ضروري قبل التحليل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-dsp-clean",
+      "lessonId": "les-ucas-dsp-clean",
+      "topicId": "top-ucas-dsp-2",
+      "subjectId": "subj-ucas-dsai1303",
+      "title": "اختبار: تنظيف البيانات والتجميع groupby",
+      "questions": [
+        {
+          "id": "ucdsp41",
+          "type": "mcq",
+          "body": "متوسط [80, NaN, 90] مع تجاهل NaN:",
+          "choices": [
+            "85",
+            "56.7",
+            "90",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "(80+90) ÷ 2 = 85.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdsp42",
+          "type": "mcq",
+          "body": "groupby تستخدم لـ:",
+          "choices": [
+            "تجميع الصفوف حسب عمود",
+            "حذف العمود",
+            "طباعة",
+            "فتح ملف"
+          ],
+          "answer": 0,
+          "explain": "ثم تطبق دالة على كل مجموعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp43",
+          "type": "tf",
+          "body": "حذف الصفوف الناقصة ليس دائماً الخيار الأفضل.",
+          "answer": true,
+          "explain": "قد تفقد معلومات مهمة.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucdsp44",
+          "type": "mcq",
+          "body": "متوسط Gaza في المثال (80 و60):",
+          "choices": [
+            "70",
+            "80",
+            "60",
+            "140"
+          ],
+          "answer": 0,
+          "explain": "140 ÷ 2 = 70.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp45",
+          "type": "written",
+          "body": "متى تفضل fillna على dropna؟",
+          "modelAnswer": "عندما تكون الصفوف الناقصة كثيرة أو تحمل معلومات مهمة في أعمدة أخرى، فنعوض بقيمة معقولة بدل فقدان الصف.",
+          "explain": "القرار حسب السياق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-dsp-plot",
+      "lessonId": "les-ucas-dsp-plot",
+      "topicId": "top-ucas-dsp-2",
+      "subjectId": "subj-ucas-dsai1303",
+      "title": "اختبار: تصوير البيانات بـ Matplotlib",
+      "questions": [
+        {
+          "id": "ucdsp51",
+          "type": "mcq",
+          "body": "لعرض اتجاه شهري نستخدم:",
+          "choices": [
+            "رسماً خطياً",
+            "دائرة بلا أسماء",
+            "لا شيء",
+            "جدولاً فقط"
+          ],
+          "answer": 0,
+          "explain": "الخط يبين التغير عبر الزمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp52",
+          "type": "mcq",
+          "body": "المدرج التكراري يعرض:",
+          "choices": [
+            "توزيع القيم",
+            "اسم الملف",
+            "الشبكة",
+            "الأخطاء"
+          ],
+          "answer": 0,
+          "explain": "يوضح تكرار القيم في فترات.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp53",
+          "type": "tf",
+          "body": "يجب أن يحمل الرسم عنواناً ومحاور معنونة.",
+          "answer": true,
+          "explain": "ليفهمه القارئ.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp54",
+          "type": "mcq",
+          "body": "لعلاقة بين متغيرين نستخدم:",
+          "choices": [
+            "مخطط انتشار",
+            "أعمدة فقط",
+            "دائرة فقط",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "النقاط تظهر النمط.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucdsp55",
+          "type": "written",
+          "body": "اذكر مثالاً على تضليل بصري وكيف تتجنبه.",
+          "modelAnswer": "قطع محور الأعمدة عند قيمة كبيرة يضخم فرقاً صغيراً، ونتجنبه بالبدء من الصفر في رسم الأعمدة.",
+          "explain": "الأمانة في العرض جزء من علم البيانات.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
