@@ -169464,6 +169464,542 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-ucas-mlp-flow",
+      "lessonId": "les-ucas-mlp-flow",
+      "topicId": "top-ucas-mlp-1",
+      "subjectId": "subj-ucas-dsai2307",
+      "title": "اختبار: تقسيم البيانات والتدريب والتقييم والتحقق",
+      "questions": [
+        {
+          "id": "ucml11",
+          "type": "mcq",
+          "body": "سجلات التدريب من 150 بنسبة 80%:",
+          "choices": [
+            "120",
+            "30",
+            "100",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "150 × 0.8.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml12",
+          "type": "mcq",
+          "body": "استدعاء التدريب في scikit-learn:",
+          "choices": [
+            "fit",
+            "predict",
+            "split",
+            "plot"
+          ],
+          "answer": 0,
+          "explain": "model.fit(X, y).",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml13",
+          "type": "tf",
+          "body": "فرق كبير بين دقة التدريب والاختبار يدل غالباً على الإفراط.",
+          "answer": true,
+          "explain": "النموذج حفظ التدريب.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml14",
+          "type": "mcq",
+          "body": "يقيم النموذج على:",
+          "choices": [
+            "بيانات لم يرها",
+            "بيانات التدريب فقط",
+            "لا شيء",
+            "الخصائص فقط"
+          ],
+          "answer": 0,
+          "explain": "لقياس التعميم.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml15",
+          "type": "written",
+          "body": "لماذا نفصل بيانات الاختبار عن التدريب؟",
+          "modelAnswer": "لأن الأداء على ما حفظه النموذج مضلل، أما بيانات جديدة فتقيس قدرته على التعميم.",
+          "explain": "تقدير التعميم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-mlp-gd",
+      "lessonId": "les-ucas-mlp-gd",
+      "topicId": "top-ucas-mlp-1",
+      "subjectId": "subj-ucas-dsai2307",
+      "title": "اختبار: الانحدار المتدرج ودوال الخسارة",
+      "questions": [
+        {
+          "id": "ucml21",
+          "type": "mcq",
+          "body": "MSE في المثال الأول:",
+          "choices": [
+            "1.67",
+            "1",
+            "5",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "مجموع المربعات 5 مقسوماً على 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucml22",
+          "type": "mcq",
+          "body": "w بعد الخطوة الأولى:",
+          "choices": [
+            "0.6",
+            "3",
+            "1.08",
+            "0.1"
+          ],
+          "answer": 0,
+          "explain": "نطرح 0.1 ضرب التدرج -6 فنحصل 0.6.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucml23",
+          "type": "mcq",
+          "body": "w بعد الخطوة الثانية:",
+          "choices": [
+            "1.08",
+            "0.6",
+            "1.464",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "0.6 + 0.1×4.8.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucml24",
+          "type": "tf",
+          "body": "معدل تعلم كبير جداً قد يسبب تباعداً.",
+          "answer": true,
+          "explain": "تتجاوز الخطوة الحد الأدنى.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucml25",
+          "type": "written",
+          "body": "ما دور معدل التعلم؟",
+          "modelAnswer": "يتحكم في حجم خطوة تحديث المعاملات، فالصغير يبطئ والكبير قد يفقد الاستقرار.",
+          "explain": "موازنة السرعة والاستقرار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-mlp-logit",
+      "lessonId": "les-ucas-mlp-logit",
+      "topicId": "top-ucas-mlp-2",
+      "subjectId": "subj-ucas-dsai2307",
+      "title": "اختبار: الانحدار اللوجستي والسيغمويد وسوفتماكس",
+      "questions": [
+        {
+          "id": "ucml31",
+          "type": "mcq",
+          "body": "σ(0) تساوي:",
+          "choices": [
+            "0.5",
+            "0",
+            "1",
+            "0.88"
+          ],
+          "answer": 0,
+          "explain": "نقطة التماثل.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml32",
+          "type": "mcq",
+          "body": "σ(2) تقريباً:",
+          "choices": [
+            "0.881",
+            "0.5",
+            "0.119",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "1 ÷ (1 + e^-2).",
+          "difficulty": 2
+        },
+        {
+          "id": "ucml33",
+          "type": "mcq",
+          "body": "مجموع مخرجات سوفتماكس:",
+          "choices": [
+            "1",
+            "0",
+            "2",
+            "حسب الدرجات"
+          ],
+          "answer": 0,
+          "explain": "تخرج احتمالات موجبة مجموعها واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml34",
+          "type": "mcq",
+          "body": "خسارة الإنتروبيا لاحتمال صحيح 0.8 نحو:",
+          "choices": [
+            "0.223",
+            "0.8",
+            "0.2",
+            "1.6"
+          ],
+          "answer": 0,
+          "explain": "نحسب الخسارة -ln 0.8 فتخرج 0.223.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucml35",
+          "type": "written",
+          "body": "لماذا نستعمل السيغمويد في التصنيف الثنائي؟",
+          "modelAnswer": "لأنه يحول أي عدد حقيقي إلى قيمة بين 0 و1 تفسر احتمالاً للفئة الموجبة.",
+          "explain": "تحويل لاحتمال.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-mlp-nn",
+      "lessonId": "les-ucas-mlp-nn",
+      "topicId": "top-ucas-mlp-2",
+      "subjectId": "subj-ucas-dsai2307",
+      "title": "اختبار: الشبكة العصبية البسيطة وتنشيط ReLU",
+      "questions": [
+        {
+          "id": "ucml41",
+          "type": "mcq",
+          "body": "z في المثال:",
+          "choices": [
+            "-1",
+            "1",
+            "0",
+            "1.5"
+          ],
+          "answer": 0,
+          "explain": "0.5×1 - 1×2 + 0.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucml42",
+          "type": "mcq",
+          "body": "ReLU(-1):",
+          "choices": [
+            "0",
+            "-1",
+            "1",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "max(0,-1).",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml43",
+          "type": "tf",
+          "body": "دوال التنشيط غير الخطية تتيح تعلم علاقات معقدة.",
+          "answer": true,
+          "explain": "بدونها تبقى الشبكة خطية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml44",
+          "type": "mcq",
+          "body": "الانتشار الخلفي يستخدم:",
+          "choices": [
+            "قاعدة السلسلة",
+            "قاعدة الجمع فقط",
+            "العشوائية فقط",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "لحساب التدرجات.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucml45",
+          "type": "written",
+          "body": "لماذا نحتاج دالة تنشيط غير خطية؟",
+          "modelAnswer": "لأن تركيب طبقات خطية فقط يعطي دالة خطية، فلا تتعلم الشبكة علاقات غير خطية.",
+          "explain": "قدرة التمثيل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-pai-tensor",
+      "lessonId": "les-ucas-pai-tensor",
+      "topicId": "top-ucas-pai-1",
+      "subjectId": "subj-ucas-dsai2301",
+      "title": "اختبار: الموترات وأشكالها",
+      "questions": [
+        {
+          "id": "ucpai11",
+          "type": "mcq",
+          "body": "عدد عناصر دفعة (32,28,28,1):",
+          "choices": [
+            "25088",
+            "784",
+            "896",
+            "1024"
+          ],
+          "answer": 0,
+          "explain": "الدفعة 32 مضروبة في 784 بكسلاً للصورة.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpai12",
+          "type": "mcq",
+          "body": "رتبة المتجه:",
+          "choices": [
+            "1",
+            "0",
+            "2",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "للمتجه بعد واحد فقط فرتبته 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai13",
+          "type": "tf",
+          "body": "الصورة الملونة لها 3 قنوات.",
+          "answer": true,
+          "explain": "أحمر وأخضر وأزرق.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai14",
+          "type": "mcq",
+          "body": "شكل صورة ملونة 224×224:",
+          "choices": [
+            "(224,224,3)",
+            "(224,3)",
+            "(3,3)",
+            "(224,224)"
+          ],
+          "answer": 0,
+          "explain": "ارتفاع وعرض وقنوات.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai15",
+          "type": "written",
+          "body": "لماذا تعالج الأمثلة على شكل دفعات؟",
+          "modelAnswer": "لأن الحسابات المتوازية على دفعة أسرع على العتاد، ولأن متوسط تدرج الدفعة يعطي تحديثاً أكثر استقراراً.",
+          "explain": "كفاءة واستقرار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-pai-cnn",
+      "lessonId": "les-ucas-pai-cnn",
+      "topicId": "top-ucas-pai-1",
+      "subjectId": "subj-ucas-dsai2301",
+      "title": "اختبار: الشبكات الالتفافية للصور",
+      "questions": [
+        {
+          "id": "ucpai21",
+          "type": "mcq",
+          "body": "خرج التفاف دخل 28 ومرشح 3 دون حشو:",
+          "choices": [
+            "26",
+            "28",
+            "25",
+            "13"
+          ],
+          "answer": 0,
+          "explain": "28 - 3 + 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpai22",
+          "type": "mcq",
+          "body": "عدد معاملات 8 مرشحات 3×3 على قناة واحدة:",
+          "choices": [
+            "80",
+            "72",
+            "9",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "72 أوزان و8 انحيازات.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpai23",
+          "type": "mcq",
+          "body": "خرج تجميع 2×2 وخطوة 2 على 26:",
+          "choices": [
+            "13",
+            "26",
+            "12",
+            "24"
+          ],
+          "answer": 0,
+          "explain": "(26-2)/2+1.",
+          "difficulty": 2
+        },
+        {
+          "id": "ucpai24",
+          "type": "tf",
+          "body": "مشاركة الأوزان تقلل عدد المعاملات مقارنة بطبقة كثيفة.",
+          "answer": true,
+          "explain": "المرشح نفسه يستخدم في كل موضع.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai25",
+          "type": "written",
+          "body": "لماذا تناسب الالتفافات الصور؟",
+          "modelAnswer": "لأنها تكتشف أنماطاً محلية بمرشح مشترك يعمل في كل المواضع، فتقل المعاملات وتحافظ على البنية المكانية.",
+          "explain": "المحلية والمشاركة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-pai-text",
+      "lessonId": "les-ucas-pai-text",
+      "topicId": "top-ucas-pai-2",
+      "subjectId": "subj-ucas-dsai2301",
+      "title": "اختبار: تمثيل النصوص والتحليل التسلسلي",
+      "questions": [
+        {
+          "id": "ucpai31",
+          "type": "mcq",
+          "body": "متجه \"أحب البرمجة\" بالمعجم المذكور:",
+          "choices": [
+            "(1,1,0)",
+            "(1,0,1)",
+            "(0,1,1)",
+            "(1,1,1)"
+          ],
+          "answer": 0,
+          "explain": "كلمتان من الثلاث.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai32",
+          "type": "tf",
+          "body": "كيس الكلمات يحفظ الترتيب.",
+          "answer": false,
+          "explain": "يعد الكلمات فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai33",
+          "type": "tf",
+          "body": "التضمين متجه كثيف يتعلم من البيانات.",
+          "answer": true,
+          "explain": "يعبر عن المعنى.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai34",
+          "type": "mcq",
+          "body": "أنسب لمعالجة سياق الجملة:",
+          "choices": [
+            "شبكات تسلسلية أو انتباه",
+            "جدول ضرب",
+            "فرز بالدمج",
+            "التعمية فقط"
+          ],
+          "answer": 0,
+          "explain": "تحمل السياق.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai35",
+          "type": "written",
+          "body": "ما عيب كيس الكلمات؟",
+          "modelAnswer": "أنه يتجاهل ترتيب الكلمات والسياق، فقد تتشابه جمل مختلفة المعنى في تمثيلها.",
+          "explain": "فقدان الترتيب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ucas-pai-eval",
+      "lessonId": "les-ucas-pai-eval",
+      "topicId": "top-ucas-pai-2",
+      "subjectId": "subj-ucas-dsai2301",
+      "title": "اختبار: تقييم نماذج الذكاء الاصطناعي والاستخدام المسؤول",
+      "questions": [
+        {
+          "id": "ucpai41",
+          "type": "mcq",
+          "body": "دقة نموذج \"دائماً سالب\" في المثال:",
+          "choices": [
+            "99%",
+            "1%",
+            "50%",
+            "0%"
+          ],
+          "answer": 0,
+          "explain": "990 صحيحة من 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai42",
+          "type": "mcq",
+          "body": "استرجاعه للموجب:",
+          "choices": [
+            "0",
+            "0.99",
+            "1",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "لم يجد أي موجب.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai43",
+          "type": "tf",
+          "body": "الدقة وحدها قد تضلل مع اختلال الفئات.",
+          "answer": true,
+          "explain": "كما في المثال.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai44",
+          "type": "mcq",
+          "body": "من الاعتبارات المسؤولة:",
+          "choices": [
+            "فحص التحيز والخصوصية",
+            "تجاهل البيانات",
+            "نشر دون اختبار",
+            "إخفاء الأخطاء"
+          ],
+          "answer": 0,
+          "explain": "مطلوب في المجالات الحساسة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ucpai45",
+          "type": "written",
+          "body": "لماذا نقيس الاسترجاع عند ندرة الفئة الموجبة؟",
+          "modelAnswer": "لأن الدقة تبدو عالية حتى لو فاتت كل الحالات النادرة، أما الاسترجاع فيكشف نسبة ما وجد منها.",
+          "explain": "حالات نادرة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
