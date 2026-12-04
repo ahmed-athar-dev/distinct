@@ -138646,6 +138646,408 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-pen7-skimming",
+      "lessonId": "les-pen7-skimming",
+      "topicId": "top-pen7-p2",
+      "subjectId": "subj-prep-english",
+      "title": "اختبار: Reading skills: skimming for the general idea",
+      "questions": [
+        {
+          "id": "qskim11",
+          "type": "mcq",
+          "body": "Skimming means reading:",
+          "choices": [
+            "only the last page",
+            "quickly for the general idea",
+            "every word slowly",
+            "only new words"
+          ],
+          "answer": 1,
+          "explain": "General idea first.",
+          "difficulty": 1
+        },
+        {
+          "id": "qskim12",
+          "type": "mcq",
+          "body": "When you skim, you first read:",
+          "choices": [
+            "the questions twice",
+            "the whole text aloud",
+            "every difficult word",
+            "the title and first sentences"
+          ],
+          "answer": 3,
+          "explain": "Title and key sentences.",
+          "difficulty": 1
+        },
+        {
+          "id": "qskim13",
+          "type": "mcq",
+          "body": "Skim this: \"In autumn, many Palestinian families pick olives together. The olives go to a press, and the golden oil comes out.\" The text is mostly about:",
+          "choices": [
+            "olive picking and oil",
+            "types of bread",
+            "the winter rain",
+            "planting new trees"
+          ],
+          "answer": 0,
+          "explain": "The general idea.",
+          "difficulty": 1
+        },
+        {
+          "id": "qskim14",
+          "type": "tf",
+          "body": "While skimming, you stop to look up every new word.",
+          "answer": false,
+          "explain": "You keep going for the general idea.",
+          "difficulty": 1
+        },
+        {
+          "id": "qskim15",
+          "type": "written",
+          "body": "Skim this text and write its general idea in one sentence: \"Our school garden is full of life. Students water the plants every morning. They grow tomatoes, mint and olives. Every class takes care of one small bed.\"",
+          "modelAnswer": "The text is about a school garden that students take care of and grow plants in.",
+          "explain": "General idea, not details.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pen7-scanning",
+      "lessonId": "les-pen7-scanning",
+      "topicId": "top-pen7-p2",
+      "subjectId": "subj-prep-english",
+      "title": "اختبار: Reading skills: scanning for specific information",
+      "questions": [
+        {
+          "id": "qscan11",
+          "type": "mcq",
+          "body": "Scanning means reading to find:",
+          "choices": [
+            "the general idea",
+            "every grammar rule",
+            "one specific fact",
+            "the writer's name"
+          ],
+          "answer": 2,
+          "explain": "One exact fact.",
+          "difficulty": 1
+        },
+        {
+          "id": "qscan12",
+          "type": "mcq",
+          "body": "Scan: \"The bus leaves school at 8:30 in the morning and returns at 1:00.\" The bus leaves at:",
+          "choices": [
+            "9:30",
+            "7:30",
+            "1:00",
+            "8:30"
+          ],
+          "answer": 3,
+          "explain": "Find the leaving time.",
+          "difficulty": 1
+        },
+        {
+          "id": "qscan13",
+          "type": "mcq",
+          "body": "Scan: \"Bring your notebook and a bottle of water.\" Students should bring:",
+          "choices": [
+            "a notebook and water",
+            "a pen and a bag",
+            "food and a camera",
+            "money and books"
+          ],
+          "answer": 0,
+          "explain": "The two things listed.",
+          "difficulty": 1
+        },
+        {
+          "id": "qscan14",
+          "type": "tf",
+          "body": "Before scanning, you should know the question you want to answer.",
+          "answer": true,
+          "explain": "It tells you what fact to find.",
+          "difficulty": 1
+        },
+        {
+          "id": "qscan15",
+          "type": "written",
+          "body": "Scan this notice and answer: \"Art competition: Give your drawing to Mr Khaled in Room 12 before Wednesday, 15 May. The best three drawings will win prizes.\" Where do students give their drawings, and by when?",
+          "modelAnswer": "To Mr Khaled in Room 12, before Wednesday, 15 May.",
+          "explain": "Scan for the place and the date.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pen8-main-idea",
+      "lessonId": "les-pen8-main-idea",
+      "topicId": "top-pen8-p2",
+      "subjectId": "subj-prep-english",
+      "title": "اختبار: Reading skills: finding the main idea and supporting details",
+      "questions": [
+        {
+          "id": "qmain11",
+          "type": "mcq",
+          "body": "The main idea of a paragraph is:",
+          "choices": [
+            "the last example",
+            "the first new word",
+            "the most important point",
+            "the longest sentence"
+          ],
+          "answer": 2,
+          "explain": "The writer's main point.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmain12",
+          "type": "mcq",
+          "body": "\"Water is precious, and there are easy ways to save it. Turn off the tap while you brush your teeth. Fix dripping taps quickly.\" The main idea is:",
+          "choices": [
+            "there are easy ways to save water",
+            "dripping taps are noisy",
+            "brushing teeth is important",
+            "taps are expensive"
+          ],
+          "answer": 0,
+          "explain": "The whole paragraph is about saving water.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmain13",
+          "type": "mcq",
+          "body": "In that text, \"Use a bucket, not a hose\" is:",
+          "choices": [
+            "the title",
+            "a question",
+            "the main idea",
+            "a supporting detail"
+          ],
+          "answer": 3,
+          "explain": "An example of the main idea.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmain14",
+          "type": "tf",
+          "body": "The main idea is often in the first or the last sentence.",
+          "answer": true,
+          "explain": "Writers often state it there.",
+          "difficulty": 1
+        },
+        {
+          "id": "qmain15",
+          "type": "written",
+          "body": "Read and write the main idea in one sentence: \"Reading books opens new worlds for young people. A student who reads learns new words every day. Stories also teach us about other countries and people. Even twenty minutes of reading a day makes a big difference.\"",
+          "modelAnswer": "Reading books helps young people learn a lot, even with a little time each day.",
+          "explain": "The first and last sentences point to it.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pen8-inference",
+      "lessonId": "les-pen8-inference",
+      "topicId": "top-pen8-p2",
+      "subjectId": "subj-prep-english",
+      "title": "اختبار: Reading skills: making inferences",
+      "questions": [
+        {
+          "id": "qinf11",
+          "type": "mcq",
+          "body": "Making an inference means:",
+          "choices": [
+            "reading the title only",
+            "working out an idea from clues",
+            "counting the words",
+            "copying a sentence exactly"
+          ],
+          "answer": 1,
+          "explain": "A conclusion from clues.",
+          "difficulty": 1
+        },
+        {
+          "id": "qinf12",
+          "type": "mcq",
+          "body": "\"Lina looked at the dark clouds and ran back into the house. She took her umbrella.\" You can infer that:",
+          "choices": [
+            "Lina thinks it will rain",
+            "Lina is late for school",
+            "Lina likes running",
+            "Lina lost her bag"
+          ],
+          "answer": 0,
+          "explain": "Clouds and umbrella are the clues.",
+          "difficulty": 1
+        },
+        {
+          "id": "qinf13",
+          "type": "mcq",
+          "body": "In the same text, Lina smiled because she felt:",
+          "choices": [
+            "afraid",
+            "angry",
+            "bored",
+            "prepared"
+          ],
+          "answer": 3,
+          "explain": "\"Now I am ready\" is the clue.",
+          "difficulty": 1
+        },
+        {
+          "id": "qinf14",
+          "type": "tf",
+          "body": "A good inference uses evidence from the text.",
+          "answer": true,
+          "explain": "It is a guess based on clues.",
+          "difficulty": 1
+        },
+        {
+          "id": "qinf15",
+          "type": "written",
+          "body": "Read and answer with a reason: \"Omar closed his book, looked at his watch, and quickly packed his bag. The bus leaves in ten minutes.\" Why did Omar pack his bag quickly?",
+          "modelAnswer": "Because his bus leaves in ten minutes and he does not want to miss it. The clues are looking at his watch and the last sentence.",
+          "explain": "Inference from clues.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pen9-context-clues",
+      "lessonId": "les-pen9-context-clues",
+      "topicId": "top-pen9-p2",
+      "subjectId": "subj-prep-english",
+      "title": "اختبار: Reading skills: guessing meaning from context",
+      "questions": [
+        {
+          "id": "qctx11",
+          "type": "mcq",
+          "body": "Context clues are:",
+          "choices": [
+            "a dictionary and a notebook",
+            "the questions after the text",
+            "the title and the pictures",
+            "the words and sentences around a new word"
+          ],
+          "answer": 3,
+          "explain": "The surrounding text helps.",
+          "difficulty": 1
+        },
+        {
+          "id": "qctx12",
+          "type": "mcq",
+          "body": "\"The farmer was exhausted. He was so tired that he fell asleep before dinner.\" The word \"exhausted\" means:",
+          "choices": [
+            "very angry",
+            "very hungry",
+            "very happy",
+            "very tired"
+          ],
+          "answer": 3,
+          "explain": "\"so tired\" is the clue.",
+          "difficulty": 1
+        },
+        {
+          "id": "qctx13",
+          "type": "mcq",
+          "body": "\"Unlike his noisy brother, Sami was quiet.\" The clue for \"quiet\" here is a:",
+          "choices": [
+            "definition",
+            "translation",
+            "rhyme",
+            "contrast"
+          ],
+          "answer": 3,
+          "explain": "\"Unlike\" shows contrast.",
+          "difficulty": 1
+        },
+        {
+          "id": "qctx14",
+          "type": "tf",
+          "body": "Using context clues helps you keep reading without stopping.",
+          "answer": true,
+          "explain": "No need to stop for every word.",
+          "difficulty": 1
+        },
+        {
+          "id": "qctx15",
+          "type": "written",
+          "body": "Read and guess the meaning of \"generous\" using context, then explain your clue: \"My grandmother is very generous. Whenever neighbours visit, she gives them olive oil, bread and sweets from her kitchen.\"",
+          "modelAnswer": "Generous means giving a lot to others. The clue is the example: she gives neighbours oil, bread and sweets.",
+          "explain": "Example clue.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pen9-summarizing",
+      "lessonId": "les-pen9-summarizing",
+      "topicId": "top-pen9-p2",
+      "subjectId": "subj-prep-english",
+      "title": "اختبار: Reading skills: summarizing a text",
+      "questions": [
+        {
+          "id": "qsum11",
+          "type": "mcq",
+          "body": "A good summary:",
+          "choices": [
+            "has every example and detail",
+            "is longer than the text",
+            "is short and has the main ideas",
+            "copies the longest sentences"
+          ],
+          "answer": 2,
+          "explain": "Short, main ideas only.",
+          "difficulty": 1
+        },
+        {
+          "id": "qsum12",
+          "type": "mcq",
+          "body": "\"Schools collect paper and plastic for recycling. Students use green and blue boxes. A company makes new products from the materials.\" The best summary is:",
+          "choices": [
+            "Schools recycle paper and plastic, and a company reuses the materials.",
+            "A company visits every month.",
+            "Plastic bottles are blue.",
+            "Green boxes are for paper."
+          ],
+          "answer": 0,
+          "explain": "All main ideas in one short sentence.",
+          "difficulty": 1
+        },
+        {
+          "id": "qsum13",
+          "type": "mcq",
+          "body": "When summarizing, you should leave out:",
+          "choices": [
+            "the topic sentences",
+            "the main idea",
+            "the title",
+            "small details and examples"
+          ],
+          "answer": 3,
+          "explain": "Details go out.",
+          "difficulty": 1
+        },
+        {
+          "id": "qsum14",
+          "type": "tf",
+          "body": "A summary should use your own words, not copied sentences.",
+          "answer": true,
+          "explain": "Your own words.",
+          "difficulty": 1
+        },
+        {
+          "id": "qsum15",
+          "type": "written",
+          "body": "Write a one-sentence summary: \"Honey is made by bees from the nectar of flowers. Bees fly from flower to flower and carry the nectar back to the hive. Inside the hive, the nectar slowly becomes honey. Beekeepers then collect the honey and sell it in jars.\"",
+          "modelAnswer": "Bees collect nectar from flowers and turn it into honey in the hive, and beekeepers collect and sell it.",
+          "explain": "Main ideas in order, own words.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
