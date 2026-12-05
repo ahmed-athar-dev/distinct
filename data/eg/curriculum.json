@@ -23749,6 +23749,322 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "id": "eg-top-g10-mt3-alg",
+                  "name": "الترم الأول: الجبر وحساب المثلثات",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g10-mt3-m1",
+                      "title": "الأعداد المركبة والمميز ونوع جذري المعادلة التربيعية",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "المعادلة التربيعية أس² + ب س + ج = 0 (أ ≠ 0) لها جذران يحددهما المميز د = ب² - 4 أ ج: إذا كان د > 0: جذران حقيقيان مختلفان؛ د = 0: جذران حقيقيان متساويان؛ د < 0: جذران مركبان مترافقان. والأعداد المركبة ظهرت لحل المعادلات ذات المميز السالب: العدد المركب ع = أ + ب ت حيث ت = √(-1) الوحدة التخيلية، وت² = -1، وت³ = -ت، وت⁴ = 1، وتتكرر قوى ت كل أربع قوى. أ: الجزء الحقيقي، ب: الجزء التخيلي. والمرافق: ع̄ = أ - ب ت، ومجموع العدد ومرافقه 2أ (حقيقي)، وحاصل ضربهما أ² + ب² = المقياس² (حقيقي موجب). العمليات: الجمع والطرح بجمع الأجزاء المتناظرة؛ الضرب كضرب مقدارين مع ت² = -1؛ القسمة بضرب البسط والمقام في مرافق المقام. ومجموع جذري المعادلة التربيعية = -ب/أ وحاصل ضربهما = ج/أ (نظريتا فييت)، وتستخدم في تكوين المعادلة التي جذراها معلومان: س² - (مجموع الجذرين) س + (حاصل ضربهما) = 0. وتمثيل العدد المركب هندسيا بنقطة (أ، ب) في مستوى أرجاند، ومقياسه المسافة من نقطة الأصل.",
+                      "points": [
+                        "المميز د = ب² - 4أج يحدد نوع الجذرين.",
+                        "د < 0: جذران مركبان مترافقان.",
+                        "ت = √(-1) وتتكرر قواها كل 4.",
+                        "مجموع الجذرين -ب/أ وحاصل ضربهما ج/أ."
+                      ],
+                      "terms": [
+                        {
+                          "t": "العدد المركب",
+                          "d": "أ + ب ت"
+                        },
+                        {
+                          "t": "الوحدة التخيلية ت",
+                          "d": "√(-1)"
+                        },
+                        {
+                          "t": "المرافق",
+                          "d": "أ - ب ت"
+                        },
+                        {
+                          "t": "المميز",
+                          "d": "ب² - 4أج"
+                        }
+                      ],
+                      "examples": [
+                        "س² + س + 1 = 0: د = 1 - 4 = -3 < 0 فالجذران مركبان مترافقان: س = (-1 ± ت√3)/2."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mt3-m2",
+                      "title": "بحث إشارة الدوال ومتباينات الدرجة الثانية",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "بحث إشارة الدالة تحديد قيم س التي تجعل الدالة موجبة أو سالبة أو صفرا. الدالة الثابتة د(س) = ج: إشارتها إشارة ج دائما. الخطية د(س) = أس + ب: صفرها س = -ب/أ، وإشارتها قبل الصفر مخالفة لأ وبعده موافقة لأ. التربيعية د(س) = أس² + بس + ج: إذا كان د < 0: إشارتها إشارة أ دائما؛ د = 0: إشارتها إشارة أ ما عدا عند الجذر تنعدم؛ د > 0: إشارتها إشارة أ خارج الجذرين ومخالفة لأ بينهما. ومتباينات الدرجة الثانية: أس² + بس + ج > 0 أو < 0: نحل المعادلة الملحقة ونرسم خط الإشارة أو نستعين بمنحنى الدالة (قطع مكافئ): إذا كان أ > 0: المنحنى لأعلى: موجبة خارج الجذرين وسالبة بينهما؛ أ < 0: العكس. ومجموعة الحل تكتب على صورة فترة أو اتحاد فترات: س² - 5س + 6 < 0: الجذران 2 و3 وأ موجبة: الحل (2، 3). وتطبيقات: قيم س التي تجعل مقدارا حقيقيا (د ≥ 0)، ومسائل القيم العظمى والصغرى للدالة التربيعية عند الرأس س = -ب/2أ.",
+                      "points": [
+                        "إشارة الخطية: مخالفة لأ قبل الصفر وموافقة بعده.",
+                        "التربيعية د>0: إشارة أ خارج الجذرين وعكسها بينهما.",
+                        "الحل يكتب فترات.",
+                        "الرأس س = -ب/2أ قيمة عظمى أو صغرى."
+                      ],
+                      "terms": [
+                        {
+                          "t": "بحث الإشارة",
+                          "d": "تحديد موجب وسالب وصفر"
+                        },
+                        {
+                          "t": "الدالة الخطية",
+                          "d": "صفرها -ب/أ"
+                        },
+                        {
+                          "t": "المتباينة التربيعية",
+                          "d": "تحل بخط الإشارة"
+                        },
+                        {
+                          "t": "الفترة المفتوحة",
+                          "d": "(2، 3)"
+                        }
+                      ],
+                      "examples": [
+                        "س² - س - 6 > 0: الجذران -2 و3 وأ موجبة: الحل س ∈ (-∞، -2) ∪ (3، ∞)."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mt3-m3",
+                      "title": "الزاوية الموجهة ودائرة الوحدة والنسب المثلثية",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "الزاوية الموجهة زاوية لها اتجاه: موجبة عكس عقارب الساعة وسالبة معها، وتقاس بالدرجات أو بالتقدير الدائري (الراديان): الزاوية المركزية التي تقابل قوسا طوله نصف القطر، والعلاقة: 180° = ط راديان، والتحويل: س راد = س° × ط/180. ودائرة الوحدة: دائرة مركزها نقطة الأصل ونصف قطرها 1: نقطة على الدائرة إحداثياتها (جتا θ، جا θ)، ومنها تعريفات النسب المثلثية لأي زاوية: جا θ = الإحداثي الصادي، جتا θ = الإحداثي السيني، ظا θ = جا/جتا، وظتا θ = جتا/جا، وقا θ = 1/جتا، وقتا θ = 1/جا. وإشارات النسب في الأرباع: الأول: الكل موجب؛ الثاني: الجا ومقلوبها فقط؛ الثالث: الظا ومقلوبها فقط؛ الرابع: الجتا ومقلوبها فقط (قاعدة: الكل، جا، ظا، جتا). والزوايا المنتسبة: قياسات النسب للزوايا 30° و45° و60° وأضعافها في الأرباع تحسب من المثلثات الشهيرة: جا 30° = 1/2، جا 45° = √2/2، جا 60° = √3/2. والمتطابقات الأساسية: جا²θ + جتا²θ = 1، 1 + ظا²θ = قا²θ، 1 + ظتا²θ = قتا²θ. والزوايا المتكاملة والمتتمة: جا(90° - θ) = جتا θ، جا(180° - θ) = جا θ.",
+                      "points": [
+                        "الزاوية الموجهة: موجبة عكس عقارب الساعة.",
+                        "180° = ط راديان.",
+                        "دائرة الوحدة: (جتا θ، جا θ).",
+                        "الأرباع: الكل ثم جا ثم ظا ثم جتا موجبة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "الراديان",
+                          "d": "قوس طوله نصف القطر"
+                        },
+                        {
+                          "t": "دائرة الوحدة",
+                          "d": "نصف قطرها 1"
+                        },
+                        {
+                          "t": "ظا θ",
+                          "d": "جا/جتا"
+                        },
+                        {
+                          "t": "المتطابقة الأساسية",
+                          "d": "جا²θ + جتا²θ = 1"
+                        }
+                      ],
+                      "examples": [
+                        "جا 150° = جا(180° - 30°) = جا 30° = 1/2، لأن الجا موجبة في الربع الثاني."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mt3-m4",
+                      "title": "تشابه المثلثات ونظرية تاليس وتطبيقات التناسب في الدائرة",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "مضلعان متشابهان إذا تساوت زواياهما المتناظرة وتناسبت أطوال أضلاعهما المتناظرة. حالات تشابه المثلثات: زاويتان (تكفي زاويتان لتساوي الثالثة)؛ تناسب ثلاثة أضلاع؛ تناسب ضلعين وتساوي الزاوية المحصورة. وإذا تشابه مثلثان فالنسبة بين مساحتيهما = مربع النسبة بين أي ضلعين متناظرين أو بين الارتفاعين أو بين المحيطين. ونظرية تاليس: إذا وصل مستقيم مواز لأحد أضلاع مثلث فيسقط أجزاء متناسبة على الضلعين الآخرين، والعكس صحيح. وتاليس العامة: إذا قطع عدة مستقيمات متوازية بمستقيمين فإن الأجزاء المحصورة متناسبة. ومنصف الزاوية الداخلي والخارجي يقسمان الضلع المقابل إلى جزأين بنسبة الضلعين المحيطين بالزاوية. وتطبيقات التناسب في الدائرة: قوة نقطة بالنسبة لدائرة: إذا مر من نقطة خارجها قاطعان فحاصل ضرب جزأي القاطع الأول = حاصل ضرب جزأي الثاني = مربع طول المماس من النقطة؛ وإذا تقاطع وتران داخل دائرة فحاصل ضرب جزأي الوتر الأول = حاصل ضرب جزأي الثاني. والنسب المثلثية في المثلث القائم: جا الزاوية = المقابل/الوتر، جتا = المجاور/الوتر، ظا = المقابل/المجاور، وتستخدم في حساب أطوال مجهولة وارتفاعات لا تصل إليها القياسات المباشرة (ارتفاع برج من مسافة وزاوية ارتفاع).",
+                      "points": [
+                        "التشابه: تساوي الزوايا وتناسب الأضلاع.",
+                        "نسبة المساحتين = مربع نسبة الأضلاع.",
+                        "تاليس: الموازي يقسم ضلعين لأجزاء متناسبة.",
+                        "قوة نقطة: قاطعان أو وتريان متقاطعان."
+                      ],
+                      "terms": [
+                        {
+                          "t": "حالة تشابه",
+                          "d": "زاويتان تكفيان"
+                        },
+                        {
+                          "t": "نظرية تاليس",
+                          "d": "أجزاء متناسبة"
+                        },
+                        {
+                          "t": "قوة النقطة",
+                          "d": "حاصل ضرب جزأي القاطع"
+                        },
+                        {
+                          "t": "منصف الزاوية",
+                          "d": "يقسم بنسبة الضلعين المحيطين"
+                        }
+                      ],
+                      "examples": [
+                        "برج يرى قمته راصد على بعد 40 مترا بزاوية ارتفاع 30°: الارتفاع = 40 × ظا 30° = 40/√3 ≈ 23.1 مترا."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g10-mt3-mat",
+                  "name": "الترم الثاني: المصفوفات والمحددات والهندسة التحليلية",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g10-mt3-m5",
+                      "title": "المصفوفات: نظمها والعمليات عليها",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "المصفوفة منظومة مستطيلة من الأعداد مرتبة في صفوف وأعمدة، تكتب بين قوسين، ونظامها ص × ع (عدد الصفوف × عدد الأعمدة)، ويرمز للعنصر بالرمز أ(ص، ع): صفه وعموده. أنواعها: المصفوفة الصفية (صف واحد)، والعمودية (عمود واحد)، والمربعة (ص = ع)، والصفرية (كل عناصرها صفر)، والوحدة (قطرها الرئيسي واحدات والباقي أصفار)، والقطرية، والمتناظرة (أ = أᵀ)، ومدور المصفوفة: تبديل الصفوف بالأعمدة. العمليات: الجمع والطرح: للمصفوفتين المتساويتين في النظام بجمع العناصر المتناظرة؛ الضرب في عدد (كمية قياسية): يوزع على كل عنصر؛ ضرب مصفوفتين: يشترط أن يساوي عدد أعمدة الأولى عدد صفوف الثانية، وناتج ضرب (ص × ع) × (ع × ل) = (ص × ل)، وعنصر الناتج (ص، ع) = مجموع حواصل ضرب عناصر الصف ص من الأولى في عناصر العمود ع من الثانية، والضرب غير تبديلي: أ × ب ≠ ب × أ عموما، وهو تجميعي وتوزيعي على الجمع. وتطبيقات: تنظيم البيانات (جداول الدرجات والمبيعات)، والتحويلات الهندسية، وتمثيل الشبكات والرسوم البيانية، وتعلم الآلة ومعالجة الصور (الصورة مصفوفة بكسلات). وحل المعادلات المصفوفية: أ س = ب فس = أ⁻¹ ب (بشرط وجود المعكوس).",
+                      "points": [
+                        "المصفوفة: أعداد في صفوف وأعمدة، نظامها ص × ع.",
+                        "الجمع لمتساويتي النظام عنصرا بعنصر.",
+                        "الضرب: أعمدة الأولى = صفوف الثانية، وغير تبديلي.",
+                        "مصفوفة الوحدة: قطرها واحدات."
+                      ],
+                      "terms": [
+                        {
+                          "t": "نظام المصفوفة",
+                          "d": "عدد الصفوف × الأعمدة"
+                        },
+                        {
+                          "t": "مدور المصفوفة",
+                          "d": "تبديل الصفوف بالأعمدة"
+                        },
+                        {
+                          "t": "مصفوفة الوحدة",
+                          "d": "قطر رئيسي واحدات"
+                        },
+                        {
+                          "t": "شرط الضرب",
+                          "d": "أعمدة الأولى = صفوف الثانية"
+                        }
+                      ],
+                      "examples": [
+                        "مصفوفة 2×3 في مصفوفة 3×2 ينتج مصفوفة 2×2؛ أما 3×2 في 2×3 فينتج 3×3، فالضرب غير تبديلي حتى في النظام."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mt3-m6",
+                      "title": "المحددات وقاعدة كرامر",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "المحدد قيمة عددية تقترن بالمصفوفة المربعة يرمز لها |أ|. محدد الرتبة الثانية: |أ ب؛ ج د| = أ د - ب ج. ومحايد العنصر: محدد المصفوفة المتبقية بعد حذف صفه وعموده، والمكافئ (العامل المرافق): (-1)^(ص+ع) × المحايد. محدد الرتبة الثالثة يحسب بالفك على صف أو عمود: مجموع حواصل ضرب عناصره في مكافئاتها، أو بقاعدة ساروس. خواص المحددات: إذا تساوى صفان أو تناسبا فالمحدد صفر؛ تبديل صفين يغير إشارة المحدد؛ ضرب صف في عدد يضرب المحدد فيه؛ إضافة مضاعف صف لآخر لا تغير القيمة؛ محدد حاصل ضرب مصفوفتين = حاصل ضرب محدديهما. والمصفوفة غير المنفردة (محددها ≠ 0) لها معكوس: أ⁻¹ = المصفوفة المرافقة المنقولة / |أ|. وقاعدة كرامر لحل نظام معادلات خطية: نظام معادلتين: س = د س/د، ص = د ص/د حيث د محدد معاملات المتغيرات، ود س محدد د باستبدال عمود س بعمود الثوابت؛ ويمتد لثلاث معادلات. وإذا كان د ≠ 0: حل وحيد؛ د = 0 مع د س ≠ 0: لا حل؛ د = 0 ود س = 0: حلول لا نهائية أو لا حل حسب التناسق. ومن تطبيقات المحددات: مساحة المثلث بإحداثيات رؤوسه = نصف القيمة المطلقة لمحدد مصفوفة الإحداثيات الملحقة بواحدات.",
+                      "points": [
+                        "المحدد: قيمة عددية للمصفوفة المربعة.",
+                        "الرتبة الثانية: أ د - ب ج.",
+                        "غير المنفردة (محدد ≠ 0) لها معكوس.",
+                        "كرامر: س = د س/د."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المحدد",
+                          "d": "قيمة عددية للمربعة"
+                        },
+                        {
+                          "t": "المحايد",
+                          "d": "محدد بعد حذف صف وعمود"
+                        },
+                        {
+                          "t": "قاعدة كرامر",
+                          "d": "حل الأنظمة الخطية"
+                        },
+                        {
+                          "t": "المصفوفة المنفردة",
+                          "d": "محددها صفر"
+                        }
+                      ],
+                      "examples": [
+                        "مساحة مثلث رؤوسه (0,0) و(4,0) و(0,3) = ½|0(0-3) + 4(3-0) + 0| = 6 وحدات مربعة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mt3-m7",
+                      "title": "المتجهات في المستوى",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "الكمية المتجهة تحدد بمقدار واتجاه (الإزاحة والسرعة والقوة) بخلاف القياسية التي تحدد بمقدار فقط (المسافة والكتلة). والمتجه يمثل بقطعة مستقيمة موجهة أ ب من نقطة البداية أ إلى النهاية ب، ومعياره (طوله) |أ ب|، ومتجه الموضع لنقطة (س، ص) هو المتجه من الأصل إليها: ع = س س̂ + ص ص̂ حيث س̂ وص̂ متجها الوحدة الأساسيان. ومتجه الوحدة في اتجاه متجه ع = ع/|ع|. ومعيار ع = س س̂ + ص ص̂ هو √(س² + ص²). العمليات: الجمع بجمع المركبات (قاعدة المثلث ومتوازي الأضلاع)، والطرح، والضرب في عدد قياسي يغير المقدار وربما الاتجاه؛ والضرب القياسي (النقطي): ع₁·ع₂ = س₁س₂ + ص₁ص₂ = |ع₁||ع₂| جتا θ حيث θ الزاوية بينهما، ومنه حساب الزاوية: جتا θ = (ع₁·ع₂)/(|ع₁||ع₂|)، والمتجهان المتعامدان ضربهما القياسي صفر، والمتوازيان أحدهما مضاعف الآخر. والصورة القطبية: المتجه يحدد بمعياره وزاويته مع الاتجاه الموجب لمحور السينات: ع = |ع|(جتا θ س̂ + جا θ ص̂). وتطبيقات: محصلة القوى، وسرعة القارب في نهر، والإزاحة والملاحة، والرسوم الحاسوبية.",
+                      "points": [
+                        "المتجه: مقدار واتجاه.",
+                        "المعيار: √(س² + ص²).",
+                        "الضرب القياسي: س₁س₂ + ص₁ص₂ = |ع₁||ع₂| جتا θ.",
+                        "المتعامدان: ضربهما القياسي صفر."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المعيار",
+                          "d": "طول المتجه"
+                        },
+                        {
+                          "t": "متجه الوحدة",
+                          "d": "ع/|ع|"
+                        },
+                        {
+                          "t": "الضرب القياسي",
+                          "d": "ع₁·ع₂"
+                        },
+                        {
+                          "t": "الصورة القطبية",
+                          "d": "معيار وزاوية"
+                        }
+                      ],
+                      "examples": [
+                        "قوة مقدارها 10 نيوتن بزاوية 60°: مركبتاها 10 جتا 60° = 5 و10 جا 60° = 5√3 نيوتن."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mt3-m8",
+                      "title": "معادلة الخط المستقيم وتطبيقاتها",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "الخط المستقيم في المستوى يحدد بميله ونقطة يمر بها. الميل م = فرق الصادات/فرق السينات = (ص₂ - ص₁)/(س₂ - س₁) = ظا θ حيث θ زاوية ميل المستقيم مع الاتجاه الموجب لمحور السينات. صور المعادلة: نقطة وميل: ص - ص₁ = م(س - س₁)؛ الميل والمقطع الصادي: ص = م س + ج؛ الصورة العامة: أ س + ب ص + ج = 0 وميلها -أ/ب؛ الصورة القطبية والمقطعية: س/أ + ص/ب = 1. ومستقيمان متوازيان لهما الميل نفسه، ومتعامدان حاصل ضرب ميليهما = -1. وطول العمود الساقط من نقطة (س₁، ص₁) على المستقيم أ س + ب ص + ج = 0 هو |أ س₁ + ب ص₁ + ج|/√(أ² + ب²)، والمسافة بين مستقيمين متوازيين تحسب بنقطة من أحدهما. والزاوية بين مستقيمين: ظا θ = |(م₁ - م₂)/(1 + م₁ م₂)|. ونقطة تقاطع مستقيمين بحل معادلتيهما معا. وتطبيقات: نقط المنتصف والتقسيم بنسبة معطاة: نقطة تقسم أ ب بنسبة ل:ك من الداخل إحداثياتها ((ك س₁ + ل س₂)/(ك+ل)، (ك ص₁ + ل ص₂)/(ك+ل))، ومركز ثقل المثلث نقطة تقاطع متوسطاته وتقسم كل متوسط بنسبة 1:2 من القاعدة. والهندسة التحليلية تحول المسائل الهندسية إلى حسابية: إثبات تعامد أو توازي أو تطابق أطوال بالإحداثيات.",
+                      "points": [
+                        "الميل: فرق الصادات على فرق السينات = ظا θ.",
+                        "المتوازيان: ميل متساو؛ المتعامدان: حاصل ضرب الميلين -1.",
+                        "طول العمود: |أ س₁ + ب ص₁ + ج|/√(أ² + ب²).",
+                        "التقسيم بنسبة ومركز ثقل المثلث 1:2."
+                      ],
+                      "terms": [
+                        {
+                          "t": "الميل",
+                          "d": "ظا زاوية الميل"
+                        },
+                        {
+                          "t": "صورة الميل والمقطع",
+                          "d": "ص = م س + ج"
+                        },
+                        {
+                          "t": "طول العمود",
+                          "d": "مسافة نقطة عن مستقيم"
+                        },
+                        {
+                          "t": "مركز الثقل",
+                          "d": "تقاطع المتوسطات"
+                        }
+                      ],
+                      "examples": [
+                        "ميل المستقيم المار بـ(1،2) و(3،6) = (6-2)/(3-1) = 2، ومعادلته ص - 2 = 2(س - 1) أي ص = 2س."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -24465,6 +24781,284 @@
                       ],
                       "examples": [
                         "To find the year a bridge was built, scan the text for numbers."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g10-en2-t1",
+                  "name": "Term 1: Units 1-3 and the Novel",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g10-en2-e1",
+                      "title": "Unit 1: Getting Away - Past Simple vs Past Continuous",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "Unit 1 Getting Away is about travel, holidays and ecotourism. The core grammar contrast is the Past Simple against the Past Continuous. Past Simple (verb + -ed or irregular form) expresses a completed action at a definite past time: We visited Siwa Oasis last winter. Past Continuous (was/were + verb-ing) expresses an action in progress at a past moment: The sun was setting when we arrived. The two tenses combine: a longer background action in the past continuous is interrupted by a shorter past simple action: While we were hiking, a fox crossed our path. When introduces the short interrupting action with past simple, while/during introduce the longer background. Key vocabulary: ecotourism (responsible travel that protects nature and supports local people), endangered species, wildlife reserve, safari, camping, itinerary, souvenir. Functional language: asking about and describing trips, talking about holiday activities, expressing preferences. Egyptian context: eco-lodges in Siwa and Fayoum, the Red Sea coral reefs, and protecting sea turtles at Marsa Alam are real examples of ecotourism in Egypt.",
+                      "points": [
+                        "Past simple: completed action at a definite past time.",
+                        "Past continuous: action in progress at a past moment.",
+                        "While + past continuous, when + past simple.",
+                        "Ecotourism protects nature and supports local people."
+                      ],
+                      "terms": [
+                        {
+                          "t": "ecotourism",
+                          "d": "responsible nature-friendly travel"
+                        },
+                        {
+                          "t": "endangered species",
+                          "d": "animals at risk of extinction"
+                        },
+                        {
+                          "t": "itinerary",
+                          "d": "a travel plan"
+                        },
+                        {
+                          "t": "wildlife reserve",
+                          "d": "protected natural area"
+                        }
+                      ],
+                      "examples": [
+                        "While we were sailing on the Nile, the engine suddenly stopped: the longer background action uses the past continuous and the interrupting event uses the past simple."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-en2-e2",
+                      "title": "Unit 2: Supporting the Community - Present Perfect",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "Unit 2 Supporting the Community is about volunteering, charity and role models. Its grammar core is the Present Perfect: have/has + past participle. It connects the past with the present: an experience without a definite time (I have donated blood twice), a recent action with present results (She has just finished her shift), and a state continuing up to now with for/since (They have worked here since 2020). Signal words: just, already, yet, ever, never, recently, so far, for, since. Contrast with the past simple: the past simple needs a finished time (yesterday, in 2019, last week), the present perfect never goes with a finished time: I have visited the orphanage (experience) vs I visited it last Friday (definite time). Vocabulary: volunteer, charity, donation, blood donor, food bank, fundraising, community service, role model. Egyptian context: the Egyptian Food Bank, clothing banks, and the Decent Life (Hayah Karima) initiative all depend on volunteers; famous Egyptian role models like Dr Magdi Yacoub inspire young people to serve.",
+                      "points": [
+                        "Present perfect: have/has + past participle.",
+                        "Links past to present: experience, recent result, for/since.",
+                        "Never used with finished time words like yesterday.",
+                        "Past simple needs a definite finished time."
+                      ],
+                      "terms": [
+                        {
+                          "t": "volunteer",
+                          "d": "a person who works without pay"
+                        },
+                        {
+                          "t": "fundraising",
+                          "d": "collecting money for a cause"
+                        },
+                        {
+                          "t": "donation",
+                          "d": "something given to charity"
+                        },
+                        {
+                          "t": "role model",
+                          "d": "a person others look up to"
+                        }
+                      ],
+                      "examples": [
+                        "I have already donated blood means the result matters now; I donated blood last June reports a finished event at a definite time."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-en2-e3",
+                      "title": "Unit 3: Improving Lives - Future Forms",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "Unit 3 Improving Lives is about development projects and how communities change for the better. Its grammar core is the different ways of talking about the future. Will + infinitive: predictions based on opinion (I think solar power will grow), instant decisions (I will help you), promises and offers. Be going to + infinitive: plans and intentions made before speaking (We are going to build a school), and predictions based on present evidence (Look at the clouds; it is going to rain). Present continuous: fixed arrangements with a time or place (I am meeting the engineer tomorrow at 10). Present simple: timetables and schedules (The train leaves at 7.30). Vocabulary: development, infrastructure, renewable energy, irrigation, scholarship, standard of living, poverty, unemployment. Egyptian context: new cities like the New Administrative Capital, the Benban solar park, land reclamation projects, and the Takaful and Karama pension programme are real examples of improving lives.",
+                      "points": [
+                        "Will: predictions, instant decisions, promises.",
+                        "Going to: prior plans and evidence-based predictions.",
+                        "Present continuous: fixed arrangements with time/place.",
+                        "Present simple: timetables and schedules."
+                      ],
+                      "terms": [
+                        {
+                          "t": "infrastructure",
+                          "d": "roads, power and water systems"
+                        },
+                        {
+                          "t": "renewable energy",
+                          "d": "power from sun, wind or water"
+                        },
+                        {
+                          "t": "scholarship",
+                          "d": "money given to a student to study"
+                        },
+                        {
+                          "t": "standard of living",
+                          "d": "level of wealth and comfort"
+                        }
+                      ],
+                      "examples": [
+                        "Look at those black clouds. It is going to rain: present evidence for a future event makes going to the right choice, not will."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-en2-e4",
+                      "title": "The Novel: David Copperfield by Charles Dickens",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "The prescribed novel is David Copperfield by Charles Dickens (1850), one of the greatest English novels, written in the first person. David is born in Blunderstone, Suffolk, after his father dies. His young widowed mother Clara marries the cruel Mr Murdstone, who with his sister Jane controls the house, beats David and sends him to Salem House school, where he suffers under the tyrannical headmaster Mr Creakle but makes two true friends: the kind Tommy Traddles and the charismatic James Steerforth. When his mother dies, Murdstone sends ten-year-old David to work in his London warehouse, an episode drawn from Dickens own childhood in a blacking factory, where he lodges with the poor but cheerful Mr Micawber, who is later imprisoned for debt in the Marshalsea. David escapes on foot to Dover to his great-aunt Betsey Trotwood, who adopts him, defends him from the Murdstones and sends him to a good school in Canterbury, where he lives with the lawyer Mr Wickfield and his daughter Agnes and meets the humble but treacherous clerk Uriah Heep. David becomes a proctor, falls in love with and marries the childish Dora Spenlow, and slowly becomes a writer. Steerforth ruins little Emily, the niece of the fisherman Mr Peggotty, and later drowns in a storm at Yarmouth; Micawber exposes Uriah Heep fraud against Wickfield; Dora dies, and after years abroad David returns, realizes he has always loved the wise and faithful Agnes, and marries her. Themes: the cruelty of child labour, debtors prisons, the journey from hardship to maturity, true friendship and loyalty versus hypocrisy, and the moral growth of the hero. The novel exposes Victorian social injustice and shows that perseverance, education and good friends can change a life.",
+                      "points": [
+                        "First-person novel by Charles Dickens, published 1850.",
+                        "David suffers under Murdstone and at Salem House school.",
+                        "Betsey Trotwood rescues him; Uriah Heep is the villain.",
+                        "Themes: child labour, debtors prisons, growth to maturity."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Mr Murdstone",
+                          "d": "the cruel stepfather"
+                        },
+                        {
+                          "t": "Betsey Trotwood",
+                          "d": "the great-aunt who adopts David"
+                        },
+                        {
+                          "t": "Uriah Heep",
+                          "d": "the treacherous clerk"
+                        },
+                        {
+                          "t": "Agnes Wickfield",
+                          "d": "the wise friend David marries"
+                        }
+                      ],
+                      "examples": [
+                        "Micawber exposing Uriah Heep forgery is the turning point that saves Mr Wickfield and sends Heep to prison."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g10-en2-t2",
+                  "name": "Term 2: Units 4-6",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g10-en2-e5",
+                      "title": "Unit 4: Making New Friends - Articles and Countable/Uncountable Nouns",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "Unit 4 Making New Friends is about friendship, social skills and meeting people. Grammar core: articles and noun countability. Articles: a/an for a single countable noun mentioned first or generally (a friend, an honest person: an before vowel sounds); the for something specific, already mentioned, unique (the sun, the Nile), superlatives and musical instruments (the oud); zero article for plural and uncountable nouns in general meaning (Friends are important; Honesty matters), most countries, languages, meals and sports. Countable nouns have singular and plural and take a/an, many, few, a number of (friends, ideas). Uncountable nouns have no plural and take much, little, some, a piece of (advice, information, homework, furniture, news): we say some advice, never advices. Quantity expressions: many/much, a few/few (countable) vs a little/little (uncountable), a lot of and plenty of for both. Making friends vocabulary: sociable, shy, outgoing, get on with, make friends, introduce, common interests, trust. Functional language: introducing yourself, starting conversations, asking about interests, giving suggestions with let us and how about.",
+                      "points": [
+                        "A/an: first mention of one countable noun.",
+                        "The: specific, known or unique nouns.",
+                        "Zero article: general plural and uncountable meaning.",
+                        "Uncountable: advice, information, news take much/little."
+                      ],
+                      "terms": [
+                        {
+                          "t": "sociable",
+                          "d": "liking to be with people"
+                        },
+                        {
+                          "t": "outgoing",
+                          "d": "friendly and confident socially"
+                        },
+                        {
+                          "t": "get on with",
+                          "d": "have a friendly relationship"
+                        },
+                        {
+                          "t": "common interests",
+                          "d": "things two people both like"
+                        }
+                      ],
+                      "examples": [
+                        "She gave me useful advice is correct; an advice is wrong because advice is uncountable, so we say a piece of advice."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-en2-e6",
+                      "title": "Unit 5: Communication - Reported Speech",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "Unit 5 Communication is about how people connect: letters, phones, social media and digital communication. Grammar core: Reported (Indirect) Speech, reporting what someone said without quoting exactly. Statements: say/tell + (that) + clause, with backshift of tenses: present simple to past simple (He said he liked music), present continuous to past continuous, past simple and present perfect to past perfect (She said she had finished), will to would, can to could, may to might. Pronouns, time and place words change too: now to then, today to that day, yesterday to the day before, tomorrow to the next day, here to there, this to that. Questions: yes/no questions with if/whether and statement word order (He asked if I was ready); wh-questions keep the wh-word with statement order (She asked where I lived). Commands and requests: told/asked + object + (not) to-infinitive (The teacher told us to open our books). Say versus tell: say something (to somebody), tell somebody something. Vocabulary: text message, emoji, video call, social media, keep in touch, broadcast, announcement.",
+                      "points": [
+                        "Backshift: present to past, past to past perfect.",
+                        "Time words change: now to then, today to that day.",
+                        "Questions: if/whether or wh-word with statement order.",
+                        "Commands: told/asked + object + to-infinitive."
+                      ],
+                      "terms": [
+                        {
+                          "t": "keep in touch",
+                          "d": "stay in contact"
+                        },
+                        {
+                          "t": "broadcast",
+                          "d": "send out a programme or message"
+                        },
+                        {
+                          "t": "announcement",
+                          "d": "a public statement"
+                        },
+                        {
+                          "t": "whether",
+                          "d": "if, in reported yes/no questions"
+                        }
+                      ],
+                      "examples": [
+                        "Direct: I am busy now. Reported: He said he was busy then: am backshifts to was and now becomes then."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-en2-e7",
+                      "title": "Unit 6: Learning from Literature - Modals for Advice and Suggestion",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "Unit 6 Learning from Literature is about poems, short stories and what literature teaches us about life. Grammar core: modal verbs for advice, suggestion and obligation. Should/should not and ought to: advice about what is right (You should read classic novels; You should not judge people quickly). Had better: strong advice with a warning of bad results (You had better apologize before it is too late). Must: strong obligation or logical deduction (Students must respect deadlines; She must be tired after the long journey). Have to: external obligation from rules (We have to wear a uniform at school). Could/might: possibility and gentle suggestion (You could join the reading club). Shall we/How about/Why do not we: making suggestions. Vocabulary: poem, poet, verse, stanza, rhyme, short story, plot, character, theme, moral, proverb. Literature value: poems and stories build imagination, teach morals, and connect us to other cultures; Egyptian students read both English classics and translated Arabic literature, from Dickens to Naguib Mahfouz, whose Cairo novels won the Nobel Prize in 1988.",
+                      "points": [
+                        "Should/ought to: advice about what is right.",
+                        "Had better: strong advice with a warning.",
+                        "Must/have to: obligation, internal vs external.",
+                        "Could/might: possibility and gentle suggestion."
+                      ],
+                      "terms": [
+                        {
+                          "t": "stanza",
+                          "d": "a group of lines in a poem"
+                        },
+                        {
+                          "t": "rhyme",
+                          "d": "similar sounds at line endings"
+                        },
+                        {
+                          "t": "moral",
+                          "d": "the lesson a story teaches"
+                        },
+                        {
+                          "t": "plot",
+                          "d": "the sequence of events in a story"
+                        }
+                      ],
+                      "examples": [
+                        "You look exhausted; you should get some rest gives friendly advice, while you must stop driving now expresses a strong obligation."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

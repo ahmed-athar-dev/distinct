@@ -115693,6 +115693,891 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g10-mt3-m1",
+      "lessonId": "eg-les-g10-mt3-m1",
+      "topicId": "eg-top-g10-mt3-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: الأعداد المركبة والمميز ونوع جذري المعادلة التربيعية",
+      "questions": [
+        {
+          "id": "m1q1",
+          "type": "mcq",
+          "body": "إذا كان المميز سالبا فالجذران:",
+          "choices": [
+            "مركبان مترافقان",
+            "حقيقيان متساويان",
+            "حقيقيان مختلفان",
+            "صفران"
+          ],
+          "answer": 0,
+          "explain": "لأن المميز سالب تماما.",
+          "difficulty": 1
+        },
+        {
+          "id": "m1q2",
+          "type": "mcq",
+          "body": "ت⁴ تساوي:",
+          "choices": [
+            "-ت",
+            "ت",
+            "1",
+            "-1"
+          ],
+          "answer": 2,
+          "explain": "تتكرر القوى كل أربع.",
+          "difficulty": 2
+        },
+        {
+          "id": "m1q3",
+          "type": "mcq",
+          "body": "مجموع جذري أس² + بس + ج = 0 يساوي:",
+          "choices": [
+            "-ب/أ",
+            "ج/أ",
+            "-ج/أ",
+            "ب/أ"
+          ],
+          "answer": 0,
+          "explain": "نظرية فييت.",
+          "difficulty": 1
+        },
+        {
+          "id": "m1q4",
+          "type": "tf",
+          "body": "حاصل ضرب العدد المركب في مرافقه عدد حقيقي موجب.",
+          "answer": true,
+          "explain": "يساوي مربع المقياس دائما.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt3-m2",
+      "lessonId": "eg-les-g10-mt3-m2",
+      "topicId": "eg-top-g10-mt3-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: بحث إشارة الدوال ومتباينات الدرجة الثانية",
+      "questions": [
+        {
+          "id": "m2q1",
+          "type": "mcq",
+          "body": "إشارة أس² + بس + ج عندما د > 0 بين الجذرين:",
+          "choices": [
+            "مخالفة لأ",
+            "موافقة لأ",
+            "موجبة دائما",
+            "صفر دائما"
+          ],
+          "answer": 0,
+          "explain": "خارج الجذرين موافقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "m2q2",
+          "type": "mcq",
+          "body": "حل س² - 5س + 6 < 0 هو:",
+          "choices": [
+            "(2، 3)",
+            "(3، ∞)",
+            "(-∞، 2)",
+            "ℝ"
+          ],
+          "answer": 0,
+          "explain": "بين الجذرين وأ موجبة.",
+          "difficulty": 2
+        },
+        {
+          "id": "m2q3",
+          "type": "mcq",
+          "body": "إذا كان د < 0 فإشارة التربيعية:",
+          "choices": [
+            "إشارة أ دائما",
+            "صفر",
+            "سالبة دائما",
+            "تتغير عند جذرين"
+          ],
+          "answer": 0,
+          "explain": "لا جذور حقيقية.",
+          "difficulty": 1
+        },
+        {
+          "id": "m2q4",
+          "type": "tf",
+          "body": "الدالة الخطية تغير إشارتها عند صفرها -ب/أ.",
+          "answer": true,
+          "explain": "قبله مخالفة لأ وبعده موافقة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt3-m3",
+      "lessonId": "eg-les-g10-mt3-m3",
+      "topicId": "eg-top-g10-mt3-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: الزاوية الموجهة ودائرة الوحدة والنسب المثلثية",
+      "questions": [
+        {
+          "id": "m3q1",
+          "type": "mcq",
+          "body": "180° تساوي بالتقدير الدائري:",
+          "choices": [
+            "ط/2 راديان",
+            "2ط راديان",
+            "90 راديان",
+            "ط راديان"
+          ],
+          "answer": 3,
+          "explain": "س راد = س° × ط/180.",
+          "difficulty": 1
+        },
+        {
+          "id": "m3q2",
+          "type": "mcq",
+          "body": "في الربع الثاني الموجب:",
+          "choices": [
+            "الكل",
+            "الجا ومقلوبها فقط",
+            "الظا فقط",
+            "الجتا فقط"
+          ],
+          "answer": 1,
+          "explain": "الكل جا ظا جتا.",
+          "difficulty": 2
+        },
+        {
+          "id": "m3q3",
+          "type": "mcq",
+          "body": "جا²θ + جتا²θ تساوي:",
+          "choices": [
+            "2",
+            "0",
+            "ظا²θ",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "المتطابقة الأساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "m3q4",
+          "type": "tf",
+          "body": "الزاوية الموجهة الموجبة تقاس عكس اتجاه عقارب الساعة.",
+          "answer": true,
+          "explain": "والسالبة معها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt3-m4",
+      "lessonId": "eg-les-g10-mt3-m4",
+      "topicId": "eg-top-g10-mt3-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: تشابه المثلثات ونظرية تاليس وتطبيقات التناسب في الدائرة",
+      "questions": [
+        {
+          "id": "m4q1",
+          "type": "mcq",
+          "body": "تكفي لتشابه مثلثين:",
+          "choices": [
+            "محيط متساو",
+            "ضلع واحد",
+            "تساوي زاويتين متناظرتين",
+            "ارتفاع واحد"
+          ],
+          "answer": 2,
+          "explain": "الثالثة تتساوى تلقائيا.",
+          "difficulty": 1
+        },
+        {
+          "id": "m4q2",
+          "type": "mcq",
+          "body": "النسبة بين مساحتي مثلثين متشابهين تساوي:",
+          "choices": [
+            "مربع النسبة بين ضلعين متناظرين",
+            "مكعب النسبة",
+            "جذر نسبة الأضلاع",
+            "نسبة الأضلاع"
+          ],
+          "answer": 0,
+          "explain": "المساحة بعدية مربعة.",
+          "difficulty": 2
+        },
+        {
+          "id": "m4q3",
+          "type": "mcq",
+          "body": "إذا تقاطع وتران داخل دائرة فإن:",
+          "choices": [
+            "حاصل ضرب جزأي الأول = حاصل ضرب جزأي الثاني",
+            "الوترين متساويين",
+            "الوترين متعامدين",
+            "مجموع الجزأين ثابت"
+          ],
+          "answer": 0,
+          "explain": "قوة نقطة داخلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "m4q4",
+          "type": "tf",
+          "body": "جا الزاوية في المثلث القائم = طول الضلع المقابل على الوتر.",
+          "answer": true,
+          "explain": "تعريف النسبة المثلثية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt3-m5",
+      "lessonId": "eg-les-g10-mt3-m5",
+      "topicId": "eg-top-g10-mt3-mat",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: المصفوفات: نظمها والعمليات عليها",
+      "questions": [
+        {
+          "id": "m5q1",
+          "type": "mcq",
+          "body": "لا يجوز ضرب مصفوفتين إلا إذا:",
+          "choices": [
+            "تساوى نظاماهما",
+            "كانتا مربعتين",
+            "تساوى عدد أعمدة الأولى عدد صفوف الثانية",
+            "كانت إحداهما صفرية"
+          ],
+          "answer": 2,
+          "explain": "شرط الضرب الأساسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "m5q2",
+          "type": "mcq",
+          "body": "مدور المصفوفة يعني:",
+          "choices": [
+            "حذف القطر",
+            "تبديل الصفوف بالأعمدة",
+            "عكس الإشارات",
+            "ضربها في -1"
+          ],
+          "answer": 1,
+          "explain": "أي المصفوفة المدورة أᵀ.",
+          "difficulty": 2
+        },
+        {
+          "id": "m5q3",
+          "type": "mcq",
+          "body": "مصفوفة الوحدة تتميز بـ:",
+          "choices": [
+            "كل عناصرها أصفار",
+            "نظامها 1×1",
+            "قطر رئيسي واحدات والباقي أصفار",
+            "كل عناصرها واحدات"
+          ],
+          "answer": 2,
+          "explain": "عنصر المحايدة للضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "m5q4",
+          "type": "tf",
+          "body": "ضرب المصفوفات عملية غير تبديلية عموما.",
+          "answer": true,
+          "explain": "أ × ب ≠ ب × أ غالبا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt3-m6",
+      "lessonId": "eg-les-g10-mt3-m6",
+      "topicId": "eg-top-g10-mt3-mat",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: المحددات وقاعدة كرامر",
+      "questions": [
+        {
+          "id": "m6q1",
+          "type": "mcq",
+          "body": "محدد |2 3؛ 1 4| يساوي:",
+          "choices": [
+            "11",
+            "5",
+            "14",
+            "-5"
+          ],
+          "answer": 1,
+          "explain": "2×4 - 3×1 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "m6q2",
+          "type": "mcq",
+          "body": "إذا كان محدد مصفوفة صفرا فهي:",
+          "choices": [
+            "قطرية",
+            "متماثلة",
+            "وحدة",
+            "منفردة بلا معكوس"
+          ],
+          "answer": 3,
+          "explain": "لا يوجد أ⁻¹.",
+          "difficulty": 2
+        },
+        {
+          "id": "m6q3",
+          "type": "mcq",
+          "body": "في قاعدة كرامر د س يحسب بـ:",
+          "choices": [
+            "جمع المحددات",
+            "ضرب د في صفر",
+            "استبدال عمود س بعمود الثوابت",
+            "حذف صف"
+          ],
+          "answer": 2,
+          "explain": "نسبة محددين.",
+          "difficulty": 1
+        },
+        {
+          "id": "m6q4",
+          "type": "tf",
+          "body": "إضافة مضاعف صف إلى صف آخر لا تغير قيمة المحدد.",
+          "answer": true,
+          "explain": "من خواص المحددات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt3-m7",
+      "lessonId": "eg-les-g10-mt3-m7",
+      "topicId": "eg-top-g10-mt3-mat",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: المتجهات في المستوى",
+      "questions": [
+        {
+          "id": "m7q1",
+          "type": "mcq",
+          "body": "معيار المتجه 3س̂ + 4ص̂ يساوي:",
+          "choices": [
+            "7",
+            "25",
+            "5",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "√(9+16) = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "m7q2",
+          "type": "mcq",
+          "body": "إذا كان الضرب القياسي لمتجهين صفرا فهما:",
+          "choices": [
+            "متعامدان",
+            "صفريان",
+            "متوازيان",
+            "متساويان"
+          ],
+          "answer": 0,
+          "explain": "جتا 90° = 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "m7q3",
+          "type": "mcq",
+          "body": "متجه الوحدة في اتجاه ع يساوي:",
+          "choices": [
+            "-ع",
+            "|ع|/ع",
+            "ع/|ع|",
+            "ع²"
+          ],
+          "answer": 2,
+          "explain": "لأن طوله يساوي الواحد الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "m7q4",
+          "type": "tf",
+          "body": "المتجهان المتوازيان أحدهما مضاعف عددي للآخر.",
+          "answer": true,
+          "explain": "نفس الاتجاه أو ضده.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt3-m8",
+      "lessonId": "eg-les-g10-mt3-m8",
+      "topicId": "eg-top-g10-mt3-mat",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: معادلة الخط المستقيم وتطبيقاتها",
+      "questions": [
+        {
+          "id": "m8q1",
+          "type": "mcq",
+          "body": "مستقيمان متعامدان حاصل ضرب ميليهما:",
+          "choices": [
+            "0",
+            "1",
+            "-1",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "م₁ × م₂ = -1.",
+          "difficulty": 1
+        },
+        {
+          "id": "m8q2",
+          "type": "mcq",
+          "body": "ميل المستقيم 2س + 4ص - 5 = 0 يساوي:",
+          "choices": [
+            "1/2",
+            "-1/2",
+            "2",
+            "-2"
+          ],
+          "answer": 1,
+          "explain": "-أ/ب = -2/4.",
+          "difficulty": 2
+        },
+        {
+          "id": "m8q3",
+          "type": "mcq",
+          "body": "مركز ثقل المثلث يقسم كل متوسط بنسبة:",
+          "choices": [
+            "1:2 من القاعدة",
+            "1:1",
+            "2:3",
+            "1:3"
+          ],
+          "answer": 0,
+          "explain": "نقطة تقاطع المتوسطات.",
+          "difficulty": 1
+        },
+        {
+          "id": "m8q4",
+          "type": "tf",
+          "body": "المستقيمان المتوازيان لهما الميل نفسه.",
+          "answer": true,
+          "explain": "لا يتقاطعان.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-en2-e1",
+      "lessonId": "eg-les-g10-en2-e1",
+      "topicId": "eg-top-g10-en2-t1",
+      "subjectId": "eg-subj-g10-english",
+      "title": "اختبار: Unit 1: Getting Away - Past Simple vs Past Continuous",
+      "questions": [
+        {
+          "id": "e1q1",
+          "type": "mcq",
+          "body": "We ___ to Aswan last February.",
+          "choices": [
+            "travelled",
+            "travel",
+            "had travelled",
+            "were travelling"
+          ],
+          "answer": 0,
+          "explain": "Definite past time needs the past simple.",
+          "difficulty": 1
+        },
+        {
+          "id": "e1q2",
+          "type": "mcq",
+          "body": "While they ___ dinner, the lights went out.",
+          "choices": [
+            "are having",
+            "have",
+            "were having",
+            "had"
+          ],
+          "answer": 2,
+          "explain": "Background action in progress takes the past continuous.",
+          "difficulty": 2
+        },
+        {
+          "id": "e1q3",
+          "type": "mcq",
+          "body": "Ecotourism means travel that:",
+          "choices": [
+            "is always expensive",
+            "protects nature and helps local communities",
+            "avoids local people",
+            "damages coral reefs"
+          ],
+          "answer": 1,
+          "explain": "Responsible travel is its core idea.",
+          "difficulty": 1
+        },
+        {
+          "id": "e1q4",
+          "type": "tf",
+          "body": "We use the past continuous for an action in progress at a past moment.",
+          "answer": true,
+          "explain": "Was/were + verb-ing.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-en2-e2",
+      "lessonId": "eg-les-g10-en2-e2",
+      "topicId": "eg-top-g10-en2-t1",
+      "subjectId": "eg-subj-g10-english",
+      "title": "اختبار: Unit 2: Supporting the Community - Present Perfect",
+      "questions": [
+        {
+          "id": "e2q1",
+          "type": "mcq",
+          "body": "She ___ in this hospital since 2021.",
+          "choices": [
+            "works",
+            "is working",
+            "has worked",
+            "worked"
+          ],
+          "answer": 2,
+          "explain": "Since with a starting point takes the present perfect.",
+          "difficulty": 1
+        },
+        {
+          "id": "e2q2",
+          "type": "mcq",
+          "body": "I ___ my keys. I cannot find them now.",
+          "choices": [
+            "lose",
+            "lost yesterday",
+            "have lost",
+            "am losing"
+          ],
+          "answer": 2,
+          "explain": "A past action with a present result.",
+          "difficulty": 2
+        },
+        {
+          "id": "e2q3",
+          "type": "mcq",
+          "body": "A role model is someone who:",
+          "choices": [
+            "never helps anyone",
+            "works only for money",
+            "avoids the community",
+            "sets a good example for others"
+          ],
+          "answer": 3,
+          "explain": "People look up to them.",
+          "difficulty": 1
+        },
+        {
+          "id": "e2q4",
+          "type": "tf",
+          "body": "The present perfect cannot be used with finished time expressions like yesterday.",
+          "answer": true,
+          "explain": "Finished time needs the past simple.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-en2-e3",
+      "lessonId": "eg-les-g10-en2-e3",
+      "topicId": "eg-top-g10-en2-t1",
+      "subjectId": "eg-subj-g10-english",
+      "title": "اختبار: Unit 3: Improving Lives - Future Forms",
+      "questions": [
+        {
+          "id": "e3q1",
+          "type": "mcq",
+          "body": "Watch out! You ___ drop your phone.",
+          "choices": [
+            "are going to",
+            "are dropping always",
+            "drop always",
+            "will drop now"
+          ],
+          "answer": 0,
+          "explain": "Prediction from present evidence takes going to.",
+          "difficulty": 1
+        },
+        {
+          "id": "e3q2",
+          "type": "mcq",
+          "body": "The exam ___ at nine o clock tomorrow morning.",
+          "choices": [
+            "will starting",
+            "starts",
+            "going start",
+            "is start"
+          ],
+          "answer": 1,
+          "explain": "Timetables take the present simple.",
+          "difficulty": 2
+        },
+        {
+          "id": "e3q3",
+          "type": "mcq",
+          "body": "I am meeting my tutor at 5 pm: this is:",
+          "choices": [
+            "a timetable",
+            "a fixed arrangement",
+            "a promise",
+            "an instant decision"
+          ],
+          "answer": 1,
+          "explain": "Arranged future takes the present continuous.",
+          "difficulty": 1
+        },
+        {
+          "id": "e3q4",
+          "type": "tf",
+          "body": "We use be going to for plans made before the moment of speaking.",
+          "answer": true,
+          "explain": "Prior intentions and plans.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-en2-e4",
+      "lessonId": "eg-les-g10-en2-e4",
+      "topicId": "eg-top-g10-en2-t1",
+      "subjectId": "eg-subj-g10-english",
+      "title": "اختبار: The Novel: David Copperfield by Charles Dickens",
+      "questions": [
+        {
+          "id": "e4q1",
+          "type": "mcq",
+          "body": "David Copperfield is written by:",
+          "choices": [
+            "Charles Dickens",
+            "Mark Twain",
+            "Jane Austen",
+            "William Shakespeare"
+          ],
+          "answer": 0,
+          "explain": "Published in 1850.",
+          "difficulty": 1
+        },
+        {
+          "id": "e4q2",
+          "type": "mcq",
+          "body": "Who adopts David and sends him to school in Canterbury?",
+          "choices": [
+            "Betsey Trotwood",
+            "Mr Creakle",
+            "Uriah Heep",
+            "Mr Murdstone"
+          ],
+          "answer": 0,
+          "explain": "His great-aunt rescues him from hardship.",
+          "difficulty": 2
+        },
+        {
+          "id": "e4q3",
+          "type": "mcq",
+          "body": "Uriah Heep is finally exposed by:",
+          "choices": [
+            "Mr Micawber",
+            "Dora",
+            "Steerforth",
+            "Traddles"
+          ],
+          "answer": 0,
+          "explain": "He reveals the fraud against Wickfield.",
+          "difficulty": 1
+        },
+        {
+          "id": "e4q4",
+          "type": "tf",
+          "body": "The novel criticizes child labour and debtors prisons in Victorian England.",
+          "answer": true,
+          "explain": "Dickens drew on his own childhood.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-en2-e5",
+      "lessonId": "eg-les-g10-en2-e5",
+      "topicId": "eg-top-g10-en2-t2",
+      "subjectId": "eg-subj-g10-english",
+      "title": "اختبار: Unit 4: Making New Friends - Articles and Countable/Uncountable Nouns",
+      "questions": [
+        {
+          "id": "e5q1",
+          "type": "mcq",
+          "body": "I have ___ information about the course.",
+          "choices": [
+            "an",
+            "some",
+            "many",
+            "few"
+          ],
+          "answer": 1,
+          "explain": "Information is uncountable and takes some or much.",
+          "difficulty": 1
+        },
+        {
+          "id": "e5q2",
+          "type": "mcq",
+          "body": "___ honesty is the best policy.",
+          "choices": [
+            "The",
+            "Zero article",
+            "A",
+            "An"
+          ],
+          "answer": 1,
+          "explain": "Abstract nouns in general meaning take no article.",
+          "difficulty": 2
+        },
+        {
+          "id": "e5q3",
+          "type": "mcq",
+          "body": "He is ___ honest man and everyone trusts him.",
+          "choices": [
+            "an",
+            "the",
+            "zero",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "Honest starts with a vowel sound.",
+          "difficulty": 1
+        },
+        {
+          "id": "e5q4",
+          "type": "tf",
+          "body": "Furniture and news are uncountable nouns in English.",
+          "answer": true,
+          "explain": "They have no plural form.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-en2-e6",
+      "lessonId": "eg-les-g10-en2-e6",
+      "topicId": "eg-top-g10-en2-t2",
+      "subjectId": "eg-subj-g10-english",
+      "title": "اختبار: Unit 5: Communication - Reported Speech",
+      "questions": [
+        {
+          "id": "e6q1",
+          "type": "mcq",
+          "body": "She said she ___ the letter the day before.",
+          "choices": [
+            "is posting",
+            "will post",
+            "had posted",
+            "posts"
+          ],
+          "answer": 2,
+          "explain": "Past simple backshifts to past perfect.",
+          "difficulty": 1
+        },
+        {
+          "id": "e6q2",
+          "type": "mcq",
+          "body": "He asked me ___ ready for the trip.",
+          "choices": [
+            "if I was",
+            "if was I",
+            "that I am",
+            "was I"
+          ],
+          "answer": 0,
+          "explain": "Yes/no questions take if with statement order.",
+          "difficulty": 2
+        },
+        {
+          "id": "e6q3",
+          "type": "mcq",
+          "body": "The teacher told us ___ late again.",
+          "choices": [
+            "not be",
+            "to not be",
+            "not to be",
+            "do not be"
+          ],
+          "answer": 2,
+          "explain": "Negative commands use not + to-infinitive.",
+          "difficulty": 1
+        },
+        {
+          "id": "e6q4",
+          "type": "tf",
+          "body": "In reported speech, will usually changes to would.",
+          "answer": true,
+          "explain": "Modal backshift.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-en2-e7",
+      "lessonId": "eg-les-g10-en2-e7",
+      "topicId": "eg-top-g10-en2-t2",
+      "subjectId": "eg-subj-g10-english",
+      "title": "اختبار: Unit 6: Learning from Literature - Modals for Advice and Suggestion",
+      "questions": [
+        {
+          "id": "e7q1",
+          "type": "mcq",
+          "body": "You ___ see a doctor about that cough.",
+          "choices": [
+            "must to",
+            "should",
+            "would better",
+            "shall being"
+          ],
+          "answer": 1,
+          "explain": "Should gives advice with the bare infinitive.",
+          "difficulty": 1
+        },
+        {
+          "id": "e7q2",
+          "type": "mcq",
+          "body": "We ___ wear our IDs at school; it is a rule.",
+          "choices": [
+            "could being",
+            "shall we",
+            "have to",
+            "ought better"
+          ],
+          "answer": 2,
+          "explain": "External rules take have to.",
+          "difficulty": 2
+        },
+        {
+          "id": "e7q3",
+          "type": "mcq",
+          "body": "The moral of a story is:",
+          "choices": [
+            "its longest chapter",
+            "the lesson it teaches",
+            "its rhyme scheme",
+            "its list of characters"
+          ],
+          "answer": 1,
+          "explain": "Literature teaches values.",
+          "difficulty": 1
+        },
+        {
+          "id": "e7q4",
+          "type": "tf",
+          "body": "Had better expresses strong advice with a warning about consequences.",
+          "answer": true,
+          "explain": "You had better hurry.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
