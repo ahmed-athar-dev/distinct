@@ -59235,6 +59235,773 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-ma9-sets",
+      "lessonId": "jo-les-ma9-sets",
+      "topicId": "jo-top-ma9-s1-u1",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: المجموعات والفترات",
+      "questions": [
+        {
+          "id": "jqma9a1",
+          "type": "mcq",
+          "body": "الفترة (1، 4) لا تشمل:",
+          "choices": [
+            "الأعداد الصحيحة",
+            "الطرفين 1 و4",
+            "العدد 2",
+            "العدد 3"
+          ],
+          "answer": 1,
+          "explain": "فترة مفتوحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9a2",
+          "type": "mcq",
+          "body": "رمز الفترة المغلقة هو:",
+          "choices": [
+            "[ ]",
+            "{ }",
+            "( )",
+            "< >"
+          ],
+          "answer": 0,
+          "explain": "تشمل الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9a3",
+          "type": "mcq",
+          "body": "المتباينة 2 ≤ س < 5 تمثل فترة:",
+          "choices": [
+            "نصف مغلقة",
+            "مغلقة",
+            "غير محدودة",
+            "مفتوحة"
+          ],
+          "answer": 0,
+          "explain": "تشمل 2 دون 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "jqma9a4",
+          "type": "tf",
+          "body": "الفترة [0، 3] تشمل العدد 3.",
+          "answer": true,
+          "explain": "مغلقة من الطرفين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-ineq",
+      "lessonId": "jo-les-ma9-ineq",
+      "topicId": "jo-top-ma9-s1-u1",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: حل المتباينات المركبة",
+      "questions": [
+        {
+          "id": "jqma9b1",
+          "type": "mcq",
+          "body": "عند قسمة طرفي متباينة على −2 فإن الإشارة:",
+          "choices": [
+            "تصبح مساواة",
+            "تحذف",
+            "تبقى كما هي",
+            "تعكس"
+          ],
+          "answer": 3,
+          "explain": "مع القسمة على سالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9b2",
+          "type": "mcq",
+          "body": "كلمة \"و\" في المتباينة المركبة تعني:",
+          "choices": [
+            "اتحادهما",
+            "لا حل",
+            "تقاطع مجموعتي الحل",
+            "حلا واحدا فقط"
+          ],
+          "answer": 2,
+          "explain": "الجزء المشترك.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9b3",
+          "type": "mcq",
+          "body": "حل المتباينة س + 1 ≤ 3 هو:",
+          "choices": [
+            "س ≥ 2",
+            "س < 3",
+            "س ≤ 2",
+            "س ≤ 4"
+          ],
+          "answer": 2,
+          "explain": "بطرح 1 من الطرفين.",
+          "difficulty": 2
+        },
+        {
+          "id": "jqma9b4",
+          "type": "tf",
+          "body": "المتباينة المركبة المربوطة بكلمة \"أو\" تعني تقاطع الحلين.",
+          "answer": false,
+          "explain": "تعني اتحادهما.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-ineq2var",
+      "lessonId": "jo-les-ma9-ineq2var",
+      "topicId": "jo-top-ma9-s1-u1",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: تمثيل المتباينات الخطية بمتغيرين بيانيا",
+      "questions": [
+        {
+          "id": "jqma9c1",
+          "type": "mcq",
+          "body": "يكون الخط الحدودي متقطعا عند الإشارة:",
+          "choices": [
+            "< أو >",
+            "≤ أو ≥",
+            "≥ فقط",
+            "="
+          ],
+          "answer": 0,
+          "explain": "نقاط الخط لا تنتمي للحل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9c2",
+          "type": "mcq",
+          "body": "أسهل نقطة اختبار غالبا هي:",
+          "choices": [
+            "(0، 0)",
+            "(2، 2)",
+            "(0، 1)",
+            "(1، 1)"
+          ],
+          "answer": 0,
+          "explain": "ما لم تقع على الخط.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9c3",
+          "type": "mcq",
+          "body": "إذا حققت نقطة الاختبار المتباينة نظلل:",
+          "choices": [
+            "الجهة التي تقع فيها",
+            "الخط فقط",
+            "الجهة الأخرى",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "لأن كل نقاطها حلول.",
+          "difficulty": 2
+        },
+        {
+          "id": "jqma9c4",
+          "type": "tf",
+          "body": "كل نقطة في منطقة الحل تحقق المتباينة.",
+          "answer": true,
+          "explain": "هذا تعريف منطقة الحل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-functions",
+      "lessonId": "jo-les-ma9-functions",
+      "topicId": "jo-top-ma9-s1-u2",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: الاقترانات",
+      "questions": [
+        {
+          "id": "jqma9d1",
+          "type": "mcq",
+          "body": "شرط كون العلاقة اقترانا:",
+          "choices": [
+            "كل مخرج له مدخلان",
+            "لا يوجد مخرجات",
+            "كل مدخل له مخرج واحد فقط",
+            "المجال يساوي المدى"
+          ],
+          "answer": 2,
+          "explain": "تعريف الاقتران.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9d2",
+          "type": "mcq",
+          "body": "إذا كان ق(س) = س² فإن ق(2) تساوي:",
+          "choices": [
+            "2",
+            "8",
+            "6",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 2² = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9d3",
+          "type": "mcq",
+          "body": "اختبار الخط الرأسي يكشف:",
+          "choices": [
+            "صفر الاقتران",
+            "مجال الاقتران",
+            "مدى الاقتران",
+            "كون المنحنى اقترانا"
+          ],
+          "answer": 3,
+          "explain": "خط رأسي يقطع المنحنى بنقطة واحدة على الأكثر.",
+          "difficulty": 2
+        },
+        {
+          "id": "jqma9d4",
+          "type": "tf",
+          "body": "المدى هو مجموعة المدخلات.",
+          "answer": false,
+          "explain": "المدى مجموعة المخرجات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-graphs",
+      "lessonId": "jo-les-ma9-graphs",
+      "topicId": "jo-top-ma9-s1-u2",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: تفسير التمثيلات البيانية",
+      "questions": [
+        {
+          "id": "jqma9e1",
+          "type": "mcq",
+          "body": "الجزء الأفقي في المنحنى يدل على:",
+          "choices": [
+            "تسارعها",
+            "زيادتها",
+            "نقصانها",
+            "ثبات القيمة"
+          ],
+          "answer": 3,
+          "explain": "لا تغير مع الزمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9e2",
+          "type": "mcq",
+          "body": "أعلى نقطة في المنحنى هي:",
+          "choices": [
+            "نقطة النهاية",
+            "القيمة الصغرى",
+            "نقطة البداية",
+            "القيمة العظمى"
+          ],
+          "answer": 3,
+          "explain": "أكبر قيمة للكمية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9e3",
+          "type": "mcq",
+          "body": "إذا كان المنحنى متناقصا فإن الكمية:",
+          "choices": [
+            "تختفي",
+            "تتناقص",
+            "تثبت",
+            "تتزايد"
+          ],
+          "answer": 1,
+          "explain": "تنخفض مع مرور الزمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9e4",
+          "type": "tf",
+          "body": "المنحنى المتزايد يدل على نقصان الكمية.",
+          "answer": false,
+          "explain": "يدل على زيادتها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-quadratic",
+      "lessonId": "jo-les-ma9-quadratic",
+      "topicId": "jo-top-ma9-s1-u2",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: الاقتران التربيعي",
+      "questions": [
+        {
+          "id": "jqma9f1",
+          "type": "mcq",
+          "body": "منحنى الاقتران التربيعي يسمى:",
+          "choices": [
+            "قطعا مكافئا",
+            "قطعا زائدا",
+            "دائرة",
+            "خطا مستقيما"
+          ],
+          "answer": 0,
+          "explain": "شكل حرف U أو مقلوبه.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9f2",
+          "type": "mcq",
+          "body": "إذا كان أ > 0 فإن القطع المكافئ يفتح:",
+          "choices": [
+            "إلى اليسار",
+            "إلى الأعلى",
+            "إلى الأسفل",
+            "إلى اليمين"
+          ],
+          "answer": 1,
+          "explain": "وله قيمة صغرى.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9f3",
+          "type": "mcq",
+          "body": "محور تماثل ق(س) = س² − 4س هو:",
+          "choices": [
+            "س = 2",
+            "س = 0",
+            "س = 4",
+            "س = −2"
+          ],
+          "answer": 0,
+          "explain": "−(−4)/(2×1) = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "jqma9f4",
+          "type": "tf",
+          "body": "يقع الرأس على محور التماثل.",
+          "answer": true,
+          "explain": "محور التماثل يمر بالرأس.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-transform",
+      "lessonId": "jo-les-ma9-transform",
+      "topicId": "jo-top-ma9-s1-u2",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: التحويلات الهندسية للاقترانات التربيعية",
+      "questions": [
+        {
+          "id": "jqma9g1",
+          "type": "mcq",
+          "body": "ق(س) = س² + 3 يزاح عن منحنى س²:",
+          "choices": [
+            "3 وحدات إلى الأعلى",
+            "3 وحدات لليمين",
+            "لا يزاح",
+            "3 وحدات للأسفل"
+          ],
+          "answer": 0,
+          "explain": "إزاحة رأسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9g2",
+          "type": "mcq",
+          "body": "رأس الاقتران ق(س) = (س + 1)² − 4 هو:",
+          "choices": [
+            "(4، −1)",
+            "(1، −4)",
+            "(−1، −4)",
+            "(−1، 4)"
+          ],
+          "answer": 2,
+          "explain": "هـ = −1 وك = −4.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9g3",
+          "type": "mcq",
+          "body": "يحدث الانعكاس حول محور س عندما:",
+          "choices": [
+            "يكون ب = 0",
+            "تكون ك موجبة",
+            "تكون أ سالبة",
+            "تكون هـ سالبة"
+          ],
+          "answer": 2,
+          "explain": "مثل ق(س) = −س².",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9g4",
+          "type": "tf",
+          "body": "في الصيغة القياسية يكون الرأس (هـ، ك).",
+          "answer": true,
+          "explain": "مباشرة من الصيغة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-solvegraph",
+      "lessonId": "jo-les-ma9-solvegraph",
+      "topicId": "jo-top-ma9-s1-u3",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: حل المعادلات التربيعية بيانيا",
+      "questions": [
+        {
+          "id": "jqma9h1",
+          "type": "mcq",
+          "body": "حلول المعادلة التربيعية بيانيا هي:",
+          "choices": [
+            "محور التماثل",
+            "رأس المنحنى",
+            "مقاطع المنحنى على محور س",
+            "مقطع محور ص"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: مقاطع المنحنى على محور س. الجذور.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9h2",
+          "type": "mcq",
+          "body": "إذا لم يتقاطع المنحنى مع محور س فعدد الحلول الحقيقية:",
+          "choices": [
+            "صفر",
+            "واحد",
+            "ثلاثة",
+            "اثنان"
+          ],
+          "answer": 0,
+          "explain": "لا جذور حقيقية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9h3",
+          "type": "mcq",
+          "body": "تلامس المنحنى لمحور س في نقطة واحدة يعني:",
+          "choices": [
+            "لا حل",
+            "حلا مكررا",
+            "حلين مختلفين",
+            "ثلاثة حلول"
+          ],
+          "answer": 1,
+          "explain": "جذر واحد متكرر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9h4",
+          "type": "tf",
+          "body": "يمكن أن يكون للمعادلة التربيعية حلان حقيقيان مختلفان.",
+          "answer": true,
+          "explain": "عندما يقطع المنحنى محور س في نقطتين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-solvefactor",
+      "lessonId": "jo-les-ma9-solvefactor",
+      "topicId": "jo-top-ma9-s1-u3",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: حل المعادلات التربيعية بالتحليل",
+      "questions": [
+        {
+          "id": "jqma9i1",
+          "type": "mcq",
+          "body": "حل المعادلة س² − 5س + 6 = 0 هو:",
+          "choices": [
+            "س = −2 أو س = −3",
+            "س = 2 أو س = 3",
+            "س = 1 أو س = 6",
+            "س = −1 أو س = −6"
+          ],
+          "answer": 1,
+          "explain": "(س − 2)(س − 3) = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9i2",
+          "type": "mcq",
+          "body": "تحليل س² − 9 هو:",
+          "choices": [
+            "(س − 3)(س + 3)",
+            "(س + 3)²",
+            "س(س − 9)",
+            "(س − 3)²"
+          ],
+          "answer": 0,
+          "explain": "فرق بين مربعين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9i3",
+          "type": "mcq",
+          "body": "خاصية الضرب الصفري تنص على أنه إذا كان أ × ب = 0 فإن:",
+          "choices": [
+            "أ + ب = 0",
+            "أ = 0 أو ب = 0",
+            "أ = ب",
+            "أ × ب = 1"
+          ],
+          "answer": 1,
+          "explain": "أحد العاملين صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9i4",
+          "type": "tf",
+          "body": "س² + 5س + 6 = (س + 2)(س + 3).",
+          "answer": true,
+          "explain": "2 × 3 = 6 و 2 + 3 = 5.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-solvesquare",
+      "lessonId": "jo-les-ma9-solvesquare",
+      "topicId": "jo-top-ma9-s1-u3",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: حل المعادلات التربيعية بإكمال المربع",
+      "questions": [
+        {
+          "id": "jqma9j1",
+          "type": "mcq",
+          "body": "لإكمال مربع س² + 8س نضيف:",
+          "choices": [
+            "64",
+            "4",
+            "16",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "نصف 8 هو 4 ومربعه 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9j2",
+          "type": "mcq",
+          "body": "بعد إكمال المربع نأخذ للطرفين:",
+          "choices": [
+            "الجذر التربيعي مع ±",
+            "اللوجاريتم",
+            "التربيع",
+            "القسمة على 2"
+          ],
+          "answer": 0,
+          "explain": "س + م = ±√ن.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9j3",
+          "type": "mcq",
+          "body": "س² + 6س + 9 يساوي:",
+          "choices": [
+            "(س + 3)²",
+            "(س + 9)²",
+            "(س + 6)²",
+            "(س − 3)²"
+          ],
+          "answer": 0,
+          "explain": "مربع كامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9j4",
+          "type": "tf",
+          "body": "لإكمال المربع نضيف مربع معامل س كاملا.",
+          "answer": false,
+          "explain": "نضيف مربع نصفه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-solveformula",
+      "lessonId": "jo-les-ma9-solveformula",
+      "topicId": "jo-top-ma9-s1-u3",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: حل المعادلات التربيعية باستعمال القانون العام",
+      "questions": [
+        {
+          "id": "jqma9k1",
+          "type": "mcq",
+          "body": "المميز للمعادلة أس² + بس + ج = 0 هو:",
+          "choices": [
+            "4أج − ب²",
+            "ب² − 4أج",
+            "ب² + 4أج",
+            "أ² − 4بج"
+          ],
+          "answer": 1,
+          "explain": "تحت الجذر في القانون العام.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9k2",
+          "type": "mcq",
+          "body": "إذا كان المميز سالبا فعدد الحلول الحقيقية:",
+          "choices": [
+            "اثنان",
+            "لا نهائي",
+            "واحد",
+            "صفر"
+          ],
+          "answer": 3,
+          "explain": "لا جذر حقيقي لعدد سالب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9k3",
+          "type": "mcq",
+          "body": "إذا كان المميز يساوي صفرا فالحل:",
+          "choices": [
+            "حلان مختلفان",
+            "مكرر",
+            "لا حل",
+            "غير معرف"
+          ],
+          "answer": 1,
+          "explain": "جذر واحد متكرر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9k4",
+          "type": "tf",
+          "body": "القانون العام يحل كل معادلة تربيعية.",
+          "answer": true,
+          "explain": "لأي قيم أ و ب و ج مع أ ≠ 0.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-distance",
+      "lessonId": "jo-les-ma9-distance",
+      "topicId": "jo-top-ma9-s1-u4",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: المسافة في المستوى الإحداثي",
+      "questions": [
+        {
+          "id": "jqma9l1",
+          "type": "mcq",
+          "body": "المسافة بين النقطتين (0، 0) و (3، 4) تساوي:",
+          "choices": [
+            "5",
+            "7",
+            "12",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "√(9 + 16) = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9l2",
+          "type": "mcq",
+          "body": "نقطة منتصف القطعة بين (0، 0) و (4، 6) هي:",
+          "choices": [
+            "(3، 2)",
+            "(2، 3)",
+            "(2، 6)",
+            "(4، 6)"
+          ],
+          "answer": 1,
+          "explain": "متوسط الإحداثيين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9l3",
+          "type": "mcq",
+          "body": "يعتمد قانون المسافة بين نقطتين على:",
+          "choices": [
+            "حجم الأسطوانة",
+            "مساحة الدائرة",
+            "نظرية فيثاغورس",
+            "قانون الجيب"
+          ],
+          "answer": 2,
+          "explain": "الوتر في مثلث قائم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9l4",
+          "type": "tf",
+          "body": "نقطة المنتصف إحداثياتها متوسط إحداثيات الطرفين.",
+          "answer": true,
+          "explain": "للمحورين س و ص.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma9-pointline",
+      "lessonId": "jo-les-ma9-pointline",
+      "topicId": "jo-top-ma9-s1-u4",
+      "subjectId": "jo-subj-g9-math",
+      "title": "اختبار: البعد بين نقطة ومستقيم",
+      "questions": [
+        {
+          "id": "jqma9m1",
+          "type": "mcq",
+          "body": "بعد النقطة (0، 0) عن المستقيم 3س + 4ص − 10 = 0 يساوي:",
+          "choices": [
+            "4",
+            "5",
+            "2",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "|−10| / √(9 + 16) = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9m2",
+          "type": "mcq",
+          "body": "البعد بين نقطة ومستقيم هو:",
+          "choices": [
+            "أقصر مسافة عمودية بينهما",
+            "أي قطعة تصل بينهما",
+            "نصف المسافة دائما",
+            "أطول مسافة"
+          ],
+          "answer": 0,
+          "explain": "طول العمود.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9m3",
+          "type": "mcq",
+          "body": "المقام في قانون البعد بين نقطة ومستقيم هو:",
+          "choices": [
+            "√(أ² + ب²)",
+            "√(أ² − ب²)",
+            "أ² + ب²",
+            "|ج|"
+          ],
+          "answer": 0,
+          "explain": "من معاملي س و ص.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma9m4",
+          "type": "tf",
+          "body": "البعد بين مستقيمين متوازيين يتغير من نقطة إلى أخرى.",
+          "answer": false,
+          "explain": "ثابت على طول المستقيم.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
