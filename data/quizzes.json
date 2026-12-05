@@ -316294,6 +316294,408 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-twjc-wood",
+      "lessonId": "les-twjc-wood",
+      "topicId": "top-twjc-basics",
+      "subjectId": "subj-twj-carpentry",
+      "title": "اختبار: أنواع الأخشاب وخصائصها",
+      "questions": [
+        {
+          "id": "twc506-wood-1",
+          "type": "mcq",
+          "body": "الخشب المصنع من ألياف مضغوطة:",
+          "choices": [
+            "MDF",
+            "الجوز",
+            "الزان",
+            "السنديان"
+          ],
+          "answer": 0,
+          "explain": "يصنع من ألياف الخشب.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-wood-2",
+          "type": "mcq",
+          "body": "يجفف الخشب قبل الاستعمال لأن الرطوبة:",
+          "choices": [
+            "تقوي لونه",
+            "تغير أبعاده",
+            "تزيد صلابته",
+            "تمنع التلف"
+          ],
+          "answer": 1,
+          "explain": "يتمدد ويتقلص.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-wood-3",
+          "type": "mcq",
+          "body": "من الأخشاب اللينة:",
+          "choices": [
+            "الجوز",
+            "السنديان",
+            "الصنوبر",
+            "الزان"
+          ],
+          "answer": 2,
+          "explain": "من الصنوبريات.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-wood-4",
+          "type": "tf",
+          "body": "الخشب الصلب غالبًا أمتن وأغلى من اللين.",
+          "answer": true,
+          "explain": "لكثافته الأعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-wood-5",
+          "type": "tf",
+          "body": "الرطوبة لا تؤثر على أبعاد الخشب.",
+          "answer": false,
+          "explain": "يتمدد ويتقلص.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjc-tools",
+      "lessonId": "les-twjc-tools",
+      "topicId": "top-twjc-basics",
+      "subjectId": "subj-twj-carpentry",
+      "title": "اختبار: أدوات القياس والقص اليدوية",
+      "questions": [
+        {
+          "id": "twc506-tools-1",
+          "type": "mcq",
+          "body": "أداة لفحص التعامد:",
+          "choices": [
+            "الأزميل",
+            "الفارة",
+            "المطرقة",
+            "الزاوية القائمة"
+          ],
+          "answer": 3,
+          "explain": "تظهر 90 درجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-tools-2",
+          "type": "mcq",
+          "body": "تثبت القطعة أثناء القص بـ:",
+          "choices": [
+            "الملزمة",
+            "اليد فقط",
+            "القدم",
+            "الأسنان"
+          ],
+          "answer": 0,
+          "explain": "للسلامة والدقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-tools-3",
+          "type": "mcq",
+          "body": "منشار القطع الدقيق:",
+          "choices": [
+            "المنشار الطولي الكبير",
+            "منشار الظهر",
+            "المطرقة",
+            "المبرد الخشن"
+          ],
+          "answer": 1,
+          "explain": "أسنانه ناعمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-tools-4",
+          "type": "tf",
+          "body": "تحفظ الأدوات حادة لتقليل الجهد وزيادة الأمان.",
+          "answer": true,
+          "explain": "الحادة أقل انزلاقًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-tools-5",
+          "type": "tf",
+          "body": "يقص الخشب بالمنشار قرب اليد المسندة للقطعة.",
+          "answer": false,
+          "explain": "يقص بعيدًا عنها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjc-joints",
+      "lessonId": "les-twjc-joints",
+      "topicId": "top-twjc-basics",
+      "subjectId": "subj-twj-carpentry",
+      "title": "اختبار: الوصلات الخشبية",
+      "questions": [
+        {
+          "id": "twc506-joints-1",
+          "type": "mcq",
+          "body": "وصلة مناسبة للأدراج:",
+          "choices": [
+            "وصلة تلاصق فقط",
+            "مسمار واحد",
+            "ذيل الحمامة",
+            "دبوس"
+          ],
+          "answer": 2,
+          "explain": "تشابكها يقاوم السحب.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-joints-2",
+          "type": "mcq",
+          "body": "يزيد قوة الوصلة:",
+          "choices": [
+            "الغراء دون تثبيت",
+            "جفاف الغراء فقط",
+            "تأخير التجفيف",
+            "الغراء مع التثبيت"
+          ],
+          "answer": 3,
+          "explain": "يحتاج ضغطًا حتى يجف.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-joints-3",
+          "type": "mcq",
+          "body": "الاعتماد على المسامير وحدها في الأحمال الكبيرة:",
+          "choices": [
+            "غير مناسب",
+            "أفضل دائمًا",
+            "يقوي الخشب",
+            "مطلوب"
+          ],
+          "answer": 0,
+          "explain": "قد تنفلت المسامير وتضعف الخشب.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-joints-4",
+          "type": "tf",
+          "body": "تختار الوصلة بحسب الحمل والمظهر.",
+          "answer": true,
+          "explain": "لكل غرض نوع وصلة مناسب.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-joints-5",
+          "type": "tf",
+          "body": "وصلة ذيل الحمامة تستعمل أساسًا لتثبيت الزجاج.",
+          "answer": false,
+          "explain": "تستعمل للأدراج.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjc-finish",
+      "lessonId": "les-twjc-finish",
+      "topicId": "top-twjc-basics",
+      "subjectId": "subj-twj-carpentry",
+      "title": "اختبار: التشطيب والدهان",
+      "questions": [
+        {
+          "id": "twc506-finish-1",
+          "type": "mcq",
+          "body": "تصنفر بالتدرج من:",
+          "choices": [
+            "الناعم إلى الخشن",
+            "الخشن إلى الناعم",
+            "أي ترتيب",
+            "الناعم فقط"
+          ],
+          "answer": 1,
+          "explain": "لإزالة الخدوش تدريجيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-finish-2",
+          "type": "mcq",
+          "body": "نضع الدهان في:",
+          "choices": [
+            "طبقة سميكة واحدة",
+            "طبقة بلا تجفيف",
+            "طبقات رقيقة",
+            "دون تنظيف"
+          ],
+          "answer": 2,
+          "explain": "تجف جيدًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-finish-3",
+          "type": "mcq",
+          "body": "سبب التهوية عند الدهان:",
+          "choices": [
+            "زيادة اللمعان",
+            "تقوية اللون",
+            "لا سبب",
+            "أبخرة ضارة"
+          ],
+          "answer": 3,
+          "explain": "المذيبات ضارة بالصحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-finish-4",
+          "type": "tf",
+          "body": "تصنفر القطعة باتجاه ألياف الخشب.",
+          "answer": true,
+          "explain": "لتجنب الخدوش المعاكسة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twc506-finish-5",
+          "type": "tf",
+          "body": "نبدأ التشطيب بوضع الورنيش دون صنفرة.",
+          "answer": false,
+          "explain": "تسبق الصنفرة الدهان.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ossx-privilege",
+      "lessonId": "les-ossx-privilege",
+      "topicId": "top-ossx-1",
+      "subjectId": "subj-ossec-ucas",
+      "title": "اختبار: أقل الصلاحيات وأذونات الملفات في لينكس",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "قيمة الإذن rwx:",
+          "choices": [
+            "7",
+            "6",
+            "5",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 4+2+1.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "الوضع 644 يعني للآخرين:",
+          "choices": [
+            "قراءة فقط",
+            "قراءة وكتابة",
+            "تنفيذ",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "الرقم الأخير 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "وضع مناسب لمفتاح خاص:",
+          "choices": [
+            "600",
+            "777",
+            "666",
+            "755"
+          ],
+          "answer": 0,
+          "explain": "للمالك فقط قراءة وكتابة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "777 يتفق مع مبدأ أقل الصلاحيات.",
+          "answer": false,
+          "explain": "يعطي الجميع كل الصلاحيات.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح أقل الصلاحيات وأذونات لينكس.",
+          "modelAnswer": "NIST؛ حد أدنى؛ مالك ومجموعة وآخرون؛ rwx؛ 4-2-1؛ 7؛ 6؛ 644؛ 755؛ 600؛ 777؛ حساب 512؛ محاذير؛ والقاعدة.",
+          "explain": "4 و2 و1 و600 للأسرار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ossx-hardening",
+      "lessonId": "les-ossx-hardening",
+      "topicId": "top-ossx-1",
+      "subjectId": "subj-ossec-ucas",
+      "title": "اختبار: تقوية النظام: الحسابات والتحديثات والتسجيل",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "نسبة تقليل الخدمات إذا أوقف 12 من 30:",
+          "choices": [
+            "40%",
+            "12%",
+            "30%",
+            "60%"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 12 ÷ 30.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "أحداث يومية عند 5,000 في الساعة:",
+          "choices": [
+            "120,000",
+            "5,000",
+            "24,000",
+            "12,000"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 5,000 × 24.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "الأفضل للعمل اليومي:",
+          "choices": [
+            "حساب عادي",
+            "حساب إداري دائماً",
+            "حساب مشترك",
+            "بلا حساب"
+          ],
+          "answer": 0,
+          "explain": "مع حساب إداري للمهام الإدارية.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "يطبق تغيير الإعدادات مباشرة على نظام إنتاج دون اختبار.",
+          "answer": false,
+          "explain": "يلزم اختبار وجدولة صيانة ونسخة احتياطية.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح تقوية النظام.",
+          "modelAnswer": "تعريف؛ سطح تعرض؛ تحديثات؛ إزالة خدمات؛ حسابات؛ تسجيل؛ نسخ احتياطية؛ تشفير؛ حساب 40%؛ حساب 120,000؛ فصل واجبات؛ محاذير؛ والقاعدة.",
+          "explain": "إزالة وتحديث وتقييد وتسجيل.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
