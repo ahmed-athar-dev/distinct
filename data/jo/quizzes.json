@@ -36107,6 +36107,655 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-ph11b-coulomb",
+      "lessonId": "jo-les-ph11b-coulomb",
+      "topicId": "jo-top-ph11-s2-u3",
+      "subjectId": "jo-subj-g11-physics",
+      "title": "اختبار: الشحنة الكهربائية وقانون كولوم",
+      "questions": [
+        {
+          "id": "jqph11b-a1",
+          "type": "mcq",
+          "body": "الشحنتان المتشابهتان:",
+          "choices": [
+            "تتنافران",
+            "تتجاذبان",
+            "تتعادلان",
+            "لا تتأثران"
+          ],
+          "answer": 0,
+          "explain": "القاعدة الأساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-a2",
+          "type": "mcq",
+          "body": "إذا تضاعفت المسافة بين شحنتين فإن القوة:",
+          "choices": [
+            "تتضاعف",
+            "تصبح نصفها",
+            "لا تتغير",
+            "تصبح ربعها"
+          ],
+          "answer": 3,
+          "explain": "الحساب: F ∝ 1/r².",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-a3",
+          "type": "mcq",
+          "body": "قيمة k تقريبًا:",
+          "choices": [
+            "9×10⁹ N·m²/C²",
+            "3×10⁸",
+            "1.6×10⁻¹⁹",
+            "9×10⁻⁹"
+          ],
+          "answer": 0,
+          "explain": "ثابت كولوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-a4",
+          "type": "tf",
+          "body": "الشحنة الكهربائية في المعزول تتولد من العدم.",
+          "answer": false,
+          "explain": "الشحنة محفوظة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph11b-field",
+      "lessonId": "jo-les-ph11b-field",
+      "topicId": "jo-top-ph11-s2-u3",
+      "subjectId": "jo-subj-g11-physics",
+      "title": "اختبار: المجال الكهربائي",
+      "questions": [
+        {
+          "id": "jqph11b-b1",
+          "type": "mcq",
+          "body": "وحدة شدة المجال:",
+          "choices": [
+            "C/N",
+            "J",
+            "N/C",
+            "V·C"
+          ],
+          "answer": 2,
+          "explain": "قوة لكل شحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-b2",
+          "type": "mcq",
+          "body": "اتجاه المجال حول شحنة موجبة:",
+          "choices": [
+            "دائري",
+            "مبتعد عنها",
+            "نحوها",
+            "عمودي دائمًا"
+          ],
+          "answer": 1,
+          "explain": "اتجاه قوة شحنة اختبار موجبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-b3",
+          "type": "mcq",
+          "body": "عند مضاعفة المسافة عن شحنة نقطية يصبح المجال:",
+          "choices": [
+            "ضعفه",
+            "ربعه",
+            "ثابتًا",
+            "نصفه"
+          ],
+          "answer": 1,
+          "explain": "الحساب: E ∝ 1/r².",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-b4",
+          "type": "tf",
+          "body": "يمكن أن تتقاطع خطوط المجال الكهربائي.",
+          "answer": false,
+          "explain": "لأن للمجال اتجاهًا واحدًا عند كل نقطة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph11b-potential",
+      "lessonId": "jo-les-ph11b-potential",
+      "topicId": "jo-top-ph11-s2-u3",
+      "subjectId": "jo-subj-g11-physics",
+      "title": "اختبار: الجهد الكهربائي",
+      "questions": [
+        {
+          "id": "jqph11b-c1",
+          "type": "mcq",
+          "body": "الفولت يساوي:",
+          "choices": [
+            "J·C",
+            "C/J",
+            "J/C",
+            "N/C"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: J/C. تعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-c2",
+          "type": "mcq",
+          "body": "فرق الجهد بين لوحين d=0.02 m وE=500 V/m:",
+          "choices": [
+            "25 V",
+            "0.04 V",
+            "10 V",
+            "1000 V"
+          ],
+          "answer": 2,
+          "explain": "الحساب: E×d.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-c3",
+          "type": "mcq",
+          "body": "الجهد الناتج عن شحنة نقطية كمية:",
+          "choices": [
+            "قياسية",
+            "دائمًا سالبة",
+            "لا يتغير بالمسافة",
+            "متجهة"
+          ],
+          "answer": 0,
+          "explain": "الحساب: V = kQ/r.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-c4",
+          "type": "tf",
+          "body": "الشغل لنقل شحنة q عبر فرق جهد ΔV هو W = qΔV.",
+          "answer": true,
+          "explain": "من تعريف فرق الجهد.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph11b-shm",
+      "lessonId": "jo-les-ph11b-shm",
+      "topicId": "jo-top-ph11-s2-u4",
+      "subjectId": "jo-subj-g11-physics",
+      "title": "اختبار: الحركة التوافقية البسيطة",
+      "questions": [
+        {
+          "id": "jqph11b-d1",
+          "type": "mcq",
+          "body": "التردد يساوي:",
+          "choices": [
+            "T²",
+            "2T",
+            "T",
+            "1/T"
+          ],
+          "answer": 3,
+          "explain": "الحساب: f = 1/T.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-d2",
+          "type": "mcq",
+          "body": "عند زيادة كتلة الجسم المعلق بنابض فإن الزمن الدوري:",
+          "choices": [
+            "لا يتغير",
+            "يقل",
+            "يزداد",
+            "يصبح صفرًا"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: يزداد. T ∝ √m.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-d3",
+          "type": "mcq",
+          "body": "الزمن الدوري للبندول البسيط يعتمد على:",
+          "choices": [
+            "السعة الكبيرة",
+            "الكتلة",
+            "اللون",
+            "الطول وg"
+          ],
+          "answer": 3,
+          "explain": "T = 2π√(L/g).",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-d4",
+          "type": "tf",
+          "body": "القوة المعيدة في الحركة التوافقية البسيطة تعاكس الإزاحة.",
+          "answer": true,
+          "explain": "الحساب: F = −kx.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph11b-standing",
+      "lessonId": "jo-les-ph11b-standing",
+      "topicId": "jo-top-ph11-s2-u4",
+      "subjectId": "jo-subj-g11-physics",
+      "title": "اختبار: التداخل والموجات الموقوفة",
+      "questions": [
+        {
+          "id": "jqph11b-e1",
+          "type": "mcq",
+          "body": "التداخل البناء يحدث عندما تلتقي:",
+          "choices": [
+            "موجة بصمت",
+            "قاع بصفر",
+            "قمة بقاع",
+            "قمة بقمة"
+          ],
+          "answer": 3,
+          "explain": "السعة تزداد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-e2",
+          "type": "mcq",
+          "body": "المسافة بين عقدتين متتاليتين:",
+          "choices": [
+            "λ/4",
+            "λ",
+            "λ/2",
+            "2λ"
+          ],
+          "answer": 2,
+          "explain": "خاصية الموجة الموقوفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-e3",
+          "type": "mcq",
+          "body": "التردد الأساسي لوتر L=1 m وv=200 m/s:",
+          "choices": [
+            "200 Hz",
+            "100 Hz",
+            "400 Hz",
+            "50 Hz"
+          ],
+          "answer": 1,
+          "explain": "الحساب: v/(2L).",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-e4",
+          "type": "tf",
+          "body": "في العقدة تكون الإزاحة أكبر ما يمكن.",
+          "answer": false,
+          "explain": "العقدة إزاحتها صفر والبطن أكبر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph11b-diffraction",
+      "lessonId": "jo-les-ph11b-diffraction",
+      "topicId": "jo-top-ph11-s2-u4",
+      "subjectId": "jo-subj-g11-physics",
+      "title": "اختبار: التداخل والحيود لموجات الضوء",
+      "questions": [
+        {
+          "id": "jqph11b-f1",
+          "type": "mcq",
+          "body": "تجربة الشق المزدوج تدل على أن الضوء:",
+          "choices": [
+            "جسيم فقط",
+            "موجة",
+            "لا يتداخل",
+            "صوتي"
+          ],
+          "answer": 1,
+          "explain": "نمط التداخل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-f2",
+          "type": "mcq",
+          "body": "الفاصل بين أهداب يونغ:",
+          "choices": [
+            "λL/d",
+            "Lλd",
+            "dL/λ",
+            "λd/L"
+          ],
+          "answer": 0,
+          "explain": "الحساب: y = λL/d.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-f3",
+          "type": "mcq",
+          "body": "يكون الحيود أوضح عندما عرض الشق:",
+          "choices": [
+            "يساوي L",
+            "صفر دائمًا",
+            "قريب من الطول الموجي",
+            "أكبر بكثير من λ"
+          ],
+          "answer": 2,
+          "explain": "مقارنة λ بحجم الفتحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph11b-f4",
+          "type": "tf",
+          "body": "الحيود دليل على الطبيعة الموجية.",
+          "answer": true,
+          "explain": "الجسيمات الكلاسيكية لا تحيد هكذا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ch11b-saturated",
+      "lessonId": "jo-les-ch11b-saturated",
+      "topicId": "jo-top-ch11-s2-u3",
+      "subjectId": "jo-subj-g11-chemistry",
+      "title": "اختبار: المركبات الهيدروكربونية المشبعة",
+      "questions": [
+        {
+          "id": "jqch11b-a1",
+          "type": "mcq",
+          "body": "الصيغة العامة للألكانات غير الحلقية:",
+          "choices": [
+            "CₙH₂ₙ₋₂",
+            "CₙH₂ₙ",
+            "CₙH₂ₙ₊₂",
+            "CₙHₙ"
+          ],
+          "answer": 2,
+          "explain": "للألكانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-a2",
+          "type": "mcq",
+          "body": "عدد المتشكلات البنائية للصيغة C₄H₁₀:",
+          "choices": [
+            "4",
+            "1",
+            "3",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "بيوتان وأيزوبيوتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-a3",
+          "type": "mcq",
+          "body": "عدد ذرات الهيدروجين في الإيثان C₂H₆ يوافق الصيغة:",
+          "choices": [
+            "n",
+            "2n−2",
+            "2n",
+            "2n+2"
+          ],
+          "answer": 3,
+          "explain": "الحساب: n=2 فـ 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-a4",
+          "type": "tf",
+          "body": "تتفاعل الألكانات بالاستبدال مع الهالوجينات بوجود الضوء.",
+          "answer": true,
+          "explain": "تفاعل استبدال جذري.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ch11b-unsaturated",
+      "lessonId": "jo-les-ch11b-unsaturated",
+      "topicId": "jo-top-ch11-s2-u3",
+      "subjectId": "jo-subj-g11-chemistry",
+      "title": "اختبار: المركبات الهيدروكربونية غير المشبعة والمركبات الأروماتية",
+      "questions": [
+        {
+          "id": "jqch11b-b1",
+          "type": "mcq",
+          "body": "الصيغة العامة للألكينات:",
+          "choices": [
+            "CₙH₂ₙ₊₂",
+            "CₙH₂ₙ₋₆",
+            "CₙH₂ₙ",
+            "CₙH₂ₙ₋₂"
+          ],
+          "answer": 2,
+          "explain": "رابطة ثنائية واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-b2",
+          "type": "mcq",
+          "body": "التفاعل المميز للألكينات:",
+          "choices": [
+            "الإضافة",
+            "التسامي",
+            "الاستبدال فقط",
+            "التعادل"
+          ],
+          "answer": 0,
+          "explain": "بسبب رابطة π.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-b3",
+          "type": "mcq",
+          "body": "صيغة البنزين:",
+          "choices": [
+            "C₆H₁₂",
+            "C₆H₁₄",
+            "C₆H₁₀",
+            "C₆H₆"
+          ],
+          "answer": 3,
+          "explain": "مركب أروماتي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-b4",
+          "type": "tf",
+          "body": "الألكاينات تحتوي على رابطة ثلاثية.",
+          "answer": true,
+          "explain": "الألكاين يحوي رابطة ثلاثية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ch11b-alcohols",
+      "lessonId": "jo-les-ch11b-alcohols",
+      "topicId": "jo-top-ch11-s2-u4",
+      "subjectId": "jo-subj-g11-chemistry",
+      "title": "اختبار: هاليدات الألكيل والكحولات والإيثرات والأمينات",
+      "questions": [
+        {
+          "id": "jqch11b-c1",
+          "type": "mcq",
+          "body": "المجموعة الوظيفية للكحولات:",
+          "choices": [
+            "–OH",
+            "–X",
+            "–COOH",
+            "–NH₂"
+          ],
+          "answer": 0,
+          "explain": "الهيدروكسيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-c2",
+          "type": "mcq",
+          "body": "يؤكسد الكحول الأولي أولًا إلى:",
+          "choices": [
+            "ألدهيد",
+            "كيتون",
+            "إيثر",
+            "ألكان"
+          ],
+          "answer": 0,
+          "explain": "ثم إلى حمض.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-c3",
+          "type": "mcq",
+          "body": "سبب ارتفاع غليان الكحولات عن الإيثرات المماثلة:",
+          "choices": [
+            "الكتلة فقط",
+            "الروابط الهيدروجينية",
+            "الضغط",
+            "اللون"
+          ],
+          "answer": 1,
+          "explain": "ترتبط عبر OH.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-c4",
+          "type": "tf",
+          "body": "الإيثانول كحول أولي.",
+          "answer": true,
+          "explain": "الكربون الحامل لـ OH مرتبط بكربون واحد.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ch11b-carbonyl",
+      "lessonId": "jo-les-ch11b-carbonyl",
+      "topicId": "jo-top-ch11-s2-u4",
+      "subjectId": "jo-subj-g11-chemistry",
+      "title": "اختبار: مركبات الكربونيل والحموض الكربوكسيلية ومشتقاتها",
+      "questions": [
+        {
+          "id": "jqch11b-d1",
+          "type": "mcq",
+          "body": "المجموعة الوظيفية للحموض الكربوكسيلية:",
+          "choices": [
+            "–COOH",
+            "–OH",
+            "–NH₂",
+            "–CHO"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: –COOH. تعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-d2",
+          "type": "mcq",
+          "body": "ناتج تفاعل الحمض مع الكحول:",
+          "choices": [
+            "ملح فقط",
+            "إستر وماء",
+            "ألدهيد",
+            "ألكان"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: إستر وماء. أسترة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-d3",
+          "type": "mcq",
+          "body": "الألدهيد يختلف عن الكيتون بأن الكربونيل فيه:",
+          "choices": [
+            "غائبة",
+            "حلقية دائمًا",
+            "وسطية",
+            "طرفية"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: طرفية. RCHO.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-d4",
+          "type": "tf",
+          "body": "الإسترات غالبًا ذات روائح فاكهية.",
+          "answer": true,
+          "explain": "مثل إيثانوات الإيثيل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ch11b-polymers",
+      "lessonId": "jo-les-ch11b-polymers",
+      "topicId": "jo-top-ch11-s2-u4",
+      "subjectId": "jo-subj-g11-chemistry",
+      "title": "اختبار: المبلمرات",
+      "questions": [
+        {
+          "id": "jqch11b-e1",
+          "type": "mcq",
+          "body": "مونومر البولي إيثين:",
+          "choices": [
+            "الميثان",
+            "الإيثان",
+            "الإيثين",
+            "البنزين"
+          ],
+          "answer": 2,
+          "explain": "الحساب: CH₂=CH₂.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-e2",
+          "type": "mcq",
+          "body": "بلمرة التكاثف تنتج عادةً جزيئًا صغيرًا مثل:",
+          "choices": [
+            "الميثان",
+            "الأكسجين",
+            "الهيليوم",
+            "الماء"
+          ],
+          "answer": 3,
+          "explain": "يخرج الماء.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-e3",
+          "type": "mcq",
+          "body": "بلمرة الإضافة تحتاج مونومرًا يحوي:",
+          "choices": [
+            "رابطة أحادية فقط",
+            "أيونات",
+            "ذرة نيتروجين فقط",
+            "رابطة ثنائية"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: رابطة ثنائية. لفتح π.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqch11b-e4",
+          "type": "tf",
+          "body": "المبلمرات تتحلل بسرعة في البيئة دائمًا.",
+          "answer": false,
+          "explain": "كثير منها صعب التحلل.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
