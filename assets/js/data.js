@@ -94,6 +94,7 @@ export const getQuizzes    = () => load('quizzes.lite'); // أسئلة مختص�
 export const getQuizzesFull = () => load('quizzes');
 export const getTeachers   = () => load('teachers');
 export const getVideos     = () => load('videos');
+export const getExams      = () => load('exams');
 
 // مساعدات مكتبة الفيديو
 export function allVideos(vid) {

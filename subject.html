@@ -14,7 +14,7 @@
 <main class="container section" id="app"></main>
 <script type="module">
 import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
-import { getCurriculum, getQuizzes, findSubject } from './assets/js/data.js';
+import { getCurriculum, getQuizzes, findSubject, getExams } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 import { buildJourney, nextStep } from './assets/js/journey.js';
 
@@ -104,13 +104,14 @@ if (!found) {
 // امتحانات سابقة: بيانات اختيارية؛ غيابها أو فشل تحميلها يعرض «قريبًا» ولا يظهر أي خطأ
 if (found) {
   let exams = [];
-  try { const r = await fetch('data/exams.json'); if (r.ok) exams = ((await r.json()).subjects || {})[found.subject.id] || []; } catch {}
+  try { exams = ((await getExams()).subjects || {})[found.subject.id] || []; } catch {}
   const safe = u => /^https?:\/\//i.test(u || '') ? u : null;
   const esc = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const termName = t => t === 1 || t === '1' ? 'الفصل الأول' : t === 2 || t === '2' ? 'الفصل الثاني' : 'امتحان شامل';
   const list = exams.filter(e => e && e.title && safe(e.source_url)).sort((a, b) => (b.year || 0) - (a.year || 0));
   app.insertAdjacentHTML('beforeend', `<section id="exams" style="margin-top:28px;scroll-margin-top:80px">
     <h3 style="margin-bottom:12px"><i data-lucide="file-clock"></i> امتحانات سابقة</h3>
+    <p style="margin:-6px 0 12px"><a class="muted small" href="exams.html?subject=${encodeURIComponent(found.subject.id)}">كل الامتحانات مع الفلاتر والجلسة بمؤقت ←</a></p>
     ${list.length ? `<div class="stack">${list.map(e => `<div class="card" style="padding:14px"><div class="between" style="gap:10px;flex-wrap:wrap"><div><strong>${esc(e.title)}</strong><div class="muted small">${esc(e.year || '')} · ${termName(e.term)}</div>${e.note ? `<div class="muted small" style="margin-top:4px;max-width:520px">${esc(e.note)}</div>` : ''}</div><div class="row" style="gap:8px;flex-wrap:wrap"><a class="btn sm ghost" href="${esc(safe(e.source_url))}" target="_blank" rel="noopener"><i data-lucide="file-text"></i> الامتحان</a>${safe(e.solution_url) ? `<a class="btn sm ghost" href="${esc(safe(e.solution_url))}" target="_blank" rel="noopener"><i data-lucide="check-circle-2"></i> الحل الرسمي</a>` : ''}</div></div></div>`).join('')}</div>`
       : `<div class="card" style="text-align:center;padding:24px"><i data-lucide="clock"></i><h3 style="margin:8px 0 4px">قريبًا</h3><p class="muted small" style="margin:0">نجهز الامتحانات السابقة لهذه المادة من مصادر رسمية، وستظهر هنا فور جاهزيتها.</p></div>`}
   </section>`);

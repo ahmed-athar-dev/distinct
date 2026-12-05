@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>امتحانات سابقة — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.xf{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:760px){.xf{grid-template-columns:repeat(4,1fr)}}
+.xf label{min-width:0;display:flex;flex-direction:column;gap:4px;font-size:13px}
+#xtimer{position:fixed;inset-inline:12px;top:70px;z-index:60;display:none}
+</style>
+</head>
+<body>
+<main class="container section">
+  <h2>امتحانات سابقة</h2>
+  <p class="sub" id="sub"></p>
+  <div id="xtimer" class="card" role="timer" style="border-color:var(--indigo-400)">
+    <div class="between" style="gap:10px;flex-wrap:wrap"><div><strong id="xt-title"></strong><div class="muted small">الوقت المتبقي</div></div>
+    <div style="font-size:26px;font-weight:800" id="xt-clock" dir="ltr">00:00</div>
+    <button class="btn sm ghost" id="xt-stop" type="button">إنهاء الجلسة</button></div>
+  </div>
+  <div class="card" style="margin-bottom:14px">
+    <div class="xf">
+      <label>المرحلة<select id="f-stage"></select></label>
+      <label>المادة<select id="f-subject"></select></label>
+      <label>السنة<select id="f-year"></select></label>
+      <label>الفصل<select id="f-term"><option value="">الكل</option><option value="1">الفصل الأول</option><option value="2">الفصل الثاني</option><option value="0">امتحان شامل</option></select></label>
+    </div>
+    <div class="row" style="gap:14px;margin-top:10px;flex-wrap:wrap">
+      <label class="row" style="gap:6px;font-size:14px"><input type="checkbox" id="f-sol"> فيها حل رسمي</label>
+      <label class="row" style="gap:6px;font-size:14px"><input type="checkbox" id="f-q"> فيها أسئلة للتدرب هنا</label>
+      <span class="muted small" id="count" style="margin-inline-start:auto"></span>
+    </div>
+  </div>
+  <div class="stack" id="list"></div>
+  <p class="muted small" style="margin-top:16px">كل امتحان رابط إلى مصدره الرسمي أو المنسوب، ويظهر اسم المصدر على بطاقته. لا نعرض الحل إلا إن كان رسميًا. وإن لم تجد امتحانًا فسيُضاف مع الوقت.</p>
+</main>
+<script type="module">
+import { boot, refreshIcons, toast } from './assets/js/ui.js';
+import { getCurriculum, getExams, getCountry } from './assets/js/data.js';
+import { rowsFrom, termName, applyFilters, facets, practiceQuiz, srcLabel } from './assets/js/exams.js';
+boot('exams.html');
+const $ = id => document.getElementById(id);
+const esc = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const cur = await getCurriculum();
+let data = null; try { data = await getExams(); } catch {}
+const rows = rowsFrom(cur, data);
+const cName = { ps: 'فلسطين', eg: 'مصر', jo: 'الأردن' }[getCountry()] || '';
+$('sub').textContent = `${cName}: امتحانات السنوات السابقة لكل مادة، مع المصدر. غيّر الدولة من الصفحة الرئيسية.`;
+const fc = facets(rows);
+const fill = (id, items, all) => { $(id).innerHTML = `<option value="">${all}</option>` + items.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join(''); };
+fill('f-stage', fc.stages, 'كل المراحل'); fill('f-subject', fc.subjects, 'كل المواد'); fill('f-year', fc.years.map(y => [y, y]), 'كل السنوات');
+const q = new URLSearchParams(location.search);
+if (q.get('subject')) $('f-subject').value = q.get('subject');
+let timerIv = null;
+function stopTimer() { clearInterval(timerIv); timerIv = null; $('xtimer').style.display = 'none'; }
+function startTimer(title, min) {
+  stopTimer(); const end = Date.now() + min * 60000; $('xt-title').textContent = title; $('xtimer').style.display = 'block';
+  const tick = () => { const left = Math.max(0, end - Date.now()), s = Math.round(left / 1000); $('xt-clock').textContent = String(Math.floor(s / 3600)).padStart(2, '0') + ':' + String(Math.floor(s % 3600 / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); if (!left) { stopTimer(); toast('انتهى وقت الامتحان. راجع إجاباتك بصدق.'); } };
+  tick(); timerIv = setInterval(tick, 1000);
+}
+$('xt-stop').addEventListener('click', stopTimer);
+function draw() {
+  const list = applyFilters(rows, { stage: $('f-stage').value, subject: $('f-subject').value, year: $('f-year').value, term: $('f-term').value, solved: $('f-sol').checked, practice: $('f-q').checked });
+  $('count').textContent = list.length ? `${list.length} امتحانًا` : '';
+  $('list').innerHTML = list.length ? list.map((r, k) => { const e = r.exam; return `<div class="card" style="padding:14px">
+    <div class="between" style="gap:10px;flex-wrap:wrap;align-items:flex-start">
+      <div style="min-width:0"><strong>${esc(e.title)}</strong>
+        <div class="muted small" style="margin-top:4px">${esc(r.subjectName)} · ${esc(r.stageName)} · ${esc(e.year || '')} · ${esc(termName(e.term))}${e.duration_min ? ' · ' + esc(e.duration_min) + ' دقيقة' : ''}</div>
+        <div class="muted small">المصدر: ${esc(srcLabel(e))}</div>
+        ${e.note ? `<div class="muted small" style="margin-top:4px">${esc(e.note)}</div>` : ''}</div>
+      <div class="row" style="gap:8px;flex-wrap:wrap">
+        <a class="btn sm" href="${esc(e.source_url)}" target="_blank" rel="noopener"><i data-lucide="file-text"></i> فتح الامتحان</a>
+        ${e.solution_url ? `<a class="btn sm teal" href="${esc(e.solution_url)}" target="_blank" rel="noopener"><i data-lucide="check-circle"></i> الحل الرسمي</a>` : ''}
+        ${Array.isArray(e.questions) && e.questions.length ? `<button class="btn sm" data-practice="${k}" type="button"><i data-lucide="clipboard-check"></i> تدرّب هنا (${e.questions.length} سؤالًا)</button>` : ''}
+        <button class="btn sm ghost" data-timer="${k}" type="button"><i data-lucide="timer"></i> جلسة بمؤقت</button>
+      </div></div></div>`; }).join('')
+    : `<div class="card" style="text-align:center;padding:28px"><i data-lucide="file-clock"></i><h3 style="margin:8px 0 4px">${rows.length ? 'لا نتائج لهذه التصفية' : 'قريبًا'}</h3><p class="muted small" style="margin:0">${rows.length ? 'غيّر المادة أو السنة.' : 'نجهز الامتحانات السابقة لهذه الدولة من مصادر رسمية.'}</p></div>`;
+  $('list').querySelectorAll('[data-timer]').forEach(b => b.addEventListener('click', () => { const r = list[+b.dataset.timer]; startTimer(r.exam.title, r.exam.duration_min || 120); toast('بدأ المؤقت. افتح الامتحان وحلّ على ورقة.'); }));
+  $('list').querySelectorAll('[data-practice]').forEach(b => b.addEventListener('click', () => { const r = list[+b.dataset.practice], pq = practiceQuiz(r); if (!pq) return toast('لا أسئلة صالحة في هذا الامتحان'); sessionStorage.setItem('distinct.customQuiz', JSON.stringify(pq)); location.href = 'quiz.html?quiz=__custom__' + (r.exam.duration_min ? '&timer=' + Math.min(120, r.exam.duration_min) : ''); }));
+  refreshIcons();
+}
+['f-stage', 'f-subject', 'f-year', 'f-term', 'f-sol', 'f-q'].forEach(id => $(id).addEventListener('change', draw));
+draw();
+</script>
+</body>
+</html>
