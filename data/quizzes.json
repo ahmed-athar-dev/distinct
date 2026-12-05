@@ -317567,6 +317567,609 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-cpx-concept",
+      "lessonId": "les-cpx-concept",
+      "topicId": "top-math12-complex",
+      "subjectId": "subj-math",
+      "title": "اختبار: مفهوم العدد المركب وقوى i",
+      "questions": [
+        {
+          "id": "cpx509-concept-1",
+          "type": "mcq",
+          "body": "قيمة i^23 تساوي:",
+          "choices": [
+            "-i",
+            "i",
+            "1",
+            "-1"
+          ],
+          "answer": 0,
+          "explain": "الباقي 3 عند القسمة على 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-concept-2",
+          "type": "mcq",
+          "body": "قيمة i^100:",
+          "choices": [
+            "i",
+            "1",
+            "-1",
+            "-i"
+          ],
+          "answer": 1,
+          "explain": "100 تقبل القسمة على 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-concept-3",
+          "type": "mcq",
+          "body": "الجزء التخيلي للعدد 3 - 5i:",
+          "choices": [
+            "5",
+            "3",
+            "-5",
+            "-3"
+          ],
+          "answer": 2,
+          "explain": "معامل i هو -5.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-concept-4",
+          "type": "tf",
+          "body": "i² = -1.",
+          "answer": true,
+          "explain": "هذا تعريف الوحدة التخيلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-concept-5",
+          "type": "tf",
+          "body": "يتساوى العددان المركبان إذا تساوى جزآهما الحقيقيان فقط.",
+          "answer": false,
+          "explain": "يجب أن يتساوى الجزآن التخيليان أيضًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cpx-ops",
+      "lessonId": "les-cpx-ops",
+      "topicId": "top-math12-complex",
+      "subjectId": "subj-math",
+      "title": "اختبار: الجمع والطرح والضرب",
+      "questions": [
+        {
+          "id": "cpx509-ops-1",
+          "type": "mcq",
+          "body": "ناتج (2+3i) + (1-5i):",
+          "choices": [
+            "3 + 8i",
+            "1 - 2i",
+            "3 + 2i",
+            "3 - 2i"
+          ],
+          "answer": 3,
+          "explain": "نجمع الأجزاء المتناظرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-ops-2",
+          "type": "mcq",
+          "body": "ناتج (2+3i)(1-2i):",
+          "choices": [
+            "8 - i",
+            "2 - 6i",
+            "-4 + i",
+            "8 + i"
+          ],
+          "answer": 0,
+          "explain": "2 - 4i + 3i + 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-ops-3",
+          "type": "mcq",
+          "body": "عند الضرب نستبدل i² بـ:",
+          "choices": [
+            "1",
+            "-1",
+            "i",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "هذا هو تعريف الوحدة التخيلية i.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-ops-4",
+          "type": "tf",
+          "body": "ضرب الأعداد المركبة يتم بالتوزيع مع استبدال i² بـ -1.",
+          "answer": true,
+          "explain": "هكذا نحصل على الصورة a + b i.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-ops-5",
+          "type": "tf",
+          "body": "ناتج i × i يساوي 1.",
+          "answer": false,
+          "explain": "لأن مربع الوحدة التخيلية يساوي -1.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cpx-div",
+      "lessonId": "les-cpx-div",
+      "topicId": "top-math12-complex",
+      "subjectId": "subj-math",
+      "title": "اختبار: المرافق والقسمة",
+      "questions": [
+        {
+          "id": "cpx509-div-1",
+          "type": "mcq",
+          "body": "مرافق 4 - 7i:",
+          "choices": [
+            "-4 + 7i",
+            "-4 - 7i",
+            "4 + 7i",
+            "7 - 4i"
+          ],
+          "answer": 2,
+          "explain": "نعكس إشارة التخيلي فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-div-2",
+          "type": "mcq",
+          "body": "(3+4i)(3-4i) =",
+          "choices": [
+            "7",
+            "-7",
+            "9 - 16i",
+            "25"
+          ],
+          "answer": 3,
+          "explain": "نحسب 9 زائد 16 فيكون الناتج 25.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-div-3",
+          "type": "mcq",
+          "body": "لقسمة عددين مركبين نضرب في:",
+          "choices": [
+            "مرافق المقام",
+            "مرافق البسط فقط",
+            "العدد i",
+            "العدد صفر"
+          ],
+          "answer": 0,
+          "explain": "ليصبح المقام حقيقيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-div-4",
+          "type": "tf",
+          "body": "ضرب عدد مركب في مرافقه ينتج عددًا حقيقيًا.",
+          "answer": true,
+          "explain": "ناتجه a² + b².",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-div-5",
+          "type": "tf",
+          "body": "مرافق 2 + 3i هو -2 - 3i.",
+          "answer": false,
+          "explain": "مرافقه 2 - 3i.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cpx-quad",
+      "lessonId": "les-cpx-quad",
+      "topicId": "top-math12-complex",
+      "subjectId": "subj-math",
+      "title": "اختبار: المعادلات التربيعية والجذور المركبة",
+      "questions": [
+        {
+          "id": "cpx509-quad-1",
+          "type": "mcq",
+          "body": "جذرا x² + 2x + 5 = 0:",
+          "choices": [
+            "1 ± 2i",
+            "-1 ± 2i",
+            "-2 ± 4i",
+            "2 ± i"
+          ],
+          "answer": 1,
+          "explain": "المميز يساوي -16 فالجذور مركبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-quad-2",
+          "type": "mcq",
+          "body": "قيمة √(-9):",
+          "choices": [
+            "-3",
+            "9i",
+            "3i",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "الجذر التربيعي لـ 9 ضرب i.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-quad-3",
+          "type": "mcq",
+          "body": "عندما Δ < 0 يكون للمعادلة:",
+          "choices": [
+            "جذران حقيقيان مختلفان",
+            "جذر حقيقي مكرر",
+            "لا جذور مطلقًا",
+            "جذران مركبان مترافقان"
+          ],
+          "answer": 3,
+          "explain": "لا جذور حقيقية.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-quad-4",
+          "type": "tf",
+          "body": "جذرا معادلة تربيعية حقيقية المعاملات ومميزها سالب يكونان مترافقين.",
+          "answer": true,
+          "explain": "يختلفان في إشارة الجزء التخيلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx509-quad-5",
+          "type": "tf",
+          "body": "معادلة x² + 4 = 0 ليس لها حل في الأعداد المركبة.",
+          "answer": false,
+          "explain": "جذراها 2i و -2i.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjp-parts",
+      "lessonId": "les-twjp-parts",
+      "topicId": "top-twjp-basics",
+      "subjectId": "subj-twj-pcmaint",
+      "title": "اختبار: مكونات الحاسوب الداخلية",
+      "questions": [
+        {
+          "id": "twp510-parts-1",
+          "type": "mcq",
+          "body": "الذاكرة التي تفقد بياناتها عند الإطفاء:",
+          "choices": [
+            "RAM",
+            "SSD",
+            "HDD",
+            "USB"
+          ],
+          "answer": 0,
+          "explain": "ذاكرة مؤقتة متطايرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-parts-2",
+          "type": "mcq",
+          "body": "يحول مزود الطاقة التيار المتناوب إلى:",
+          "choices": [
+            "ضوء",
+            "تيار مستمر",
+            "صوت",
+            "حرارة فقط"
+          ],
+          "answer": 1,
+          "explain": "لتشغيل المكونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-parts-3",
+          "type": "mcq",
+          "body": "تربط المكونات الداخلية:",
+          "choices": [
+            "المروحة",
+            "الفأرة",
+            "اللوحة الأم",
+            "الشاشة"
+          ],
+          "answer": 2,
+          "explain": "هي لوحة الدارة الرئيسة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-parts-4",
+          "type": "tf",
+          "body": "يحتاج المعالج إلى مبرد وعجينة حرارية.",
+          "answer": true,
+          "explain": "لتبديد الحرارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-parts-5",
+          "type": "tf",
+          "body": "ذاكرة RAM تحفظ الملفات بعد إطفاء الجهاز.",
+          "answer": false,
+          "explain": "تفقد محتواها عند الإطفاء.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjp-assemble",
+      "lessonId": "les-twjp-assemble",
+      "topicId": "top-twjp-basics",
+      "subjectId": "subj-twj-pcmaint",
+      "title": "اختبار: التجميع والسلامة الكهروستاتيكية",
+      "questions": [
+        {
+          "id": "twp510-assemble-1",
+          "type": "mcq",
+          "body": "قبل لمس المكونات نفرغ:",
+          "choices": [
+            "الشاشة",
+            "البطارية فقط",
+            "الجهد العالي",
+            "الشحنة الساكنة"
+          ],
+          "answer": 3,
+          "explain": "لحماية الدارات.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-assemble-2",
+          "type": "mcq",
+          "body": "يتجه المعالج عند التركيب بحسب:",
+          "choices": [
+            "موضع الدبوس",
+            "لونه",
+            "حجم العلبة",
+            "الرقم الأخير"
+          ],
+          "answer": 0,
+          "explain": "تحدده علامة الزاوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-assemble-3",
+          "type": "mcq",
+          "body": "تنظيم الأسلاك داخل الصندوق يحسن:",
+          "choices": [
+            "سرعة الإنترنت",
+            "التهوية",
+            "الشاشة",
+            "الصوت"
+          ],
+          "answer": 1,
+          "explain": "يسهل مرور الهواء.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-assemble-4",
+          "type": "tf",
+          "body": "نفصل الجهاز عن الكهرباء قبل فتحه.",
+          "answer": true,
+          "explain": "لتجنب الصعق والتلف.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-assemble-5",
+          "type": "tf",
+          "body": "نثبت البراغي بأقصى قوة ممكنة دائمًا.",
+          "answer": false,
+          "explain": "قد يتلف الإجهاد اللوحة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjp-os",
+      "lessonId": "les-twjp-os",
+      "topicId": "top-twjp-basics",
+      "subjectId": "subj-twj-pcmaint",
+      "title": "اختبار: تثبيت نظام التشغيل والتعريفات",
+      "questions": [
+        {
+          "id": "twp510-os-1",
+          "type": "mcq",
+          "body": "يحدد ترتيب الإقلاع:",
+          "choices": [
+            "المروحة",
+            "الفأرة",
+            "BIOS أو UEFI",
+            "الطابعة"
+          ],
+          "answer": 2,
+          "explain": "يضبط من إعداداته.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-os-2",
+          "type": "mcq",
+          "body": "التعريفات تتيح للنظام:",
+          "choices": [
+            "تغيير الشاشة فقط",
+            "تبريد الجهاز",
+            "طباعة الصور",
+            "التعامل مع العتاد"
+          ],
+          "answer": 3,
+          "explain": "التعريف يعرف النظام بالقطع.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-os-3",
+          "type": "mcq",
+          "body": "يهيأ القرص قبل الاستعمال بنظام ملفات مثل:",
+          "choices": [
+            "NTFS",
+            "HTML",
+            "CSS",
+            "SQL"
+          ],
+          "answer": 0,
+          "explain": "ينظم تخزين الملفات.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-os-4",
+          "type": "tf",
+          "body": "نأخذ نسخة احتياطية قبل تغيير نظام التشغيل.",
+          "answer": true,
+          "explain": "لحماية البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-os-5",
+          "type": "tf",
+          "body": "تثبيت التعريفات غير مهم لعمل بطاقة الشبكة.",
+          "answer": false,
+          "explain": "قد لا تعمل دونها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjp-trouble",
+      "lessonId": "les-twjp-trouble",
+      "topicId": "top-twjp-basics",
+      "subjectId": "subj-twj-pcmaint",
+      "title": "اختبار: تشخيص الأعطال",
+      "questions": [
+        {
+          "id": "twp510-trouble-1",
+          "type": "mcq",
+          "body": "أول خطوة عند عطل بسيط:",
+          "choices": [
+            "تبديل اللوحة الأم",
+            "فحص التوصيلات والكهرباء",
+            "إعادة تثبيت النظام",
+            "رمي الجهاز"
+          ],
+          "answer": 1,
+          "explain": "قد يكون سببه توصيلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-trouble-2",
+          "type": "mcq",
+          "body": "الإغلاق المتكرر مع السخونة يعالج غالبًا بـ:",
+          "choices": [
+            "زيادة الأسلاك",
+            "تغيير الخلفية",
+            "تنظيف المبرد وتجديد العجينة",
+            "فصل الشبكة"
+          ],
+          "answer": 2,
+          "explain": "يخفض حرارة المعالج.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-trouble-3",
+          "type": "mcq",
+          "body": "تدل الصفرات عند البدء على:",
+          "choices": [
+            "نجاح التشغيل",
+            "تحديث النظام",
+            "قطع الإنترنت",
+            "عطل في عتاد معين"
+          ],
+          "answer": 3,
+          "explain": "تفسر بحسب BIOS.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-trouble-4",
+          "type": "tf",
+          "body": "يوثق الفني العطل وطريقة إصلاحه.",
+          "answer": true,
+          "explain": "يفيد في الأعطال المشابهة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-trouble-5",
+          "type": "tf",
+          "body": "نبدأ التشخيص دائمًا بتغيير المعالج.",
+          "answer": false,
+          "explain": "نبدأ بالفحوص البسيطة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjp-maint",
+      "lessonId": "les-twjp-maint",
+      "topicId": "top-twjp-basics",
+      "subjectId": "subj-twj-pcmaint",
+      "title": "اختبار: الصيانة الوقائية والنسخ الاحتياطي",
+      "questions": [
+        {
+          "id": "twp510-maint-1",
+          "type": "mcq",
+          "body": "يحمي من انقطاع الكهرباء المفاجئ:",
+          "choices": [
+            "UPS",
+            "لوحة المفاتيح",
+            "الفأرة",
+            "السماعة"
+          ],
+          "answer": 0,
+          "explain": "يزود الجهاز بالطاقة مؤقتًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-maint-2",
+          "type": "mcq",
+          "body": "ننظف الغبار والجهاز:",
+          "choices": [
+            "موصول",
+            "مفصول عن الكهرباء",
+            "قيد التحميل",
+            "يعمل"
+          ],
+          "answer": 1,
+          "explain": "نفصل الجهاز للسلامة من الصعق.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-maint-3",
+          "type": "mcq",
+          "body": "قاعدة النسخ الاحتياطي:",
+          "choices": [
+            "1-1-1",
+            "5-5-5",
+            "3-2-1",
+            "0-0-1"
+          ],
+          "answer": 2,
+          "explain": "ثلاث نسخ ووسيطان ونسخة خارجية.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-maint-4",
+          "type": "tf",
+          "body": "الصيانة الوقائية تقلل احتمال حدوث الأعطال.",
+          "answer": true,
+          "explain": "تبقي الجهاز نظيفًا ومحدثًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twp510-maint-5",
+          "type": "tf",
+          "body": "النسخ الاحتياطي غير مهم إذا كان الجهاز جديدًا.",
+          "answer": false,
+          "explain": "قد تضيع البيانات بأي عطل.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
