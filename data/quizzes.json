@@ -310606,6 +310606,140 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-netsx-firewall",
+      "lessonId": "les-netsx-firewall",
+      "topicId": "top-netsx-1",
+      "subjectId": "subj-netsec-ucas",
+      "title": "اختبار: جدران الحماية وسياسة الرفض الافتراضي",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "الرفض الافتراضي يعني:",
+          "choices": [
+            "حجب ما لم يسمح به صراحة",
+            "السماح بكل شيء",
+            "حجب كل شيء دائماً",
+            "لا قواعد"
+          ],
+          "answer": 0,
+          "explain": "بحسب تعريف NIST.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "الجدار عديم الحالة:",
+          "choices": [
+            "لا يتتبع حالة التدفقات",
+            "يتتبع كل جلسة",
+            "لا يرشح الحزم",
+            "يشفر البيانات"
+          ],
+          "answer": 0,
+          "explain": "يعمل كترشيح حزم بسيط.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "طلب إلى المنفذ 80 في المثال:",
+          "choices": [
+            "يرفض بالقاعدة الأخيرة",
+            "يسمح",
+            "يشفر",
+            "يحول"
+          ],
+          "answer": 0,
+          "explain": "لم تسمح به قاعدة صراحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "الجدار يغني عن تحديث التطبيقات.",
+          "answer": false,
+          "explain": "لا يحمي من ضعف تطبيق على منفذ مسموح.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح جدران الحماية.",
+          "modelAnswer": "NIST 800-41؛ ترشيح حزم؛ stateless؛ stateful؛ رفض افتراضي؛ ترتيب؛ مثال 443؛ مثال 80؛ سطح كشف 99.995؛ محاذير؛ دفاع متعدد؛ والقاعدة.",
+          "explain": "رفض افتراضي وترتيب قواعد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-netsx-tls",
+      "lessonId": "les-netsx-tls",
+      "topicId": "top-netsx-1",
+      "subjectId": "subj-netsec-ucas",
+      "title": "اختبار: TLS: القناة الآمنة وخصائصها",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "خصائص TLS الأساسية:",
+          "choices": [
+            "مصادقة وسرية وسلامة",
+            "سرعة فقط",
+            "ضغط فقط",
+            "تخزين فقط"
+          ],
+          "answer": 0,
+          "explain": "بحسب RFC 8446.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "ما الذي يحمله TLS؟",
+          "choices": [
+            "حماية البيانات أثناء النقل",
+            "حماية الخادم من كل الثغرات",
+            "حماية الأقراص",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "يحمي النقل لا التخزين.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "إضافة مصافحة رحلتين بزمن 50 ms:",
+          "choices": [
+            "100 ms",
+            "50 ms",
+            "25 ms",
+            "500 ms"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2 × 50.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "تجاهل تحذير الشهادة ممارسة آمنة.",
+          "answer": false,
+          "explain": "قد يعني انتحال هوية الخادم.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح TLS.",
+          "modelAnswer": "قناة آمنة؛ RFC 8446؛ مصادقة؛ سرية؛ سلامة؛ شهادات؛ مفاتيح جلسة؛ متماثل؛ مثال https؛ حساب 100؛ إصدارات حديثة؛ محاذير؛ والقاعدة.",
+          "explain": "مصادقة وسرية وسلامة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
