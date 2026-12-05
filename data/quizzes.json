@@ -329761,6 +329761,207 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-de-more-symbols",
+      "lessonId": "les-de-more-symbols",
+      "topicId": "top-twjde-more",
+      "subjectId": "subj-twj-inddrawel",
+      "title": "اختبار: الرموز الكهربائية",
+      "questions": [
+        {
+          "id": "twjdemore557-more-symbols-1",
+          "type": "mcq",
+          "body": "الرمز في المخطط الكهربائي:",
+          "choices": [
+            "يمثل عنصرًا",
+            "زينة",
+            "لون",
+            "مقياس"
+          ],
+          "answer": 0,
+          "explain": "يسهل القراءة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-symbols-2",
+          "type": "mcq",
+          "body": "عنصر الحماية من التيار الزائد:",
+          "choices": [
+            "المصباح",
+            "المصهر",
+            "المقاومة",
+            "المفتاح"
+          ],
+          "answer": 1,
+          "explain": "ينقطع عند الخطر.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-symbols-3",
+          "type": "mcq",
+          "body": "نرفق مع المخطط:",
+          "choices": [
+            "الصور",
+            "الأسعار",
+            "مفتاح الرموز",
+            "الأسماء"
+          ],
+          "answer": 2,
+          "explain": "لشرح الرموز.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-symbols-4",
+          "type": "tf",
+          "body": "تسهل الرموز الموحدة قراءة المخطط.",
+          "answer": true,
+          "explain": "لغة مشتركة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-symbols-5",
+          "type": "tf",
+          "body": "لا تختلف الرموز أبدًا بين المواصفات.",
+          "answer": false,
+          "explain": "قد تختلف قليلًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-de-more-circuit",
+      "lessonId": "les-de-more-circuit",
+      "topicId": "top-twjde-more",
+      "subjectId": "subj-twj-inddrawel",
+      "title": "اختبار: الدارات البسيطة والتوالي والتوازي",
+      "questions": [
+        {
+          "id": "twjdemore557-more-circuit-1",
+          "type": "mcq",
+          "body": "إذا تعطل مصباح في التوالي:",
+          "choices": [
+            "يستمر الباقي",
+            "يزيد السطوع",
+            "يتضاعف التيار",
+            "تنقطع الدارة"
+          ],
+          "answer": 3,
+          "explain": "مسار واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-circuit-2",
+          "type": "mcq",
+          "body": "في التوازي يتساوى:",
+          "choices": [
+            "الجهد",
+            "التيار دائمًا",
+            "المقاومة دائمًا",
+            "الزمن"
+          ],
+          "answer": 0,
+          "explain": "على الفروع.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-circuit-3",
+          "type": "mcq",
+          "body": "نتتبع الدارة من:",
+          "choices": [
+            "الحمل فقط",
+            "المصدر",
+            "المفتاح فقط",
+            "الأسلاك فقط"
+          ],
+          "answer": 1,
+          "explain": "بداية المسار.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-circuit-4",
+          "type": "tf",
+          "body": "في التوازي يعمل الباقي عند تعطل عنصر.",
+          "answer": true,
+          "explain": "لكل فرع مسار.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-circuit-5",
+          "type": "tf",
+          "body": "دارة التوالي لها مساران.",
+          "answer": false,
+          "explain": "لها مسار واحد.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-de-more-wiring",
+      "lessonId": "les-de-more-wiring",
+      "topicId": "top-twjde-more",
+      "subjectId": "subj-twj-inddrawel",
+      "title": "اختبار: مخططات التمديدات المنزلية",
+      "questions": [
+        {
+          "id": "twjdemore557-more-wiring-1",
+          "type": "mcq",
+          "body": "نوزع الأحمال على:",
+          "choices": [
+            "دارة واحدة",
+            "أسلاك رفيعة فقط",
+            "دارات منفصلة",
+            "لا نوزع"
+          ],
+          "answer": 2,
+          "explain": "للسلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-wiring-2",
+          "type": "mcq",
+          "body": "يرسم أولًا:",
+          "choices": [
+            "الأسعار",
+            "الألوان",
+            "الأسماء",
+            "المخطط المعماري"
+          ],
+          "answer": 3,
+          "explain": "ثم الرموز.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-wiring-3",
+          "type": "mcq",
+          "body": "ينفذ التمديد:",
+          "choices": [
+            "مختص مرخص",
+            "أي شخص",
+            "الطفل",
+            "الجار"
+          ],
+          "answer": 0,
+          "explain": "للأمان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-wiring-4",
+          "type": "tf",
+          "body": "التأريض يزيد السلامة.",
+          "answer": true,
+          "explain": "يحمي من الصعق.",
+          "difficulty": 1
+        },
+        {
+          "id": "twjdemore557-more-wiring-5",
+          "type": "tf",
+          "body": "نضع كل الأحمال على دارة واحدة.",
+          "answer": false,
+          "explain": "نوزعها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
