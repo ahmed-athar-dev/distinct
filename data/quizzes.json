@@ -315088,6 +315088,542 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-phx-elastic",
+      "lessonId": "les-phx-elastic",
+      "topicId": "top-phys-extra",
+      "subjectId": "subj-physics",
+      "title": "اختبار: التصادم المرن وغير المرن: مسائل",
+      "questions": [
+        {
+          "id": "phx503-elastic-1",
+          "type": "mcq",
+          "body": "في كل أنواع التصادم لنظام معزول يحفظ:",
+          "choices": [
+            "الزخم الخطي",
+            "الطاقة الحركية دائمًا",
+            "السرعة",
+            "الكتلة فقط"
+          ],
+          "answer": 0,
+          "explain": "قانون حفظ الزخم عام.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-elastic-2",
+          "type": "mcq",
+          "body": "جسم 2 كغ بسرعة 6 م/ث يلتحم بجسم ساكن 4 كغ، السرعة النهائية:",
+          "choices": [
+            "3 م/ث",
+            "2 م/ث",
+            "6 م/ث",
+            "12 م/ث"
+          ],
+          "answer": 1,
+          "explain": "12 مقسومة على 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-elastic-3",
+          "type": "mcq",
+          "body": "في التصادم المرن:",
+          "choices": [
+            "تضيع طاقة",
+            "يلتحم الجسمان",
+            "تحفظ الطاقة الحركية",
+            "لا يحفظ الزخم"
+          ],
+          "answer": 2,
+          "explain": "هذا تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-elastic-4",
+          "type": "tf",
+          "body": "الطاقة الحركية تقل في التصادم غير المرن.",
+          "answer": true,
+          "explain": "يتحول جزء إلى حرارة وصوت.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-elastic-5",
+          "type": "tf",
+          "body": "الزخم لا يحفظ في التصادم عديم المرونة.",
+          "answer": false,
+          "explain": "يحفظ في كل التصادمات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phx-torque",
+      "lessonId": "les-phx-torque",
+      "topicId": "top-phys-extra",
+      "subjectId": "subj-physics",
+      "title": "اختبار: العزم والقصور الدوراني: مسائل",
+      "questions": [
+        {
+          "id": "phx503-torque-1",
+          "type": "mcq",
+          "body": "عزم قوة 10 N عمودية على ذراع 0.5 m:",
+          "choices": [
+            "20 N.m",
+            "0.05 N.m",
+            "10 N.m",
+            "5 N.m"
+          ],
+          "answer": 3,
+          "explain": "10 ضرب 0.5.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-torque-2",
+          "type": "mcq",
+          "body": "التسارع الزاوي عند τ=5 وI=2:",
+          "choices": [
+            "2.5 rad/s²",
+            "10 rad/s²",
+            "7 rad/s²",
+            "0.4 rad/s²"
+          ],
+          "answer": 0,
+          "explain": "5 مقسومة على 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-torque-3",
+          "type": "mcq",
+          "body": "يعتمد القصور الدوراني على:",
+          "choices": [
+            "اللون",
+            "الكتلة وتوزيعها",
+            "الزمن",
+            "الحرارة"
+          ],
+          "answer": 1,
+          "explain": "ويعتمد على محور الدوران.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-torque-4",
+          "type": "tf",
+          "body": "زيادة الذراع تزيد العزم لقوة ثابتة عمودية.",
+          "answer": true,
+          "explain": "τ يتناسب مع r.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-torque-5",
+          "type": "tf",
+          "body": "القصور الدوراني لا يعتمد على بعد الكتلة عن المحور.",
+          "answer": false,
+          "explain": "يزداد بزيادة البعد.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phx-angmom",
+      "lessonId": "les-phx-angmom",
+      "topicId": "top-phys-extra",
+      "subjectId": "subj-physics",
+      "title": "اختبار: الزخم الزاوي وحفظه",
+      "questions": [
+        {
+          "id": "phx503-angmom-1",
+          "type": "mcq",
+          "body": "عند ضم المتزلجة لذراعيها تزداد:",
+          "choices": [
+            "القصور الدوراني",
+            "الكتلة",
+            "السرعة الزاوية",
+            "الارتفاع"
+          ],
+          "answer": 2,
+          "explain": "ليبقى الزخم الزاوي ثابتًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-angmom-2",
+          "type": "mcq",
+          "body": "إذا قل I إلى النصف بثبات L فإن ω:",
+          "choices": [
+            "تنصف",
+            "لا تتغير",
+            "تصبح صفرًا",
+            "تتضاعف"
+          ],
+          "answer": 3,
+          "explain": "حاصل ضرب I في ω يبقى ثابتًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-angmom-3",
+          "type": "mcq",
+          "body": "يحفظ الزخم الزاوي عندما:",
+          "choices": [
+            "ينعدم العزم الخارجي المحصل",
+            "تزداد الكتلة",
+            "تزداد الحرارة",
+            "يزداد الجهد"
+          ],
+          "answer": 0,
+          "explain": "شرط الحفظ.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-angmom-4",
+          "type": "tf",
+          "body": "الزخم الزاوي L = I ω.",
+          "answer": true,
+          "explain": "هذا تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-angmom-5",
+          "type": "tf",
+          "body": "الزخم الزاوي يتغير دائمًا حتى مع انعدام العزم الخارجي.",
+          "answer": false,
+          "explain": "يبقى ثابتًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phx-resistivity",
+      "lessonId": "les-phx-resistivity",
+      "topicId": "top-phys-extra",
+      "subjectId": "subj-physics",
+      "title": "اختبار: المقاومة النوعية وقانون أوم",
+      "questions": [
+        {
+          "id": "phx503-resistivity-1",
+          "type": "mcq",
+          "body": "إذا ضوعف طول سلك (بثبات المساحة) فإن مقاومته:",
+          "choices": [
+            "تنصف",
+            "تتضاعف",
+            "لا تتغير",
+            "تتربع"
+          ],
+          "answer": 1,
+          "explain": "R تتناسب مع L.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-resistivity-2",
+          "type": "mcq",
+          "body": "إذا ضوعفت مساحة المقطع فإن المقاومة:",
+          "choices": [
+            "تتضاعف",
+            "لا تتغير",
+            "تنصف",
+            "تصبح صفرًا"
+          ],
+          "answer": 2,
+          "explain": "R تتناسب عكسيًا مع A.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-resistivity-3",
+          "type": "mcq",
+          "body": "جهد 12 V ومقاومة 4 Ω يعطيان تيارًا:",
+          "choices": [
+            "48 A",
+            "8 A",
+            "0.33 A",
+            "3 A"
+          ],
+          "answer": 3,
+          "explain": "من قانون أوم I = V/R.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-resistivity-4",
+          "type": "tf",
+          "body": "ترتفع مقاومة الفلز عادة بارتفاع درجة حرارته.",
+          "answer": true,
+          "explain": "تزداد تصادمات الإلكترونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-resistivity-5",
+          "type": "tf",
+          "body": "تزداد مقاومة السلك بزيادة مساحة مقطعه.",
+          "answer": false,
+          "explain": "تقل بزيادة المساحة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phx-kirchhoff",
+      "lessonId": "les-phx-kirchhoff",
+      "topicId": "top-phys-extra",
+      "subjectId": "subj-physics",
+      "title": "اختبار: قاعدتا كيرشوف",
+      "questions": [
+        {
+          "id": "phx503-kirchhoff-1",
+          "type": "mcq",
+          "body": "قاعدة العقدة تعبر عن حفظ:",
+          "choices": [
+            "الشحنة",
+            "الطاقة",
+            "الزخم",
+            "الكتلة"
+          ],
+          "answer": 0,
+          "explain": "ما يدخل يخرج.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-kirchhoff-2",
+          "type": "mcq",
+          "body": "تعبر قاعدة العروة عن حفظ:",
+          "choices": [
+            "الشحنة",
+            "الطاقة",
+            "الزخم الزاوي",
+            "الكتلة"
+          ],
+          "answer": 1,
+          "explain": "المجموع الجبري للجهود صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-kirchhoff-3",
+          "type": "mcq",
+          "body": "يدخل عقدة 5 A ويخرج 2 A، التيار في الفرع الثالث الخارج:",
+          "choices": [
+            "7 A",
+            "2.5 A",
+            "3 A",
+            "10 A"
+          ],
+          "answer": 2,
+          "explain": "التيار الداخل ناقص الخارج الأول.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-kirchhoff-4",
+          "type": "tf",
+          "body": "مجموع التيارات الداخلة إلى عقدة يساوي مجموع الخارجة.",
+          "answer": true,
+          "explain": "حفظ الشحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-kirchhoff-5",
+          "type": "tf",
+          "body": "في العروة المغلقة لا يتحقق حفظ الطاقة.",
+          "answer": false,
+          "explain": "قاعدة العروة تعبر عنه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phx-lorentz",
+      "lessonId": "les-phx-lorentz",
+      "topicId": "top-phys-extra",
+      "subjectId": "subj-physics",
+      "title": "اختبار: القوة المغناطيسية على شحنة متحركة",
+      "questions": [
+        {
+          "id": "phx503-lorentz-1",
+          "type": "mcq",
+          "body": "لا تتأثر بقوة مغناطيسية شحنة:",
+          "choices": [
+            "متحركة عموديًا على B",
+            "سالبة متحركة",
+            "موجبة متحركة",
+            "ساكنة"
+          ],
+          "answer": 3,
+          "explain": "F تتناسب مع v.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-lorentz-2",
+          "type": "mcq",
+          "body": "إذا ضوعفت سرعة الشحنة بثبات الباقي فإن r:",
+          "choices": [
+            "تتضاعف",
+            "تنصف",
+            "لا تتغير",
+            "تتربع"
+          ],
+          "answer": 0,
+          "explain": "r تتناسب مع v.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-lorentz-3",
+          "type": "mcq",
+          "body": "القوة المغناطيسية على الشحنة المتحركة:",
+          "choices": [
+            "موازية للسرعة",
+            "عمودية على السرعة",
+            "موازية للمجال دائمًا",
+            "صفر دائمًا"
+          ],
+          "answer": 1,
+          "explain": "لذلك لا تغير مقدار السرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-lorentz-4",
+          "type": "tf",
+          "body": "القوة المغناطيسية لا تبذل شغلًا على الشحنة المتحركة.",
+          "answer": true,
+          "explain": "لأنها عمودية على الإزاحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-lorentz-5",
+          "type": "tf",
+          "body": "الشحنة المتحركة موازية للمجال تتأثر بأقصى قوة.",
+          "answer": false,
+          "explain": "القوة صفر عندها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phx-wire",
+      "lessonId": "les-phx-wire",
+      "topicId": "top-phys-extra",
+      "subjectId": "subj-physics",
+      "title": "اختبار: القوة على سلك يحمل تيارًا",
+      "questions": [
+        {
+          "id": "phx503-wire-1",
+          "type": "mcq",
+          "body": "سلك 0.5 m يحمل 4 A في مجال 0.2 T عمودي، القوة:",
+          "choices": [
+            "4 N",
+            "0.04 N",
+            "0.4 N",
+            "40 N"
+          ],
+          "answer": 2,
+          "explain": "4 × 0.5 × 0.2.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-wire-2",
+          "type": "mcq",
+          "body": "تكون القوة صفرًا عندما يكون السلك:",
+          "choices": [
+            "عموديًا على المجال",
+            "مائلًا 45 درجة",
+            "متحركًا",
+            "موازيًا للمجال"
+          ],
+          "answer": 3,
+          "explain": "sin صفر يساوي صفرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-wire-3",
+          "type": "mcq",
+          "body": "يعمل المحرك الكهربائي بمبدأ:",
+          "choices": [
+            "القوة على تيار في مجال",
+            "الحث الذاتي",
+            "التصادم",
+            "الحمل"
+          ],
+          "answer": 0,
+          "explain": "يدور ملف بتأثير العزم.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-wire-4",
+          "type": "tf",
+          "body": "زيادة التيار تزيد القوة على السلك بثبات الباقي.",
+          "answer": true,
+          "explain": "F تتناسب مع I.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-wire-5",
+          "type": "tf",
+          "body": "تتناسب القوة على السلك عكسيًا مع طوله.",
+          "answer": false,
+          "explain": "تتناسب طرديًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phx-faraday",
+      "lessonId": "les-phx-faraday",
+      "topicId": "top-phys-extra",
+      "subjectId": "subj-physics",
+      "title": "اختبار: قانونا فاراداي ولنز",
+      "questions": [
+        {
+          "id": "phx503-faraday-1",
+          "type": "mcq",
+          "body": "سلك 0.5 m بسرعة 4 m/s في مجال 0.2 T، ε تساوي:",
+          "choices": [
+            "4 V",
+            "0.4 V",
+            "0.04 V",
+            "40 V"
+          ],
+          "answer": 1,
+          "explain": "ε = B L v للسلك المتحرك عموديًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-faraday-2",
+          "type": "mcq",
+          "body": "يتولد تيار حثي عند:",
+          "choices": [
+            "ثبات التدفق",
+            "غياب المجال دائمًا",
+            "تغير التدفق المغناطيسي",
+            "ثبات الملف في مجال ثابت"
+          ],
+          "answer": 2,
+          "explain": "التغير هو السبب.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-faraday-3",
+          "type": "mcq",
+          "body": "قانون لنز يخص:",
+          "choices": [
+            "مقدار الكتلة",
+            "درجة الحرارة",
+            "ضغط الغاز",
+            "اتجاه التيار الحثي"
+          ],
+          "answer": 3,
+          "explain": "يقاوم التغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-faraday-4",
+          "type": "tf",
+          "body": "إشارة السالب في قانون فاراداي تعبر عن قانون لنز.",
+          "answer": true,
+          "explain": "التيار يقاوم التغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "phx503-faraday-5",
+          "type": "tf",
+          "body": "لا يتولد تيار حثي عند تغير التدفق خلال ملف مغلق.",
+          "answer": false,
+          "explain": "يتولد تيار حثي.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
