@@ -33629,6 +33629,1068 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-dg13-u1-l1",
+      "lessonId": "jo-les-dg13-u1-l1",
+      "topicId": "jo-top-dg13-s1-u1",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما دورة حياة تطوير النظام (SDLC) ومراحلها ونماذجها؟",
+      "questions": [
+        {
+          "id": "jqdg13a1",
+          "type": "mcq",
+          "body": "بعد تحليل المتطلبات تأتي مرحلة:",
+          "choices": [
+            "التقاعد",
+            "التصميم",
+            "النشر",
+            "الصيانة"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: التصميم. ترتيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13a2",
+          "type": "mcq",
+          "body": "نموذج الدورات القصيرة والتغذية الراجعة:",
+          "choices": [
+            "لا يوجد",
+            "الشلال",
+            "الرشيق",
+            "الخطي فقط"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: الرشيق. Agile.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13a3",
+          "type": "mcq",
+          "body": "كتابة الشيفرة تتم في مرحلة:",
+          "choices": [
+            "التحليل",
+            "التخطيط",
+            "النشر",
+            "التنفيذ"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: التنفيذ. برمجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13a4",
+          "type": "tf",
+          "body": "تأتي الصيانة بعد نشر النظام.",
+          "answer": true,
+          "explain": "لإصلاح الأخطاء والتحديث.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u1-l2",
+      "lessonId": "jo-les-dg13-u1-l2",
+      "topicId": "jo-top-dg13-s1-u1",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما الخوارزميات وكيف نحل المسائل بالجمل الشرطية والتكرار؟",
+      "questions": [
+        {
+          "id": "jqdg13b1",
+          "type": "mcq",
+          "body": "جملة تنفذ كتلة إذا تحقق شرط:",
+          "choices": [
+            "if",
+            "import",
+            "def",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: if. شرطية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13b2",
+          "type": "mcq",
+          "body": "التكرار بعدد معلوم:",
+          "choices": [
+            "return",
+            "if",
+            "else",
+            "for"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: for. عدد محدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13b3",
+          "type": "mcq",
+          "body": "سبب الحلقة اللانهائية:",
+          "choices": [
+            "شرط لا يصير خاطئا",
+            "تسمية متغير",
+            "كتابة تعليق",
+            "فراغ"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: شرط لا يصير خاطئا. while.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13b4",
+          "type": "tf",
+          "body": "الخوارزمية يجب أن تكون منتهية.",
+          "answer": true,
+          "explain": "وإلا لم تعط حلا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u1-l3",
+      "lessonId": "jo-les-dg13-u1-l3",
+      "topicId": "jo-top-dg13-s1-u1",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما هياكل تراكيب البيانات في بايثون؟",
+      "questions": [
+        {
+          "id": "jqdg13c1",
+          "type": "mcq",
+          "body": "هيكل غير قابل للتعديل:",
+          "choices": [
+            "القائمة",
+            "القاموس",
+            "الصف",
+            "المجموعة"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: الصف. tuple.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13c2",
+          "type": "mcq",
+          "body": "أزواج مفتاح:قيمة:",
+          "choices": [
+            "القاموس",
+            "المصفوفة فقط",
+            "الصف",
+            "القائمة"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: القاموس. dict.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13c3",
+          "type": "mcq",
+          "body": "عناصر فريدة غير مرتبة:",
+          "choices": [
+            "الصف",
+            "المجموعة",
+            "القائمة",
+            "القاموس فقط"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: المجموعة. set.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13c4",
+          "type": "tf",
+          "body": "المكدس يعمل بمبدأ LIFO.",
+          "answer": true,
+          "explain": "آخر عنصر مضاف أول خارج.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u1-l4",
+      "lessonId": "jo-les-dg13-u1-l4",
+      "topicId": "jo-top-dg13-s1-u1",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما الدالة الراجعة؟",
+      "questions": [
+        {
+          "id": "jqdg13d1",
+          "type": "mcq",
+          "body": "ماذا تحتاج الدالة الراجعة؟",
+          "choices": [
+            "ملف خارجي",
+            "كلمة مرور",
+            "حالة أساس",
+            "حلقة for فقط"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: حالة أساس. توقف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13d2",
+          "type": "mcq",
+          "body": "مضروب 4 =",
+          "choices": [
+            "24",
+            "12",
+            "16",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 4×3×2×1.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13d3",
+          "type": "mcq",
+          "body": "غياب حالة الأساس يسبب:",
+          "choices": [
+            "طباعة أجمل",
+            "تسريع التنفيذ",
+            "تجاوز المكدس",
+            "توفير الذاكرة"
+          ],
+          "answer": 2,
+          "explain": "استدعاء لانهائي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13d4",
+          "type": "tf",
+          "body": "الدالة الراجعة تستدعي نفسها.",
+          "answer": true,
+          "explain": "هذا تعريفها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u1-l5",
+      "lessonId": "jo-les-dg13-u1-l5",
+      "topicId": "jo-top-dg13-s1-u1",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما الوحدات والحزم (Modules and Packages) في بايثون؟",
+      "questions": [
+        {
+          "id": "jqdg13e1",
+          "type": "mcq",
+          "body": "ملف بايثون قابل للاستيراد:",
+          "choices": [
+            "قاموس",
+            "وحدة",
+            "حزمة فقط",
+            "مخطط"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: وحدة. module.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13e2",
+          "type": "mcq",
+          "body": "تثبيت الحزم يتم بـ:",
+          "choices": [
+            "for",
+            "pip",
+            "def",
+            "print"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: pip. أداة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13e3",
+          "type": "mcq",
+          "body": "جملة الاستيراد:",
+          "choices": [
+            "import",
+            "break",
+            "return",
+            "pass"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: import. import.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13e4",
+          "type": "tf",
+          "body": "الحزمة مجلد يضم وحدات.",
+          "answer": true,
+          "explain": "مع __init__.py.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u2-l1",
+      "lessonId": "jo-les-dg13-u2-l1",
+      "topicId": "jo-top-dg13-s1-u2",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما تحليل البيانات وما مراحله وأنواعه؟",
+      "questions": [
+        {
+          "id": "jqdg13f1",
+          "type": "mcq",
+          "body": "التحليل الذي يجيب لماذا حدث:",
+          "choices": [
+            "التشخيصي",
+            "الإرشادي",
+            "الوصفي",
+            "التنبؤي"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: التشخيصي. سبب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13f2",
+          "type": "mcq",
+          "body": "بيانات رقمية قابلة للقياس:",
+          "choices": [
+            "كمية",
+            "غير منظمة فقط",
+            "نوعية",
+            "منظمة فقط"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: كمية. أرقام.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13f3",
+          "type": "mcq",
+          "body": "تنظيف البيانات يتم قبل:",
+          "choices": [
+            "تحديد الهدف",
+            "التحليل",
+            "التفكير",
+            "جمعها"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: التحليل. ترتيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13f4",
+          "type": "tf",
+          "body": "التحليل التنبؤي يتوقع المستقبل.",
+          "answer": true,
+          "explain": "يعتمد على الأنماط السابقة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u2-l2",
+      "lessonId": "jo-les-dg13-u2-l2",
+      "topicId": "jo-top-dg13-s1-u2",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما تقنيات تحليل البيانات؟",
+      "questions": [
+        {
+          "id": "jqdg13g1",
+          "type": "mcq",
+          "body": "أداة أسئلة لجمع البيانات:",
+          "choices": [
+            "الدالة",
+            "الاستبانة",
+            "الحزمة",
+            "المخطط"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: الاستبانة. جمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13g2",
+          "type": "mcq",
+          "body": "مكتبة بايثون للتحليل:",
+          "choices": [
+            "Word",
+            "Paint",
+            "Chrome",
+            "pandas"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: pandas. pandas.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13g3",
+          "type": "mcq",
+          "body": "قيمة بعيدة جدا عن غيرها:",
+          "choices": [
+            "وسيطة",
+            "متوسطة",
+            "شاذة",
+            "عادية"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: شاذة. outlier.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13g4",
+          "type": "tf",
+          "body": "تتم المفاضلة بين الأدوات بحسب الحجم والمهارة والكلفة.",
+          "answer": true,
+          "explain": "لا أداة تناسب كل الحالات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u2-l3",
+      "lessonId": "jo-les-dg13-u2-l3",
+      "topicId": "jo-top-dg13-s1-u2",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: كيف نجمع البيانات ونحللها ونعرضها ببايثون؟",
+      "questions": [
+        {
+          "id": "jqdg13h1",
+          "type": "mcq",
+          "body": "قراءة ملف CSV:",
+          "choices": [
+            "import",
+            "plt.pie",
+            "pd.read_csv",
+            "def"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: pd.read_csv. pandas.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13h2",
+          "type": "mcq",
+          "body": "يلخص الإحصاءات الوصفية:",
+          "choices": [
+            "plot",
+            "head",
+            "pie",
+            "describe"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: describe. ملخص.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13h3",
+          "type": "mcq",
+          "body": "رسم النسب من الكل:",
+          "choices": [
+            "النقطي",
+            "الدائري",
+            "الخطي",
+            "الأعمدة"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: الدائري. قطاعات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13h4",
+          "type": "tf",
+          "body": "يجب تسمية المحاور في الرسم.",
+          "answer": true,
+          "explain": "لسهولة الفهم.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u2-l4",
+      "lessonId": "jo-les-dg13-u2-l4",
+      "topicId": "jo-top-dg13-s1-u2",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما علاقة السبب والنتيجة في البيانات؟",
+      "questions": [
+        {
+          "id": "jqdg13i1",
+          "type": "mcq",
+          "body": "تغير متغيرين معا دون سبب مباشر:",
+          "choices": [
+            "فرضية",
+            "ارتباط",
+            "سببية",
+            "نتيجة"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: ارتباط. تزامن.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13i2",
+          "type": "mcq",
+          "body": "لإثبات السببية نستخدم:",
+          "choices": [
+            "تجربة موجهة",
+            "اللون",
+            "التخمين",
+            "العدد الأكبر فقط"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: تجربة موجهة. ضبط.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13i3",
+          "type": "mcq",
+          "body": "مجموعة المقارنة:",
+          "choices": [
+            "العشوائية فقط",
+            "القصيرة",
+            "الضابطة",
+            "الصورية"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: الضابطة. control.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13i4",
+          "type": "tf",
+          "body": "الارتباط وحده لا يثبت السببية.",
+          "answer": true,
+          "explain": "قد يوجد عامل ثالث.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u2-l5",
+      "lessonId": "jo-les-dg13-u2-l5",
+      "topicId": "jo-top-dg13-s1-u2",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما الفرضيات في تحليل البيانات وكيف نختبرها؟",
+      "questions": [
+        {
+          "id": "jqdg13j1",
+          "type": "mcq",
+          "body": "تفترض غياب الأثر:",
+          "choices": [
+            "البديلة",
+            "التجربة",
+            "الاستنتاج",
+            "فرضية العدم"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: فرضية العدم. null.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13j2",
+          "type": "mcq",
+          "body": "إذا كانت p أقل من 0.05:",
+          "choices": [
+            "نلغي البيانات",
+            "نكرر الجمع فقط",
+            "نقبل العدم دائما",
+            "نرفض العدم"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: نرفض العدم. دليل كاف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13j3",
+          "type": "mcq",
+          "body": "مستوى الدلالة الشائع:",
+          "choices": [
+            "لا يوجد",
+            "0.05",
+            "500",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 5%.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13j4",
+          "type": "tf",
+          "body": "تتأثر النتيجة بحجم العينة.",
+          "answer": true,
+          "explain": "العينة الصغيرة أقل دقة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u3-l1",
+      "lessonId": "jo-les-dg13-u3-l1",
+      "topicId": "jo-top-dg13-s2-u3",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما إنترنت الأشياء (IoT) وخصائصه وحساساته؟",
+      "questions": [
+        {
+          "id": "jqdg13k1",
+          "type": "mcq",
+          "body": "IoT هو:",
+          "choices": [
+            "لعبة",
+            "نظام تشغيل فقط",
+            "شبكة أجسام متصلة",
+            "نوع حاسوب فقط"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: شبكة أجسام متصلة. اتصال.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13k2",
+          "type": "mcq",
+          "body": "الحساس:",
+          "choices": [
+            "يحول الكمية الفيزيائية إلى إشارة",
+            "يحذف",
+            "يصنع الورق",
+            "يطبع"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: يحول الكمية الفيزيائية إلى إشارة. استشعار.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13k3",
+          "type": "mcq",
+          "body": "RFID تستخدم في:",
+          "choices": [
+            "التتبع",
+            "الطبخ",
+            "الرسم",
+            "الطباعة"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: التتبع. تعرف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13k4",
+          "type": "tf",
+          "body": "الساعة الذكية مثال على إنترنت الأشياء.",
+          "answer": true,
+          "explain": "حساس واتصال وبيانات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u3-l2",
+      "lessonId": "jo-les-dg13-u3-l2",
+      "topicId": "jo-top-dg13-s2-u3",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما طبقات إنترنت الأشياء وبنيتها ووظائفها؟",
+      "questions": [
+        {
+          "id": "jqdg13l1",
+          "type": "mcq",
+          "body": "الحساسات تعمل في طبقة:",
+          "choices": [
+            "التطبيق",
+            "الشبكة فقط",
+            "لا طبقة",
+            "الإدراك"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: الإدراك. جمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13l2",
+          "type": "mcq",
+          "body": "نقل البيانات يتم في طبقة:",
+          "choices": [
+            "التطبيق فقط",
+            "لا شيء",
+            "الإدراك",
+            "الشبكة"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: الشبكة. نقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13l3",
+          "type": "mcq",
+          "body": "عدد طبقات النموذج المبسط:",
+          "choices": [
+            "اثنتان",
+            "واحدة",
+            "ثلاث",
+            "عشر"
+          ],
+          "answer": 2,
+          "explain": "إدراك وشبكة وتطبيق.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13l4",
+          "type": "tf",
+          "body": "تقسيم النظام إلى طبقات يسهل تأمينه.",
+          "answer": true,
+          "explain": "نحمي كل طبقة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u3-l3",
+      "lessonId": "jo-les-dg13-u3-l3",
+      "topicId": "jo-top-dg13-s2-u3",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما تقنيات الاتصال اللاسلكي في IoT: بلوتوث وواي فاي وزيجبي؟",
+      "questions": [
+        {
+          "id": "jqdg13m1",
+          "type": "mcq",
+          "body": "الأعلى سرعة بين الثلاثة:",
+          "choices": [
+            "الواي فاي",
+            "بلوتوث",
+            "زيجبي",
+            "لا فرق"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: الواي فاي. سرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13m2",
+          "type": "mcq",
+          "body": "الشبكة الشبكية تميز:",
+          "choices": [
+            "الواي فاي فقط",
+            "زيجبي",
+            "الطباعة",
+            "التلفاز"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: زيجبي. Mesh.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13m3",
+          "type": "mcq",
+          "body": "أنسب لسماعة لاسلكية:",
+          "choices": [
+            "الكابل",
+            "بلوتوث",
+            "الألياف",
+            "زيجبي فقط"
+          ],
+          "answer": 1,
+          "explain": "قصير المدى.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13m4",
+          "type": "tf",
+          "body": "يختلف اختيار التقنية بحسب المدى والطاقة والسرعة.",
+          "answer": true,
+          "explain": "لا تقنية تناسب كل الحالات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u3-l4",
+      "lessonId": "jo-les-dg13-u3-l4",
+      "topicId": "jo-top-dg13-s2-u3",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما تطبيقات إنترنت الأشياء؟",
+      "questions": [
+        {
+          "id": "jqdg13n1",
+          "type": "mcq",
+          "body": "تغطي المناطق النائية:",
+          "choices": [
+            "شبكات الأقمار الصناعية",
+            "بلوتوث فقط",
+            "الكابل",
+            "الواي فاي فقط"
+          ],
+          "answer": 0,
+          "explain": "تغطية واسعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13n2",
+          "type": "mcq",
+          "body": "نظام صغير داخل جهاز لمهمة معينة:",
+          "choices": [
+            "الخادم",
+            "الشاشة",
+            "الحاسوب المحمول",
+            "الحوسبة المدمجة"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: الحوسبة المدمجة. embedded.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13n3",
+          "type": "mcq",
+          "body": "تحد من تحديات IoT:",
+          "choices": [
+            "انتشار الصوت",
+            "الألوان",
+            "قلة الحساسات دائما",
+            "الأمن والخصوصية"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: الأمن والخصوصية. تهديدات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13n4",
+          "type": "tf",
+          "body": "المدن الذكية من تطبيقات IoT.",
+          "answer": true,
+          "explain": "حساسات وبيانات لخدمات المدينة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u4-l1",
+      "lessonId": "jo-les-dg13-u4-l1",
+      "topicId": "jo-top-dg13-s2-u4",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما شجرة البحث ومراحل حل المشكلة في الذكاء الاصطناعي؟",
+      "questions": [
+        {
+          "id": "jqdg13o1",
+          "type": "mcq",
+          "body": "جذر شجرة البحث:",
+          "choices": [
+            "الكلفة",
+            "الحالة الابتدائية",
+            "الهدف",
+            "أي عقدة"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: الحالة الابتدائية. بداية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13o2",
+          "type": "mcq",
+          "body": "التحقق من الحل:",
+          "choices": [
+            "الإجراء",
+            "اختبار الهدف",
+            "الجذر",
+            "العقدة"
+          ],
+          "answer": 1,
+          "explain": "goal test.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13o3",
+          "type": "mcq",
+          "body": "المرحلة الأولى لحل المشكلة:",
+          "choices": [
+            "البحث",
+            "الاختبار",
+            "صياغة الهدف",
+            "التنفيذ"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: صياغة الهدف. ترتيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13o4",
+          "type": "tf",
+          "body": "الأمثلية تعني إيجاد أقل كلفة.",
+          "answer": true,
+          "explain": "حل الأفضل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u4-l2",
+      "lessonId": "jo-les-dg13-u4-l2",
+      "topicId": "jo-top-dg13-s2-u4",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما استراتيجيات البحث العمياء في الذكاء الاصطناعي؟",
+      "questions": [
+        {
+          "id": "jqdg13p1",
+          "type": "mcq",
+          "body": "بنية البيانات في BFS:",
+          "choices": [
+            "مكدس",
+            "مجموعة",
+            "قاموس",
+            "طابور"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: طابور. FIFO.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13p2",
+          "type": "mcq",
+          "body": "بنية البيانات في DFS:",
+          "choices": [
+            "مكدس",
+            "صف",
+            "طابور",
+            "جدول"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: مكدس. LIFO.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13p3",
+          "type": "mcq",
+          "body": "يجد المسار الأقل كلفة:",
+          "choices": [
+            "لا أحد",
+            "عشوائي",
+            "UCS",
+            "DFS دائما"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: UCS. كلفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13p4",
+          "type": "tf",
+          "body": "DFS ذاكرته أقل عادة من BFS.",
+          "answer": true,
+          "explain": "يخزن مسارا واحدا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u4-l3",
+      "lessonId": "jo-les-dg13-u4-l3",
+      "topicId": "jo-top-dg13-s2-u4",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: ما الاقتران الاستدلالي (Heuristic) في الذكاء الاصطناعي؟",
+      "questions": [
+        {
+          "id": "jqdg13q1",
+          "type": "mcq",
+          "body": "f(n) في A* =",
+          "choices": [
+            "g(n) × h(n)",
+            "h(n) − g(n)",
+            "g(n) + h(n)",
+            "g(n)"
+          ],
+          "answer": 2,
+          "explain": "كلفة المسار + التقدير.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13q2",
+          "type": "mcq",
+          "body": "اقتران مقبول يعني:",
+          "choices": [
+            "يتجاهل الهدف",
+            "لا يبالغ في التقدير",
+            "يبالغ دائما",
+            "عشوائي"
+          ],
+          "answer": 1,
+          "explain": "admissible.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13q3",
+          "type": "mcq",
+          "body": "مثال على اقتران استدلالي:",
+          "choices": [
+            "عدد الصفحات",
+            "حجم الشاشة",
+            "لون الخريطة",
+            "المسافة المستقيمة"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: المسافة المستقيمة. تقدير.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13q4",
+          "type": "tf",
+          "body": "الاقتران الجيد يقلل عدد العقد الموسعة.",
+          "answer": true,
+          "explain": "يوجه البحث للهدف.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg13-u4-l4",
+      "lessonId": "jo-les-dg13-u4-l4",
+      "topicId": "jo-top-dg13-s2-u4",
+      "subjectId": "jo-subj-g12-digital",
+      "title": "اختبار: كيف تعمل خوارزميات البحث التنافسي وMiniMax وكيف نبرمج لعبة XO ببايثون؟",
+      "questions": [
+        {
+          "id": "jqdg13r1",
+          "type": "mcq",
+          "body": "في MiniMax يختار MAX:",
+          "choices": [
+            "قيمة عشوائية",
+            "لا شيء",
+            "أقل قيمة",
+            "أعلى قيمة"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: أعلى قيمة. تعظيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13r2",
+          "type": "mcq",
+          "body": "تنتشر القيم من:",
+          "choices": [
+            "الجذر إلى الأوراق فقط",
+            "الأوراق إلى الجذر",
+            "الوسط",
+            "لا تنتشر"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: الأوراق إلى الجذر. تصاعديا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13r3",
+          "type": "mcq",
+          "body": "تبرمج minimax غالبا بدالة:",
+          "choices": [
+            "ملف نصي",
+            "حلقة فقط",
+            "راجعة",
+            "لا تحتاج دالة"
+          ],
+          "answer": 2,
+          "explain": "استدعاء ذاتي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg13r4",
+          "type": "tf",
+          "body": "ألفا بيتا يقلل عدد الفروع المفحوصة.",
+          "answer": true,
+          "explain": "يقلم فروعا غير مفيدة.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
