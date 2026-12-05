@@ -330163,6 +330163,207 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-hvc-more-cycle",
+      "lessonId": "les-hvc-more-cycle",
+      "topicId": "top-hvc-more",
+      "subjectId": "subj-sec-hvac",
+      "title": "اختبار: دورة التبريد الانضغاطية",
+      "questions": [
+        {
+          "id": "hvcmore559-more-cycle-1",
+          "type": "mcq",
+          "body": "الجزء الذي يمتص حرارة المكان:",
+          "choices": [
+            "المبخر",
+            "المكثف",
+            "الضاغط",
+            "الصمام"
+          ],
+          "answer": 0,
+          "explain": "يتبخر فيه الغاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-cycle-2",
+          "type": "mcq",
+          "body": "يضغط الغاز:",
+          "choices": [
+            "المبخر",
+            "الضاغط",
+            "الأنبوب",
+            "المروحة"
+          ],
+          "answer": 1,
+          "explain": "وظيفته. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-cycle-3",
+          "type": "mcq",
+          "body": "يفقد الغاز حرارته في:",
+          "choices": [
+            "المبخر",
+            "الضاغط",
+            "المكثف",
+            "الفلتر"
+          ],
+          "answer": 2,
+          "explain": "يتحول إلى سائل.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-cycle-4",
+          "type": "tf",
+          "body": "تتكرر دورة التبريد باستمرار.",
+          "answer": true,
+          "explain": "يعود الغاز للضاغط.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-cycle-5",
+          "type": "tf",
+          "body": "المبخر يطرد الحرارة للخارج.",
+          "answer": false,
+          "explain": "المكثف يطردها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-hvc-more-refrig",
+      "lessonId": "les-hvc-more-refrig",
+      "topicId": "top-hvc-more",
+      "subjectId": "subj-sec-hvac",
+      "title": "اختبار: غازات التبريد والبيئة",
+      "questions": [
+        {
+          "id": "hvcmore559-more-refrig-1",
+          "type": "mcq",
+          "body": "لا نفرغ غاز التبريد:",
+          "choices": [
+            "في جهاز الاستعادة",
+            "في الأسطوانة",
+            "في المختبر",
+            "في الهواء"
+          ],
+          "answer": 3,
+          "explain": "حماية البيئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-refrig-2",
+          "type": "mcq",
+          "body": "يتعامل مع الغاز:",
+          "choices": [
+            "فني مدرب",
+            "أي شخص",
+            "طفل",
+            "الزائر"
+          ],
+          "answer": 0,
+          "explain": "للأمان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-refrig-3",
+          "type": "mcq",
+          "body": "نرتدي عند التعامل:",
+          "choices": [
+            "معطفًا",
+            "نظارات وقفازات",
+            "قبعة",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "من لسعة البرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-refrig-4",
+          "type": "tf",
+          "body": "بعض الغازات القديمة ضارة بالأوزون.",
+          "answer": true,
+          "explain": "استبدلت بغيرها.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-refrig-5",
+          "type": "tf",
+          "body": "يجوز تفريغ الغاز في الهواء.",
+          "answer": false,
+          "explain": "ممنوع بيئيًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-hvc-more-maint",
+      "lessonId": "les-hvc-more-maint",
+      "topicId": "top-hvc-more",
+      "subjectId": "subj-sec-hvac",
+      "title": "اختبار: الصيانة الدورية للمكيفات",
+      "questions": [
+        {
+          "id": "hvcmore559-more-maint-1",
+          "type": "mcq",
+          "body": "نبدأ الصيانة بـ:",
+          "choices": [
+            "تشغيل الجهاز",
+            "لمس الأسلاك",
+            "فصل الكهرباء",
+            "الضغط على الضاغط"
+          ],
+          "answer": 2,
+          "explain": "للسلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-maint-2",
+          "type": "mcq",
+          "body": "المرشح المتسخ:",
+          "choices": [
+            "يحسنها",
+            "لا يؤثر",
+            "يزيد التبريد",
+            "يقلل كفاءة التبريد"
+          ],
+          "answer": 3,
+          "explain": "يحجز الهواء.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-maint-3",
+          "type": "mcq",
+          "body": "تشمل الصيانة:",
+          "choices": [
+            "تنظيف وفحص",
+            "كسر الأجزاء",
+            "الطلاء فقط",
+            "فتح الغاز"
+          ],
+          "answer": 0,
+          "explain": "أعمال دورية.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-maint-4",
+          "type": "tf",
+          "body": "الصيانة الدورية تطيل عمر المكيف.",
+          "answer": true,
+          "explain": "تحافظ على كفاءته.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvcmore559-more-maint-5",
+          "type": "tf",
+          "body": "نفحص الأسلاك والكهرباء موصولة.",
+          "answer": false,
+          "explain": "نفصل الكهرباء أولًا.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
