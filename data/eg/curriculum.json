@@ -9114,6 +9114,188 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "eg-subj-g11-math2",
+              "name": "الرياضيات: المتتابعات والعد (الصف الثاني الثانوي، ترم 2)",
+              "icon": "calculator",
+              "color": "#1D4ED8",
+              "color2": "#FDE68A",
+              "topics": [
+                {
+                  "id": "eg-top-g11-math2-u1",
+                  "name": "الوحدة الأولى: المتتابعات والعد",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-math2-a1",
+                      "title": "المتتابعة الحسابية والهندسية",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "المتتابعة الحسابية فرق ثابت بين كل حد وسابقه (د). الحد النوني: ح ن = ح1 + (ن - 1) د، ومجموع ن حدًا = ن/2 × (ح1 + ح ن). مثال: 3، 7، 11 أساسها 4 وحدها العاشر 3 + 9 × 4 = 39. والمتتابعة الهندسية نسبة ثابتة بين كل حد وسابقه (ر). الحد النوني: ح ن = ح1 × ر^(ن-1). مثال: 2، 6، 18 أساسها 3 وحدها الرابع 2 × 27 = 54. ومجموع ن حدًا هندسيًا = ح1 (ر^ن - 1) ÷ (ر - 1).",
+                      "points": [
+                        "حسابية: فرق ثابت.",
+                        "هندسية: نسبة ثابتة.",
+                        "ح ن = ح1 + (ن-1)د.",
+                        "ح ن = ح1 × ر^(ن-1)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المتتابعة الحسابية",
+                          "d": "فرق ثابت بين الحدود"
+                        },
+                        {
+                          "t": "أساس الحسابية",
+                          "d": "الفرق بين حدين متتاليين"
+                        },
+                        {
+                          "t": "المتتابعة الهندسية",
+                          "d": "نسبة ثابتة بين الحدود"
+                        },
+                        {
+                          "t": "أساس الهندسية",
+                          "d": "النسبة بين حدين متتاليين"
+                        }
+                      ],
+                      "examples": [
+                        "3، 7، 11: الحد العاشر 39."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-math2-a2",
+                      "title": "التباديل والتوافيق",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "مبدأ العد الأساسي: إذا أمكن إجراء عمل بطرق م وعمل آخر بطرق ن فالعملان معًا بطرق م × ن. والتبديل ترتيب ن من الأشياء في صف: ن! = ن × (ن-1) × ... × 1. وعدد تباديل ر من ن شيئًا = ن! ÷ (ن-ر)! حيث الترتيب مهم. والتوافيق اختيار ر من ن دون ترتيب = ن! ÷ (ر! (ن-ر)!). مثال: ترتيب 4 أشخاص في صف 24 طريقة، واختيار 2 من 4 لجنة 6 طرق.",
+                      "points": [
+                        "مبدأ العد: ضرب.",
+                        "التبديل ترتيب.",
+                        "التوافيق اختيار.",
+                        "ن! حاصل ضرب الأعداد."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المضروب",
+                          "d": "حاصل ضرب الأعداد من ن إلى 1"
+                        },
+                        {
+                          "t": "التبديل",
+                          "d": "ترتيب الأشياء"
+                        },
+                        {
+                          "t": "التوافيق",
+                          "d": "اختيار دون ترتيب"
+                        },
+                        {
+                          "t": "مبدأ العد",
+                          "d": "ضرب عدد الطرق"
+                        }
+                      ],
+                      "examples": [
+                        "لجنة من 2 من 4 أشخاص: 6 طرق."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g11-english2",
+              "name": "English: Conditionals and Reported Speech (Grade 11, Term 2)",
+              "icon": "languages",
+              "color": "#0369A1",
+              "color2": "#FDE68A",
+              "topics": [
+                {
+                  "id": "eg-top-g11-en2-u1",
+                  "name": "Unit 1: Grammar for Term 2",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-en2-a1",
+                      "title": "Conditionals",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "Conditionals express possible or imagined situations. The zero conditional states facts: If you heat ice, it melts. The first conditional is for real future possibilities: If it rains, we will stay home (if plus present simple, will plus base verb). The second conditional is for unlikely or imaginary situations: If I had more time, I would travel (if plus past simple, would plus base verb). The third conditional talks about the unreal past: If she had studied, she would have passed (if plus past perfect, would have plus past participle).",
+                      "points": [
+                        "Zero: facts.",
+                        "First: real future.",
+                        "Second: imaginary present.",
+                        "Third: unreal past."
+                      ],
+                      "terms": [
+                        {
+                          "t": "conditional",
+                          "d": "a sentence with if"
+                        },
+                        {
+                          "t": "first conditional",
+                          "d": "real future possibility"
+                        },
+                        {
+                          "t": "second conditional",
+                          "d": "unlikely situation"
+                        },
+                        {
+                          "t": "third conditional",
+                          "d": "unreal past"
+                        }
+                      ],
+                      "examples": [
+                        "If I were you, I would apply early."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-en2-a2",
+                      "title": "Reported Speech",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "Reported speech tells what someone said without quoting the exact words. We usually move the tense one step back: present simple becomes past simple, present continuous becomes past continuous, will becomes would. Pronouns and time words change too: now becomes then, today becomes that day, tomorrow becomes the next day. Direct: She said, I am tired. Reported: She said that she was tired. For questions we use if or a question word with normal word order: He asked if I was ready.",
+                      "points": [
+                        "Tense moves back.",
+                        "Pronouns and time words change.",
+                        "Questions keep statement order.",
+                        "Use said that or asked if."
+                      ],
+                      "terms": [
+                        {
+                          "t": "direct speech",
+                          "d": "exact words in quotation marks"
+                        },
+                        {
+                          "t": "reported speech",
+                          "d": "what was said without quoting"
+                        },
+                        {
+                          "t": "backshift",
+                          "d": "moving the tense one step back"
+                        },
+                        {
+                          "t": "reporting verb",
+                          "d": "said, told, asked"
+                        }
+                      ],
+                      "examples": [
+                        "He said, I like tea becomes He said that he liked tea."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
