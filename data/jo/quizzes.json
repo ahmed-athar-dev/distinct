@@ -52922,6 +52922,1009 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-dg11-langs",
+      "lessonId": "jo-les-dg11-langs",
+      "topicId": "jo-top-dg11-s1-u1",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: مقدمة في لغات البرمجة",
+      "questions": [
+        {
+          "id": "jqdg11a1",
+          "type": "mcq",
+          "body": "أي مما يأتي لغة عالية المستوى؟",
+          "choices": [
+            "الثنائية",
+            "بايثون",
+            "لغة الآلة",
+            "لغة التجميع"
+          ],
+          "answer": 1,
+          "explain": "بايثون قريبة من لغة الإنسان.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11a2",
+          "type": "mcq",
+          "body": "الذي ينفذ البرنامج سطراً سطراً هو:",
+          "choices": [
+            "المترجم",
+            "الرابط",
+            "المحرر",
+            "المفسر"
+          ],
+          "answer": 3,
+          "explain": "المفسر ينفذ سطراً سطراً.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11a3",
+          "type": "mcq",
+          "body": "ميزة اللغات منخفضة المستوى:",
+          "choices": [
+            "سرعة التنفيذ وقربها من الآلة",
+            "قربها من لغة البشر",
+            "سهولة التعلم",
+            "عدم اعتمادها على المعالج"
+          ],
+          "answer": 0,
+          "explain": "تتعامل مباشرة مع العتاد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11a4",
+          "type": "tf",
+          "body": "المترجم يحول البرنامج كله دفعة واحدة.",
+          "answer": true,
+          "explain": "بخلاف المفسر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-pybasics",
+      "lessonId": "jo-les-dg11-pybasics",
+      "topicId": "jo-top-dg11-s1-u1",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: أساسيات لغة البرمجة بايثون",
+      "questions": [
+        {
+          "id": "jqdg11b1",
+          "type": "mcq",
+          "body": "الدالة التي تطبع على الشاشة:",
+          "choices": [
+            "print()",
+            "len()",
+            "input()",
+            "int()"
+          ],
+          "answer": 0,
+          "explain": "print للإخراج.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11b2",
+          "type": "mcq",
+          "body": "ناتج input() من حيث النوع:",
+          "choices": [
+            "منطقي",
+            "عدد صحيح",
+            "عدد عشري",
+            "نص str"
+          ],
+          "answer": 3,
+          "explain": "تعيد نصاً دائماً.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11b3",
+          "type": "mcq",
+          "body": "ناتج 7 // 2 في بايثون:",
+          "choices": [
+            "3.5",
+            "1",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "القسمة الصحيحة تهمل الكسر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11b4",
+          "type": "tf",
+          "body": "التعليق في بايثون يبدأ برمز #.",
+          "answer": true,
+          "explain": "لا ينفذه المفسر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-conditions",
+      "lessonId": "jo-les-dg11-conditions",
+      "topicId": "jo-top-dg11-s1-u1",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: الجمل الشرطية",
+      "questions": [
+        {
+          "id": "jqdg11c1",
+          "type": "mcq",
+          "body": "تنفذ كتلة else عندما:",
+          "choices": [
+            "يتحقق الشرط",
+            "في كل الأحوال",
+            "لا يتحقق شرط if",
+            "لا يوجد شرط"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: لا يتحقق شرط if. البديل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11c2",
+          "type": "mcq",
+          "body": "العامل and يعطي True عندما:",
+          "choices": [
+            "لا يتحقق أي شرط",
+            "دائماً",
+            "يتحقق أحدهما",
+            "يتحقق الشرطان معاً"
+          ],
+          "answer": 3,
+          "explain": "يتطلب الشرطين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11c3",
+          "type": "mcq",
+          "body": "عامل المساواة في بايثون:",
+          "choices": [
+            "!=",
+            "=",
+            "==",
+            "=>"
+          ],
+          "answer": 2,
+          "explain": "= للإسناد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11c4",
+          "type": "tf",
+          "body": "المسافة البادئة غير مهمة في بايثون.",
+          "answer": false,
+          "explain": "تحدد كتلة التعليمات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-loops",
+      "lessonId": "jo-les-dg11-loops",
+      "topicId": "jo-top-dg11-s1-u1",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: الحلقات",
+      "questions": [
+        {
+          "id": "jqdg11d1",
+          "type": "mcq",
+          "body": "range(1,4) تنتج:",
+          "choices": [
+            "0 1 2 3",
+            "1 2 3",
+            "2 3 4",
+            "1 2 3 4"
+          ],
+          "answer": 1,
+          "explain": "القيمة النهائية غير مشمولة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11d2",
+          "type": "mcq",
+          "body": "الأمر الذي ينهي الحلقة فوراً:",
+          "choices": [
+            "pass",
+            "break",
+            "else",
+            "continue"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: break. break.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11d3",
+          "type": "mcq",
+          "body": "عدد مرات تنفيذ الحلقة الداخلية في حلقتين 3×4:",
+          "choices": [
+            "4",
+            "3",
+            "7",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "3 × 4 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11d4",
+          "type": "tf",
+          "body": "continue تنهي الحلقة نهائياً.",
+          "answer": false,
+          "explain": "تتخطى الدورة الحالية فقط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-lists",
+      "lessonId": "jo-les-dg11-lists",
+      "topicId": "jo-top-dg11-s1-u1",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: القوائم وسلاسل الحروف",
+      "questions": [
+        {
+          "id": "jqdg11e1",
+          "type": "mcq",
+          "body": "فهرس أول عنصر في القائمة:",
+          "choices": [
+            "0",
+            "-1",
+            "1",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "يبدأ من الصفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11e2",
+          "type": "mcq",
+          "body": "الدالة التي تضيف عنصراً في نهاية القائمة:",
+          "choices": [
+            "append",
+            "sort",
+            "pop",
+            "remove"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: append. append.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11e3",
+          "type": "mcq",
+          "body": "طول [1,2,3,4] بالدالة len:",
+          "choices": [
+            "4",
+            "3",
+            "0",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "أربعة عناصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11e4",
+          "type": "tf",
+          "body": "سلاسل الحروف قابلة للتعديل بعد إنشائها.",
+          "answer": false,
+          "explain": "غير قابلة للتعديل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-functions",
+      "lessonId": "jo-les-dg11-functions",
+      "topicId": "jo-top-dg11-s1-u1",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: الدوال البرمجية",
+      "questions": [
+        {
+          "id": "jqdg11f1",
+          "type": "mcq",
+          "body": "الكلمة التي تعرف الدالة:",
+          "choices": [
+            "def",
+            "class",
+            "for",
+            "return"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: def. def.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11f2",
+          "type": "mcq",
+          "body": "تعيد الدالة قيمة بالأمر:",
+          "choices": [
+            "print",
+            "input",
+            "return",
+            "break"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: return. return.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11f3",
+          "type": "mcq",
+          "body": "المتغير المعرف داخل الدالة يسمى:",
+          "choices": [
+            "نصاً",
+            "عاماً",
+            "محلياً",
+            "ثابتاً"
+          ],
+          "answer": 2,
+          "explain": "مداه داخل الدالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11f4",
+          "type": "tf",
+          "body": "الدوال تقلل تكرار الشيفرة.",
+          "answer": true,
+          "explain": "تكتب مرة وتستدعى.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-green",
+      "lessonId": "jo-les-dg11-green",
+      "topicId": "jo-top-dg11-s1-u2",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: الحوسبة الخضراء",
+      "questions": [
+        {
+          "id": "jqdg11g1",
+          "type": "mcq",
+          "body": "تهدف الحوسبة الخضراء إلى:",
+          "choices": [
+            "زيادة استهلاك الطاقة",
+            "تقليل الأثر البيئي",
+            "إلغاء الحاسوب",
+            "زيادة النفايات"
+          ],
+          "answer": 1,
+          "explain": "تقليل الأثر والطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11g2",
+          "type": "mcq",
+          "body": "من طرائق تطبيقها:",
+          "choices": [
+            "ترك الأجهزة تعمل دائماً",
+            "رمي الأجهزة",
+            "الطباعة الكثيرة",
+            "الافتراضية"
+          ],
+          "answer": 3,
+          "explain": "تقلل عدد الأجهزة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11g3",
+          "type": "mcq",
+          "body": "من معوقاتها:",
+          "choices": [
+            "قلة الأجهزة",
+            "سهولتها",
+            "وفرة الوعي",
+            "التكلفة الأولية"
+          ],
+          "answer": 3,
+          "explain": "قد تكون مكلفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11g4",
+          "type": "tf",
+          "body": "الطباعة على وجهي الورقة من الحوسبة الخضراء.",
+          "answer": true,
+          "explain": "توفر الورق.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-ewaste",
+      "lessonId": "jo-les-dg11-ewaste",
+      "topicId": "jo-top-dg11-s1-u2",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: النفايات الإلكترونية",
+      "questions": [
+        {
+          "id": "jqdg11h1",
+          "type": "mcq",
+          "body": "من المواد السامة في النفايات الإلكترونية:",
+          "choices": [
+            "الرصاص",
+            "النيتروجين",
+            "الماء",
+            "الأكسجين"
+          ],
+          "answer": 0,
+          "explain": "يضر بالصحة والبيئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11h2",
+          "type": "mcq",
+          "body": "أفضل تعامل مع الجهاز القديم:",
+          "choices": [
+            "إعادة التدوير",
+            "دفنه",
+            "رميه في الشارع",
+            "حرقه"
+          ],
+          "answer": 0,
+          "explain": "يحمي البيئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11h3",
+          "type": "mcq",
+          "body": "البصمة الكربونية الرقمية تقيس:",
+          "choices": [
+            "حجم الشاشة",
+            "سرعة المعالج",
+            "انبعاثات الأنشطة الرقمية",
+            "عدد الملفات"
+          ],
+          "answer": 2,
+          "explain": "تعريف المصطلح.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11h4",
+          "type": "tf",
+          "body": "تحوي النفايات الإلكترونية معادن ثمينة يمكن استردادها.",
+          "answer": true,
+          "explain": "من فوائد التدوير.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-dailyapps",
+      "lessonId": "jo-les-dg11-dailyapps",
+      "topicId": "jo-top-dg11-s1-u2",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: تطبيقات الحاسوب في الحياة",
+      "questions": [
+        {
+          "id": "jqdg11i1",
+          "type": "mcq",
+          "body": "التعلم عن بعد مثال على:",
+          "choices": [
+            "النفايات",
+            "الذكاء الاصطناعي فقط",
+            "التعلم الإلكتروني",
+            "الحوسبة الخضراء"
+          ],
+          "answer": 2,
+          "explain": "عبر المنصات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11i2",
+          "type": "mcq",
+          "body": "تجمع الوسائط المتعددة:",
+          "choices": [
+            "صورة فقط",
+            "نصاً فقط",
+            "نصاً وصوراً وصوتاً وفيديو",
+            "صوتاً فقط"
+          ],
+          "answer": 2,
+          "explain": "عدة وسائط معاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11i3",
+          "type": "mcq",
+          "body": "السجل الطبي الإلكتروني من تطبيقات:",
+          "choices": [
+            "التسوق",
+            "الترفيه فقط",
+            "التعليم فقط",
+            "مجال الصحة"
+          ],
+          "answer": 3,
+          "explain": "يحفظ بيانات المرضى.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11i4",
+          "type": "tf",
+          "body": "الدفع الإلكتروني من تطبيقات التسوق الإلكتروني.",
+          "answer": true,
+          "explain": "يتم عبر الإنترنت.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-cloudsys",
+      "lessonId": "jo-les-dg11-cloudsys",
+      "topicId": "jo-top-dg11-s2-u3",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: أنظمة الحوسبة السحابية",
+      "questions": [
+        {
+          "id": "jqdg11j1",
+          "type": "mcq",
+          "body": "من فوائد الحوسبة السحابية:",
+          "choices": [
+            "العمل دون إنترنت فقط",
+            "منع المشاركة",
+            "الوصول من أي مكان",
+            "زيادة التكلفة دائماً"
+          ],
+          "answer": 2,
+          "explain": "مرونة الوصول.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11j2",
+          "type": "mcq",
+          "body": "التخزين السحابي يعني:",
+          "choices": [
+            "حفظها على قرص محلي فقط",
+            "حذفها",
+            "طباعتها",
+            "حفظ الملفات على خوادم بعيدة"
+          ],
+          "answer": 3,
+          "explain": "عبر الإنترنت.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11j3",
+          "type": "mcq",
+          "body": "تضم السحابة الخاصة:",
+          "choices": [
+            "مؤسسة واحدة",
+            "لا أحد",
+            "كل المؤسسات",
+            "الجمهور كله"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: مؤسسة واحدة. مخصصة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11j4",
+          "type": "tf",
+          "body": "مراكز البيانات من مكونات الحوسبة السحابية.",
+          "answer": true,
+          "explain": "تضم الخوادم.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-cloudservice",
+      "lessonId": "jo-les-dg11-cloudservice",
+      "topicId": "jo-top-dg11-s2-u3",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: الخدمات السحابية",
+      "questions": [
+        {
+          "id": "jqdg11k1",
+          "type": "mcq",
+          "body": "نموذج SaaS يقدم:",
+          "choices": [
+            "خوادم خام",
+            "برمجيات",
+            "كابلات",
+            "عتاداً مادياً"
+          ],
+          "answer": 1,
+          "explain": "برمجيات جاهزة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11k2",
+          "type": "mcq",
+          "body": "IaaS تقدم:",
+          "choices": [
+            "تطبيقاً جاهزاً",
+            "بنية تحتية افتراضية",
+            "لعبة",
+            "كتاباً"
+          ],
+          "answer": 1,
+          "explain": "خوادم وتخزين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11k3",
+          "type": "mcq",
+          "body": "أبرز تحدٍ للحوسبة السحابية:",
+          "choices": [
+            "التطبيقات المحلية",
+            "الأمن والخصوصية",
+            "كثرة الأقراص",
+            "زيادة الورق"
+          ],
+          "answer": 1,
+          "explain": "البيانات خارج الجهاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11k4",
+          "type": "tf",
+          "body": "تتطلب الخدمات السحابية اتصالاً بالإنترنت.",
+          "answer": true,
+          "explain": "تقدم عبر الشبكة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-cloudapps",
+      "lessonId": "jo-les-dg11-cloudapps",
+      "topicId": "jo-top-dg11-s2-u3",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: تطبيقات الحوسبة السحابية",
+      "questions": [
+        {
+          "id": "jqdg11l1",
+          "type": "mcq",
+          "body": "Microsoft Azure تقدمها شركة:",
+          "choices": [
+            "مايكروسوفت",
+            "أبل",
+            "جوجل",
+            "أمازون فقط"
+          ],
+          "answer": 0,
+          "explain": "منصة مايكروسوفت.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11l2",
+          "type": "mcq",
+          "body": "تتيح السحابة التعاون في:",
+          "choices": [
+            "الأوراق",
+            "الوثائق",
+            "العتاد فقط",
+            "الكابلات"
+          ],
+          "answer": 1,
+          "explain": "تحرير مشترك.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11l3",
+          "type": "mcq",
+          "body": "استخدام السحابة في الصحة مثال على:",
+          "choices": [
+            "إلغائها",
+            "تعطلها",
+            "تطبيقاتها في مجالات متعددة",
+            "سلبياتها"
+          ],
+          "answer": 2,
+          "explain": "تستخدم في مجالات كثيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11l4",
+          "type": "tf",
+          "body": "Google Cloud مزود لخدمات سحابية.",
+          "answer": true,
+          "explain": "تقدم حوسبة وتخزيناً.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-cloudsec",
+      "lessonId": "jo-les-dg11-cloudsec",
+      "topicId": "jo-top-dg11-s2-u3",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: أمن البيانات في الحوسبة السحابية",
+      "questions": [
+        {
+          "id": "jqdg11m1",
+          "type": "mcq",
+          "body": "السرية تعني:",
+          "choices": [
+            "وصول المخولين فقط",
+            "وصول الجميع",
+            "نسخ البيانات",
+            "حذف البيانات"
+          ],
+          "answer": 0,
+          "explain": "تحمي من غير المخولين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11m2",
+          "type": "mcq",
+          "body": "تحويل البيانات إلى شكل غير مقروء:",
+          "choices": [
+            "التشفير",
+            "النسخ",
+            "الضغط",
+            "الأرشفة"
+          ],
+          "answer": 0,
+          "explain": "يحمي المحتوى.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11m3",
+          "type": "mcq",
+          "body": "من خصائص أمن البيانات:",
+          "choices": [
+            "التوافر",
+            "الإهمال",
+            "الإتلاف",
+            "الإسراف"
+          ],
+          "answer": 0,
+          "explain": "أحد الأركان الثلاثة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11m4",
+          "type": "tf",
+          "body": "التحقق بخطوتين يزيد أمان الحساب.",
+          "answer": true,
+          "explain": "طبقة حماية إضافية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-expert",
+      "lessonId": "jo-les-dg11-expert",
+      "topicId": "jo-top-dg11-s2-u4",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: الأنظمة الخبيرة",
+      "questions": [
+        {
+          "id": "jqdg11n1",
+          "type": "mcq",
+          "body": "مكون يطبق القواعد لاستنتاج قرار:",
+          "choices": [
+            "محرك الاستدلال",
+            "الشاشة",
+            "واجهة المستخدم",
+            "قاعدة المعرفة"
+          ],
+          "answer": 0,
+          "explain": "يستدل من القواعد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11n2",
+          "type": "mcq",
+          "body": "تخزن الحقائق والقواعد في:",
+          "choices": [
+            "الطابعة",
+            "قاعدة المعرفة",
+            "المحرك",
+            "الشاشة"
+          ],
+          "answer": 1,
+          "explain": "مستودع المعرفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11n3",
+          "type": "mcq",
+          "body": "من عيوب النظام الخبير:",
+          "choices": [
+            "توفره دائماً",
+            "غياب الحس السليم",
+            "ثبات الأداء",
+            "سرعة القرار"
+          ],
+          "answer": 1,
+          "explain": "لا يملك فهماً عاماً.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11n4",
+          "type": "tf",
+          "body": "يستخدم النظام الخبير في التشخيص الطبي.",
+          "answer": true,
+          "explain": "تطبيق شائع.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-ml",
+      "lessonId": "jo-les-dg11-ml",
+      "topicId": "jo-top-dg11-s2-u4",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: التعلم الآلي",
+      "questions": [
+        {
+          "id": "jqdg11o1",
+          "type": "mcq",
+          "body": "التعلم الموجه يستخدم بيانات:",
+          "choices": [
+            "غير معنونة",
+            "فارغة",
+            "نصية فقط",
+            "معنونة"
+          ],
+          "answer": 3,
+          "explain": "لها تسميات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11o2",
+          "type": "mcq",
+          "body": "تعلم الحاسوب من البيانات يسمى:",
+          "choices": [
+            "التعلم الآلي",
+            "الطباعة",
+            "الاتصال",
+            "التخزين"
+          ],
+          "answer": 0,
+          "explain": "فرع من الذكاء الاصطناعي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11o3",
+          "type": "mcq",
+          "body": "تقسم البيانات بأسئلة متتابعة في:",
+          "choices": [
+            "الدالة",
+            "المعالج",
+            "الشبكة",
+            "شجرة القرار"
+          ],
+          "answer": 3,
+          "explain": "تفرع حسب الإجابات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11o4",
+          "type": "tf",
+          "body": "بعد تدريب النموذج يجري تقييمه.",
+          "answer": true,
+          "explain": "لقياس دقته.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-nlp",
+      "lessonId": "jo-les-dg11-nlp",
+      "topicId": "jo-top-dg11-s2-u4",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: معالجة اللغات الطبيعية",
+      "questions": [
+        {
+          "id": "jqdg11p1",
+          "type": "mcq",
+          "body": "الترجمة الآلية مهمة في:",
+          "choices": [
+            "NLP",
+            "الطباعة",
+            "الشبكات",
+            "التخزين"
+          ],
+          "answer": 0,
+          "explain": "معالجة لغة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11p2",
+          "type": "mcq",
+          "body": "تحليل المشاعر يحدد:",
+          "choices": [
+            "حجم الملف",
+            "لغة البرمجة",
+            "سرعة الإنترنت",
+            "رأي النص إيجابي أم سلبي"
+          ],
+          "answer": 3,
+          "explain": "تصنيف الرأي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11p3",
+          "type": "mcq",
+          "body": "تقسيم النص إلى كلمات يسمى:",
+          "choices": [
+            "الضغط",
+            "التشفير",
+            "الترجمة",
+            "التقطيع"
+          ],
+          "answer": 3,
+          "explain": "Tokenization.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11p4",
+          "type": "tf",
+          "body": "المساعدات الصوتية تستخدم NLP.",
+          "answer": true,
+          "explain": "تفهم أوامر الكلام.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-dg11-modeling",
+      "lessonId": "jo-les-dg11-modeling",
+      "topicId": "jo-top-dg11-s2-u4",
+      "subjectId": "jo-subj-g11-digital",
+      "title": "اختبار: النمذجة والمحاكاة",
+      "questions": [
+        {
+          "id": "jqdg11q1",
+          "type": "mcq",
+          "body": "المحاكاة هي:",
+          "choices": [
+            "شراء نظام",
+            "حذف نظام",
+            "طباعة نموذج فقط",
+            "تشغيل نموذج لدراسة سلوك نظام"
+          ],
+          "answer": 3,
+          "explain": "تجريب افتراضي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11q2",
+          "type": "mcq",
+          "body": "من فوائد المحاكاة:",
+          "choices": [
+            "تقليل التكلفة والخطر",
+            "إلغاء النماذج",
+            "زيادة الخطر",
+            "زيادة الوقت دائماً"
+          ],
+          "answer": 0,
+          "explain": "تجارب آمنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11q3",
+          "type": "mcq",
+          "body": "النمذجة تعني:",
+          "choices": [
+            "تمثيل مبسط لنظام حقيقي",
+            "نسخ كامل لنظام",
+            "لغة برمجة",
+            "حذف"
+          ],
+          "answer": 0,
+          "explain": "تبسيط للواقع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqdg11q4",
+          "type": "tf",
+          "body": "تستخدم المحاكاة في التنبؤ بالطقس.",
+          "answer": true,
+          "explain": "تطبيق شائع.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
