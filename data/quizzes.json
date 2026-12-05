@@ -279134,6 +279134,609 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-elx-diode",
+      "lessonId": "les-elx-diode",
+      "topicId": "top-elx-1",
+      "subjectId": "subj-electronics-basic",
+      "title": "اختبار: وصلة PN والصمام الثنائي والتقويم",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "الانحياز الأمامي للصمام السيليكوني يحتاج جهد عتبة تقريباً:",
+          "choices": [
+            "0.7 فولت",
+            "7 فولت",
+            "70 فولت",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "قيمة تقريبية للسيليكون.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "تيار دائرة 5 فولت و430 أوم مع صمام 0.7 فولت:",
+          "choices": [
+            "10 ملي أمبير",
+            "100 ملي أمبير",
+            "1 ملي أمبير",
+            "5 ملي أمبير"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 4.3 ÷ 430 = 10 mA.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "جهد قمة 10 فولت بعد قنطرة تقويم تقريباً:",
+          "choices": [
+            "8.6 فولت",
+            "10 فولت",
+            "11.4 فولت",
+            "5 فولت"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 10 − 1.4 = 8.6 فولت.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "يمكن توصيل LED مباشرة بمصدر دون مقاومة بأمان.",
+          "answer": false,
+          "explain": "يلزمه مقاومة تحدد التيار وإلا قد يتلف.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح الصمام الثنائي والتقويم.",
+          "modelAnswer": "شبه موصل N وP؛ وصلة ونضوب؛ غير خطي؛ أمامي 0.7؛ عكسي؛ مثال 10 mA؛ نصف موجة وقنطرة 1.4؛ 8.6؛ مكثف وتموج؛ زينر؛ LED 300 أوم؛ والقاعدة.",
+          "explain": "صمام وتقويم وحماية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-elx-bjt",
+      "lessonId": "les-elx-bjt",
+      "topicId": "top-elx-1",
+      "subjectId": "subj-electronics-basic",
+      "title": "اختبار: الترانزستور ثنائي القطبية: المفتاح والمضخم",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "أطراف BJT:",
+          "choices": [
+            "مشع وقاعدة ومجمع",
+            "مصعد ومهبط فقط",
+            "طرفان",
+            "أربعة أطراف"
+          ],
+          "answer": 0,
+          "explain": "مع نوعي NPN وPNP.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "IC عند β = 100 وIB = 0.05 ملي أمبير:",
+          "choices": [
+            "5 ملي أمبير",
+            "0.5 ملي أمبير",
+            "50 ملي أمبير",
+            "0.0005 ملي أمبير"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 100 × 0.05 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "IB الأدنى لحمل 100 ملي أمبير وβ = 50:",
+          "choices": [
+            "2 ملي أمبير",
+            "0.5 ملي أمبير",
+            "5000 ملي أمبير",
+            "20 ملي أمبير"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 100 ÷ 50 = 2 mA.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "قيمة β ثابتة تماماً لكل العناصر من الطراز نفسه.",
+          "answer": false,
+          "explain": "β تتفاوت كثيراً فلا يعتمد عليها وحدها.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح الترانزستور ثنائي القطبية.",
+          "modelAnswer": "أطراف؛ NPN وPNP؛ انحيازات؛ 0.7؛ IC=βIB؛ تفاوت β؛ مثال 5 mA؛ قطع وإشباع؛ 2 mA؛ RB 1075؛ تحيز؛ عكس 180؛ حرارة؛ محاذير؛ والقاعدة.",
+          "explain": "β وانحياز وقطع وإشباع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-apm-algebra",
+      "lessonId": "les-apm-algebra",
+      "topicId": "top-apm-1",
+      "subjectId": "subj-applied-math",
+      "title": "اختبار: الجبر والمعادلات والمثلثات للتطبيقات الفنية",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "حل 3x + 5 = 20:",
+          "choices": [
+            "x = 5",
+            "x = 8",
+            "x = 15",
+            "x = 25"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 15 ÷ 3 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "وتر مثلث قائم ضلعاه 3 و4:",
+          "choices": [
+            "5",
+            "7",
+            "12",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "الحساب: √(9+16) = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "جذرا x² − 5x + 6 = 0:",
+          "choices": [
+            "3 و2",
+            "5 و6",
+            "1 و6",
+            "−2 و−3"
+          ],
+          "answer": 0,
+          "explain": "المميز يساوي 1 فيكون الجذران 3 و2.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "يمكن إهمال وحدة الزاوية (درجات أو راديان) في الآلة الحاسبة.",
+          "answer": false,
+          "explain": "اختيار الوحدة الخطأ يعطي نتائج خاطئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح حل المعادلات والمثلثات.",
+          "modelAnswer": "عزل؛ مثال 5؛ إعادة ترتيب V=IR؛ 5.45 أمبير؛ معادلتان 6 و4؛ قانون عام 3 و2؛ فيثاغورس 5؛ نسب؛ سلم 4 و3؛ دالة خطية 50؛ تحقق؛ والقاعدة.",
+          "explain": "اعزل وحل وتحقق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gcn-mole",
+      "lessonId": "les-gcn-mole",
+      "topicId": "top-gcn-1",
+      "subjectId": "subj-gen-chem-nurs",
+      "title": "اختبار: المول والكتلة المولية والتركيز المولاري",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "مولات 117 غراماً من NaCl (58.44 غ/مول):",
+          "choices": [
+            "نحو 2 مول",
+            "نحو 0.5 مول",
+            "نحو 117 مول",
+            "نحو 20 مول"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 117 ÷ 58.44 ≈ 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "مولارية 0.5 مول في 2 لتر:",
+          "choices": [
+            "0.25 M",
+            "1 M",
+            "4 M",
+            "2.5 M"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 0.5 ÷ 2 = 0.25.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "تخفيف 100 مل من 2 M إلى 500 مل ينتج:",
+          "choices": [
+            "0.4 M",
+            "10 M",
+            "2 M",
+            "0.04 M"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2×100÷500 = 0.4.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "يصح تحضير محلول دوائي اعتماداً على حسابات هذا الدرس وحدها.",
+          "answer": false,
+          "explain": "الحساب تعليمي ولا يغني عن البروتوكولات والصيدلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح المول والمولارية والتخفيف.",
+          "modelAnswer": "مول وأفوجادرو؛ كتلة مولية 58.44؛ مولات؛ مولارية؛ مذاب ومذيب؛ 0.25؛ تخفيف 0.4؛ ملحي 154؛ نسب؛ توتر؛ محاذير؛ والقاعدة.",
+          "explain": "مولات ومولارية وتخفيف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gcn-ph",
+      "lessonId": "les-gcn-ph",
+      "topicId": "top-gcn-1",
+      "subjectId": "subj-gen-chem-nurs",
+      "title": "اختبار: الحموض والقواعد والأس الهيدروجيني pH",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "pH محلول [H3O+] = 1×10^-3:",
+          "choices": [
+            "3",
+            "11",
+            "−3",
+            "0.003"
+          ],
+          "answer": 0,
+          "explain": "الحساب: −log(10^-3) = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "pH المحلول المتعادل عند 25 درجة:",
+          "choices": [
+            "7",
+            "0",
+            "14",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "عندها [H3O+] = [OH−] = 10^-7.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "محلول pH 3 مقارنة بـ pH 5 أكثر حمضية بـ:",
+          "choices": [
+            "100 مرة",
+            "2 مرة",
+            "10 مرات",
+            "3 مرات"
+          ],
+          "answer": 0,
+          "explain": "الفرق وحدتان أي 10^2.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "pH + pOH = 14 في أي درجة حرارة.",
+          "answer": false,
+          "explain": "القيمة 14 خاصة بدرجة 25 درجة مئوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح pH والمحاليل المنظمة.",
+          "modelAnswer": "برونستد؛ تأين الماء؛ Kw؛ pH وpOH؛ أمثلة 3 و7 و12؛ عشرة أضعاف؛ قوي وضعيف؛ منظم؛ معادلة؛ كواشف؛ محاذير؛ والقاعدة.",
+          "explain": "pH وعشرة أضعاف ومنظم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gbn-membrane",
+      "lessonId": "les-gbn-membrane",
+      "topicId": "top-gbn-1",
+      "subjectId": "subj-gen-bio-nurs",
+      "title": "اختبار: غشاء الخلية والنقل السلبي والنشط",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "النقل السلبي:",
+          "choices": [
+            "لا يحتاج طاقة من الخلية",
+            "يحتاج ATP دائماً",
+            "يعاكس التدرج دائماً",
+            "لا يحدث"
+          ],
+          "answer": 0,
+          "explain": "الحركة من الأعلى إلى الأدنى تركيزاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "الأسموزية هي انتشار:",
+          "choices": [
+            "الماء عبر غشاء انتقائي النفاذية",
+            "البروتين فقط",
+            "الدهون فقط",
+            "الضوء"
+          ],
+          "answer": 0,
+          "explain": "نحو الجهة الأعلى تركيز مذاب.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "خلية حيوانية في محلول مفرط التوتر:",
+          "choices": [
+            "تنكمش لخروج الماء",
+            "تنتفخ",
+            "لا تتأثر دائماً",
+            "تتضاعف"
+          ],
+          "answer": 0,
+          "explain": "الماء يخرج نحو التركيز الأعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "النقل النشط يتم دون طاقة.",
+          "answer": false,
+          "explain": "يحتاج طاقة غالباً ATP لأنه عكس التدرج.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح النقل عبر غشاء الخلية.",
+          "modelAnswer": "غشاء انتقائي؛ سلبي؛ انتشار؛ أسموزية؛ ميسر؛ نشط؛ مضخة صوديوم؛ حالات توتر؛ بروتينات؛ فوسفوليبيد؛ مثال؛ والقاعدة.",
+          "explain": "سلبي ونشط وأسموزية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gbn-cycle",
+      "lessonId": "les-gbn-cycle",
+      "topicId": "top-gbn-1",
+      "subjectId": "subj-gen-bio-nurs",
+      "title": "اختبار: دورة الخلية والانقسام المتساوي",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "تضاعف DNA يحدث في الطور:",
+          "choices": [
+            "S",
+            "M",
+            "G0 فقط",
+            "النهائي"
+          ],
+          "answer": 0,
+          "explain": "من الطور البيني.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "ترتيب الانقسام المتساوي:",
+          "choices": [
+            "تمهيدي فاستوائي فانفصالي فنهائي",
+            "نهائي فتمهيدي",
+            "استوائي فقط",
+            "انفصالي فتمهيدي"
+          ],
+          "answer": 0,
+          "explain": "ثم انقسام السيتوبلازم.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "خلية واحدة بعد 4 انقسامات متتالية:",
+          "choices": [
+            "16 خلية",
+            "8 خلايا",
+            "4 خلايا",
+            "32 خلية"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2^4 = 16 خلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "الانقسام المتساوي ينتج أربع خلايا بنصف الكروموسومات.",
+          "answer": false,
+          "explain": "ذلك المنصف؛ المتساوي ينتج خليتين متماثلتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح دورة الخلية والانقسام المتساوي.",
+          "modelAnswer": "دورة؛ طور بيني G1 وS وG2؛ M؛ أطوار؛ ناتج؛ استعمالات؛ نقاط فحص؛ أورام مفاهيمياً؛ منصف؛ حساب 16؛ محاذير؛ والقاعدة.",
+          "explain": "طور بيني وأطوار ونقاط فحص.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mte-parts",
+      "lessonId": "les-mte-parts",
+      "topicId": "top-mte-1",
+      "subjectId": "subj-med-english",
+      "title": "اختبار: أجزاء المصطلح الطبي: البادئة والجذر واللاحقة",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "اللاحقة -itis تعني:",
+          "choices": [
+            "التهاب",
+            "استئصال",
+            "علم",
+            "بطء"
+          ],
+          "answer": 0,
+          "explain": "مثل hepatitis التهاب الكبد.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "الجذر nephr/o يخص:",
+          "choices": [
+            "الكلية",
+            "الكبد",
+            "القلب",
+            "الجلد"
+          ],
+          "answer": 0,
+          "explain": "ومنه nephrectomy.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "bradycardia تعني:",
+          "choices": [
+            "بطء القلب",
+            "سرعة القلب",
+            "التهاب القلب",
+            "استئصال القلب"
+          ],
+          "answer": 0,
+          "explain": "brady بطيء وcardia القلب.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "الهجاء الدقيق غير مهم في المصطلحات الطبية.",
+          "answer": false,
+          "explain": "حرف واحد قد يغير المعنى.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح أجزاء المصطلح الطبي.",
+          "modelAnswer": "بادئة وجذر ولاحقة وحرف وصل؛ جذور؛ لواحق؛ بوادئ؛ أمثلة؛ طريقة التحليل؛ حرف الوصل؛ هجاء؛ اختصارات؛ محاذير؛ والقاعدة.",
+          "explain": "حلل واحفظ وانتبه للهجاء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mte-position",
+      "lessonId": "les-mte-position",
+      "topicId": "top-mte-1",
+      "subjectId": "subj-med-english",
+      "title": "اختبار: الوضع التشريحي والمصطلحات الاتجاهية",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "anterior تعني:",
+          "choices": [
+            "أمامي",
+            "خلفي",
+            "علوي",
+            "سفلي"
+          ],
+          "answer": 0,
+          "explain": "ومقابلها posterior.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "المستوى السهمي يقسم الجسم إلى:",
+          "choices": [
+            "يمين ويسار",
+            "علوي وسفلي",
+            "أمامي وخلفي",
+            "أربعة أجزاء"
+          ],
+          "answer": 0,
+          "explain": "والجبهي أمامي وخلفي.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "في التوثيق المقصود باليمين:",
+          "choices": [
+            "يمين المريض",
+            "يمين الملاحظ",
+            "أي جهة",
+            "لا يهم"
+          ],
+          "answer": 0,
+          "explain": "لتجنب الخطأ في جانب الجسم.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "الركبة distal بالنسبة إلى الكاحل.",
+          "answer": false,
+          "explain": "الركبة أقرب إلى الجذع فهي proximal للكاحل.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح الوضع التشريحي والمصطلحات الاتجاهية.",
+          "modelAnswer": "وضع قياسي؛ غرض؛ أزواج؛ proximal وdistal؛ مستويات؛ تجاويف؛ أرباع؛ جملة إنجليزية؛ يمين المريض؛ والقاعدة.",
+          "explain": "وضع قياسي وأزواج وجانب المريض.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
