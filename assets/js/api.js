@@ -74,7 +74,7 @@ export const api = {
   push(payload) { return this.req('POST', '/api/sync', payload); },
 
   // المدرس الذكي
-  tutor(question, context, extra) { return this.req('POST', '/api/ai/tutor', { question, context, ...(extra && extra.lesson_id ? { lesson_id: String(extra.lesson_id).slice(0, 80) } : {}), country: (() => { try { return localStorage.getItem('nabiq.country') === 'eg' ? 'eg' : 'ps'; } catch { return 'ps'; } })() }); },
+  tutor(question, context, extra) { return this.req('POST', '/api/ai/tutor', { question, context, ...(extra && extra.lesson_id ? { lesson_id: String(extra.lesson_id).slice(0, 80) } : {}), country: (() => { try { const c = localStorage.getItem('nabiq.country'); return c === 'eg' || c === 'jo' ? c : 'ps'; } catch { return 'ps'; } })() }); },
 
   // مصادر المكتبة المضافة من الإدارة
   serverResources() { return this.req('GET', '/api/resources'); },

@@ -34,7 +34,7 @@ const app = document.getElementById('app');
 const paramSubj = new URLSearchParams(location.search).get('subject');
 
 const subjName = id => findSubject(cur, id)?.subject.name || id;
-let list = paramSubj ? res.resources.filter(r => r.subjects.includes(paramSubj)) : res.resources;
+let list = paramSubj ? res.resources.filter(r => (r.subjects || []).includes(paramSubj)) : res.resources;
 
 app.innerHTML = `
   <h2>المكتبة الذكية</h2>
@@ -44,11 +44,11 @@ app.innerHTML = `
       <div class="card">
         <div class="between" style="margin-bottom:8px">
           <span class="chip info">${r.type}</span>
-          <span class="chip ${r.verified === 'fetched' ? 'ok' : 'info'} small"><i data-lucide="badge-check"></i> ${r.verified === 'fetched' ? 'تحقق مباشر' : r.verified === 'owner' ? 'أضافته الإدارة' : 'تحقق عبر الفهارس'} ${r.verified_at}</span>
+          <span class="chip ${r.verified === 'fetched' ? 'ok' : 'info'} small"><i data-lucide="badge-check"></i> ${r.verified === 'fetched' ? 'تحقق مباشر' : r.verified === 'owner' ? 'أضافته الإدارة' : 'تحقق عبر الفهارس'} ${r.verified_at || ''}</span>
         </div>
         <h3 style="font-size:17px;margin-bottom:6px">${r.title}</h3>
-        <p class="muted small" style="margin-bottom:10px">${r.description}</p>
-        <p class="small" style="margin-bottom:12px"><strong>الجهة:</strong> ${r.org} · <strong>اللغة:</strong> ${r.language} · <strong>الموثوقية:</strong> ${r.reliability}${r.license ? ` · <strong>الترخيص:</strong> ${r.license}` : ''}</p>
+        ${r.description ? `<p class="muted small" style="margin-bottom:10px">${r.description}</p>` : ''}
+        <p class="small" style="margin-bottom:12px">${[r.org && `<strong>الجهة:</strong> ${r.org}`, r.language && `<strong>اللغة:</strong> ${r.language}`, r.reliability && `<strong>الموثوقية:</strong> ${r.reliability}`].filter(Boolean).join(' · ')}${r.license ? ` · <strong>الترخيص:</strong> ${r.license}` : ''}</p>
         <div class="row">
           <a class="btn sm" href="${r.url}" target="_blank" rel="noopener"><i data-lucide="external-link"></i> فتح المصدر</a>
           <button class="btn sm ghost" data-report="${r.id}"><i data-lucide="flag"></i> إبلاغ عن رابط</button>

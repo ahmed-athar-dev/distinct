@@ -217,16 +217,16 @@ function flattenLessons(curr) {
   walk(curr, '');
   return out;
 }
-const _lessonCaches = { ps: { at: 0, lessons: null }, eg: { at: 0, lessons: null } };
+const _lessonCaches = { ps: { at: 0, lessons: null }, eg: { at: 0, lessons: null }, jo: { at: 0, lessons: null } };
 // الدولة: ps (افتراضي) أو eg. استرجاع المراجع يقتصر على دروس دولة المستخدم فقط (معرفات مصر تبدأ بـ eg-).
 async function loadLessons(env, country = 'ps') {
-  country = country === 'eg' ? 'eg' : 'ps';
-  if (typeof env.LESSONS_LOADER === 'function') return flattenLessons(await env.LESSONS_LOADER(country)).filter(l => country === 'eg' ? String(l.id).startsWith('eg-') : !String(l.id).startsWith('eg-'));
+  country = country === 'eg' || country === 'jo' ? country : 'ps';
+  if (typeof env.LESSONS_LOADER === 'function') return flattenLessons(await env.LESSONS_LOADER(country)).filter(l => country === 'ps' ? !/^(eg|jo)-/.test(String(l.id)) : String(l.id).startsWith(country + '-'));
   const now = Date.now();
   let _lessonCache = _lessonCaches[country];
   if (_lessonCache.lessons && now - _lessonCache.at < 10 * 60 * 1000) return _lessonCache.lessons;
   const base = String(env.SITE_BASE || 'https://ahmed-athar-dev.github.io/distinct').replace(/\/$/, '');
-  const res = await fetch(base + (country === 'eg' ? '/data/eg/curriculum.json' : '/data/curriculum.json'), { cf: { cacheTtl: 600 } });
+  const res = await fetch(base + (country === 'ps' ? '/data/curriculum.json' : '/data/' + country + '/curriculum.json'), { cf: { cacheTtl: 600 } });
   if (!res.ok) throw new Error('curriculum_fetch_' + res.status);
   const lessons = flattenLessons(await res.json());
   _lessonCaches[country] = { at: now, lessons };

@@ -48,7 +48,7 @@ if (!found) {
   const grounded = refIds.map(rid => res.resources.find(r => r.id === rid)).filter(Boolean);
   const placement = grounded.filter(r => r.role === 'placement');
   const contentRefs = grounded.filter(r => r.role !== 'placement');
-  const srcs = res.resources.filter(r => r.subjects.includes(subject.id) && !refIds.includes(r.id));
+  const srcs = res.resources.filter(r => (r.subjects || []).includes(subject.id) && !refIds.includes(r.id));
   const reqs = (lesson.requires || []).map(rid => findLesson(cur, rid)).filter(Boolean);
   const favs = store.getFavs();
   const isFav = favs.some(f => f.id === lesson.id && f.kind === 'lesson');
