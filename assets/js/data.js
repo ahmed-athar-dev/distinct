@@ -68,7 +68,19 @@ function load(name0) {
   })();
   return inflight[name];
 }
-export const getCurriculum = () => load('curriculum.lite');
+// دروس عليها hidden:true (إصدار قديم) تبقى في البيانات والتقدم محفوظ، لكنها لا تظهر في القوائم
+function dropHidden(c) {
+  for (const st of c.stages || []) for (const tr of st.tracks || []) for (const sb of tr.subjects || []) {
+    if (!sb.topics) continue;
+    sb.topics = sb.topics.filter(tp => {
+      if (!tp.lessons?.some(l => l.hidden)) return true;
+      tp.lessons = tp.lessons.filter(l => !l.hidden);
+      return tp.lessons.length > 0;
+    });
+  }
+  return c;
+}
+export const getCurriculum = () => load('curriculum.lite').then(dropHidden);
 export const getCurriculumFull = () => load('curriculum');
 export const getLessonBodies = subjectId => load('lessons/' + subjectId);
 export const getSubjectQuizzes = subjectId => load('quizzes/' + subjectId);
