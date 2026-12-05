@@ -38644,6 +38644,2130 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-p10-scalar-vector",
+      "lessonId": "jo-les-p10-scalar-vector",
+      "topicId": "jo-top-p10-s1-u1",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: الكميات القياسية والكميات المتجهة",
+      "questions": [
+        {
+          "id": "jqp10a1",
+          "type": "mcq",
+          "body": "أي مما يلي كمية متجهة؟",
+          "choices": [
+            "المسافة",
+            "الكتلة",
+            "الإزاحة",
+            "الزمن"
+          ],
+          "answer": 2,
+          "explain": "للإزاحة اتجاه.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10a2",
+          "type": "mcq",
+          "body": "مسافة وإزاحة من مشي 3 m شرقًا ثم 4 m شمالًا:",
+          "choices": [
+            "5 m و7 m",
+            "7 m و7 m",
+            "12 m و5 m",
+            "7 m و5 m"
+          ],
+          "answer": 3,
+          "explain": "الإزاحة √(9+16).",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10a3",
+          "type": "mcq",
+          "body": "أي مما يلي كمية قياسية؟",
+          "choices": [
+            "درجة الحرارة",
+            "القوة",
+            "التسارع",
+            "السرعة المتجهة"
+          ],
+          "answer": 0,
+          "explain": "لا اتجاه لها.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10a4",
+          "type": "tf",
+          "body": "المسافة كمية متجهة.",
+          "answer": false,
+          "explain": "المسافة قياسية والإزاحة متجهة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-vec-add",
+      "lessonId": "jo-les-p10-vec-add",
+      "topicId": "jo-top-p10-s1-u1",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: جمع المتجهات وطرحها",
+      "questions": [
+        {
+          "id": "jqp10b1",
+          "type": "mcq",
+          "body": "محصلة قوتين متعامدتين 3 N و4 N:",
+          "choices": [
+            "12 N",
+            "7 N",
+            "5 N",
+            "1 N"
+          ],
+          "answer": 2,
+          "explain": "الحساب: √25.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10b2",
+          "type": "mcq",
+          "body": "المركبة الأفقية لمتجه A بزاوية θ:",
+          "choices": [
+            "A tanθ",
+            "A/θ",
+            "A cosθ",
+            "A sinθ"
+          ],
+          "answer": 2,
+          "explain": "مع المحور الأفقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10b3",
+          "type": "mcq",
+          "body": "محصلة 6 N و2 N متعاكستين على خط واحد:",
+          "choices": [
+            "4 N",
+            "12 N",
+            "3 N",
+            "8 N"
+          ],
+          "answer": 0,
+          "explain": "تطرح المقادير.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10b4",
+          "type": "tf",
+          "body": "نجمع المتجهات بطريقة الرأس إلى الذيل.",
+          "answer": true,
+          "explain": "تُرسم المحصلة من ذيل الأول إلى رأس الأخير.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-motion-1d",
+      "lessonId": "jo-les-p10-motion-1d",
+      "topicId": "jo-top-p10-s1-u2",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: الحركة في بعد واحد",
+      "questions": [
+        {
+          "id": "jqp10c1",
+          "type": "mcq",
+          "body": "السرعة بعد 5 s من السكون بتسارع 2 m/s²:",
+          "choices": [
+            "2.5 m/s",
+            "10 m/s",
+            "7 m/s",
+            "25 m/s"
+          ],
+          "answer": 1,
+          "explain": "الحساب: v = at.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10c2",
+          "type": "mcq",
+          "body": "الإزاحة بعد 5 s في الحالة نفسها:",
+          "choices": [
+            "10 m",
+            "50 m",
+            "12.5 m",
+            "25 m"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 25 m. ½at².",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10c3",
+          "type": "mcq",
+          "body": "ميل منحنى السرعة–الزمن يمثل:",
+          "choices": [
+            "الكتلة",
+            "القوة",
+            "الإزاحة",
+            "التسارع"
+          ],
+          "answer": 3,
+          "explain": "تعريف التسارع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10c4",
+          "type": "tf",
+          "body": "تسارع الجاذبية الأرضية نحو الأسفل نحو 9.8 m/s².",
+          "answer": true,
+          "explain": "قيمة g القياسية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-motion-2d",
+      "lessonId": "jo-les-p10-motion-2d",
+      "topicId": "jo-top-p10-s1-u2",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: الحركة في بعدين",
+      "questions": [
+        {
+          "id": "jqp10d1",
+          "type": "mcq",
+          "body": "المركبة الأفقية لسرعة المقذوف (مع إهمال الهواء):",
+          "choices": [
+            "متناقصة",
+            "ثابتة",
+            "متزايدة",
+            "صفر"
+          ],
+          "answer": 1,
+          "explain": "لا تسارع أفقيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10d2",
+          "type": "mcq",
+          "body": "زاوية أكبر مدى:",
+          "choices": [
+            "30°",
+            "60°",
+            "45°",
+            "90°"
+          ],
+          "answer": 2,
+          "explain": "sin 2θ = 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10d3",
+          "type": "mcq",
+          "body": "زمن سقوط جسم أفقيًا من 20 m (g≈10):",
+          "choices": [
+            "10 s",
+            "4 s",
+            "1 s",
+            "2 s"
+          ],
+          "answer": 3,
+          "explain": "√(2×20/10).",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10d4",
+          "type": "tf",
+          "body": "المركبتان الأفقية والرأسية لحركة المقذوف مستقلتان.",
+          "answer": true,
+          "explain": "تحسب كل منهما على حدة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-newton",
+      "lessonId": "jo-les-p10-newton",
+      "topicId": "jo-top-p10-s1-u2",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: قوانين الحركة لنيوتن",
+      "questions": [
+        {
+          "id": "jqp10e1",
+          "type": "mcq",
+          "body": "تسارع جسم كتلته 5 kg بقوة محصلة 20 N:",
+          "choices": [
+            "4 m/s²",
+            "15 m/s²",
+            "0.25 m/s²",
+            "100 m/s²"
+          ],
+          "answer": 0,
+          "explain": "الحساب: a=F/m.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10e2",
+          "type": "mcq",
+          "body": "القانون الأول لنيوتن يسمى قانون:",
+          "choices": [
+            "هوك",
+            "الطفو",
+            "القصور الذاتي",
+            "الجذب العام"
+          ],
+          "answer": 2,
+          "explain": "ثبات الحالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10e3",
+          "type": "mcq",
+          "body": "قوتا الفعل ورد الفعل:",
+          "choices": [
+            "تتلاشيان دائمًا",
+            "تؤثران في جسمين مختلفين",
+            "تؤثران في الجسم نفسه",
+            "غير متساويتين"
+          ],
+          "answer": 1,
+          "explain": "القانون الثالث.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10e4",
+          "type": "tf",
+          "body": "وحدة القوة هي النيوتن.",
+          "answer": true,
+          "explain": "N = kg·m/s².",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-weight",
+      "lessonId": "jo-les-p10-weight",
+      "topicId": "jo-top-p10-s2-u4",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: الوزن وقانون الجذب العام",
+      "questions": [
+        {
+          "id": "jqp10f1",
+          "type": "mcq",
+          "body": "وزن جسم كتلته 10 kg على الأرض (g≈9.8):",
+          "choices": [
+            "10 N",
+            "9.8 N",
+            "98 N",
+            "980 N"
+          ],
+          "answer": 2,
+          "explain": "الحساب: W=mg.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10f2",
+          "type": "mcq",
+          "body": "عند مضاعفة المسافة بين كتلتين تصبح قوة الجذب:",
+          "choices": [
+            "لا تتغير",
+            "نصفها",
+            "ضعفها",
+            "ربعها"
+          ],
+          "answer": 3,
+          "explain": "الحساب: F ∝ 1/r².",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10f3",
+          "type": "mcq",
+          "body": "الكمية التي لا تتغير بتغير المكان:",
+          "choices": [
+            "قوة الجذب",
+            "الوزن",
+            "g",
+            "الكتلة"
+          ],
+          "answer": 3,
+          "explain": "مقدار المادة ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10f4",
+          "type": "tf",
+          "body": "الوزن والكتلة كميتان متطابقتان.",
+          "answer": false,
+          "explain": "الوزن قوة والكتلة مقدار المادة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-force-apps",
+      "lessonId": "jo-les-p10-force-apps",
+      "topicId": "jo-top-p10-s2-u4",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: تطبيقات على القوى",
+      "questions": [
+        {
+          "id": "jqp10g1",
+          "type": "mcq",
+          "body": "تسارع 2 kg يُسحب بـ 10 N وμ=0.25 (g=10):",
+          "choices": [
+            "5 m/s²",
+            "1 m/s²",
+            "2.5 m/s²",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "الحساب: (10−5)/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10g2",
+          "type": "mcq",
+          "body": "مركبة الوزن الموازية لمستوى مائل بزاوية θ:",
+          "choices": [
+            "mg cosθ",
+            "mg sinθ",
+            "mg",
+            "mg tanθ"
+          ],
+          "answer": 1,
+          "explain": "تسبب الانزلاق.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10g3",
+          "type": "mcq",
+          "body": "قوة الاحتكاك الحركي تساوي:",
+          "choices": [
+            "F/m",
+            "μN",
+            "mg",
+            "ma"
+          ],
+          "answer": 1,
+          "explain": "الحساب: f = μN.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10g4",
+          "type": "tf",
+          "body": "القوة العمودية تؤثر موازية للسطح.",
+          "answer": false,
+          "explain": "تؤثر عموديًا على السطح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-centripetal",
+      "lessonId": "jo-les-p10-centripetal",
+      "topicId": "jo-top-p10-s2-u4",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: القوة المركزية",
+      "questions": [
+        {
+          "id": "jqp10h1",
+          "type": "mcq",
+          "body": "القوة المركزية لـ 0.5 kg وr=1 m وv=4 m/s:",
+          "choices": [
+            "4 N",
+            "16 N",
+            "2 N",
+            "8 N"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 8 N. mv²/r.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10h2",
+          "type": "mcq",
+          "body": "اتجاه التسارع المركزي:",
+          "choices": [
+            "عمودي على الورقة دائمًا",
+            "مماس المسار",
+            "للخارج",
+            "نحو المركز"
+          ],
+          "answer": 3,
+          "explain": "يغير الاتجاه.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10h3",
+          "type": "mcq",
+          "body": "عند انقطاع الخيط ينطلق الجسم:",
+          "choices": [
+            "نحو المركز",
+            "للخارج شعاعيًا",
+            "يتوقف",
+            "مماسًا للمسار"
+          ],
+          "answer": 3,
+          "explain": "قانون القصور.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10h4",
+          "type": "tf",
+          "body": "القوة المركزية نوع جديد من القوى الأساسية.",
+          "answer": false,
+          "explain": "هي محصلة قوى حقيقية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-static-fluids",
+      "lessonId": "jo-les-p10-static-fluids",
+      "topicId": "jo-top-p10-s2-u5",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: الموائع الساكنة",
+      "questions": [
+        {
+          "id": "jqp10i1",
+          "type": "mcq",
+          "body": "الضغط الإضافي على عمق 10 m في الماء (g=10):",
+          "choices": [
+            "10⁴ Pa",
+            "10⁵ Pa",
+            "10⁶ Pa",
+            "10³ Pa"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 10⁵ Pa. ρgh.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10i2",
+          "type": "mcq",
+          "body": "وحدة الضغط:",
+          "choices": [
+            "N",
+            "J",
+            "Pa",
+            "W"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: Pa. N/m².",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10i3",
+          "type": "mcq",
+          "body": "يطفو الجسم في مائع إذا كانت كثافته:",
+          "choices": [
+            "أقل من كثافة المائع",
+            "تساوي صفرًا فقط",
+            "أكبر من كثافة المائع",
+            "لا علاقة"
+          ],
+          "answer": 0,
+          "explain": "مبدأ الطفو.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10i4",
+          "type": "tf",
+          "body": "ينتقل الضغط في مائع محصور بالتساوي إلى جميع أجزائه.",
+          "answer": true,
+          "explain": "هذا مبدأ باسكال.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-moving-fluids",
+      "lessonId": "jo-les-p10-moving-fluids",
+      "topicId": "jo-top-p10-s2-u5",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: الموائع المتحركة",
+      "questions": [
+        {
+          "id": "jqp10j1",
+          "type": "mcq",
+          "body": "سرعة الماء بعد تضيق الأنبوب من 4 cm² إلى 1 cm² (من 2 m/s):",
+          "choices": [
+            "2 m/s",
+            "8 m/s",
+            "0.5 m/s",
+            "4 m/s"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 8 m/s. A₁v₁/A₂.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10j2",
+          "type": "mcq",
+          "body": "حسب برنولي، حيث تزداد السرعة:",
+          "choices": [
+            "يقل الضغط",
+            "يصبح صفرًا",
+            "يزداد الضغط",
+            "لا يتغير"
+          ],
+          "answer": 0,
+          "explain": "تحول الطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10j3",
+          "type": "mcq",
+          "body": "معادلة الاستمرارية تعبر عن حفظ:",
+          "choices": [
+            "الزخم الزاوي",
+            "التدفق الحجمي",
+            "الكتلة النقطية",
+            "الشحنة"
+          ],
+          "answer": 1,
+          "explain": "للمائع غير القابل للانضغاط.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10j4",
+          "type": "tf",
+          "body": "Q = Av يمثل معدل التدفق الحجمي.",
+          "answer": true,
+          "explain": "مساحة المقطع في السرعة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-waves",
+      "lessonId": "jo-les-p10-waves",
+      "topicId": "jo-top-p10-s2-u6",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: الموجات وصفاتها",
+      "questions": [
+        {
+          "id": "jqp10k1",
+          "type": "mcq",
+          "body": "سرعة موجة ترددها 5 Hz وطولها 2 m:",
+          "choices": [
+            "7 m/s",
+            "10 m/s",
+            "0.4 m/s",
+            "2.5 m/s"
+          ],
+          "answer": 1,
+          "explain": "الحساب: v=fλ.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10k2",
+          "type": "mcq",
+          "body": "الموجة الصوتية موجة:",
+          "choices": [
+            "مستعرضة فقط",
+            "كهرومغناطيسية",
+            "ميكانيكية طولية",
+            "بلا وسط"
+          ],
+          "answer": 2,
+          "explain": "تحتاج وسطًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10k3",
+          "type": "mcq",
+          "body": "الزمن الدوري لموجة ترددها 5 Hz:",
+          "choices": [
+            "0.5 s",
+            "10 s",
+            "5 s",
+            "0.2 s"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 1/f.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10k4",
+          "type": "tf",
+          "body": "الموجات تنقل الطاقة دون نقل المادة.",
+          "answer": true,
+          "explain": "الجسيمات تهتز حول مواضعها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-p10-wave-props",
+      "lessonId": "jo-les-p10-wave-props",
+      "topicId": "jo-top-p10-s2-u6",
+      "subjectId": "jo-subj-g10-physics",
+      "title": "اختبار: خصائص الحركة الموجية",
+      "questions": [
+        {
+          "id": "jqp10l1",
+          "type": "mcq",
+          "body": "عند انتقال الموجة بين وسطين يبقى ثابتًا:",
+          "choices": [
+            "السرعة",
+            "الطول الموجي",
+            "الاتجاه",
+            "التردد"
+          ],
+          "answer": 3,
+          "explain": "التردد من المصدر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10l2",
+          "type": "mcq",
+          "body": "زاوية الانعكاس تساوي:",
+          "choices": [
+            "ضعفها",
+            "نصفها",
+            "90°",
+            "زاوية السقوط"
+          ],
+          "answer": 3,
+          "explain": "قانون الانعكاس.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10l3",
+          "type": "mcq",
+          "body": "التداخل البناء يزيد:",
+          "choices": [
+            "الطول الموجي",
+            "التردد",
+            "السعة",
+            "الزمن الدوري"
+          ],
+          "answer": 2,
+          "explain": "قمة مع قمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqp10l4",
+          "type": "tf",
+          "body": "الحيود أوضح عندما تقارب الفتحة الطول الموجي.",
+          "answer": true,
+          "explain": "هذا شرط ظهور الحيود.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-bohr",
+      "lessonId": "jo-les-c10-bohr",
+      "topicId": "jo-top-c10-s1-u1",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: نظرية بور لذرة الهيدروجين",
+      "questions": [
+        {
+          "id": "jqc10a1",
+          "type": "mcq",
+          "body": "عند انتقال الإلكترون من مستوى أعلى إلى أدنى يحدث:",
+          "choices": [
+            "زيادة الكتلة",
+            "تفكك النواة",
+            "إصدار فوتون",
+            "امتصاص فوتون"
+          ],
+          "answer": 2,
+          "explain": "تُطلق الطاقة الفائضة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10a2",
+          "type": "mcq",
+          "body": "الحالة المستقرة للهيدروجين عند:",
+          "choices": [
+            "n = 1",
+            "n = ∞",
+            "n = 3",
+            "n = 2"
+          ],
+          "answer": 0,
+          "explain": "أدنى مستوى.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10a3",
+          "type": "mcq",
+          "body": "الطيف الخطي للهيدروجين يدل على أن الطاقة:",
+          "choices": [
+            "مكممة",
+            "مستمرة",
+            "عشوائية",
+            "غير موجودة"
+          ],
+          "answer": 0,
+          "explain": "خطوط محددة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10a4",
+          "type": "tf",
+          "body": "طاقة الفوتون المنبعث تساوي الفرق بين طاقتي المستويين.",
+          "answer": true,
+          "explain": "الحساب: ΔE = hf.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-wave-model",
+      "lessonId": "jo-les-c10-wave-model",
+      "topicId": "jo-top-c10-s1-u1",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: النموذج الميكانيكي الموجي للذرة",
+      "questions": [
+        {
+          "id": "jqc10b1",
+          "type": "mcq",
+          "body": "أقصى عدد إلكترونات في فلك واحد:",
+          "choices": [
+            "6",
+            "8",
+            "1",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "بمغزلين متعاكسين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10b2",
+          "type": "mcq",
+          "body": "العدد الكمي الذي يحدد شكل الفلك:",
+          "choices": [
+            "المغزل",
+            "الرئيس n",
+            "الثانوي l",
+            "لا أحد"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: الثانوي l. s وp وd.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10b3",
+          "type": "mcq",
+          "body": "عدد أفلاك p في مستوى فرعي واحد:",
+          "choices": [
+            "5",
+            "3",
+            "1",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "ثلاثة اتجاهات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10b4",
+          "type": "tf",
+          "body": "يمكن تحديد موضع الإلكترون وسرعته معًا بدقة تامة.",
+          "answer": false,
+          "explain": "مبدأ عدم اليقين يمنع ذلك.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-config",
+      "lessonId": "jo-les-c10-config",
+      "topicId": "jo-top-c10-s1-u2",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: التوزيع الإلكتروني للذرات",
+      "questions": [
+        {
+          "id": "jqc10c1",
+          "type": "mcq",
+          "body": "التوزيع الإلكتروني للأكسجين (8):",
+          "choices": [
+            "1s² 2s² 2p⁴",
+            "1s² 2s⁴ 2p²",
+            "1s² 2p⁶",
+            "1s² 2s² 2p⁶"
+          ],
+          "answer": 0,
+          "explain": "8 إلكترونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10c2",
+          "type": "mcq",
+          "body": "عدد إلكترونات التكافؤ للصوديوم:",
+          "choices": [
+            "2",
+            "11",
+            "8",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 3s¹.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10c3",
+          "type": "mcq",
+          "body": "القاعدة التي تنص على الملء المنفرد أولًا:",
+          "choices": [
+            "هوند",
+            "باولي",
+            "دالتون",
+            "بور"
+          ],
+          "answer": 0,
+          "explain": "للأفلاك المتساوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10c4",
+          "type": "tf",
+          "body": "تملأ الأفلاك الأقل طاقة قبل الأعلى.",
+          "answer": true,
+          "explain": "مبدأ البناء التصاعدي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-periodic",
+      "lessonId": "jo-les-c10-periodic",
+      "topicId": "jo-top-c10-s1-u2",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: الخصائص الدورية للعناصر",
+      "questions": [
+        {
+          "id": "jqc10d1",
+          "type": "mcq",
+          "body": "عبر الدورة من اليسار إلى اليمين نصف القطر الذري:",
+          "choices": [
+            "يزداد",
+            "يتضاعف",
+            "ثابت",
+            "يقل"
+          ],
+          "answer": 3,
+          "explain": "تزداد شحنة النواة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10d2",
+          "type": "mcq",
+          "body": "طاقة التأين في المجموعة نحو الأسفل:",
+          "choices": [
+            "تقل",
+            "تصبح صفرًا",
+            "تزداد",
+            "ثابتة"
+          ],
+          "answer": 0,
+          "explain": "يبعد الإلكترون عن النواة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10d3",
+          "type": "mcq",
+          "body": "عناصر المجموعة الواحدة لها نفس:",
+          "choices": [
+            "الكتلة",
+            "العدد الذري",
+            "عدد النيوترونات",
+            "إلكترونات التكافؤ"
+          ],
+          "answer": 3,
+          "explain": "سبب التشابه.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10d4",
+          "type": "tf",
+          "body": "السالبية الكهربائية تزداد عبر الدورة.",
+          "answer": true,
+          "explain": "يزداد جذب النواة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-bonds",
+      "lessonId": "jo-les-c10-bonds",
+      "topicId": "jo-top-c10-s1-u3",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: الروابط الكيميائية وأنواعها",
+      "questions": [
+        {
+          "id": "jqc10e1",
+          "type": "mcq",
+          "body": "نوع الرابطة في NaCl:",
+          "choices": [
+            "تساهمية غير قطبية",
+            "هيدروجينية",
+            "أيونية",
+            "فلزية"
+          ],
+          "answer": 2,
+          "explain": "فلز ولا فلز.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10e2",
+          "type": "mcq",
+          "body": "الرابطة التساهمية تنشأ من:",
+          "choices": [
+            "نواة",
+            "انتقال إلكترونات",
+            "مشاركة إلكترونات",
+            "نيوترونات"
+          ],
+          "answer": 2,
+          "explain": "بين لافلزين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10e3",
+          "type": "mcq",
+          "body": "الرابطة بين ذرتين متساويتين في السالبية:",
+          "choices": [
+            "فلزية",
+            "أيونية",
+            "تساهمية غير قطبية",
+            "قطبية"
+          ],
+          "answer": 2,
+          "explain": "تساوي الجذب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10e4",
+          "type": "tf",
+          "body": "الرابطة الفلزية تحوي إلكترونات حرة الحركة.",
+          "answer": true,
+          "explain": "بحر من الإلكترونات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-formulas",
+      "lessonId": "jo-les-c10-formulas",
+      "topicId": "jo-top-c10-s1-u3",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: الصيغ الكيميائية وخصائص المركبات",
+      "questions": [
+        {
+          "id": "jqc10f1",
+          "type": "mcq",
+          "body": "صيغة مركب Al³⁺ وO²⁻:",
+          "choices": [
+            "AlO₃",
+            "AlO",
+            "Al₂O₃",
+            "Al₃O₂"
+          ],
+          "answer": 2,
+          "explain": "2×3 = 3×2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10f2",
+          "type": "mcq",
+          "body": "المركب الأيوني الصلب:",
+          "choices": [
+            "غاز",
+            "لا يوصل الكهرباء",
+            "سائل عادةً",
+            "يوصل دائمًا"
+          ],
+          "answer": 1,
+          "explain": "الأيونات ثابتة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10f3",
+          "type": "mcq",
+          "body": "أي المحاليل يوصل الكهرباء؟",
+          "choices": [
+            "ماء نقي جدًا",
+            "زيت",
+            "محلول سكر",
+            "محلول NaCl"
+          ],
+          "answer": 3,
+          "explain": "يحوي أيونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10f4",
+          "type": "tf",
+          "body": "مجموع شحنات الأيونات في المركب الأيوني يساوي صفرًا.",
+          "answer": true,
+          "explain": "المركب متعادل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-reactions",
+      "lessonId": "jo-les-c10-reactions",
+      "topicId": "jo-top-c10-s2-u4",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: التفاعلات الكيميائية",
+      "questions": [
+        {
+          "id": "jqc10g1",
+          "type": "mcq",
+          "body": "نوع التفاعل 2H₂ + O₂ → 2H₂O:",
+          "choices": [
+            "اتحاد",
+            "تحلل",
+            "تعادل فقط",
+            "إحلال مزدوج"
+          ],
+          "answer": 0,
+          "explain": "مادتان تكونان واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10g2",
+          "type": "mcq",
+          "body": "نوازن المعادلة بتعديل:",
+          "choices": [
+            "الأرقام السفلية",
+            "الرموز",
+            "الحالات",
+            "المعاملات"
+          ],
+          "answer": 3,
+          "explain": "لا نغير الصيغ.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10g3",
+          "type": "mcq",
+          "body": "من دلائل حدوث التفاعل:",
+          "choices": [
+            "تغير الحجم فقط",
+            "لا شيء",
+            "تصاعد غاز",
+            "بقاء اللون"
+          ],
+          "answer": 2,
+          "explain": "مثل الفوران.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10g4",
+          "type": "tf",
+          "body": "عدد ذرات كل عنصر متساوٍ في طرفي المعادلة الموزونة.",
+          "answer": true,
+          "explain": "قانون حفظ الكتلة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-mole",
+      "lessonId": "jo-les-c10-mole",
+      "topicId": "jo-top-c10-s2-u4",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: المول والكتلة المولية",
+      "questions": [
+        {
+          "id": "jqc10h1",
+          "type": "mcq",
+          "body": "الكتلة المولية للماء:",
+          "choices": [
+            "18 g/mol",
+            "10 g/mol",
+            "2 g/mol",
+            "16 g/mol"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2+16.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10h2",
+          "type": "mcq",
+          "body": "عدد مولات 36 g ماء:",
+          "choices": [
+            "4 mol",
+            "2 mol",
+            "18 mol",
+            "0.5 mol"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 36/18.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10h3",
+          "type": "mcq",
+          "body": "حجم مول غاز عند STP:",
+          "choices": [
+            "22.4 L",
+            "11.2 L",
+            "44.8 L",
+            "1 L"
+          ],
+          "answer": 0,
+          "explain": "الحجم المولي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10h4",
+          "type": "tf",
+          "body": "المول يحوي 6.02×10²³ جسيمًا.",
+          "answer": true,
+          "explain": "عدد أفوغادرو.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-stoich",
+      "lessonId": "jo-les-c10-stoich",
+      "topicId": "jo-top-c10-s2-u4",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: الحسابات الكيميائية",
+      "questions": [
+        {
+          "id": "jqc10i1",
+          "type": "mcq",
+          "body": "مولات الماء من 4 mol H₂ (2H₂+O₂→2H₂O):",
+          "choices": [
+            "1",
+            "2",
+            "8",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "الحساب: نسبة 2:2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10i2",
+          "type": "mcq",
+          "body": "المادة المحددة هي التي:",
+          "choices": [
+            "تبقى بعد التفاعل",
+            "تنتهي أولًا",
+            "لا تتفاعل",
+            "تُضاف أخيرًا"
+          ],
+          "answer": 1,
+          "explain": "تحدد الناتج.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10i3",
+          "type": "mcq",
+          "body": "مولات O₂ اللازمة لتفاعل 4 mol H₂ كاملًا:",
+          "choices": [
+            "8",
+            "4",
+            "2",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "الحساب: نسبة 2:1.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10i4",
+          "type": "tf",
+          "body": "معاملات المعادلة الموزونة تمثل نسب المولات.",
+          "answer": true,
+          "explain": "أساس الحسابات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-energy-changes",
+      "lessonId": "jo-les-c10-energy-changes",
+      "topicId": "jo-top-c10-s2-u5",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: تغيرات الطاقة في التفاعلات الكيميائية",
+      "questions": [
+        {
+          "id": "jqc10j1",
+          "type": "mcq",
+          "body": "إشارة ΔH للتفاعل الطارد:",
+          "choices": [
+            "موجبة",
+            "لا تحدد",
+            "سالبة",
+            "صفر"
+          ],
+          "answer": 2,
+          "explain": "النواتج أقل طاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10j2",
+          "type": "mcq",
+          "body": "التفاعل الذي يخفض درجة حرارة المحيط:",
+          "choices": [
+            "تعادل",
+            "احتراق",
+            "طارد للحرارة",
+            "ماص للحرارة"
+          ],
+          "answer": 3,
+          "explain": "يمتص الطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10j3",
+          "type": "mcq",
+          "body": "ΔH تساوي:",
+          "choices": [
+            "H(نواتج) + H(متفاعلات)",
+            "H(نواتج) × H(متفاعلات)",
+            "H(نواتج) − H(متفاعلات)",
+            "H(متفاعلات) − H(نواتج)"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: H(نواتج) − H(متفاعلات). التعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10j4",
+          "type": "tf",
+          "body": "الاحتراق تفاعل ماص للحرارة.",
+          "answer": false,
+          "explain": "الاحتراق يطلق حرارة فهو طارد.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-bond-energy",
+      "lessonId": "jo-les-c10-bond-energy",
+      "topicId": "jo-top-c10-s2-u5",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: الطاقة الممتصة والطاقة المنبعثة من المادة",
+      "questions": [
+        {
+          "id": "jqc10k1",
+          "type": "mcq",
+          "body": "الحرارة الممتصة عند تسخين 100 g ماء 10°C (c=4.18):",
+          "choices": [
+            "41800 J",
+            "10 J",
+            "418 J",
+            "4180 J"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 4180 J. mcΔT.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10k2",
+          "type": "mcq",
+          "body": "كسر الروابط عملية:",
+          "choices": [
+            "طاردة للطاقة",
+            "لا تغير الطاقة",
+            "ماصة للطاقة",
+            "تنتج الضوء فقط"
+          ],
+          "answer": 2,
+          "explain": "تحتاج طاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10k3",
+          "type": "mcq",
+          "body": "يكون التفاعل طاردًا إذا كانت طاقة تكوين الروابط:",
+          "choices": [
+            "غير محددة",
+            "تساوي صفرًا",
+            "أقل من طاقة كسرها",
+            "أكبر من طاقة كسرها"
+          ],
+          "answer": 3,
+          "explain": "الفائض ينطلق.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10k4",
+          "type": "tf",
+          "body": "تكوين الروابط عملية طاردة للطاقة.",
+          "answer": true,
+          "explain": "تنطلق طاقة عند التكوين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-c10-energy-calc",
+      "lessonId": "jo-les-c10-energy-calc",
+      "topicId": "jo-top-c10-s2-u5",
+      "subjectId": "jo-subj-g10-chemistry",
+      "title": "اختبار: حسابات الطاقة في التفاعلات الكيميائية",
+      "questions": [
+        {
+          "id": "jqc10l1",
+          "type": "mcq",
+          "body": "ΔH لتفاعل B → A إذا كانت A → B تساوي −50 kJ:",
+          "choices": [
+            "+50 kJ",
+            "−50 kJ",
+            "−100 kJ",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "نعكس الإشارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10l2",
+          "type": "mcq",
+          "body": "ΔH للتفاعل 2A → 2B (A→B: −50 kJ):",
+          "choices": [
+            "−50 kJ",
+            "+100 kJ",
+            "−25 kJ",
+            "−100 kJ"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: −100 kJ. نضاعف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10l3",
+          "type": "mcq",
+          "body": "ينص قانون هس على أن ΔH:",
+          "choices": [
+            "دائمًا صفر",
+            "لا تتوقف على مسار التفاعل",
+            "تتوقف على المسار",
+            "دائمًا موجبة"
+          ],
+          "answer": 1,
+          "explain": "دالة حالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqc10l4",
+          "type": "tf",
+          "body": "عند عكس المعادلة تنعكس إشارة ΔH.",
+          "answer": true,
+          "explain": "من سالبة إلى موجبة والعكس.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-evolution",
+      "lessonId": "jo-les-b10-evolution",
+      "topicId": "jo-top-b10-s1-u1",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: تطور الكائنات الحية",
+      "questions": [
+        {
+          "id": "jqb10a1",
+          "type": "mcq",
+          "body": "من أدلة التطور:",
+          "choices": [
+            "السجل الأحفوري",
+            "لون العين فقط",
+            "سرعة الركض",
+            "الطقس"
+          ],
+          "answer": 0,
+          "explain": "بقايا كائنات قديمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10a2",
+          "type": "mcq",
+          "body": "وفق داروين يبقى الأفراد:",
+          "choices": [
+            "العشوائيون",
+            "الأضعف",
+            "الأكثر ملاءمة للبيئة",
+            "الأكبر حجمًا دائمًا"
+          ],
+          "answer": 2,
+          "explain": "ويورثون صفاتهم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10a3",
+          "type": "mcq",
+          "body": "مصدر التباين الجديد في الأليلات:",
+          "choices": [
+            "الطفرات",
+            "الطقس",
+            "التعلم",
+            "الغذاء"
+          ],
+          "answer": 0,
+          "explain": "تغير في DNA.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10a4",
+          "type": "tf",
+          "body": "الانتخاب الطبيعي يتطلب تباينًا في صفات أفراد النوع.",
+          "answer": true,
+          "explain": "بدون تباين لا انتخاب.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-viruses",
+      "lessonId": "jo-les-b10-viruses",
+      "topicId": "jo-top-b10-s1-u2",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: الفيروسات",
+      "questions": [
+        {
+          "id": "jqb10b1",
+          "type": "mcq",
+          "body": "الفيروسات تتكاثر:",
+          "choices": [
+            "في الماء النقي",
+            "بالتبرعم الخلوي",
+            "داخل خلية حية فقط",
+            "بالانقسام الثنائي"
+          ],
+          "answer": 2,
+          "explain": "طفيلي إجباري.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10b2",
+          "type": "mcq",
+          "body": "الغلاف البروتيني للفيروس يسمى:",
+          "choices": [
+            "الجدار الخلوي",
+            "الغشاء",
+            "الكبسولة النووية",
+            "القفيصة"
+          ],
+          "answer": 3,
+          "explain": "يحمي المادة الوراثية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10b3",
+          "type": "mcq",
+          "body": "الفيروس الذي يصيب البكتيريا:",
+          "choices": [
+            "البريون",
+            "الطليعي",
+            "العاثي",
+            "الفيرويد"
+          ],
+          "answer": 2,
+          "explain": "عاثي البكتيريا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10b4",
+          "type": "tf",
+          "body": "الفيروسات خلايا حية كاملة.",
+          "answer": false,
+          "explain": "هي جسيمات غير خلوية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-viroids",
+      "lessonId": "jo-les-b10-viroids",
+      "topicId": "jo-top-b10-s1-u2",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: الفيرويدات والبريونات",
+      "questions": [
+        {
+          "id": "jqb10c1",
+          "type": "mcq",
+          "body": "الفيرويد يتكون من:",
+          "choices": [
+            "بروتين فقط",
+            "RNA عارٍ",
+            "DNA وبروتين",
+            "دهون"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: RNA عارٍ. لا قفيصة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10c2",
+          "type": "mcq",
+          "body": "البريون يتكون من:",
+          "choices": [
+            "بروتين شاذ الطي",
+            "سكريات",
+            "DNA",
+            "RNA"
+          ],
+          "answer": 0,
+          "explain": "لا مادة وراثية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10c3",
+          "type": "mcq",
+          "body": "تصيب الفيرويدات عادةً:",
+          "choices": [
+            "الإنسان فقط",
+            "البكتيريا فقط",
+            "النباتات",
+            "الفطريات"
+          ],
+          "answer": 2,
+          "explain": "مثل تدرن البطاطا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10c4",
+          "type": "tf",
+          "body": "البريونات تحتوي مادة وراثية DNA.",
+          "answer": false,
+          "explain": "هي بروتينات بلا مادة وراثية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-taxonomy",
+      "lessonId": "jo-les-b10-taxonomy",
+      "topicId": "jo-top-b10-s1-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: أسس علم التصنيف",
+      "questions": [
+        {
+          "id": "jqb10d1",
+          "type": "mcq",
+          "body": "أكبر وحدة تصنيفية:",
+          "choices": [
+            "المملكة",
+            "الشعبة",
+            "المجال",
+            "الجنس"
+          ],
+          "answer": 2,
+          "explain": "تدرج التصنيف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10d2",
+          "type": "mcq",
+          "body": "في الاسم Homo sapiens، الجنس:",
+          "choices": [
+            "كلاهما",
+            "لا شيء",
+            "Homo",
+            "sapiens"
+          ],
+          "answer": 2,
+          "explain": "يكتب أولًا بحرف كبير.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10d3",
+          "type": "mcq",
+          "body": "عدد المجالات الحية:",
+          "choices": [
+            "8",
+            "5",
+            "2",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "بكتيريا وأثريات وحقيقيات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10d4",
+          "type": "tf",
+          "body": "النوع يشمل أفرادًا تنتج نسلًا خصبًا.",
+          "answer": true,
+          "explain": "التعريف الحيوي للنوع.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-bacteria",
+      "lessonId": "jo-les-b10-bacteria",
+      "topicId": "jo-top-b10-s1-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: البكتيريا والأثريات",
+      "questions": [
+        {
+          "id": "jqb10e1",
+          "type": "mcq",
+          "body": "تتكاثر البكتيريا عادةً بـ:",
+          "choices": [
+            "البذور",
+            "الأبواغ فقط",
+            "التبرعم الخلوي",
+            "الانشطار الثنائي"
+          ],
+          "answer": 3,
+          "explain": "خليتان متماثلتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10e2",
+          "type": "mcq",
+          "body": "البكتيريا كائنات:",
+          "choices": [
+            "غير خلوية",
+            "حقيقية النواة",
+            "نباتية",
+            "بدائية النواة"
+          ],
+          "answer": 3,
+          "explain": "بلا نواة حقيقية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10e3",
+          "type": "mcq",
+          "body": "تعيش الأثريات غالبًا في:",
+          "choices": [
+            "الماء العذب فقط",
+            "الهواء فقط",
+            "بيئات قاسية",
+            "أجسام النباتات فقط"
+          ],
+          "answer": 2,
+          "explain": "حرارة وملوحة عاليتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10e4",
+          "type": "tf",
+          "body": "كل البكتيريا ضارة.",
+          "answer": false,
+          "explain": "كثير منها نافع.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-protists",
+      "lessonId": "jo-les-b10-protists",
+      "topicId": "jo-top-b10-s1-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: الطلائعيات",
+      "questions": [
+        {
+          "id": "jqb10f1",
+          "type": "mcq",
+          "body": "الأميبا تتحرك بـ:",
+          "choices": [
+            "الأقدام الكاذبة",
+            "الجذور",
+            "الأسواط فقط",
+            "الأجنحة"
+          ],
+          "answer": 0,
+          "explain": "امتدادات سيتوبلازمية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10f2",
+          "type": "mcq",
+          "body": "الطحالب الخضراء كائنات:",
+          "choices": [
+            "تقوم بالبناء الضوئي",
+            "تتغذى بالافتراس فقط",
+            "غير خلوية",
+            "بدائية النواة"
+          ],
+          "answer": 0,
+          "explain": "لها صبغة الكلوروفيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10f3",
+          "type": "mcq",
+          "body": "المسبب للملاريا:",
+          "choices": [
+            "أميبا",
+            "بكتيريا",
+            "فيروس",
+            "بلازموديوم"
+          ],
+          "answer": 3,
+          "explain": "طليعي طفيلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10f4",
+          "type": "tf",
+          "body": "الطلائعيات حقيقية النواة.",
+          "answer": true,
+          "explain": "لها نواة حقيقية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-fungi",
+      "lessonId": "jo-les-b10-fungi",
+      "topicId": "jo-top-b10-s1-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: الفطريات",
+      "questions": [
+        {
+          "id": "jqb10g1",
+          "type": "mcq",
+          "body": "جدار الخلية الفطرية يتركب من:",
+          "choices": [
+            "الببتيدوغليكان",
+            "الكايتين",
+            "البكتين",
+            "السليلوز"
+          ],
+          "answer": 1,
+          "explain": "خاصية الفطريات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10g2",
+          "type": "mcq",
+          "body": "خيوط الفطر تسمى:",
+          "choices": [
+            "هيفات",
+            "جذور",
+            "أهداب",
+            "أسواط"
+          ],
+          "answer": 0,
+          "explain": "تكون الغزل الفطري.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10g3",
+          "type": "mcq",
+          "body": "الفطريات تتغذى:",
+          "choices": [
+            "بالبناء الضوئي",
+            "بالتثبيت الكيميائي",
+            "بالابتلاع",
+            "بالامتصاص"
+          ],
+          "answer": 3,
+          "explain": "تفرز إنزيمات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10g4",
+          "type": "tf",
+          "body": "الخميرة فطر وحيد الخلية.",
+          "answer": true,
+          "explain": "استثناء من الفطور عديدة الخلايا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-nonseed",
+      "lessonId": "jo-les-b10-nonseed",
+      "topicId": "jo-top-b10-s2-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: النباتات اللاوعائية والنباتات الوعائية اللابذرية",
+      "questions": [
+        {
+          "id": "jqb10h1",
+          "type": "mcq",
+          "body": "أي مما يلي نبات لاوعائي؟",
+          "choices": [
+            "الحزاز",
+            "الفاصولياء",
+            "السرخس",
+            "الصنوبر"
+          ],
+          "answer": 0,
+          "explain": "بلا خشب ولحاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10h2",
+          "type": "mcq",
+          "body": "تتكاثر السرخسيات بـ:",
+          "choices": [
+            "الأبواغ",
+            "الأزهار",
+            "الثمار",
+            "البذور"
+          ],
+          "answer": 0,
+          "explain": "نبات لابذري.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10h3",
+          "type": "mcq",
+          "body": "تحتاج اللاوعائية إلى الرطوبة لـ:",
+          "choices": [
+            "البناء الضوئي فقط",
+            "الإزهار",
+            "تكوين البذور",
+            "انتقال الأمشاج"
+          ],
+          "answer": 3,
+          "explain": "تسبح الأمشاج.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10h4",
+          "type": "tf",
+          "body": "السرخسيات نباتات وعائية.",
+          "answer": true,
+          "explain": "لها خشب ولحاء.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-seed-plants",
+      "lessonId": "jo-les-b10-seed-plants",
+      "topicId": "jo-top-b10-s2-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: النباتات الوعائية البذرية",
+      "questions": [
+        {
+          "id": "jqb10i1",
+          "type": "mcq",
+          "body": "تتكاثر الصنوبريات بـ:",
+          "choices": [
+            "الأبواغ",
+            "البذور في المخاريط",
+            "الأزهار الملونة",
+            "الانقسام الثنائي"
+          ],
+          "answer": 1,
+          "explain": "عاريات بذور.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10i2",
+          "type": "mcq",
+          "body": "الثمرة في النباتات الزهرية تنشأ من:",
+          "choices": [
+            "المبيض",
+            "الجذر",
+            "الساق",
+            "الأوراق"
+          ],
+          "answer": 0,
+          "explain": "تحيط بالبذور.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10i3",
+          "type": "mcq",
+          "body": "العروق المتوازية تميز ذوات:",
+          "choices": [
+            "الفلقة الواحدة",
+            "الفلقتين",
+            "الحزازيات",
+            "الطحالب"
+          ],
+          "answer": 0,
+          "explain": "مثل القمح.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10i4",
+          "type": "tf",
+          "body": "كاسيات البذور تنتج الأزهار والثمار.",
+          "answer": true,
+          "explain": "هذه خاصيتها الأساسية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-animal-traits",
+      "lessonId": "jo-les-b10-animal-traits",
+      "topicId": "jo-top-b10-s2-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: خصائص الحيوانات وأسس تصنيفها",
+      "questions": [
+        {
+          "id": "jqb10j1",
+          "type": "mcq",
+          "body": "التماثل في قنديل البحر:",
+          "choices": [
+            "جانبي",
+            "لا تماثل",
+            "ثنائي",
+            "شعاعي"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: شعاعي. حول محور.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10j2",
+          "type": "mcq",
+          "body": "تختلف الحيوانات عن النباتات بـ:",
+          "choices": [
+            "غياب الجدار الخلوي",
+            "السليلوز",
+            "الأوراق",
+            "البناء الضوئي"
+          ],
+          "answer": 0,
+          "explain": "خلايا بلا جدران.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10j3",
+          "type": "mcq",
+          "body": "الحيوانات ذات العمود الفقري تسمى:",
+          "choices": [
+            "طلائعيات",
+            "فقاريات",
+            "لافقاريات",
+            "فطريات"
+          ],
+          "answer": 1,
+          "explain": "لها عمود فقري.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10j4",
+          "type": "tf",
+          "body": "الحيوانات غيرية التغذية.",
+          "answer": true,
+          "explain": "تحصل على الغذاء من كائنات أخرى.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-invertebrates",
+      "lessonId": "jo-les-b10-invertebrates",
+      "topicId": "jo-top-b10-s2-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: اللافقاريات",
+      "questions": [
+        {
+          "id": "jqb10k1",
+          "type": "mcq",
+          "body": "عدد أرجل الحشرة:",
+          "choices": [
+            "6",
+            "4",
+            "10",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "ثلاثة أزواج.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10k2",
+          "type": "mcq",
+          "body": "أكبر شعب الحيوان عددًا:",
+          "choices": [
+            "الرخويات",
+            "اللاسعات",
+            "المفصليات",
+            "الإسفنجيات"
+          ],
+          "answer": 2,
+          "explain": "أكثر الأنواع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10k3",
+          "type": "mcq",
+          "body": "الأرض ينتمي إلى:",
+          "choices": [
+            "الرخويات",
+            "الديدان الحلقية",
+            "المفصليات",
+            "اللاسعات"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: الديدان الحلقية. جسم مقطع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10k4",
+          "type": "tf",
+          "body": "الإسفنجيات تمتلك أنسجة حقيقية.",
+          "answer": false,
+          "explain": "تفتقر إلى الأنسجة الحقيقية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-b10-vertebrates",
+      "lessonId": "jo-les-b10-vertebrates",
+      "topicId": "jo-top-b10-s2-u3",
+      "subjectId": "jo-subj-g10-biology",
+      "title": "اختبار: الفقاريات",
+      "questions": [
+        {
+          "id": "jqb10l1",
+          "type": "mcq",
+          "body": "الحيوان الذي له ريش:",
+          "choices": [
+            "البرمائي",
+            "الزاحف",
+            "الطائر",
+            "السمكة"
+          ],
+          "answer": 2,
+          "explain": "خاصية الطيور.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10l2",
+          "type": "mcq",
+          "body": "الضفدع ينتمي إلى:",
+          "choices": [
+            "الزواحف",
+            "الطيور",
+            "الثدييات",
+            "البرمائيات"
+          ],
+          "answer": 3,
+          "explain": "حياة مزدوجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10l3",
+          "type": "mcq",
+          "body": "تتميز الثدييات بـ:",
+          "choices": [
+            "الخياشيم",
+            "البيض القشري",
+            "الغدد اللبنية",
+            "الريش"
+          ],
+          "answer": 2,
+          "explain": "ترضع صغارها.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqb10l4",
+          "type": "tf",
+          "body": "الخفاش من الثدييات.",
+          "answer": true,
+          "explain": "له شعر وغدد لبنية ويلد.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
