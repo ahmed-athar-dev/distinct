@@ -68,6 +68,8 @@ const gsignin = (env, tok) => call(worker, env, 'POST', '/api/auth/google', { bo
   let r = await call(worker, env, 'POST', '/api/auth/google/link', { body: { credential: makeToken({ sub: 'sub-link' }) } });
   t('link without session rejected (401)', r.status === 401, 'status ' + r.status);
 
+  r = await call(worker, env, 'GET', '/api/me', { token });
+  t('/api/me google_linked false before link', r.status === 200 && r.data.google_linked === false);
   r = await call(worker, env, 'POST', '/api/auth/google/link', { token, body: { credential: makeToken({ sub: 'sub-link' }), password: 'wrong-pass' } });
   t('link with wrong password rejected (403)', r.status === 403, 'status ' + r.status);
   let row = await env.DB.prepare('SELECT google_sub FROM users WHERE id=?').bind(uid).first();
@@ -75,6 +77,8 @@ const gsignin = (env, tok) => call(worker, env, 'POST', '/api/auth/google', { bo
 
   r = await call(worker, env, 'POST', '/api/auth/google/link', { token, body: { credential: makeToken({ sub: 'sub-link' }), password: 'password123' } });
   t('link with session + password succeeds', r.status === 200 && r.data?.ok === true, 'status ' + r.status);
+  r = await call(worker, env, 'GET', '/api/me', { token });
+  t('/api/me google_linked true after link, sub not exposed', r.data.google_linked === true && !JSON.stringify(r.data).includes('sub-link'));
   row = await env.DB.prepare('SELECT google_sub, role, phone, name FROM users WHERE id=?').bind(uid).first();
   t('link sets sub, preserves role/phone/name', row?.google_sub === 'sub-link' && row?.role === 'editor' && row?.phone === '+972500000001' && row?.name === 'المالكة');
 

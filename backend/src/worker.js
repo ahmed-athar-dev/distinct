@@ -471,7 +471,11 @@ const routes = {
   },
   'GET /api/me': async (request, env) => {
     const u = await getUser(request, env);
-    return u ? json(env, { user: u }) : json(env, { error: 'غير مسجل' }, 401);
+    if (!u) return json(env, { error: 'غير مسجل' }, 401);
+    // google_linked: هل الحساب مربوط بغوغل (أُنشئ بزر غوغل أو رُبط لاحقًا)؛ لا نكشف المعرّف نفسه
+    let linked = false;
+    try { const r = await env.DB.prepare('SELECT google_sub FROM users WHERE id = ?').bind(u.id).first(); linked = !!(r && r.google_sub); } catch {}
+    return json(env, { user: u, google_linked: linked });
   },
   'POST /api/me/phone': async (request, env) => {
     const u = await getUser(request, env);

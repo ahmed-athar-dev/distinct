@@ -146,6 +146,14 @@ async function mountGoogleLinkButton() {
   const el = document.getElementById('g-link-btn');
   if (!card || !el) return;
   if (!LS.googleClientId || !api.configured()) { card.style.display = 'none'; return; }
+  // حساب مربوط بغوغل أصلًا (مثلًا أُنشئ بزر غوغل): لا حاجة لكلمة السر ولا للربط، ولا نطلب منه كلمة سر لا يعرفها
+  try {
+    const me = await api.me();
+    if (me.status === 200 && me.data?.google_linked) {
+      card.innerHTML = '<h3 style="font-size:16px;margin-bottom:8px">حساب غوغل</h3><p class="muted small" style="margin:0">حسابك مربوط بغوغل بالفعل. ادخل في أي وقت بزر «المتابعة مع غوغل» من صفحة الدخول. لا تحتاج إلى كلمة سر.</p>';
+      return;
+    }
+  } catch {}
   const setM = (t, ok) => { const m = document.getElementById('g-link-msg'); if (m) { m.textContent = t; m.style.color = ok ? 'var(--ok,#2e7d32)' : 'var(--danger,#e05252)'; } };
   try {
     await loadGsi();
@@ -157,7 +165,7 @@ async function mountGoogleLinkButton() {
         try {
           const r = await api.req('POST', '/api/auth/google/link', { credential: resp.credential, password: pw });
           if (r.status === 200) { document.getElementById('g-link-pw').value = ''; setM('تم ربط حساب غوغل. يمكنك الآن الدخول بزر غوغل.', true); }
-          else setM(r.data?.error || 'تعذر الربط', false);
+          else setM(r.status === 403 && /كلمة السر/.test(r.data?.error || '') ? 'كلمة السر غير صحيحة. تأكد منها وأعد الضغط على زر غوغل. إذا أنشأت حسابك بزر غوغل فلا كلمة سر لك، ولا تحتاج هذه الخطوة.' : (r.data?.error || 'تعذر الربط'), false);
         } catch { setM('تعذر الاتصال بالخادم', false); }
       },
     });

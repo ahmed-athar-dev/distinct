@@ -15,6 +15,7 @@
 <script type="module">
 import { boot, refreshIcons, emptyState, md } from './assets/js/ui.js';
 import { getQuizzes, getSubjectQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
+import { lessonNeighbors } from './assets/js/nextlesson.js';
 import { store } from './assets/js/store.js';
 import { scheduleReview } from './assets/js/journey.js';
 
@@ -300,6 +301,7 @@ function runQuiz(quiz, resume) {
         <a class="btn sm ghost" href="planner.html" style="margin-top:12px"><i data-lucide="calendar-days"></i> ولّد خطة مراجعة من نتائجي</a>
       </div>` : '';
     const lessonLink = quiz.lessonId ? findLesson(cur, quiz.lessonId) : null;
+    const nbQ = quiz.lessonId ? lessonNeighbors(cur, quiz.lessonId) : null;
     app.innerHTML = `
       <div class="card" style="text-align:center;padding:36px 20px">
         <span class="subject-icon" style="margin:0 auto 16px;background:linear-gradient(135deg,${pct >= 60 ? 'var(--teal-400),var(--cyan-500)' : 'var(--warning),var(--danger)'})"><i data-lucide="${pct >= 60 ? 'target' : 'rotate-ccw'}"></i></span>
@@ -307,6 +309,7 @@ function runQuiz(quiz, resume) {
         <p style="font-weight:700;margin:8px 0 20px">${verdict}</p>
         <p class="muted small" style="margin-bottom:20px">${timedOut ? 'انتهى الوقت — حُسبت الأسئلة غير المجابة خاطئة. ' : ''}وقت الحل الفعلي: ${fmtDur(durationSec)} — حُفظت النتيجة في تحليل مستواك (STUDY DNA) على جهازك.</p>
         <div class="hero-actions">
+          ${nbQ?.next ? `<a class="btn${pct >= 60 ? '' : ' ghost'}" href="lesson.html?lesson=${encodeURIComponent(nbQ.next.lesson.id)}"><i data-lucide="arrow-left"></i> الدرس التالي: ${nbQ.next.lesson.title}</a>` : ''}
           ${lessonLink ? `<a class="btn ghost" href="lesson.html?lesson=${lessonLink.lesson.id}"><i data-lucide="book-open"></i> راجع الدرس</a>` : ''}
           <a class="btn ghost" href="results.html"><i data-lucide="chart-no-axes-combined"></i> تحليل مستواي</a>
           <a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="rotate-ccw"></i> إعادة الاختبار</a>

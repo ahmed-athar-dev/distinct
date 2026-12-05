@@ -16,6 +16,7 @@
 import { boot, refreshIcons, emptyState, toast, md } from './assets/js/ui.js';
 import { getCurriculum, hydrateLesson, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl, allVideos } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
+import { lessonNeighbors } from './assets/js/nextlesson.js';
 import { attachVoiceButton } from './assets/js/voice.js';
 
 boot('subjects.html');
@@ -50,6 +51,7 @@ if (!found) {
   const contentRefs = grounded.filter(r => r.role !== 'placement');
   const srcs = res.resources.filter(r => (r.subjects || []).includes(subject.id) && !refIds.includes(r.id));
   const reqs = (lesson.requires || []).map(rid => findLesson(cur, rid)).filter(Boolean);
+  const nb = lessonNeighbors(cur, lesson.id);
   const favs = store.getFavs();
   const isFav = favs.some(f => f.id === lesson.id && f.kind === 'lesson');
   store.logActivity({ kind: 'lesson', id: lesson.id, title: lesson.title, subject: subject.name });
@@ -116,6 +118,14 @@ if (!found) {
       ${mainVid ? `<a class="btn teal" href="${videoUrl(mainVid.video)}"><i data-lucide="play"></i> شاهد شرح الفيديو</a>` : ''}
       <a class="btn ghost" href="tutor.html?lesson=${encodeURIComponent(lesson.id)}"><i data-lucide="bot"></i> اسأل المدرس الذكي</a>
     </div>
+    ${nb ? `<div class="card" id="next-lesson" style="margin:0 0 24px;border-color:var(--indigo-400)">
+      <div class="muted small" style="margin-bottom:8px">الدرس ${nb.position} من ${nb.total} في ${subject.name}</div>
+      <div class="row" style="flex-wrap:wrap;gap:8px">
+        ${nb.next ? `<a class="btn" href="lesson.html?lesson=${encodeURIComponent(nb.next.lesson.id)}"><i data-lucide="arrow-left"></i> الدرس التالي: ${nb.next.lesson.title}</a>` : `<a class="btn" href="subject.html?subject=${subject.id}"><i data-lucide="party-popper"></i> أنهيت دروس المادة، ارجع لصفحتها</a>`}
+        ${nb.prev ? `<a class="btn ghost" href="lesson.html?lesson=${encodeURIComponent(nb.prev.lesson.id)}"><i data-lucide="arrow-right"></i> الدرس السابق</a>` : ''}
+      </div>
+      ${nb.next && nb.nextTopicChanged ? `<p class="muted small" style="margin:8px 0 0">ينقلك هذا إلى موضوع جديد: ${nb.next.topic.name}</p>` : ''}
+    </div>` : ''}
     ${subjVids.length ? `<h3 style="margin-bottom:6px">فيديوهات في مادة ${subject.name}</h3>
     <p class="muted small" style="margin-bottom:12px">لا يوجد بعد فيديو مرتبط بهذا الدرس تحديدًا. هذه فيديوهات عامة من المادة نفسها، قد لا تغطي موضوع هذا الدرس.</p>
     <div class="grid c2" style="margin-bottom:24px">${subjVids.map(o => `
