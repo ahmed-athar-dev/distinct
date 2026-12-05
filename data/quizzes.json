@@ -315624,6 +315624,341 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-twjwb-html",
+      "lessonId": "les-twjwb-html",
+      "topicId": "top-twjwb-basics",
+      "subjectId": "subj-twj-webdesign",
+      "title": "اختبار: هيكل صفحة HTML",
+      "questions": [
+        {
+          "id": "twb504-html-1",
+          "type": "mcq",
+          "body": "الوسم المستعمل للفقرة:",
+          "choices": [
+            "p",
+            "h1",
+            "a",
+            "img"
+          ],
+          "answer": 0,
+          "explain": "p اختصار paragraph.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-html-2",
+          "type": "mcq",
+          "body": "يظهر المحتوى المرئي للصفحة داخل:",
+          "choices": [
+            "head",
+            "body",
+            "title فقط",
+            "meta"
+          ],
+          "answer": 1,
+          "explain": "body يحتوي المحتوى المعروض.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-html-3",
+          "type": "mcq",
+          "body": "وسم الرابط:",
+          "choices": [
+            "link",
+            "href فقط",
+            "a",
+            "url"
+          ],
+          "answer": 2,
+          "explain": "a مع الخاصية href.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-html-4",
+          "type": "tf",
+          "body": "عنوان الصفحة يكتب داخل الوسم title.",
+          "answer": true,
+          "explain": "يظهر في تبويب المتصفح.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-html-5",
+          "type": "tf",
+          "body": "يوضع المحتوى المرئي داخل الوسم head.",
+          "answer": false,
+          "explain": "يوضع داخل body.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjwb-links",
+      "lessonId": "les-twjwb-links",
+      "topicId": "top-twjwb-basics",
+      "subjectId": "subj-twj-webdesign",
+      "title": "اختبار: الروابط والصور والقوائم",
+      "questions": [
+        {
+          "id": "twb504-links-1",
+          "type": "mcq",
+          "body": "الخاصية التي تحدد مسار الصورة:",
+          "choices": [
+            "href",
+            "alt",
+            "id",
+            "src"
+          ],
+          "answer": 3,
+          "explain": "src اختصار source.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-links-2",
+          "type": "mcq",
+          "body": "قائمة مرقمة تنشأ بالوسم:",
+          "choices": [
+            "ol",
+            "ul",
+            "li",
+            "dl"
+          ],
+          "answer": 0,
+          "explain": "ol قائمة مرتبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-links-3",
+          "type": "mcq",
+          "body": "فائدة alt:",
+          "choices": [
+            "تكبير الصورة",
+            "نص بديل للصورة",
+            "تلوينها",
+            "حذفها"
+          ],
+          "answer": 1,
+          "explain": "يفيد عند تعذر التحميل.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-links-4",
+          "type": "tf",
+          "body": "كل عنصر في القائمة يكتب داخل الوسم li.",
+          "answer": true,
+          "explain": "li عنصر قائمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-links-5",
+          "type": "tf",
+          "body": "الخاصية alt تحدد وجهة الرابط.",
+          "answer": false,
+          "explain": "href تحدد الوجهة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjwb-css",
+      "lessonId": "les-twjwb-css",
+      "topicId": "top-twjwb-basics",
+      "subjectId": "subj-twj-webdesign",
+      "title": "اختبار: أساسيات CSS",
+      "questions": [
+        {
+          "id": "twb504-css-1",
+          "type": "mcq",
+          "body": "الخاصية التي تغير لون النص:",
+          "choices": [
+            "background-color",
+            "margin",
+            "color",
+            "padding"
+          ],
+          "answer": 2,
+          "explain": "الخاصية color تحدد لون النص.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-css-2",
+          "type": "mcq",
+          "body": "الفراغ داخل حدود العنصر:",
+          "choices": [
+            "margin",
+            "border",
+            "float",
+            "padding"
+          ],
+          "answer": 3,
+          "explain": "padding حشو داخلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-css-3",
+          "type": "mcq",
+          "body": "الصنف في CSS يبدأ بـ:",
+          "choices": [
+            "نقطة",
+            "#",
+            "@",
+            "$"
+          ],
+          "answer": 0,
+          "explain": "الصنف في CSS يكتب بنقطة قبل اسمه.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-css-4",
+          "type": "tf",
+          "body": "يفضل ربط ملف CSS خارجي لتنسيق عدة صفحات.",
+          "answer": true,
+          "explain": "يوحد الشكل ويسهل التعديل.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-css-5",
+          "type": "tf",
+          "body": "margin هو الفراغ داخل العنصر.",
+          "answer": false,
+          "explain": "margin فراغ خارجي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjwb-forms",
+      "lessonId": "les-twjwb-forms",
+      "topicId": "top-twjwb-basics",
+      "subjectId": "subj-twj-webdesign",
+      "title": "اختبار: النماذج والجداول",
+      "questions": [
+        {
+          "id": "twb504-forms-1",
+          "type": "mcq",
+          "body": "الوسم المستعمل لخلية في جدول:",
+          "choices": [
+            "tr",
+            "td",
+            "th فقط",
+            "tbody"
+          ],
+          "answer": 1,
+          "explain": "td خلية بيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-forms-2",
+          "type": "mcq",
+          "body": "نوع الحقل المخفي للنص عند الكتابة:",
+          "choices": [
+            "text",
+            "radio",
+            "password",
+            "submit"
+          ],
+          "answer": 2,
+          "explain": "password يخفي الأحرف.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-forms-3",
+          "type": "mcq",
+          "body": "تدمج الخلايا أفقيًا بـ:",
+          "choices": [
+            "rowspan",
+            "margin",
+            "action",
+            "colspan"
+          ],
+          "answer": 3,
+          "explain": "colspan يدمج أعمدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-forms-4",
+          "type": "tf",
+          "body": "الزر من نوع submit يرسل بيانات النموذج.",
+          "answer": true,
+          "explain": "يرسلها إلى action.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-forms-5",
+          "type": "tf",
+          "body": "الوسم tr يمثل خلية داخل الجدول.",
+          "answer": false,
+          "explain": "tr يمثل صفًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjwb-design",
+      "lessonId": "les-twjwb-design",
+      "topicId": "top-twjwb-basics",
+      "subjectId": "subj-twj-webdesign",
+      "title": "اختبار: التصميم المتجاوب وسهولة الاستخدام",
+      "questions": [
+        {
+          "id": "twb504-design-1",
+          "type": "mcq",
+          "body": "الاستعلام المستعمل للتصميم المتجاوب:",
+          "choices": [
+            "@media",
+            "@import فقط",
+            "#id",
+            ".class"
+          ],
+          "answer": 0,
+          "explain": "يغير التنسيق بحسب الشاشة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-design-2",
+          "type": "mcq",
+          "body": "وحدة مناسبة للعرض المتجاوب:",
+          "choices": [
+            "بكسل ثابت دائمًا",
+            "النسبة المئوية",
+            "ملم فقط",
+            "لا وحدة"
+          ],
+          "answer": 1,
+          "explain": "تتكيف مع الحاوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-design-3",
+          "type": "mcq",
+          "body": "يحسن سرعة التحميل:",
+          "choices": [
+            "زيادة حجمها",
+            "إضافة فيديو ثقيل",
+            "تقليل حجم الصور",
+            "تكرار الصور"
+          ],
+          "answer": 2,
+          "explain": "ملفات أصغر تحمل أسرع.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-design-4",
+          "type": "tf",
+          "body": "النص البديل للصور يساعد المستخدمين ذوي الإعاقة البصرية.",
+          "answer": true,
+          "explain": "تقرؤه قارئات الشاشة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twb504-design-5",
+          "type": "tf",
+          "body": "التصميم المتجاوب يعني صفحة بحجم ثابت لكل الشاشات.",
+          "answer": false,
+          "explain": "تتكيف مع الحجم.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
