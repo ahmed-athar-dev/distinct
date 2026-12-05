@@ -312482,6 +312482,408 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-ptechp-python",
+      "lessonId": "les-ptechp-python",
+      "topicId": "top-ptechp-enrich",
+      "subjectId": "subj-prep-tech",
+      "title": "اختبار: مدخل إلى البرمجة النصية",
+      "questions": [
+        {
+          "id": "tpp497-python-1",
+          "type": "mcq",
+          "body": "الأمر المستعمل للطباعة في بايثون:",
+          "choices": [
+            "print",
+            "write",
+            "show",
+            "echo"
+          ],
+          "answer": 0,
+          "explain": "هو أمر العرض في بايثون.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-python-2",
+          "type": "mcq",
+          "body": "x = 5 تعني:",
+          "choices": [
+            "حذف x",
+            "حفظ القيمة 5 في المتغير x",
+            "طباعة x",
+            "مقارنة"
+          ],
+          "answer": 1,
+          "explain": "إشارة المساواة تسند القيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-python-3",
+          "type": "mcq",
+          "body": "تستعمل if من أجل:",
+          "choices": [
+            "الطباعة",
+            "التكرار",
+            "الشرط",
+            "الحذف"
+          ],
+          "answer": 2,
+          "explain": "تنفذ عند تحقق الحالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-python-4",
+          "type": "tf",
+          "body": "الحلقة for تكرر الأوامر.",
+          "answer": true,
+          "explain": "تكرارها دون إعادة الكتابة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-python-5",
+          "type": "tf",
+          "body": "المتغير لا يمكن أن يحمل قيمة عددية.",
+          "answer": false,
+          "explain": "يحمل أعدادًا ونصوصًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechp-binary",
+      "lessonId": "les-ptechp-binary",
+      "topicId": "top-ptechp-enrich",
+      "subjectId": "subj-prep-tech",
+      "title": "اختبار: النظام الثنائي وتمثيل البيانات",
+      "questions": [
+        {
+          "id": "tpp497-binary-1",
+          "type": "mcq",
+          "body": "العدد الثنائي 101 يساوي:",
+          "choices": [
+            "3",
+            "7",
+            "10",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "4 + 0 + 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-binary-2",
+          "type": "mcq",
+          "body": "كم بتًا في البايت:",
+          "choices": [
+            "8",
+            "4",
+            "16",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "ثمانية بتات.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-binary-3",
+          "type": "mcq",
+          "body": "الأرقام في النظام الثنائي:",
+          "choices": [
+            "0 إلى 9",
+            "0 و1",
+            "1 و2",
+            "0 و2"
+          ],
+          "answer": 1,
+          "explain": "رقمان فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-binary-4",
+          "type": "tf",
+          "body": "الصور والأصوات تمثل بأعداد ثنائية.",
+          "answer": true,
+          "explain": "يعالجها الحاسوب كبيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-binary-5",
+          "type": "tf",
+          "body": "البت أكبر من البايت.",
+          "answer": false,
+          "explain": "البايت يضم ثمانية بتات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechp-network",
+      "lessonId": "les-ptechp-network",
+      "topicId": "top-ptechp-enrich",
+      "subjectId": "subj-prep-tech",
+      "title": "اختبار: الشبكات وبروتوكولات الإنترنت",
+      "questions": [
+        {
+          "id": "tpp497-network-1",
+          "type": "mcq",
+          "body": "البروتوكول الآمن المشفر لتصفح المواقع:",
+          "choices": [
+            "HTTP",
+            "FTP",
+            "HTTPS",
+            "SMTP"
+          ],
+          "answer": 2,
+          "explain": "حرف S يعني آمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-network-2",
+          "type": "mcq",
+          "body": "يحول DNS:",
+          "choices": [
+            "الصور إلى نص",
+            "النص إلى صوت",
+            "الملف إلى فيروس",
+            "اسم الموقع إلى عنوان IP"
+          ],
+          "answer": 3,
+          "explain": "يربط الاسم بالعنوان.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-network-3",
+          "type": "mcq",
+          "body": "الشبكة الواسعة مثل:",
+          "choices": [
+            "الإنترنت",
+            "شبكة الغرفة",
+            "كابل واحد",
+            "سماعة"
+          ],
+          "answer": 0,
+          "explain": "تغطي مناطق كبيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-network-4",
+          "type": "tf",
+          "body": "لكل جهاز في الشبكة عنوان IP.",
+          "answer": true,
+          "explain": "يميزه عن غيره.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-network-5",
+          "type": "tf",
+          "body": "الإنترنت شبكة محلية صغيرة.",
+          "answer": false,
+          "explain": "هي شبكة واسعة عالمية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechp-security",
+      "lessonId": "les-ptechp-security",
+      "topicId": "top-ptechp-enrich",
+      "subjectId": "subj-prep-tech",
+      "title": "اختبار: الأمن السيبراني وكلمات السر",
+      "questions": [
+        {
+          "id": "tpp497-security-1",
+          "type": "mcq",
+          "body": "كلمة السر الأقوى:",
+          "choices": [
+            "اسمك",
+            "طويلة ومتنوعة الرموز",
+            "12345",
+            "تاريخ ميلادك"
+          ],
+          "answer": 1,
+          "explain": "يصعب تخمينها.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-security-2",
+          "type": "mcq",
+          "body": "التصيد هو:",
+          "choices": [
+            "تحديث",
+            "نسخ احتياطي",
+            "رسائل مزورة",
+            "شاشة"
+          ],
+          "answer": 2,
+          "explain": "يخدع المستخدم.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-security-3",
+          "type": "mcq",
+          "body": "تضيف حماية ثانية:",
+          "choices": [
+            "زيادة الحجم",
+            "تغيير الشاشة",
+            "حذف الحساب",
+            "التحقق بخطوتين"
+          ],
+          "answer": 3,
+          "explain": "يطلب رمزًا إضافيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-security-4",
+          "type": "tf",
+          "body": "تحديث البرامج يسد ثغرات أمنية.",
+          "answer": true,
+          "explain": "التحديثات تصلح الأخطاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-security-5",
+          "type": "tf",
+          "body": "كلمة السر 123456 قوية.",
+          "answer": false,
+          "explain": "سهلة التخمين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechp-data",
+      "lessonId": "les-ptechp-data",
+      "topicId": "top-ptechp-enrich",
+      "subjectId": "subj-prep-tech",
+      "title": "اختبار: جداول البيانات والحسابات",
+      "questions": [
+        {
+          "id": "tpp497-data-1",
+          "type": "mcq",
+          "body": "متوسط 4 و6 و8:",
+          "choices": [
+            "6",
+            "18",
+            "4",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "المجموع 18 مقسوم على 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-data-2",
+          "type": "mcq",
+          "body": "تبدأ الصيغة بـ:",
+          "choices": [
+            "+",
+            "=",
+            "#",
+            "$"
+          ],
+          "answer": 1,
+          "explain": "علامة يساوي.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-data-3",
+          "type": "mcq",
+          "body": "الدالة التي تجمع:",
+          "choices": [
+            "MAX",
+            "AVERAGE",
+            "SUM",
+            "COUNTX"
+          ],
+          "answer": 2,
+          "explain": "الدالة SUM تجمع القيم المحددة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-data-4",
+          "type": "tf",
+          "body": "تتحدث نتيجة الصيغة تلقائيًا عند تغيير القيم.",
+          "answer": true,
+          "explain": "هذه ميزة الجداول.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-data-5",
+          "type": "tf",
+          "body": "عنوان الخلية B3 يعني الصف B والعمود 3.",
+          "answer": false,
+          "explain": "العمود B والصف 3.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechp-ai",
+      "lessonId": "les-ptechp-ai",
+      "topicId": "top-ptechp-enrich",
+      "subjectId": "subj-prep-tech",
+      "title": "اختبار: الذكاء الاصطناعي وأثره",
+      "questions": [
+        {
+          "id": "tpp497-ai-1",
+          "type": "mcq",
+          "body": "يتحسن أداء النظام عندما:",
+          "choices": [
+            "تقل البيانات",
+            "تكون خاطئة",
+            "تحذف",
+            "تكون بياناته صحيحة وكثيرة"
+          ],
+          "answer": 3,
+          "explain": "الجودة تحدد الدقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-ai-2",
+          "type": "mcq",
+          "body": "من تطبيقات الذكاء الاصطناعي:",
+          "choices": [
+            "الترجمة الآلية",
+            "المسطرة",
+            "الورقة",
+            "الممحاة"
+          ],
+          "answer": 0,
+          "explain": "يتعلم النظام اللغات.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-ai-3",
+          "type": "mcq",
+          "body": "الانحياز ينتج عن:",
+          "choices": [
+            "كثرة الألوان",
+            "بيانات ناقصة",
+            "سرعة الجهاز",
+            "لون الشاشة"
+          ],
+          "answer": 1,
+          "explain": "بيانات غير ممثلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-ai-4",
+          "type": "tf",
+          "body": "يجب أن يراجع الإنسان نتائج الذكاء الاصطناعي.",
+          "answer": true,
+          "explain": "لأنه قد يخطئ.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpp497-ai-5",
+          "type": "tf",
+          "body": "الذكاء الاصطناعي لا يخطئ أبدًا.",
+          "answer": false,
+          "explain": "قد يخطئ وينحاز.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
