@@ -276963,6 +276963,676 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-mgr-principles",
+      "lessonId": "les-mgr-principles",
+      "topicId": "top-mgr-1",
+      "subjectId": "subj-motion-graphics",
+      "title": "اختبار: مبادئ الحركة: التوقيت والتسارع والإطارات المفتاحية",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "الإطار المفتاحي:",
+          "choices": [
+            "لحظة تحدد قيمة خاصية في زمن",
+            "نوع خط",
+            "صيغة ملف",
+            "صوت"
+          ],
+          "answer": 0,
+          "explain": "ويحسب البرنامج ما بينها.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "Easy Ease يضيف:",
+          "choices": [
+            "تسارعاً وتباطؤاً تلقائياً",
+            "ألواناً",
+            "صوتاً",
+            "حذفاً"
+          ],
+          "answer": 0,
+          "explain": "وينصح بتعديل المنحنيات أيضاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "مدة ثانيتين بمعدل 25 إطاراً في الثانية:",
+          "choices": [
+            "50 إطاراً",
+            "27 إطاراً",
+            "2 إطار",
+            "100 إطار"
+          ],
+          "answer": 0,
+          "explain": "2 × 25 = 50.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "الحركة الخطية الجامدة هي الأفضل دائماً.",
+          "answer": false,
+          "explain": "تبدو غير طبيعية؛ يفضل التسارع والتباطؤ.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح مبادئ الحركة في الجرافيك المتحرك.",
+          "modelAnswer": "تعريف وديزني؛ توقيت؛ تسارع؛ توقع؛ متابعة؛ تركيز؛ إطار مفتاحي وتوليد؛ Graph Editor؛ Easy Ease؛ معدل إطارات؛ إطارات = ثواني × معدل؛ قواعد؛ تصميم؛ والقاعدة.",
+          "explain": "توقيت وتسارع وإطارات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mgr-workflow",
+      "lessonId": "les-mgr-workflow",
+      "topicId": "top-mgr-1",
+      "subjectId": "subj-motion-graphics",
+      "title": "اختبار: سير العمل: القصة المصورة والطبقات والتصدير",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "ترتيب البدء الصحيح:",
+          "choices": [
+            "نص ثم قصة مصورة ثم لوحة أنماط ثم تحريك",
+            "تصدير ثم نص",
+            "تحريك ثم فكرة",
+            "موسيقى فقط"
+          ],
+          "answer": 0,
+          "explain": "التخطيط قبل التنفيذ.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "الرسوم المتجهة مناسبة للشعارات لأنها:",
+          "choices": [
+            "تحافظ على الجودة عند التكبير",
+            "أكبر حجماً دائماً",
+            "لا ألوان لها",
+            "بلا طبقات"
+          ],
+          "answer": 0,
+          "explain": "بخلاف النقطية.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "حجم ملف 8 ميغابت/ث لمدة 60 ثانية تقريباً:",
+          "choices": [
+            "60 ميغابايت",
+            "480 ميغابايت",
+            "8 ميغابايت",
+            "1 غيغابايت"
+          ],
+          "answer": 0,
+          "explain": "8 × 60 ÷ 8 = 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "يمكن استعمال أي موسيقى من الإنترنت دون ترخيص.",
+          "answer": false,
+          "explain": "يجب استعمال مواد مرخصة أو مفتوحة ونسبتها.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح سير العمل في الجرافيك المتحرك.",
+          "modelAnswer": "فكرة وجمهور ومدة؛ نص وقصة مصورة ولوحة أنماط؛ تحريك وصوت وتصدير؛ تراكيب وطبقات وتحويل؛ parenting وpre-compose وأقنعة؛ متجه ونقطي؛ تنظيم؛ H.264 وProRes وPNG؛ دقة؛ حجم = معدل × مدة ÷ 8 مثل 60؛ تراخيص؛ والقاعدة.",
+          "explain": "خطط وحرك ونظم وصدر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-rwd-basics",
+      "lessonId": "les-rwd-basics",
+      "topicId": "top-rwd-1",
+      "subjectId": "subj-responsive-web",
+      "title": "اختبار: أسس التصميم المتجاوب: العرض والمرونة واستعلامات الوسائط",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "وسم viewport المعتاد يستعمل:",
+          "choices": [
+            "width=device-width, initial-scale=1",
+            "color=red",
+            "font=big",
+            "lang=ar"
+          ],
+          "answer": 0,
+          "explain": "ليعرض الهاتف بعرضه الفعلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "استعلام الوسائط:",
+          "choices": [
+            "يطبق CSS عند تحقق شرط في بيئة المتصفح",
+            "يحذف الصور",
+            "يغير الخادم",
+            "يشفر الصفحة"
+          ],
+          "answer": 0,
+          "explain": "مثل min-width.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "Grid مناسب لتخطيط:",
+          "choices": [
+            "بعدين صفوف وأعمدة",
+            "بعد واحد فقط",
+            "الصوت",
+            "قواعد البيانات"
+          ],
+          "answer": 0,
+          "explain": "Flexbox لبعد واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "يفضل اختيار نقاط التوقف بحسب موديلات الأجهزة.",
+          "answer": false,
+          "explain": "الأفضل بحسب المحتوى حين يسوء التخطيط.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح أسس التصميم المتجاوب.",
+          "modelAnswer": "مرونة HTML؛ meta viewport؛ وحدات نسبية؛ max-width؛ media queries؛ mobile first؛ breakpoints بحسب المحتوى؛ Flexbox وGrid وauto-fit؛ خطوط؛ لمس؛ srcset وlazy؛ اختبار؛ والقاعدة.",
+          "explain": "viewport ونسبية ومحتوى.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-rwd-a11y",
+      "lessonId": "les-rwd-a11y",
+      "topicId": "top-rwd-1",
+      "subjectId": "subj-responsive-web",
+      "title": "اختبار: التفاعل وإمكانية الوصول والأداء في الصفحات المتجاوبة",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "العناصر الدلالية مثل button وnav تفيد لأنها:",
+          "choices": [
+            "تعطي قارئات الشاشة ولوحة المفاتيح سلوكاً جاهزاً",
+            "تغير لون الخلفية",
+            "تحذف CSS",
+            "تسرع الشبكة فقط"
+          ],
+          "answer": 0,
+          "explain": "بخلاف div العام.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "tf",
+          "body": "التحقق في المتصفح وحده كاف لحماية البيانات.",
+          "answer": false,
+          "explain": "يجب التحقق في الخادم أيضاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "5 صور بحجم 100KB لكل منها:",
+          "choices": [
+            "500KB",
+            "100KB",
+            "5KB",
+            "50KB"
+          ],
+          "answer": 0,
+          "explain": "5 × 100 = 500.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "mcq",
+          "body": "لدعم العربية في الصفحة نضيف:",
+          "choices": [
+            "dir=rtl وlang=ar",
+            "color=ar",
+            "size=rtl",
+            "type=ar"
+          ],
+          "answer": 0,
+          "explain": "مع خصائص منطقية للتخطيط.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح إمكانية الوصول والأداء في الصفحات المتجاوبة.",
+          "modelAnswer": "دلالة؛ alt؛ تباين 4.5:1؛ لون وحده؛ focus؛ labels؛ أحداث؛ تحسين تدريجي؛ تحقق مزدوج؛ أداء وضغط؛ حساب 2000 إلى 500؛ prefers-reduced-motion؛ RTL منطقية؛ والقاعدة.",
+          "explain": "دلالة وتحقق وأداء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gdv-erikson",
+      "lessonId": "les-gdv-erikson",
+      "topicId": "top-gdv-1",
+      "subjectId": "subj-growth-dev",
+      "title": "اختبار: نظرية إريكسون للنمو النفسي الاجتماعي",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "عدد مراحل إريكسون:",
+          "choices": [
+            "ثمان",
+            "ثلاث",
+            "أربع",
+            "اثنتا عشرة"
+          ],
+          "answer": 0,
+          "explain": "تغطي العمر كله.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "مرحلة الثقة مقابل عدم الثقة تقابل:",
+          "choices": [
+            "الرضاعة",
+            "الشيخوخة",
+            "المراهقة",
+            "منتصف العمر"
+          ],
+          "answer": 0,
+          "explain": "نحو السنة الأولى.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "tf",
+          "body": "يمكن استعمال نظرية إريكسون لتشخيص مرض نفسي لشخص.",
+          "answer": false,
+          "explain": "هي نموذج وصفي لا أداة تشخيص.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "mcq",
+          "body": "التطور يعني:",
+          "choices": [
+            "تغيراً في القدرات والمهارات",
+            "زيادة الوزن فقط",
+            "لون الجلد",
+            "طول العمر فقط"
+          ],
+          "answer": 0,
+          "explain": "والنمو زيادة الحجم.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح نظرية إريكسون.",
+          "modelAnswer": "نمو وتطور؛ مراحل متسلسلة؛ ثماني مراحل بأعمار؛ تقريبية؛ فوائد تمريضية؛ محاذير؛ والقاعدة.",
+          "explain": "ثماني مراحل صراعات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gdv-piaget",
+      "lessonId": "les-gdv-piaget",
+      "topicId": "top-gdv-1",
+      "subjectId": "subj-growth-dev",
+      "title": "اختبار: نظرية بياجيه للنمو المعرفي",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "المرحلة الحسية الحركية تمتد نحو:",
+          "choices": [
+            "من الولادة حتى سنتين",
+            "7 إلى 11",
+            "11 فأكثر",
+            "2 إلى 7"
+          ],
+          "answer": 0,
+          "explain": "تتعلم بالحواس والحركة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "التفكير المجرد الفرضي يظهر في:",
+          "choices": [
+            "العمليات المجردة",
+            "الحسية الحركية",
+            "ما قبل العمليات",
+            "لا يظهر"
+          ],
+          "answer": 0,
+          "explain": "نحو 11 فصاعداً.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "مدة مرحلة ما قبل العمليات تقريباً:",
+          "choices": [
+            "5 سنوات",
+            "2 سنة",
+            "9 سنوات",
+            "سنة"
+          ],
+          "answer": 0,
+          "explain": "المدة تساوي 7 − 2 = 5 سنوات.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "كل الأطفال ينتقلون بين المراحل في الأعمار نفسها بالضبط.",
+          "answer": false,
+          "explain": "الأعمار تقريبية وتتأثر بالفرد والثقافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح نظرية بياجيه.",
+          "modelAnswer": "مراحل؛ حسية حركية وثبات؛ ما قبل عمليات وتمركز؛ محسوسة وحفظ؛ مجردة؛ فوائد تواصل؛ محاذير؛ والقاعدة.",
+          "explain": "أربع مراحل معرفية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-nut-macro",
+      "lessonId": "les-nut-macro",
+      "topicId": "top-nut-1",
+      "subjectId": "subj-nutrition-sci",
+      "title": "اختبار: المغذيات الكبرى والصغرى والطاقة",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "المغذيات الكبرى هي:",
+          "choices": [
+            "كربوهيدرات وبروتينات ودهون",
+            "فيتامينات فقط",
+            "معادن فقط",
+            "ماء فقط"
+          ],
+          "answer": 0,
+          "explain": "والصغرى فيتامينات ومعادن.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "طاقة 10 غرامات دهون تقريباً:",
+          "choices": [
+            "90 kcal",
+            "40 kcal",
+            "10 kcal",
+            "900 kcal"
+          ],
+          "answer": 0,
+          "explain": "الناتج: 10 × 9 = 90 kcal.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "الفيتامينات الذائبة في الدهون:",
+          "choices": [
+            "A وD وE وK",
+            "B وC",
+            "كلها ماء",
+            "لا يوجد"
+          ],
+          "answer": 0,
+          "explain": "وتحملها الدهون في الغذاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "الدهون تعطي 4 كيلوكالوري للغرام.",
+          "answer": false,
+          "explain": "نحو 9 كيلوكالوري للغرام.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح المغذيات والطاقة.",
+          "modelAnswer": "كبرى وصغرى؛ ماء وألياف؛ kcal؛ 4/4/9؛ حساب 370؛ بروتين؛ دهون؛ كربوهيدرات؛ فيتامينات ومعادن؛ مبادئ المنظمة؛ والقاعدة.",
+          "explain": "معاملات الطاقة 4 و4 و9 تقريبية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-nut-who",
+      "lessonId": "les-nut-who",
+      "topicId": "top-nut-1",
+      "subjectId": "subj-nutrition-sci",
+      "title": "اختبار: توصيات منظمة الصحة العالمية للغذاء الصحي",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "حد الملح اليومي في توصية المنظمة:",
+          "choices": [
+            "أقل من 5 غرامات",
+            "أكثر من 20 غراماً",
+            "50 غراماً",
+            "لا حد"
+          ],
+          "answer": 0,
+          "explain": "أي نحو ملعقة صغيرة مستوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "الحد الأدنى للخضر والفواكه:",
+          "choices": [
+            "400 غرام يومياً",
+            "50 غراماً",
+            "1 كيلو",
+            "لا يوجد"
+          ],
+          "answer": 0,
+          "explain": "وهي خمس حصص يومياً.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "10% من 2000 kcal سكريات حرة تساوي تقريباً:",
+          "choices": [
+            "50 غراماً",
+            "200 غرام",
+            "5 غرامات",
+            "500 غرام"
+          ],
+          "answer": 0,
+          "explain": "الناتج: 200 ÷ 4 = 50 غراماً.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "تحسب البطاطا ضمن حصص الخضر والفواكه الخمس.",
+          "answer": false,
+          "explain": "لا تحسب الدرنات النشوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح توصيات المنظمة للغذاء الصحي.",
+          "modelAnswer": "أربعة مبادئ؛ اختلاف؛ 400؛ 5 غ؛ 30 و10 و1؛ سكريات 10 و5؛ حساب 2000؛ ضمانات؛ والقاعدة.",
+          "explain": "الأرقام إرشادات عامة لا حاجة فرد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ckt-ohm",
+      "lessonId": "les-ckt-ohm",
+      "topicId": "top-ckt-1",
+      "subjectId": "subj-electric-circuits",
+      "title": "اختبار: قانون أوم والقدرة والمقاومات على التوالي والتوازي",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "تيار مقاومة 10 أوم بجهد 20 فولت:",
+          "choices": [
+            "2 أمبير",
+            "200 أمبير",
+            "0.5 أمبير",
+            "30 أمبير"
+          ],
+          "answer": 0,
+          "explain": "الحساب: I = V ÷ R = 2 أمبير.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "المقاومة المكافئة لـ 6 و3 أوم على التوازي:",
+          "choices": [
+            "2 أوم",
+            "9 أوم",
+            "18 أوم",
+            "4.5 أوم"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 18 ÷ 9 = 2 أوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "طاقة جهاز 2 كيلوواط لمدة 3 ساعات:",
+          "choices": [
+            "6 كيلوواط ساعة",
+            "5 كيلوواط ساعة",
+            "2 كيلوواط ساعة",
+            "1.5 كيلوواط ساعة"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2 × 3 = 6 كيلوواط ساعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "المقاومة المكافئة على التوازي قد تكون أكبر من أصغر مقاومة.",
+          "answer": false,
+          "explain": "تكون دائماً أقل من أصغر مقاومة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح قانون أوم والتوالي والتوازي.",
+          "modelAnswer": "دائرة وتيار وجهد ومقاومة؛ V=IR؛ P=VI؛ مثال 40 واط؛ توالٍ مجموع؛ توازٍ مقلوب؛ 2 أوم؛ مقسم جهد؛ R=ρL/A؛ kWh؛ سلامة؛ والقاعدة.",
+          "explain": "V=IR وP=VI مع التوالي والتوازي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ckt-kirchhoff",
+      "lessonId": "les-ckt-kirchhoff",
+      "topicId": "top-ckt-1",
+      "subjectId": "subj-electric-circuits",
+      "title": "اختبار: قانونا كيرشوف وتحليل الدوائر البسيطة",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "قاعدة التقاطع تنص على أن:",
+          "choices": [
+            "الداخل يساوي الخارج",
+            "الجهد يساوي صفر دائماً",
+            "المقاومة ثابتة",
+            "الجهد يتضاعف"
+          ],
+          "answer": 0,
+          "explain": "بسبب حفظ الشحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "تيار 5 أمبير يتفرع إلى 2 أمبير وفرع آخر:",
+          "choices": [
+            "3 أمبير",
+            "7 أمبير",
+            "2 أمبير",
+            "10 أمبير"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 5 − 2 = 3 أمبير.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "الجهد الطرفي لمصدر 12 فولت و0.5 أوم عند 2 أمبير:",
+          "choices": [
+            "11 فولت",
+            "13 فولت",
+            "12 فولت",
+            "10 فولت"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 12 − 2×0.5 = 11 فولت.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "الأميتر يوصل على التوازي مع العنصر.",
+          "answer": false,
+          "explain": "الأميتر يوصل على التوالي، والفولتميتر على التوازي.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح قانونا كيرشوف.",
+          "modelAnswer": "تقاطع وعروة؛ حفظ شحنة وطاقة؛ أمثلة 3 أمبير و12-5-7؛ خطوات؛ إشارة سالبة؛ فرعان 2 و4 و6؛ مقاومة داخلية 11 فولت؛ أميتر وفولتميتر؛ محاذير؛ والقاعدة.",
+          "explain": "تقاطع وعروة ثم التحقق بحساب بديل.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
