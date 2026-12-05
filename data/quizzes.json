@@ -323999,6 +323999,408 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-stg-keys",
+      "lessonId": "les-stg-keys",
+      "topicId": "top-sectech-g12enrich",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: المفاتيح والعلاقات في قواعد البيانات",
+      "questions": [
+        {
+          "id": "stg540-keys-1",
+          "type": "mcq",
+          "body": "الحقل الذي يميز كل سجل:",
+          "choices": [
+            "المفتاح الأساسي",
+            "المفتاح الأجنبي",
+            "الاستعلام",
+            "النموذج"
+          ],
+          "answer": 0,
+          "explain": "لا يتكرر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-keys-2",
+          "type": "mcq",
+          "body": "يربط بين جدولين:",
+          "choices": [
+            "المفتاح الأساسي فقط",
+            "المفتاح الأجنبي",
+            "التقرير",
+            "الاستعلام فقط"
+          ],
+          "answer": 1,
+          "explain": "يشير إلى مفتاح أساسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-keys-3",
+          "type": "mcq",
+          "body": "الصف في الجدول يسمى:",
+          "choices": [
+            "حقل",
+            "نموذج",
+            "سجل",
+            "تقرير"
+          ],
+          "answer": 2,
+          "explain": "يحمل بيانات كيان.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-keys-4",
+          "type": "tf",
+          "body": "المفتاح الأساسي لا يقبل التكرار.",
+          "answer": true,
+          "explain": "يميز كل سجل.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-keys-5",
+          "type": "tf",
+          "body": "يسمح المفتاح الأساسي بقيمة فارغة.",
+          "answer": false,
+          "explain": "لا يسمح بالفراغ.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stg-sql",
+      "lessonId": "les-stg-sql",
+      "topicId": "top-sectech-g12enrich",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: استعلامات SQL: SELECT وWHERE وORDER BY",
+      "questions": [
+        {
+          "id": "stg540-sql-1",
+          "type": "mcq",
+          "body": "تعرض الحقول المطلوبة بعبارة:",
+          "choices": [
+            "WHERE",
+            "ORDER BY",
+            "COUNT",
+            "SELECT"
+          ],
+          "answer": 3,
+          "explain": "تختار الحقول.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-sql-2",
+          "type": "mcq",
+          "body": "نحدد الشرط بـ:",
+          "choices": [
+            "WHERE",
+            "FROM",
+            "ASC",
+            "AVG"
+          ],
+          "answer": 0,
+          "explain": "تصفي السجلات.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-sql-3",
+          "type": "mcq",
+          "body": "الدالة التي تحسب متوسطًا:",
+          "choices": [
+            "SUM",
+            "AVG",
+            "COUNT",
+            "MAX"
+          ],
+          "answer": 1,
+          "explain": "متوسط القيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-sql-4",
+          "type": "tf",
+          "body": "ORDER BY يرتب النتائج.",
+          "answer": true,
+          "explain": "تصاعديًا أو تنازليًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-sql-5",
+          "type": "tf",
+          "body": "علامة * تعني اختيار حقل واحد فقط.",
+          "answer": false,
+          "explain": "تعني كل الحقول.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stg-app",
+      "lessonId": "les-stg-app",
+      "topicId": "top-sectech-g12enrich",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: بناء تطبيق هاتف: الواجهة والأحداث",
+      "questions": [
+        {
+          "id": "stg540-app-1",
+          "type": "mcq",
+          "body": "نقر زر يسمى:",
+          "choices": [
+            "متغيرًا",
+            "مفتاحًا",
+            "حدثًا",
+            "جدولًا"
+          ],
+          "answer": 2,
+          "explain": "يشغل كتلة أوامر.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-app-2",
+          "type": "mcq",
+          "body": "يخزن قيمة مؤقتة:",
+          "choices": [
+            "الزر",
+            "الصورة",
+            "الحدث",
+            "المتغير"
+          ],
+          "answer": 3,
+          "explain": "مكان بالذاكرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-app-3",
+          "type": "mcq",
+          "body": "نختبر التطبيق:",
+          "choices": [
+            "قبل النشر",
+            "بعد نشره دون اختبار",
+            "لا نختبره",
+            "في المحرر فقط"
+          ],
+          "answer": 0,
+          "explain": "لتجنب الأخطاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-app-4",
+          "type": "tf",
+          "body": "تتحكم الشروط في اتخاذ القرار داخل التطبيق.",
+          "answer": true,
+          "explain": "مثل if. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-app-5",
+          "type": "tf",
+          "body": "الواجهة لا تحتوي أزرارًا.",
+          "answer": false,
+          "explain": "الأزرار من عناصرها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stg-robot",
+      "lessonId": "les-stg-robot",
+      "topicId": "top-sectech-g12enrich",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: الروبوت: الحساسات والمشغلات والمنطق",
+      "questions": [
+        {
+          "id": "stg540-robot-1",
+          "type": "mcq",
+          "body": "يقيس البيئة في الروبوت:",
+          "choices": [
+            "المحرك",
+            "الحساس",
+            "الهيكل",
+            "الغطاء"
+          ],
+          "answer": 1,
+          "explain": "يرسل القراءات.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-robot-2",
+          "type": "mcq",
+          "body": "ينفذ الحركة:",
+          "choices": [
+            "الحساس",
+            "المخطط",
+            "المشغل",
+            "الاسم"
+          ],
+          "answer": 2,
+          "explain": "مثل المحرك.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-robot-3",
+          "type": "mcq",
+          "body": "يمثل خطوات الخوارزمية:",
+          "choices": [
+            "الجدول",
+            "المسقط",
+            "الرسم",
+            "المخطط الانسيابي"
+          ],
+          "answer": 3,
+          "explain": "يرسم القرارات والخطوات.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-robot-4",
+          "type": "tf",
+          "body": "يتخذ الروبوت قرارًا بحسب قراءة الحساس.",
+          "answer": true,
+          "explain": "يعالجها المتحكم.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-robot-5",
+          "type": "tf",
+          "body": "الروبوت لا يحتاج وحدة تحكم.",
+          "answer": false,
+          "explain": "تعالج الوحدة البيانات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stg-osi",
+      "lessonId": "les-stg-osi",
+      "topicId": "top-sectech-g12enrich",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: نموذج OSI وبروتوكولات الشبكات",
+      "questions": [
+        {
+          "id": "stg540-osi-1",
+          "type": "mcq",
+          "body": "عدد طبقات OSI:",
+          "choices": [
+            "سبع",
+            "خمس",
+            "تسع",
+            "ثلاث"
+          ],
+          "answer": 0,
+          "explain": "من الفيزيائية للتطبيق.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-osi-2",
+          "type": "mcq",
+          "body": "بروتوكول البريد:",
+          "choices": [
+            "FTP",
+            "SMTP",
+            "HTTP",
+            "TCP"
+          ],
+          "answer": 1,
+          "explain": "ينقل رسائل البريد.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-osi-3",
+          "type": "mcq",
+          "body": "تعنون الحزم وتوجهها:",
+          "choices": [
+            "طبقة التطبيق",
+            "طبقة العرض",
+            "طبقة الشبكة",
+            "الفيزيائية"
+          ],
+          "answer": 2,
+          "explain": "تستخدم عناوين IP.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-osi-4",
+          "type": "tf",
+          "body": "HTTPS هو نسخة مشفرة من HTTP.",
+          "answer": true,
+          "explain": "يحمي البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-osi-5",
+          "type": "tf",
+          "body": "نموذج OSI فيه خمس طبقات.",
+          "answer": false,
+          "explain": "فيه سبع طبقات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-stg-ip",
+      "lessonId": "les-stg-ip",
+      "topicId": "top-sectech-g12enrich",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: عنونة IP والشبكات المحلية",
+      "questions": [
+        {
+          "id": "stg540-ip-1",
+          "type": "mcq",
+          "body": "تترجم اسم الموقع إلى عنوان:",
+          "choices": [
+            "DHCP",
+            "HTTP",
+            "FTP",
+            "DNS"
+          ],
+          "answer": 3,
+          "explain": "نظام أسماء النطاقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-ip-2",
+          "type": "mcq",
+          "body": "يوزع العناوين تلقائيًا:",
+          "choices": [
+            "DHCP",
+            "DNS",
+            "TCP",
+            "SMTP"
+          ],
+          "answer": 0,
+          "explain": "يسهل الإعداد.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-ip-3",
+          "type": "mcq",
+          "body": "يربط الشبكات ويصلها بالإنترنت:",
+          "choices": [
+            "السويتش فقط",
+            "الراوتر",
+            "الكابل",
+            "الشاشة"
+          ],
+          "answer": 1,
+          "explain": "يوجه الحزم.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-ip-4",
+          "type": "tf",
+          "body": "قيم أجزاء IPv4 تتراوح بين 0 و255.",
+          "answer": true,
+          "explain": "كل جزء بايت.",
+          "difficulty": 1
+        },
+        {
+          "id": "stg540-ip-5",
+          "type": "tf",
+          "body": "السويتش يترجم أسماء المواقع.",
+          "answer": false,
+          "explain": "DNS هو الذي يترجم.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
