@@ -15,6 +15,7 @@
 <script type="module">
 import { boot, refreshIcons, emptyState, md } from './assets/js/ui.js';
 import { getQuizzes, getSubjectQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
+import { variantOf, newSeed } from './assets/js/quizvariant.js';
 import { lessonNeighbors } from './assets/js/nextlesson.js';
 import { store } from './assets/js/store.js';
 import { scheduleReview } from './assets/js/journey.js';
@@ -150,7 +151,11 @@ if (!quizId) {
   }
 }
 
-function runQuiz(quiz, resume) {
+function runQuiz(quiz0, resume) {
+  // كل محاولة بترتيب مختلف للأسئلة (داخل مستوى الصعوبة) وللخيارات؛ البذرة تُحفظ مع المحاولة فيستمر الاستئناف على الترتيب نفسه.
+  // محاولة قديمة محفوظة بلا بذرة تبقى بترتيبها الأصلي. الأسئلة تُتتبع بمعرّفها فلا يتأثر التحليل ولا المراجعة.
+  const seed = resume ? (resume.seed || 0) : newSeed();
+  const quiz = variantOf(quiz0, seed);
   let i = resume?.i || 0, picked = null, answered = false;
   const answers = resume?.answers || [];
   const attemptId = resume?.attemptId || ('attempt-' + Date.now());
@@ -243,7 +248,7 @@ function runQuiz(quiz, resume) {
       if (i + 1 < quiz.questions.length) {
         i++; answered = false;
         bankTime();
-        store.saveQuizProgress(quiz.id, { i, answers, attemptId, activeMs, deadline });
+        store.saveQuizProgress(quiz.id, { i, answers, attemptId, activeMs, deadline, seed });
         render();
       }
       else finish();
