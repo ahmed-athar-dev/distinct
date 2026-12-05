@@ -8377,6 +8377,1717 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-ma13-remainder",
+      "lessonId": "jo-les-ma13-remainder",
+      "topicId": "jo-top-ma12-s1-u1",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: نظرية الباقي والعوامل",
+      "questions": [
+        {
+          "id": "jqma13a1",
+          "type": "mcq",
+          "body": "باقي قسمة P(x) على (x−a) يساوي:",
+          "choices": [
+            "معامل x",
+            "a",
+            "P(a)",
+            "P(0)"
+          ],
+          "answer": 2,
+          "explain": "نظرية الباقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13a2",
+          "type": "mcq",
+          "body": "يكون (x−a) عاملاً لكثير الحدود P(x) إذا:",
+          "choices": [
+            "P(a) = a",
+            "P(0) = 0",
+            "P(a) = 0",
+            "P(a) موجب"
+          ],
+          "answer": 2,
+          "explain": "نظرية العوامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13a3",
+          "type": "mcq",
+          "body": "تستخدم القسمة التركيبية في القسمة على مقادير من الشكل:",
+          "choices": [
+            "(x²+1)",
+            "(2x²−x)",
+            "(x−a)",
+            "أي مقسوم"
+          ],
+          "answer": 2,
+          "explain": "على (x−a).",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13a4",
+          "type": "tf",
+          "body": "الجذور النسبية المرشحة لكثير الحدود من عوامل حده الثابت على عوامل معامله الرئيس.",
+          "answer": true,
+          "explain": "مبرهنة الجذر النسبي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-partial",
+      "lessonId": "jo-les-ma13-partial",
+      "topicId": "jo-top-ma12-s1-u1",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: الكسور الجزئية",
+      "questions": [
+        {
+          "id": "jqma13b1",
+          "type": "mcq",
+          "body": "الكسر الكسير هو الذي:",
+          "choices": [
+            "بسطه يساوي مقامه",
+            "درجة بسطه أقل من درجة مقامه",
+            "درجة بسطه أكبر",
+            "مقامه صفر"
+          ],
+          "answer": 1,
+          "explain": "تعريف الكسر الكسير.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13b2",
+          "type": "mcq",
+          "body": "العامل الخطي (x+1) في المقام يقابله في الكسور الجزئية:",
+          "choices": [
+            "A/(x+1)² فقط",
+            "Ax+B",
+            "A(x+1)",
+            "A/(x+1)"
+          ],
+          "answer": 3,
+          "explain": "ثابت على العامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13b3",
+          "type": "mcq",
+          "body": "العامل المكرر (x−2)² يقابله:",
+          "choices": [
+            "A/(x−2) + B/(x−2)²",
+            "(Ax+B)/(x−2)",
+            "A/(x−2) فقط",
+            "A(x−2)²"
+          ],
+          "answer": 0,
+          "explain": "كسور بقوى العامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13b4",
+          "type": "tf",
+          "body": "توجد ثوابت الكسور الجزئية بالتعويض بجذور المقام أو بموازنة المعاملات.",
+          "answer": true,
+          "explain": "طرق إيجاد ثوابت الكسور الجزئية في الحل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-trigid1",
+      "lessonId": "jo-les-ma13-trigid1",
+      "topicId": "jo-top-ma12-s1-u2",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: المتطابقات المثلثية (1)",
+      "questions": [
+        {
+          "id": "jqma13c1",
+          "type": "mcq",
+          "body": "tanθ تساوي:",
+          "choices": [
+            "sinθ/cosθ",
+            "cosθ/sinθ",
+            "1/sinθ",
+            "sinθ·cosθ"
+          ],
+          "answer": 0,
+          "explain": "النسبة الأساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13c2",
+          "type": "mcq",
+          "body": "1 + tan²θ تساوي:",
+          "choices": [
+            "csc²θ",
+            "sec²θ",
+            "sin²θ",
+            "cos²θ"
+          ],
+          "answer": 1,
+          "explain": "متطابقة تربيعية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13c3",
+          "type": "mcq",
+          "body": "secθ هو مقلوب:",
+          "choices": [
+            "tanθ",
+            "cotθ",
+            "cosθ",
+            "sinθ"
+          ],
+          "answer": 2,
+          "explain": "sec = 1/cos.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13c4",
+          "type": "tf",
+          "body": "sin²θ + cos²θ = 1 لكل قيم θ.",
+          "answer": true,
+          "explain": "متطابقة أساسية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-trigid2",
+      "lessonId": "jo-les-ma13-trigid2",
+      "topicId": "jo-top-ma12-s1-u2",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: المتطابقات المثلثية (2)",
+      "questions": [
+        {
+          "id": "jqma13d1",
+          "type": "mcq",
+          "body": "sin(A+B) يساوي:",
+          "choices": [
+            "sinA + sinB",
+            "sinA cosB − cosA sinB",
+            "sinA cosB + cosA sinB",
+            "cosA cosB + sinA sinB"
+          ],
+          "answer": 2,
+          "explain": "صيغة المجموع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13d2",
+          "type": "mcq",
+          "body": "sin2θ يساوي:",
+          "choices": [
+            "1 − sin²θ",
+            "2cosθ",
+            "sin²θ − cos²θ",
+            "2sinθcosθ"
+          ],
+          "answer": 3,
+          "explain": "متطابقة ضعف الزاوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13d3",
+          "type": "mcq",
+          "body": "cos2θ لا يساوي:",
+          "choices": [
+            "2cos²θ − 1",
+            "cos²θ − sin²θ",
+            "sin²θ + cos²θ",
+            "1 − 2sin²θ"
+          ],
+          "answer": 2,
+          "explain": "الصيغ الثلاث الصحيحة معروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13d4",
+          "type": "tf",
+          "body": "تستخدم متطابقات المجموع في إيجاد قيم دقيقة لزوايا مثل 75°.",
+          "answer": true,
+          "explain": "تطبيق مباشر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-trigeq",
+      "lessonId": "jo-les-ma13-trigeq",
+      "topicId": "jo-top-ma12-s1-u2",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: حل المعادلات المثلثية",
+      "questions": [
+        {
+          "id": "jqma13e1",
+          "type": "mcq",
+          "body": "حل sinθ = 1/2 في [0, 2π):",
+          "choices": [
+            "π/4 و3π/4",
+            "π/2",
+            "π/6 و5π/6",
+            "π/3 فقط"
+          ],
+          "answer": 2,
+          "explain": "الربعان الأول والثاني.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13e2",
+          "type": "mcq",
+          "body": "دورة اقتران الظل tanθ:",
+          "choices": [
+            "π/2",
+            "4π",
+            "π",
+            "2π"
+          ],
+          "answer": 2,
+          "explain": "دورة الظل π.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13e3",
+          "type": "mcq",
+          "body": "الحل العام لمعادلة جيبية يتضمن إضافة:",
+          "choices": [
+            "2nπ",
+            "π/2",
+            "nπ دائماً",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "مضاعفات الدورة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13e4",
+          "type": "tf",
+          "body": "إشارة قيمة النسبة تحدد الأرباع التي تقع فيها الحلول.",
+          "answer": true,
+          "explain": "قاعدة الحل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-deriv1",
+      "lessonId": "jo-les-ma13-deriv1",
+      "topicId": "jo-top-ma12-s1-u3",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: مشتقة الاقترانات الخاصة",
+      "questions": [
+        {
+          "id": "jqma13f1",
+          "type": "mcq",
+          "body": "مشتقة x⁵ هي:",
+          "choices": [
+            "5x⁴",
+            "5x⁶",
+            "x⁴",
+            "x⁵/5"
+          ],
+          "answer": 0,
+          "explain": "قاعدة القوة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13f2",
+          "type": "mcq",
+          "body": "مشتقة √x:",
+          "choices": [
+            "1/(2√x)",
+            "1/√x",
+            "2√x",
+            "√x/2"
+          ],
+          "answer": 0,
+          "explain": "صيغة الجذر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13f3",
+          "type": "mcq",
+          "body": "مشتقة الثابت تساوي:",
+          "choices": [
+            "صفراً",
+            "الثابت نفسه",
+            "1",
+            "x"
+          ],
+          "answer": 0,
+          "explain": "مشتقة الثابت صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13f4",
+          "type": "tf",
+          "body": "المشتقة عند نقطة تمثل ميل المماس لمنحنى الاقتران عندها.",
+          "answer": true,
+          "explain": "التفسير الهندسي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-deriv2",
+      "lessonId": "jo-les-ma13-deriv2",
+      "topicId": "jo-top-ma12-s1-u3",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: مشتقتا الضرب والقسمة والمشتقات العليا",
+      "questions": [
+        {
+          "id": "jqma13g1",
+          "type": "mcq",
+          "body": "مشتقة حاصل الضرب u·v:",
+          "choices": [
+            "(uv)′ = u′v − uv′",
+            "uv′ − u′v",
+            "u′v + uv′",
+            "u′v′"
+          ],
+          "answer": 2,
+          "explain": "قاعدة الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13g2",
+          "type": "mcq",
+          "body": "مشتقة u/v:",
+          "choices": [
+            "(u′v − uv′)/v²",
+            "u′v + uv′",
+            "(uv′ − u′v)/v²",
+            "u′/v′"
+          ],
+          "answer": 0,
+          "explain": "قاعدة القسمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13g3",
+          "type": "mcq",
+          "body": "المشتقة الثانية للموقع بالنسبة للزمن هي:",
+          "choices": [
+            "الزخم",
+            "الإزاحة",
+            "التسارع",
+            "السرعة"
+          ],
+          "answer": 2,
+          "explain": "التسارع مشتقة السرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13g4",
+          "type": "tf",
+          "body": "المشتقة الثانية للاقتران ترتبط بتقعر منحناه.",
+          "answer": true,
+          "explain": "معنى المشتقة الثانية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-chain",
+      "lessonId": "jo-les-ma13-chain",
+      "topicId": "jo-top-ma12-s1-u3",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: قاعدة السلسلة",
+      "questions": [
+        {
+          "id": "jqma13h1",
+          "type": "mcq",
+          "body": "مشتقة (2x+1)³ هي:",
+          "choices": [
+            "(2x+1)²",
+            "6(2x+1)²",
+            "12x²",
+            "3(2x+1)²"
+          ],
+          "answer": 1,
+          "explain": "قاعدة السلسلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13h2",
+          "type": "mcq",
+          "body": "قاعدة السلسلة تستخدم لاشتقاق:",
+          "choices": [
+            "الاقتران المركب",
+            "الاقتران الخطي",
+            "الثوابت",
+            "الجمع فقط"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: الاقتران المركب. التركيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13h3",
+          "type": "mcq",
+          "body": "مشتقة √(x²+1) هي:",
+          "choices": [
+            "√(x²+1)",
+            "2x√(x²+1)",
+            "x/√(x²+1)",
+            "1/(2√(x²+1))"
+          ],
+          "answer": 2,
+          "explain": "سلسلة مع جذر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13h4",
+          "type": "tf",
+          "body": "في قاعدة السلسلة نضرب مشتقة الاقتران الخارجي في مشتقة الداخلي.",
+          "answer": true,
+          "explain": "جوهر القاعدة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-implicit",
+      "lessonId": "jo-les-ma13-implicit",
+      "topicId": "jo-top-ma12-s1-u3",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: الاشتقاق الضمني",
+      "questions": [
+        {
+          "id": "jqma13i1",
+          "type": "mcq",
+          "body": "نستخدم الاشتقاق الضمني عندما:",
+          "choices": [
+            "يصعب جعل y وحيدة في العلاقة",
+            "يكون الثابت كبيراً",
+            "لا توجد علاقة",
+            "يكون الاقتران خطياً"
+          ],
+          "answer": 0,
+          "explain": "للعلاقات الضمنية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13i2",
+          "type": "mcq",
+          "body": "عند اشتقاق y² بالنسبة إلى x نحصل على:",
+          "choices": [
+            "2y",
+            "2·dy/dx",
+            "2y·dy/dx",
+            "y²"
+          ],
+          "answer": 2,
+          "explain": "قاعدة السلسلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13i3",
+          "type": "mcq",
+          "body": "في x² + y² = 25 قيمة dy/dx:",
+          "choices": [
+            "−x/y",
+            "x/y",
+            "−y/x",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "بالاشتقاق الضمني.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13i4",
+          "type": "tf",
+          "body": "الاشتقاق الضمني يعطي ميل المماس عند نقطة على منحنى ضمني.",
+          "answer": true,
+          "explain": "تطبيقه الأساسي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-related",
+      "lessonId": "jo-les-ma13-related",
+      "topicId": "jo-top-ma12-s1-u3",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: المعدلات المرتبطة",
+      "questions": [
+        {
+          "id": "jqma13j1",
+          "type": "mcq",
+          "body": "في مسائل المعدلات المرتبطة نشتق المعادلة الرابطة بالنسبة إلى:",
+          "choices": [
+            "y فقط",
+            "الزمن",
+            "x فقط",
+            "الحجم"
+          ],
+          "answer": 1,
+          "explain": "بالنسبة للزمن t.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13j2",
+          "type": "mcq",
+          "body": "الخطوة الأولى في حل مسألة معدلات مرتبطة:",
+          "choices": [
+            "رسم بياني فقط",
+            "التعويض فوراً",
+            "التهجين",
+            "كتابة معادلة تربط الكميات"
+          ],
+          "answer": 3,
+          "explain": "المعادلة الرابطة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13j3",
+          "type": "mcq",
+          "body": "نعوض بالقيم اللحظية:",
+          "choices": [
+            "قبل كتابة المعادلة",
+            "قبل الاشتقاق دائماً",
+            "لا نعوض أبداً",
+            "بعد الاشتقاق"
+          ],
+          "answer": 3,
+          "explain": "بعد الاشتقاق.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13j4",
+          "type": "tf",
+          "body": "معدل تغير حجم بالون يرتبط بمعدل تغير نصف قطره بعلاقة حجم الكرة.",
+          "answer": true,
+          "explain": "مثال نموذجي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-complex1",
+      "lessonId": "jo-les-ma13-complex1",
+      "topicId": "jo-top-ma12-s1-u4",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: الأعداد المركبة",
+      "questions": [
+        {
+          "id": "jqma13k1",
+          "type": "mcq",
+          "body": "في العدد z = a + bi تكون i²:",
+          "choices": [
+            "−1",
+            "i",
+            "1",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "الحساب: i² = −1.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13k2",
+          "type": "mcq",
+          "body": "مرافق العدد 2 + 3i هو:",
+          "choices": [
+            "2 − 3i",
+            "3 + 2i",
+            "−2 − 3i",
+            "−2 + 3i"
+          ],
+          "answer": 0,
+          "explain": "عكس إشارة التخيلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13k3",
+          "type": "mcq",
+          "body": "مقياس العدد 3 + 4i:",
+          "choices": [
+            "5",
+            "1",
+            "7",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "√(9+16) = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13k4",
+          "type": "tf",
+          "body": "في المستوى المركب يمثل المحور الأفقي الجزء الحقيقي.",
+          "answer": true,
+          "explain": "تمثيل أرجاند.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-complex2",
+      "lessonId": "jo-les-ma13-complex2",
+      "topicId": "jo-top-ma12-s1-u4",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: العمليات على الأعداد المركبة",
+      "questions": [
+        {
+          "id": "jqma13l1",
+          "type": "mcq",
+          "body": "(2+3i) + (1−i) = ",
+          "choices": [
+            "3 − 2i",
+            "2 + i",
+            "1 + 4i",
+            "3 + 2i"
+          ],
+          "answer": 3,
+          "explain": "جمع الأجزاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13l2",
+          "type": "mcq",
+          "body": "(1+i)² = ",
+          "choices": [
+            "2i",
+            "1 + i",
+            "2",
+            "2 − 2i"
+          ],
+          "answer": 0,
+          "explain": "1 + 2i + i² = 2i.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13l3",
+          "type": "mcq",
+          "body": "لقسمة عددين مركبين نضرب في مرافق:",
+          "choices": [
+            "الوحدة التخيلية",
+            "أي منهما",
+            "المقام",
+            "البسط"
+          ],
+          "answer": 2,
+          "explain": "مرافق المقام.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13l4",
+          "type": "tf",
+          "body": "i⁴ = 1 وتتكرر قوى i كل أربع قوى.",
+          "answer": true,
+          "explain": "دورية القوى.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-complex3",
+      "lessonId": "jo-les-ma13-complex3",
+      "topicId": "jo-top-ma12-s1-u4",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: المحل الهندسي في المستوى المركب",
+      "questions": [
+        {
+          "id": "jqma13m1",
+          "type": "mcq",
+          "body": "المحل الهندسي لـ |z − z₁| = r هو:",
+          "choices": [
+            "نقطة",
+            "مستقيم",
+            "دائرة مركزها z₁ ونصف قطرها r",
+            "قطع مكافئ"
+          ],
+          "answer": 2,
+          "explain": "تعريف الدائرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13m2",
+          "type": "mcq",
+          "body": "|z − z₁| = |z − z₂| محله:",
+          "choices": [
+            "دائرة",
+            "لا شيء",
+            "العمود المنصف للقطعة بينهما",
+            "قطع زائد"
+          ],
+          "answer": 2,
+          "explain": "تساوي البعدين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13m3",
+          "type": "mcq",
+          "body": "المتباينة |z| ≤ 2 تمثل:",
+          "choices": [
+            "قرصاً دائرياً مغلقاً",
+            "محيط دائرة فقط",
+            "خارج دائرة",
+            "مستقيماً"
+          ],
+          "answer": 0,
+          "explain": "منطقة دائرية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13m4",
+          "type": "tf",
+          "body": "محل النقاط التي مجموع بعديها عن نقطتين ثابت قطع ناقص.",
+          "answer": true,
+          "explain": "تعريف القطع الناقص.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-baqara",
+      "lessonId": "jo-les-is13-baqara",
+      "topicId": "jo-top-is13-s1-u1",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: سورة البقرة (284-286): خواتيم السورة",
+      "questions": [
+        {
+          "id": "jqis13a1",
+          "type": "mcq",
+          "body": "معنى (لا يكلف الله نفسا إلا وسعها):",
+          "choices": [
+            "لا يكلفها شيئا",
+            "لا يكلفها فوق طاقتها",
+            "يكلفها ما يشق عليها",
+            "يكلف الأغنياء فقط"
+          ],
+          "answer": 1,
+          "explain": "الآية تدل على رفع الحرج في التكليف.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13a2",
+          "type": "mcq",
+          "body": "أعلن المؤمنون في الآية 285 إيمانهم بـ:",
+          "choices": [
+            "الرسل فقط",
+            "الكتب دون الملائكة",
+            "الله وملائكته وكتبه ورسله",
+            "الله فقط"
+          ],
+          "answer": 2,
+          "explain": "نص الآية: كل آمن بالله وملائكته وكتبه ورسله.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13a3",
+          "type": "mcq",
+          "body": "خُتمت سورة البقرة بـ:",
+          "choices": [
+            "آية الكرسي",
+            "أحكام الميراث",
+            "دعاء المؤمنين ربهم بالعفو والمغفرة والرحمة",
+            "قصة موسى"
+          ],
+          "answer": 2,
+          "explain": "الآيات الأخيرة دعاء بالعفو والمغفرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13a4",
+          "type": "tf",
+          "body": "من معاني الآيات: أن لكل نفس ما كسبت من خير وعليها ما اكتسبت من شر.",
+          "answer": true,
+          "explain": "هذا من صريح معنى الآية 286.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-sunna",
+      "lessonId": "jo-les-is13-sunna",
+      "topicId": "jo-top-is13-s1-u1",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: مكانة السنة النبوية في التشريع الإسلامي",
+      "questions": [
+        {
+          "id": "jqis13b1",
+          "type": "mcq",
+          "body": "السنة النبوية هي المصدر:",
+          "choices": [
+            "غير المعتبر",
+            "الثاني من مصادر التشريع بعد القرآن",
+            "الوحيد للتشريع",
+            "الأول قبل القرآن"
+          ],
+          "answer": 1,
+          "explain": "السنة المصدر الثاني بعد القرآن.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13b2",
+          "type": "mcq",
+          "body": "من وظائف السنة النبوية:",
+          "choices": [
+            "معارضة القرآن",
+            "إلغاء العمل بالقرآن",
+            "بيان مجمل القرآن وتخصيص عامه",
+            "نسخ القرآن كله"
+          ],
+          "answer": 2,
+          "explain": "من وظائفها البيان والتخصيص والتقييد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13b3",
+          "type": "mcq",
+          "body": "التقرير هو:",
+          "choices": [
+            "قول الصحابي",
+            "فعل التابعي",
+            "رأي المجتهد",
+            "إقرار النبي ﷺ لقول أو فعل وقع بحضرته"
+          ],
+          "answer": 3,
+          "explain": "التقرير إقرار النبي لما وقع بمحضره.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13b4",
+          "type": "tf",
+          "body": "قد تشرع السنة أحكاما لم يرد فيها نص صريح في القرآن الكريم.",
+          "answer": true,
+          "explain": "من وظائف السنة تشريع ما سكت عنه القرآن.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-yawm",
+      "lessonId": "jo-les-is13-yawm",
+      "topicId": "jo-top-is13-s1-u1",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: اليوم الآخر: أحداثه وآثار الإيمان به",
+      "questions": [
+        {
+          "id": "jqis13c1",
+          "type": "mcq",
+          "body": "الإيمان باليوم الآخر هو الركن:",
+          "choices": [
+            "الأول",
+            "الرابع",
+            "السادس من أركان الإيمان",
+            "الثالث"
+          ],
+          "answer": 2,
+          "explain": "هو الركن السادس من أركان الإيمان.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13c2",
+          "type": "mcq",
+          "body": "معنى البعث:",
+          "choices": [
+            "الموت نفسه",
+            "إحياء الله للموتى يوم القيامة",
+            "النوم الطويل",
+            "الحياة الدنيا"
+          ],
+          "answer": 1,
+          "explain": "البعث إحياء الموتى للحساب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13c3",
+          "type": "mcq",
+          "body": "من آثار الإيمان باليوم الآخر:",
+          "choices": [
+            "الركون إلى الدنيا",
+            "الاستهتار بالأعمال",
+            "الاستقامة والاستعداد بالعمل الصالح",
+            "التسويف بالتوبة"
+          ],
+          "answer": 2,
+          "explain": "الإيمان به يدفع للاستقامة والعمل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13c4",
+          "type": "tf",
+          "body": "من أحداث اليوم الآخر: الميزان الذي توزن به الأعمال والصراط الممدود على جهنم.",
+          "answer": true,
+          "explain": "ورد ذلك في نصوص الكتاب والسنة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-masalih",
+      "lessonId": "jo-les-is13-masalih",
+      "topicId": "jo-top-is13-s1-u1",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: مراعاة المصالح في الشريعة الإسلامية",
+      "questions": [
+        {
+          "id": "jqis13d1",
+          "type": "mcq",
+          "body": "الكليات الخمس التي جاءت الشريعة بحفظها هي:",
+          "choices": [
+            "الصحة والمال والجاه",
+            "الدين والنفس والعقل والنسل والمال",
+            "المال والجاه والسلطان",
+            "العلم والمال والولد"
+          ],
+          "answer": 1,
+          "explain": "الكليات الخمس معروفة في مقاصد الشريعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13d2",
+          "type": "mcq",
+          "body": "المصالح الحاجية هي:",
+          "choices": [
+            "الكماليات فقط",
+            "العبادات المحضة",
+            "ما يفتقر إليه الناس رفعا للحرج والمشقة",
+            "الضروريات الخمس"
+          ],
+          "answer": 2,
+          "explain": "الحاجية يرفع بها الحرج والمشقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13d3",
+          "type": "mcq",
+          "body": "المصالح التحسينية تستكمل بها:",
+          "choices": [
+            "العبادات",
+            "الحسن من الأخلاق والعادات",
+            "الضروريات",
+            "المعاملات المالية"
+          ],
+          "answer": 1,
+          "explain": "التحسينية تستكمل الحسن والمكارم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13d4",
+          "type": "tf",
+          "body": "من مقاصد الشريعة درء المفاسد عن العباد كما جاءت بجلب المصالح.",
+          "answer": true,
+          "explain": "جلب المصالح ودرء المفاسد مقصد أصيل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-qasas",
+      "lessonId": "jo-les-is13-qasas",
+      "topicId": "jo-top-is13-s1-u2",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: القصص القرآني",
+      "questions": [
+        {
+          "id": "jqis13e1",
+          "type": "mcq",
+          "body": "القصص القرآني مصداقه:",
+          "choices": [
+            "أخبار من بريها البشر",
+            "صحيح لا شك فيه لأنه من عند الله",
+            "روايات ضعيفة",
+            "مجرد أساطير"
+          ],
+          "answer": 1,
+          "explain": "القصص القرآني وحي صادق من الله.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13e2",
+          "type": "mcq",
+          "body": "من أهداف القصص القرآني:",
+          "choices": [
+            "تثبيت فؤاد النبي ﷺ والمؤمنين",
+            "التسلية فقط",
+            "سرد التاريخ لذاته",
+            "إطالة الكتاب"
+          ],
+          "answer": 0,
+          "explain": "قال تعالى: وكلا نقص عليك من أنباء الرسل ما نثبت به فؤادك.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13e3",
+          "type": "mcq",
+          "body": "من أنواع القصص القرآني:",
+          "choices": [
+            "القصص الخيالي",
+            "الأمثال الحسابية",
+            "قصص الأنبياء وقصص الأفراد وقصص الأمم",
+            "الخرافات"
+          ],
+          "answer": 2,
+          "explain": "أنواعه: الأنبياء والأفراد والأمم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13e4",
+          "type": "tf",
+          "body": "من أهداف القصص القرآني بيان سنة الله في إهلاك الظالمين وإنجاء المؤمنين.",
+          "answer": true,
+          "explain": "هذا مقصد واضح في سور كثيرة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-rida",
+      "lessonId": "jo-les-is13-rida",
+      "topicId": "jo-top-is13-s1-u2",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: الحديث الشريف: رضا الله تعالى",
+      "questions": [
+        {
+          "id": "jqis13f1",
+          "type": "mcq",
+          "body": "الثلاث التي يرضاها الله للعباد هي:",
+          "choices": [
+            "قيل وقال وإضاعة المال",
+            "الجدل والمراء",
+            "كثرة المال والجاه",
+            "التوحيد والاعتصام بحبل الله ومناصحة ولاة الأمر"
+          ],
+          "answer": 3,
+          "explain": "نص الحديث يحدد الثلاث التي يرضاها الله.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13f2",
+          "type": "mcq",
+          "body": "معنى (قيل وقال):",
+          "choices": [
+            "الذكر الدائم",
+            "قراءة القرآن",
+            "كثرة الكلام والإشاعات التي لا فائدة فيها",
+            "العلم النافع"
+          ],
+          "answer": 2,
+          "explain": "قيل وقال: الكلام الكثير بلا فائدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13f3",
+          "type": "mcq",
+          "body": "مما يكرهه الله في الحديث:",
+          "choices": [
+            "الصدقة في سبيل الله",
+            "حفظ المال",
+            "الإنفاق الرشيد",
+            "إضاعة المال"
+          ],
+          "answer": 3,
+          "explain": "الحديث ذكر إضاعة المال مما يكرهه الله.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13f4",
+          "type": "tf",
+          "body": "راوي حديث (إن الله يرضى لكم ثلاثا) هو معاذ بن جبل رضي الله عنه.",
+          "answer": true,
+          "explain": "الحديث من رواية معاذ بن جبل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-talaq",
+      "lessonId": "jo-les-is13-talaq",
+      "topicId": "jo-top-is13-s1-u2",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: الطلاق",
+      "questions": [
+        {
+          "id": "jqis13g1",
+          "type": "mcq",
+          "body": "الطلاق هو:",
+          "choices": [
+            "الغضب من الزوجة",
+            "التفريق بلا لفظ",
+            "حل عقد الزواج الصحيح بلفظ مخصوص",
+            "الهجر فقط"
+          ],
+          "answer": 2,
+          "explain": "تعريف الطلاق: حل عقد الزواج بلفظ مخصوص.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13g2",
+          "type": "mcq",
+          "body": "الطلاق الرجعي هو الذي:",
+          "choices": [
+            "لا يحق فيه الرد أبدا",
+            "يحق للزوج فيه رد زوجته في العدة بلا عقد جديد",
+            "يوقعه القاضي فقط",
+            "يكون ثلاثا دفعة واحدة"
+          ],
+          "answer": 1,
+          "explain": "الرجعي يجوز فيه الرد في العدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13g3",
+          "type": "mcq",
+          "body": "الطلاق السني هو:",
+          "choices": [
+            "الطلاق في الحيض",
+            "الطلاق في الغضب الشديد",
+            "طلقة واحدة في طهر لم يجامعها فيه وتترك حتى تخرج من عدتها",
+            "ثلاث طلقات بكلمة واحدة"
+          ],
+          "answer": 2,
+          "explain": "هذا ضابط الطلاق السني.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13g4",
+          "type": "tf",
+          "body": "الطلاق البدعي مخالف لما شرعه الله كالطلاق في الحيض أو ثلاثا بكلمة واحدة.",
+          "answer": true,
+          "explain": "هذا هو ضابط الطلاق البدعي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-idda",
+      "lessonId": "jo-les-is13-idda",
+      "topicId": "jo-top-is13-s1-u2",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: العدة",
+      "questions": [
+        {
+          "id": "jqis13h1",
+          "type": "mcq",
+          "body": "عدة المطلقة غير الحامل هي:",
+          "choices": [
+            "شهر واحد",
+            "ثلاث حيضات كاملة",
+            "سنة كاملة",
+            "أربعة أشهر وعشرا"
+          ],
+          "answer": 1,
+          "explain": "قال تعالى: يتربصن بأنفسهن ثلاثة قروء.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13h2",
+          "type": "mcq",
+          "body": "عدة الحامل تنتهي بـ:",
+          "choices": [
+            "سنة",
+            "ثلاث حيض",
+            "وضع حملها كاملا",
+            "أربعة أشهر"
+          ],
+          "answer": 2,
+          "explain": "عدة الحامل وضع حملها.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13h3",
+          "type": "mcq",
+          "body": "من حكم مشروعية العدة:",
+          "choices": [
+            "لا حكمة فيها",
+            "التضييق على المرأة",
+            "منعها من العمل",
+            "التأكد من براءة الرحم حتى لا تختلط الأنساب"
+          ],
+          "answer": 3,
+          "explain": "براءة الرحم من أهم حكم العدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13h4",
+          "type": "tf",
+          "body": "عدة المتوفى عنها زوجها أربعة أشهر وعشرا إن لم تكن حاملا.",
+          "answer": true,
+          "explain": "هذا نص القرآن الكريم في عدة الوفاة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-araf",
+      "lessonId": "jo-les-is13-araf",
+      "topicId": "jo-top-is13-s1-u3",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: سورة الأعراف (31-34): الزينة والآجال المكتوبة",
+      "questions": [
+        {
+          "id": "jqis13i1",
+          "type": "mcq",
+          "body": "أمرت الآيات المؤمنين بأخذ الزينة:",
+          "choices": [
+            "عند النوم",
+            "في السفر فقط",
+            "عند كل مسجد وعند الصلاة",
+            "في الأفراح فقط"
+          ],
+          "answer": 2,
+          "explain": "قال تعالى: خذوا زينتكم عند كل مسجد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13i2",
+          "type": "mcq",
+          "body": "حكم الإسراف في الأكل والشرب في الآيات:",
+          "choices": [
+            "منهي عنه",
+            "مباح بلا حد",
+            "مستحب",
+            "واجب"
+          ],
+          "answer": 0,
+          "explain": "قال تعالى: وكلوا واشربوا ولا تسرفوا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13i3",
+          "type": "mcq",
+          "body": "معنى (لكل أمة أجل):",
+          "choices": [
+            "أجل يقدمه الناس",
+            "أجل يغيره العمل",
+            "مدة مكتوبة إذا جاءت لا تؤخر ولا تقدم",
+            "عمر طويل مفتوح"
+          ],
+          "answer": 2,
+          "explain": "الآية تقرر الأجل المكتوب الذي لا يقدم ولا يؤخر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13i4",
+          "type": "tf",
+          "body": "من المحرمات في الآيات: الفواحش ما ظهر منها وما بطن والإثم والبغي بغير الحق.",
+          "answer": true,
+          "explain": "ورد ذلك في الآية 33 من سورة الأعراف.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-rasail",
+      "lessonId": "jo-les-is13-rasail",
+      "topicId": "jo-top-is13-s1-u3",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: رسائل النبي ﷺ إلى الملوك والزعماء في عصره",
+      "questions": [
+        {
+          "id": "jqis13j1",
+          "type": "mcq",
+          "body": "من الملوك الذين بعث إليهم النبي ﷺ رسائله:",
+          "choices": [
+            "قيصر الأول",
+            "فرعون وهامان",
+            "أبرهة الحبشي",
+            "هرقل وكسرى والمقوقس والنجاشي"
+          ],
+          "answer": 3,
+          "explain": "الرسائل بعثت إلى زعماء عصره.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13j2",
+          "type": "mcq",
+          "body": "الملك الذي آمن برسالة النبي ﷺ هو:",
+          "choices": [
+            "كسرى",
+            "هرقل",
+            "النجاشي ملك الحبشة",
+            "المقوقس"
+          ],
+          "answer": 2,
+          "explain": "النجاشي هو من آمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13j3",
+          "type": "mcq",
+          "body": "رد فعل كسرى على رسالة النبي ﷺ:",
+          "choices": [
+            "آمن فورا",
+            "أرسل هدية",
+            "مزق الرسالة فمزق الله ملكه",
+            "أكرم الرسول"
+          ],
+          "answer": 2,
+          "explain": "مزق كسرى الرسالة فمزق الله ملكه.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13j4",
+          "type": "tf",
+          "body": "من دلائل عالمية الدعوة الإسلامية بعث النبي ﷺ الرسائل إلى ملوك الأرض.",
+          "answer": true,
+          "explain": "الدعوة للناس كافة لا لقوم دون قوم.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-mara",
+      "lessonId": "jo-les-is13-mara",
+      "topicId": "jo-top-is13-s1-u3",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: الحقوق السياسية للمرأة في الإسلام",
+      "questions": [
+        {
+          "id": "jqis13k1",
+          "type": "mcq",
+          "body": "دليل بيعة النساء للنبي ﷺ في القرآن:",
+          "choices": [
+            "سورة الممتحنة",
+            "سورة مريم",
+            "سورة البقرة",
+            "سورة الكهف"
+          ],
+          "answer": 0,
+          "explain": "سورة الممتحنة نصت على بيعة النساء.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13k2",
+          "type": "mcq",
+          "body": "صاحبة المشورة التي أخذ بها النبي ﷺ يوم الحديبية:",
+          "choices": [
+            "فاطمة",
+            "عائشة",
+            "خديجة",
+            "أم سلمة رضي الله عنها"
+          ],
+          "answer": 3,
+          "explain": "هي أم سلمة رضي الله عنها.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13k3",
+          "type": "mcq",
+          "body": "من الحقوق السياسية للمرأة في الإسلام:",
+          "choices": [
+            "الميراث فقط",
+            "لا حق لها",
+            "الشهادة فقط",
+            "إبداء الرأي والمشورة والمشاركة في الأعمال العامة"
+          ],
+          "answer": 3,
+          "explain": "لها إبداء الرأي والمشاركة في الأعمال العامة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13k4",
+          "type": "tf",
+          "body": "شاركت المرأة في تمريض الجرحى وسقاية الجيش في العهد النبوي.",
+          "answer": true,
+          "explain": "كان ذلك من مشاركتها في الأعمال العامة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-taayush",
+      "lessonId": "jo-les-is13-taayush",
+      "topicId": "jo-top-is13-s1-u3",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: التعايش الإنساني",
+      "questions": [
+        {
+          "id": "jqis13l1",
+          "type": "mcq",
+          "body": "معنى التعايش الإنساني:",
+          "choices": [
+            "عزل المخالفين",
+            "إجبار الناس على دين واحد",
+            "إلغاء الهوية",
+            "قبول الآخر والتعامل معه بإخاء رغم الاختلاف"
+          ],
+          "answer": 3,
+          "explain": "التعايش قبول الآخر والتعامل معه بإخاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13l2",
+          "type": "mcq",
+          "body": "من أسس التعايش في الإسلام:",
+          "choices": [
+            "الاستعلاء العرقي",
+            "وحدة الأصل البشري وكرامة الإنسان",
+            "التفرقة بين البشر",
+            "العصبية للقبيلة"
+          ],
+          "answer": 1,
+          "explain": "أسسه وحدة الأصل وكرامة الإنسان وحرية الدين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13l3",
+          "type": "mcq",
+          "body": "معنى (لا إكراه في الدين):",
+          "choices": [
+            "إباحة كل شيء",
+            "ترك العبادات",
+            "إسقاط الأحكام",
+            "حرية الاعتقاد مكفولة في الإسلام"
+          ],
+          "answer": 3,
+          "explain": "الآية تقرر حرية الاعتقاد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13l4",
+          "type": "tf",
+          "body": "من ثمار التعايش الإنساني: الأمن الاجتماعي وتبادل المنافع بين الشعوب.",
+          "answer": true,
+          "explain": "هذه من ثمار التعايش الظاهرة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-shubuhat2",
+      "lessonId": "jo-les-is13-shubuhat2",
+      "topicId": "jo-top-is13-s1-u4",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: الحديث الشريف: اتقاء الشبهات",
+      "questions": [
+        {
+          "id": "jqis13m1",
+          "type": "mcq",
+          "body": "الشبهات في الحديث هي:",
+          "choices": [
+            "أمور مشتبهة خفي حكمها على كثير من الناس",
+            "الحرام المحض",
+            "الحلال المحض",
+            "المندوبات"
+          ],
+          "answer": 0,
+          "explain": "الحديث جعلها بين الحلال والحرام.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13m2",
+          "type": "mcq",
+          "body": "فمن اتقى الشبهات فقد:",
+          "choices": [
+            "استبرأ لدينه وعرضه",
+            "أساء لنفسه",
+            "تهاون في دينه",
+            "وقع في الحرام"
+          ],
+          "answer": 0,
+          "explain": "نص الحديث: فقد استبرأ لدينه وعرضه.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13m3",
+          "type": "mcq",
+          "body": "شبه الحديث من يقع في الشبهات بـ:",
+          "choices": [
+            "البناء الماهر",
+            "التاجر الأمين",
+            "الجندي الشجاع",
+            "الراعي يرعى حول الحمى"
+          ],
+          "answer": 3,
+          "explain": "التشبيه بالراعي حول الحمى ورد في متن الحديث.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13m4",
+          "type": "tf",
+          "body": "راوي حديث اتقاء الشبهات هو النعمان بن بشير رضي الله عنهما.",
+          "answer": true,
+          "explain": "راويه النعمان بن بشير رضي الله عنهما.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-mathahib",
+      "lessonId": "jo-les-is13-mathahib",
+      "topicId": "jo-top-is13-s1-u4",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: المذاهب الفقهية الأربعة",
+      "questions": [
+        {
+          "id": "jqis13n1",
+          "type": "mcq",
+          "body": "صاحب كتاب الموطأ هو الإمام:",
+          "choices": [
+            "مالك بن أنس",
+            "أحمد بن حنبل",
+            "الشافعي",
+            "أبو حنيفة"
+          ],
+          "answer": 0,
+          "explain": "الموطأ للإمام مالك.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13n2",
+          "type": "mcq",
+          "body": "الإمام الملقب بمؤسس علم أصول الفقه وصاحب الرسالة:",
+          "choices": [
+            "مالك",
+            "الشافعي",
+            "أبو حنيفة",
+            "أحمد"
+          ],
+          "answer": 1,
+          "explain": "الشافعي صاحب الرسالة في الأصول.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13n3",
+          "type": "mcq",
+          "body": "من أسباب نشوء المذاهب الفقهية:",
+          "choices": [
+            "اختلاف الفقهاء في الاجتهاد وفهم النصوص",
+            "الخلاف في العقيدة",
+            "اتباع الهوى",
+            "تعطيل النصوص"
+          ],
+          "answer": 0,
+          "explain": "نشأت عن اختلاف الاجتهاد وفهم النصوص.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13n4",
+          "type": "tf",
+          "body": "الاختلاف بين المذاهب الأربعة اختلاف رحمة وتنوع لا اختلاف تضاد.",
+          "answer": true,
+          "explain": "كلها تستمد من الكتاب والسنة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-wasatiyya",
+      "lessonId": "jo-les-is13-wasatiyya",
+      "topicId": "jo-top-is13-s1-u4",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: من خصائص الشريعة الإسلامية: الوسطية",
+      "questions": [
+        {
+          "id": "jqis13o1",
+          "type": "mcq",
+          "body": "الوسطية في الشريعة تعني:",
+          "choices": [
+            "الاعتدال بين الإفراط والتفريط",
+            "اتباع الهوى",
+            "الغلو في الدين",
+            "التهاون في الواجبات"
+          ],
+          "answer": 0,
+          "explain": "الوسطية اعتدال بين طرفي الإفراط والتفريط.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13o2",
+          "type": "mcq",
+          "body": "الآية الدالة على وسطية الأمة:",
+          "choices": [
+            "(إن الدين عند الله الإسلام)",
+            "(اليوم أكملت لكم دينكم)",
+            "(وأن هذا صراطي مستقيما)",
+            "(وكذلك جعلناكم أمة وسطا لتكونوا شهداء على الناس)"
+          ],
+          "answer": 3,
+          "explain": "آية البقرة 143 نصت على وسطية الأمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13o3",
+          "type": "mcq",
+          "body": "من مظاهر الوسطية في الإنفاق:",
+          "choices": [
+            "البخل المطلق",
+            "منع الصدقة",
+            "القصد بين الإسراف والتقتير",
+            "التبذير الكامل"
+          ],
+          "answer": 2,
+          "explain": "قال تعالى: ولا تجعل يدك مغلولة إلى عنقك ولا تبسطها كل البسط.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13o4",
+          "type": "tf",
+          "body": "من ثمار الوسطية: سلامة المجتمع من التطرف والتهاون.",
+          "answer": true,
+          "explain": "الوسطية تحفظ المجتمع من طرفي الغلو والجفاء.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-is13-talawwuth",
+      "lessonId": "jo-les-is13-talawwuth",
+      "topicId": "jo-top-is13-s1-u4",
+      "subjectId": "jo-subj-g12-islamic",
+      "title": "اختبار: موقف الإسلام من التلوث البيئي",
+      "questions": [
+        {
+          "id": "jqis13p1",
+          "type": "mcq",
+          "body": "موقف الإسلام من البيئة:",
+          "choices": [
+            "اللامبالاة بها",
+            "لا موقف له منها",
+            "إباحة إتلافها",
+            "حمايتها وصيانتها وتحريم الفساد فيها"
+          ],
+          "answer": 3,
+          "explain": "الإسلام حث على حماية البيئة وصيانتها.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13p2",
+          "type": "mcq",
+          "body": "حكم الإسراف في الماء ولو كان على نهر جار:",
+          "choices": [
+            "واجب",
+            "منهي عنه",
+            "مستحب",
+            "مباح بلا حد"
+          ],
+          "answer": 1,
+          "explain": "نهى النبي ﷺ عن الإسراف في الماء مطلقا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13p3",
+          "type": "mcq",
+          "body": "من صور التلوث البيئي:",
+          "choices": [
+            "رعاية الحيوان",
+            "تلوث الماء والهواء والتربة",
+            "زراعة الأشجار",
+            "إحياء الأرض"
+          ],
+          "answer": 1,
+          "explain": "تلوث الماء والهواء والتربة من صور التلوث.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqis13p4",
+          "type": "tf",
+          "body": "حث الإسلام على الزرع وإحياء الأرض وجعل ذلك صدقة جارية.",
+          "answer": true,
+          "explain": "ورد في ذلك نصوص كثيرة منها حديث الغرس.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
