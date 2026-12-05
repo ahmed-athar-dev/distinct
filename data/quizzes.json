@@ -319644,6 +319644,408 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-acc-equation",
+      "lessonId": "les-acc-equation",
+      "topicId": "top-acc-basics",
+      "subjectId": "subj-twj-accounting",
+      "title": "اختبار: المعادلة المحاسبية",
+      "questions": [
+        {
+          "id": "acc518-equation-1",
+          "type": "mcq",
+          "body": "المعادلة المحاسبية:",
+          "choices": [
+            "الأصول = الخصوم + حقوق الملكية",
+            "الأصول = الخصوم - الملكية",
+            "الخصوم = الأصول + الملكية",
+            "الملكية = الخصوم"
+          ],
+          "answer": 0,
+          "explain": "هي أساس القيد المزدوج.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-equation-2",
+          "type": "mcq",
+          "body": "من الأصول:",
+          "choices": [
+            "القروض",
+            "النقد والمعدات",
+            "رأس المال",
+            "الدائنون"
+          ],
+          "answer": 1,
+          "explain": "تملكها المنشأة.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-equation-3",
+          "type": "mcq",
+          "body": "القرض البنكي يعد:",
+          "choices": [
+            "أصلًا",
+            "إيرادًا",
+            "خصمًا",
+            "ملكية"
+          ],
+          "answer": 2,
+          "explain": "التزام على المنشأة.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-equation-4",
+          "type": "tf",
+          "body": "شراء معدات نقدًا لا يغير مجموع الأصول.",
+          "answer": true,
+          "explain": "أصل يزيد وآخر ينقص بالقيمة نفسها.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-equation-5",
+          "type": "tf",
+          "body": "الخصوم هي ما يملكه صاحب المنشأة.",
+          "answer": false,
+          "explain": "هي التزامات للغير.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-acc-journal",
+      "lessonId": "les-acc-journal",
+      "topicId": "top-acc-basics",
+      "subjectId": "subj-twj-accounting",
+      "title": "اختبار: القيد المزدوج ودفتر اليومية",
+      "questions": [
+        {
+          "id": "acc518-journal-1",
+          "type": "mcq",
+          "body": "يتساوى في القيد المزدوج:",
+          "choices": [
+            "الأصول والمصروف",
+            "الإيراد والمدين",
+            "لا شيء",
+            "المدين والدائن"
+          ],
+          "answer": 3,
+          "explain": "مبلغان متساويان.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-journal-2",
+          "type": "mcq",
+          "body": "تفحص الأرصدة بـ:",
+          "choices": [
+            "ميزان المراجعة",
+            "المسطرة",
+            "الفاتورة",
+            "الشيك"
+          ],
+          "answer": 0,
+          "explain": "يتساوى مجموع جانبيه.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-journal-3",
+          "type": "mcq",
+          "body": "تسجل العمليات أولًا في:",
+          "choices": [
+            "الميزانية",
+            "دفتر اليومية",
+            "ميزان المراجعة",
+            "التقرير"
+          ],
+          "answer": 1,
+          "explain": "ثم ترحل للأستاذ.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-journal-4",
+          "type": "tf",
+          "body": "زيادة الأصول تسجل في الجانب المدين.",
+          "answer": true,
+          "explain": "قاعدة القيد.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-journal-5",
+          "type": "tf",
+          "body": "يغني ميزان المراجعة عن دفتر اليومية.",
+          "answer": false,
+          "explain": "لكل دور مختلف.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-acc-reports",
+      "lessonId": "les-acc-reports",
+      "topicId": "top-acc-basics",
+      "subjectId": "subj-twj-accounting",
+      "title": "اختبار: القوائم المالية: الدخل والميزانية",
+      "questions": [
+        {
+          "id": "acc518-reports-1",
+          "type": "mcq",
+          "body": "صافي الدخل =",
+          "choices": [
+            "الأصول - الخصوم فقط",
+            "المصروفات - الإيرادات",
+            "الإيرادات - المصروفات",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "يقيس الربح.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-reports-2",
+          "type": "mcq",
+          "body": "تبين الميزانية:",
+          "choices": [
+            "الربح فقط",
+            "المبيعات فقط",
+            "المصروف فقط",
+            "المركز المالي في تاريخ معين"
+          ],
+          "answer": 3,
+          "explain": "تعرض الأصول والخصوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-reports-3",
+          "type": "mcq",
+          "body": "يستفيد من القوائم المالية:",
+          "choices": [
+            "المالك والبنك",
+            "الطالب فقط",
+            "لا أحد",
+            "السائق"
+          ],
+          "answer": 0,
+          "explain": "يستعملونها للقرار.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-reports-4",
+          "type": "tf",
+          "body": "تبين قائمة الدخل الربح أو الخسارة لمدة معينة.",
+          "answer": true,
+          "explain": "تغطي فترة.",
+          "difficulty": 1
+        },
+        {
+          "id": "acc518-reports-5",
+          "type": "tf",
+          "body": "المحاسبة لا تحتاج دقة.",
+          "answer": false,
+          "explain": "الدقة أساس الثقة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-me-mgmt",
+      "lessonId": "les-me-mgmt",
+      "topicId": "top-me-basics",
+      "subjectId": "subj-twj-mgmtecon",
+      "title": "اختبار: وظائف الإدارة",
+      "questions": [
+        {
+          "id": "mge519-mgmt-1",
+          "type": "mcq",
+          "body": "تحديد الأهداف ووسائلها هو:",
+          "choices": [
+            "التخطيط",
+            "الرقابة",
+            "التنظيم",
+            "التوجيه"
+          ],
+          "answer": 0,
+          "explain": "أول وظائف الإدارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-mgmt-2",
+          "type": "mcq",
+          "body": "متابعة الأداء وتصحيح الانحراف:",
+          "choices": [
+            "التخطيط",
+            "الرقابة",
+            "التنظيم",
+            "التسويق"
+          ],
+          "answer": 1,
+          "explain": "وظيفة الرقابة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-mgmt-3",
+          "type": "mcq",
+          "body": "توزيع المهام والصلاحيات:",
+          "choices": [
+            "الرقابة",
+            "التخطيط",
+            "التنظيم",
+            "البيع"
+          ],
+          "answer": 2,
+          "explain": "وظيفة التنظيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-mgmt-4",
+          "type": "tf",
+          "body": "التوجيه يشمل قيادة العاملين وتحفيزهم.",
+          "answer": true,
+          "explain": "من وظائف الإدارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-mgmt-5",
+          "type": "tf",
+          "body": "الإدارة لا تحتاج إلى خطة.",
+          "answer": false,
+          "explain": "التخطيط أول وظائفها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-me-econ",
+      "lessonId": "les-me-econ",
+      "topicId": "top-me-basics",
+      "subjectId": "subj-twj-mgmtecon",
+      "title": "اختبار: الندرة والاختيار الاقتصادي",
+      "questions": [
+        {
+          "id": "mge519-econ-1",
+          "type": "mcq",
+          "body": "سبب المشكلة الاقتصادية:",
+          "choices": [
+            "وفرة الموارد",
+            "قلة الناس فقط",
+            "لا شيء",
+            "ندرة الموارد وتعدد الحاجات"
+          ],
+          "answer": 3,
+          "explain": "تفرض الاختيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-econ-2",
+          "type": "mcq",
+          "body": "تكلفة الفرصة البديلة هي:",
+          "choices": [
+            "قيمة أفضل بديل تم التخلي عنه",
+            "السعر",
+            "الربح",
+            "الضريبة"
+          ],
+          "answer": 0,
+          "explain": "تقيس ما ضحينا به.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-econ-3",
+          "type": "mcq",
+          "body": "من عوامل الإنتاج:",
+          "choices": [
+            "الحرب",
+            "الأرض والعمل",
+            "الضجيج",
+            "الدعاية فقط"
+          ],
+          "answer": 1,
+          "explain": "مع رأس المال والتنظيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-econ-4",
+          "type": "tf",
+          "body": "كل اختيار اقتصادي له تكلفة فرصة.",
+          "answer": true,
+          "explain": "نضحي ببديل.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-econ-5",
+          "type": "tf",
+          "body": "الموارد غير محدودة بالنسبة للحاجات.",
+          "answer": false,
+          "explain": "الموارد نادرة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-me-market",
+      "lessonId": "les-me-market",
+      "topicId": "top-me-basics",
+      "subjectId": "subj-twj-mgmtecon",
+      "title": "اختبار: العرض والطلب والسعر",
+      "questions": [
+        {
+          "id": "mge519-market-1",
+          "type": "mcq",
+          "body": "العلاقة بين السعر والطلب:",
+          "choices": [
+            "طردية",
+            "معدومة",
+            "عكسية",
+            "ثابتة"
+          ],
+          "answer": 2,
+          "explain": "يقل الطلب بارتفاع السعر.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-market-2",
+          "type": "mcq",
+          "body": "العلاقة بين السعر والعرض:",
+          "choices": [
+            "عكسية",
+            "معدومة",
+            "سالبة",
+            "طردية"
+          ],
+          "answer": 3,
+          "explain": "يزيد العرض بارتفاعه.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-market-3",
+          "type": "mcq",
+          "body": "يتحدد سعر التوازن عند:",
+          "choices": [
+            "تساوي المطلوب والمعروض",
+            "زيادة العرض",
+            "قلة الطلب",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "نقطة التقاء المنحنيين.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-market-4",
+          "type": "tf",
+          "body": "ارتفاع الدخل قد يزيد الطلب على السلع.",
+          "answer": true,
+          "explain": "يزيد القدرة الشرائية.",
+          "difficulty": 1
+        },
+        {
+          "id": "mge519-market-5",
+          "type": "tf",
+          "body": "يزيد الطلب دائمًا عند ارتفاع السعر.",
+          "answer": false,
+          "explain": "ينخفض الطلب عادة عند ارتفاع السعر.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
