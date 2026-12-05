@@ -314150,6 +314150,341 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-twjw-basics",
+      "lessonId": "les-twjw-basics",
+      "topicId": "top-twjw-basics",
+      "subjectId": "subj-twj-wiring",
+      "title": "اختبار: أساسيات الدارة المنزلية",
+      "questions": [
+        {
+          "id": "twe501-basics-1",
+          "type": "mcq",
+          "body": "يوصل المفتاح على سلك:",
+          "choices": [
+            "الطور",
+            "المتعادل",
+            "الأرضي",
+            "أي سلك"
+          ],
+          "answer": 0,
+          "explain": "ليقطع الجهد عن الحمل.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-basics-2",
+          "type": "mcq",
+          "body": "جهد الشبكة المنزلية:",
+          "choices": [
+            "12 فولت",
+            "220 فولت",
+            "5 فولت",
+            "1000 فولت"
+          ],
+          "answer": 1,
+          "explain": "جهد متناوب.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-basics-3",
+          "type": "mcq",
+          "body": "وظيفة القاطع الآلي:",
+          "choices": [
+            "رفع الجهد",
+            "تخزين الطاقة",
+            "حماية من التيار الزائد",
+            "إضاءة الغرفة"
+          ],
+          "answer": 2,
+          "explain": "يفصل الدارة عند الخطر.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-basics-4",
+          "type": "tf",
+          "body": "يربط سلك الأرضي بهيكل الجهاز المعدني للحماية.",
+          "answer": true,
+          "explain": "يمنع الصعق.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-basics-5",
+          "type": "tf",
+          "body": "يوصل المفتاح على السلك المتعادل.",
+          "answer": false,
+          "explain": "يوصل على سلك الطور.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjw-wires",
+      "lessonId": "les-twjw-wires",
+      "topicId": "top-twjw-basics",
+      "subjectId": "subj-twj-wiring",
+      "title": "اختبار: الأسلاك والكابلات واختيار المقاطع",
+      "questions": [
+        {
+          "id": "twe501-wires-1",
+          "type": "mcq",
+          "body": "سلك رفيع يحمل تيارًا كبيرًا:",
+          "choices": [
+            "يبرد",
+            "يزيد الجهد",
+            "لا يتأثر",
+            "يسخن وقد يحترق"
+          ],
+          "answer": 3,
+          "explain": "التسخين يتناسب مع التيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-wires-2",
+          "type": "mcq",
+          "body": "يقاس مقطع السلك بوحدة:",
+          "choices": [
+            "مليمتر مربع",
+            "فولت",
+            "واط",
+            "هرتز"
+          ],
+          "answer": 0,
+          "explain": "مساحة المقطع.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-wires-3",
+          "type": "mcq",
+          "body": "المعدن الشائع للأسلاك:",
+          "choices": [
+            "الرصاص",
+            "النحاس",
+            "الخشب",
+            "البلاستيك"
+          ],
+          "answer": 1,
+          "explain": "توصيله ممتاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-wires-4",
+          "type": "tf",
+          "body": "تحمي الأنابيب الأسلاك من التلف الميكانيكي.",
+          "answer": true,
+          "explain": "وتنظم المسار.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-wires-5",
+          "type": "tf",
+          "body": "يستعمل المقطع نفسه لكل الدارات دائمًا.",
+          "answer": false,
+          "explain": "يختلف بحسب التيار.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjw-earth",
+      "lessonId": "les-twjw-earth",
+      "topicId": "top-twjw-basics",
+      "subjectId": "subj-twj-wiring",
+      "title": "اختبار: التأريض والحماية من الصعق",
+      "questions": [
+        {
+          "id": "twe501-earth-1",
+          "type": "mcq",
+          "body": "الغرض من التأريض:",
+          "choices": [
+            "رفع الجهد",
+            "زيادة السرعة",
+            "حماية الأشخاص",
+            "تبريد الجهاز"
+          ],
+          "answer": 2,
+          "explain": "يوفر مسارًا آمنًا للتيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-earth-2",
+          "type": "mcq",
+          "body": "إزالة سن الأرضي من القابس:",
+          "choices": [
+            "مقبولة",
+            "توفر الطاقة",
+            "مفيدة",
+            "خطر"
+          ],
+          "answer": 3,
+          "explain": "تلغي الحماية.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-earth-3",
+          "type": "mcq",
+          "body": "لمس الأجهزة الكهربائية بأيدٍ مبللة:",
+          "choices": [
+            "خطر الصعق",
+            "آمن",
+            "أفضل",
+            "مطلوب"
+          ],
+          "answer": 0,
+          "explain": "الماء يوصل الكهرباء.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-earth-4",
+          "type": "tf",
+          "body": "قاطع التسرب الأرضي يفصل عند فرق صغير بين تيار الطور والمتعادل.",
+          "answer": true,
+          "explain": "يكتشف التسرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-earth-5",
+          "type": "tf",
+          "body": "سلك الأرضي يحمل التيار في الحالة الطبيعية.",
+          "answer": false,
+          "explain": "يعمل عند الأعطال فقط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjw-power",
+      "lessonId": "les-twjw-power",
+      "topicId": "top-twjw-basics",
+      "subjectId": "subj-twj-wiring",
+      "title": "اختبار: القدرة والتيار وحمل الدارة",
+      "questions": [
+        {
+          "id": "twe501-power-1",
+          "type": "mcq",
+          "body": "تيار جهاز 1100 واط على 220 فولت:",
+          "choices": [
+            "10 أمبير",
+            "5 أمبير",
+            "2 أمبير",
+            "242 أمبير"
+          ],
+          "answer": 1,
+          "explain": "1100 مقسومة على 220.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-power-2",
+          "type": "mcq",
+          "body": "عند زيادة الأجهزة على دارة واحدة:",
+          "choices": [
+            "يقل التيار",
+            "ينعدم التيار",
+            "يزداد التيار الكلي",
+            "يتوقف الجهد"
+          ],
+          "answer": 2,
+          "explain": "تجمع التيارات.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-power-3",
+          "type": "mcq",
+          "body": "يجب ألا يزيد التيار الكلي على:",
+          "choices": [
+            "عدد المقابس",
+            "طول السلك فقط",
+            "لون العازل",
+            "قدرة القاطع"
+          ],
+          "answer": 3,
+          "explain": "وإلا فصل القاطع.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-power-4",
+          "type": "tf",
+          "body": "يجمع تيار الأجهزة الموصولة على التوازي في الدارة نفسها.",
+          "answer": true,
+          "explain": "يزداد التيار الكلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-power-5",
+          "type": "tf",
+          "body": "قدرة الجهاز تساوي الجهد مقسومًا على التيار.",
+          "answer": false,
+          "explain": "تساوي الجهد ضرب التيار.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjw-tests",
+      "lessonId": "les-twjw-tests",
+      "topicId": "top-twjw-basics",
+      "subjectId": "subj-twj-wiring",
+      "title": "اختبار: فحص التمديدات وصيانتها",
+      "questions": [
+        {
+          "id": "twe501-tests-1",
+          "type": "mcq",
+          "body": "قبل لمس الأسلاك للصيانة:",
+          "choices": [
+            "نفصل القاطع ونقيس الجهد",
+            "نلمس مباشرة",
+            "نبلل اليدين",
+            "نشغل الدارة"
+          ],
+          "answer": 0,
+          "explain": "للأمان من الصعق.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-tests-2",
+          "type": "mcq",
+          "body": "يقيس الميجر:",
+          "choices": [
+            "الجهد فقط",
+            "مقاومة العزل",
+            "السرعة",
+            "درجة الحرارة"
+          ],
+          "answer": 1,
+          "explain": "يكشف ضعف العزل.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-tests-3",
+          "type": "mcq",
+          "body": "يرتدي الفني:",
+          "choices": [
+            "نعالًا مبللة",
+            "مجوهرات معدنية",
+            "أحذية وأدوات عازلة",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "تقلل خطر الصعق.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-tests-4",
+          "type": "tf",
+          "body": "توثق أعمال التمديد في مخطط وسجل.",
+          "answer": true,
+          "explain": "يفيد الصيانة لاحقًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twe501-tests-5",
+          "type": "tf",
+          "body": "يكفي الاعتماد على القاطع دون قياس الجهد قبل العمل.",
+          "answer": false,
+          "explain": "يجب القياس للتأكد.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
