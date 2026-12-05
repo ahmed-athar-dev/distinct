@@ -312080,6 +312080,408 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-ptechx-safety",
+      "lessonId": "les-ptechx-safety",
+      "topicId": "top-ptech-enrich",
+      "subjectId": "subj-prim-tech",
+      "title": "اختبار: الأمان على الإنترنت",
+      "questions": [
+        {
+          "id": "tpe496-safety-1",
+          "type": "mcq",
+          "body": "عند وصول رابط من مجهول:",
+          "choices": [
+            "لا نفتحه",
+            "نفتحه فورًا",
+            "نرسله للجميع",
+            "نكتب كلمة سرنا"
+          ],
+          "answer": 0,
+          "explain": "قد يكون خطرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-safety-2",
+          "type": "mcq",
+          "body": "نشارك كلمة السر مع:",
+          "choices": [
+            "أي صديق",
+            "والدينا فقط",
+            "أي غريب",
+            "الجميع"
+          ],
+          "answer": 1,
+          "explain": "هي سر يحمي حسابنا.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-safety-3",
+          "type": "mcq",
+          "body": "إذا ظهر محتوى مخيف:",
+          "choices": [
+            "نخفيه",
+            "نتجاهل ونكمل",
+            "نخبر شخصًا بالغًا",
+            "نشاركه"
+          ],
+          "answer": 2,
+          "explain": "يساعدنا الكبار.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-safety-4",
+          "type": "tf",
+          "body": "لا نعطي عنواننا للغرباء على الإنترنت.",
+          "answer": true,
+          "explain": "لحماية سلامتنا.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-safety-5",
+          "type": "tf",
+          "body": "كلمة السر القوية يجب أن تعطى لكل الأصدقاء.",
+          "answer": false,
+          "explain": "كلمة السر تبقى سرية دائمًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechx-algo",
+      "lessonId": "les-ptechx-algo",
+      "topicId": "top-ptech-enrich",
+      "subjectId": "subj-prim-tech",
+      "title": "اختبار: الخوارزميات والتفكير المنطقي",
+      "questions": [
+        {
+          "id": "tpe496-algo-1",
+          "type": "mcq",
+          "body": "شكل القرار في المخطط:",
+          "choices": [
+            "المستطيل",
+            "البيضاوي",
+            "المثلث",
+            "المعين"
+          ],
+          "answer": 3,
+          "explain": "يتفرع بنعم ولا.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-algo-2",
+          "type": "mcq",
+          "body": "الخوارزمية هي:",
+          "choices": [
+            "خطوات مرتبة",
+            "صورة",
+            "لعبة فقط",
+            "جهاز"
+          ],
+          "answer": 0,
+          "explain": "تحل مشكلة أو تنجز مهمة معينة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-algo-3",
+          "type": "mcq",
+          "body": "بداية المخطط تمثل بشكل:",
+          "choices": [
+            "معين",
+            "بيضاوي",
+            "نجمة",
+            "دائرة صغيرة"
+          ],
+          "answer": 1,
+          "explain": "للبداية والنهاية.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-algo-4",
+          "type": "tf",
+          "body": "ترتيب الخطوات في الخوارزمية مهم.",
+          "answer": true,
+          "explain": "قد يتغير الناتج.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-algo-5",
+          "type": "tf",
+          "body": "الخوارزمية يجب ألا تنتهي أبدًا.",
+          "answer": false,
+          "explain": "يجب أن تنتهي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechx-scratch",
+      "lessonId": "les-ptechx-scratch",
+      "topicId": "top-ptech-enrich",
+      "subjectId": "subj-prim-tech",
+      "title": "اختبار: البرمجة بالكتل",
+      "questions": [
+        {
+          "id": "tpe496-scratch-1",
+          "type": "mcq",
+          "body": "كرر 4 مرات تحرك 10 خطوات تعطي:",
+          "choices": [
+            "14 خطوة",
+            "10 خطوات",
+            "40 خطوة",
+            "4 خطوات"
+          ],
+          "answer": 2,
+          "explain": "أربع مرات في عشر خطوات تساوي أربعين.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-scratch-2",
+          "type": "mcq",
+          "body": "الحلقة تفيد في:",
+          "choices": [
+            "حذف البرنامج",
+            "إطفاء الشاشة",
+            "تغيير اللون فقط",
+            "تكرار الأوامر"
+          ],
+          "answer": 3,
+          "explain": "توفر كتابة الأوامر.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-scratch-3",
+          "type": "mcq",
+          "body": "عندما لا يعمل البرنامج:",
+          "choices": [
+            "نبحث عن الخطأ",
+            "نتركه",
+            "نحذف الجهاز",
+            "نغلق الشاشة"
+          ],
+          "answer": 0,
+          "explain": "التصحيح جزء من التعلم.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-scratch-4",
+          "type": "tf",
+          "body": "الشرط ينفذ أمرًا عند تحقق حالة.",
+          "answer": true,
+          "explain": "مثل إذا لمس الحافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-scratch-5",
+          "type": "tf",
+          "body": "سكراتش يتطلب كتابة أوامر نصية معقدة.",
+          "answer": false,
+          "explain": "يعتمد على كتل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechx-office",
+      "lessonId": "les-ptechx-office",
+      "topicId": "top-ptech-enrich",
+      "subjectId": "subj-prim-tech",
+      "title": "اختبار: معالجة النصوص والعروض",
+      "questions": [
+        {
+          "id": "tpe496-office-1",
+          "type": "mcq",
+          "body": "الشريحة الجيدة:",
+          "choices": [
+            "مليئة بالنص",
+            "قليلة النص وواضحة",
+            "بلا صور",
+            "بخط صغير جدًا"
+          ],
+          "answer": 1,
+          "explain": "تسهل المتابعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-office-2",
+          "type": "mcq",
+          "body": "تستعمل المحاذاة في:",
+          "choices": [
+            "حذف الملف",
+            "تغيير الاسم",
+            "ترتيب موضع النص",
+            "الطباعة فقط"
+          ],
+          "answer": 2,
+          "explain": "تنظم الصفحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-office-3",
+          "type": "mcq",
+          "body": "نعمل نسخة احتياطية من أجل:",
+          "choices": [
+            "زيادة الحجم",
+            "حذف الأخطاء",
+            "تغيير الاسم",
+            "حماية الملف"
+          ],
+          "answer": 3,
+          "explain": "تحمينا من الضياع.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-office-4",
+          "type": "tf",
+          "body": "نحفظ الملفات بأسماء واضحة.",
+          "answer": true,
+          "explain": "لنجدها بسهولة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-office-5",
+          "type": "tf",
+          "body": "الشريحة الأفضل هي التي تمتلئ بالنص.",
+          "answer": false,
+          "explain": "القليل الواضح أفضل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechx-hardware",
+      "lessonId": "les-ptechx-hardware",
+      "topicId": "top-ptech-enrich",
+      "subjectId": "subj-prim-tech",
+      "title": "اختبار: مكونات الحاسوب",
+      "questions": [
+        {
+          "id": "tpe496-hardware-1",
+          "type": "mcq",
+          "body": "جهاز إدخال:",
+          "choices": [
+            "لوحة المفاتيح",
+            "الشاشة",
+            "الطابعة",
+            "السماعة"
+          ],
+          "answer": 0,
+          "explain": "ندخل بها البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-hardware-2",
+          "type": "mcq",
+          "body": "جهاز إخراج:",
+          "choices": [
+            "الفأرة",
+            "الشاشة",
+            "الماسح",
+            "الميكروفون"
+          ],
+          "answer": 1,
+          "explain": "تعرض النتائج.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-hardware-3",
+          "type": "mcq",
+          "body": "تحفظ الملفات دائمًا في:",
+          "choices": [
+            "الذاكرة المؤقتة",
+            "المعالج",
+            "القرص التخزيني",
+            "الشاشة"
+          ],
+          "answer": 2,
+          "explain": "لا تفقد عند الإطفاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-hardware-4",
+          "type": "tf",
+          "body": "نظام التشغيل من البرمجيات.",
+          "answer": true,
+          "explain": "يدير العتاد.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-hardware-5",
+          "type": "tf",
+          "body": "الذاكرة المؤقتة تحفظ الملفات بعد إطفاء الجهاز.",
+          "answer": false,
+          "explain": "تفقد محتواها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ptechx-ethics",
+      "lessonId": "les-ptechx-ethics",
+      "topicId": "top-ptech-enrich",
+      "subjectId": "subj-prim-tech",
+      "title": "اختبار: أخلاقيات استعمال التكنولوجيا",
+      "questions": [
+        {
+          "id": "tpe496-ethics-1",
+          "type": "mcq",
+          "body": "عند استعمال معلومة من موقع:",
+          "choices": [
+            "ننسخها دون ذكر",
+            "نغيّر الاسم",
+            "نخفي الموقع",
+            "نذكر المصدر"
+          ],
+          "answer": 3,
+          "explain": "احترام لجهد الآخرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-ethics-2",
+          "type": "mcq",
+          "body": "قبل نشر خبر:",
+          "choices": [
+            "نتحقق منه",
+            "ننشره فورًا",
+            "نغيره",
+            "نتجاهل"
+          ],
+          "answer": 0,
+          "explain": "لئلا ننشر كذبًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-ethics-3",
+          "type": "mcq",
+          "body": "نشر صورة صديق دون إذن:",
+          "choices": [
+            "مقبول",
+            "خطأ",
+            "واجب",
+            "مفيد دائمًا"
+          ],
+          "answer": 1,
+          "explain": "يحتاج إذنه.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-ethics-4",
+          "type": "tf",
+          "body": "التنمر الإلكتروني سلوك مرفوض.",
+          "answer": true,
+          "explain": "يؤذي الآخرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "tpe496-ethics-5",
+          "type": "tf",
+          "body": "ننسخ عمل غيرنا دون ذكر المصدر.",
+          "answer": false,
+          "explain": "هذا غير أمين.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
