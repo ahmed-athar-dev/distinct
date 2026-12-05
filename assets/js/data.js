@@ -16,12 +16,12 @@ const cache = {};
 // الدولة: ps (الافتراضي، فلسطين) أو eg (مصر). لكل دولة ملفات بيانات منفصلة؛ فلسطين في data/ كما هي، ومصر في data/eg/.
 export const COUNTRY_KEY = 'nabiq.country';
 export function getCountry() {
-  try { return localStorage.getItem(COUNTRY_KEY) === 'eg' ? 'eg' : 'ps'; } catch { return 'ps'; }
+  try { const v = localStorage.getItem(COUNTRY_KEY); return v === 'eg' || v === 'jo' ? v : 'ps'; } catch { return 'ps'; }
 }
 export function setCountry(c) {
-  try { localStorage.setItem(COUNTRY_KEY, c === 'eg' ? 'eg' : 'ps'); } catch {}
+  try { localStorage.setItem(COUNTRY_KEY, c === 'eg' || c === 'jo' ? c : 'ps'); } catch {}
 }
-const dataPath = name => (getCountry() === 'eg' && name !== 'teachers') ? `data/eg/${name}.json` : `data/${name}.json`;
+const dataPath = name => (getCountry() !== 'ps' && name !== 'teachers') ? `data/${getCountry()}/${name}.json` : `data/${name}.json`;
 // شريط تحميل ظاهر مع رسالة عند بطء الاتصال، وإعادة محاولة لكل طلب (اتصال ضعيف)
 let pending = 0, slowTimer = null;
 function bar(on) {

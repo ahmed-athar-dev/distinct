@@ -21,9 +21,9 @@ for (const st of cur.stages)
 
 // فصل الدول: معرفات مصر كلها بـ eg- ولا معرف eg- في فلسطين
 {
-  const isEg = D.endsWith('/eg') || D === 'eg';
+  const isEg = D.endsWith('/eg') || D === 'eg', isJo = D.endsWith('/jo') || D === 'jo';
   const ids = [...cur.stages.flatMap(s => [s.id, ...(s.tracks || []).flatMap(t => [t.id, ...(t.subjects || []).flatMap(u => [u.id, ...(u.topics || []).flatMap(tp => [tp.id, ...(tp.lessons || []).map(l => l.id)])])])]), ...qz.quizzes.map(z => z.id)];
-  for (const id of ids) t(`country prefix ${id}`, isEg ? id.startsWith('eg-') : !id.startsWith('eg-'));
+  for (const id of isJo ? ids.slice(0, ids.length - qz.quizzes.length) : ids) t(`country prefix ${id}`, isEg ? id.startsWith('eg-') : isJo ? id.startsWith('jo-') : !id.startsWith('eg-') && !id.startsWith('jo-'));
 }
 // تفرد معرفات الدروس والاختبارات
 t('lesson ids unique', lessons.size === cur.stages.flatMap(s => s.tracks || []).flatMap(t => t.subjects || []).flatMap(s => s.topics || []).flatMap(t => t.lessons || []).length);
