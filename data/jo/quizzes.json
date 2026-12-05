@@ -35340,6 +35340,773 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-ma11n-piecewise",
+      "lessonId": "jo-les-ma11n-piecewise",
+      "topicId": "jo-top-ma11n-s1-u1",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: الاقترانات المتشعبة",
+      "questions": [
+        {
+          "id": "jqm11n-a1",
+          "type": "mcq",
+          "body": "إذا f(x)=x+1 عندما x<2 و3x−1 عندما x≥2 فإن f(2) =",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "x=2 تقع في الفرع الثاني: 3(2)−1=5.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-a2",
+          "type": "mcq",
+          "body": "قيمة |−7| =",
+          "choices": [
+            "14",
+            "7",
+            "−7",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "القيمة المطلقة غير سالبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-a3",
+          "type": "mcq",
+          "body": "الدائرة المفتوحة على الرسم تعني أن النقطة:",
+          "choices": [
+            "نقطة تقاطع",
+            "مركز التماثل",
+            "مشمولة",
+            "غير مشمولة"
+          ],
+          "answer": 3,
+          "explain": "لا تنتمي للفرع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-a4",
+          "type": "tf",
+          "body": "الاقتران المتشعب يمكن أن تكون له أكثر من قاعدة.",
+          "answer": true,
+          "explain": "فكل قاعدة لفترة من المجال.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-abs-eq",
+      "lessonId": "jo-les-ma11n-abs-eq",
+      "topicId": "jo-top-ma11n-s1-u1",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: حل معادلات القيمة المطلقة ومتباينتها",
+      "questions": [
+        {
+          "id": "jqm11n-b1",
+          "type": "mcq",
+          "body": "حل |2x−1| = 5:",
+          "choices": [
+            "لا حل",
+            "x=−2 فقط",
+            "x=3 فقط",
+            "x=3 أو x=−2"
+          ],
+          "answer": 3,
+          "explain": "2x−1=5 أو −5.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-b2",
+          "type": "mcq",
+          "body": "حل |x−2| < 3:",
+          "choices": [
+            "x < −1 أو x > 5",
+            "x > −1",
+            "−1 < x < 5",
+            "x < 5"
+          ],
+          "answer": 2,
+          "explain": "−3 < x−2 < 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-b3",
+          "type": "mcq",
+          "body": "حل |x| > 4:",
+          "choices": [
+            "x > 4 فقط",
+            "x < −4 فقط",
+            "−4 < x < 4",
+            "x > 4 أو x < −4"
+          ],
+          "answer": 3,
+          "explain": "اتحاد فترتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-b4",
+          "type": "tf",
+          "body": "المعادلة |x| = −3 لها حل واحد.",
+          "answer": false,
+          "explain": "القيمة المطلقة لا تكون سالبة فلا حل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-remainder",
+      "lessonId": "jo-les-ma11n-remainder",
+      "topicId": "jo-top-ma11n-s1-u1",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: نظريتا الباقي والعوامل",
+      "questions": [
+        {
+          "id": "jqm11n-c1",
+          "type": "mcq",
+          "body": "باقي قسمة x³−2x+5 على (x−2):",
+          "choices": [
+            "8",
+            "5",
+            "0",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "p(2)=8−4+5.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-c2",
+          "type": "mcq",
+          "body": "إذا p(3)=0 فإن:",
+          "choices": [
+            "الباقي 3",
+            "(x+3) عامل",
+            "(x−3) عامل من p(x)",
+            "p(0)=3"
+          ],
+          "answer": 2,
+          "explain": "نظرية العوامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-c3",
+          "type": "mcq",
+          "body": "باقي قسمة x²+x+1 على (x+1):",
+          "choices": [
+            "−1",
+            "1",
+            "3",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "p(−1)=1−1+1.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-c4",
+          "type": "tf",
+          "body": "(x−1) عامل من x³−3x+2.",
+          "answer": true,
+          "explain": "لأن p(1)=1−3+2=0.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-partial",
+      "lessonId": "jo-les-ma11n-partial",
+      "topicId": "jo-top-ma11n-s1-u1",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: الكسور الجزئية",
+      "questions": [
+        {
+          "id": "jqm11n-d1",
+          "type": "mcq",
+          "body": "في تحليل 1/((x−1)(x+2)) إلى كسور جزئية يكون الشكل:",
+          "choices": [
+            "A/(x−1) + B/(x+2)",
+            "A(x−1)+B(x+2)",
+            "A/(x²+x−2)",
+            "Ax+B"
+          ],
+          "answer": 0,
+          "explain": "كسر لكل عامل خطي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-d2",
+          "type": "mcq",
+          "body": "قيمة A في (x+5)/((x−1)(x+2)) = A/(x−1)+B/(x+2):",
+          "choices": [
+            "3",
+            "−1",
+            "1",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "نعوض x=1: 6/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-d3",
+          "type": "mcq",
+          "body": "قيمة B في المسألة نفسها:",
+          "choices": [
+            "3",
+            "1",
+            "2",
+            "−1"
+          ],
+          "answer": 3,
+          "explain": "نعوض x=−2: 3/(−3).",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-d4",
+          "type": "tf",
+          "body": "إذا كانت درجة البسط أكبر من المقام نقسم قبل التحليل.",
+          "answer": true,
+          "explain": "لنحصل على كسر فعلي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-radian",
+      "lessonId": "jo-les-ma11n-radian",
+      "topicId": "jo-top-ma11n-s1-u2",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: قياس الزاوية بالراديان",
+      "questions": [
+        {
+          "id": "jqm11n-e1",
+          "type": "mcq",
+          "body": "60° بالراديان =",
+          "choices": [
+            "π/2",
+            "π/3",
+            "π/6",
+            "2π/3"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 60×π/180.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-e2",
+          "type": "mcq",
+          "body": "π/2 راديان بالدرجات =",
+          "choices": [
+            "90°",
+            "45°",
+            "60°",
+            "180°"
+          ],
+          "answer": 0,
+          "explain": "(π/2)(180/π).",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-e3",
+          "type": "mcq",
+          "body": "طول قوس r=5 وθ=2 راديان:",
+          "choices": [
+            "10",
+            "2.5",
+            "20",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "الحساب: s=rθ.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-e4",
+          "type": "tf",
+          "body": "الدورة الكاملة تساوي 2π راديان.",
+          "answer": true,
+          "explain": "لأن 360° = 2π.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-trigfn",
+      "lessonId": "jo-les-ma11n-trigfn",
+      "topicId": "jo-top-ma11n-s1-u2",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: الاقترانات المثلثية",
+      "questions": [
+        {
+          "id": "jqm11n-f1",
+          "type": "mcq",
+          "body": "cos 60° =",
+          "choices": [
+            "1",
+            "√3/2",
+            "0",
+            "½"
+          ],
+          "answer": 3,
+          "explain": "قيمة معروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-f2",
+          "type": "mcq",
+          "body": "sin 150° =",
+          "choices": [
+            "√3/2",
+            "−√3/2",
+            "½",
+            "−½"
+          ],
+          "answer": 2,
+          "explain": "الزاوية المرجعية 30° والجيب موجب في الثاني.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-f3",
+          "type": "mcq",
+          "body": "في الربع الثالث تكون النسبة الموجبة:",
+          "choices": [
+            "جيب التمام",
+            "الجيب",
+            "الظل",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "sin وcos سالبان.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-f4",
+          "type": "tf",
+          "body": "sin²θ + cos²θ = 1 لكل زاوية θ.",
+          "answer": true,
+          "explain": "من معادلة دائرة الوحدة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-sinecos",
+      "lessonId": "jo-les-ma11n-sinecos",
+      "topicId": "jo-top-ma11n-s1-u2",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: تمثيل اقتراني الجيب وجيب التمام بيانيًا",
+      "questions": [
+        {
+          "id": "jqm11n-g1",
+          "type": "mcq",
+          "body": "دورة y = sin 2x:",
+          "choices": [
+            "π",
+            "2π",
+            "4π",
+            "π/2"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2π/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-g2",
+          "type": "mcq",
+          "body": "سعة y = 3 cos x:",
+          "choices": [
+            "3",
+            "6",
+            "π",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "الحساب: |a| = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-g3",
+          "type": "mcq",
+          "body": "مدى y = 2 sin x + 1:",
+          "choices": [
+            "[1, 3]",
+            "[−1, 3]",
+            "[0, 2]",
+            "[−2, 2]"
+          ],
+          "answer": 1,
+          "explain": "من 1−2 إلى 1+2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-g4",
+          "type": "tf",
+          "body": "قيمة cos 0 تساوي 1 فيبدأ منحنى جيب التمام من القمة.",
+          "answer": true,
+          "explain": "cos 0 = 1.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-limits",
+      "lessonId": "jo-les-ma11n-limits",
+      "topicId": "jo-top-ma11n-s1-u3",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: النهايات والاتصال",
+      "questions": [
+        {
+          "id": "jqm11n-h1",
+          "type": "mcq",
+          "body": "lim (x²−4)/(x−2) عندما x→2 =",
+          "choices": [
+            "2",
+            "0",
+            "غير موجودة",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "نختصر (x−2) فنجد x+2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-h2",
+          "type": "mcq",
+          "body": "lim (3x+1) عندما x→2 =",
+          "choices": [
+            "6",
+            "7",
+            "5",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "تعويض مباشر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-h3",
+          "type": "mcq",
+          "body": "أي شرط ليس من شروط الاتصال عند a؟",
+          "choices": [
+            "النهاية موجودة",
+            "النهاية = f(a)",
+            "f(a) معرفة",
+            "f(a)=0"
+          ],
+          "answer": 3,
+          "explain": "ليس شرطًا أن تساوي القيمة صفرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-h4",
+          "type": "tf",
+          "body": "إذا اختلفت النهاية اليمنى عن اليسرى فلا توجد النهاية.",
+          "answer": true,
+          "explain": "شرط وجود النهاية تساوي الجهتين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-deriv",
+      "lessonId": "jo-les-ma11n-deriv",
+      "topicId": "jo-top-ma11n-s1-u3",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: الاشتقاق",
+      "questions": [
+        {
+          "id": "jqm11n-i1",
+          "type": "mcq",
+          "body": "مشتقة x⁵:",
+          "choices": [
+            "5x⁴",
+            "5x⁵",
+            "4x⁵",
+            "x⁴"
+          ],
+          "answer": 0,
+          "explain": "قاعدة القوة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-i2",
+          "type": "mcq",
+          "body": "مشتقة 7:",
+          "choices": [
+            "1",
+            "x",
+            "0",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "مشتقة الثابت صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-i3",
+          "type": "mcq",
+          "body": "ميل مماس f(x)=x² عند x=3:",
+          "choices": [
+            "6",
+            "2",
+            "9",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "الحساب: f′(x)=2x.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-i4",
+          "type": "tf",
+          "body": "المشتقة عند نقطة تمثل ميل المماس عندها.",
+          "answer": true,
+          "explain": "تعريف هندسي للمشتقة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-extrema",
+      "lessonId": "jo-les-ma11n-extrema",
+      "topicId": "jo-top-ma11n-s1-u3",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: القيم العظمى والصغرى",
+      "questions": [
+        {
+          "id": "jqm11n-j1",
+          "type": "mcq",
+          "body": "النقطة الحرجة لـ f(x)=x²−4x:",
+          "choices": [
+            "x=4",
+            "x=2",
+            "x=−2",
+            "x=0"
+          ],
+          "answer": 1,
+          "explain": "الحساب: 2x−4=0.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-j2",
+          "type": "mcq",
+          "body": "القيمة الصغرى لـ f(x)=x²−4x:",
+          "choices": [
+            "−4",
+            "4",
+            "−2",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "الحساب: f(2)=4−8.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-j3",
+          "type": "mcq",
+          "body": "إذا كانت f′ سالبة على فترة فالاقتران عليها:",
+          "choices": [
+            "متزايد",
+            "متناقص",
+            "غير معرف",
+            "ثابت"
+          ],
+          "answer": 1,
+          "explain": "الحساب: f′ < 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-j4",
+          "type": "tf",
+          "body": "تغير إشارة f′ من موجبة إلى سالبة يدل على قيمة عظمى محلية.",
+          "answer": true,
+          "explain": "يرتفع ثم ينخفض.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-second",
+      "lessonId": "jo-les-ma11n-second",
+      "topicId": "jo-top-ma11n-s1-u3",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: المشتقة الثانية وتطبيقاتها",
+      "questions": [
+        {
+          "id": "jqm11n-k1",
+          "type": "mcq",
+          "body": "المشتقة الثانية لـ x³:",
+          "choices": [
+            "6x",
+            "x²",
+            "6",
+            "3x²"
+          ],
+          "answer": 0,
+          "explain": "الحساب: (3x²)′.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-k2",
+          "type": "mcq",
+          "body": "إذا f′(c)=0 وf″(c)<0 فعند c:",
+          "choices": [
+            "قيمة عظمى محلية",
+            "انعطاف دائمًا",
+            "صغرى محلية",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "مقعر لأسفل.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-k3",
+          "type": "mcq",
+          "body": "التسارع هو:",
+          "choices": [
+            "المشتقة الأولى للموقع",
+            "المشتقة الثانية للموقع",
+            "الموقع",
+            "تكامل السرعة"
+          ],
+          "answer": 1,
+          "explain": "الحساب: a = s″.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-k4",
+          "type": "tf",
+          "body": "إذا f″ > 0 فالمنحنى مقعر لأعلى.",
+          "answer": true,
+          "explain": "تعريف التقعر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-optim",
+      "lessonId": "jo-les-ma11n-optim",
+      "topicId": "jo-top-ma11n-s1-u3",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: تطبيقات القيم القصوى",
+      "questions": [
+        {
+          "id": "jqm11n-l1",
+          "type": "mcq",
+          "body": "أكبر مساحة لمستطيل محيطه 20:",
+          "choices": [
+            "50",
+            "20",
+            "25",
+            "100"
+          ],
+          "answer": 2,
+          "explain": "مربع ضلعه 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-l2",
+          "type": "mcq",
+          "body": "في A = 10x − x² قيمة x التي تعظم A:",
+          "choices": [
+            "10",
+            "0",
+            "5",
+            "2.5"
+          ],
+          "answer": 2,
+          "explain": "A′=10−2x=0.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-l3",
+          "type": "mcq",
+          "body": "على فترة مغلقة تقع القيمة المطلقة العظمى:",
+          "choices": [
+            "عند نقطة حرجة أو طرف",
+            "خارجها",
+            "عند الصفر فقط",
+            "داخل الفترة فقط"
+          ],
+          "answer": 0,
+          "explain": "نفحص الطرفين والحرجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-l4",
+          "type": "tf",
+          "body": "نكتب الاقتران المراد تحسينه بمتغير واحد قبل الاشتقاق.",
+          "answer": true,
+          "explain": "باستعمال القيد.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma11n-chain",
+      "lessonId": "jo-les-ma11n-chain",
+      "topicId": "jo-top-ma11n-s1-u3",
+      "subjectId": "jo-subj-g11-math",
+      "title": "اختبار: قاعدة السلسلة",
+      "questions": [
+        {
+          "id": "jqm11n-m1",
+          "type": "mcq",
+          "body": "مشتقة (3x+1)⁵:",
+          "choices": [
+            "(3x+1)⁴",
+            "5(3x+1)⁴",
+            "15(3x+1)⁴",
+            "3(3x+1)⁵"
+          ],
+          "answer": 2,
+          "explain": "5·(3x+1)⁴·3.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-m2",
+          "type": "mcq",
+          "body": "مشتقة (x²+1)³:",
+          "choices": [
+            "6x²",
+            "3x(x²+1)²",
+            "6x(x²+1)²",
+            "3(x²+1)²"
+          ],
+          "answer": 2,
+          "explain": "3(x²+1)²·2x.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-m3",
+          "type": "mcq",
+          "body": "في y=f(g(x)) نضرب f′(g(x)) في:",
+          "choices": [
+            "g′(x)",
+            "f(x)",
+            "f″(x)",
+            "g(x)"
+          ],
+          "answer": 0,
+          "explain": "مشتقة الداخلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqm11n-m4",
+          "type": "tf",
+          "body": "مشتقة (2x)³ تساوي 3(2x)² فقط دون ضرب في 2.",
+          "answer": false,
+          "explain": "يجب ضرب مشتقة الداخلي 2.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
