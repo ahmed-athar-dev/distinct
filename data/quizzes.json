@@ -234159,6 +234159,1609 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-g12t-dbms",
+      "lessonId": "les-g12t-dbms",
+      "topicId": "top-g12t-db",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: إدارة قواعد البيانات",
+      "questions": [
+        {
+          "id": "qg12t11",
+          "type": "mcq",
+          "body": "البرنامج المستخدم لإنشاء قواعد البيانات وإدارتها يسمى:",
+          "choices": [
+            "متصفح الإنترنت",
+            "معالج النصوص",
+            "نظام إدارة قواعد البيانات DBMS",
+            "نظام التشغيل"
+          ],
+          "answer": 2,
+          "explain": "DBMS مثل Microsoft Access.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t12",
+          "type": "mcq",
+          "body": "الصف الواحد في جدول قاعدة البيانات الذي يمثل كيانًا واحدًا يسمى:",
+          "choices": [
+            "حقلًا",
+            "سجلًا",
+            "استعلامًا",
+            "مفتاحًا"
+          ],
+          "answer": 1,
+          "explain": "السجل صف والحقل عمود.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t13",
+          "type": "mcq",
+          "body": "أنسب حقل ليكون مفتاحًا أساسيًا في جدول الطلبة:",
+          "choices": [
+            "تاريخ الميلاد",
+            "الرقم المدرسي",
+            "الاسم الأول",
+            "اسم البلدة"
+          ],
+          "answer": 1,
+          "explain": "لأنه فريد لا يتكرر بين طالبين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg12t14",
+          "type": "tf",
+          "body": "المفتاح الأساسي قد يتكرر في أكثر من سجل في الجدول نفسه.",
+          "answer": false,
+          "explain": "المفتاح الأساسي فريد لا يتكرر ولا يكون فارغًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g12t-sql",
+      "lessonId": "les-g12t-sql",
+      "topicId": "top-g12t-db",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: الاستعلامات ولغة SQL",
+      "questions": [
+        {
+          "id": "qg12t21",
+          "type": "mcq",
+          "body": "الأمر المستخدم في SQL لاسترجاع البيانات من جدول:",
+          "choices": [
+            "UPDATE",
+            "SELECT",
+            "DELETE",
+            "INSERT"
+          ],
+          "answer": 1,
+          "explain": "SELECT أساس استعلامات الاسترجاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t22",
+          "type": "mcq",
+          "body": "لاسترجاع الطلبة الحاصلين على معدل أكبر من 90 فقط نستخدم:",
+          "choices": [
+            "GROUP BY المعدل",
+            "ORDER BY المعدل",
+            "WHERE المعدل > 90",
+            "INSERT INTO المعدل"
+          ],
+          "answer": 2,
+          "explain": "WHERE تقيد النتائج بشرط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t23",
+          "type": "mcq",
+          "body": "لترتيب نتائج استعلام تنازليًا حسب المعدل:",
+          "choices": [
+            "WHERE المعدل DESC",
+            "ORDER BY المعدل DESC",
+            "SELECT المعدل DESC",
+            "ORDER BY المعدل ASC"
+          ],
+          "answer": 1,
+          "explain": "DESC تنازلي و ASC تصاعدي.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg12t24",
+          "type": "tf",
+          "body": "حذف شرط WHERE من جملة UPDATE يجعل التعديل يشمل جميع سجلات الجدول.",
+          "answer": true,
+          "explain": "بلا شرط تنفذ العملية على كل السجلات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g12t-forms",
+      "lessonId": "les-g12t-forms",
+      "topicId": "top-g12t-db",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: النماذج والتقارير",
+      "questions": [
+        {
+          "id": "qg12t31",
+          "type": "mcq",
+          "body": "الكائن في Access الأنسب لإدخال بيانات سجل جديد عبر واجهة سهلة:",
+          "choices": [
+            "النموذج Form",
+            "الجدول نفسه فقط",
+            "الاستعلام SELECT",
+            "التقرير Report"
+          ],
+          "answer": 0,
+          "explain": "النموذج واجهة الإدخال والتعديل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t32",
+          "type": "mcq",
+          "body": "الكائن الأنسب لطباعة قائمة منسقة بأسماء الطلبة ومعدلاتهم:",
+          "choices": [
+            "الحقل",
+            "النموذج Form",
+            "المفتاح الأساسي",
+            "التقرير Report"
+          ],
+          "answer": 3,
+          "explain": "التقرير للعرض والطباعة المنظمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t33",
+          "type": "mcq",
+          "body": "يمكن بناء النموذج أو التقرير اعتمادًا على:",
+          "choices": [
+            "ملف نصي فقط",
+            "نموذج آخر فقط",
+            "جدول أو استعلام",
+            "تقرير آخر فقط"
+          ],
+          "answer": 2,
+          "explain": "مصدر البيانات جدول أو استعلام.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg12t34",
+          "type": "tf",
+          "body": "يستخدم التقرير عادة لإدخال بيانات جديدة إلى الجدول.",
+          "answer": false,
+          "explain": "الإدخال عبر النموذج، والتقرير للعرض والطباعة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g12t-mobile-os",
+      "lessonId": "les-g12t-mobile-os",
+      "topicId": "top-g12t-mobile",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: أنظمة تشغيل الهاتف الذكي",
+      "questions": [
+        {
+          "id": "qg12t41",
+          "type": "mcq",
+          "body": "نظام التشغيل مفتوح المصدر الأكثر انتشارًا في الهواتف الذكية:",
+          "choices": [
+            "Windows 11",
+            "Android",
+            "iOS",
+            "MS-DOS"
+          ],
+          "answer": 1,
+          "explain": "Android مفتوح المصدر من Google.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t42",
+          "type": "mcq",
+          "body": "نظام iOS يعمل على:",
+          "choices": [
+            "أجهزة Samsung فقط",
+            "الحواسيب المكتبية فقط",
+            "أجهزة iPhone من Apple فقط",
+            "جميع الهواتف الذكية"
+          ],
+          "answer": 2,
+          "explain": "iOS نظام مغلق خاص بأجهزة Apple.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t43",
+          "type": "mcq",
+          "body": "عند تثبيت تطبيق يطلب الوصول إلى الكاميرا وجهات الاتصال فالأفضل:",
+          "choices": [
+            "إلغاء تحديثات النظام",
+            "منح الأذونات ثم نسيانها",
+            "منح كل الأذونات دائمًا",
+            "مراجعة الأذونات ومنح ما تقتضيه وظيفة التطبيق فقط"
+          ],
+          "answer": 3,
+          "explain": "الأذونات بقدر حاجة التطبيق الفعلية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg12t44",
+          "type": "tf",
+          "body": "من مهام نظام تشغيل الهاتف إدارة الذاكرة والمعالج والتطبيقات.",
+          "answer": true,
+          "explain": "نظام التشغيل يدير موارد الجهاز كلها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g12t-mobile-app",
+      "lessonId": "les-g12t-mobile-app",
+      "topicId": "top-g12t-mobile",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: تطبيقي الخاص على هاتفي",
+      "questions": [
+        {
+          "id": "qg12t51",
+          "type": "mcq",
+          "body": "بيئة MIT App Inventor تعتمد أساسًا على:",
+          "choices": [
+            "كتابة شيفرة Java المعقدة فقط",
+            "تركيب الكتل البرمجية المرئية",
+            "البرمجة بلغة الآلة",
+            "تعديل ملفات النظام"
+          ],
+          "answer": 1,
+          "explain": "بيئة برمجة مرئية بالكتل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t52",
+          "type": "mcq",
+          "body": "لجعل زر يعرض رسالة عند النقر عليه نربط الشيفرة بـ:",
+          "choices": [
+            "حدث النقر على الزر",
+            "اسم التطبيق",
+            "حجم الشاشة",
+            "خاصية لون الزر"
+          ],
+          "answer": 0,
+          "explain": "الأحداث تربط بها كتل الاستجابة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t53",
+          "type": "mcq",
+          "body": "صيغة الملف الذي يصدر به تطبيق Android للتثبيت على الهاتف:",
+          "choices": [
+            "HTML",
+            "MP4",
+            "APK",
+            "DOCX"
+          ],
+          "answer": 2,
+          "explain": "APK حزمة تطبيقات Android.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t54",
+          "type": "tf",
+          "body": "يستحسن اختبار التطبيق على محاكي أو هاتف حقيقي قبل نشره.",
+          "answer": true,
+          "explain": "الاختبار يكشف الأخطاء قبل وصول التطبيق للمستخدمين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g12t-cad3d",
+      "lessonId": "les-g12t-cad3d",
+      "topicId": "top-g12t-cad",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: الرسم الهندسي المحوسب ثلاثي الأبعاد",
+      "questions": [
+        {
+          "id": "qg12t61",
+          "type": "mcq",
+          "body": "لتحويل مربع مرسوم ثنائي الأبعاد إلى مكعب نستخدم عملية:",
+          "choices": [
+            "الطباعة Print",
+            "التظليل Shade",
+            "البثق Extrude",
+            "الحذف Delete"
+          ],
+          "answer": 2,
+          "explain": "Extrude يضيف عمقًا للشكل المسطح.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t62",
+          "type": "mcq",
+          "body": "عملية إزالة مادة من مجسم ثلاثي الأبعاد تسمى:",
+          "choices": [
+            "القطع Extrude Cut",
+            "الدوران حول محور Revolve أولًا",
+            "الرسم Sketch",
+            "البثق Extrude"
+          ],
+          "answer": 0,
+          "explain": "القطع يزيل مادة بعكس البثق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t63",
+          "type": "mcq",
+          "body": "مجسم كأسطوانة أو كوب يمكن إنشاؤه بدوران شكل مستطيل حول محور بعملية:",
+          "choices": [
+            "Revolve",
+            "Extrude",
+            "Sketch",
+            "Zoom"
+          ],
+          "answer": 0,
+          "explain": "Revolve ينشئ مجسمات دورانية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg12t64",
+          "type": "tf",
+          "body": "يتيح النموذج ثلاثي الأبعاد معاينة المجسم وتدويره من جميع الجهات.",
+          "answer": true,
+          "explain": "هذه ميزة النمذجة ثلاثية الأبعاد على الرسم اليدوي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g12t-robot",
+      "lessonId": "les-g12t-robot",
+      "topicId": "top-g12t-cad",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: تصميم الروبوت بمساعدة الحاسوب",
+      "questions": [
+        {
+          "id": "qg12t71",
+          "type": "mcq",
+          "body": "الترتيب الصحيح لعمل الروبوت:",
+          "choices": [
+            "يعالج فقط دون استشعار",
+            "يستشعر ثم يعالج ثم يستجيب",
+            "يستشعر فقط دون استجابة",
+            "يستجيب ثم يستشعر ثم يعالج"
+          ],
+          "answer": 1,
+          "explain": "حساسات ثم معالجة في المتحكم ثم مشغلات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t72",
+          "type": "mcq",
+          "body": "الحساس المناسب لقياس بُعد روبوت عن جدار أمامه:",
+          "choices": [
+            "حساس الحرارة",
+            "الميكروفون",
+            "زر اللمس",
+            "حساس الموجات فوق الصوتية"
+          ],
+          "answer": 3,
+          "explain": "يقيس المسافة بزمن عودة الصدى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t73",
+          "type": "mcq",
+          "body": "الفائدة الأساسية من محاكاة تصميم الروبوت حاسوبيًا قبل تصنيعه:",
+          "choices": [
+            "زيادة وزن الروبوت",
+            "الاستغناء عن الحساسات",
+            "زيادة استهلاك الطاقة",
+            "اكتشاف مشكلات التصميم وتوفير الوقت والكلفة"
+          ],
+          "answer": 3,
+          "explain": "المحاكاة تختبر التصميم مبكرًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg12t74",
+          "type": "tf",
+          "body": "المحرك في الروبوت يعد من المشغلات لا من الحساسات.",
+          "answer": true,
+          "explain": "المشغل ينفذ الحركة، والحساس يقيس.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g12t-osi",
+      "lessonId": "les-g12t-osi",
+      "topicId": "top-g12t-net",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: طبقات نموذج OSI",
+      "questions": [
+        {
+          "id": "qg12t81",
+          "type": "mcq",
+          "body": "عدد طبقات نموذج OSI:",
+          "choices": [
+            "خمس طبقات",
+            "سبع طبقات",
+            "أربع طبقات",
+            "عشر طبقات"
+          ],
+          "answer": 1,
+          "explain": "من الفيزيائية إلى التطبيقات سبع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t82",
+          "type": "mcq",
+          "body": "الطبقة المسؤولة عن توجيه الحزم بين الشبكات المختلفة بعناوين IP:",
+          "choices": [
+            "ربط البيانات",
+            "التطبيقات",
+            "الفيزيائية",
+            "الشبكة"
+          ],
+          "answer": 3,
+          "explain": "طبقة الشبكة والموجه يعمل فيها.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t83",
+          "type": "mcq",
+          "body": "بروتوكول TCP يعمل في طبقة:",
+          "choices": [
+            "الجلسة",
+            "النقل",
+            "الشبكة",
+            "الفيزيائية"
+          ],
+          "answer": 1,
+          "explain": "TCP و UDP من بروتوكولات النقل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg12t84",
+          "type": "tf",
+          "body": "عناوين MAC تستخدم في طبقة ربط البيانات داخل الشبكة المحلية.",
+          "answer": true,
+          "explain": "المبدل يوجه الإطارات بعناوين MAC.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-g12t-homenet",
+      "lessonId": "les-g12t-homenet",
+      "topicId": "top-g12t-net",
+      "subjectId": "subj-sec-tech",
+      "title": "اختبار: أجهزة الشبكة المنزلية",
+      "questions": [
+        {
+          "id": "qg12t91",
+          "type": "mcq",
+          "body": "الجهاز الذي يربط الشبكة المنزلية بالإنترنت ويوزع عناوين IP على الأجهزة:",
+          "choices": [
+            "شاشة التلفاز",
+            "المبدل Switch فقط",
+            "الموجه Router",
+            "الطابعة"
+          ],
+          "answer": 2,
+          "explain": "الموجه يوجه الحزم ويوزع العناوين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t92",
+          "type": "mcq",
+          "body": "الخدمة التي تمنح الأجهزة عناوين IP تلقائيًا في الشبكة المنزلية:",
+          "choices": [
+            "HTTP",
+            "SMTP",
+            "FTP",
+            "DHCP"
+          ],
+          "answer": 3,
+          "explain": "DHCP توزع العناوين تلقائيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qg12t93",
+          "type": "mcq",
+          "body": "لحماية الشبكة اللاسلكية المنزلية يوصى بـ:",
+          "choices": [
+            "مشاركة كلمة المرور مع الجميع",
+            "إبقاء كلمة المرور الافتراضية",
+            "تشفير WPA2 أو WPA3 وكلمة مرور قوية",
+            "فتح الشبكة بلا كلمة مرور"
+          ],
+          "answer": 2,
+          "explain": "التشفير القوي وكلمة مرور قوية أساس الحماية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qg12t94",
+          "type": "tf",
+          "body": "المودم يحول إشارة مزود الخدمة القادمة عبر الخط الهاتفي أو الألياف لتناسب شبكة المنزل.",
+          "answer": true,
+          "explain": "المودم واجهة الاتصال بمزود الخدمة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-en12-present",
+      "lessonId": "les-en12-present",
+      "topicId": "top-en12-grammar-p1",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 1 A new start: present tenses and stative verbs",
+      "questions": [
+        {
+          "id": "qe12a1",
+          "type": "mcq",
+          "body": "She ___ English at university this term. (فترة مؤقتة)",
+          "choices": [
+            "study",
+            "has studied",
+            "studies",
+            "is studying"
+          ],
+          "answer": 3,
+          "explain": "Temporary situation: present continuous.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12a2",
+          "type": "mcq",
+          "body": "I ___ him since primary school.",
+          "choices": [
+            "knowed",
+            "am knowing",
+            "have known",
+            "was knowing"
+          ],
+          "answer": 2,
+          "explain": "Stative verb with present perfect, no continuous.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12a3",
+          "type": "mcq",
+          "body": "He is getting used to ___ in a big city.",
+          "choices": [
+            "living",
+            "lived",
+            "lives",
+            "live"
+          ],
+          "answer": 0,
+          "explain": "get used to + -ing.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12a4",
+          "type": "tf",
+          "body": "Stative verbs like \"know\" and \"believe\" are normally used in the continuous form.",
+          "answer": false,
+          "explain": "Stative verbs take simple forms.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12a5",
+          "type": "written",
+          "body": "Write two sentences about your first week at a new school: one with present perfect and one with get used to.",
+          "modelAnswer": "I have met many new classmates. I am getting used to the new timetable.",
+          "explain": "Present perfect + get used to.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-infing",
+      "lessonId": "les-en12-infing",
+      "topicId": "top-en12-grammar-p1",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 2 Under pressure: infinitives and -ing forms",
+      "questions": [
+        {
+          "id": "qe12b1",
+          "type": "mcq",
+          "body": "I enjoy ___ articles about education.",
+          "choices": [
+            "to read",
+            "readed",
+            "reading",
+            "read"
+          ],
+          "answer": 2,
+          "explain": "enjoy + -ing.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12b2",
+          "type": "mcq",
+          "body": "Remember ___ the application before Friday! (لا تنسَ أن)",
+          "choices": [
+            "to submit",
+            "submitting",
+            "submit",
+            "submitted"
+          ],
+          "answer": 0,
+          "explain": "remember to do: must not forget.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12b3",
+          "type": "mcq",
+          "body": "He stopped ___ coffee at night because he could not sleep.",
+          "choices": [
+            "drink",
+            "drinking",
+            "to drink",
+            "drank"
+          ],
+          "answer": 1,
+          "explain": "stop + -ing: quit the habit.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12b4",
+          "type": "tf",
+          "body": "\"Effect on results\" is a compound noun phrase joined by \"on\".",
+          "answer": true,
+          "explain": "noun + on + noun.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12b5",
+          "type": "written",
+          "body": "Write one sentence with a verb + -ing and one with a verb + to-infinitive about studying for exams.",
+          "modelAnswer": "I avoid studying late at night. I decided to revise every day.",
+          "explain": "Verb patterns.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-past",
+      "lessonId": "les-en12-past",
+      "topicId": "top-en12-grammar-p1",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 3 A funny thing happened: past tenses and cohesion",
+      "questions": [
+        {
+          "id": "qe12c1",
+          "type": "mcq",
+          "body": "I realised I ___ my keys at the office.",
+          "choices": [
+            "had left",
+            "leave",
+            "am leaving",
+            "have left"
+          ],
+          "answer": 0,
+          "explain": "Earlier of two past events: past perfect.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12c2",
+          "type": "mcq",
+          "body": "While she ___ to school, she met an old friend.",
+          "choices": [
+            "was walking",
+            "walked",
+            "walks",
+            "has walked"
+          ],
+          "answer": 0,
+          "explain": "Background action: past continuous.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12c3",
+          "type": "mcq",
+          "body": "A misunderstanding is:",
+          "choices": [
+            "a strong understanding",
+            "a wrong understanding",
+            "a late understanding",
+            "a shared understanding"
+          ],
+          "answer": 1,
+          "explain": "mis- = wrongly.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12c4",
+          "type": "tf",
+          "body": "\"Co-author\" means someone who writes together with another person.",
+          "answer": true,
+          "explain": "co- = together.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12c5",
+          "type": "written",
+          "body": "Write three sentences about a funny coincidence using past simple, past continuous and past perfect.",
+          "modelAnswer": "I was shopping when I met my teacher. She had moved to another city, but she was visiting that day.",
+          "explain": "Narrative tenses.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-future",
+      "lessonId": "les-en12-future",
+      "topicId": "top-en12-grammar-p1",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 4 The shrinking world: modals of probability and the future",
+      "questions": [
+        {
+          "id": "qe12d1",
+          "type": "mcq",
+          "body": "Look at those black clouds! It ___ rain.",
+          "choices": [
+            "rains",
+            "is going to",
+            "rain",
+            "will be"
+          ],
+          "answer": 1,
+          "explain": "Evidence-based prediction: going to.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12d2",
+          "type": "mcq",
+          "body": "He speaks perfect English. He ___ lived abroad.",
+          "choices": [
+            "must to",
+            "might to",
+            "must have",
+            "can't"
+          ],
+          "answer": 2,
+          "explain": "must + have + pp: deduction about the past.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12d3",
+          "type": "mcq",
+          "body": "The train ___ at 9:15 every morning.",
+          "choices": [
+            "will leaving",
+            "is leaving",
+            "going to leave",
+            "leaves"
+          ],
+          "answer": 3,
+          "explain": "Timetable: present simple.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12d4",
+          "type": "tf",
+          "body": "We use the present continuous for fixed future arrangements.",
+          "answer": true,
+          "explain": "I am meeting her at 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12d5",
+          "type": "written",
+          "body": "Write two predictions about communication in the future: one with will and one with future perfect.",
+          "modelAnswer": "People will talk to devices more. By 2050, letters will have disappeared.",
+          "explain": "Future forms.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-participle",
+      "lessonId": "les-en12-participle",
+      "topicId": "top-en12-grammar-p1",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 5 Making friends: participles as adjectives and reduced relatives",
+      "questions": [
+        {
+          "id": "qe12e1",
+          "type": "mcq",
+          "body": "The film was so ___ that I fell asleep.",
+          "choices": [
+            "bores",
+            "boring",
+            "bore",
+            "bored"
+          ],
+          "answer": 1,
+          "explain": "-ing describes the cause.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12e2",
+          "type": "mcq",
+          "body": "The people ___ in the queue looked tired.",
+          "choices": [
+            "are waiting",
+            "waiting",
+            "waits",
+            "waited"
+          ],
+          "answer": 1,
+          "explain": "Active reduced relative: -ing.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12e3",
+          "type": "mcq",
+          "body": "The documents ___ yesterday are on your desk.",
+          "choices": [
+            "send",
+            "sent",
+            "sends",
+            "sending"
+          ],
+          "answer": 1,
+          "explain": "Passive reduced relative: past participle.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12e4",
+          "type": "tf",
+          "body": "\"Find out\" means to discover information.",
+          "answer": true,
+          "explain": "Phrasal verb with out.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12e5",
+          "type": "written",
+          "body": "Rewrite with a reduced relative: The students who are sitting in the first row are new.",
+          "modelAnswer": "The students sitting in the first row are new.",
+          "explain": "Reduced relative clause.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-questions",
+      "lessonId": "les-en12-questions",
+      "topicId": "top-en12-grammar-p2",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 7 The world of work: question forms",
+      "questions": [
+        {
+          "id": "qe12f1",
+          "type": "mcq",
+          "body": "Could you tell me where ___?",
+          "choices": [
+            "the office is it",
+            "does the office",
+            "the office is",
+            "is the office"
+          ],
+          "answer": 2,
+          "explain": "Indirect question: statement order.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12f2",
+          "type": "mcq",
+          "body": "You have finished the report, ___?",
+          "choices": [
+            "have you",
+            "didn't you",
+            "don't you",
+            "haven't you"
+          ],
+          "answer": 3,
+          "explain": "Positive statement, negative tag.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12f3",
+          "type": "mcq",
+          "body": "___ called you yesterday? (السؤال عن الفاعل)",
+          "choices": [
+            "Who did",
+            "Who",
+            "Whom did",
+            "Who does"
+          ],
+          "answer": 1,
+          "explain": "Subject question: no inversion.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12f4",
+          "type": "tf",
+          "body": "In indirect questions we keep the inversion: \"Do you know where is he?\"",
+          "answer": false,
+          "explain": "Statement order: where he is.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12f5",
+          "type": "written",
+          "body": "Rewrite as an indirect question: When does the course start?",
+          "modelAnswer": "Could you tell me when the course starts?",
+          "explain": "Indirect question.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-reporting",
+      "lessonId": "les-en12-reporting",
+      "topicId": "top-en12-grammar-p2",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 8 In business: reporting, causatives and noun phrases",
+      "questions": [
+        {
+          "id": "qe12g1",
+          "type": "mcq",
+          "body": "She advised me ___ early.",
+          "choices": [
+            "applied",
+            "apply",
+            "applying",
+            "to apply"
+          ],
+          "answer": 3,
+          "explain": "advise + object + to-infinitive.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12g2",
+          "type": "mcq",
+          "body": "We ___ the machine repaired by a specialist.",
+          "choices": [
+            "made",
+            "had",
+            "did",
+            "let"
+          ],
+          "answer": 1,
+          "explain": "Causative: have + object + pp.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12g3",
+          "type": "mcq",
+          "body": "The noun from the phrasal verb \"check in\" is:",
+          "choices": [
+            "checking in",
+            "to check in",
+            "checked in",
+            "check-in"
+          ],
+          "answer": 3,
+          "explain": "Phrasal verb becomes a noun.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12g4",
+          "type": "tf",
+          "body": "\"In charge\" is a fixed phrase with in + noun.",
+          "answer": true,
+          "explain": "in charge, in demand, on duty.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12g5",
+          "type": "written",
+          "body": "Rewrite: A technician fixed our computer. (use the causative)",
+          "modelAnswer": "We had our computer fixed (by a technician).",
+          "explain": "Causative have + object + pp.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-regrets",
+      "lessonId": "les-en12-regrets",
+      "topicId": "top-en12-grammar-p2",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 9 Only a game?: past wishes, regrets and prefixes",
+      "questions": [
+        {
+          "id": "qe12h1",
+          "type": "mcq",
+          "body": "I wish I ___ harder for the competition. (لم أتدرب)",
+          "choices": [
+            "train",
+            "had trained",
+            "trained",
+            "have trained"
+          ],
+          "answer": 1,
+          "explain": "wish + past perfect for past regret.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12h2",
+          "type": "mcq",
+          "body": "You should ___ your ticket earlier; now it is sold out.",
+          "choices": [
+            "buy",
+            "have bought",
+            "bought",
+            "buying"
+          ],
+          "answer": 1,
+          "explain": "should have + pp.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12h3",
+          "type": "mcq",
+          "body": "An underpaid worker is one who is paid:",
+          "choices": [
+            "too much",
+            "fairly",
+            "too little",
+            "on time"
+          ],
+          "answer": 2,
+          "explain": "under- = too little.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12h4",
+          "type": "tf",
+          "body": "\"If only we had won\" expresses a wish about the past.",
+          "answer": true,
+          "explain": "if only + past perfect.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12h5",
+          "type": "written",
+          "body": "Write one sentence with wish + past perfect and one with should have about a sports event.",
+          "modelAnswer": "I wish our team had played better. They should have defended well in the last minutes.",
+          "explain": "Past regrets.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-articles",
+      "lessonId": "les-en12-articles",
+      "topicId": "top-en12-grammar-p2",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 10 Who am I?: nouns and articles",
+      "questions": [
+        {
+          "id": "qe12i1",
+          "type": "mcq",
+          "body": "She gave me ___ useful advice.",
+          "choices": [
+            "a",
+            "many",
+            "an",
+            "some"
+          ],
+          "answer": 3,
+          "explain": "advice is uncountable: some, not a.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12i2",
+          "type": "mcq",
+          "body": "___ information in this report is accurate.",
+          "choices": [
+            "An",
+            "A",
+            "The",
+            "Many"
+          ],
+          "answer": 2,
+          "explain": "Specific information: the.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12i3",
+          "type": "mcq",
+          "body": "Which is correct?",
+          "choices": [
+            "an furniture",
+            "furnitures",
+            "a piece of furniture",
+            "a furniture"
+          ],
+          "answer": 2,
+          "explain": "furniture uncountable.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12i4",
+          "type": "tf",
+          "body": "\"News\" is an uncountable noun that takes a singular verb.",
+          "answer": true,
+          "explain": "The news is good.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12i5",
+          "type": "written",
+          "body": "Correct the sentence: He gave me an advice about my image.",
+          "modelAnswer": "He gave me (some) advice about my image. / He gave me a piece of advice about my image.",
+          "explain": "Uncountable nouns.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-modals",
+      "lessonId": "les-en12-modals",
+      "topicId": "top-en12-grammar-p2",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Unit 11 Different places, different ways: verb patterns, modals and linking",
+      "questions": [
+        {
+          "id": "qe12j1",
+          "type": "mcq",
+          "body": "She succeeded ___ passing the final exam.",
+          "choices": [
+            "at",
+            "in",
+            "on",
+            "of"
+          ],
+          "answer": 1,
+          "explain": "succeed in.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12j2",
+          "type": "mcq",
+          "body": "He is not at home; he must ___ to work early.",
+          "choices": [
+            "going",
+            "go",
+            "have gone",
+            "went"
+          ],
+          "answer": 2,
+          "explain": "must have + pp: past deduction.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12j3",
+          "type": "mcq",
+          "body": "___ it was raining, they continued the match.",
+          "choices": [
+            "Furthermore",
+            "Although",
+            "As a result",
+            "Therefore"
+          ],
+          "answer": 1,
+          "explain": "Contrast linker.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12j4",
+          "type": "tf",
+          "body": "\"Object to\" is followed by a noun or -ing form.",
+          "answer": true,
+          "explain": "I object to waiting so long.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12j5",
+          "type": "written",
+          "body": "Join the sentences with a suitable linker: He was new to the country. He made friends quickly.",
+          "modelAnswer": "Although he was new to the country, he made friends quickly.",
+          "explain": "Linking words.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-w-personal",
+      "lessonId": "les-en12-w-personal",
+      "topicId": "top-en12-writing",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Writing a personal statement (Unit 2)",
+      "questions": [
+        {
+          "id": "qe12w11",
+          "type": "mcq",
+          "body": "A personal statement should open with:",
+          "choices": [
+            "your full family history",
+            "your salary expectations",
+            "a list of your hobbies",
+            "who you are and what you are applying for"
+          ],
+          "answer": 3,
+          "explain": "Opening: identity + purpose.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w12",
+          "type": "mcq",
+          "body": "Claims in a personal statement are strongest when they are:",
+          "choices": [
+            "very general and vague",
+            "supported by specific examples",
+            "copied from the internet",
+            "negative about other people"
+          ],
+          "answer": 1,
+          "explain": "Evidence-based claims.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w13",
+          "type": "mcq",
+          "body": "The tone of a personal statement should be:",
+          "choices": [
+            "formal but natural",
+            "very informal",
+            "angry and defensive",
+            "full of slang"
+          ],
+          "answer": 0,
+          "explain": "Formal and positive.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12w14",
+          "type": "tf",
+          "body": "A personal statement should avoid negative language and unsupported claims.",
+          "answer": true,
+          "explain": "Positive, honest, evidenced writing.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w15",
+          "type": "written",
+          "body": "Write the opening two sentences of a personal statement for a university course you want.",
+          "modelAnswer": "I am a Tawjihi student applying for the medicine course. I have always been interested in science and helping people, and my voluntary work at the local clinic has strengthened this goal.",
+          "explain": "Personal statement opening.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-w-story",
+      "lessonId": "les-en12-w-story",
+      "topicId": "top-en12-writing",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Writing a story from a recount (Unit 3)",
+      "questions": [
+        {
+          "id": "qe12w21",
+          "type": "mcq",
+          "body": "A story usually opens by presenting:",
+          "choices": [
+            "a list of vocabulary",
+            "the conclusion first",
+            "the writer's address",
+            "the setting: where, when and who"
+          ],
+          "answer": 3,
+          "explain": "Opening presents the setting.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w22",
+          "type": "mcq",
+          "body": "Which time phrase shows a sudden event?",
+          "choices": [
+            "at first",
+            "finally",
+            "suddenly",
+            "after that"
+          ],
+          "answer": 2,
+          "explain": "Suddenly marks surprise.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w23",
+          "type": "mcq",
+          "body": "Direct speech in a story is used to:",
+          "choices": [
+            "avoid past tenses",
+            "shorten the story",
+            "count the paragraphs",
+            "make events alive and show characters"
+          ],
+          "answer": 3,
+          "explain": "Dialogue brings the story alive.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12w24",
+          "type": "tf",
+          "body": "Past perfect is used in stories for the event that happened first.",
+          "answer": true,
+          "explain": "Earlier of two past events.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w25",
+          "type": "written",
+          "body": "Write the opening three sentences of a story about a misunderstanding.",
+          "modelAnswer": "Two years ago I was travelling to Nablus to meet my cousin. I had never been to the bus station before. When a man called my name, I thought he was my cousin, but he was a complete stranger.",
+          "explain": "Story opening with narrative tenses.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-w-letter",
+      "lessonId": "les-en12-w-letter",
+      "topicId": "top-en12-writing",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Writing a formal enquiry letter (Unit 7)",
+      "questions": [
+        {
+          "id": "qe12w31",
+          "type": "mcq",
+          "body": "If you do not know the recipient's name you open with and close with:",
+          "choices": [
+            "Dear Mr ... Yours sincerely",
+            "Hi ... Bye",
+            "Dear Sir/Madam ... Yours faithfully",
+            "Dear friend ... Love"
+          ],
+          "answer": 2,
+          "explain": "Unknown name: Sir/Madam + faithfully.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w32",
+          "type": "mcq",
+          "body": "The first paragraph of an enquiry letter states:",
+          "choices": [
+            "your full life story",
+            "the weather",
+            "why you are writing",
+            "your hobbies"
+          ],
+          "answer": 2,
+          "explain": "Purpose first.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w33",
+          "type": "mcq",
+          "body": "A polite way to ask a question in a formal letter:",
+          "choices": [
+            "Could you tell me when the course starts?",
+            "Tell me now.",
+            "When does it start, huh?",
+            "I demand to know."
+          ],
+          "answer": 0,
+          "explain": "Indirect questions are polite.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12w34",
+          "type": "tf",
+          "body": "\"Yours sincerely\" is used when the letter begins with the recipient's name.",
+          "answer": true,
+          "explain": "Dear Mr Ahmad ... Yours sincerely.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w35",
+          "type": "written",
+          "body": "Write the first paragraph of a letter asking about a training course.",
+          "modelAnswer": "Dear Sir/Madam, I am writing to enquire about the English course advertised on your website. I am a Tawjihi student and I would like to improve my English before university.",
+          "explain": "Enquiry letter opening.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-w-email",
+      "lessonId": "les-en12-w-email",
+      "topicId": "top-en12-writing",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Writing a short formal email (Unit 8)",
+      "questions": [
+        {
+          "id": "qe12w41",
+          "type": "mcq",
+          "body": "A formal email should begin its body with:",
+          "choices": [
+            "a joke",
+            "an apology for existing",
+            "the reason for writing",
+            "your hobbies"
+          ],
+          "answer": 2,
+          "explain": "State the reason first.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w42",
+          "type": "mcq",
+          "body": "A polite closing before your name in a formal email:",
+          "choices": [
+            "See ya!",
+            "Whatever.",
+            "Sent from my phone.",
+            "I look forward to hearing from you."
+          ],
+          "answer": 3,
+          "explain": "Standard formal closing.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w43",
+          "type": "mcq",
+          "body": "\"Please find attached\" means:",
+          "choices": [
+            "a file is attached to the email",
+            "the email is lost",
+            "you must reply today",
+            "please search the office"
+          ],
+          "answer": 0,
+          "explain": "Fixed phrase for attachments.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12w44",
+          "type": "tf",
+          "body": "Slang and text abbreviations are acceptable in formal business emails.",
+          "answer": false,
+          "explain": "Formal emails avoid slang.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w45",
+          "type": "written",
+          "body": "Write a short formal email asking a company to send you a price list.",
+          "modelAnswer": "Subject: Price list request. Dear Ms Khoury, I am writing to request your latest price list for office equipment. I would appreciate it if you could send it this week. I look forward to hearing from you. Best regards, Omar Saleh.",
+          "explain": "Formal email.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-w-report",
+      "lessonId": "les-en12-w-report",
+      "topicId": "top-en12-writing",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Writing a report of a sporting event (Unit 9)",
+      "questions": [
+        {
+          "id": "qe12w51",
+          "type": "mcq",
+          "body": "The opening paragraph of a sports report gives:",
+          "choices": [
+            "the history of football",
+            "the writer's favourite team",
+            "teams, score, place and competition",
+            "ticket prices"
+          ],
+          "answer": 2,
+          "explain": "Key facts first.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w52",
+          "type": "mcq",
+          "body": "Which verb best fits a sports report? He ___ the winning goal.",
+          "choices": [
+            "grew",
+            "scored",
+            "cooked",
+            "read"
+          ],
+          "answer": 1,
+          "explain": "Active sport verb.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w53",
+          "type": "mcq",
+          "body": "Events in the middle of a sports report are organised:",
+          "choices": [
+            "randomly",
+            "by player height",
+            "in time order",
+            "alphabetically"
+          ],
+          "answer": 2,
+          "explain": "Chronological order.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w54",
+          "type": "tf",
+          "body": "A sports report should hide the final score until the last paragraph.",
+          "answer": false,
+          "explain": "The score appears in the opening.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w55",
+          "type": "written",
+          "body": "Write the opening paragraph of a report about a school football final.",
+          "modelAnswer": "Al-Wihda School won the Gaza schools cup on Thursday, beating Al-Aqsa School 3-2 in an exciting final. The winning goal came two minutes before the end.",
+          "explain": "Sports report opening.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-en12-w-summary",
+      "lessonId": "les-en12-w-summary",
+      "topicId": "top-en12-writing",
+      "subjectId": "subj-english-twj",
+      "title": "اختبار: Writing a summary (Unit 10)",
+      "questions": [
+        {
+          "id": "qe12w61",
+          "type": "mcq",
+          "body": "In a summary you should ignore:",
+          "choices": [
+            "examples and small details",
+            "the main ideas",
+            "the topic sentences",
+            "the conclusion"
+          ],
+          "answer": 0,
+          "explain": "Only main ideas survive.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w62",
+          "type": "mcq",
+          "body": "A good summary is written:",
+          "choices": [
+            "by adding your opinion",
+            "in your own words",
+            "by copying the longest sentences",
+            "in more words than the original"
+          ],
+          "answer": 1,
+          "explain": "Paraphrase, do not copy.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w63",
+          "type": "mcq",
+          "body": "A summary should be:",
+          "choices": [
+            "full of new information",
+            "written as a dialogue",
+            "neutral and shorter than the original",
+            "longer than the original"
+          ],
+          "answer": 2,
+          "explain": "Neutral and concise.",
+          "difficulty": 2
+        },
+        {
+          "id": "qe12w64",
+          "type": "tf",
+          "body": "Adding your personal opinion to a summary makes it better.",
+          "answer": false,
+          "explain": "A summary stays neutral.",
+          "difficulty": 1
+        },
+        {
+          "id": "qe12w65",
+          "type": "written",
+          "body": "Summarise in one sentence: \"Regular exercise improves the heart, strengthens muscles, reduces stress and helps people sleep better. It also helps students concentrate at school.\"",
+          "modelAnswer": "Regular exercise improves both physical health and school performance.",
+          "explain": "Summarising.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
