@@ -321587,6 +321587,743 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-wld-safety",
+      "lessonId": "les-wld-safety",
+      "topicId": "top-wld-basics",
+      "subjectId": "subj-sec-welding",
+      "title": "اختبار: السلامة المهنية في اللحام",
+      "questions": [
+        {
+          "id": "wld526-safety-1",
+          "type": "mcq",
+          "body": "نحمي العين من اللحام بـ:",
+          "choices": [
+            "قناع بعدسة مظللة",
+            "نظارة شمس",
+            "يد",
+            "قماش"
+          ],
+          "answer": 0,
+          "explain": "يحجب الأشعة الضارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-safety-2",
+          "type": "mcq",
+          "body": "نبعد عن مكان اللحام:",
+          "choices": [
+            "الطفاية",
+            "المواد القابلة للاشتعال",
+            "القفازات",
+            "القناع"
+          ],
+          "answer": 1,
+          "explain": "لمنع الحريق.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-safety-3",
+          "type": "mcq",
+          "body": "يلزم في مكان اللحام:",
+          "choices": [
+            "إغلاق كامل",
+            "إضاءة ضعيفة",
+            "تهوية جيدة",
+            "ماء على الأرض"
+          ],
+          "answer": 2,
+          "explain": "لإبعاد الأبخرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-safety-4",
+          "type": "tf",
+          "body": "لا ينظر إلى قوس اللحام بالعين المجردة.",
+          "answer": true,
+          "explain": "يضر العين.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-safety-5",
+          "type": "tf",
+          "body": "يمكن اللحام بملابس نايلون قابلة للاشتعال.",
+          "answer": false,
+          "explain": "تلزم ملابس قطنية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-wld-arc",
+      "lessonId": "les-wld-arc",
+      "topicId": "top-wld-basics",
+      "subjectId": "subj-sec-welding",
+      "title": "اختبار: اللحام بالقوس الكهربائي",
+      "questions": [
+        {
+          "id": "wld526-arc-1",
+          "type": "mcq",
+          "body": "يتكون القوس بين:",
+          "choices": [
+            "اليدين",
+            "القناع والأرض",
+            "الماء والمعدن",
+            "القطب والمعدن"
+          ],
+          "answer": 3,
+          "explain": "ينصهر المعدن فيه.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-arc-2",
+          "type": "mcq",
+          "body": "يحمي غلاف القطب الوصلة من:",
+          "choices": [
+            "الأكسجين",
+            "الضوء",
+            "الماء فقط",
+            "الصوت"
+          ],
+          "answer": 0,
+          "explain": "يكون غازًا وخبثًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-arc-3",
+          "type": "mcq",
+          "body": "نزيل الخبث بعد التبريد بـ:",
+          "choices": [
+            "الماء البارد فورًا",
+            "المطرقة والفرشاة",
+            "اليد",
+            "النار"
+          ],
+          "answer": 1,
+          "explain": "لفحص الوصلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-arc-4",
+          "type": "tf",
+          "body": "يضبط الأمبير بحسب سماكة المعدن.",
+          "answer": true,
+          "explain": "الأسمك يحتاج تيارًا أعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-arc-5",
+          "type": "tf",
+          "body": "لا حاجة لفحص الوصلة بعد اللحام.",
+          "answer": false,
+          "explain": "الفحص ضروري.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-wld-types",
+      "lessonId": "les-wld-types",
+      "topicId": "top-wld-basics",
+      "subjectId": "subj-sec-welding",
+      "title": "اختبار: أنواع الوصلات والعيوب",
+      "questions": [
+        {
+          "id": "wld526-types-1",
+          "type": "mcq",
+          "body": "وصل حافتي لوحين على استقامة:",
+          "choices": [
+            "الوصلة التراكبية",
+            "الركنية",
+            "الوصلة التناكبية",
+            "T"
+          ],
+          "answer": 2,
+          "explain": "تناكبية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-types-2",
+          "type": "mcq",
+          "body": "فقاعات الغاز في اللحام تسمى:",
+          "choices": [
+            "التشقق",
+            "الخبث",
+            "القطع",
+            "المسامية"
+          ],
+          "answer": 3,
+          "explain": "عيب شائع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-types-3",
+          "type": "mcq",
+          "body": "نقلل العيوب بـ:",
+          "choices": [
+            "تنظيف المعدن وتجفيف الأقطاب",
+            "تبليل الأقطاب",
+            "زيادة الصدأ",
+            "تغيير الاسم"
+          ],
+          "answer": 0,
+          "explain": "تحسن جودة الوصلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-types-4",
+          "type": "tf",
+          "body": "الفحص البصري أول خطوات فحص اللحام.",
+          "answer": true,
+          "explain": "يكشف عيوبًا ظاهرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "wld526-types-5",
+          "type": "tf",
+          "body": "لا تؤثر نظافة المعدن في جودة اللحام.",
+          "answer": false,
+          "explain": "الأوساخ تسبب العيوب.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-amc-engine",
+      "lessonId": "les-amc-engine",
+      "topicId": "top-amc-basics",
+      "subjectId": "subj-sec-automech",
+      "title": "اختبار: محرك السيارة ودورة الأربع أشواط",
+      "questions": [
+        {
+          "id": "amc527-engine-1",
+          "type": "mcq",
+          "body": "شوط القدرة يحدث فيه:",
+          "choices": [
+            "اشتعال الخليط ودفع المكبس",
+            "سحب الهواء",
+            "خروج العادم",
+            "تبريد"
+          ],
+          "answer": 0,
+          "explain": "ينتج الحركة.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-engine-2",
+          "type": "mcq",
+          "body": "أول أشواط الدورة:",
+          "choices": [
+            "الانضغاط",
+            "السحب",
+            "القدرة",
+            "العادم"
+          ],
+          "answer": 1,
+          "explain": "يدخل الخليط.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-engine-3",
+          "type": "mcq",
+          "body": "يحول حركة المكبس إلى دوران:",
+          "choices": [
+            "الصمام",
+            "الشمعة",
+            "عمود المرفق",
+            "الرادياتير"
+          ],
+          "answer": 2,
+          "explain": "يربطه بذراع التوصيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-engine-4",
+          "type": "tf",
+          "body": "الصمامات تنظم دخول الخليط وخروج العادم.",
+          "answer": true,
+          "explain": "تفتح وتغلق.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-engine-5",
+          "type": "tf",
+          "body": "الشوط الأول في الدورة هو العادم.",
+          "answer": false,
+          "explain": "الأول هو السحب.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-amc-lube",
+      "lessonId": "les-amc-lube",
+      "topicId": "top-amc-basics",
+      "subjectId": "subj-sec-automech",
+      "title": "اختبار: التزييت والتبريد",
+      "questions": [
+        {
+          "id": "amc527-lube-1",
+          "type": "mcq",
+          "body": "يقلل الزيت في المحرك:",
+          "choices": [
+            "حجم الأسطوانة",
+            "الوقود",
+            "الصوت فقط",
+            "الاحتكاك والتآكل"
+          ],
+          "answer": 3,
+          "explain": "من وظائفه الأساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-lube-2",
+          "type": "mcq",
+          "body": "ينظم حرارة سائل التبريد:",
+          "choices": [
+            "الثرموستات",
+            "المرشح",
+            "الشمعة",
+            "الجلبة"
+          ],
+          "answer": 0,
+          "explain": "يفتح عند درجة معينة.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-lube-3",
+          "type": "mcq",
+          "body": "لا نفتح غطاء الرادياتير:",
+          "choices": [
+            "والمحرك بارد",
+            "والمحرك ساخن",
+            "في الصباح",
+            "أبدًا بلا سبب"
+          ],
+          "answer": 1,
+          "explain": "قد يخرج البخار.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-lube-4",
+          "type": "tf",
+          "body": "تغيير الزيت والمرشح يتم دوريًا.",
+          "answer": true,
+          "explain": "بحسب الدليل.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-lube-5",
+          "type": "tf",
+          "body": "يمكن فتح الرادياتير والمحرك شديد السخونة.",
+          "answer": false,
+          "explain": "خطر الحروق.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-amc-brakes",
+      "lessonId": "les-amc-brakes",
+      "topicId": "top-amc-basics",
+      "subjectId": "subj-sec-automech",
+      "title": "اختبار: الفرامل والتعليق",
+      "questions": [
+        {
+          "id": "amc527-brakes-1",
+          "type": "mcq",
+          "body": "ينقل سائل الفرامل:",
+          "choices": [
+            "الحرارة للوقود",
+            "الكهرباء",
+            "الضغط إلى العجلات",
+            "الصوت"
+          ],
+          "answer": 2,
+          "explain": "عمل هيدروليكي.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-brakes-2",
+          "type": "mcq",
+          "body": "تبطئ السيارة بفعل:",
+          "choices": [
+            "الوقود",
+            "المرايا",
+            "الإطارات الجديدة",
+            "احتكاك البطانات"
+          ],
+          "answer": 3,
+          "explain": "تحول الحركة إلى حرارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-brakes-3",
+          "type": "mcq",
+          "body": "وظيفة المخمدات:",
+          "choices": [
+            "تخفيف الاهتزازات",
+            "رفع السرعة",
+            "تبريد المحرك",
+            "تسخين الزيت"
+          ],
+          "answer": 0,
+          "explain": "تثبت العجلة على الطريق.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-brakes-4",
+          "type": "tf",
+          "body": "الفرامل عنصر أساسي للسلامة.",
+          "answer": true,
+          "explain": "يجب إصلاح أي عطل فورًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "amc527-brakes-5",
+          "type": "tf",
+          "body": "يمكن تأجيل إصلاح الفرامل المعطوبة.",
+          "answer": false,
+          "explain": "خطر شديد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-hvc-cycle",
+      "lessonId": "les-hvc-cycle",
+      "topicId": "top-hvc-basics",
+      "subjectId": "subj-sec-hvac",
+      "title": "اختبار: دورة التبريد بالانضغاط",
+      "questions": [
+        {
+          "id": "hvc528-cycle-1",
+          "type": "mcq",
+          "body": "يمتص الحرارة من الداخل:",
+          "choices": [
+            "المبخر",
+            "المكثف",
+            "الضاغط",
+            "المروحة فقط"
+          ],
+          "answer": 0,
+          "explain": "يتحول فيه السائل إلى غاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-cycle-2",
+          "type": "mcq",
+          "body": "يرفع ضغط الغاز:",
+          "choices": [
+            "المكثف",
+            "الضاغط",
+            "المبخر",
+            "الصمام"
+          ],
+          "answer": 1,
+          "explain": "قلب الدورة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-cycle-3",
+          "type": "mcq",
+          "body": "يطرح الحرارة للخارج:",
+          "choices": [
+            "المبخر",
+            "الصمام",
+            "المكثف",
+            "الفلتر"
+          ],
+          "answer": 2,
+          "explain": "يتحول فيه الغاز إلى سائل.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-cycle-4",
+          "type": "tf",
+          "body": "يخفض صمام التمدد ضغط السائل.",
+          "answer": true,
+          "explain": "فتنخفض حرارته.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-cycle-5",
+          "type": "tf",
+          "body": "المبخر يطرح الحرارة خارج المبنى.",
+          "answer": false,
+          "explain": "المبخر يمتصها من الداخل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-hvc-gas",
+      "lessonId": "les-hvc-gas",
+      "topicId": "top-hvc-basics",
+      "subjectId": "subj-sec-hvac",
+      "title": "اختبار: غازات التبريد والسلامة والبيئة",
+      "questions": [
+        {
+          "id": "hvc528-gas-1",
+          "type": "mcq",
+          "body": "يجب على الفني:",
+          "choices": [
+            "تفريغه بالهواء",
+            "رميه في الماء",
+            "تجاهله",
+            "استرجاع الغاز لا تفريغه"
+          ],
+          "answer": 3,
+          "explain": "لحماية البيئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-gas-2",
+          "type": "mcq",
+          "body": "نحمي اليدين والعين من الغاز بـ:",
+          "choices": [
+            "قفازات ونظارات",
+            "قماش",
+            "لا شيء",
+            "عطر"
+          ],
+          "answer": 0,
+          "explain": "قد يسبب لسعة برد.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-gas-3",
+          "type": "mcq",
+          "body": "تعبأ الكمية:",
+          "choices": [
+            "العشوائية",
+            "المحددة بملصق الجهاز",
+            "الأكبر دائمًا",
+            "الأقل دائمًا"
+          ],
+          "answer": 1,
+          "explain": "للكفاءة والأمان.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-gas-4",
+          "type": "tf",
+          "body": "بعض غازات التبريد تضر طبقة الأوزون.",
+          "answer": true,
+          "explain": "لذا يمنع تفريغها.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-gas-5",
+          "type": "tf",
+          "body": "تفريغ الغاز في الهواء آمن بيئيًا.",
+          "answer": false,
+          "explain": "يضر البيئة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-hvc-maint",
+      "lessonId": "les-hvc-maint",
+      "topicId": "top-hvc-basics",
+      "subjectId": "subj-sec-hvac",
+      "title": "اختبار: صيانة المكيفات والثلاجات",
+      "questions": [
+        {
+          "id": "hvc528-maint-1",
+          "type": "mcq",
+          "body": "من أسباب ضعف التبريد:",
+          "choices": [
+            "تنظيف الفلتر",
+            "تصريف سليم",
+            "فلتر مسدود أو غاز قليل",
+            "مروحة قوية"
+          ],
+          "answer": 2,
+          "explain": "يعيق تبادل الحرارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-maint-2",
+          "type": "mcq",
+          "body": "يسبب تسرب الماء غالبًا:",
+          "choices": [
+            "زيادة الغاز",
+            "تنظيف الفلتر",
+            "ضغط جيد",
+            "انسداد أنبوب التصريف"
+          ],
+          "answer": 3,
+          "explain": "يتجمع ماء التكاثف.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-maint-3",
+          "type": "mcq",
+          "body": "قبل أي فحص:",
+          "choices": [
+            "نفصل الكهرباء",
+            "نشغل الجهاز",
+            "نبلل اليدين",
+            "نفتح الغاز"
+          ],
+          "answer": 0,
+          "explain": "للسلامة من الصعق.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-maint-4",
+          "type": "tf",
+          "body": "تنظيف الفلاتر جزء من الصيانة الدورية.",
+          "answer": true,
+          "explain": "يحسن الكفاءة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hvc528-maint-5",
+          "type": "tf",
+          "body": "نفحص الأجزاء الكهربائية والجهاز موصول بالتيار.",
+          "answer": false,
+          "explain": "نفصل أولًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-trn-lathe",
+      "lessonId": "les-trn-lathe",
+      "topicId": "top-trn-basics",
+      "subjectId": "subj-sec-turning",
+      "title": "اختبار: المخرطة وأجزاؤها",
+      "questions": [
+        {
+          "id": "trn529-lathe-1",
+          "type": "mcq",
+          "body": "يمسك قطعة الشغل في المخرطة:",
+          "choices": [
+            "الظرف",
+            "الذنب",
+            "العربة",
+            "السرير"
+          ],
+          "answer": 0,
+          "explain": "يدور معها.",
+          "difficulty": 1
+        },
+        {
+          "id": "trn529-lathe-2",
+          "type": "mcq",
+          "body": "يسند القطع الطويلة:",
+          "choices": [
+            "الظرف",
+            "الذنب المتحرك",
+            "المحرك",
+            "السرير فقط"
+          ],
+          "answer": 1,
+          "explain": "يمنع الاهتزاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "trn529-lathe-3",
+          "type": "mcq",
+          "body": "تتحكم في السرعة بحسب:",
+          "choices": [
+            "لون الآلة",
+            "اسم العامل",
+            "قطر القطعة ونوع المعدن",
+            "الوقت"
+          ],
+          "answer": 2,
+          "explain": "لتجنب التلف.",
+          "difficulty": 1
+        },
+        {
+          "id": "trn529-lathe-4",
+          "type": "tf",
+          "body": "تثبت القطعة جيدًا قبل تشغيل المخرطة.",
+          "answer": true,
+          "explain": "للسلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trn529-lathe-5",
+          "type": "tf",
+          "body": "تدور الأداة وتبقى القطعة ثابتة في المخرطة.",
+          "answer": false,
+          "explain": "القطعة هي التي تدور.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-trn-tools",
+      "lessonId": "les-trn-tools",
+      "topicId": "top-trn-basics",
+      "subjectId": "subj-sec-turning",
+      "title": "اختبار: أدوات القطع وعمليات الخراطة",
+      "questions": [
+        {
+          "id": "trn529-tools-1",
+          "type": "mcq",
+          "body": "تقليل القطر يسمى:",
+          "choices": [
+            "التسوية",
+            "القطع",
+            "التخديد",
+            "الخراطة الطولية"
+          ],
+          "answer": 3,
+          "explain": "تزال طبقة من الجانب.",
+          "difficulty": 1
+        },
+        {
+          "id": "trn529-tools-2",
+          "type": "mcq",
+          "body": "يستعمل سائل التبريد لـ:",
+          "choices": [
+            "تقليل الحرارة وإطالة عمر الأداة",
+            "تلوين القطعة",
+            "رفع السرعة فقط",
+            "لا فائدة"
+          ],
+          "answer": 0,
+          "explain": "القطع يولد حرارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "trn529-tools-3",
+          "type": "mcq",
+          "body": "أثناء دوران القطعة:",
+          "choices": [
+            "نمسحها باليد",
+            "لا نلمسها",
+            "نلبس ملابس فضفاضة",
+            "نقترب كثيرًا"
+          ],
+          "answer": 1,
+          "explain": "خطر الإصابة.",
+          "difficulty": 1
+        },
+        {
+          "id": "trn529-tools-4",
+          "type": "tf",
+          "body": "نلبس نظارة واقية عند الخراطة.",
+          "answer": true,
+          "explain": "تحمي من الرايش.",
+          "difficulty": 1
+        },
+        {
+          "id": "trn529-tools-5",
+          "type": "tf",
+          "body": "يسمح بالملابس الفضفاضة قرب المخرطة.",
+          "answer": false,
+          "explain": "قد تعلق بالآلة.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
