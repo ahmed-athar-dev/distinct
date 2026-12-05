@@ -324870,6 +324870,408 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-sp10-kin",
+      "lessonId": "les-sp10-kin",
+      "topicId": "top-secphy-g10enrich",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: معادلات الحركة بتسارع ثابت",
+      "questions": [
+        {
+          "id": "sp10542-kin-1",
+          "type": "mcq",
+          "body": "سيارة من السكون بتسارع 3 م/ث² لمدة 4 ث، سرعتها:",
+          "choices": [
+            "12 م/ث",
+            "7 م/ث",
+            "1 م/ث",
+            "48 م/ث"
+          ],
+          "answer": 0,
+          "explain": "v = 0 + 3 × 4 = 12 م/ث.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-kin-2",
+          "type": "mcq",
+          "body": "إزاحة جسم من السكون بتسارع 2 م/ث² خلال 3 ث:",
+          "choices": [
+            "6 م",
+            "9 م",
+            "12 م",
+            "3 م"
+          ],
+          "answer": 1,
+          "explain": "d = ½ × 2 × 9 = 9 م.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-kin-3",
+          "type": "mcq",
+          "body": "عند البدء من السكون تكون السرعة الابتدائية:",
+          "choices": [
+            "واحدًا",
+            "10",
+            "صفرًا",
+            "سالبة دائمًا"
+          ],
+          "answer": 2,
+          "explain": "v0 = 0. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-kin-4",
+          "type": "tf",
+          "body": "معادلات الحركة تصح عندما يكون التسارع ثابتًا.",
+          "answer": true,
+          "explain": "هذا شرط استعمالها.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-kin-5",
+          "type": "tf",
+          "body": "تصح المعادلات لكل أنواع التسارع المتغير.",
+          "answer": false,
+          "explain": "تشترط ثبات التسارع.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-sp10-free",
+      "lessonId": "les-sp10-free",
+      "topicId": "top-secphy-g10enrich",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: السقوط الحر",
+      "questions": [
+        {
+          "id": "sp10542-free-1",
+          "type": "mcq",
+          "body": "قيمة تسارع الجاذبية التقريبية:",
+          "choices": [
+            "98 م/ث²",
+            "0.98 م/ث²",
+            "1 م/ث²",
+            "9.8 م/ث²"
+          ],
+          "answer": 3,
+          "explain": "قرب سطح الأرض.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-free-2",
+          "type": "mcq",
+          "body": "في الفراغ يسقط الجسمان الثقيل والخفيف:",
+          "choices": [
+            "بالتسارع نفسه",
+            "الثقيل أسرع",
+            "الخفيف أسرع",
+            "لا يسقطان"
+          ],
+          "answer": 0,
+          "explain": "g لا يتعلق بالكتلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-free-3",
+          "type": "mcq",
+          "body": "سرعة جسم مقذوف لأعلى عند أقصى ارتفاع:",
+          "choices": [
+            "أقصى ما يمكن",
+            "صفر",
+            "10 م/ث",
+            "تساوي g"
+          ],
+          "answer": 1,
+          "explain": "ثم يبدأ بالنزول.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-free-4",
+          "type": "tf",
+          "body": "يتجه تسارع السقوط الحر نحو مركز الأرض.",
+          "answer": true,
+          "explain": "هو تسارع الجاذبية.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-free-5",
+          "type": "tf",
+          "body": "تسقط الأجسام الثقيلة أسرع في الفراغ.",
+          "answer": false,
+          "explain": "يتساوى تسارعها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-sp10-newton2",
+      "lessonId": "les-sp10-newton2",
+      "topicId": "top-secphy-g10enrich",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: القانون الثاني لنيوتن وتطبيقاته",
+      "questions": [
+        {
+          "id": "sp10542-newton2-1",
+          "type": "mcq",
+          "body": "تسارع جسم كتلته 5 كغ بقوة محصلة 20 N:",
+          "choices": [
+            "100 م/ث²",
+            "0.25 م/ث²",
+            "4 م/ث²",
+            "25 م/ث²"
+          ],
+          "answer": 2,
+          "explain": "a = F/m = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-newton2-2",
+          "type": "mcq",
+          "body": "وزن جسم كتلته 3 كغ (g = 10):",
+          "choices": [
+            "3 N",
+            "13 N",
+            "0.3 N",
+            "30 N"
+          ],
+          "answer": 3,
+          "explain": "w = m g. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-newton2-3",
+          "type": "mcq",
+          "body": "إذا كانت المحصلة صفرًا فالجسم:",
+          "choices": [
+            "متزن",
+            "يتسارع",
+            "يزداد وزنه",
+            "تنعدم كتلته"
+          ],
+          "answer": 0,
+          "explain": "لا يتغير حاله الحركي.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-newton2-4",
+          "type": "tf",
+          "body": "الوزن يساوي الكتلة × تسارع الجاذبية.",
+          "answer": true,
+          "explain": "w = m g. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-newton2-5",
+          "type": "tf",
+          "body": "الكتلة والوزن كمية واحدة.",
+          "answer": false,
+          "explain": "الوزن قوة والكتلة مقدار مادة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-sp10-friction",
+      "lessonId": "les-sp10-friction",
+      "topicId": "top-secphy-g10enrich",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: قوة الاحتكاك",
+      "questions": [
+        {
+          "id": "sp10542-friction-1",
+          "type": "mcq",
+          "body": "قوة الاحتكاك الحركي:",
+          "choices": [
+            "m g فقط",
+            "μ N",
+            "m a فقط",
+            "N / μ"
+          ],
+          "answer": 1,
+          "explain": "حاصل معامل الاحتكاك والقوة العمودية.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-friction-2",
+          "type": "mcq",
+          "body": "عند التزييت يقل:",
+          "choices": [
+            "الوزن",
+            "الكتلة",
+            "الاحتكاك",
+            "الزمن"
+          ],
+          "answer": 2,
+          "explain": "يقل التلامس الخشن.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-friction-3",
+          "type": "mcq",
+          "body": "الاحتكاك السكوني:",
+          "choices": [
+            "يحدث أثناء الانزلاق",
+            "يعدم الوزن",
+            "يزيد السرعة",
+            "يمنع بدء الحركة"
+          ],
+          "answer": 3,
+          "explain": "يعمل قبل التحرك.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-friction-4",
+          "type": "tf",
+          "body": "الاحتكاك ضروري للمشي.",
+          "answer": true,
+          "explain": "يمنع انزلاق القدم.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-friction-5",
+          "type": "tf",
+          "body": "الاحتكاك ضار دائمًا ولا فائدة منه.",
+          "answer": false,
+          "explain": "له فوائد كثيرة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-sp10-fluid",
+      "lessonId": "les-sp10-fluid",
+      "topicId": "top-secphy-g10enrich",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: الضغط في الموائع وقانون باسكال",
+      "questions": [
+        {
+          "id": "sp10542-fluid-1",
+          "type": "mcq",
+          "body": "وحدة الضغط:",
+          "choices": [
+            "الباسكال",
+            "النيوتن",
+            "الجول",
+            "الواط"
+          ],
+          "answer": 0,
+          "explain": "N/م². وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-fluid-2",
+          "type": "mcq",
+          "body": "يزداد الضغط في المائع الساكن مع:",
+          "choices": [
+            "الارتفاع للأعلى",
+            "العمق",
+            "قلة الكثافة",
+            "قلة الجاذبية"
+          ],
+          "answer": 1,
+          "explain": "P = ρ g h.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-fluid-3",
+          "type": "mcq",
+          "body": "ينص مبدأ باسكال على انتقال الضغط:",
+          "choices": [
+            "بنصفه",
+            "للأعلى فقط",
+            "بتمامه في المائع المحصور",
+            "للأسفل فقط"
+          ],
+          "answer": 2,
+          "explain": "في جميع الاتجاهات.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-fluid-4",
+          "type": "tf",
+          "body": "كلما زاد العمق زاد ضغط الماء.",
+          "answer": true,
+          "explain": "بزيادة h. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-fluid-5",
+          "type": "tf",
+          "body": "يقل الضغط بزيادة القوة على مساحة ثابتة.",
+          "answer": false,
+          "explain": "يزداد الضغط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-sp10-archimedes",
+      "lessonId": "les-sp10-archimedes",
+      "topicId": "top-secphy-g10enrich",
+      "subjectId": "subj-sec-physics",
+      "title": "اختبار: قوة الطفو ومبدأ أرخميدس",
+      "questions": [
+        {
+          "id": "sp10542-archimedes-1",
+          "type": "mcq",
+          "body": "تساوي قوة الطفو:",
+          "choices": [
+            "وزن الجسم دائمًا",
+            "الكتلة",
+            "الحجم",
+            "وزن المائع المزاح"
+          ],
+          "answer": 3,
+          "explain": "نص مبدأ أرخميدس.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-archimedes-2",
+          "type": "mcq",
+          "body": "يطفو الجسم إذا كانت كثافته:",
+          "choices": [
+            "أقل من كثافة المائع",
+            "أكبر من كثافة المائع",
+            "معدومة",
+            "لا تهم"
+          ],
+          "answer": 0,
+          "explain": "الأخف من المائع يطفو فوقه.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-archimedes-3",
+          "type": "mcq",
+          "body": "تتحكم الغواصة بالغطس بـ:",
+          "choices": [
+            "الهوائي",
+            "خزانات الماء",
+            "المروحة فقط",
+            "الراديو"
+          ],
+          "answer": 1,
+          "explain": "تغير كثافتها المتوسطة.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-archimedes-4",
+          "type": "tf",
+          "body": "تطفو السفن لأن متوسط كثافتها أقل من كثافة الماء.",
+          "answer": true,
+          "explain": "بسبب شكلها المجوف.",
+          "difficulty": 1
+        },
+        {
+          "id": "sp10542-archimedes-5",
+          "type": "tf",
+          "body": "تغوص كل الأجسام الفلزية دائمًا.",
+          "answer": false,
+          "explain": "قد تطفو بشكل مجوف.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
