@@ -327617,6 +327617,207 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-acc-more-ledger",
+      "lessonId": "les-acc-more-ledger",
+      "topicId": "top-acc-more",
+      "subjectId": "subj-twj-accounting",
+      "title": "اختبار: دفتر الأستاذ وميزان المراجعة",
+      "questions": [
+        {
+          "id": "accmore549-more-ledger-1",
+          "type": "mcq",
+          "body": "تُرحَّل القيود من اليومية إلى:",
+          "choices": [
+            "دفتر الأستاذ",
+            "الميزانية فقط",
+            "البنك",
+            "المخزن"
+          ],
+          "answer": 0,
+          "explain": "هذه خطوة الترحيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-ledger-2",
+          "type": "mcq",
+          "body": "يتساوى في ميزان المراجعة:",
+          "choices": [
+            "المبيعات والمشتريات",
+            "مجموع المدين والدائن",
+            "الأصول والخصوم فقط",
+            "الصندوق والبنك"
+          ],
+          "answer": 1,
+          "explain": "مبدأ القيد المزدوج.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-ledger-3",
+          "type": "mcq",
+          "body": "رصيد الحساب هو:",
+          "choices": [
+            "مجموعهما",
+            "أحدهما",
+            "الفرق بين المدين والدائن",
+            "صفر"
+          ],
+          "answer": 2,
+          "explain": "ناتج الطرح.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-ledger-4",
+          "type": "tf",
+          "body": "تساوي الميزان يكشف كل الأخطاء.",
+          "answer": false,
+          "explain": "بعض الأخطاء لا يظهر فيه.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-ledger-5",
+          "type": "tf",
+          "body": "لكل بند حساب مستقل في الأستاذ.",
+          "answer": true,
+          "explain": "ليسهل تتبعه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-acc-more-adjust",
+      "lessonId": "les-acc-more-adjust",
+      "topicId": "top-acc-more",
+      "subjectId": "subj-twj-accounting",
+      "title": "اختبار: قيود التسوية الجردية",
+      "questions": [
+        {
+          "id": "accmore549-more-adjust-1",
+          "type": "mcq",
+          "body": "الإيجار الذي لم يدفع وحل موعده:",
+          "choices": [
+            "مصروف مقدم",
+            "إيراد",
+            "أصل",
+            "مصروف مستحق"
+          ],
+          "answer": 3,
+          "explain": "حل ولم يدفع.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-adjust-2",
+          "type": "mcq",
+          "body": "تُسجل قيود التسوية:",
+          "choices": [
+            "في نهاية الفترة",
+            "في أول يوم",
+            "عند البيع فقط",
+            "مرة كل عشر سنوات"
+          ],
+          "answer": 0,
+          "explain": "لتطبيق الاستحقاق.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-adjust-3",
+          "type": "mcq",
+          "body": "الاهتلاك يوزع:",
+          "choices": [
+            "الربح على الشركاء",
+            "تكلفة الأصل على عمره",
+            "الدين",
+            "الضريبة"
+          ],
+          "answer": 1,
+          "explain": "على سنوات الاستعمال.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-adjust-4",
+          "type": "tf",
+          "body": "تجعل التسوية القوائم أدق.",
+          "answer": true,
+          "explain": "تنسب كل بند لفترته.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-adjust-5",
+          "type": "tf",
+          "body": "الاهتلاك يسجل عند شراء الأصل فقط.",
+          "answer": false,
+          "explain": "يسجل كل فترة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-acc-more-income",
+      "lessonId": "les-acc-more-income",
+      "topicId": "top-acc-more",
+      "subjectId": "subj-twj-accounting",
+      "title": "اختبار: قائمة الدخل والميزانية",
+      "questions": [
+        {
+          "id": "accmore549-more-income-1",
+          "type": "mcq",
+          "body": "تبين قائمة الدخل:",
+          "choices": [
+            "الأصول فقط",
+            "الديون فقط",
+            "صافي الربح أو الخسارة",
+            "رأس المال فقط"
+          ],
+          "answer": 2,
+          "explain": "نتيجة الفترة.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-income-2",
+          "type": "mcq",
+          "body": "المعادلة المحاسبية:",
+          "choices": [
+            "الأصول = الإيرادات",
+            "الخصوم = الأصول",
+            "الربح = رأس المال",
+            "الأصول = الخصوم + حقوق الملكية"
+          ],
+          "answer": 3,
+          "explain": "أساس الميزانية.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-income-3",
+          "type": "mcq",
+          "body": "الميزانية تبين المركز المالي:",
+          "choices": [
+            "في لحظة محددة",
+            "طوال السنة",
+            "للشهر الماضي فقط",
+            "للعام القادم"
+          ],
+          "answer": 0,
+          "explain": "صورة لحظية.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-income-4",
+          "type": "tf",
+          "body": "صافي الربح يساوي الإيرادات ناقص المصروفات.",
+          "answer": true,
+          "explain": "قاعدة قائمة الدخل.",
+          "difficulty": 1
+        },
+        {
+          "id": "accmore549-more-income-5",
+          "type": "tf",
+          "body": "الميزانية تغطي فترة كاملة.",
+          "answer": false,
+          "explain": "تبين لحظة محددة.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
