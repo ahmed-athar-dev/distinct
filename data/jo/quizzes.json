@@ -20000,6 +20000,1245 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-ph14-momentum",
+      "lessonId": "jo-les-ph14-momentum",
+      "topicId": "jo-top-ph14-s1-u1",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: الزخم الخطي والدفع",
+      "questions": [
+        {
+          "id": "jqph14a1",
+          "type": "mcq",
+          "body": "وحدة الزخم الخطي:",
+          "choices": [
+            "J",
+            "N",
+            "W",
+            "kg.m/s"
+          ],
+          "answer": 3,
+          "explain": "الكتلة في السرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14a2",
+          "type": "mcq",
+          "body": "الدفع يساوي:",
+          "choices": [
+            "الكتلة × التسارع",
+            "التغير في الزخم",
+            "القوة × المسافة",
+            "التغير في الطاقة"
+          ],
+          "answer": 1,
+          "explain": "نظرية الزخم والدفع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14a3",
+          "type": "mcq",
+          "body": "عند زيادة زمن التصادم لنفس التغير في الزخم فإن القوة:",
+          "choices": [
+            "تنعدم",
+            "تزداد",
+            "تقل",
+            "لا تتغير"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: تقل. FΔt ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14a4",
+          "type": "tf",
+          "body": "الزخم كمية متجهة.",
+          "answer": true,
+          "explain": "له اتجاه السرعة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-conserv",
+      "lessonId": "jo-les-ph14-conserv",
+      "topicId": "jo-top-ph14-s1-u1",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: تطبيقات على حفظ الزخم الخطي",
+      "questions": [
+        {
+          "id": "jqph14b1",
+          "type": "mcq",
+          "body": "في أي تصادم لنظام معزول يحفظ:",
+          "choices": [
+            "الطاقة الحركية دائما",
+            "السرعة",
+            "الكتلة فقط",
+            "الزخم"
+          ],
+          "answer": 3,
+          "explain": "قانون حفظ الزخم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14b2",
+          "type": "mcq",
+          "body": "في التصادم المرن تحفظ:",
+          "choices": [
+            "الطاقة فقط",
+            "الزخم فقط",
+            "الطاقة الحركية والزخم",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "تعريف التصادم المرن.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14b3",
+          "type": "mcq",
+          "body": "عند التحام جسمين بعد التصادم يسمى التصادم:",
+          "choices": [
+            "عديم المرونة التام",
+            "مرنا",
+            "تاما مرنا",
+            "مرنا جزئيا"
+          ],
+          "answer": 0,
+          "explain": "يتحركان معا.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14b4",
+          "type": "tf",
+          "body": "الطاقة الحركية تتناقص في التصادم غير المرن.",
+          "answer": true,
+          "explain": "تتحول إلى حرارة وصوت.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-torque",
+      "lessonId": "jo-les-ph14-torque",
+      "topicId": "jo-top-ph14-s1-u2",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: العزم والاتزان السكوني",
+      "questions": [
+        {
+          "id": "jqph14c1",
+          "type": "mcq",
+          "body": "وحدة العزم:",
+          "choices": [
+            "J/s",
+            "N.m",
+            "kg.m/s",
+            "N"
+          ],
+          "answer": 1,
+          "explain": "قوة × مسافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14c2",
+          "type": "mcq",
+          "body": "شرط الاتزان السكوني:",
+          "choices": [
+            "ΣF = 0 فقط",
+            "لا شرط",
+            "Στ = 0 فقط",
+            "ΣF = 0 وΣτ = 0"
+          ],
+          "answer": 3,
+          "explain": "القوة والعزم معدومان.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14c3",
+          "type": "mcq",
+          "body": "يزداد استقرار الجسم عند:",
+          "choices": [
+            "رفع مركز الثقل",
+            "زيادة الارتفاع",
+            "خفض مركز ثقله وتوسيع قاعدته",
+            "تضييق القاعدة"
+          ],
+          "answer": 2,
+          "explain": "قاعدة أوسع ومركز ثقل أدنى.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14c4",
+          "type": "tf",
+          "body": "العزم يعتمد على ذراع القوة.",
+          "answer": true,
+          "explain": "τ = rFsinθ.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-rotdyn",
+      "lessonId": "jo-les-ph14-rotdyn",
+      "topicId": "jo-top-ph14-s1-u2",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: ديناميكا الحركة الدورانية",
+      "questions": [
+        {
+          "id": "jqph14d1",
+          "type": "mcq",
+          "body": "قانون نيوتن الثاني للدوران:",
+          "choices": [
+            "F = ma",
+            "p = mv",
+            "Στ = Iα",
+            "J = FΔt"
+          ],
+          "answer": 2,
+          "explain": "العزم = عزم القصور × التسارع الزاوي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14d2",
+          "type": "mcq",
+          "body": "العلاقة بين السرعة الخطية والزاوية:",
+          "choices": [
+            "v = rω",
+            "v = rα",
+            "v = ω/r",
+            "v = r + ω"
+          ],
+          "answer": 0,
+          "explain": "الحساب: v = rω.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14d3",
+          "type": "mcq",
+          "body": "يزداد عزم القصور الذاتي إذا:",
+          "choices": [
+            "ابتعدت الكتلة عن المحور",
+            "اقتربت الكتلة من المحور",
+            "دار الجسم أسرع",
+            "قلت الكتلة فقط"
+          ],
+          "answer": 0,
+          "explain": "الحساب: I = Σmr².",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14d4",
+          "type": "tf",
+          "body": "الطاقة الحركية الدورانية تساوي ½ I ω².",
+          "answer": true,
+          "explain": "مناظرة لـ ½mv².",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-angmom",
+      "lessonId": "jo-les-ph14-angmom",
+      "topicId": "jo-top-ph14-s1-u2",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: الزخم الزاوي",
+      "questions": [
+        {
+          "id": "jqph14e1",
+          "type": "mcq",
+          "body": "الزخم الزاوي لجسم صلب يدور:",
+          "choices": [
+            "mv",
+            "Fr",
+            "½Iω²",
+            "Iω"
+          ],
+          "answer": 3,
+          "explain": "الحساب: L = Iω.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14e2",
+          "type": "mcq",
+          "body": "يحفظ الزخم الزاوي عندما:",
+          "choices": [
+            "ينعدم العزم الخارجي",
+            "تتغير I فقط",
+            "تثبت السرعة الخطية",
+            "تنعدم الكتلة"
+          ],
+          "answer": 0,
+          "explain": "الحساب: Στ = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14e3",
+          "type": "mcq",
+          "body": "عند ضم المتزلج ذراعيه تزداد سرعته الزاوية لأن:",
+          "choices": [
+            "الاحتكاك يقل",
+            "عزم قصوره يقل",
+            "العزم يزداد",
+            "كتلته تزداد"
+          ],
+          "answer": 1,
+          "explain": "I يقل وL ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14e4",
+          "type": "tf",
+          "body": "وحدة الزخم الزاوي kg.m²/s.",
+          "answer": true,
+          "explain": "I بوحدة kg.m² والسرعة الزاوية 1/s.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-efield",
+      "lessonId": "jo-les-ph14-efield",
+      "topicId": "jo-top-ph14-s1-u3",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: المجال الكهربائي",
+      "questions": [
+        {
+          "id": "jqph14f1",
+          "type": "mcq",
+          "body": "تتناسب قوة كولوم عكسيا مع:",
+          "choices": [
+            "الشحنة",
+            "المسافة",
+            "مربع المسافة",
+            "الكتلة"
+          ],
+          "answer": 2,
+          "explain": "الحساب: F ∝ 1/r².",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14f2",
+          "type": "mcq",
+          "body": "وحدة المجال الكهربائي:",
+          "choices": [
+            "C/N",
+            "N/C",
+            "V.s",
+            "J"
+          ],
+          "answer": 1,
+          "explain": "قوة لكل شحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14f3",
+          "type": "mcq",
+          "body": "اتجاه المجال الكهربائي لشحنة موجبة معزولة:",
+          "choices": [
+            "نحوها",
+            "عموديا",
+            "مبتعدا عنها",
+            "عشوائيا"
+          ],
+          "answer": 2,
+          "explain": "يبتعد عن الموجبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14f4",
+          "type": "tf",
+          "body": "خطوط المجال الكهربائي لا تتقاطع.",
+          "answer": true,
+          "explain": "لأن للمجال اتجاها واحدا عند كل نقطة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-potential",
+      "lessonId": "jo-les-ph14-potential",
+      "topicId": "jo-top-ph14-s1-u3",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: الجهد الكهربائي",
+      "questions": [
+        {
+          "id": "jqph14g1",
+          "type": "mcq",
+          "body": "وحدة فرق الجهد:",
+          "choices": [
+            "الفولت",
+            "الواط",
+            "الأمبير",
+            "الأوم"
+          ],
+          "answer": 0,
+          "explain": "الحساب: V = J/C.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14g2",
+          "type": "mcq",
+          "body": "جهد شحنة نقطية يعطى بـ:",
+          "choices": [
+            "kq/r²",
+            "kq/r",
+            "qE",
+            "Ed"
+          ],
+          "answer": 1,
+          "explain": "الحساب: V = kq/r.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14g3",
+          "type": "mcq",
+          "body": "الشغل لنقل شحنة على سطح متساوي الجهد:",
+          "choices": [
+            "موجب",
+            "سالب",
+            "لا نهاية",
+            "صفر"
+          ],
+          "answer": 3,
+          "explain": "الحساب: ΔV = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14g4",
+          "type": "tf",
+          "body": "جهد الشحنة النقطية كمية قياسية.",
+          "answer": true,
+          "explain": "لا اتجاه له.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-capacitor",
+      "lessonId": "jo-les-ph14-capacitor",
+      "topicId": "jo-top-ph14-s1-u3",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: المتسعة الكهربائية",
+      "questions": [
+        {
+          "id": "jqph14h1",
+          "type": "mcq",
+          "body": "سعة المتسعة:",
+          "choices": [
+            "QV",
+            "Q+V",
+            "V/Q",
+            "Q/V"
+          ],
+          "answer": 3,
+          "explain": "الحساب: C = Q/V.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14h2",
+          "type": "mcq",
+          "body": "تزداد سعة متسعة ذات لوحين بـ:",
+          "choices": [
+            "تبعيدهما",
+            "تقليل المساحة",
+            "إزالة العازل",
+            "تقريب اللوحين"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: تقريب اللوحين. C ∝ A/d.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14h3",
+          "type": "mcq",
+          "body": "السعة المكافئة لمتسعتين على التوازي:",
+          "choices": [
+            "C1 + C2",
+            "C1/C2",
+            "C1C2/(C1+C2)",
+            "C1 - C2"
+          ],
+          "answer": 0,
+          "explain": "الجمع المباشر.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14h4",
+          "type": "tf",
+          "body": "يخزن في المتسعة طاقة تساوي ½CV².",
+          "answer": true,
+          "explain": "من العلاقة U = ½CV².",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-resist",
+      "lessonId": "jo-les-ph14-resist",
+      "topicId": "jo-top-ph14-s1-u4",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: المقاومة والقوة الدافعة الكهربائية",
+      "questions": [
+        {
+          "id": "jqph14i1",
+          "type": "mcq",
+          "body": "قانون أوم:",
+          "choices": [
+            "V = IR",
+            "P = IV",
+            "V = I/R",
+            "Q = It"
+          ],
+          "answer": 0,
+          "explain": "العلاقة الأساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14i2",
+          "type": "mcq",
+          "body": "تزداد مقاومة الموصل بـ:",
+          "choices": [
+            "زيادة مساحة مقطعه",
+            "تبريده دائما",
+            "تقليل طوله",
+            "زيادة طوله"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: زيادة طوله. R ∝ L/A.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14i3",
+          "type": "mcq",
+          "body": "يوصل الأميتر في الدارة على:",
+          "choices": [
+            "التوازي",
+            "العكس",
+            "التوالي",
+            "أي طريقة"
+          ],
+          "answer": 2,
+          "explain": "ليقيس التيار المار.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14i4",
+          "type": "tf",
+          "body": "فرق الجهد بين قطبي مصدر يساوي ε - Ir.",
+          "answer": true,
+          "explain": "تأثير المقاومة الداخلية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-power",
+      "lessonId": "jo-les-ph14-power",
+      "topicId": "jo-top-ph14-s1-u4",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: الدارة البسيطة والقدرة الكهربائية",
+      "questions": [
+        {
+          "id": "jqph14j1",
+          "type": "mcq",
+          "body": "القدرة الكهربائية تساوي:",
+          "choices": [
+            "V/I",
+            "I/V",
+            "IR/V",
+            "IV"
+          ],
+          "answer": 3,
+          "explain": "الحساب: P = IV.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14j2",
+          "type": "mcq",
+          "body": "وحدة القدرة:",
+          "choices": [
+            "الواط",
+            "الجول",
+            "الأوم",
+            "الفولت"
+          ],
+          "answer": 0,
+          "explain": "الحساب: W = J/s.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14j3",
+          "type": "mcq",
+          "body": "تحسب الطاقة المستهلكة من:",
+          "choices": [
+            "V × R",
+            "I / t",
+            "P / t",
+            "P × t"
+          ],
+          "answer": 3,
+          "explain": "الحساب: W = Pt.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14j4",
+          "type": "tf",
+          "body": "1 كيلوواط ساعة تساوي 3.6×10^6 جول.",
+          "answer": true,
+          "explain": "1000 W × 3600 s.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-kirchhoff",
+      "lessonId": "jo-les-ph14-kirchhoff",
+      "topicId": "jo-top-ph14-s1-u4",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: توصيل المقاومات وقاعدتا كيرشوف",
+      "questions": [
+        {
+          "id": "jqph14k1",
+          "type": "mcq",
+          "body": "المقاومة المكافئة لمقاومتين على التوالي:",
+          "choices": [
+            "R1R2/(R1+R2)",
+            "R1 + R2",
+            "R1 - R2",
+            "R1/R2"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: R1 + R2. الجمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14k2",
+          "type": "mcq",
+          "body": "قاعدة العقدة تعبر عن حفظ:",
+          "choices": [
+            "الشحنة",
+            "الزخم",
+            "الطاقة",
+            "الكتلة"
+          ],
+          "answer": 0,
+          "explain": "الحساب: ΣI = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14k3",
+          "type": "mcq",
+          "body": "قاعدة العروة تعبر عن حفظ:",
+          "choices": [
+            "الشحنة",
+            "الكتلة",
+            "الطاقة",
+            "الزخم"
+          ],
+          "answer": 2,
+          "explain": "الحساب: ΣV = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14k4",
+          "type": "tf",
+          "body": "على التوازي يكون فرق الجهد واحدا بين طرفي كل مقاومة.",
+          "answer": true,
+          "explain": "الجهد متساو وتتجزأ التيارات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-magforce",
+      "lessonId": "jo-les-ph14-magforce",
+      "topicId": "jo-top-ph14-s2-u5",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: القوة المغناطيسية",
+      "questions": [
+        {
+          "id": "jqph14l1",
+          "type": "mcq",
+          "body": "القوة المغناطيسية على شحنة متحركة تتناسب مع:",
+          "choices": [
+            "q v B sinθ",
+            "m a",
+            "I R",
+            "q E"
+          ],
+          "answer": 0,
+          "explain": "F = qvBsinθ.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14l2",
+          "type": "mcq",
+          "body": "القوة المغناطيسية على شحنة:",
+          "choices": [
+            "تقلل الكتلة",
+            "لا تبذل شغلا",
+            "تبذل شغلا دائما",
+            "تزيد السرعة"
+          ],
+          "answer": 1,
+          "explain": "عمودية على الحركة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14l3",
+          "type": "mcq",
+          "body": "وحدة المجال المغناطيسي:",
+          "choices": [
+            "الجول",
+            "الأوم",
+            "التسلا",
+            "الفولت"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: التسلا. T.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14l4",
+          "type": "tf",
+          "body": "نصف قطر مسار الشحنة في المجال المنتظم r = mv/(qB).",
+          "answer": true,
+          "explain": "القوة المركزية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-bfield",
+      "lessonId": "jo-les-ph14-bfield",
+      "topicId": "jo-top-ph14-s2-u5",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: المجال المغناطيسي الناشئ عن تيار كهربائي",
+      "questions": [
+        {
+          "id": "jqph14m1",
+          "type": "mcq",
+          "body": "المجال حول سلك مستقيم:",
+          "choices": [
+            "qvB",
+            "μ0I/(2πr)",
+            "μ0NI/2R",
+            "μ0nI"
+          ],
+          "answer": 1,
+          "explain": "قانون المجال لسلك.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14m2",
+          "type": "mcq",
+          "body": "المجال داخل ملف لولبي طويل:",
+          "choices": [
+            "معدوم",
+            "متغير دائما",
+            "دائري",
+            "منتظم"
+          ],
+          "answer": 3,
+          "explain": "الحساب: B = μ0nI.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14m3",
+          "type": "mcq",
+          "body": "يتجاذب سلكان متوازيان إذا كان التياران:",
+          "choices": [
+            "معدومين",
+            "متقاطعين",
+            "متعاكسين",
+            "بالاتجاه نفسه"
+          ],
+          "answer": 3,
+          "explain": "قاعدة القوة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14m4",
+          "type": "tf",
+          "body": "اكتشف أورستد المجال المغناطيسي المتولد عن التيار.",
+          "answer": true,
+          "explain": "سنة 1820م.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-induction",
+      "lessonId": "jo-les-ph14-induction",
+      "topicId": "jo-top-ph14-s2-u5",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: الحث الكهرمغناطيسي",
+      "questions": [
+        {
+          "id": "jqph14n1",
+          "type": "mcq",
+          "body": "وحدة التدفق المغناطيسي:",
+          "choices": [
+            "التسلا",
+            "الويبر",
+            "الأمبير",
+            "الأوم"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: الويبر. Wb.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14n2",
+          "type": "mcq",
+          "body": "تعبر الإشارة السالبة في قانون فاراداي عن:",
+          "choices": [
+            "قانون أوم",
+            "قانون نيوتن",
+            "قانون كولوم",
+            "قانون لنز"
+          ],
+          "answer": 3,
+          "explain": "التيار المحتث يقاوم التغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14n3",
+          "type": "mcq",
+          "body": "نسبة الجهد في المحول:",
+          "choices": [
+            "Ns×Np",
+            "Np/Ns فقط",
+            "ثابتة",
+            "Ns/Np"
+          ],
+          "answer": 3,
+          "explain": "Vs/Vp = Ns/Np.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14n4",
+          "type": "tf",
+          "body": "يتولد تيار محتث عند تغير التدفق المغناطيسي عبر ملف.",
+          "answer": true,
+          "explain": "قانون فاراداي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-ac",
+      "lessonId": "jo-les-ph14-ac",
+      "topicId": "jo-top-ph14-s2-u6",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: دارات التيار الكهربائي المتردد",
+      "questions": [
+        {
+          "id": "jqph14o1",
+          "type": "mcq",
+          "body": "القيمة الفعالة للجهد:",
+          "choices": [
+            "Vmax/√2",
+            "Vmax/2",
+            "Vmax×√2",
+            "Vmax"
+          ],
+          "answer": 0,
+          "explain": "V_rms = Vmax/√2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14o2",
+          "type": "mcq",
+          "body": "عند التجاوب في دارة RLC تكون:",
+          "choices": [
+            "R = 0",
+            "XL = 0",
+            "XC = 0",
+            "XL = XC"
+          ],
+          "answer": 3,
+          "explain": "الممانعة صغرى.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14o3",
+          "type": "mcq",
+          "body": "تتأخر المحاثة بالتيار عن الجهد بزاوية:",
+          "choices": [
+            "90°",
+            "180°",
+            "0°",
+            "45°"
+          ],
+          "answer": 0,
+          "explain": "في المحاثة النقية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14o4",
+          "type": "tf",
+          "body": "تردد التيار المتردد في الأردن 50 هرتز.",
+          "answer": true,
+          "explain": "الشبكة الوطنية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-electronics",
+      "lessonId": "jo-les-ph14-electronics",
+      "topicId": "jo-top-ph14-s2-u6",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: الدارات الإلكترونية",
+      "questions": [
+        {
+          "id": "jqph14p1",
+          "type": "mcq",
+          "body": "يسمح الدايود بمرور التيار عند الانحياز:",
+          "choices": [
+            "لا يسمح",
+            "دائما",
+            "الأمامي",
+            "العكسي"
+          ],
+          "answer": 2,
+          "explain": "اتجاه واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14p2",
+          "type": "mcq",
+          "body": "يستعمل الدايود في:",
+          "choices": [
+            "تخزين الشحنة",
+            "تقويم التيار المتردد",
+            "قياس المقاومة",
+            "توليد الضوء فقط"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: تقويم التيار المتردد. تقويم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14p3",
+          "type": "mcq",
+          "body": "من أشباه الموصلات:",
+          "choices": [
+            "الذهب",
+            "النحاس",
+            "السيليكون",
+            "الألمنيوم"
+          ],
+          "answer": 2,
+          "explain": "موصلية متوسطة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14p4",
+          "type": "tf",
+          "body": "الترانزستور يستعمل مكبرا أو مفتاحا إلكترونيا.",
+          "answer": true,
+          "explain": "عنصر أساسي في الحواسيب.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-photon",
+      "lessonId": "jo-les-ph14-photon",
+      "topicId": "jo-top-ph14-s2-u7",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: الطبيعة الجسيمية للضوء",
+      "questions": [
+        {
+          "id": "jqph14q1",
+          "type": "mcq",
+          "body": "طاقة الفوتون:",
+          "choices": [
+            "½mv²",
+            "mc",
+            "h/f",
+            "hf"
+          ],
+          "answer": 3,
+          "explain": "الحساب: E = hf.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14q2",
+          "type": "mcq",
+          "body": "لا تتحرر إلكترونات من الفلز إذا كان تردد الضوء:",
+          "choices": [
+            "أكبر من العتبة",
+            "مساويا فوق العتبة",
+            "أقل من تردد العتبة",
+            "عاليا جدا"
+          ],
+          "answer": 2,
+          "explain": "الفوتون لا يملك طاقة كافية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14q3",
+          "type": "mcq",
+          "body": "تحدد شدة الضوء في الظاهرة الكهروضوئية:",
+          "choices": [
+            "طاقة الإلكترون الحركية العظمى",
+            "اقتران الشغل",
+            "عدد الإلكترونات المتحررة",
+            "تردد العتبة"
+          ],
+          "answer": 2,
+          "explain": "عدد الفوتونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14q4",
+          "type": "tf",
+          "body": "طول موجة دي بروي λ = h/(mv).",
+          "answer": true,
+          "explain": "تثبت الطبيعة الموجية للمادة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-atom",
+      "lessonId": "jo-les-ph14-atom",
+      "topicId": "jo-top-ph14-s2-u7",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: التركيب الذري",
+      "questions": [
+        {
+          "id": "jqph14r1",
+          "type": "mcq",
+          "body": "أثبتت تجربة رذرفورد وجود:",
+          "choices": [
+            "نواة صغيرة موجبة",
+            "الإلكترون",
+            "البروتون فقط",
+            "النيوترون"
+          ],
+          "answer": 0,
+          "explain": "رقاقة الذهب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14r2",
+          "type": "mcq",
+          "body": "طاقة المستوى n في ذرة الهيدروجين:",
+          "choices": [
+            "-13.6/n² eV",
+            "-n/13.6",
+            "0",
+            "13.6n eV"
+          ],
+          "answer": 0,
+          "explain": "نموذج بور.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14r3",
+          "type": "mcq",
+          "body": "ينبعث فوتون عند انتقال الإلكترون:",
+          "choices": [
+            "ثابتا",
+            "داخل النواة",
+            "إلى مستوى أعلى",
+            "إلى مستوى أدنى"
+          ],
+          "answer": 3,
+          "explain": "ينخفض فيشع.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14r4",
+          "type": "tf",
+          "body": "الطيف الخطي بصمة للعنصر.",
+          "answer": true,
+          "explain": "خاص بكل عنصر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-nucleus",
+      "lessonId": "jo-les-ph14-nucleus",
+      "topicId": "jo-top-ph14-s2-u8",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: تركيب النواة وخصائصها",
+      "questions": [
+        {
+          "id": "jqph14s1",
+          "type": "mcq",
+          "body": "عدد النيوترونات يساوي:",
+          "choices": [
+            "A + Z",
+            "A - Z",
+            "A",
+            "Z"
+          ],
+          "answer": 1,
+          "explain": "N = A - Z.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14s2",
+          "type": "mcq",
+          "body": "طاقة الربط تحسب من:",
+          "choices": [
+            "½mv²",
+            "Δm c²",
+            "mc",
+            "hf"
+          ],
+          "answer": 1,
+          "explain": "التكافؤ بين الكتلة والطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14s3",
+          "type": "mcq",
+          "body": "النظائر تتفق في:",
+          "choices": [
+            "العدد الذري",
+            "الكتلة",
+            "العدد الكتلي",
+            "عدد النيوترونات"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: العدد الذري. Z نفسه.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14s4",
+          "type": "tf",
+          "body": "1 u تكافئ 931.5 MeV.",
+          "answer": true,
+          "explain": "وحدة الكتلة الذرية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-radiation",
+      "lessonId": "jo-les-ph14-radiation",
+      "topicId": "jo-top-ph14-s2-u8",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: الإشعاع النووي",
+      "questions": [
+        {
+          "id": "jqph14t1",
+          "type": "mcq",
+          "body": "أكثر الإشعاعات نفاذا:",
+          "choices": [
+            "كلها متساوية",
+            "غاما",
+            "بيتا",
+            "ألفا"
+          ],
+          "answer": 1,
+          "explain": "غاما شديدة النفاذ.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14t2",
+          "type": "mcq",
+          "body": "بعد مرور عمري نصف يتبقى من العينة:",
+          "choices": [
+            "ربع الكمية",
+            "لا شيء",
+            "ثلثها",
+            "نصفها"
+          ],
+          "answer": 0,
+          "explain": "الحساب: N0/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14t3",
+          "type": "mcq",
+          "body": "تحفظ معادلات التفكك:",
+          "choices": [
+            "الحرارة",
+            "العدد الكتلي والشحنة",
+            "الطول الموجي",
+            "الكتلة فقط"
+          ],
+          "answer": 1,
+          "explain": "قاعدة الحفظ.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14t4",
+          "type": "tf",
+          "body": "ألفا نواة هيليوم.",
+          "answer": true,
+          "explain": "جسيم ألفا هو نواة الهيليوم ⁴He.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ph14-reactions",
+      "lessonId": "jo-les-ph14-reactions",
+      "topicId": "jo-top-ph14-s2-u8",
+      "subjectId": "jo-subj-g12a-physics",
+      "title": "اختبار: التفاعلات النووية",
+      "questions": [
+        {
+          "id": "jqph14u1",
+          "type": "mcq",
+          "body": "مصدر طاقة الشمس:",
+          "choices": [
+            "الاندماج النووي",
+            "الكهرباء",
+            "الاحتراق",
+            "الانشطار النووي"
+          ],
+          "answer": 0,
+          "explain": "اندماج الهيدروجين.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14u2",
+          "type": "mcq",
+          "body": "يستخدم في المفاعل النووي كوقود:",
+          "choices": [
+            "اليورانيوم 235",
+            "الحديد",
+            "الكربون",
+            "الهيدروجين"
+          ],
+          "answer": 0,
+          "explain": "مادة قابلة للانشطار.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14u3",
+          "type": "mcq",
+          "body": "تضبط قضبان التحكم:",
+          "choices": [
+            "الشحنة",
+            "عدد النيوترونات",
+            "درجة الضغط",
+            "الكتلة"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: عدد النيوترونات. تمتصها.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqph14u4",
+          "type": "tf",
+          "body": "تحسب الطاقة المتحررة من التفاعل النووي بالعلاقة Δm c².",
+          "answer": true,
+          "explain": "تكافؤ الكتلة والطاقة.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
