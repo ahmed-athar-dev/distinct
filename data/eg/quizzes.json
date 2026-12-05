@@ -90618,6 +90618,242 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g10-phys-a1",
+      "lessonId": "eg-les-g10-phys-a1",
+      "topicId": "eg-top-g10-phys-u1",
+      "subjectId": "eg-subj-g10-physics",
+      "title": "اختبار: الحركة والسرعة",
+      "questions": [
+        {
+          "id": "a1q1",
+          "type": "mcq",
+          "body": "سرعة جسم قطع 100 م في 20 ث:",
+          "choices": [
+            "120 م/ث",
+            "5 م/ث",
+            "2 م/ث",
+            "20 م/ث"
+          ],
+          "answer": 1,
+          "explain": "100 ÷ 20 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "a1q2",
+          "type": "mcq",
+          "body": "وحدة العجلة:",
+          "choices": [
+            "م",
+            "م/ث²",
+            "م/ث",
+            "كجم"
+          ],
+          "answer": 1,
+          "explain": "تغير السرعة في الثانية.",
+          "difficulty": 1
+        },
+        {
+          "id": "a1q3",
+          "type": "mcq",
+          "body": "عجلة جسم زادت سرعته من 0 إلى 20 م/ث في 4 ث:",
+          "choices": [
+            "80 م/ث²",
+            "5 م/ث²",
+            "20 م/ث²",
+            "4 م/ث²"
+          ],
+          "answer": 1,
+          "explain": "20 ÷ 4 = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "a1q4",
+          "type": "tf",
+          "body": "السرعة كمية متجهة.",
+          "answer": true,
+          "explain": "لها مقدار واتجاه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-phys-a2",
+      "lessonId": "eg-les-g10-phys-a2",
+      "topicId": "eg-top-g10-phys-u1",
+      "subjectId": "eg-subj-g10-physics",
+      "title": "اختبار: قوانين نيوتن",
+      "questions": [
+        {
+          "id": "a2q1",
+          "type": "mcq",
+          "body": "قوة تعطي كتلة 2 كجم عجلة 3 م/ث²:",
+          "choices": [
+            "1.5 نيوتن",
+            "5 نيوتن",
+            "6 نيوتن",
+            "9 نيوتن"
+          ],
+          "answer": 2,
+          "explain": "2 × 3 = 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "a2q2",
+          "type": "mcq",
+          "body": "اندفاع الركاب للأمام عند فرملة السيارة يفسره:",
+          "choices": [
+            "رد الفعل فقط",
+            "الجاذبية فقط",
+            "القصور الذاتي",
+            "الاحتكاك فقط"
+          ],
+          "answer": 2,
+          "explain": "الجسم يقاوم تغير حركته.",
+          "difficulty": 1
+        },
+        {
+          "id": "a2q3",
+          "type": "mcq",
+          "body": "لكل فعل رد فعل:",
+          "choices": [
+            "مساوٍ له ومضاد في الاتجاه",
+            "أكبر منه",
+            "أصغر منه",
+            "في الاتجاه نفسه"
+          ],
+          "answer": 0,
+          "explain": "ينص عليه القانون الثالث.",
+          "difficulty": 2
+        },
+        {
+          "id": "a2q4",
+          "type": "tf",
+          "body": "وحدة قياس القوة هي النيوتن.",
+          "answer": true,
+          "explain": "سميت نسبة للعالم نيوتن.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-bio-a1",
+      "lessonId": "eg-les-g10-bio-a1",
+      "topicId": "eg-top-g10-bio-u1",
+      "subjectId": "eg-subj-g10-bio",
+      "title": "اختبار: الوراثة وقوانين مندل",
+      "questions": [
+        {
+          "id": "a1q1",
+          "type": "mcq",
+          "body": "من وضع قوانين الوراثة؟",
+          "choices": [
+            "باستور",
+            "مندل",
+            "داروين",
+            "هوك"
+          ],
+          "answer": 1,
+          "explain": "درس البازلاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "a1q2",
+          "type": "mcq",
+          "body": "نسبة الصفات في الجيل الثاني لتزاوج هجينين:",
+          "choices": [
+            "3 إلى 1",
+            "1 إلى 1",
+            "4 إلى 0",
+            "2 إلى 1"
+          ],
+          "answer": 0,
+          "explain": "ثلاثة سائد لواحد متنحٍّ.",
+          "difficulty": 1
+        },
+        {
+          "id": "a1q3",
+          "type": "mcq",
+          "body": "الجينات توجد على:",
+          "choices": [
+            "الغشاء",
+            "الكروموسومات",
+            "الجدار",
+            "الفجوة"
+          ],
+          "answer": 1,
+          "explain": "داخل نواة الخلية.",
+          "difficulty": 2
+        },
+        {
+          "id": "a1q4",
+          "type": "tf",
+          "body": "الصفة المتنحية تختفي في الفرد الهجين.",
+          "answer": true,
+          "explain": "لأن الصفة السائدة تظهر عليه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-bio-a2",
+      "lessonId": "eg-les-g10-bio-a2",
+      "topicId": "eg-top-g10-bio-u1",
+      "subjectId": "eg-subj-g10-bio",
+      "title": "اختبار: الانقسام الخلوي",
+      "questions": [
+        {
+          "id": "a2q1",
+          "type": "mcq",
+          "body": "عدد كروموسومات خلية الإنسان الجسمية:",
+          "choices": [
+            "46",
+            "92",
+            "23",
+            "44"
+          ],
+          "answer": 0,
+          "explain": "يتكون من 23 زوجًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "a2q2",
+          "type": "mcq",
+          "body": "ينتج الأمشاج عن الانقسام:",
+          "choices": [
+            "المتساوي",
+            "المباشر فقط",
+            "الاختزالي",
+            "الخلوي الجسمي"
+          ],
+          "answer": 2,
+          "explain": "يختزل العدد للنصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "a2q3",
+          "type": "mcq",
+          "body": "عدد كروموسومات المشيج البشري:",
+          "choices": [
+            "92",
+            "23",
+            "46",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "نصف العدد الجسمي.",
+          "difficulty": 2
+        },
+        {
+          "id": "a2q4",
+          "type": "tf",
+          "body": "الانقسام المتساوي ينتج خليتين متطابقتين.",
+          "answer": true,
+          "explain": "لهما العدد نفسه من الكروموسومات.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
