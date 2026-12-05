@@ -5453,6 +5453,1297 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "eg-subj-g12-ict",
+              "name": "تكنولوجيا المعلومات والاتصالات (مشروعات برمجية)",
+              "icon": "cpu",
+              "color": "#0F766E",
+              "color2": "#99F6E4",
+              "topics": [
+                {
+                  "id": "eg-top-g12-ict-u1",
+                  "name": "الوحدة الأولى: مشروع إنتاج برمجية لتحويل عدد بين النظم العددية",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-ict-a1",
+                      "title": "النظم العددية: العشري والثنائي والسداسي عشر",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "النظام العددي طريقة لتمثيل الأعداد برموز محددة. النظام العشري يستخدم عشرة أرقام من صفر إلى تسعة وقيمة كل رقم تتوقف على موقعه، فكل خانة تمثل قوة للعدد عشرة. أما النظام الثنائي فيستخدم رقمين فقط هما صفر وواحد وهو لغة الحاسوب الداخلية لأن الدوائر الإلكترونية تميز بين حالتين. والنظام السداسي عشر يستخدم ستة عشر رمزًا من صفر إلى تسعة ثم الحروف A إلى F، ويختصر الأعداد الثنائية الطويلة في صورة مقروءة. وللتحويل من العشري إلى الثنائي نقسم على اثنين ونأخذ البواقي بالعكس، ومن الثنائي إلى العشري نجمع حاصل ضرب كل رقم في قوة الاثنين المناسبة لموقعه.",
+                      "points": [
+                        "العشري: عشرة أرقام وأساسه 10.",
+                        "الثنائي: رقمان فقط وأساسه 2.",
+                        "السداسي عشر: 16 رمزًا وأساسه 16.",
+                        "التحويل بالقسمة المتكررة أو بجمع القوى."
+                      ],
+                      "terms": [
+                        {
+                          "t": "النظام العددي",
+                          "d": "طريقة تمثيل الأعداد برموز"
+                        },
+                        {
+                          "t": "الأساس",
+                          "d": "عدد الرموز المستخدمة في النظام"
+                        },
+                        {
+                          "t": "البت",
+                          "d": "أصغر وحدة بيانات: صفر أو واحد"
+                        },
+                        {
+                          "t": "الخانة",
+                          "d": "موقع الرقم الذي يحدد قيمته"
+                        }
+                      ],
+                      "examples": [
+                        "العدد 13 في العشري يساوي 1101 في الثنائي ويساوي D في السداسي عشر."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ict-a2",
+                      "title": "تنفيذ مشروع التحويل بين النظم العددية باستخدام VB.NET",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "في هذا الموضوع ينفذ الطالب مشروعًا برمجيًا بلغة Visual Basic.NET يحول الأعداد بين النظم العددية المختلفة. يبدأ العمل بتحديد هدف المشروع ومدخلاته ومخرجاته، ثم تصميم واجهة المستخدم بصناديق نصوص للإدخال وأزرار لتنفيذ التحويل وعناصر لعرض النتيجة. بعد ذلك تكتب الشفرة التي تقرأ العدد المدخل وتتحقق من صحته ثم تطبق خوارزمية التحويل المناسبة، سواء بالدوال الجاهزة أو بالقسمة المتكررة. وأخيرًا يختبر الطالب البرنامج بأعداد معلومة النتيجة ويوثق خطوات العمل ويعرض مشروعه على زملائه.",
+                      "points": [
+                        "تحديد الهدف والمدخلات والمخرجات.",
+                        "تصميم واجهة بصناديق نصوص وأزرار.",
+                        "كتابة شفرة التحويل والتحقق من المدخلات.",
+                        "اختبار البرنامج وتوثيقه وعرضه."
+                      ],
+                      "terms": [
+                        {
+                          "t": "واجهة المستخدم",
+                          "d": "العناصر التي يتعامل معها المستخدم"
+                        },
+                        {
+                          "t": "الخوارزمية",
+                          "d": "خطوات محددة لحل مسألة"
+                        },
+                        {
+                          "t": "الشفرة",
+                          "d": "الأوامر المكتوبة بلغة البرمجة"
+                        },
+                        {
+                          "t": "الاختبار",
+                          "d": "تجربة البرنامج للتأكد من صحته"
+                        }
+                      ],
+                      "examples": [
+                        "زر التحويل يقرأ العدد من صندوق النص ويعرض ناتجه الثنائي في مربع نتيجة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ict-a3",
+                      "title": "تنفيذ مشروع التحويل بين النظم العددية بلغة PHP",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "في هذا الموضوع ينفذ الطالب المشروع نفسه بلغة PHP التي تعمل على خادم الويب وتنتج صفحات ديناميكية. تبنى صفحة HTML تحتوي نموذجًا يدخل فيه المستخدم العدد ويختار نوع التحويل، ثم يرسل النموذج البيانات إلى ملف PHP يعالجها. تستقبل الشفرة القيم من النموذج وتتحقق منها ثم تحول العدد باستخدام دوال PHP المدمجة مثل decbin وdechex أو بخوارزمية القسمة المتكررة، وتعرض النتيجة في الصفحة. ويتعلم الطالب الفرق بين معالجة البيانات في الخادم ومعالجتها في جهاز المستخدم، ويختبر المشروع على خادم محلي مثل XAMPP.",
+                      "points": [
+                        "نموذج HTML للإدخال والاختيار.",
+                        "ملف PHP يستقبل البيانات ويعالجها.",
+                        "دوال مدمجة مثل decbin وdechex.",
+                        "تشغيل المشروع على خادم محلي."
+                      ],
+                      "terms": [
+                        {
+                          "t": "PHP",
+                          "d": "لغة برمجة تعمل على خادم الويب"
+                        },
+                        {
+                          "t": "النموذج",
+                          "d": "عنصر HTML لجمع بيانات المستخدم"
+                        },
+                        {
+                          "t": "الخادم المحلي",
+                          "d": "بيئة تشغيل الصفحات على الجهاز"
+                        },
+                        {
+                          "t": "صفحة ديناميكية",
+                          "d": "صفحة يتغير محتواها حسب المدخلات"
+                        }
+                      ],
+                      "examples": [
+                        "الدالة decbin في PHP تحول عددًا عشريًا إلى نص ثنائي."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-ict-u2",
+                  "name": "الوحدة الثانية: مشروع إنتاج برمجية لمحاكاة البوابات المنطقية",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-ict-b1",
+                      "title": "البوابة المنطقية AND",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "البوابات المنطقية هي اللبنة الأساسية للدوائر الرقمية داخل الحاسوب والأجهزة الإلكترونية، وتتعامل مع قيمتين فقط هما صفر وواحد. بوابة AND لها مدخلان أو أكثر ومخرج واحد، ولا يكون مخرجها واحدًا إلا إذا كانت جميع مدخلاتها واحدًا، وفي أي حالة أخرى يكون المخرج صفرًا. وتلخص جداول الحقيقة كل الحالات الممكنة للمدخلات ومقابلها في المخرج، فبوابة AND ذات المدخلين لها أربع حالات. ويشبه عملها تسلسل مفتاحين في دائرة كهربائية واحدة، فلا يضيء المصباح إلا إذا أغلق المفتاحان معًا.",
+                      "points": [
+                        "مخرج AND يساوي 1 فقط إذا كانت كل المدخلات 1.",
+                        "جدول الحقيقة يلخص كل الحالات.",
+                        "مدخلان لهما أربع حالات ممكنة.",
+                        "تشبه مفتاحين متتاليين في دائرة واحدة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "البوابة المنطقية",
+                          "d": "دائرة تعالج قيمًا ثنائية"
+                        },
+                        {
+                          "t": "جدول الحقيقة",
+                          "d": "جدول يبين المخرج لكل حالات المدخلات"
+                        },
+                        {
+                          "t": "المدخل",
+                          "d": "القيمة الداخلة إلى البوابة"
+                        },
+                        {
+                          "t": "المخرج",
+                          "d": "نتيجة البوابة"
+                        }
+                      ],
+                      "examples": [
+                        "إذا كان المدخلان 1 و1 كان مخرج بوابة AND يساوي 1، وأي حالة أخرى تعطي صفرًا."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ict-b2",
+                      "title": "محاكاة البوابة AND باستخدام VB.NET وPHP",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "بعد فهم عمل بوابة AND ينفذ الطالب مشروع محاكاتها برمجيًا. في VB.NET تصمم واجهة تمثل المدخلين بعنصري اختيار أو صندوقي نص، وزرًا يحسب المخرج وفق شرط البوابة، فإذا كان المدخلان واحدًا ظهرت النتيجة واحدًا وإلا ظهرت صفرًا، مع إمكان إضافة رسم يوضح حالة البوابة. وفي PHP يبنى نموذج HTML يدخل منه المستخدم قيمتي المدخلين، ثم تستقبل شفرة PHP القيمتين وتطبق عملية AND المنطقية وتعرض المخرج في الصفحة. وفي الحالتين يختبر الطالب الحالات الأربع كلها ويقارن النتائج بجدول الحقيقة للتأكد من صحة المحاكاة.",
+                      "points": [
+                        "واجهة بمدخلين وزر للحساب.",
+                        "شرط برمجي يحقق منطق البوابة.",
+                        "نموذج HTML مع معالجة PHP.",
+                        "اختبار الحالات الأربع ومقارنتها بجدول الحقيقة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المحاكاة",
+                          "d": "تمثيل عمل شيء حقيقي ببرنامج"
+                        },
+                        {
+                          "t": "العملية المنطقية",
+                          "d": "عملية على قيم صفر وواحد"
+                        },
+                        {
+                          "t": "الشرط البرمجي",
+                          "d": "جملة تنفذ حسب تحقق شرط"
+                        },
+                        {
+                          "t": "التحقق",
+                          "d": "مطابقة النتائج بالمرجع الصحيح"
+                        }
+                      ],
+                      "examples": [
+                        "عند إدخال 1 و1 في برنامج المحاكاة تظهر النتيجة 1 مطابقة لجدول الحقيقة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ict-b3",
+                      "title": "البوابة المنطقية OR ومحاكاتها",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "بوابة OR يكون مخرجها واحدًا إذا كان أحد مدخليها على الأقل واحدًا، ولا يكون المخرج صفرًا إلا إذا كانت جميع المدخلات صفرًا. وبذلك تختلف عن بوابة AND التي تشترط اجتماع الواحد في كل المدخلات. ويشبه عملها مفتاحين متوازيين في دائرة كهربائية، فيكفي إغلاق أحدهما ليضيء المصباح. وفي مشروع المحاكاة يبني الطالب واجهة بمدخلين وزر للحساب كما في مشروع AND، لكن بشرط برمجي مختلف يحقق منطق OR، ثم يختبر الحالات الأربع ويطابقها مع جدول الحقيقة. ويساعد المشروع على فهم الفرق العملي بين البوابتين في البرمجة وفي الدوائر.",
+                      "points": [
+                        "مخرج OR يساوي 1 إذا كان أي مدخل 1.",
+                        "صفر فقط عندما تكون كل المدخلات صفرًا.",
+                        "تشبه مفتاحين على التوازي.",
+                        "المحاكاة بنفس الواجهة مع تغيير الشرط."
+                      ],
+                      "terms": [
+                        {
+                          "t": "OR",
+                          "d": "بوابة يكفي فيها واحد في أي مدخل"
+                        },
+                        {
+                          "t": "التوازي",
+                          "d": "توصيل يوفر أكثر من مسار للتيار"
+                        },
+                        {
+                          "t": "جدول الحقيقة",
+                          "d": "مرجع مقارنة نتائج المحاكاة"
+                        },
+                        {
+                          "t": "الحالة",
+                          "d": "توليفة محددة لقيم المدخلات"
+                        }
+                      ],
+                      "examples": [
+                        "المدخلان 0 و1 في بوابة OR يعطيان مخرجًا قيمته 1."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ict-b4",
+                      "title": "البوابة المنطقية NOT ومحاكاتها",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "بوابة NOT أبسط البوابات المنطقية، فلها مدخل واحد ومخرج واحد، ووظيفتها عكس القيمة: إذا كان المدخل واحدًا كان المخرج صفرًا، وإذا كان المدخل صفرًا كان المخرج واحدًا. وتسمى لذلك بوابة النفي أو المعكوس، ولها في جدول الحقيقة حالتان فقط. وتركب البوابات المعقدة في المعالجات والذواكر من مجموعات ضخمة من بوابات AND وOR وNOT. وفي مشروع المحاكاة يدخل المستخدم قيمة المدخل فيعكسها البرنامج ويعرضها، سواء في واجهة VB.NET أو بنموذج HTML تعالجه PHP، ثم يتحقق من الحالتين بمطابقة جدول الحقيقة.",
+                      "points": [
+                        "مدخل واحد ومخرج واحد.",
+                        "تعكس القيمة: 1 تصبح 0 والعكس.",
+                        "جدول حقيقتها فيه حالتان فقط.",
+                        "البوابات المعقدة تبنى من AND وOR وNOT."
+                      ],
+                      "terms": [
+                        {
+                          "t": "NOT",
+                          "d": "بوابة تعكس قيمة المدخل"
+                        },
+                        {
+                          "t": "النفي",
+                          "d": "قلب القيمة إلى عكسها"
+                        },
+                        {
+                          "t": "المعكوس",
+                          "d": "اسم آخر لبوابة NOT"
+                        },
+                        {
+                          "t": "المعالج",
+                          "d": "دائرة مركبة من ملايين البوابات"
+                        }
+                      ],
+                      "examples": [
+                        "إدخال القيمة 1 على بوابة NOT يعطي المخرج 0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ict-b5",
+                      "title": "توظيف البوابات المنطقية في اتخاذ القرارات الحياتية",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "لا تقتصر البوابات المنطقية على الدوائر، بل يمكن توظيف منطقها في اتخاذ القرارات الحياتية. فالقرار الحياتي يمكن النظر إليه كمجموعة من الشروط أو القضايا التي لها قيمة صحيح أو خطأ، فيحاكي اجتماع الشروط المطلوبة معًا بوابة AND، مثل اشتراط النجاح في كل المواد للانتقال للصف الأعلى. ويحاكي كفاية تحقق شرط واحد من عدة بدائل بوابة OR، مثل قبول أي وسيلة دفع متاحة. ويحاكي استبعاد خيار غير مرغوب بوابة NOT. وبدمج البوابات تبنى قرارات مركبة دقيقة، وهو نفس الأسلوب الذي تعمل به أنظمة الإنذار وأجهزة التحكم الآلي في حياتنا اليومية.",
+                      "points": [
+                        "القضايا الحياتية لها قيمة صحيح أو خطأ.",
+                        "AND لاجتماع الشروط المطلوبة كلها.",
+                        "OR لكفاية بديل واحد من عدة بدائل.",
+                        "دمج البوابات يبني قرارات مركبة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "القضية",
+                          "d": "جملة لها قيمة صحيح أو خطأ"
+                        },
+                        {
+                          "t": "الشرط",
+                          "d": "ما يجب تحققه للقرار"
+                        },
+                        {
+                          "t": "القرار المركب",
+                          "d": "قرار مبني على أكثر من بوابة"
+                        },
+                        {
+                          "t": "التحكم الآلي",
+                          "d": "أنظمة تتخذ قراراتها بالبوابات"
+                        }
+                      ],
+                      "examples": [
+                        "نظام إنذار الحريق يستخدم منطق OR: يكفي دخان أو حرارة لإطلاق الإنذار."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g12-ict-en",
+              "name": "ICT - Programming Projects (English)",
+              "icon": "cpu",
+              "color": "#155E75",
+              "color2": "#A5F3FC",
+              "topics": [
+                {
+                  "id": "eg-top-g12-icte-u1",
+                  "name": "Unit One: Producing a project to convert a number between numerical systems",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-icte-a1",
+                      "title": "Numerical Systems: Decimal, Binary and Hexadecimal",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "A numerical system is a way of representing numbers with a fixed set of symbols. The decimal system uses ten digits from 0 to 9, and the value of each digit depends on its position, because every place stands for a power of ten. The binary system uses only two digits, 0 and 1, and it is the internal language of computers because electronic circuits can tell two states apart. The hexadecimal system uses sixteen symbols, the digits 0 to 9 followed by the letters A to F, and it compresses long binary numbers into a readable short form. To convert from decimal to binary we divide by two repeatedly and read the remainders in reverse, and to convert from binary to decimal we add each digit multiplied by the matching power of two.",
+                      "points": [
+                        "Decimal: ten digits, base 10.",
+                        "Binary: two digits, base 2.",
+                        "Hexadecimal: sixteen symbols, base 16.",
+                        "Convert by repeated division or by summing powers."
+                      ],
+                      "terms": [
+                        {
+                          "t": "numerical system",
+                          "d": "a way of writing numbers with symbols"
+                        },
+                        {
+                          "t": "base",
+                          "d": "the number of symbols a system uses"
+                        },
+                        {
+                          "t": "bit",
+                          "d": "the smallest data unit: 0 or 1"
+                        },
+                        {
+                          "t": "place value",
+                          "d": "the value a position gives to a digit"
+                        }
+                      ],
+                      "examples": [
+                        "The decimal number 13 equals 1101 in binary and D in hexadecimal."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-icte-a2",
+                      "title": "Building the Number Conversion Project in VB.NET",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "In this topic the student builds a software project in Visual Basic.NET that converts numbers between numerical systems. The work starts by defining the goal of the project together with its inputs and outputs, then designing the user interface with text boxes for entry, buttons that run the conversion, and controls that show the result. Next the student writes the code that reads the entered number, checks that it is valid, and applies the right conversion algorithm, either with ready-made functions or with repeated division. Finally the student tests the program with numbers whose results are known, documents the steps, and presents the project to classmates.",
+                      "points": [
+                        "Define the goal, inputs and outputs.",
+                        "Design the interface with text boxes and buttons.",
+                        "Write and validate the conversion code.",
+                        "Test, document and present the project."
+                      ],
+                      "terms": [
+                        {
+                          "t": "user interface",
+                          "d": "the controls the user interacts with"
+                        },
+                        {
+                          "t": "algorithm",
+                          "d": "ordered steps that solve a problem"
+                        },
+                        {
+                          "t": "code",
+                          "d": "the commands written in a programming language"
+                        },
+                        {
+                          "t": "testing",
+                          "d": "trying the program to confirm correctness"
+                        }
+                      ],
+                      "examples": [
+                        "The convert button reads the number from the text box and shows its binary result in a result box."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-icte-a3",
+                      "title": "Building the Number Conversion Project in PHP",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "In this topic the student builds the same project in PHP, a language that runs on a web server and produces dynamic pages. An HTML page holds a form where the user enters the number and chooses the conversion type, and the form sends the data to a PHP file that processes it. The code receives the values from the form, checks them, then converts the number with built-in PHP functions such as decbin and dechex or with a repeated-division algorithm, and displays the result on the page. The student learns the difference between processing data on the server and processing it on the user device, and tests the project on a local server such as XAMPP.",
+                      "points": [
+                        "An HTML form for entry and choice.",
+                        "A PHP file receives and processes the data.",
+                        "Built-in functions like decbin and dechex.",
+                        "Running the project on a local server."
+                      ],
+                      "terms": [
+                        {
+                          "t": "PHP",
+                          "d": "a language that runs on a web server"
+                        },
+                        {
+                          "t": "form",
+                          "d": "an HTML element that collects user data"
+                        },
+                        {
+                          "t": "local server",
+                          "d": "an environment that runs pages on the device"
+                        },
+                        {
+                          "t": "dynamic page",
+                          "d": "a page whose content changes with input"
+                        }
+                      ],
+                      "examples": [
+                        "The decbin function in PHP converts a decimal number into a binary string."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-icte-u2",
+                  "name": "Unit Two: Producing a project of logic gates simulation",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-icte-b1",
+                      "title": "The Logic AND Gate",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Logic gates are the basic building blocks of the digital circuits inside computers and electronic devices, and they deal with only two values, 0 and 1. An AND gate has two or more inputs and one output, and its output is 1 only when all of its inputs are 1; in every other case the output is 0. Truth tables summarize every possible combination of inputs with its matching output, so a two-input AND gate has four cases. Its behavior is like two switches wired in series in one electric circuit: the lamp lights only when both switches are closed.",
+                      "points": [
+                        "AND output is 1 only when every input is 1.",
+                        "A truth table lists all cases.",
+                        "Two inputs give four possible cases.",
+                        "It behaves like two switches in series."
+                      ],
+                      "terms": [
+                        {
+                          "t": "logic gate",
+                          "d": "a circuit that processes binary values"
+                        },
+                        {
+                          "t": "truth table",
+                          "d": "a table of outputs for all input cases"
+                        },
+                        {
+                          "t": "input",
+                          "d": "a value entering the gate"
+                        },
+                        {
+                          "t": "output",
+                          "d": "the result of the gate"
+                        }
+                      ],
+                      "examples": [
+                        "Inputs 1 and 1 give an AND output of 1; any other case gives 0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-icte-b2",
+                      "title": "Simulating the AND Gate in VB.NET and PHP",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "After understanding how the AND gate works, the student builds a project that simulates it. In VB.NET the interface represents the two inputs with option controls or text boxes and a button that computes the output from the gate condition: if both inputs are 1 the result shows 1, otherwise it shows 0, and a drawing can be added to show the gate state. In PHP an HTML form lets the user enter the two input values, then the PHP code receives them, applies the logical AND operation, and displays the output on the page. In both cases the student tests all four cases and compares the results with the truth table to confirm that the simulation is correct.",
+                      "points": [
+                        "An interface with two inputs and a compute button.",
+                        "A code condition that matches the gate logic.",
+                        "An HTML form processed by PHP.",
+                        "Testing all four cases against the truth table."
+                      ],
+                      "terms": [
+                        {
+                          "t": "simulation",
+                          "d": "representing a real thing with a program"
+                        },
+                        {
+                          "t": "logical operation",
+                          "d": "an operation on 0 and 1 values"
+                        },
+                        {
+                          "t": "condition",
+                          "d": "a statement that runs when its test is true"
+                        },
+                        {
+                          "t": "verification",
+                          "d": "matching results with a correct reference"
+                        }
+                      ],
+                      "examples": [
+                        "Entering 1 and 1 in the simulation shows 1, matching the truth table."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-icte-b3",
+                      "title": "The Logic OR Gate and Its Simulation",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "An OR gate gives an output of 1 when at least one of its inputs is 1, and its output is 0 only when all inputs are 0. This makes it different from the AND gate, which requires 1 in every input. Its behavior is like two switches wired in parallel: closing either one of them is enough to light the lamp. In the simulation project the student builds the same kind of interface as in the AND project, with two inputs and a compute button, but the code condition now follows the OR logic, then tests the four cases and matches them with the truth table. The project helps the student see the practical difference between the two gates in programming and in real circuits.",
+                      "points": [
+                        "OR output is 1 when any input is 1.",
+                        "The output is 0 only when all inputs are 0.",
+                        "It behaves like two switches in parallel.",
+                        "Same interface as AND with a changed condition."
+                      ],
+                      "terms": [
+                        {
+                          "t": "OR",
+                          "d": "a gate where one 1 input is enough"
+                        },
+                        {
+                          "t": "parallel",
+                          "d": "wiring that gives current more than one path"
+                        },
+                        {
+                          "t": "truth table",
+                          "d": "the reference for checking the simulation"
+                        },
+                        {
+                          "t": "case",
+                          "d": "one specific combination of input values"
+                        }
+                      ],
+                      "examples": [
+                        "Inputs 0 and 1 in an OR gate give an output of 1."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-icte-b4",
+                      "title": "The Logic NOT Gate and Its Simulation",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "The NOT gate is the simplest logic gate: it has one input and one output, and its job is to invert the value. If the input is 1 the output is 0, and if the input is 0 the output is 1. For this reason it is also called the inverter, and its truth table has only two cases. Complex gates in processors and memories are built from huge collections of AND, OR and NOT gates. In the simulation project the user enters the input value and the program inverts it and shows the result, either in a VB.NET interface or in an HTML form processed by PHP, then the student checks both cases against the truth table.",
+                      "points": [
+                        "One input and one output.",
+                        "It inverts the value: 1 becomes 0 and vice versa.",
+                        "Its truth table has only two cases.",
+                        "Complex gates are built from AND, OR and NOT."
+                      ],
+                      "terms": [
+                        {
+                          "t": "NOT",
+                          "d": "a gate that inverts its input"
+                        },
+                        {
+                          "t": "inversion",
+                          "d": "flipping a value to its opposite"
+                        },
+                        {
+                          "t": "inverter",
+                          "d": "another name for the NOT gate"
+                        },
+                        {
+                          "t": "processor",
+                          "d": "a circuit made of millions of gates"
+                        }
+                      ],
+                      "examples": [
+                        "Entering 1 into a NOT gate gives the output 0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-icte-b5",
+                      "title": "Employing Logic Gates in Making Life Decisions",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Logic gates are not limited to circuits; their logic can be employed in making everyday life decisions. A life decision can be viewed as a set of conditions or propositions, each of which is true or false. Requiring all conditions together works like an AND gate, such as requiring a pass in every subject to move to the next grade. Accepting any one of several alternatives works like an OR gate, such as accepting any available payment method. Excluding an unwanted option works like a NOT gate. Combining gates builds precise compound decisions, and this is the same method used by alarm systems and automatic control devices in our daily lives.",
+                      "points": [
+                        "Life propositions are true or false.",
+                        "AND means all conditions must hold.",
+                        "OR means one alternative is enough.",
+                        "Combining gates builds compound decisions."
+                      ],
+                      "terms": [
+                        {
+                          "t": "proposition",
+                          "d": "a statement that is true or false"
+                        },
+                        {
+                          "t": "condition",
+                          "d": "what must hold for a decision"
+                        },
+                        {
+                          "t": "compound decision",
+                          "d": "a decision built from several gates"
+                        },
+                        {
+                          "t": "automatic control",
+                          "d": "systems that decide with gates"
+                        }
+                      ],
+                      "examples": [
+                        "A fire alarm uses OR logic: smoke or heat alone is enough to trigger it."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g12-french",
+              "name": "اللغة الفرنسية (لغة أجنبية ثانية)",
+              "icon": "book-open",
+              "color": "#1D4ED8",
+              "color2": "#BFDBFE",
+              "topics": [
+                {
+                  "id": "eg-top-g12-fr2-u1",
+                  "name": "Le Club des sportifs",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-fr2-a1",
+                      "title": "Dire quel sport on fait",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Pour dire quel sport on pratique, on utilise faire du, de la, de l' ou des avec les sports, et jouer a avec les jeux et les sports d'equipe. Le vocabulaire du sport nomme le lieu, l'evenement, l'instrument et les joueurs. Les sons nasaux an, in et on distinguent beaucoup de mots francais.",
+                      "points": [
+                        "faire du, de la, de l', des + sport",
+                        "jouer a + jeu ou sport d'equipe",
+                        "le lieu, l'instrument et les joueurs",
+                        "les sons nasaux an, in, on"
+                      ],
+                      "terms": [
+                        {
+                          "t": "un sport",
+                          "d": "une activite physique"
+                        },
+                        {
+                          "t": "un joueur",
+                          "d": "celui qui pratique un sport"
+                        },
+                        {
+                          "t": "un stade",
+                          "d": "le lieu ou on joue"
+                        },
+                        {
+                          "t": "le son nasal",
+                          "d": "un son comme an, in, on"
+                        }
+                      ],
+                      "examples": [
+                        "On dit: je fais de la natation, mais je joue au football."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-a2",
+                      "title": "Exprimer la possession",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "L'adjectif possessif s'accorde avec la chose possedee, pas avec le possesseur: mon, ma, mes, ton, ta, tes, son, sa, ses. Les pronoms complements directs le, la, les et indirects lui, leur se placent avant le verbe, mais a l'imperatif affirmatif ils se placent apres le verbe.",
+                      "points": [
+                        "l'accord avec la chose possedee",
+                        "le, la, les = complements directs",
+                        "lui, leur = complements indirects",
+                        "a l'imperatif: apres le verbe"
+                      ],
+                      "terms": [
+                        {
+                          "t": "adjectif possessif",
+                          "d": "montre la possession"
+                        },
+                        {
+                          "t": "COD",
+                          "d": "complement direct"
+                        },
+                        {
+                          "t": "COI",
+                          "d": "complement indirect"
+                        },
+                        {
+                          "t": "l'imperatif",
+                          "d": "le mode de l'ordre"
+                        }
+                      ],
+                      "examples": [
+                        "Sa raquette = la raquette de lui ou d'elle; a l'imperatif: regarde-la."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-a3",
+                      "title": "Proposer, accepter ou refuser des activites",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Pour proposer une activite on utilise si on + imparfait ou est-ce que tu veux; pour accepter on dit d'accord ou avec plaisir, et pour refuser on s'excuse poliment. Le verbe devoir exprime l'obligation, et pour repondre oui a une question negative on utilise si.",
+                      "points": [
+                        "proposer: si on + imparfait",
+                        "accepter: d'accord, avec plaisir",
+                        "refuser: s'excuser poliment",
+                        "devoir = obligation; si = oui au negatif"
+                      ],
+                      "terms": [
+                        {
+                          "t": "proposer",
+                          "d": "suggerer une activite"
+                        },
+                        {
+                          "t": "devoir",
+                          "d": "verbe de l'obligation"
+                        },
+                        {
+                          "t": "si",
+                          "d": "oui a une question negative"
+                        },
+                        {
+                          "t": "l'imparfait",
+                          "d": "temps de la suggestion avec si"
+                        }
+                      ],
+                      "examples": [
+                        "Tu ne viens pas? Si, je viens!"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-a4",
+                      "title": "Revision: grammaire et lexique du sport",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Cette lecon rassemble les regles de la premiere unite: faire ou jouer avec les sports, la possession, l'ordre des pronoms COD et COI, et le verbe devoir, avec le lexique du lieu, du jeu, des vetements et des joueurs.",
+                      "points": [
+                        "faire du ou jouer a",
+                        "possession: mon, ma, mes",
+                        "pronoms avant le verbe",
+                        "lexique: stade, equipe, maillot"
+                      ],
+                      "terms": [
+                        {
+                          "t": "revision",
+                          "d": "retour sur les regles"
+                        },
+                        {
+                          "t": "lexique",
+                          "d": "les mots de l'unite"
+                        },
+                        {
+                          "t": "maillot",
+                          "d": "vetement du joueur"
+                        },
+                        {
+                          "t": "equipe",
+                          "d": "groupe de joueurs"
+                        }
+                      ],
+                      "examples": [
+                        "On range les mots: le stade (lieu), le maillot (vetement), le gardien (joueur)."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-fr2-u2",
+                  "name": "Le Club des gourmands",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-fr2-b1",
+                      "title": "Parler des aliments et des boissons",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Pour parler des aliments et des boissons on utilise les articles partitifs du, de la, de l' et des, qui disent une partie et non le tout; a la forme negative ils deviennent de. Les verbes boire et manger se conjuguent regulierement au present, et le vocabulaire range la nourriture en familles comme dans la pyramide alimentaire.",
+                      "points": [
+                        "articles partitifs: du, de la, des",
+                        "au negatif: de",
+                        "boire et manger au present",
+                        "la pyramide alimentaire"
+                      ],
+                      "terms": [
+                        {
+                          "t": "partitif",
+                          "d": "article de la partie"
+                        },
+                        {
+                          "t": "un aliment",
+                          "d": "ce qu'on mange"
+                        },
+                        {
+                          "t": "une boisson",
+                          "d": "ce qu'on boit"
+                        },
+                        {
+                          "t": "le negatif",
+                          "d": "la forme avec ne... pas"
+                        }
+                      ],
+                      "examples": [
+                        "Je bois du lait, mais je ne bois pas de cafe."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-b2",
+                      "title": "Parler de quelque chose sans dire son nom",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Le pronom en remplace un nom d'aliment precede de du, de la ou des, et il se place avant le verbe: tu veux du pain? Oui, j'en veux. Le vocabulaire de la lecon nomme les rayons du supermarche, comme la boucherie, la boulangerie et l'epicerie, et des devinettes entrainent l'emploi du pronom.",
+                      "points": [
+                        "en remplace du, de la, des + nom",
+                        "en se place avant le verbe",
+                        "les rayons du supermarche",
+                        "les devinettes pour s'entrainer"
+                      ],
+                      "terms": [
+                        {
+                          "t": "en",
+                          "d": "pronom qui remplace le nom"
+                        },
+                        {
+                          "t": "un rayon",
+                          "d": "une section du magasin"
+                        },
+                        {
+                          "t": "la boucherie",
+                          "d": "le rayon de la viande"
+                        },
+                        {
+                          "t": "la boulangerie",
+                          "d": "le rayon du pain"
+                        }
+                      ],
+                      "examples": [
+                        "Tu veux de la salade? Oui, j'en veux."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-b3",
+                      "title": "Exprimer des quantites",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Pour exprimer les quantites on apprend les grands nombres, avec cent qui prend un s au pluriel et mille qui reste invariable. Les mots de la quantite comme un kilo de, un litre de, beaucoup de et assez de se construisent avec de, et la question avec est-ce que sert a demander au marche. Le lexique ajoute les mesures metriques et les phrases pour acheter.",
+                      "points": [
+                        "cent avec s, mille invariable",
+                        "un kilo de, un litre de",
+                        "beaucoup de, assez de",
+                        "est-ce que pour demander"
+                      ],
+                      "terms": [
+                        {
+                          "t": "cent",
+                          "d": "prend s au pluriel"
+                        },
+                        {
+                          "t": "mille",
+                          "d": "reste invariable"
+                        },
+                        {
+                          "t": "un kilo de",
+                          "d": "quantite definie"
+                        },
+                        {
+                          "t": "beaucoup de",
+                          "d": "quantite indefinie"
+                        }
+                      ],
+                      "examples": [
+                        "Deux cents grammes de fromage et un litre de lait."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-b4",
+                      "title": "Revision: grammaire et lexique de l'alimentation",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "La revision reprend les verbes boire et manger, les articles partitifs, le pronom en, les mots de la quantite et la question avec est-ce que. Le coin du lexique rassemble les rayons du supermarche et l'ecriture des nombres en lettres.",
+                      "points": [
+                        "boire et manger",
+                        "les partitifs et le pronom en",
+                        "les quantites avec de",
+                        "les rayons du supermarche"
+                      ],
+                      "terms": [
+                        {
+                          "t": "epicerie",
+                          "d": "rayon des produits secs"
+                        },
+                        {
+                          "t": "est-ce que",
+                          "d": "forme de la question"
+                        },
+                        {
+                          "t": "la devinette",
+                          "d": "jeu pour apprendre"
+                        },
+                        {
+                          "t": "le marche",
+                          "d": "lieu pour acheter"
+                        }
+                      ],
+                      "examples": [
+                        "A l'epicerie on achete du riz et de l'huile."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-fr2-u3",
+                  "name": "Le Club des explorateurs",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-fr2-c1",
+                      "title": "Dire ce qu'on sait faire",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Le verbe savoir suivi d'un infinitif dit ce qu'on sait faire: je sais nager. Sa negation est ne... pas autour du verbe. Le lexique de la lecon nomme les animaux de la ferme avec le masculin, le feminin et le petit, et les lieux de la campagne comme le champ, la grange et la ferme.",
+                      "points": [
+                        "savoir + infinitif",
+                        "la negation ne... pas",
+                        "les animaux de la ferme",
+                        "les lieux de la campagne"
+                      ],
+                      "terms": [
+                        {
+                          "t": "savoir",
+                          "d": "verbe de la capacite"
+                        },
+                        {
+                          "t": "l'infinitif",
+                          "d": "la forme de base du verbe"
+                        },
+                        {
+                          "t": "la ferme",
+                          "d": "lieu des animaux"
+                        },
+                        {
+                          "t": "le champ",
+                          "d": "lieu des cultures"
+                        }
+                      ],
+                      "examples": [
+                        "Je sais conduire un tracteur; le cheval, la jument et le poulain."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-c2",
+                      "title": "Demander et donner une explication",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Pour demander la cause on utilise pourquoi, et pour donner l'explication on repond avec parce que. La lecon presente aussi les negations qui remplacent un mot: ne... jamais pour le temps, ne... rien pour les choses et ne... personne pour les gens, avec leur place autour du verbe.",
+                      "points": [
+                        "pourquoi pour demander",
+                        "parce que pour repondre",
+                        "ne... jamais, rien, personne",
+                        "la place autour du verbe"
+                      ],
+                      "terms": [
+                        {
+                          "t": "pourquoi",
+                          "d": "demande la cause"
+                        },
+                        {
+                          "t": "parce que",
+                          "d": "donne la cause"
+                        },
+                        {
+                          "t": "ne... rien",
+                          "d": "negation des choses"
+                        },
+                        {
+                          "t": "ne... personne",
+                          "d": "negation des gens"
+                        }
+                      ],
+                      "examples": [
+                        "Pourquoi tu ris? Parce que c'est drole."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-c3",
+                      "title": "Raconter au passe",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Le passe compose raconte les evenements du passe. Il se forme avec l'auxiliaire avoir ou etre au present suivi du participe passe. La plupart des verbes prennent avoir, et les verbes de mouvement comme aller, venir et arriver prennent etre, avec l'accord du participe. Des mots comme hier et d'abord accompagnent ce temps.",
+                      "points": [
+                        "avoir ou etre + participe",
+                        "la plupart des verbes avec avoir",
+                        "mouvement avec etre, avec accord",
+                        "hier, d'abord, ensuite"
+                      ],
+                      "terms": [
+                        {
+                          "t": "le passe compose",
+                          "d": "temps du passe"
+                        },
+                        {
+                          "t": "l'auxiliaire",
+                          "d": "avoir ou etre"
+                        },
+                        {
+                          "t": "le participe",
+                          "d": "forme comme fini ou alle"
+                        },
+                        {
+                          "t": "hier",
+                          "d": "mot du passe"
+                        }
+                      ],
+                      "examples": [
+                        "Hier, j'ai visite la ferme et je suis arrive tot."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-c4",
+                      "title": "Revision: grammaire et lexique de la campagne",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "La revision reprend le verbe savoir, la cause avec parce que, les quatre negations qui remplacent un mot, et le passe compose. Le lexique rassemble les animaux de la ferme, masculin, feminin et petits, leurs maisons et les lieux du village.",
+                      "points": [
+                        "savoir et sa negation",
+                        "pourquoi et parce que",
+                        "jamais, rien, personne",
+                        "animaux et lieux de la ferme"
+                      ],
+                      "terms": [
+                        {
+                          "t": "la grange",
+                          "d": "maison du foin"
+                        },
+                        {
+                          "t": "le poussin",
+                          "d": "petit de la poule"
+                        },
+                        {
+                          "t": "la bergerie",
+                          "d": "maison des moutons"
+                        },
+                        {
+                          "t": "le village",
+                          "d": "petite commune rurale"
+                        }
+                      ],
+                      "examples": [
+                        "La poule, le coq et le poussin vivent au poulailler."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-fr2-u4",
+                  "name": "Le Club des voyageurs",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-fr2-d1",
+                      "title": "Parler des moyens de transport",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Pour parler des moyens de transport on utilise en avec les moyens clos comme la voiture, le train et le metro, et a avec ce qu'on monte comme le velo et le cheval. Les verbes monter et descendre accompagnent le voyage, et attendre se conjugue au present avec ses formes regulieres.",
+                      "points": [
+                        "en voiture, en train, en metro",
+                        "a velo, a cheval, a pied",
+                        "monter et descendre",
+                        "attendre au present"
+                      ],
+                      "terms": [
+                        {
+                          "t": "un moyen",
+                          "d": "ce qui transporte"
+                        },
+                        {
+                          "t": "en",
+                          "d": "avec les moyens clos"
+                        },
+                        {
+                          "t": "a",
+                          "d": "avec ce qu'on monte"
+                        },
+                        {
+                          "t": "monter",
+                          "d": "entrer dans le moyen"
+                        }
+                      ],
+                      "examples": [
+                        "Je vais a l'ecole en bus et je reviens a pied."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-d2",
+                      "title": "Dire ou on est, ou on va",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "La preposition chez designe la maison ou le lieu de la personne: chez moi, chez le medecin. Le pronom y remplace un lieu precede de a ou en et se place avant le verbe: tu vas au marche? Oui, j'y vais. Le lexique nomme les magasins et les commercants de la ville.",
+                      "points": [
+                        "chez + personne",
+                        "le pronom y pour le lieu",
+                        "y avant le verbe",
+                        "les magasins et les commercants"
+                      ],
+                      "terms": [
+                        {
+                          "t": "chez",
+                          "d": "le lieu de la personne"
+                        },
+                        {
+                          "t": "y",
+                          "d": "pronom du lieu"
+                        },
+                        {
+                          "t": "un magasin",
+                          "d": "lieu pour acheter"
+                        },
+                        {
+                          "t": "le commercant",
+                          "d": "celui qui vend"
+                        }
+                      ],
+                      "examples": [
+                        "Tu vas chez le boulanger? Oui, j'y vais."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-d3",
+                      "title": "Exprimer la douleur physique et les sensations",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "Pour dire ou on a mal on utilise avoir mal a suivi de l'article et de la partie du corps: j'ai mal a la tete. La lecon apprend aussi a nommer une peur ou une sensation comme avoir peur et avoir faim, et a mettre le passe compose a la forme negative avec ne... pas autour de l'auxiliaire: je n'ai pas mange.",
+                      "points": [
+                        "avoir mal a + le corps",
+                        "avoir peur, faim, soif",
+                        "passe compose negatif",
+                        "ne... pas autour de l'auxiliaire"
+                      ],
+                      "terms": [
+                        {
+                          "t": "la douleur",
+                          "d": "la sensation du mal"
+                        },
+                        {
+                          "t": "avoir mal a",
+                          "d": "dire ou on a mal"
+                        },
+                        {
+                          "t": "la peur",
+                          "d": "la sensation de crainte"
+                        },
+                        {
+                          "t": "la faim",
+                          "d": "le besoin de manger"
+                        }
+                      ],
+                      "examples": [
+                        "J'ai mal a la tete et je n'ai pas dormi."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-fr2-d4",
+                      "title": "Revision: grammaire et lexique du voyage",
+                      "minutes": 25,
+                      "requires": [],
+                      "summary": "La revision reprend les prepositions du transport, les verbes monter et descendre, le mot chez, le pronom y, les sensations et le passe compose negatif. Le coin du lexique nomme les moyens de transport selon leur milieu, relie chaque commercant a son commerce, et finit par le metro de Paris, de Montreal et du Caire.",
+                      "points": [
+                        "en et a avec le transport",
+                        "chez et le pronom y",
+                        "les sensations avec avoir",
+                        "le metro: Paris, Montreal, Le Caire"
+                      ],
+                      "terms": [
+                        {
+                          "t": "le metro",
+                          "d": "transport sous la ville"
+                        },
+                        {
+                          "t": "Le Caire",
+                          "d": "la capitale egyptienne"
+                        },
+                        {
+                          "t": "le commerce",
+                          "d": "le travail du vendeur"
+                        },
+                        {
+                          "t": "le milieu",
+                          "d": "l'air, la terre ou l'eau"
+                        }
+                      ],
+                      "examples": [
+                        "Le bateau se deplace sur l'eau, le train sur la terre."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -5897,11 +7188,14 @@
             }
           ],
           "sharedSubjects": [
-            "eg-subj-g12-pmath-alg",
-            "eg-subj-g12-pmath-calc",
+            "eg-subj-g12-christian",
             "eg-subj-g12-civics",
+            "eg-subj-g12-french",
+            "eg-subj-g12-ict",
+            "eg-subj-g12-ict-en",
             "eg-subj-g12-islamic",
-            "eg-subj-g12-christian"
+            "eg-subj-g12-pmath-alg",
+            "eg-subj-g12-pmath-calc"
           ]
         },
         {
@@ -7999,9 +9293,12 @@
             }
           ],
           "sharedSubjects": [
+            "eg-subj-g12-christian",
             "eg-subj-g12-civics",
-            "eg-subj-g12-islamic",
-            "eg-subj-g12-christian"
+            "eg-subj-g12-french",
+            "eg-subj-g12-ict",
+            "eg-subj-g12-ict-en",
+            "eg-subj-g12-islamic"
           ]
         }
       ]
