@@ -313286,6 +313286,475 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-phm-blackbody",
+      "lessonId": "les-phm-blackbody",
+      "topicId": "top-phys-modern",
+      "subjectId": "subj-physics",
+      "title": "اختبار: الجسم الأسود وفرضية بلانك",
+      "questions": [
+        {
+          "id": "phm499-blackbody-1",
+          "type": "mcq",
+          "body": "طاقة الكم الواحد تعطى بالعلاقة:",
+          "choices": [
+            "E = hf",
+            "E = h/f",
+            "E = f/h",
+            "E = h + f"
+          ],
+          "answer": 0,
+          "explain": "طاقة الكم تتناسب طرديًا مع التردد.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-blackbody-2",
+          "type": "mcq",
+          "body": "عند رفع درجة حرارة الجسم الأسود فإن الطول الموجي الأعظم:",
+          "choices": [
+            "يزداد",
+            "يقل",
+            "لا يتغير",
+            "يصبح صفرًا"
+          ],
+          "answer": 1,
+          "explain": "هذا ما ينص عليه قانون فين.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-blackbody-3",
+          "type": "mcq",
+          "body": "الجسم الأسود المثالي:",
+          "choices": [
+            "يعكس كل الإشعاع",
+            "ينفذ الإشعاع",
+            "يمتص كل الإشعاع الساقط",
+            "لا يشع أبدًا"
+          ],
+          "answer": 2,
+          "explain": "هذا هو تعريف الجسم الأسود المثالي.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-blackbody-4",
+          "type": "tf",
+          "body": "افترض بلانك أن الطاقة تمتص وتشع بكمات منفصلة.",
+          "answer": true,
+          "explain": "هذه فرضية تكميم الطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-blackbody-5",
+          "type": "tf",
+          "body": "تفسر الفيزياء الكلاسيكية طيف الجسم الأسود عند الأطوال القصيرة بدقة.",
+          "answer": false,
+          "explain": "فشلت في تفسيره.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phm-photo",
+      "lessonId": "les-phm-photo",
+      "topicId": "top-phys-modern",
+      "subjectId": "subj-physics",
+      "title": "اختبار: الظاهرة الكهروضوئية",
+      "questions": [
+        {
+          "id": "phm499-photo-1",
+          "type": "mcq",
+          "body": "زيادة شدة الضوء (مع بقاء تردده فوق العتبة) تزيد:",
+          "choices": [
+            "الطاقة العظمى لكل إلكترون",
+            "تردد العتبة",
+            "اقتران الشغل",
+            "عدد الإلكترونات المتحررة"
+          ],
+          "answer": 3,
+          "explain": "عدد الفوتونات الأكبر يحرر إلكترونات أكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-photo-2",
+          "type": "mcq",
+          "body": "إذا كانت طاقة الفوتون 5 eV واقتران الشغل 2 eV فإن KEmax:",
+          "choices": [
+            "3 eV",
+            "7 eV",
+            "10 eV",
+            "2.5 eV"
+          ],
+          "answer": 0,
+          "explain": "5 ناقص 2 يساوي 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-photo-3",
+          "type": "mcq",
+          "body": "لا تتحرر إلكترونات إذا كان تردد الضوء:",
+          "choices": [
+            "أكبر من العتبة",
+            "أقل من تردد العتبة",
+            "يساوي ضعف العتبة",
+            "عاليًا جدًا"
+          ],
+          "answer": 1,
+          "explain": "طاقة الفوتون لا تكفي.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-photo-4",
+          "type": "tf",
+          "body": "اقتران الشغل خاصية تعتمد على نوع الفلز.",
+          "answer": true,
+          "explain": "لكل فلز قيمة مختلفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-photo-5",
+          "type": "tf",
+          "body": "زيادة شدة الضوء تزيد الطاقة الحركية العظمى للإلكترونات.",
+          "answer": false,
+          "explain": "تزيد عددها فقط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phm-duality",
+      "lessonId": "les-phm-duality",
+      "topicId": "top-phys-modern",
+      "subjectId": "subj-physics",
+      "title": "اختبار: الطبيعة المزدوجة وفرضية دي برولي",
+      "questions": [
+        {
+          "id": "phm499-duality-1",
+          "type": "mcq",
+          "body": "الطول الموجي المصاحب لجسيم يتناسب عكسيًا مع:",
+          "choices": [
+            "كتلته فقط",
+            "شحنته",
+            "زخمه",
+            "لونه"
+          ],
+          "answer": 2,
+          "explain": "من العلاقة λ = h/p يتناسب عكسيًا مع الزخم.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-duality-2",
+          "type": "mcq",
+          "body": "الظاهرة التي تظهر الطبيعة الجسيمية للضوء:",
+          "choices": [
+            "الحيود",
+            "التداخل",
+            "الانكسار",
+            "الكهروضوئية"
+          ],
+          "answer": 3,
+          "explain": "الفوتون يحرر إلكترونًا واحدًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-duality-3",
+          "type": "mcq",
+          "body": "الظاهرة التي تظهر الطبيعة الموجية للضوء:",
+          "choices": [
+            "الحيود",
+            "الكهروضوئية",
+            "الجسم الأسود",
+            "اقتران الشغل"
+          ],
+          "answer": 0,
+          "explain": "الحيود سلوك موجي.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-duality-4",
+          "type": "tf",
+          "body": "للإلكترونات خواص موجية تصاحب حركتها.",
+          "answer": true,
+          "explain": "تثبته تجارب حيود الإلكترونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-duality-5",
+          "type": "tf",
+          "body": "إذا زاد زخم الجسيم زاد طوله الموجي المصاحب.",
+          "answer": false,
+          "explain": "العلاقة عكسية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phm-uncertainty",
+      "lessonId": "les-phm-uncertainty",
+      "topicId": "top-phys-modern",
+      "subjectId": "subj-physics",
+      "title": "اختبار: مبدأ اللايقين لهايزنبرغ",
+      "questions": [
+        {
+          "id": "phm499-uncertainty-1",
+          "type": "mcq",
+          "body": "ينص مبدأ اللايقين على استحالة قياس بدقة تامة:",
+          "choices": [
+            "الكتلة والشحنة",
+            "الموقع والزخم معًا",
+            "الحجم والكثافة",
+            "الزمن فقط"
+          ],
+          "answer": 1,
+          "explain": "مبدأ هايزنبرغ.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-uncertainty-2",
+          "type": "mcq",
+          "body": "تحسين دقة قياس الموقع يؤدي إلى:",
+          "choices": [
+            "زيادة دقة الزخم",
+            "لا أثر",
+            "نقص دقة قياس الزخم",
+            "توقف الجسيم"
+          ],
+          "answer": 2,
+          "explain": "العلاقة تعويضية.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-uncertainty-3",
+          "type": "mcq",
+          "body": "سبب اللايقين:",
+          "choices": [
+            "عطل الأجهزة",
+            "ضعف الضوء",
+            "اهتزاز الأرض",
+            "خاصية طبيعية للجسيمات"
+          ],
+          "answer": 3,
+          "explain": "ليست قيودًا تقنية.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-uncertainty-4",
+          "type": "tf",
+          "body": "اللايقين خاصية في الطبيعة وليست عيبًا في أجهزة القياس.",
+          "answer": true,
+          "explain": "يظهر على المستوى الذري.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-uncertainty-5",
+          "type": "tf",
+          "body": "يمكن قياس موقع الإلكترون وزخمه معًا بدقة لا نهائية.",
+          "answer": false,
+          "explain": "يمنع ذلك مبدأ اللايقين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phm-bohr",
+      "lessonId": "les-phm-bohr",
+      "topicId": "top-phys-modern",
+      "subjectId": "subj-physics",
+      "title": "اختبار: نموذج بور والطيف الذري",
+      "questions": [
+        {
+          "id": "phm499-bohr-1",
+          "type": "mcq",
+          "body": "الانتقالات إلى المستوى n=1 تسمى سلسلة:",
+          "choices": [
+            "ليمان",
+            "بالمر",
+            "باشن",
+            "براكت"
+          ],
+          "answer": 0,
+          "explain": "تقع في فوق البنفسجية.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-bohr-2",
+          "type": "mcq",
+          "body": "طاقة المستوى n=2 في الهيدروجين:",
+          "choices": [
+            "-13.6 eV",
+            "-3.4 eV",
+            "-1.5 eV",
+            "0 eV"
+          ],
+          "answer": 1,
+          "explain": "-13.6 مقسومة على 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-bohr-3",
+          "type": "mcq",
+          "body": "الانتقالات إلى n=3 تقع في منطقة:",
+          "choices": [
+            "فوق البنفسجية",
+            "المرئية",
+            "تحت الحمراء",
+            "الأشعة السينية"
+          ],
+          "answer": 2,
+          "explain": "هذه سلسلة باشن.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-bohr-4",
+          "type": "tf",
+          "body": "يشع الإلكترون فوتونًا عند انتقاله من مدار أعلى إلى مدار أدنى.",
+          "answer": true,
+          "explain": "يفقد فرق الطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-bohr-5",
+          "type": "tf",
+          "body": "تقع سلسلة بالمر في منطقة الأشعة تحت الحمراء.",
+          "answer": false,
+          "explain": "تقع في المنطقة المرئية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phm-nucleus",
+      "lessonId": "les-phm-nucleus",
+      "topicId": "top-phys-modern",
+      "subjectId": "subj-physics",
+      "title": "اختبار: بنية النواة وطاقة الربط",
+      "questions": [
+        {
+          "id": "phm499-nucleus-1",
+          "type": "mcq",
+          "body": "عدد النيوترونات في نواة A=14 وZ=6:",
+          "choices": [
+            "6",
+            "14",
+            "20",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "14 ناقص 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-nucleus-2",
+          "type": "mcq",
+          "body": "النظائر تتشابه في:",
+          "choices": [
+            "العدد الذري",
+            "العدد الكتلي",
+            "عدد النيوترونات",
+            "الكتلة"
+          ],
+          "answer": 0,
+          "explain": "لها العدد نفسه من البروتونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-nucleus-3",
+          "type": "mcq",
+          "body": "تنتج طاقة الربط عن:",
+          "choices": [
+            "زيادة الكتلة",
+            "نقص الكتلة",
+            "فقدان الشحنة",
+            "سرعة الضوء فقط"
+          ],
+          "answer": 1,
+          "explain": "E = Δm c².",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-nucleus-4",
+          "type": "tf",
+          "body": "كتلة النواة أقل من مجموع كتل نيوكليوناتها منفصلة.",
+          "answer": true,
+          "explain": "الفرق يظهر كطاقة ربط.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-nucleus-5",
+          "type": "tf",
+          "body": "النظائر تختلف في عدد البروتونات.",
+          "answer": false,
+          "explain": "تختلف في عدد النيوترونات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-phm-decay",
+      "lessonId": "les-phm-decay",
+      "topicId": "top-phys-modern",
+      "subjectId": "subj-physics",
+      "title": "اختبار: الإشعاع النووي والاضمحلال",
+      "questions": [
+        {
+          "id": "phm499-decay-1",
+          "type": "mcq",
+          "body": "عند انبعاث جسيم ألفا يقل العدد الكتلي بمقدار:",
+          "choices": [
+            "2",
+            "1",
+            "4",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "ألفا نواة هيليوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-decay-2",
+          "type": "mcq",
+          "body": "بعد ثلاثة أعمار نصف من 80 g يتبقى:",
+          "choices": [
+            "40 g",
+            "20 g",
+            "30 g",
+            "10 g"
+          ],
+          "answer": 3,
+          "explain": "80 مقسومة على 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-decay-3",
+          "type": "mcq",
+          "body": "أشعة غاما:",
+          "choices": [
+            "لا تغير العددين الذري والكتلي",
+            "تغير العدد الذري فقط",
+            "تقلل A بمقدار 4",
+            "تزيد Z بمقدار 1"
+          ],
+          "answer": 0,
+          "explain": "هي فوتونات.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-decay-4",
+          "type": "tf",
+          "body": "في اضمحلال بيتا السالبة يتحول نيوترون إلى بروتون.",
+          "answer": true,
+          "explain": "فيزداد العدد الذري واحدًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "phm499-decay-5",
+          "type": "tf",
+          "body": "عمر النصف يتغير بتغير كمية العينة الابتدائية.",
+          "answer": false,
+          "explain": "هو ثابت للنظير.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
