@@ -282937,6 +282937,274 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-msc-masvs",
+      "lessonId": "les-msc-masvs",
+      "topicId": "top-msc-1",
+      "subjectId": "subj-mobile-sec",
+      "title": "اختبار: معيار OWASP MASVS: مجموعات الضوابط الأمنية",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "MASVS هو:",
+          "choices": [
+            "معيار تحقق من أمن تطبيقات الموبايل",
+            "لغة برمجة",
+            "نظام تشغيل",
+            "متجر تطبيقات"
+          ],
+          "answer": 0,
+          "explain": "من مشروع OWASP.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "مجموعة STORAGE تعالج:",
+          "choices": [
+            "تخزين البيانات الحساسة محلياً",
+            "تصميم الأيقونات",
+            "ألوان الواجهة",
+            "سرعة الشاشة"
+          ],
+          "answer": 0,
+          "explain": "ومنها تسرب البيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "2 من 5 بيانات غير آمنة نسبتها:",
+          "choices": [
+            "40%",
+            "25%",
+            "2%",
+            "52%"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 2 ÷ 5 = 40%.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "يجوز اختبار أمن تطبيق شخص آخر دون إذنه.",
+          "answer": false,
+          "explain": "الاختبار دون إذن غير مشروع.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح MASVS.",
+          "modelAnswer": "تعريف؛ مستخدموه؛ MASTG وMASWE؛ مجموعات؛ STORAGE؛ NETWORK؛ أخرى؛ ممارسات دفاعية؛ مثال 40%؛ تحقق؛ إذن؛ والقاعدة.",
+          "explain": "معيار ومجموعات وإذن.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-msc-practice",
+      "lessonId": "les-msc-practice",
+      "topicId": "top-msc-1",
+      "subjectId": "subj-mobile-sec",
+      "title": "اختبار: ممارسات دفاعية: التخزين والشبكة والمفاتيح",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "أين توضع الأسرار الدائمة غالباً؟",
+          "choices": [
+            "على الخادم",
+            "في ملف التطبيق",
+            "في السجلات",
+            "في الواجهة"
+          ],
+          "answer": 0,
+          "explain": "لأن الحزمة يمكن فحصها.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "تعطيل التحقق من الشهادة في الإنتاج:",
+          "choices": [
+            "يفتح ثغرة ويجب تجنبه",
+            "يحسن الأمان",
+            "لا أثر",
+            "مطلوب دائماً"
+          ],
+          "answer": 0,
+          "explain": "فيضعف توثيق الطرف البعيد.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "رمز عمره 15 دقيقة كم تجديداً في الساعة:",
+          "choices": [
+            "4",
+            "15",
+            "60",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 60 ÷ 15 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "يكفي فرض الصلاحيات في واجهة التطبيق دون الخادم.",
+          "answer": false,
+          "explain": "يجب فرضها على الخادم لأن العميل قابل للتعديل.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح الممارسات الدفاعية لأمن الموبايل.",
+          "modelAnswer": "جهاز غير موثوق؛ تخزين؛ شبكة؛ TLS؛ pinning؛ مصادقة؛ مفاتيح؛ تحديث؛ مثال 4؛ تبليغ؛ محاذير؛ والقاعدة.",
+          "explain": "أسرار وTLS وصلاحيات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ios-swift",
+      "lessonId": "les-ios-swift",
+      "topicId": "top-ios-1",
+      "subjectId": "subj-ios-dev",
+      "title": "اختبار: أساسيات Swift: الاختياريات والبنى والأصناف",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "الاختياري (optional) يعني:",
+          "choices": [
+            "قد توجد قيمة وقد لا توجد",
+            "قيمة ثابتة دائماً",
+            "حلقة",
+            "دالة"
+          ],
+          "answer": 0,
+          "explain": "ويجب التعامل مع الغياب.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "البنى (structs) في Swift:",
+          "choices": [
+            "أنواع قيمة",
+            "أنواع مرجعية دائماً",
+            "لا خصائص لها",
+            "ممنوعة"
+          ],
+          "answer": 0,
+          "explain": "تنسخ عند التمرير.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "توصي الوثائق افتراضياً باستعمال:",
+          "choices": [
+            "البنى",
+            "الأصناف دائماً",
+            "المتغيرات العامة",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "والأصناف عند الحاجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "الفك الإجباري (!) أفضل طريقة آمنة دائماً.",
+          "answer": false,
+          "explain": "قد يسبب انهياراً إن كانت القيمة غائبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح أساسيات Swift.",
+          "modelAnswer": "لغة؛ اختياريات؛ فك آمن؛ بنى وأصناف؛ فرق قيمة ومرجع؛ توصية؛ مثال نسخ؛ let وvar؛ استدلال؛ حساب 50%؛ محاذير؛ والقاعدة.",
+          "explain": "اختياري وبنى وأصناف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ios-swiftui",
+      "lessonId": "les-ios-swiftui",
+      "topicId": "top-ios-1",
+      "subjectId": "subj-ios-dev",
+      "title": "اختبار: SwiftUI: الواجهات والحالة",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "واجهات SwiftUI هي:",
+          "choices": [
+            "أوصاف لحالة الواجهة وأنواع قيمة",
+            "كائنات تتلقى أوامر مدى الحياة",
+            "ملفات صور",
+            "قواعد بيانات"
+          ],
+          "answer": 0,
+          "explain": "وفق مادة Apple.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "@State تستعمل لحالة:",
+          "choices": [
+            "تملكها الواجهة نفسها",
+            "لا تتغير",
+            "خاصة بالخادم",
+            "مخزنة في الصور"
+          ],
+          "answer": 0,
+          "explain": "ويدار عمرها بعمر الواجهة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "عند تغير الحالة تقوم SwiftUI بـ:",
+          "choices": [
+            "إعادة حساب الأجزاء المرتبطة وتحديثها",
+            "إغلاق التطبيق",
+            "حذف الحالة",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "فيتحدث العرض.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "ترتيب المعدلات (modifiers) لا يؤثر أبداً في الناتج.",
+          "answer": false,
+          "explain": "ترتيبها قد يغير الناتج.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح SwiftUI والحالة.",
+          "modelAnswer": "تصريحي؛ أوصاف؛ أنواع قيمة؛ حالة؛ @State؛ binding؛ مثال عداد؛ تركيب؛ modifiers؛ قوائم 16%؛ وصول؛ preview؛ محاذير؛ والقاعدة.",
+          "explain": "حالة وواجهة وتحديث.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
