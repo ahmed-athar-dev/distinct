@@ -309802,6 +309802,408 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-twjd-tools",
+      "lessonId": "les-twjd-tools",
+      "topicId": "top-twjd-basics",
+      "subjectId": "subj-twj-inddraw",
+      "title": "اختبار: أدوات الرسم وأنواع الخطوط",
+      "questions": [
+        {
+          "id": "twd491-tools-1",
+          "type": "mcq",
+          "body": "الحدود المخفية تمثل بخط:",
+          "choices": [
+            "متقطع رفيع",
+            "متصل سميك",
+            "محوري",
+            "متعرج"
+          ],
+          "answer": 0,
+          "explain": "المتقطع يدل على ما لا يرى.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-tools-2",
+          "type": "mcq",
+          "body": "الأداة المناسبة لرسم دائرة:",
+          "choices": [
+            "المسطرة",
+            "الفرجار",
+            "الممحاة",
+            "المبراة"
+          ],
+          "answer": 1,
+          "explain": "الفرجار يرسم الأقواس.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-tools-3",
+          "type": "mcq",
+          "body": "الخط المحوري يتكون من:",
+          "choices": [
+            "شرطات فقط",
+            "خط متعرج",
+            "نقطة وشرطة",
+            "نقاط فقط"
+          ],
+          "answer": 2,
+          "explain": "يمثل محاور التماثل.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-tools-4",
+          "type": "tf",
+          "body": "الخط المتصل السميك للحدود المرئية.",
+          "answer": true,
+          "explain": "هو خط الإطار الرئيس.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-tools-5",
+          "type": "tf",
+          "body": "يرسم الخط المحوري بخط متصل سميك.",
+          "answer": false,
+          "explain": "يرسم بنقطة وشرطة رفيعة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjd-scale",
+      "lessonId": "les-twjd-scale",
+      "topicId": "top-twjd-basics",
+      "subjectId": "subj-twj-inddraw",
+      "title": "اختبار: مقياس الرسم والأبعاد",
+      "questions": [
+        {
+          "id": "twd491-scale-1",
+          "type": "mcq",
+          "body": "طول حقيقي 100 مم بمقياس 1:2 يرسم:",
+          "choices": [
+            "200 مم",
+            "100 مم",
+            "10 مم",
+            "50 مم"
+          ],
+          "answer": 3,
+          "explain": "الطول الحقيقي مقسوم على اثنين.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-scale-2",
+          "type": "mcq",
+          "body": "المقياس 2:1 يعني:",
+          "choices": [
+            "تكبير",
+            "تصغير",
+            "حجم طبيعي",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "الرسم ضعف الحقيقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-scale-3",
+          "type": "mcq",
+          "body": "تكتب الأبعاد على الرسم:",
+          "choices": [
+            "المصغرة دائمًا",
+            "الحقيقية",
+            "المكبرة دائمًا",
+            "بلا أرقام"
+          ],
+          "answer": 1,
+          "explain": "الأرقام تدل على الواقع.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-scale-4",
+          "type": "tf",
+          "body": "المقياس 1:1 يعني الحجم الطبيعي.",
+          "answer": true,
+          "explain": "الرسم مساوٍ للحقيقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-scale-5",
+          "type": "tf",
+          "body": "تتغير الأبعاد المكتوبة بتغير مقياس الرسم.",
+          "answer": false,
+          "explain": "تكتب الأبعاد الحقيقية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjd-projection",
+      "lessonId": "les-twjd-projection",
+      "topicId": "top-twjd-basics",
+      "subjectId": "subj-twj-inddraw",
+      "title": "اختبار: الإسقاط المتعامد والمناظر",
+      "questions": [
+        {
+          "id": "twd491-projection-1",
+          "type": "mcq",
+          "body": "المنظر الأمامي يظهر:",
+          "choices": [
+            "الطول والعرض",
+            "العرض والارتفاع",
+            "الطول والارتفاع",
+            "لا بعد"
+          ],
+          "answer": 2,
+          "explain": "هذا تعريفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-projection-2",
+          "type": "mcq",
+          "body": "المنظر العلوي يظهر:",
+          "choices": [
+            "الطول والارتفاع",
+            "العرض والارتفاع",
+            "الارتفاع فقط",
+            "الطول والعرض"
+          ],
+          "answer": 3,
+          "explain": "ننظر للجسم من الأعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-projection-3",
+          "type": "mcq",
+          "body": "الأجزاء المخفية تظهر بخط:",
+          "choices": [
+            "متقطع",
+            "سميك",
+            "محوري",
+            "متعرج"
+          ],
+          "answer": 0,
+          "explain": "المتقطع للمخفي.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-projection-4",
+          "type": "tf",
+          "body": "يكفي أحيانًا منظران لجسم بسيط.",
+          "answer": true,
+          "explain": "إذا وصفا الشكل كاملًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-projection-5",
+          "type": "tf",
+          "body": "المنظر الجانبي يظهر الطول فقط.",
+          "answer": false,
+          "explain": "يظهر العرض والارتفاع.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjd-iso",
+      "lessonId": "les-twjd-iso",
+      "topicId": "top-twjd-basics",
+      "subjectId": "subj-twj-inddraw",
+      "title": "اختبار: الرسم المجسم الأيزومتري",
+      "questions": [
+        {
+          "id": "twd491-iso-1",
+          "type": "mcq",
+          "body": "الزاوية بين المحاور الأيزومترية:",
+          "choices": [
+            "90 درجة",
+            "120 درجة",
+            "45 درجة",
+            "60 درجة"
+          ],
+          "answer": 1,
+          "explain": "تتوزع على 360.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-iso-2",
+          "type": "mcq",
+          "body": "نبدأ الرسم المجسم بـ:",
+          "choices": [
+            "التظليل",
+            "الأبعاد",
+            "صندوق إحاطة",
+            "الألوان"
+          ],
+          "answer": 2,
+          "explain": "يسهل رسم الأجزاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-iso-3",
+          "type": "mcq",
+          "body": "المحور الرأسي في الأيزومتري:",
+          "choices": [
+            "مائل",
+            "منحنٍ",
+            "أفقي",
+            "عمودي"
+          ],
+          "answer": 3,
+          "explain": "يبقى رأسيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-iso-4",
+          "type": "tf",
+          "body": "تقاس الأطوال على المحاور بمقياس واحد.",
+          "answer": true,
+          "explain": "ولهذا سمي أيزومتريًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-iso-5",
+          "type": "tf",
+          "body": "الأيزومتري يظهر الجسم في ثلاثة رسوم منفصلة.",
+          "answer": false,
+          "explain": "يظهر في رسم واحد.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjd-section",
+      "lessonId": "les-twjd-section",
+      "topicId": "top-twjd-basics",
+      "subjectId": "subj-twj-inddraw",
+      "title": "اختبار: القطاعات والتهشير",
+      "questions": [
+        {
+          "id": "twd491-section-1",
+          "type": "mcq",
+          "body": "يظهر القطاع:",
+          "choices": [
+            "التفاصيل الداخلية",
+            "الألوان",
+            "الأسعار",
+            "الاسم"
+          ],
+          "answer": 0,
+          "explain": "يكشف ما بالداخل.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-section-2",
+          "type": "mcq",
+          "body": "خطوط التهشير تميل بزاوية:",
+          "choices": [
+            "90 درجة",
+            "45 درجة",
+            "10 درجات",
+            "0 درجة"
+          ],
+          "answer": 1,
+          "explain": "زاوية معيارية.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-section-3",
+          "type": "mcq",
+          "body": "الثقب في القطاع:",
+          "choices": [
+            "يهشر بكثافة",
+            "يلون",
+            "لا يهشر",
+            "يمحى"
+          ],
+          "answer": 2,
+          "explain": "لأنه فراغ.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-section-4",
+          "type": "tf",
+          "body": "القطاع يقلل الحاجة إلى الخطوط المتقطعة.",
+          "answer": true,
+          "explain": "لأنه يظهر الداخل.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-section-5",
+          "type": "tf",
+          "body": "تهشر الفراغات داخل القطاع.",
+          "answer": false,
+          "explain": "الفراغات لا تهشر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-twjd-cad",
+      "lessonId": "les-twjd-cad",
+      "topicId": "top-twjd-basics",
+      "subjectId": "subj-twj-inddraw",
+      "title": "اختبار: الرسم بمساعدة الحاسوب (CAD)",
+      "questions": [
+        {
+          "id": "twd491-cad-1",
+          "type": "mcq",
+          "body": "من مزايا CAD:",
+          "choices": [
+            "عدم الدقة",
+            "صعوبة الطباعة",
+            "بطء شديد",
+            "سهولة التعديل والحفظ"
+          ],
+          "answer": 3,
+          "explain": "مزايا واضحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-cad-2",
+          "type": "mcq",
+          "body": "تفيد الطبقات في:",
+          "choices": [
+            "تنظيم عناصر الرسم",
+            "الطباعة فقط",
+            "تلوين الورقة",
+            "مسح الأوامر"
+          ],
+          "answer": 0,
+          "explain": "لكل نوع خطوط طبقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-cad-3",
+          "type": "mcq",
+          "body": "الاختصار CAD يعني:",
+          "choices": [
+            "كتابة بالقلم",
+            "تصميم بمساعدة الحاسوب",
+            "حفظ بيانات",
+            "إدارة المبيعات"
+          ],
+          "answer": 1,
+          "explain": "اسمه الكامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-cad-4",
+          "type": "tf",
+          "body": "CAD لا يتطلب معرفة أسس الرسم.",
+          "answer": false,
+          "explain": "المعرفة الأساسية ضرورية.",
+          "difficulty": 1
+        },
+        {
+          "id": "twd491-cad-5",
+          "type": "tf",
+          "body": "يمكن رسم مجسمات ثلاثية الأبعاد بـ CAD.",
+          "answer": true,
+          "explain": "برامج CAD تدعم ذلك.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
