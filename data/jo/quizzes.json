@@ -34691,6 +34691,655 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-es-ma13-integ-special",
+      "lessonId": "jo-les-ma13-integ-special",
+      "topicId": "jo-top-ma12-s2-u5",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: تكامل اقترانات خاصة",
+      "questions": [
+        {
+          "id": "jqma13n1",
+          "type": "mcq",
+          "body": "∫x³dx =",
+          "choices": [
+            "x⁴ + C",
+            "3x² + C",
+            "x⁴/4 + C",
+            "x²/2 + C"
+          ],
+          "answer": 2,
+          "explain": "قاعدة القوة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13n2",
+          "type": "mcq",
+          "body": "∫(1/x)dx =",
+          "choices": [
+            "eˣ + C",
+            "ln|x| + C",
+            "−1/x + C",
+            "1/x² + C"
+          ],
+          "answer": 1,
+          "explain": "تكامل 1/x.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13n3",
+          "type": "mcq",
+          "body": "∫₀² 2x dx =",
+          "choices": [
+            "4",
+            "2",
+            "0",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "x² من 0 إلى 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13n4",
+          "type": "tf",
+          "body": "عند التكامل غير المحدود يضاف ثابت C.",
+          "answer": true,
+          "explain": "لأن مشتقة الثابت صفر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-integ-subst",
+      "lessonId": "jo-les-ma13-integ-subst",
+      "topicId": "jo-top-ma12-s2-u5",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: التكامل بالتعويض",
+      "questions": [
+        {
+          "id": "jqma13o1",
+          "type": "mcq",
+          "body": "في ∫2x cos(x²)dx نفرض u =",
+          "choices": [
+            "x²",
+            "cos x",
+            "2x",
+            "x"
+          ],
+          "answer": 0,
+          "explain": "الاقتران الداخلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13o2",
+          "type": "mcq",
+          "body": "∫2x(x²+1)³dx =",
+          "choices": [
+            "(x²+1)⁴ + C",
+            "2(x²+1)³ + C",
+            "(x²+1)⁴/4 + C",
+            "x⁸/4 + C"
+          ],
+          "answer": 2,
+          "explain": "الحساب: u⁴/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13o3",
+          "type": "mcq",
+          "body": "عند التكامل المحدود بالتعويض يمكن:",
+          "choices": [
+            "وضع C",
+            "تغيير الحدود إلى حدود u",
+            "تجاهل du",
+            "حذف الحدود"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: تغيير الحدود إلى حدود u. خيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13o4",
+          "type": "tf",
+          "body": "نتحقق من الإجابة باشتقاقها.",
+          "answer": true,
+          "explain": "مشتقة الناتج تعطي المكامل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-integ-partial",
+      "lessonId": "jo-les-ma13-integ-partial",
+      "topicId": "jo-top-ma12-s2-u5",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: التكامل بالكسور الجزئية",
+      "questions": [
+        {
+          "id": "jqma13p1",
+          "type": "mcq",
+          "body": "1/((x−1)(x+1)) =",
+          "choices": [
+            "2/(x²−1)",
+            "(x−1)+(x+1)",
+            "1/(x−1) + 1/(x+1)",
+            "(1/2)/(x−1) − (1/2)/(x+1)"
+          ],
+          "answer": 3,
+          "explain": "مجموع جزئي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13p2",
+          "type": "mcq",
+          "body": "∫3/(x−2)dx =",
+          "choices": [
+            "ln|3x−2| + C",
+            "−3/(x−2)² + C",
+            "3 ln|x−2| + C",
+            "3/(x−2)² + C"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 3 ln|x−2| + C. لوغاريتم.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13p3",
+          "type": "mcq",
+          "body": "إذا كانت درجة البسط أكبر من أو تساوي المقام:",
+          "choices": [
+            "نقسم أولا",
+            "نتجاهل البسط",
+            "نحذف المقام",
+            "نشتق"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: نقسم أولا. قسمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13p4",
+          "type": "tf",
+          "body": "العامل الخطي المكرر (x−a)² يعطي حدين.",
+          "answer": true,
+          "explain": "A/(x−a) + B/(x−a)².",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-integ-parts",
+      "lessonId": "jo-les-ma13-integ-parts",
+      "topicId": "jo-top-ma12-s2-u5",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: التكامل بالأجزاء",
+      "questions": [
+        {
+          "id": "jqma13q1",
+          "type": "mcq",
+          "body": "∫x eˣdx =",
+          "choices": [
+            "x eˣ + C",
+            "eˣ/x + C",
+            "x eˣ − eˣ + C",
+            "x²eˣ/2 + C"
+          ],
+          "answer": 2,
+          "explain": "الحساب: u=x.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13q2",
+          "type": "mcq",
+          "body": "قاعدة الأجزاء:",
+          "choices": [
+            "∫u dv = u/v",
+            "∫u dv = uv + ∫v du",
+            "∫u dv = u′v′",
+            "∫u dv = uv − ∫v du"
+          ],
+          "answer": 3,
+          "explain": "مشتقة الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13q3",
+          "type": "mcq",
+          "body": "في ∫x ln x dx نختار u =",
+          "choices": [
+            "x",
+            "eˣ",
+            "ln x",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "يبسط بالاشتقاق.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13q4",
+          "type": "tf",
+          "body": "قد نطبق التكامل بالأجزاء أكثر من مرة.",
+          "answer": true,
+          "explain": "كما في ∫x²eˣdx.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-integ-area",
+      "lessonId": "jo-les-ma13-integ-area",
+      "topicId": "jo-top-ma12-s2-u5",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: المساحات والحجوم",
+      "questions": [
+        {
+          "id": "jqma13r1",
+          "type": "mcq",
+          "body": "مساحة المنطقة تحت y = x² من 0 إلى 3:",
+          "choices": [
+            "6",
+            "9",
+            "27",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "∫x² = 27/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13r2",
+          "type": "mcq",
+          "body": "حجم دوران y = x من 0 إلى 1 حول المحور x:",
+          "choices": [
+            "π",
+            "π/2",
+            "1/3",
+            "π/3"
+          ],
+          "answer": 3,
+          "explain": "الحساب: π∫x²=π/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13r3",
+          "type": "mcq",
+          "body": "المساحة بين f وg (f ≥ g):",
+          "choices": [
+            "∫(f − g)dx",
+            "∫(f + g)dx",
+            "∫(g − f)dx دائما",
+            "∫fg dx"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: ∫(f − g)dx. الفرق.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13r4",
+          "type": "tf",
+          "body": "عند تغير إشارة الاقتران نقسم الفترة.",
+          "answer": true,
+          "explain": "حتى لا تلغي المساحات بعضها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-integ-de",
+      "lessonId": "jo-les-ma13-integ-de",
+      "topicId": "jo-top-ma12-s2-u5",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: المعادلات التفاضلية",
+      "questions": [
+        {
+          "id": "jqma13s1",
+          "type": "mcq",
+          "body": "حل dy/dt = ky:",
+          "choices": [
+            "y = y₀e^(kt)",
+            "y = kt",
+            "y = ln kt",
+            "y = y₀ + kt"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: y = y₀e^(kt). نمو أسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13s2",
+          "type": "mcq",
+          "body": "رتبة y″ + y = 0:",
+          "choices": [
+            "3",
+            "1",
+            "0",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "أعلى مشتقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13s3",
+          "type": "mcq",
+          "body": "حل dy/dx = 3 مع y(0)=1:",
+          "choices": [
+            "y = 3x + 1",
+            "y = x + 3",
+            "y = 1",
+            "y = 3x"
+          ],
+          "answer": 0,
+          "explain": "ثابت من الشرط.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13s4",
+          "type": "tf",
+          "body": "الحل العام للمعادلة التفاضلية يحوي ثوابت اختيارية.",
+          "answer": true,
+          "explain": "والخاص يحدد الثوابت.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-vec-space",
+      "lessonId": "jo-les-ma13-vec-space",
+      "topicId": "jo-top-ma12-s2-u6",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: المتجهات في الفضاء",
+      "questions": [
+        {
+          "id": "jqma13t1",
+          "type": "mcq",
+          "body": "مقدار ⟨1, 2, 2⟩:",
+          "choices": [
+            "3",
+            "5",
+            "√5",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "√(1+4+4)=3.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13t2",
+          "type": "mcq",
+          "body": "AB حيث A(1,2,3) وB(4,6,8):",
+          "choices": [
+            "⟨3,4,5⟩",
+            "⟨−3,−4,−5⟩",
+            "⟨3,4,11⟩",
+            "⟨5,8,11⟩"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: ⟨3,4,5⟩. B − A.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13t3",
+          "type": "mcq",
+          "body": "متجه الوحدة في اتجاه v:",
+          "choices": [
+            "|v|",
+            "v/|v|",
+            "−v",
+            "v·|v|"
+          ],
+          "answer": 1,
+          "explain": "قسمة على المقدار.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13t4",
+          "type": "tf",
+          "body": "يتوازى متجهان إذا كان أحدهما مضاعفا للآخر.",
+          "answer": true,
+          "explain": "الحساب: v = k w.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-vec-lines",
+      "lessonId": "jo-les-ma13-vec-lines",
+      "topicId": "jo-top-ma12-s2-u6",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: المستقيمات في الفضاء",
+      "questions": [
+        {
+          "id": "jqma13u1",
+          "type": "mcq",
+          "body": "متجه اتجاه المستقيم المار بـ A(1,1,1) وB(3,2,5):",
+          "choices": [
+            "⟨4,3,6⟩",
+            "⟨−2,−1,4⟩",
+            "⟨1,1,1⟩",
+            "⟨2,1,4⟩"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: ⟨2,1,4⟩. B−A.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13u2",
+          "type": "mcq",
+          "body": "المستقيمان اللذان لا يتقاطعان ولا يتوازيان:",
+          "choices": [
+            "متخالفان",
+            "متعامدان فقط",
+            "متماثلان",
+            "متطابقان"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: متخالفان. skew.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13u3",
+          "type": "mcq",
+          "body": "المعادلة r = r₀ + t d تسمى:",
+          "choices": [
+            "قطعية",
+            "لوغاريتمية",
+            "متجهية",
+            "تربيعية"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: متجهية. متجهية.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13u4",
+          "type": "tf",
+          "body": "المستقيم يتحدد بنقطة عليه ومتجه اتجاه.",
+          "answer": true,
+          "explain": "عنصران كافيان.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-vec-dot",
+      "lessonId": "jo-les-ma13-vec-dot",
+      "topicId": "jo-top-ma12-s2-u6",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: الضرب القياسي",
+      "questions": [
+        {
+          "id": "jqma13v1",
+          "type": "mcq",
+          "body": "⟨1,2,3⟩·⟨4,−5,2⟩ =",
+          "choices": [
+            "0",
+            "−1",
+            "20",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 4−10+6.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13v2",
+          "type": "mcq",
+          "body": "متجهان متعامدان إذا كان u·v =",
+          "choices": [
+            "1",
+            "|u||v|",
+            "−1",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 0. تعامد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13v3",
+          "type": "mcq",
+          "body": "u·u =",
+          "choices": [
+            "0",
+            "|u|",
+            "2|u|",
+            "|u|²"
+          ],
+          "answer": 3,
+          "explain": "مربع المقدار.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13v4",
+          "type": "tf",
+          "body": "الشغل يحسب بالضرب القياسي للقوة والإزاحة.",
+          "answer": true,
+          "explain": "الحساب: W = F·d.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-stat-geom",
+      "lessonId": "jo-les-ma13-stat-geom",
+      "topicId": "jo-top-ma12-s2-u7",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: التوزيع الهندسي وتوزيع ذي الحدين",
+      "questions": [
+        {
+          "id": "jqma13w1",
+          "type": "mcq",
+          "body": "توقع ذي الحدين:",
+          "choices": [
+            "np",
+            "nq",
+            "p/n",
+            "n/p"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: np. np.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13w2",
+          "type": "mcq",
+          "body": "احتمال صورتين بالضبط من 3 رميات:",
+          "choices": [
+            "3/8",
+            "1/4",
+            "1/2",
+            "1/8"
+          ],
+          "answer": 0,
+          "explain": "الحساب: C(3,2)/8.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13w3",
+          "type": "mcq",
+          "body": "توقع التوزيع الهندسي:",
+          "choices": [
+            "p",
+            "pq",
+            "1/p",
+            "np"
+          ],
+          "answer": 2,
+          "explain": "الحساب: 1/p.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13w4",
+          "type": "tf",
+          "body": "في ذي الحدين تكون المحاولات مستقلة.",
+          "answer": true,
+          "explain": "واحتمال النجاح ثابت.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-es-ma13-stat-normal",
+      "lessonId": "jo-les-ma13-stat-normal",
+      "topicId": "jo-top-ma12-s2-u7",
+      "subjectId": "jo-subj-g12-math",
+      "title": "اختبار: التوزيع الطبيعي",
+      "questions": [
+        {
+          "id": "jqma13x1",
+          "type": "mcq",
+          "body": "Z لـ X=70 عندما μ=50 وσ=10:",
+          "choices": [
+            "7",
+            "0.2",
+            "2",
+            "20"
+          ],
+          "answer": 2,
+          "explain": "(70−50)/10.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13x2",
+          "type": "mcq",
+          "body": "نسبة القيم ضمن σ واحد:",
+          "choices": [
+            "68%",
+            "99.7%",
+            "95%",
+            "50%"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 68%. قاعدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13x3",
+          "type": "mcq",
+          "body": "منحنى التوزيع الطبيعي:",
+          "choices": [
+            "خطي",
+            "متقطع",
+            "متماثل حول المتوسط",
+            "مائل دائما"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: متماثل حول المتوسط. جرسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "jqma13x4",
+          "type": "tf",
+          "body": "المساحة الكلية تحت منحنى التوزيع الطبيعي تساوي 1.",
+          "answer": true,
+          "explain": "احتمال كلي.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
