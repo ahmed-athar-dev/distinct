@@ -195523,6 +195523,2954 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-rad-types",
+      "lessonId": "les-rad-types",
+      "topicId": "top-rad-1",
+      "subjectId": "subj-phys-radio",
+      "title": "اختبار: أنواع الاضمحلال الإشعاعي",
+      "questions": [
+        {
+          "id": "rad11",
+          "type": "mcq",
+          "body": "جسيم ألفا هو:",
+          "choices": [
+            "نواة هيليوم",
+            "إلكترون",
+            "فوتون",
+            "نيوترون"
+          ],
+          "answer": 0,
+          "explain": "موجب الشحنة وثقيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "rad12",
+          "type": "mcq",
+          "body": "أشعة غاما:",
+          "choices": [
+            "غير مشحونة",
+            "موجبة",
+            "سالبة",
+            "نيوترونات"
+          ],
+          "answer": 0,
+          "explain": "إشعاع كهرومغناطيسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "rad13",
+          "type": "tf",
+          "body": "جسيم بيتا في هذا الدرس إلكترون عالي الطاقة.",
+          "answer": true,
+          "explain": "سالب الشحنة وخفيف.",
+          "difficulty": 1
+        },
+        {
+          "id": "rad14",
+          "type": "mcq",
+          "body": "الذي يحرف نحو اللوح السالب في المجال الكهربائي:",
+          "choices": [
+            "ألفا",
+            "بيتا",
+            "غاما",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "لأنه موجب الشحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "rad15",
+          "type": "written",
+          "body": "كيف ميز رذرفورد أنواع الإشعاع؟",
+          "modelAnswer": "بمراقبة انحرافها في مجال كهربائي، فألفا انحرفت قليلاً نحو السالب وبيتا انحرفت كثيراً نحو الموجب وغاما لم تنحرف.",
+          "explain": "بانحرافها في المجال الكهربائي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-rad-halflife",
+      "lessonId": "les-rad-halflife",
+      "topicId": "top-rad-1",
+      "subjectId": "subj-phys-radio",
+      "title": "اختبار: عمر النصف وقانون التحلل",
+      "questions": [
+        {
+          "id": "rad21",
+          "type": "mcq",
+          "body": "الكمية بعد 18 ساعة: N0=800 وT=6 ساعات:",
+          "choices": [
+            "100",
+            "200",
+            "400",
+            "50"
+          ],
+          "answer": 0,
+          "explain": "3 أعمار نصف: 800 ÷ 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "rad22",
+          "type": "mcq",
+          "body": "الكمية بعد 24 ساعة في المثال نفسه:",
+          "choices": [
+            "50",
+            "100",
+            "25",
+            "200"
+          ],
+          "answer": 0,
+          "explain": "4 أعمار نصف: 800 ÷ 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "rad23",
+          "type": "tf",
+          "body": "بعد 6 أعمار نصف يبقى 1/64 من الكمية.",
+          "answer": true,
+          "explain": "(1/2) أس 6 = 1/64.",
+          "difficulty": 1
+        },
+        {
+          "id": "rad24",
+          "type": "mcq",
+          "body": "عدد أعمار النصف n يساوي:",
+          "choices": [
+            "t ÷ T",
+            "t × T",
+            "T ÷ t",
+            "t − T"
+          ],
+          "answer": 0,
+          "explain": "الزمن مقسوماً على عمر النصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "rad25",
+          "type": "written",
+          "body": "ماذا يعني عمر النصف؟",
+          "modelAnswer": "هو الزمن الذي يتحلل فيه نصف الأنوية المشعة الموجودة في العينة، وبعده تبقى نصف الكمية.",
+          "explain": "زمن تحلل النصف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-est-coulomb",
+      "lessonId": "les-est-coulomb",
+      "topicId": "top-est-1",
+      "subjectId": "subj-phys-electrostatics",
+      "title": "اختبار: قانون كولوم",
+      "questions": [
+        {
+          "id": "est11",
+          "type": "mcq",
+          "body": "القوة بين شحنتين 1 ميكروكولوم على بعد 0.3 م (k=9e9):",
+          "choices": [
+            "0.1 نيوتن",
+            "0.9 نيوتن",
+            "0.01 نيوتن",
+            "9 نيوتن"
+          ],
+          "answer": 0,
+          "explain": "9e9 × 1e-12 ÷ 0.09.",
+          "difficulty": 1
+        },
+        {
+          "id": "est12",
+          "type": "mcq",
+          "body": "عند مضاعفة المسافة تصبح القوة:",
+          "choices": [
+            "ربعها",
+            "نصفها",
+            "ضعفها",
+            "نفسها"
+          ],
+          "answer": 0,
+          "explain": "تتناسب مع 1 على r².",
+          "difficulty": 1
+        },
+        {
+          "id": "est13",
+          "type": "tf",
+          "body": "الشحنات المتشابهة تتنافر.",
+          "answer": true,
+          "explain": "والمختلفة تتجاذب.",
+          "difficulty": 1
+        },
+        {
+          "id": "est14",
+          "type": "mcq",
+          "body": "وحدة الشحنة الكهربائية:",
+          "choices": [
+            "الكولوم",
+            "الفولت",
+            "الأوم",
+            "الواط"
+          ],
+          "answer": 0,
+          "explain": "وحدة النظام الدولي.",
+          "difficulty": 1
+        },
+        {
+          "id": "est15",
+          "type": "written",
+          "body": "ماذا يعني أن القوة تتناسب عكسياً مع مربع المسافة؟",
+          "modelAnswer": "يعني أنها تقل بسرعة كلما ابتعدت الشحنتان، فإذا تضاعفت المسافة صارت القوة ربع ما كانت.",
+          "explain": "ضعف المسافة: ربع القوة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-est-field",
+      "lessonId": "les-est-field",
+      "topicId": "top-est-1",
+      "subjectId": "subj-phys-electrostatics",
+      "title": "اختبار: المجال الكهربائي لشحنة نقطية",
+      "questions": [
+        {
+          "id": "est21",
+          "type": "mcq",
+          "body": "المجال لشحنة 2 µC على بعد 3 م:",
+          "choices": [
+            "2000 N/C",
+            "6000 N/C",
+            "18000 N/C",
+            "200 N/C"
+          ],
+          "answer": 0,
+          "explain": "kQ ÷ r² = 18000 ÷ 9.",
+          "difficulty": 1
+        },
+        {
+          "id": "est22",
+          "type": "mcq",
+          "body": "القوة على 5 µC في مجال 2000 N/C:",
+          "choices": [
+            "0.01 نيوتن",
+            "10 نيوتن",
+            "0.4 نيوتن",
+            "2000 نيوتن"
+          ],
+          "answer": 0,
+          "explain": "5e-6 × 2000.",
+          "difficulty": 1
+        },
+        {
+          "id": "est23",
+          "type": "tf",
+          "body": "يتجه المجال بعيداً عن الشحنة الموجبة.",
+          "answer": true,
+          "explain": "اصطلاح اتجاه المجال.",
+          "difficulty": 1
+        },
+        {
+          "id": "est24",
+          "type": "mcq",
+          "body": "وحدة المجال الكهربائي:",
+          "choices": [
+            "نيوتن لكل كولوم",
+            "فولت",
+            "أوم",
+            "جول"
+          ],
+          "answer": 0,
+          "explain": "قوة على وحدة شحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "est25",
+          "type": "written",
+          "body": "ما تعريف المجال الكهربائي عند نقطة؟",
+          "modelAnswer": "هو القوة التي تؤثر في وحدة الشحنة الاختبارية الموجبة الموضوعة عند تلك النقطة.",
+          "explain": "قوة على وحدة شحنة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mag-force",
+      "lessonId": "les-mag-force",
+      "topicId": "top-mag-1",
+      "subjectId": "subj-phys-magnetism",
+      "title": "اختبار: القوة المغناطيسية على سلك يحمل تياراً",
+      "questions": [
+        {
+          "id": "mag11",
+          "type": "mcq",
+          "body": "القوة على سلك 0.2 م وتيار 4 A في مجال 0.5 T عمودي:",
+          "choices": [
+            "0.4 نيوتن",
+            "4 نيوتن",
+            "0.04 نيوتن",
+            "2 نيوتن"
+          ],
+          "answer": 0,
+          "explain": "0.5 × 4 × 0.2.",
+          "difficulty": 1
+        },
+        {
+          "id": "mag12",
+          "type": "mcq",
+          "body": "القوة إذا كان السلك موازياً للمجال:",
+          "choices": [
+            "صفر",
+            "أعظم ما يمكن",
+            "نصف الأعظم",
+            "لا نهاية"
+          ],
+          "answer": 0,
+          "explain": "لأن جيب الصفر صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "mag13",
+          "type": "tf",
+          "body": "تتناسب القوة طردياً مع التيار.",
+          "answer": true,
+          "explain": "القوة F = B I L تتناسب مع I.",
+          "difficulty": 1
+        },
+        {
+          "id": "mag14",
+          "type": "mcq",
+          "body": "وحدة المجال المغناطيسي:",
+          "choices": [
+            "التسلا",
+            "الأوم",
+            "الواط",
+            "الفاراد"
+          ],
+          "answer": 0,
+          "explain": "وحدة النظام الدولي.",
+          "difficulty": 1
+        },
+        {
+          "id": "mag15",
+          "type": "written",
+          "body": "لماذا تنعدم القوة عندما يوازي السلك المجال؟",
+          "modelAnswer": "لأن القوة تتناسب مع جيب الزاوية بين السلك والمجال، وجيب الصفر يساوي صفراً.",
+          "explain": "جيب الزاوية صفر يعطي قوة صفراً.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mag-faraday",
+      "lessonId": "les-mag-faraday",
+      "topicId": "top-mag-1",
+      "subjectId": "subj-phys-magnetism",
+      "title": "اختبار: قانون فارادي للحث الكهرومغناطيسي",
+      "questions": [
+        {
+          "id": "mag21",
+          "type": "mcq",
+          "body": "مقدار القوة الدافعة: N=100، ΔΦ=0.02 Wb، Δt=0.5 ثانية:",
+          "choices": [
+            "4 فولت",
+            "1 فولت",
+            "40 فولت",
+            "0.4 فولت"
+          ],
+          "answer": 0,
+          "explain": "100 × 0.02 ÷ 0.5.",
+          "difficulty": 1
+        },
+        {
+          "id": "mag22",
+          "type": "mcq",
+          "body": "زيادة عدد اللفات مع بقاء الباقي ثابتاً:",
+          "choices": [
+            "تزيد القوة الدافعة",
+            "تنقصها",
+            "لا تغيرها",
+            "تلغيها"
+          ],
+          "answer": 0,
+          "explain": "تتناسب طردياً مع N.",
+          "difficulty": 1
+        },
+        {
+          "id": "mag23",
+          "type": "tf",
+          "body": "الإشارة السالبة تعبر عن قانون لنز.",
+          "answer": true,
+          "explain": "القوة تعاكس التغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "mag24",
+          "type": "mcq",
+          "body": "يتولد التيار الحثي عندما:",
+          "choices": [
+            "يتغير التدفق المغناطيسي",
+            "يثبت التدفق",
+            "ينعدم المجال دائماً",
+            "تكبر المقاومة"
+          ],
+          "answer": 0,
+          "explain": "التغير هو السبب.",
+          "difficulty": 1
+        },
+        {
+          "id": "mag25",
+          "type": "written",
+          "body": "متى تتولد قوة دافعة حثية في ملف؟",
+          "modelAnswer": "عندما يتغير التدفق المغناطيسي الذي يخترق الملف مع الزمن، ولا تتولد إذا بقي التدفق ثابتاً.",
+          "explain": "عند تغير التدفق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cmx-arith",
+      "lessonId": "les-cmx-arith",
+      "topicId": "top-cmx-1",
+      "subjectId": "subj-math-complex-ode",
+      "title": "اختبار: الأعداد المركبة: العمليات والمقياس",
+      "questions": [
+        {
+          "id": "cmx11",
+          "type": "mcq",
+          "body": "(3 + 4i) + (1 − 2i) =",
+          "choices": [
+            "4 + 2i",
+            "4 + 6i",
+            "2 + 6i",
+            "3 + 2i"
+          ],
+          "answer": 0,
+          "explain": "نجمع الحقيقيين والتخيليين.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmx12",
+          "type": "mcq",
+          "body": "(3 + 4i)(1 − 2i) =",
+          "choices": [
+            "11 − 2i",
+            "3 − 8i",
+            "11 + 2i",
+            "−5 − 2i"
+          ],
+          "answer": 0,
+          "explain": "3 − 6i + 4i + 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmx13",
+          "type": "tf",
+          "body": "مقياس 3 + 4i يساوي 5.",
+          "answer": true,
+          "explain": "الجذر التربيعي لـ 9 + 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmx14",
+          "type": "mcq",
+          "body": "i² يساوي:",
+          "choices": [
+            "−1",
+            "1",
+            "0",
+            "i"
+          ],
+          "answer": 0,
+          "explain": "تعريف الوحدة التخيلية.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmx15",
+          "type": "written",
+          "body": "كيف نقسم عددين مركبين؟",
+          "modelAnswer": "نضرب البسط والمقام في مرافق المقام فيصير المقام عدداً حقيقياً، ثم نبسط الناتج.",
+          "explain": "نضرب في المرافق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cmx-ode",
+      "lessonId": "les-cmx-ode",
+      "topicId": "top-cmx-1",
+      "subjectId": "subj-math-complex-ode",
+      "title": "اختبار: المعادلة التفاضلية y′ = ky وحلها",
+      "questions": [
+        {
+          "id": "cmx21",
+          "type": "mcq",
+          "body": "حل y′ = 2y مع y(0) = 3:",
+          "choices": [
+            "y = 3e^(2x)",
+            "y = 2e^(3x)",
+            "y = 3 + 2x",
+            "y = e^(6x)"
+          ],
+          "answer": 0,
+          "explain": "A = 3 وk = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmx22",
+          "type": "mcq",
+          "body": "قيمة y(1) في هذا الحل نحو:",
+          "choices": [
+            "22.17",
+            "6",
+            "9",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "3 ضرب e تربيع يساوي نحو 22.17.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmx23",
+          "type": "tf",
+          "body": "إذا كانت k سالبة فالدالة تتناقص أسياً.",
+          "answer": true,
+          "explain": "الأس kx سالب فتنقص القيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmx24",
+          "type": "mcq",
+          "body": "الطريقة المستعملة لحل y′ = ky:",
+          "choices": [
+            "فصل المتغيرات",
+            "التعويض المثلثي",
+            "الكسور الجزئية",
+            "المصفوفات"
+          ],
+          "answer": 0,
+          "explain": "نضع y في طرف وx في طرف.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmx25",
+          "type": "written",
+          "body": "ما معنى أن dy/dx = ky؟",
+          "modelAnswer": "معناه أن معدل تغير الدالة يتناسب مع قيمتها، فكلما كبرت قيمتها زاد معدل نموها أو تناقصها.",
+          "explain": "المعدل يتناسب مع القيمة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-nth-gcd",
+      "lessonId": "les-nth-gcd",
+      "topicId": "top-nth-1",
+      "subjectId": "subj-math-numtheory",
+      "title": "اختبار: القاسم المشترك الأكبر وخوارزمية إقليدس",
+      "questions": [
+        {
+          "id": "nth11",
+          "type": "mcq",
+          "body": "gcd(84, 36) =",
+          "choices": [
+            "12",
+            "6",
+            "36",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "الباقي الأخير غير الصفري.",
+          "difficulty": 1
+        },
+        {
+          "id": "nth12",
+          "type": "mcq",
+          "body": "المضاعف المشترك الأصغر للعددين 84 و36:",
+          "choices": [
+            "252",
+            "3024",
+            "12",
+            "126"
+          ],
+          "answer": 0,
+          "explain": "84 × 36 ÷ 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "nth13",
+          "type": "tf",
+          "body": "العدد 2 عدد أولي.",
+          "answer": true,
+          "explain": "قاسماه 1 ونفسه.",
+          "difficulty": 1
+        },
+        {
+          "id": "nth14",
+          "type": "mcq",
+          "body": "عدد الأعداد الأولية أقل من 30:",
+          "choices": [
+            "10",
+            "9",
+            "11",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "من 2 إلى 29.",
+          "difficulty": 1
+        },
+        {
+          "id": "nth15",
+          "type": "written",
+          "body": "كيف تعمل خوارزمية إقليدس؟",
+          "modelAnswer": "نستبدل العددين بالعدد الأصغر وباقي القسمة ونكرر حتى يصير الباقي صفراً، فيكون آخر باقٍ غير صفري هو القاسم الأكبر.",
+          "explain": "تكرار القسمة حتى الباقي صفر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-nth-mod",
+      "lessonId": "les-nth-mod",
+      "topicId": "top-nth-1",
+      "subjectId": "subj-math-numtheory",
+      "title": "اختبار: الحساب النمطي (البواقي)",
+      "questions": [
+        {
+          "id": "nth21",
+          "type": "mcq",
+          "body": "17 mod 5 =",
+          "choices": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "17 = 3×5 + 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "nth22",
+          "type": "mcq",
+          "body": "100 mod 7 =",
+          "choices": [
+            "2",
+            "1",
+            "3",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "100 = 14×7 + 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "nth23",
+          "type": "tf",
+          "body": "(23 + 19) mod 7 يساوي 0.",
+          "answer": true,
+          "explain": "42 يقبل القسمة على 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "nth24",
+          "type": "mcq",
+          "body": "باقي 3⁴ على 5:",
+          "choices": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "81 = 16×5 + 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "nth25",
+          "type": "written",
+          "body": "ما فائدة الحساب النمطي في تحديد أيام الأسبوع؟",
+          "modelAnswer": "لأن الأيام تتكرر كل سبعة أيام، فنأخذ باقي عدد الأيام على 7 لنعرف كم يوماً نعد من اليوم الحالي.",
+          "explain": "دورة سبعة أيام.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-js-basics",
+      "lessonId": "les-js-basics",
+      "topicId": "top-js-1",
+      "subjectId": "subj-cs-javascript",
+      "title": "اختبار: المتغيرات والأنواع والمصفوفات",
+      "questions": [
+        {
+          "id": "js11",
+          "type": "mcq",
+          "body": "ناتج \"5\" + 3 في JavaScript:",
+          "choices": [
+            "\"53\"",
+            "8",
+            "2",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "الجمع مع نص يدمج.",
+          "difficulty": 1
+        },
+        {
+          "id": "js12",
+          "type": "mcq",
+          "body": "ناتج 5 === \"5\":",
+          "choices": [
+            "false",
+            "true",
+            "5",
+            "undefined"
+          ],
+          "answer": 0,
+          "explain": "النوع مختلف.",
+          "difficulty": 1
+        },
+        {
+          "id": "js13",
+          "type": "tf",
+          "body": "فهرس أول عنصر في المصفوفة هو 0.",
+          "answer": true,
+          "explain": "العد يبدأ من الصفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "js14",
+          "type": "mcq",
+          "body": "الكلمة المناسبة لقيمة لا تتغير:",
+          "choices": [
+            "const",
+            "let",
+            "var فقط",
+            "typeof"
+          ],
+          "answer": 0,
+          "explain": "const للقيم الثابتة التي لا تعاد.",
+          "difficulty": 1
+        },
+        {
+          "id": "js15",
+          "type": "written",
+          "body": "ما الفرق بين == و===؟",
+          "modelAnswer": "المعامل === يقارن القيمة والنوع معاً بلا تحويل، أما == فيحاول تحويل النوع قبل المقارنة.",
+          "explain": "=== بلا تحويل نوع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-js-dom",
+      "lessonId": "les-js-dom",
+      "topicId": "top-js-1",
+      "subjectId": "subj-cs-javascript",
+      "title": "اختبار: الدوال ونموذج DOM والأحداث",
+      "questions": [
+        {
+          "id": "js21",
+          "type": "mcq",
+          "body": "ناتج area(4, 3):",
+          "choices": [
+            "12",
+            "7",
+            "43",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "الدالة تعيد w × h أي 4 × 3 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "js22",
+          "type": "mcq",
+          "body": "الدالة التي تربط معالجاً بحدث:",
+          "choices": [
+            "addEventListener",
+            "getElementById",
+            "typeof",
+            "map"
+          ],
+          "answer": 0,
+          "explain": "تربط دالة بحدث.",
+          "difficulty": 1
+        },
+        {
+          "id": "js23",
+          "type": "tf",
+          "body": "DOM تمثيل للصفحة على شكل شجرة عقد.",
+          "answer": true,
+          "explain": "تقرأ وتعدل بالبرنامج.",
+          "difficulty": 1
+        },
+        {
+          "id": "js24",
+          "type": "mcq",
+          "body": "الخاصية التي تقرأ نص عنصر:",
+          "choices": [
+            "textContent",
+            "length",
+            "typeof",
+            "id فقط"
+          ],
+          "answer": 0,
+          "explain": "تقرأ وتكتب النص.",
+          "difficulty": 1
+        },
+        {
+          "id": "js25",
+          "type": "written",
+          "body": "ما فائدة نموذج DOM لمبرمج الويب؟",
+          "modelAnswer": "يتيح للبرنامج قراءة عناصر الصفحة وتعديلها والاستجابة لأحداث المستخدم، فتصبح الصفحة تفاعلية.",
+          "explain": "يجعل الصفحة تفاعلية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-jsn-json",
+      "lessonId": "les-jsn-json",
+      "topicId": "top-jsn-1",
+      "subjectId": "subj-cs-json-responsive",
+      "title": "اختبار: صيغة JSON وقراءتها وكتابتها",
+      "questions": [
+        {
+          "id": "jsn11",
+          "type": "mcq",
+          "body": "ما ناتج age + 1 بعد parse لنص فيه age يساوي 20؟",
+          "choices": [
+            "21",
+            "201",
+            "20",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "العدد 20 زائد 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "jsn12",
+          "type": "mcq",
+          "body": "علامات التنصيص المقبولة للمفاتيح في JSON:",
+          "choices": [
+            "المزدوجة",
+            "المفردة",
+            "لا علامات",
+            "الخلفية"
+          ],
+          "answer": 0,
+          "explain": "المفردة تسبب SyntaxError.",
+          "difficulty": 1
+        },
+        {
+          "id": "jsn13",
+          "type": "tf",
+          "body": "تحذف stringify الخاصية التي قيمتها undefined.",
+          "answer": true,
+          "explain": "لا تظهر في النص الناتج.",
+          "difficulty": 1
+        },
+        {
+          "id": "jsn14",
+          "type": "mcq",
+          "body": "الدالة التي تحول نص JSON إلى كائن:",
+          "choices": [
+            "JSON.parse",
+            "JSON.stringify",
+            "typeof",
+            "map"
+          ],
+          "answer": 0,
+          "explain": "parse تفك النص.",
+          "difficulty": 1
+        },
+        {
+          "id": "jsn15",
+          "type": "written",
+          "body": "متى نستخدم JSON.stringify؟",
+          "modelAnswer": "عندما نريد تحويل كائن أو مصفوفة في البرنامج إلى نص لإرساله أو تخزينه.",
+          "explain": "لإرسال البيانات أو تخزينها.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-jsn-resp",
+      "lessonId": "les-jsn-resp",
+      "topicId": "top-jsn-1",
+      "subjectId": "subj-cs-json-responsive",
+      "title": "اختبار: التصميم المتجاوب واستعلامات الوسائط",
+      "questions": [
+        {
+          "id": "jsn21",
+          "type": "mcq",
+          "body": "القاعدة @media (max-width: 600px) تطبق على:",
+          "choices": [
+            "شاشات عرضها 600 بكسل فأقل",
+            "شاشات أكبر من 600 فقط",
+            "كل الأجهزة دائماً",
+            "الطابعات فقط"
+          ],
+          "answer": 0,
+          "explain": "max-width أقصى عرض.",
+          "difficulty": 1
+        },
+        {
+          "id": "jsn22",
+          "type": "mcq",
+          "body": "الهدف من التصميم المتجاوب:",
+          "choices": [
+            "عمل الصفحة على أحجام شاشات مختلفة",
+            "زيادة الحجم دائماً",
+            "حذف الصور",
+            "منع الهاتف"
+          ],
+          "answer": 0,
+          "explain": "تكيف مع الشاشة.",
+          "difficulty": 1
+        },
+        {
+          "id": "jsn23",
+          "type": "tf",
+          "body": "يستحسن اختبار الصفحة على أكثر من حجم شاشة.",
+          "answer": true,
+          "explain": "لضمان العمل الجيد.",
+          "difficulty": 1
+        },
+        {
+          "id": "jsn24",
+          "type": "mcq",
+          "body": "استعلام الوسائط يضعه المطور في:",
+          "choices": [
+            "ملف CSS",
+            "قاعدة بيانات",
+            "نظام التشغيل",
+            "الشبكة"
+          ],
+          "answer": 0,
+          "explain": "قاعدة من قواعد CSS.",
+          "difficulty": 1
+        },
+        {
+          "id": "jsn25",
+          "type": "written",
+          "body": "لماذا نستعمل استعلامات الوسائط؟",
+          "modelAnswer": "لنطبق أنماطاً مختلفة بحسب خصائص الشاشة مثل العرض، فتبدو الصفحة مناسبة على الهاتف والحاسوب.",
+          "explain": "أنماط مختلفة بحسب الشاشة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-sht-sizes",
+      "lessonId": "les-sht-sizes",
+      "topicId": "top-sht-1",
+      "subjectId": "subj-mm-shots",
+      "title": "اختبار: أحجام اللقطات ووظائفها",
+      "questions": [
+        {
+          "id": "sht11",
+          "type": "mcq",
+          "body": "اللقطة التي تقدم المكان وسياق المشهد:",
+          "choices": [
+            "التأسيسية",
+            "القريبة جداً",
+            "المتوسطة فقط",
+            "لقطة الصوت"
+          ],
+          "answer": 0,
+          "explain": "تعرض الموقع.",
+          "difficulty": 1
+        },
+        {
+          "id": "sht12",
+          "type": "mcq",
+          "body": "لإبراز انفعال الوجه تناسب غالباً اللقطة:",
+          "choices": [
+            "القريبة",
+            "الواسعة جداً",
+            "التأسيسية فقط",
+            "الجوية"
+          ],
+          "answer": 0,
+          "explain": "القريبة تظهر التفاصيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "sht13",
+          "type": "tf",
+          "body": "التدرج من الواسعة إلى القريبة يساعد المونتير على القطع السلس.",
+          "answer": true,
+          "explain": "يحفظ استمرارية المكان والأداء.",
+          "difficulty": 1
+        },
+        {
+          "id": "sht14",
+          "type": "mcq",
+          "body": "أوسع أحجام اللقطات من القائمة:",
+          "choices": [
+            "الواسعة جداً",
+            "القريبة",
+            "المتوسطة",
+            "القريبة جداً"
+          ],
+          "answer": 0,
+          "explain": "تظهر مساحة كبيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "sht15",
+          "type": "written",
+          "body": "لماذا يصور المخرج المشهد بأكثر من حجم لقطة؟",
+          "modelAnswer": "ليتوفر للمونتير تنوع يتيح القطع بين السياق والتفاصيل ويحافظ على استمرارية المشهد.",
+          "explain": "تنوع للمونتير.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-sht-list",
+      "lessonId": "les-sht-list",
+      "topicId": "top-sht-1",
+      "subjectId": "subj-mm-shots",
+      "title": "اختبار: قائمة اللقطات وحساب مدة الفيلم",
+      "questions": [
+        {
+          "id": "sht21",
+          "type": "mcq",
+          "body": "عدد لقطات فيلم 90 ثانية ومتوسط اللقطة 3 ثوان:",
+          "choices": [
+            "30",
+            "270",
+            "93",
+            "45"
+          ],
+          "answer": 0,
+          "explain": "مدة الفيلم 90 ثانية مقسومة على 3 ثوان.",
+          "difficulty": 1
+        },
+        {
+          "id": "sht22",
+          "type": "mcq",
+          "body": "عدد اللقطات الواسعة إذا كانت 20 بالمئة من 30:",
+          "choices": [
+            "6",
+            "10",
+            "3",
+            "15"
+          ],
+          "answer": 0,
+          "explain": "عشرون بالمئة من 30 لقطة = 6 لقطات.",
+          "difficulty": 1
+        },
+        {
+          "id": "sht23",
+          "type": "tf",
+          "body": "نسبة 10:1 تعني تصوير عشرة أضعاف المدة النهائية.",
+          "answer": true,
+          "explain": "نسبة افتراضية في المثال.",
+          "difficulty": 1
+        },
+        {
+          "id": "sht24",
+          "type": "mcq",
+          "body": "المادة اللازمة لفيلم 5 دقائق بنسبة 10:1:",
+          "choices": [
+            "50 دقيقة",
+            "15 دقيقة",
+            "5 دقائق",
+            "500 دقيقة"
+          ],
+          "answer": 0,
+          "explain": "خمس دقائق ضرب عشرة = 50 دقيقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "sht25",
+          "type": "written",
+          "body": "ما فائدة قائمة اللقطات؟",
+          "modelAnswer": "تنظم التصوير قبل بدئه فتحدد اللقطات وأحجامها ومددها، وتوفر الوقت وتمنع نسيان لقطات مهمة.",
+          "explain": "تنظم التصوير وتوفر الوقت.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-hyd-pascal",
+      "lessonId": "les-hyd-pascal",
+      "topicId": "top-hyd-1",
+      "subjectId": "subj-eng-hydraulics",
+      "title": "اختبار: مبدأ باسكال والنظام الهيدروليكي",
+      "questions": [
+        {
+          "id": "hyd11",
+          "type": "mcq",
+          "body": "القوة على مكبس 0.01 م² إذا كان الضغط 100000 Pa:",
+          "choices": [
+            "1000 نيوتن",
+            "100 نيوتن",
+            "10000 نيوتن",
+            "10 نيوتن"
+          ],
+          "answer": 0,
+          "explain": "الضغط × المساحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hyd12",
+          "type": "mcq",
+          "body": "الضغط الناتج عن 100 N على 0.001 م²:",
+          "choices": [
+            "100000 Pa",
+            "100 Pa",
+            "1000 Pa",
+            "0.1 Pa"
+          ],
+          "answer": 0,
+          "explain": "100 ÷ 0.001.",
+          "difficulty": 1
+        },
+        {
+          "id": "hyd13",
+          "type": "tf",
+          "body": "عند تضخيم القوة بالهيدروليك تقل المسافة التي يتحركها المكبس الكبير.",
+          "answer": true,
+          "explain": "الشغل ثابت في الحالة المثالية.",
+          "difficulty": 1
+        },
+        {
+          "id": "hyd14",
+          "type": "mcq",
+          "body": "وحدة الضغط في النظام الدولي:",
+          "choices": [
+            "الباسكال",
+            "الجول",
+            "الواط",
+            "النيوتن فقط"
+          ],
+          "answer": 0,
+          "explain": "نيوتن لكل متر مربع.",
+          "difficulty": 1
+        },
+        {
+          "id": "hyd15",
+          "type": "written",
+          "body": "لماذا يضاعف النظام الهيدروليكي القوة؟",
+          "modelAnswer": "لأن الضغط يتساوى عند المكبسين، فتزيد القوة على المكبس الأكبر مساحة بنسبة المساحتين، مع نقص مسافة حركته.",
+          "explain": "تساوي الضغط واختلاف المساحة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-hyd-stop",
+      "lessonId": "les-hyd-stop",
+      "topicId": "top-hyd-1",
+      "subjectId": "subj-eng-hydraulics",
+      "title": "اختبار: مسافة التوقف وزمن رد الفعل",
+      "questions": [
+        {
+          "id": "hyd21",
+          "type": "mcq",
+          "body": "مسافة الكبح: v=20 م/ث وa=5 م/ث²:",
+          "choices": [
+            "40 م",
+            "80 م",
+            "4 م",
+            "20 م"
+          ],
+          "answer": 0,
+          "explain": "مربع 20 هو 400 مقسوماً على 2×5 = 40.",
+          "difficulty": 1
+        },
+        {
+          "id": "hyd22",
+          "type": "mcq",
+          "body": "مسافة التوقف الكلية في المثال (زمن رد 1 ثانية):",
+          "choices": [
+            "60 م",
+            "40 م",
+            "20 م",
+            "80 م"
+          ],
+          "answer": 0,
+          "explain": "مسافة رد الفعل 20 م زائد الكبح 40 م.",
+          "difficulty": 1
+        },
+        {
+          "id": "hyd23",
+          "type": "tf",
+          "body": "مضاعفة السرعة تضاعف مسافة الكبح أربع مرات.",
+          "answer": true,
+          "explain": "لأنها تتناسب مع مربع السرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hyd24",
+          "type": "mcq",
+          "body": "مسافة رد الفعل تحسب بـ:",
+          "choices": [
+            "السرعة × الزمن",
+            "السرعة ÷ الزمن",
+            "مربع السرعة",
+            "السرعة − الزمن"
+          ],
+          "answer": 0,
+          "explain": "حركة منتظمة قبل الكبح.",
+          "difficulty": 1
+        },
+        {
+          "id": "hyd25",
+          "type": "written",
+          "body": "لماذا تزداد خطورة السرعة العالية كثيراً عند الكبح؟",
+          "modelAnswer": "لأن مسافة الكبح تتناسب مع مربع السرعة، فضعف السرعة يعطي أربعة أضعاف المسافة.",
+          "explain": "مربع السرعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mic-types",
+      "lessonId": "les-mic-types",
+      "topicId": "top-mic-1",
+      "subjectId": "subj-mm-mics",
+      "title": "اختبار: أنواع الميكروفونات وأنماط الالتقاط",
+      "questions": [
+        {
+          "id": "mic11",
+          "type": "mcq",
+          "body": "الميكروفون الذي يستجيب بالتساوي من كل الزوايا:",
+          "choices": [
+            "الشامل",
+            "القلبي",
+            "فائق القلبي",
+            "أحادي الاتجاه"
+          ],
+          "answer": 0,
+          "explain": "تغطية 360 درجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mic12",
+          "type": "mcq",
+          "body": "ديناميكي ومكثفي يصفان:",
+          "choices": [
+            "مبدأ التشغيل",
+            "لون الميكروفون",
+            "طول الكابل",
+            "السعر"
+          ],
+          "answer": 0,
+          "explain": "طريقة التحويل داخل الميكروفون.",
+          "difficulty": 1
+        },
+        {
+          "id": "mic13",
+          "type": "tf",
+          "body": "القرب من ميكروفون أحادي الاتجاه يزيد الجهير.",
+          "answer": true,
+          "explain": "يسمى أثر القرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "mic14",
+          "type": "mcq",
+          "body": "يوجه الميكروفون القلبي عادة نحو:",
+          "choices": [
+            "مصدر الصوت المطلوب",
+            "الجدار الخلفي",
+            "السقف",
+            "الضجيج"
+          ],
+          "answer": 0,
+          "explain": "يلتقط من الأمام أكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "mic15",
+          "type": "written",
+          "body": "لماذا نختار ميكروفوناً قلبياً في غرفة مزدحمة؟",
+          "modelAnswer": "لأنه يلتقط من الأمام أكثر من الخلف فيقلل الصوت القادم من جوانب الغرفة وخلفها ويركز على المتحدث.",
+          "explain": "يرفض الضجيج الجانبي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mic-snr",
+      "lessonId": "les-mic-snr",
+      "topicId": "top-mic-1",
+      "subjectId": "subj-mm-mics",
+      "title": "اختبار: نسبة الإشارة إلى الضجيج بالديسيبل",
+      "questions": [
+        {
+          "id": "mic21",
+          "type": "mcq",
+          "body": "SNR لإشارة 1 فولت وضجيج 0.01 فولت:",
+          "choices": [
+            "40 ديسيبل",
+            "20 ديسيبل",
+            "100 ديسيبل",
+            "2 ديسيبل"
+          ],
+          "answer": 0,
+          "explain": "20 × log10(100).",
+          "difficulty": 1
+        },
+        {
+          "id": "mic22",
+          "type": "mcq",
+          "body": "زيادة SNR عند مضاعفة جهد الإشارة نحو:",
+          "choices": [
+            "6 ديسيبل",
+            "3 ديسيبل",
+            "12 ديسيبل",
+            "20 ديسيبل"
+          ],
+          "answer": 0,
+          "explain": "20 × log10(2).",
+          "difficulty": 1
+        },
+        {
+          "id": "mic23",
+          "type": "tf",
+          "body": "كلما زادت SNR كان التسجيل أنظف.",
+          "answer": true,
+          "explain": "الإشارة أعلى من الضجيج.",
+          "difficulty": 1
+        },
+        {
+          "id": "mic24",
+          "type": "mcq",
+          "body": "نسبة قدرتين 100 تعطي بالديسيبل:",
+          "choices": [
+            "20",
+            "40",
+            "10",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "10 × log10(100).",
+          "difficulty": 1
+        },
+        {
+          "id": "mic25",
+          "type": "written",
+          "body": "لماذا نقيس SNR بالديسيبل؟",
+          "modelAnswer": "لأن مدى النسب واسع جداً، والمقياس اللوغاريتمي يختصره في أعداد صغيرة ويقارب إدراك السمع.",
+          "explain": "مقياس لوغاريتمي يختصر المدى.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-nws-pyramid",
+      "lessonId": "les-nws-pyramid",
+      "topicId": "top-nws-1",
+      "subjectId": "subj-mm-newswriting",
+      "title": "اختبار: الهرم المقلوب والأسئلة الخمسة",
+      "questions": [
+        {
+          "id": "nws11",
+          "type": "mcq",
+          "body": "في الهرم المقلوب تأتي الحقائق الأهم:",
+          "choices": [
+            "في الفقرة الأولى",
+            "في الخاتمة",
+            "في المنتصف",
+            "في العنوان فقط"
+          ],
+          "answer": 0,
+          "explain": "تبدأ بالأساس.",
+          "difficulty": 1
+        },
+        {
+          "id": "nws12",
+          "type": "mcq",
+          "body": "من الأسئلة الخمسة للخبر:",
+          "choices": [
+            "من وماذا ومتى وأين ولماذا",
+            "كم وكيف وكل وبعض",
+            "أحب وأكره",
+            "ربما ولعل"
+          ],
+          "answer": 0,
+          "explain": "الأسئلة الأساسية للمقدمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "nws13",
+          "type": "tf",
+          "body": "يسهل الهرم المقلوب اختصار الخبر من آخره.",
+          "answer": true,
+          "explain": "الحقائق المهمة تبقى في الأول.",
+          "difficulty": 1
+        },
+        {
+          "id": "nws14",
+          "type": "mcq",
+          "body": "تأتي الفقرات التالية للمقدمة بترتيب:",
+          "choices": [
+            "الأهم فالأقل أهمية",
+            "الأقل أهمية أولاً",
+            "عشوائي",
+            "حسب الطول"
+          ],
+          "answer": 0,
+          "explain": "ترتيب تنازلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "nws15",
+          "type": "written",
+          "body": "لماذا يفيد الهرم المقلوب المحرر؟",
+          "modelAnswer": "لأن المحرر إذا أراد اختصار الخبر قطع من آخره فتبقى الحقائق الأساسية في أوله.",
+          "explain": "يقص من الآخر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-nws-lead",
+      "lessonId": "les-nws-lead",
+      "topicId": "top-nws-1",
+      "subjectId": "subj-mm-newswriting",
+      "title": "اختبار: كتابة المقدمة وطولها وصدقها",
+      "questions": [
+        {
+          "id": "nws21",
+          "type": "mcq",
+          "body": "الطول المعتاد للمقدمة بحسب المصدر:",
+          "choices": [
+            "نحو 25 إلى 30 كلمة",
+            "200 كلمة",
+            "5 كلمات",
+            "ألف كلمة"
+          ],
+          "answer": 0,
+          "explain": "ونادراً أكثر من 40.",
+          "difficulty": 1
+        },
+        {
+          "id": "nws22",
+          "type": "tf",
+          "body": "المقدمة وعد ضمني للقارئ يجب الوفاء به.",
+          "answer": true,
+          "explain": "مبدأ الصدق في كتابة المقدمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "nws23",
+          "type": "mcq",
+          "body": "عدد كلمات المقدمة الافتراضية في الدرس:",
+          "choices": [
+            "19",
+            "30",
+            "45",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "عدت الكلمات بالبرنامج.",
+          "difficulty": 1
+        },
+        {
+          "id": "nws24",
+          "type": "mcq",
+          "body": "قبل كتابة المقدمة نحدد:",
+          "choices": [
+            "أهم الأسئلة في الخبر",
+            "لون الخط",
+            "عدد الصور",
+            "اسم المحرر"
+          ],
+          "answer": 0,
+          "explain": "نبرزه في أولها.",
+          "difficulty": 1
+        },
+        {
+          "id": "nws25",
+          "type": "written",
+          "body": "لماذا تعد المقدمة وعداً ضمنياً؟",
+          "modelAnswer": "لأن القارئ يتوقع أن يجد في بقية الخبر ما وعدته به المقدمة، فيجب أن يكون الخبر صادقاً ومطابقاً لها.",
+          "explain": "القارئ يتوقع الوفاء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cpr-basics",
+      "lessonId": "les-cpr-basics",
+      "topicId": "top-cpr-1",
+      "subjectId": "subj-mm-copyright",
+      "title": "اختبار: ما الذي تحميه حقوق المؤلف",
+      "questions": [
+        {
+          "id": "cpr11",
+          "type": "mcq",
+          "body": "تحمي حقوق المؤلف:",
+          "choices": [
+            "التعبير عن الأفكار",
+            "الأفكار نفسها",
+            "طرق الرياضيات",
+            "كل شيء"
+          ],
+          "answer": 0,
+          "explain": "لا تحمي الفكرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpr12",
+          "type": "mcq",
+          "body": "تنشأ حماية العمل في المبادئ العامة:",
+          "choices": [
+            "تلقائياً بوجوده",
+            "بالتسجيل فقط",
+            "بدفع رسوم",
+            "بقرار محكمة"
+          ],
+          "answer": 0,
+          "explain": "دون إجراء رسمي.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpr13",
+          "type": "tf",
+          "body": "يشترط في العمل المحمي أن يكون أصيلاً.",
+          "answer": true,
+          "explain": "غير منقول من عمل غيره.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpr14",
+          "type": "mcq",
+          "body": "الذي لا تحميه حقوق المؤلف بحسب المصدر:",
+          "choices": [
+            "الفكرة أو طريقة العمل",
+            "نص القصيدة",
+            "لوحة رسمها فنان",
+            "برنامج كتبه مبرمج"
+          ],
+          "answer": 0,
+          "explain": "تحمي التعبير فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpr15",
+          "type": "written",
+          "body": "ما الفرق بين الفكرة والتعبير في حقوق المؤلف؟",
+          "modelAnswer": "الفكرة مفهوم عام لا تحميه حقوق المؤلف، والتعبير هو الصياغة التي أنشأها المؤلف في عمله وهي التي تحمى.",
+          "explain": "الفكرة حرة والتعبير محمي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cpr-cc",
+      "lessonId": "les-cpr-cc",
+      "topicId": "top-cpr-1",
+      "subjectId": "subj-mm-copyright",
+      "title": "اختبار: رخص المشاع الإبداعي",
+      "questions": [
+        {
+          "id": "cpr21",
+          "type": "mcq",
+          "body": "الرخصة التي تشترط نسب العمل إلى مبدعه:",
+          "choices": [
+            "CC BY",
+            "لا رخصة",
+            "ملكية خاصة فقط",
+            "كلها تلغي النسب"
+          ],
+          "answer": 0,
+          "explain": "BY تعني Attribution.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpr22",
+          "type": "mcq",
+          "body": "CC BY-ND تسمح بـ:",
+          "choices": [
+            "التوزيع دون تعديل",
+            "التعديل الحر",
+            "حذف اسم المبدع",
+            "نسب العمل لغيره"
+          ],
+          "answer": 0,
+          "explain": "ND تعني بلا مشتقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpr23",
+          "type": "tf",
+          "body": "CC BY-NC تمنع الاستخدام التجاري.",
+          "answer": true,
+          "explain": "NC تعني غير تجاري.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpr24",
+          "type": "mcq",
+          "body": "فائدة رخص المشاع الإبداعي للمبدع:",
+          "choices": [
+            "منح الإذن مسبقاً بشروط معلنة",
+            "منع كل استخدام",
+            "إلغاء حقوقه",
+            "دفع رسوم"
+          ],
+          "answer": 0,
+          "explain": "لا حاجة للتفاوض كل مرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpr25",
+          "type": "written",
+          "body": "ماذا يفعل المستخدم قبل إعادة استخدام عمل برخصة CC؟",
+          "modelAnswer": "يقرأ نوع الرخصة وشروطها كالنسب وعدم التعديل أو عدم التجاري ثم يلتزم بها وينسب العمل لمبدعه.",
+          "explain": "يقرأ الشروط ويلتزم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-seo-crawl",
+      "lessonId": "les-seo-crawl",
+      "topicId": "top-seo-1",
+      "subjectId": "subj-bus-seo",
+      "title": "اختبار: الزحف والفهرسة والروابط وخريطة الموقع",
+      "questions": [
+        {
+          "id": "seo11",
+          "type": "mcq",
+          "body": "الذي يستكشف الويب لإضافة الصفحات إلى الفهرس:",
+          "choices": [
+            "الزواحف",
+            "المتصفح فقط",
+            "خريطة الموقع فقط",
+            "الإعلانات"
+          ],
+          "answer": 0,
+          "explain": "الزواحف برامج آلية تستكشف الويب.",
+          "difficulty": 1
+        },
+        {
+          "id": "seo12",
+          "type": "mcq",
+          "body": "تجد غوغل الصفحات غالباً عبر:",
+          "choices": [
+            "روابط من صفحات أخرى",
+            "البريد فقط",
+            "الصور فقط",
+            "الصدفة"
+          ],
+          "answer": 0,
+          "explain": "تتبع الروابط.",
+          "difficulty": 1
+        },
+        {
+          "id": "seo13",
+          "type": "tf",
+          "body": "خريطة الموقع ليست إلزامية.",
+          "answer": true,
+          "explain": "تساعد لكن ليست شرطاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "seo14",
+          "type": "mcq",
+          "body": "هل يضمن تطبيق ممارسات SEO ترتيباً أول؟",
+          "choices": [
+            "لا يضمن",
+            "نعم يضمن",
+            "دائماً",
+            "في كل مرة"
+          ],
+          "answer": 0,
+          "explain": "لا توجد ضمانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "seo15",
+          "type": "written",
+          "body": "كيف تكتشف محركات البحث الصفحات الجديدة؟",
+          "modelAnswer": "تستخدم زواحف تتبع الروابط من صفحات معروفة، ويمكن أيضاً تقديم خريطة موقع تضم عناوين الصفحات.",
+          "explain": "بالزواحف والروابط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-seo-page",
+      "lessonId": "les-seo-page",
+      "topicId": "top-seo-1",
+      "subjectId": "subj-bus-seo",
+      "title": "اختبار: عناوين الصفحات والروابط والمحتوى المفيد",
+      "questions": [
+        {
+          "id": "seo21",
+          "type": "mcq",
+          "body": "العنوان الجيد للصفحة:",
+          "choices": [
+            "فريد وواضح وموجز",
+            "مكرر في كل الصفحات",
+            "طويل جداً",
+            "غامض"
+          ],
+          "answer": 0,
+          "explain": "يصف المحتوى بدقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "seo22",
+          "type": "mcq",
+          "body": "من خصائص المحتوى الجيد:",
+          "choices": [
+            "فريد ومفيد وموثوق",
+            "منسوخ كله",
+            "عشوائي",
+            "قصير فقط"
+          ],
+          "answer": 0,
+          "explain": "لا ينسخ من غيره.",
+          "difficulty": 1
+        },
+        {
+          "id": "seo23",
+          "type": "tf",
+          "body": "نص الرابط يخبر المستخدم بمحتوى الصفحة المرتبطة.",
+          "answer": true,
+          "explain": "ويفيد المحرك أيضاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "seo24",
+          "type": "mcq",
+          "body": "الأفضل في عنوان URL:",
+          "choices": [
+            "وصفي يفهمه القارئ",
+            "معرفات عشوائية",
+            "أرقام فقط",
+            "رموز"
+          ],
+          "answer": 0,
+          "explain": "معرفات عشوائية أقل فائدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "seo25",
+          "type": "written",
+          "body": "لماذا نتجنب نسخ محتوى الآخرين في موقعنا؟",
+          "modelAnswer": "لأن الدليل يوصي بمحتوى فريد تكتبه بنفسك بدل إعادة نشر ما نشره غيرك، وهو أنفع للقارئ.",
+          "explain": "المحتوى الفريد أنفع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-sns-eye",
+      "lessonId": "les-sns-eye",
+      "topicId": "top-sns-1",
+      "subjectId": "subj-med-senses",
+      "title": "اختبار: بنية العين ومسار الضوء",
+      "questions": [
+        {
+          "id": "sns11",
+          "type": "mcq",
+          "body": "الجزء الذي يضبط كمية الضوء الداخل إلى العين:",
+          "choices": [
+            "القزحية",
+            "العصب البصري",
+            "الشبكية",
+            "القرنية فقط"
+          ],
+          "answer": 0,
+          "explain": "تتحكم في اتساع الحدقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "sns12",
+          "type": "mcq",
+          "body": "تقع الخلايا المستقبلة للضوء في:",
+          "choices": [
+            "الشبكية",
+            "القرنية",
+            "العدسة",
+            "القزحية"
+          ],
+          "answer": 0,
+          "explain": "في مؤخرة العين.",
+          "difficulty": 1
+        },
+        {
+          "id": "sns13",
+          "type": "tf",
+          "body": "ينقل العصب البصري الإشارات من الشبكية إلى الدماغ.",
+          "answer": true,
+          "explain": "مسار الإبصار.",
+          "difficulty": 1
+        },
+        {
+          "id": "sns14",
+          "type": "mcq",
+          "body": "أول جزء في العين يمر به الضوء الداخل:",
+          "choices": [
+            "القرنية",
+            "الشبكية",
+            "العصب البصري",
+            "السائل الزجاجي"
+          ],
+          "answer": 0,
+          "explain": "في مقدمة العين.",
+          "difficulty": 1
+        },
+        {
+          "id": "sns15",
+          "type": "written",
+          "body": "ما وظيفة الشبكية؟",
+          "modelAnswer": "تحوي الخلايا المستقبلة للضوء التي تحوله إلى نبضات عصبية تنقل إلى الدماغ عبر العصب البصري.",
+          "explain": "تحويل الضوء إلى نبضات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-sns-ear",
+      "lessonId": "les-sns-ear",
+      "topicId": "top-sns-1",
+      "subjectId": "subj-med-senses",
+      "title": "اختبار: بنية الأذن ومسار الصوت",
+      "questions": [
+        {
+          "id": "sns21",
+          "type": "mcq",
+          "body": "العظيمات الثلاث في الأذن الوسطى:",
+          "choices": [
+            "المطرقة والسندان والركاب",
+            "الصيوان والقناة والطبلة",
+            "القوقعة والعدسة",
+            "الشبكية والقزحية"
+          ],
+          "answer": 0,
+          "explain": "تنقل الاهتزاز وتضخمه.",
+          "difficulty": 1
+        },
+        {
+          "id": "sns22",
+          "type": "mcq",
+          "body": "العضو الذي يحول الاهتزاز إلى إشارات عصبية في الأذن الداخلية:",
+          "choices": [
+            "القوقعة",
+            "الطبلة",
+            "الصيوان",
+            "العدسة"
+          ],
+          "answer": 0,
+          "explain": "فيها عضو كورتي.",
+          "difficulty": 1
+        },
+        {
+          "id": "sns23",
+          "type": "tf",
+          "body": "تنتقل الاهتزازات من الطبلة إلى العظيمات ثم النافذة البيضاوية.",
+          "answer": true,
+          "explain": "هذا مسار الصوت في الأذن.",
+          "difficulty": 1
+        },
+        {
+          "id": "sns24",
+          "type": "mcq",
+          "body": "أعمق جزء في الأذن الخارجية:",
+          "choices": [
+            "غشاء الطبلة",
+            "القوقعة",
+            "الركاب",
+            "النافذة البيضاوية"
+          ],
+          "answer": 0,
+          "explain": "يهتز بالصوت أولاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "sns25",
+          "type": "written",
+          "body": "كيف تحول الأذن الصوت إلى إشارة يفهمها الدماغ؟",
+          "modelAnswer": "يهز الصوت غشاء الطبلة وتنقل العظيمات الاهتزاز إلى القوقعة، فتحوله الخلايا الشعرية إلى إشارة كهربائية ينقلها العصب إلى الدماغ.",
+          "explain": "اهتزاز ثم إشارة عصبية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prs-plan",
+      "lessonId": "les-prs-plan",
+      "topicId": "top-prs-1",
+      "subjectId": "subj-bus-present",
+      "title": "اختبار: التخطيط للعرض وتحليل الجمهور",
+      "questions": [
+        {
+          "id": "prs11",
+          "type": "mcq",
+          "body": "ما أول خطوة عملية قبل تصميم شرائح العرض؟",
+          "choices": [
+            "تحليل الجمهور وتحديد الهدف",
+            "اختيار ألوان الشرائح",
+            "تسجيل العرض صوتياً",
+            "طباعة الشرائح"
+          ],
+          "answer": 0,
+          "explain": "التحليل والهدف يسبقان التصميم.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs12",
+          "type": "mcq",
+          "body": "الأطروحة المحددة في العرض هي:",
+          "choices": [
+            "جملة تلخص الفكرة المركزية",
+            "قائمة بأسماء الحضور",
+            "عنوان الشريحة الأولى",
+            "ملخص المصادر"
+          ],
+          "answer": 0,
+          "explain": "تصاغ في جملة واحدة مركزة.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs13",
+          "type": "tf",
+          "body": "التحضير الجيد والتنظيم المسبق يخففان قلق المتحدث.",
+          "answer": true,
+          "explain": "ذلك ما يذكره الكتاب المفتوح صراحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs14",
+          "type": "mcq",
+          "body": "تحليل الجمهور يشمل:",
+          "choices": [
+            "توقعاتهم ومعرفتهم بالموضوع",
+            "رواتبهم ووظائفهم",
+            "أعمارهم فقط",
+            "لا شيء مما ذكر"
+          ],
+          "answer": 0,
+          "explain": "التوقع والإلمام هما الأساس.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs15",
+          "type": "written",
+          "body": "لماذا يخفف التحضير قلق التقديم؟",
+          "modelAnswer": "لأن معرفة المادة وترتيبها مسبقاً يمنحان المتحدث ثقة أكبر، فيقل خوفه من النسيان أو المفاجأة أثناء العرض.",
+          "explain": "المعرفة والترتيب يمنحان ثقة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prs-outline",
+      "lessonId": "les-prs-outline",
+      "topicId": "top-prs-1",
+      "subjectId": "subj-bus-present",
+      "title": "اختبار: تنظيم العرض وبناء المخطط",
+      "questions": [
+        {
+          "id": "prs21",
+          "type": "mcq",
+          "body": "الهيكل المعتاد للعرض يتكون من:",
+          "choices": [
+            "مقدمة وجسم وخاتمة",
+            "عنوان وشعار وصور",
+            "مقدمة فقط",
+            "خاتمة وجسم فقط"
+          ],
+          "answer": 0,
+          "explain": "ثلاثة أجزاء متسلسلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs22",
+          "type": "mcq",
+          "body": "ما فائدة كتابة مخطط العرض قبل الشرائح؟",
+          "choices": [
+            "ترتيب الأفكار وضمان التغطية",
+            "زيادة عدد الشرائح",
+            "إلغاء الحاجة إلى التحضير",
+            "تجميل العرض بالألوان"
+          ],
+          "answer": 0,
+          "explain": "المخطط يضبط التسلسل والتغطية.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs23",
+          "type": "tf",
+          "body": "تأتي الخاتمة قبل الجسم في هيكل العرض المعتاد.",
+          "answer": false,
+          "explain": "الخاتمة تأتي في النهاية.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs24",
+          "type": "mcq",
+          "body": "كل نقطة رئيسية في المخطط يمكن تحويلها لاحقاً إلى:",
+          "choices": [
+            "شريحة أو أكثر",
+            "مصدر خارجي",
+            "سؤال للجمهور فقط",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "هكذا يربط المخطط بالشرائح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs25",
+          "type": "written",
+          "body": "صف وظيفة كل جزء من أجزاء هيكل العرض الثلاثة.",
+          "modelAnswer": "المقدمة تمهد وتعرض الفكرة المركزية، والجسم يعرض النقاط الرئيسية مرتبة، والخاتمة تلخص الأفكار وتربطها بالهدف.",
+          "explain": "تمهيد ثم عرض ثم تلخيص.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prs-slides",
+      "lessonId": "les-prs-slides",
+      "topicId": "top-prs-2",
+      "subjectId": "subj-bus-present",
+      "title": "اختبار: تصميم الشرائح الفعالة",
+      "questions": [
+        {
+          "id": "prs31",
+          "type": "mcq",
+          "body": "لماذا يفضل نص قليل في كل شريحة؟",
+          "choices": [
+            "لأن الجمهور يقرأ بسرعة أثناء الاستماع",
+            "لأن الطباعة مكلفة",
+            "لأن الخطوط الكبيرة ممنوعة",
+            "لا سبب واضح"
+          ],
+          "answer": 0,
+          "explain": "القراءة السريعة تفرض الاختصار.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs32",
+          "type": "mcq",
+          "body": "عنوان الرسالة يختلف عن عنوان الموضوع بأنه:",
+          "choices": [
+            "يصيغ رسالة كاملة تنقل الفكرة",
+            "أقصر دائماً من كلمتين",
+            "لا يستخدم في العروض",
+            "يكتب بخط مائل"
+          ],
+          "answer": 0,
+          "explain": "الرسالة الكاملة أوضح للجمهور.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs33",
+          "type": "tf",
+          "body": "من الممارسات الجيدة أن يقرأ المقدم شرائحه حرفياً كلمة كلمة.",
+          "answer": false,
+          "explain": "الصوت يكمل النص ولا يكرره.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs34",
+          "type": "mcq",
+          "body": "من تطبيقات إمكانية الوصول في العروض:",
+          "choices": [
+            "التسميات التوضيحية للصوت",
+            "تصغير الخط للحد الأدنى",
+            "منع الأسئلة",
+            "إخفاء الشرائح"
+          ],
+          "answer": 0,
+          "explain": "التسميات تخدم ضعاف السمع والجميع.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs35",
+          "type": "written",
+          "body": "ما الفرق بين عنوان الموضوع وعنوان الرسالة مع مثال؟",
+          "modelAnswer": "عنوان الموضوع مقتضب وعام مثل النتائج، وعنوان الرسالة يصيغ فكرة كاملة مثل النتائج تظهر ارتفاع الرضا، فيفهمه الجمهور ويتذكره أسهل.",
+          "explain": "عام مقابل رسالة كاملة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prs-aids",
+      "lessonId": "les-prs-aids",
+      "topicId": "top-prs-2",
+      "subjectId": "subj-bus-present",
+      "title": "اختبار: الوسائل الإيضاحية وأنواعها",
+      "questions": [
+        {
+          "id": "prs41",
+          "type": "mcq",
+          "body": "أشهر أنواع الوسائل الإيضاحية:",
+          "choices": [
+            "البصرية كالصور والخرائط",
+            "الشمية",
+            "الذوقية",
+            "الحركية"
+          ],
+          "answer": 0,
+          "explain": "البصرية هي الأكثر شيوعاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs42",
+          "type": "mcq",
+          "body": "الشرط الأساسي لفعالية الوسيلة الإيضاحية:",
+          "choices": [
+            "تعبر مباشرة عن فكرة محددة في العرض",
+            "أن تكون ملونة وزاهية",
+            "أن تعرض من بداية العرض لنهايته",
+            "أن تكون غالية الثمن"
+          ],
+          "answer": 0,
+          "explain": "الارتباط المباشر بالفكرة شرط.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs43",
+          "type": "tf",
+          "body": "عرض الوسيلة في وقت لا يتعلق بالفكرة المطروحة قد يحولها إلى تشتيت.",
+          "answer": true,
+          "explain": "التوقيت المناسب شرط للفائدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs44",
+          "type": "mcq",
+          "body": "من الوسائل الملموسة في العروض:",
+          "choices": [
+            "النماذج ثلاثية الأبعاد",
+            "المقاطع الصوتية",
+            "الخرائط",
+            "الرسوم البيانية"
+          ],
+          "answer": 0,
+          "explain": "النماذج تلمس وترى معاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "prs45",
+          "type": "written",
+          "body": "اذكر ثلاثة شروط لاستخدام وسيلة إيضاحية فعالة.",
+          "modelAnswer": "أن تعبر مباشرة عن فكرة محددة في العرض، وأن تعرض في اللحظة المناسبة لها، وأن تكون سهلة الاستخدام وواضحة للحضور.",
+          "explain": "ارتباط وتوقيت ووضوح.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-agr-soilfert",
+      "lessonId": "les-agr-soilfert",
+      "topicId": "top-agr-1",
+      "subjectId": "subj-agri-fert",
+      "title": "اختبار: خصوبة التربة وإنتاجية المحصول",
+      "questions": [
+        {
+          "id": "agr11",
+          "type": "mcq",
+          "body": "خصوبة التربة وفق النشرة تتعلق أساساً بـ:",
+          "choices": [
+            "العناصر الغذائية المتاحة",
+            "لون التربة فقط",
+            "عمق الصخور الأم",
+            "درجة الحرارة السنوية"
+          ],
+          "answer": 0,
+          "explain": "الخصوبة صفة غذائية للتربة.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr12",
+          "type": "mcq",
+          "body": "تربة خصبة قد تعطي إنتاجاً ضعيفاً بسبب:",
+          "choices": [
+            "نقص الماء أو حرارة غير ملائمة",
+            "وفرة العناصر",
+            "عمق الأفق السطحي",
+            "كثرة الكائنات الحية"
+          ],
+          "answer": 0,
+          "explain": "الإنتاجية تتأثر بعوامل أوسع.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr13",
+          "type": "tf",
+          "body": "إنتاجية التربة مفهوم أضيق من خصوبة التربة.",
+          "answer": false,
+          "explain": "الإنتاجية أوسع من الخصوبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr14",
+          "type": "mcq",
+          "body": "الطبقة الأغنى بالمادة العضوية والكائنات الحية في المقطع النموذجي:",
+          "choices": [
+            "الأفق السطحي A",
+            "الأفق B",
+            "المادة الأصلية C",
+            "الصخر الصلب"
+          ],
+          "answer": 0,
+          "explain": "السطحية هي الأغنى عادة.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr15",
+          "type": "written",
+          "body": "ما الفرق بين خصوبة التربة وإنتاجيتها؟",
+          "modelAnswer": "الخصوبة تتعلق بتوفر العناصر الغذائية للمحاصيل، بينما الإنتاجية تشمل كل الصفات الفيزيائية والكيميائية والحيوية، فالتربة الخصبة قد تكون ضعيفة الإنتاج لنقص الماء.",
+          "explain": "خصوبة غذائية مقابل إنتاجية شاملة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-agr-sources",
+      "lessonId": "les-agr-sources",
+      "topicId": "top-agr-1",
+      "subjectId": "subj-agri-fert",
+      "title": "اختبار: مصادر العناصر الغذائية للنبات",
+      "questions": [
+        {
+          "id": "agr21",
+          "type": "mcq",
+          "body": "تصنف مصادر العناصر الغذائية إلى:",
+          "choices": [
+            "عضوية ومعدنية وبيولوجية",
+            "سائلة وصلبة فقط",
+            "طبيعية وصناعية فقط",
+            "محلية ومستوردة"
+          ],
+          "answer": 0,
+          "explain": "ثلاث فئات في النشرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr22",
+          "type": "mcq",
+          "body": "بطء إطلاق قش الحبوب لعناصره يعود إلى:",
+          "choices": [
+            "ارتفاع نسبة الكربون إلى النيتروجين",
+            "انخفاض رطوبته",
+            "كبر حجم الحقل",
+            "قلة الأمطار"
+          ],
+          "answer": 0,
+          "explain": "النسبة العالية تبطئ التحلل.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr23",
+          "type": "tf",
+          "body": "الأسمدة الحيوية هي لقاحات ميكروبية تعزز إمداد النيتروجين.",
+          "answer": true,
+          "explain": "هذا تعريفها في النشرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr24",
+          "type": "mcq",
+          "body": "معظم المدخول الغذائي للزراعة يأتي حالياً من:",
+          "choices": [
+            "الأسمدة المعدنية التجارية",
+            "مياه الأمطار فقط",
+            "الأسمدة العضوية فقط",
+            "مياه الري فقط"
+          ],
+          "answer": 0,
+          "explain": "المعدنية هي المصدر الأكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr25",
+          "type": "written",
+          "body": "قارن بين المصادر العضوية والبيولوجية للعناصر الغذائية.",
+          "modelAnswer": "العضوية مخلفات وأسمدة بلدية منخفضة التركيز ومتفاوتة التركيب، والبيولوجية لقاحات ميكروبية تعزز النيتروجين عبر التثبيت الحيوي بواسطة كائنات دقيقة.",
+          "explain": "مخلفات عضوية مقابل ميكروبات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-agr-grade",
+      "lessonId": "les-agr-grade",
+      "topicId": "top-agr-2",
+      "subjectId": "subj-agri-fert",
+      "title": "اختبار: تعريف السماد ودرجته وتصنيف الأسمدة",
+      "questions": [
+        {
+          "id": "agr31",
+          "type": "mcq",
+          "body": "الترتيب الصحيح للأرقام الثلاثة على عبوة السماد:",
+          "choices": [
+            "نيتروجين ثم P2O5 ثم K2O",
+            "بوتاسيوم ثم فوسفور ثم نيتروجين",
+            "كالسيوم ثم مغنيزيوم ثم كبريت",
+            "عشوائي حسب الشركة"
+          ],
+          "answer": 0,
+          "explain": "تسلسل قياسي ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr32",
+          "type": "mcq",
+          "body": "سماد درجته 15-15-15 يحتوي نسبة عناصر كلية قدرها:",
+          "choices": [
+            "45%",
+            "15%",
+            "30%",
+            "60%"
+          ],
+          "answer": 0,
+          "explain": "خمس عشرة في ثلاثة عناصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr33",
+          "type": "tf",
+          "body": "السماد المركب يحوي عنصرين رئيسيين على الأقل وينتج بتفاعل كيميائي.",
+          "answer": true,
+          "explain": "هذا تعريفه مقابل الخلطات.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr34",
+          "type": "mcq",
+          "body": "السماد الذي يوفر عنصراً رئيسياً واحداً من الثلاثة الكبرى يسمى:",
+          "choices": [
+            "أحادياً",
+            "مركباً",
+            "خلطة",
+            "حيوياً"
+          ],
+          "answer": 0,
+          "explain": "كاليوريا أو نترات الأمونيوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr35",
+          "type": "written",
+          "body": "ماذا تعني الأرقام 12-32-16 على عبوة سماد؟",
+          "modelAnswer": "تعني 12% نيتروجين و32% خامس أكسيد الفوسفور و16% أكسيد البوتاسيوم بالوزن، ويكتب هذا التسلسل دائماً بهذا الترتيب الثابت.",
+          "explain": "نسب مئوية بتسلسل ثابت.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-agr-nitrogen",
+      "lessonId": "les-agr-nitrogen",
+      "topicId": "top-agr-2",
+      "subjectId": "subj-agri-fert",
+      "title": "اختبار: الأسمدة النيتروجينية ومصادرها",
+      "questions": [
+        {
+          "id": "agr41",
+          "type": "mcq",
+          "body": "المصدر الأصلي لنيتروجين الأسمدة:",
+          "choices": [
+            "الغلاف الجوي",
+            "الصخور الفوسفاتية",
+            "مياه البحر",
+            "بقايا المحاصيل"
+          ],
+          "answer": 0,
+          "explain": "الهواء نحو 79% نيتروجين حجماً.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr42",
+          "type": "mcq",
+          "body": "بدأ الإنتاج الصناعي للأمونيا بتفاعل هابر-بوش تقريباً عام:",
+          "choices": [
+            "1913",
+            "1843",
+            "1860",
+            "1921"
+          ],
+          "answer": 0,
+          "explain": "في ألمانيا كما تذكر النشرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr43",
+          "type": "tf",
+          "body": "كبريتات الأمونيوم تحتوي نحو 21% نيتروجين و23-24% كبريت.",
+          "answer": true,
+          "explain": "نسبتان مذكورتان في النشرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr44",
+          "type": "mcq",
+          "body": "نيتروجين نترات الأمونيوم موزع بين:",
+          "choices": [
+            "نصف أمونيوم ونصف نترات",
+            "كلها نترات",
+            "كلها أمونيوم",
+            "ثلثاها يوريا"
+          ],
+          "answer": 0,
+          "explain": "نصفان متساويان.",
+          "difficulty": 1
+        },
+        {
+          "id": "agr45",
+          "type": "written",
+          "body": "احسب كمية النيتروجين في كيس كبريتات أمونيوم وزنه 50 كغ إذا كانت نسبته 21%.",
+          "modelAnswer": "الناتج 50 مضروبة في 21% يساوي 10.5 كغ نيتروجين في الكيس الواحد.",
+          "explain": "خمسون في واحد وعشرين بالمئة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-geo-magma",
+      "lessonId": "les-geo-magma",
+      "topicId": "top-geo-1",
+      "subjectId": "subj-geo-rocks",
+      "title": "اختبار: الصهارة والصخور النارية",
+      "questions": [
+        {
+          "id": "geo11",
+          "type": "mcq",
+          "body": "مدى حرارة الصهارة وفق الكتاب المفتوح:",
+          "choices": [
+            "نحو 800-1300 درجة مئوية",
+            "نحو 100-200 درجة",
+            "نحو 2000-3000 درجة",
+            "نحو 50-100 درجة"
+          ],
+          "answer": 0,
+          "explain": "يتغير بالتركيب والضغط.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo12",
+          "type": "mcq",
+          "body": "الصخور النارية الجوفية تتكون عندما:",
+          "choices": [
+            "تبرد الصهارة ببطء داخل القشرة",
+            "تبرد الصهارة بسرعة على السطح",
+            "تتراكم الرواسب في البحر",
+            "تتعرض الصخور لضغط فقط"
+          ],
+          "answer": 0,
+          "explain": "التبريد البطيء داخلياً.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo13",
+          "type": "tf",
+          "body": "الصخور البركانية هي صخور نارية سطحية بردت بسرعة.",
+          "answer": true,
+          "explain": "تبرد خلال ثوان إلى سنوات.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo14",
+          "type": "mcq",
+          "body": "حتى تظهر الصخور الجوفية على السطح يلزم:",
+          "choices": [
+            "الرفع ثم التعرية",
+            "زلزال فقط",
+            "بركان حتمي",
+            "ذوبان جديد"
+          ],
+          "answer": 0,
+          "explain": "عمليات تكتونية ثم كشف.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo15",
+          "type": "written",
+          "body": "قارن بين الصخور النارية الجوفية والسطحية من حيث التكوين.",
+          "modelAnswer": "الجوفية تتكون من تبريد الصهارة ببطء داخل القشرة عبر أزمنة طويلة، والسطحية من ثورانها وتبريدها السريع على السطح خلال ثوان إلى سنوات.",
+          "explain": "بطء داخلي مقابل سرعة سطحية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-geo-sedmet",
+      "lessonId": "les-geo-sedmet",
+      "topicId": "top-geo-1",
+      "subjectId": "subj-geo-rocks",
+      "title": "اختبار: الصخور الرسوبية والمتحولة",
+      "questions": [
+        {
+          "id": "geo21",
+          "type": "mcq",
+          "body": "نوعا التجوية المذكوران في الكتاب:",
+          "choices": [
+            "فيزيائية وكيميائية",
+            "حرارية وضوئية",
+            "حيوية ونووية",
+            "مائية وهوائية فقط"
+          ],
+          "answer": 0,
+          "explain": "تفتت ميكانيكي وتحلل معدني.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo22",
+          "type": "mcq",
+          "body": "تتحول الرواسب إلى صخر رسوبي عندما:",
+          "choices": [
+            "تدفن وتنضغط وتتلحم",
+            "تتبخر في الصحراء",
+            "تذوب في الماء",
+            "تتعرض للرياح فقط"
+          ],
+          "answer": 0,
+          "explain": "على أعماق مئات الأمتار أو أكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo23",
+          "type": "tf",
+          "body": "تتكون الصخور المتحولة بتأثير الحرارة والضغط على صخر سابق.",
+          "answer": true,
+          "explain": "هذا تعريف التحول.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo24",
+          "type": "mcq",
+          "body": "من عوامل نقل الرواسب وإيداعها:",
+          "choices": [
+            "الأنهار الجليدية والجداول والأمواج والرياح",
+            "الزلازل فقط",
+            "البراكين فقط",
+            "لا شيء مما ذكر"
+          ],
+          "answer": 0,
+          "explain": "عوامل نقل متعددة مذكورة.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo25",
+          "type": "written",
+          "body": "اشرح كيف تتكون صخرة رسوبية من صخر قديم مكشوف.",
+          "modelAnswer": "تتجوى الصخور المكشوفة فيزيائياً وكيميائياً، ثم تنقل العوامل الفتات وتودعه رواسب، فإذا دفنت على أعماق كافية انضغطت وتلحمت مكونة صخراً رسوبياً.",
+          "explain": "تجوية ثم نقل ثم دفن ولحام.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-geo-silicate",
+      "lessonId": "les-geo-silicate",
+      "topicId": "top-geo-2",
+      "subjectId": "subj-geo-rocks",
+      "title": "اختبار: رباعي وجوه السيليكا وبنى المعادن",
+      "questions": [
+        {
+          "id": "geo31",
+          "type": "mcq",
+          "body": "الوحدة البنائية للمعادن السيليكاتية:",
+          "choices": [
+            "رباعي وجوه السيليكا",
+            "مكعب الكالسيت",
+            "ثنائي أكسيد الكربون",
+            "جزيء الماء"
+          ],
+          "answer": 0,
+          "explain": "سيليكون وأربعة أكسجين.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo32",
+          "type": "mcq",
+          "body": "نسبة الأكسجين إلى السيليكون في الأوليفين:",
+          "choices": [
+            "4:1",
+            "3:1",
+            "2:1",
+            "1:1"
+          ],
+          "answer": 0,
+          "explain": "وحدات معزولة بلا مشاركة.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo33",
+          "type": "tf",
+          "body": "البيروكسين معدن سيليكاتي بنية سلاسل مزدوجة.",
+          "answer": false,
+          "explain": "سلاسله مفردة والمزدوجة للأمفيبول.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo34",
+          "type": "mcq",
+          "body": "من معادن السيليكات ذات البنية الصفائحية:",
+          "choices": [
+            "الميكا ومعادن الطين",
+            "الأوليفين",
+            "العقيق",
+            "البيروكسين"
+          ],
+          "answer": 0,
+          "explain": "الصفائح تفسر انفلاق الميكا.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo35",
+          "type": "written",
+          "body": "كيف يتدرج اتصال وحدات السيليكا في تصنيف المعادن السيليكاتية؟",
+          "modelAnswer": "تتدرج من وحدات معزولة كالأوليفين، إلى أزواج وحلقات، ثم سلاسل مفردة كالبيروكسين ومزدوجة كالأمفيبول، ثم صفائح كالميكا، وأخيراً هياكل ثلاثية كالكوارتز والفلدسبار.",
+          "explain": "من العزل إلى الهيكل الثلاثي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-geo-ferro",
+      "lessonId": "les-geo-ferro",
+      "topicId": "top-geo-2",
+      "subjectId": "subj-geo-rocks",
+      "title": "اختبار: السيليكات الحديدية المغنيزيومية والكوارتز والميكا",
+      "questions": [
+        {
+          "id": "geo41",
+          "type": "mcq",
+          "body": "أي مجموعة كلها سيليكات حديدية مغنيزيومية؟",
+          "choices": [
+            "أوليفين وبيروكسين وأمفيبول",
+            "فلدسبار وكوارتز ومسكوفيت",
+            "كوارتز وزيوليت",
+            "جص وملح"
+          ],
+          "answer": 0,
+          "explain": "تحوي حديداً أو مغنيزيوماً.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo42",
+          "type": "mcq",
+          "body": "سهولة انفلاق الميكا رقائق تعود إلى:",
+          "choices": [
+            "ضعف الترابط بين صفائحها",
+            "صلادة بلوراتها",
+            "احتوائها على حديد",
+            "حجمها الكبير"
+          ],
+          "answer": 0,
+          "explain": "الصفائح ضعيفة الترابط.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo43",
+          "type": "tf",
+          "body": "الكوارتز يفتقر إلى الانفلاق بسبب روابطه القوية في هيكل ثلاثي الأبعاد.",
+          "answer": true,
+          "explain": "نسبته 1:2 وبنيته متكاملة.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo44",
+          "type": "mcq",
+          "body": "نسبة السيليكون إلى الأكسجين في الكوارتز:",
+          "choices": [
+            "1:2",
+            "1:3",
+            "1:4",
+            "2:1"
+          ],
+          "answer": 0,
+          "explain": "صيغة الكوارتز الكيميائية SiO2 تفسر النسبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo45",
+          "type": "written",
+          "body": "لماذا تنفلق الميكا بسهولة بينما لا ينفلق الكوارتز؟",
+          "modelAnswer": "لأن الميكا صفائحية البنية وضعيفة الترابط بين الصفائح فتنفصل في اتجاه واحد، بينما الكوارتز هيكل ثلاثي الأبعاد قوي الروابط في كل الاتجاهات.",
+          "explain": "صفائح ضعيفة مقابل هيكل قوي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mtg-def",
+      "lessonId": "les-mtg-def",
+      "topicId": "top-mtg-1",
+      "subjectId": "subj-bus-meet",
+      "title": "اختبار: الاجتماع: تعريفه وأدواره",
+      "questions": [
+        {
+          "id": "mtg11",
+          "type": "mcq",
+          "body": "عناصر تعريف الاجتماع في الكتاب المفتوح:",
+          "choices": [
+            "جدول محدد ووقت معين ومدة مقررة",
+            "مكان فخم وحضور كبير",
+            "مدة مفتوحة بلا حد",
+            "غياب التحضير"
+          ],
+          "answer": 0,
+          "explain": "ثلاثة عناصر في التعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg12",
+          "type": "mcq",
+          "body": "من يبقي نقاش الاجتماع في مساره؟",
+          "choices": [
+            "رئيس الاجتماع",
+            "أحدث عضو",
+            "الحاضرون جميعاً عشوائياً",
+            "لا أحد"
+          ],
+          "answer": 0,
+          "explain": "دور الرئيس الأساسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg13",
+          "type": "tf",
+          "body": "يمكن تناوب دوري الرئيس والمقرر بين أعضاء الفريق.",
+          "answer": true,
+          "explain": "التناوب يوزع الخبرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg14",
+          "type": "mcq",
+          "body": "ازدادت الاجتماعات عن بعد بسبب:",
+          "choices": [
+            "تحسن التقنية وانخفاض التكلفة",
+            "منع الاجتماعات الحضورية",
+            "غياب الهواتف",
+            "قلة الموظفين"
+          ],
+          "answer": 0,
+          "explain": "التقنية والتكلفة عاملان مذكوران.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg15",
+          "type": "written",
+          "body": "ما دورا رئيس الاجتماع والمقرر؟",
+          "modelAnswer": "الرئيس يبقي النقاش في مساره ويدير الوقت، والمقرر يسجل ما جرى في الاجتماع وما اتخذ فيه من قرارات ليوثقها ويوزعها.",
+          "explain": "إدارة وتسجيل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mtg-agenda",
+      "lessonId": "les-mtg-agenda",
+      "topicId": "top-mtg-1",
+      "subjectId": "subj-bus-meet",
+      "title": "اختبار: جدول الأعمال وعناصره",
+      "questions": [
+        {
+          "id": "mtg21",
+          "type": "mcq",
+          "body": "جدول الأعمال هو أساساً:",
+          "choices": [
+            "خطة ما سيناقش وينجز",
+            "محضر الاجتماع السابق",
+            "قائمة الحضور فقط",
+            "دعوة عامة بلا بنود"
+          ],
+          "answer": 0,
+          "explain": "خطة الاجتماع وبنوده.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg22",
+          "type": "mcq",
+          "body": "بند الأعمال القديمة يعني:",
+          "choices": [
+            "قضايا مؤجلة من الاجتماع السابق",
+            "أخبار قديمة لا تهم",
+            "مواضيع جديدة تماماً",
+            "تقارير اللجان"
+          ],
+          "answer": 0,
+          "explain": "ما أجل من المرة السابقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg23",
+          "type": "tf",
+          "body": "من عناصر الجدول القياسي تلاوة محضر الاجتماع السابق مع فرصة لتصحيحه.",
+          "answer": true,
+          "explain": "عنصر مذكور في الجدول.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg24",
+          "type": "mcq",
+          "body": "ماذا يذكر عند رفع الاجتماع وفق العناصر القياسية؟",
+          "choices": [
+            "وقت الرفع وموعد الاجتماع القادم",
+            "أسماء الغائبين فقط",
+            "رواتب الموظفين",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "توثيق الختام والموعد التالي.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg25",
+          "type": "written",
+          "body": "اذكر أربعة عناصر من جدول الأعمال القياسي.",
+          "modelAnswer": "الترويسة بالعنوان والوقت والمكان، والمشاركون المتوقعون، وتلاوة محضر الاجتماع السابق للتصحيح، والأعمال القديمة ثم الجديدة، وإعلان الرفع مع موعد الاجتماع القادم.",
+          "explain": "ترويسة ومشاركون ومحضر وبنود.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mtg-minutes",
+      "lessonId": "les-mtg-minutes",
+      "topicId": "top-mtg-2",
+      "subjectId": "subj-bus-meet",
+      "title": "اختبار: محضر الاجتماع وسجل العمل",
+      "questions": [
+        {
+          "id": "mtg31",
+          "type": "mcq",
+          "body": "ماذا يسجل محضر الاجتماع أساساً؟",
+          "choices": [
+            "القرارات المتخذة والمواضيع المهمة",
+            "الأحاديث الجانبية كلها",
+            "حالة الطقس يوم الاجتماع",
+            "رواتب الحاضرين"
+          ],
+          "answer": 0,
+          "explain": "القرارات والمواضيع هي الجوهر.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg32",
+          "type": "mcq",
+          "body": "تتمثل فائدة توزيع المحضر على الأعضاء في:",
+          "choices": [
+            "تذكير كل عضو بمهامه ومواعيدها",
+            "إثبات حضور المدير فقط",
+            "إلغاء الحاجة إلى اجتماعات",
+            "تقليل عدد الأعضاء"
+          ],
+          "answer": 0,
+          "explain": "التوثيق يمنع النسيان.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg33",
+          "type": "tf",
+          "body": "يسجل في سجل العمل ما أنجز ومن أنجزه وكم استغرق من وقت.",
+          "answer": true,
+          "explain": "هذا تعريف سجل العمل.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg34",
+          "type": "mcq",
+          "body": "لماذا يوقع الأعضاء على سجل العمل؟",
+          "choices": [
+            "لتأكيد المساءلة عن العمل المسجل",
+            "لتحصيل رسوم الاجتماع",
+            "لحضور حفل التخرج",
+            "لا سبب واضح"
+          ],
+          "answer": 0,
+          "explain": "التوقيع ممارسة موثقة للمساءلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg35",
+          "type": "written",
+          "body": "ما الفرق بين محضر الاجتماع وسجل العمل؟",
+          "modelAnswer": "المحضر يوثق قرارات الاجتماع ومواضيعه المهمة ويوزع على الأعضاء، وسجل العمل يتتبع العمل المنجز ومن أنجزه ومدته لضمان توزيع عادل ومساءلة واضحة.",
+          "explain": "قرارات مقابل تتبع إنجاز.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mtg-effective",
+      "lessonId": "les-mtg-effective",
+      "topicId": "top-mtg-2",
+      "subjectId": "subj-bus-meet",
+      "title": "اختبار: استراتيجيات الاجتماع الفعال",
+      "questions": [
+        {
+          "id": "mtg41",
+          "type": "mcq",
+          "body": "متى يوصى بإرسال جدول الأعمال قبل الاجتماع؟",
+          "choices": [
+            "قبل أسبوع على الأقل",
+            "قبل ساعة فقط",
+            "بعد الاجتماع",
+            "لا داعي لإرساله"
+          ],
+          "answer": 0,
+          "explain": "أسبوع كامل مهلة كافية للمراجعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg42",
+          "type": "mcq",
+          "body": "من استراتيجيات الفعالية المذكورة:",
+          "choices": [
+            "البدء والانتهاء في الوقت المحدد",
+            "إطالة النقاشات الجانبية",
+            "منع توزيع المحضر",
+            "البدء متأخراً دائماً"
+          ],
+          "answer": 0,
+          "explain": "احترام الوقت أساس الفعالية.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg43",
+          "type": "tf",
+          "body": "يوصى بإرسال محضر الاجتماع السابق قبل أسبوع من الاجتماع التالي.",
+          "answer": true,
+          "explain": "استراتيجية مذكورة صراحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg44",
+          "type": "mcq",
+          "body": "على رئيس الاجتماع عند خروج النقاش عن المسار:",
+          "choices": [
+            "إعادة التوجيه إلى بند الجدول التالي",
+            "إنهاء الاجتماع فوراً",
+            "تجاهل الأمر",
+            "طرد المتحدث"
+          ],
+          "answer": 0,
+          "explain": "إعادة التوجيه واجب الرئيس.",
+          "difficulty": 1
+        },
+        {
+          "id": "mtg45",
+          "type": "written",
+          "body": "اذكر ثلاث استراتيجيات تجعل الاجتماع فعالاً.",
+          "modelAnswer": "إرسال الجدول قبل أسبوع على الأقل مع تذكيرات لاحقة، والبدء والانتهاء في الوقت المحدد، وإبقاء النقاش في مساره بإعادة توجيهه إلى بنود الجدول عند الخروج عنها.",
+          "explain": "جدول مبكر والتزام وتركيز.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
