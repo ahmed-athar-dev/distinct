@@ -124661,6 +124661,1009 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g10-mt4-c1",
+      "lessonId": "eg-les-g10-mt4-c1",
+      "topicId": "eg-top-g10-mt4-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: مقدمة عن الأعداد المركبة",
+      "questions": [
+        {
+          "id": "c1q1",
+          "type": "mcq",
+          "body": "قيمة i^2 تساوي:",
+          "choices": [
+            "i",
+            "1",
+            "-1",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "تعريف العدد التخيلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "c1q2",
+          "type": "mcq",
+          "body": "مرافق العدد 3 - 4i هو:",
+          "choices": [
+            "4 - 3i",
+            "-3 - 4i",
+            "3 + 4i",
+            "-3 + 4i"
+          ],
+          "answer": 2,
+          "explain": "نغير إشارة الجزء التخيلي.",
+          "difficulty": 2
+        },
+        {
+          "id": "c1q3",
+          "type": "tf",
+          "body": "حاصل ضرب العدد المركب في مرافقه عدد حقيقي دائما.",
+          "answer": true,
+          "explain": "z*z = a^2 + b^2.",
+          "difficulty": 1
+        },
+        {
+          "id": "c1q4",
+          "type": "mcq",
+          "body": "ناتج (1 + i)(1 - i) يساوي:",
+          "choices": [
+            "1",
+            "2i",
+            "2",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "1 - i^2 = 1 + 1 = 2.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-c2",
+      "lessonId": "eg-les-g10-mt4-c2",
+      "topicId": "eg-top-g10-mt4-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: تحديد نوع جذري المعادلة التربيعية",
+      "questions": [
+        {
+          "id": "c2q1",
+          "type": "mcq",
+          "body": "جذرا المعادلة x^2 - 4x + 4 = 0 هما:",
+          "choices": [
+            "مركبان",
+            "حقيقيان متساويان",
+            "غير معرفين",
+            "حقيقيان مختلفان"
+          ],
+          "answer": 1,
+          "explain": "المميز يساوي صفرا.",
+          "difficulty": 1
+        },
+        {
+          "id": "c2q2",
+          "type": "mcq",
+          "body": "إذا كان b^2 - 4ac < 0 فإن الجذرين:",
+          "choices": [
+            "لا يوجدان",
+            "حقيقي واحد",
+            "عددان مركبان مترافقان",
+            "حقيقيان مختلفان"
+          ],
+          "answer": 2,
+          "explain": "المميز السالب يدخل i.",
+          "difficulty": 2
+        },
+        {
+          "id": "c2q3",
+          "type": "tf",
+          "body": "معادلة مميزها 49 لها جذران نسبيان.",
+          "answer": true,
+          "explain": "49 مربع كامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "c2q4",
+          "type": "mcq",
+          "body": "مميز المعادلة x^2 + 2x + 5 يساوي:",
+          "choices": [
+            "-6",
+            "-16",
+            "24",
+            "16"
+          ],
+          "answer": 1,
+          "explain": "4 - 20 = -16.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-c3",
+      "lessonId": "eg-les-g10-mt4-c3",
+      "topicId": "eg-top-g10-mt4-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: العلاقة بين جذري معادلة الدرجة الثانية ومعاملات حدودها",
+      "questions": [
+        {
+          "id": "c3q1",
+          "type": "mcq",
+          "body": "مجموع جذري المعادلة 2x^2 - 8x + 3 = 0 يساوي:",
+          "choices": [
+            "3/2",
+            "-4",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "-b/a = 8/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "c3q2",
+          "type": "mcq",
+          "body": "المعادلة التي جذراها 5 و-1 هي:",
+          "choices": [
+            "x^2 + 4x + 5 = 0",
+            "x^2 - 4x - 5 = 0",
+            "x^2 + 4x - 5 = 0",
+            "x^2 - 4x + 5 = 0"
+          ],
+          "answer": 1,
+          "explain": "المجموع 4 والحاصل -5.",
+          "difficulty": 2
+        },
+        {
+          "id": "c3q3",
+          "type": "tf",
+          "body": "إذا كان حاصل ضرب الجذرين سالبا فالجذران مختلفان في الإشارة.",
+          "answer": true,
+          "explain": "لأن c/a < 0 يعني اختلاف الإشارتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "c3q4",
+          "type": "mcq",
+          "body": "إذا كان r1 + r2 = 6 وr1*r2 = 5 فإن r1^2 + r2^2 =",
+          "choices": [
+            "26",
+            "11",
+            "31",
+            "36"
+          ],
+          "answer": 0,
+          "explain": "36 - 2*5 = 26.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-c4",
+      "lessonId": "eg-les-g10-mt4-c4",
+      "topicId": "eg-top-g10-mt4-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: إشارة الدالة",
+      "questions": [
+        {
+          "id": "c4q1",
+          "type": "mcq",
+          "body": "الدالة f(x) = x^2 - 1 تكون سالبة عندما:",
+          "choices": [
+            "لكل x",
+            "x < -1",
+            "-1 < x < 1",
+            "x > 1"
+          ],
+          "answer": 2,
+          "explain": "بين الجذرين، عكس إشارة a.",
+          "difficulty": 1
+        },
+        {
+          "id": "c4q2",
+          "type": "mcq",
+          "body": "إذا كان مميز f سالبا وa > 0 فإن f(x) تكون:",
+          "choices": [
+            "سالبة لكل x",
+            "صفرا مرتين",
+            "موجبة لكل x",
+            "متغيرة الإشارة"
+          ],
+          "answer": 2,
+          "explain": "لا جذور حقيقية فالمنحنى فوق المحور.",
+          "difficulty": 2
+        },
+        {
+          "id": "c4q3",
+          "type": "tf",
+          "body": "الدالة الخطية ax + b تأخذ إشارة a لقيم x الأكبر من -b/a.",
+          "answer": true,
+          "explain": "تغير واحد للإشارة عند الجذر.",
+          "difficulty": 1
+        },
+        {
+          "id": "c4q4",
+          "type": "mcq",
+          "body": "جذر الدالة f(x) = 2x - 6 هو:",
+          "choices": [
+            "-3",
+            "3",
+            "6",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "x = 6/2 = 3.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-c5",
+      "lessonId": "eg-les-g10-mt4-c5",
+      "topicId": "eg-top-g10-mt4-alg",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: متباينات الدرجة الثانية في مجهول واحد",
+      "questions": [
+        {
+          "id": "c5q1",
+          "type": "mcq",
+          "body": "مجموعة حل x^2 - 9 < 0 هي:",
+          "choices": [
+            "(-3, 3)",
+            "(-لانهاية, -3)",
+            "ح",
+            "(3, لانهاية)"
+          ],
+          "answer": 0,
+          "explain": "سالبة بين الجذرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "c5q2",
+          "type": "mcq",
+          "body": "مجموعة حل x^2 + 2x + 5 > 0 هي:",
+          "choices": [
+            "المجموعة الخالية",
+            "x > 0",
+            "(-5, 1)",
+            "كل الأعداد الحقيقية"
+          ],
+          "answer": 3,
+          "explain": "مميز سالب وa موجب.",
+          "difficulty": 2
+        },
+        {
+          "id": "c5q3",
+          "type": "tf",
+          "body": "حل x^2 - 5x + 6 <= 0 هو الفترة المغلقة [2, 3].",
+          "answer": true,
+          "explain": "سالبة بين الجذرين والطرفان مشمولان.",
+          "difficulty": 1
+        },
+        {
+          "id": "c5q4",
+          "type": "mcq",
+          "body": "كرة ارتفاعها h(t) = -5t^2 + 20t تتجاوز 15 مترا عندما:",
+          "choices": [
+            "t > 3",
+            "لكل t",
+            "1 < t < 3",
+            "t < 1"
+          ],
+          "answer": 2,
+          "explain": "جذرا -5t^2+20t-15 هما 1 و3.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-s1",
+      "lessonId": "eg-les-g10-mt4-s1",
+      "topicId": "eg-top-g10-mt4-sim",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: تشابه المضلعات",
+      "questions": [
+        {
+          "id": "s1q1",
+          "type": "mcq",
+          "body": "يكون مضلعان متشابهين عندما:",
+          "choices": [
+            "تتساوى الزوايا وتتناسب الأضلاع",
+            "تتناسب الأضلاع فقط",
+            "تتساوى الأقطار",
+            "تتساوى الزوايا فقط"
+          ],
+          "answer": 0,
+          "explain": "الشرطان معا.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1q2",
+          "type": "mcq",
+          "body": "إذا كانت نسبة التشابه 2 فإن نسبة المساحتين:",
+          "choices": [
+            "2",
+            "4",
+            "16",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "المساحات تتبع مربع النسبة k^2.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1q3",
+          "type": "tf",
+          "body": "أي مستطيلين متشابهان.",
+          "answer": false,
+          "explain": "الأضلاع لا يلزم أن تتناسب.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1q4",
+          "type": "mcq",
+          "body": "نسبة محيطي مضلعين متشابهين بنسبة k = 5 هي:",
+          "choices": [
+            "10",
+            "25",
+            "5",
+            "1/5"
+          ],
+          "answer": 2,
+          "explain": "المحيطات تتبع k.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-s2",
+      "lessonId": "eg-les-g10-mt4-s2",
+      "topicId": "eg-top-g10-mt4-sim",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: تشابه المثلثات",
+      "questions": [
+        {
+          "id": "s2q1",
+          "type": "mcq",
+          "body": "مثلثان فيهما زاويتان قياسهما 40 و60 درجة هما:",
+          "choices": [
+            "متساويان في المساحة",
+            "لا علاقة بينهما",
+            "متطابقان",
+            "متشابهان"
+          ],
+          "answer": 3,
+          "explain": "حالة زاويتين تحسم.",
+          "difficulty": 1
+        },
+        {
+          "id": "s2q2",
+          "type": "mcq",
+          "body": "المستقيم الموازي لأحد أضلاع مثلث:",
+          "choices": [
+            "هو متوسط",
+            "ينصف الزوايا",
+            "يقسم الضلعين الآخرين تناسبيا",
+            "يساوي الضلع الثالث"
+          ],
+          "answer": 2,
+          "explain": "نتيجة التناسب الأساسية.",
+          "difficulty": 2
+        },
+        {
+          "id": "s2q3",
+          "type": "tf",
+          "body": "المثلثات المتناسبة الأضلاع المتناظرة متشابهة.",
+          "answer": true,
+          "explain": "حالة الأضلاع الثلاثة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s2q4",
+          "type": "mcq",
+          "body": "ارتفاع شجرة بظل 8 م وطالب 1.8 م ظله 1.2 م:",
+          "choices": [
+            "14 م",
+            "9 م",
+            "10 م",
+            "12 م"
+          ],
+          "answer": 3,
+          "explain": "1.8 × 8 / 1.2.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-s3",
+      "lessonId": "eg-les-g10-mt4-s3",
+      "topicId": "eg-top-g10-mt4-sim",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: العلاقة بين مساحتي مضلعين متشابهين",
+      "questions": [
+        {
+          "id": "s3q1",
+          "type": "mcq",
+          "body": "نسبة مساحتي مثلثين متشابهين بنسبة k = 1/3 هي:",
+          "choices": [
+            "1/9",
+            "1/3",
+            "9",
+            "1/6"
+          ],
+          "answer": 0,
+          "explain": "نربع النسبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s3q2",
+          "type": "mcq",
+          "body": "مضلعان متشابهان مساحتاهما 32 و50؛ فإن k يساوي:",
+          "choices": [
+            "4/5",
+            "8/10",
+            "16/25",
+            "3/5"
+          ],
+          "answer": 0,
+          "explain": "جذر(32/50) = جذر(16/25).",
+          "difficulty": 2
+        },
+        {
+          "id": "s3q3",
+          "type": "tf",
+          "body": "في خريطة بمقياس 1:1000 تكون المساحات بمقياس 1:1000000.",
+          "answer": true,
+          "explain": "مربع المقياس.",
+          "difficulty": 1
+        },
+        {
+          "id": "s3q4",
+          "type": "mcq",
+          "body": "إذا كانت نسبة المساحتين 9 وضلع في الشكل الصغير 4، فالضلع المناظر:",
+          "choices": [
+            "36",
+            "12",
+            "9",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "k = 3 فيكون 4 × 3.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-s4",
+      "lessonId": "eg-les-g10-mt4-s4",
+      "topicId": "eg-top-g10-mt4-sim",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: تطبيقات التشابه في الدائرة",
+      "questions": [
+        {
+          "id": "s4q1",
+          "type": "mcq",
+          "body": "وتران AB وCD يتقاطعان في M؛ MA=2 وMB=8 وMC=4، فإن MD =",
+          "choices": [
+            "8",
+            "6",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "2 × 8 / 4 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "s4q2",
+          "type": "mcq",
+          "body": "تنص نظرية المماس والقاطع على:",
+          "choices": [
+            "PT = PA × PB",
+            "PT = PA + PB",
+            "PT^2 = PA + PB",
+            "PT^2 = PA × PB"
+          ],
+          "answer": 3,
+          "explain": "علاقة الوسط الهندسي.",
+          "difficulty": 2
+        },
+        {
+          "id": "s4q3",
+          "type": "tf",
+          "body": "الزوايا المحيطية المتساوية تشترك في القوس نفسه، وهذا أساس تشابه مثلثات الدائرة.",
+          "answer": true,
+          "explain": "أساس البراهين.",
+          "difficulty": 1
+        },
+        {
+          "id": "s4q4",
+          "type": "mcq",
+          "body": "قاطعان من P: PA=3 وPB=12 وPC=4، فإن PD =",
+          "choices": [
+            "3",
+            "9",
+            "8",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "3 × 12 / 4 = 9.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-p1",
+      "lessonId": "eg-les-g10-mt4-p1",
+      "topicId": "eg-top-g10-mt4-prop",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: المستقيمات المتوازية والأجزاء المتناسبة",
+      "questions": [
+        {
+          "id": "p1q1",
+          "type": "mcq",
+          "body": "DE يوازي BC في المثلث ABC، AD=3 وDB=6 وAE=4؛ فإن EC =",
+          "choices": [
+            "12",
+            "6",
+            "2",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "AE × DB / AD = 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "p1q2",
+          "type": "mcq",
+          "body": "القطع المتوسط في المثلث:",
+          "choices": [
+            "يوازي القاعدة ويساوي نصفها",
+            "يساوي القاعدة",
+            "متوسط من الرأس",
+            "يعامد القاعدة"
+          ],
+          "answer": 0,
+          "explain": "حالة خاصة من طالس.",
+          "difficulty": 2
+        },
+        {
+          "id": "p1q3",
+          "type": "tf",
+          "body": "إذا قسم مستقيم ضلعين تناسبيا كان موازيا للضلع الثالث.",
+          "answer": true,
+          "explain": "عكس نظرية طالس.",
+          "difficulty": 1
+        },
+        {
+          "id": "p1q4",
+          "type": "mcq",
+          "body": "متوازيات تقطع قاطعين في A,B,C وD,E,F؛ فإن:",
+          "choices": [
+            "AB/EF = BC/DE",
+            "AB × BC = DE × EF",
+            "AB/BC = DE/EF",
+            "AB = DE"
+          ],
+          "answer": 2,
+          "explain": "الأجزاء المتناسبة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-p2",
+      "lessonId": "eg-les-g10-mt4-p2",
+      "topicId": "eg-top-g10-mt4-prop",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: منصف زاوية المثلث والأجزاء المتناسبة",
+      "questions": [
+        {
+          "id": "p2q1",
+          "type": "mcq",
+          "body": "AD منصف للزاوية A في ABC؛ فإن BD/DC تساوي:",
+          "choices": [
+            "1",
+            "AB/BC",
+            "AB/AC",
+            "AC/BC"
+          ],
+          "answer": 2,
+          "explain": "نظرية منصف الزاوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "p2q2",
+          "type": "mcq",
+          "body": "AB=8 وAC=4 وBC=9؛ فإن BD =",
+          "choices": [
+            "4.5",
+            "2",
+            "3",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "BD:DC = 2:1 من 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "p2q3",
+          "type": "tf",
+          "body": "منصف الزاوية الخارجية يقسم الضلع المقابل خارجيا بنسبة الضلعين المجاورين.",
+          "answer": true,
+          "explain": "نظرية المنصف الخارجي.",
+          "difficulty": 1
+        },
+        {
+          "id": "p2q4",
+          "type": "mcq",
+          "body": "إذا كانت BD/DC = 1 فإن المنصف يقابل BC في:",
+          "choices": [
+            "مركز ثقله",
+            "رأسه",
+            "نقطة تثليثه",
+            "منتصفه"
+          ],
+          "answer": 3,
+          "explain": "جزءان متساويان.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-t1",
+      "lessonId": "eg-les-g10-mt4-t1",
+      "topicId": "eg-top-g10-mt4-trig",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: الزاوية الموجهة",
+      "questions": [
+        {
+          "id": "t1q1",
+          "type": "mcq",
+          "body": "الزاوية الموجهة المقاسة عكس اتجاه عقارب الساعة تكون:",
+          "choices": [
+            "غير معرفة",
+            "سالبة",
+            "صفرا",
+            "موجبة"
+          ],
+          "answer": 3,
+          "explain": "اصطلاح الإشارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "t1q2",
+          "type": "mcq",
+          "body": "الزاوية المتنتهية مع 400 درجة هي:",
+          "choices": [
+            "-320",
+            "-40",
+            "140",
+            "40 درجة"
+          ],
+          "answer": 3,
+          "explain": "400 - 360 = 40.",
+          "difficulty": 2
+        },
+        {
+          "id": "t1q3",
+          "type": "tf",
+          "body": "الزوايا 30 و390 و-330 درجة متنتهية.",
+          "answer": true,
+          "explain": "تختلف بمضاعفات 360.",
+          "difficulty": 1
+        },
+        {
+          "id": "t1q4",
+          "type": "mcq",
+          "body": "في الوضع القياسي يقع الضلع الابتدائي على:",
+          "choices": [
+            "أي مكان",
+            "محور x الموجب",
+            "محور x السالب",
+            "محور y"
+          ],
+          "answer": 1,
+          "explain": "اصطلاح الوضع القياسي.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-t2",
+      "lessonId": "eg-les-g10-mt4-t2",
+      "topicId": "eg-top-g10-mt4-trig",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: نظاما قياس الزاوية: الدرجة والراديان",
+      "questions": [
+        {
+          "id": "t2q1",
+          "type": "mcq",
+          "body": "π/3 راديان بالدرجات تساوي:",
+          "choices": [
+            "45",
+            "60",
+            "90",
+            "30"
+          ],
+          "answer": 1,
+          "explain": "180/3 = 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "t2q2",
+          "type": "mcq",
+          "body": "للتحويل من الدرجات إلى الراديان نضرب في:",
+          "choices": [
+            "360",
+            "π/180",
+            "2π",
+            "180/π"
+          ],
+          "answer": 1,
+          "explain": "من 180 درجة = π راديان.",
+          "difficulty": 2
+        },
+        {
+          "id": "t2q3",
+          "type": "tf",
+          "body": "صيغة طول القوس l = r×θ صحيحة عندما يكون θ بالراديان.",
+          "answer": true,
+          "explain": "تعريف الراديان.",
+          "difficulty": 1
+        },
+        {
+          "id": "t2q4",
+          "type": "mcq",
+          "body": "270 درجة بالراديان تساوي:",
+          "choices": [
+            "π/2",
+            "3π/4",
+            "3π/2",
+            "2π/3"
+          ],
+          "answer": 2,
+          "explain": "270/180 = 3/2.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-t3",
+      "lessonId": "eg-les-g10-mt4-t3",
+      "topicId": "eg-top-g10-mt4-trig",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: الدوال المثلثية",
+      "questions": [
+        {
+          "id": "t3q1",
+          "type": "mcq",
+          "body": "في الربع الثاني الدالة الموجبة هي:",
+          "choices": [
+            "الجيب",
+            "جيب التمام",
+            "لا شيء",
+            "الظل"
+          ],
+          "answer": 0,
+          "explain": "جا وحدها موجبة في الربع الثاني.",
+          "difficulty": 1
+        },
+        {
+          "id": "t3q2",
+          "type": "mcq",
+          "body": "جا 30 درجة تساوي:",
+          "choices": [
+            "جذر3/2",
+            "1/2",
+            "جذر2/2",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "من مثلث 30-60-90.",
+          "difficulty": 2
+        },
+        {
+          "id": "t3q3",
+          "type": "tf",
+          "body": "جا^2 θ + جتا^2 θ = 1 لكل زاوية.",
+          "answer": true,
+          "explain": "المتطابقة الأساسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "t3q4",
+          "type": "mcq",
+          "body": "دور ظا θ هو:",
+          "choices": [
+            "2π",
+            "90",
+            "180 درجة",
+            "360"
+          ],
+          "answer": 2,
+          "explain": "الظل يتكرر كل π.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-t4",
+      "lessonId": "eg-les-g10-mt4-t4",
+      "topicId": "eg-top-g10-mt4-trig",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: الزوايا المرتبطة",
+      "questions": [
+        {
+          "id": "t4q1",
+          "type": "mcq",
+          "body": "جا 150 درجة تساوي:",
+          "choices": [
+            "1/2",
+            "جذر3/2",
+            "-جذر3/2",
+            "-1/2"
+          ],
+          "answer": 0,
+          "explain": "جا(180 - 30) = جا 30.",
+          "difficulty": 1
+        },
+        {
+          "id": "t4q2",
+          "type": "mcq",
+          "body": "جتا(-60 درجة) تساوي:",
+          "choices": [
+            "0",
+            "1/2",
+            "-1/2",
+            "جذر3/2"
+          ],
+          "answer": 1,
+          "explain": "جيب التمام زوجية: جتا 60.",
+          "difficulty": 2
+        },
+        {
+          "id": "t4q3",
+          "type": "tf",
+          "body": "جا(90 - θ) = جتا θ لكل زاوية θ.",
+          "answer": true,
+          "explain": "متطابقة الدالتين المتتامتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "t4q4",
+          "type": "mcq",
+          "body": "ظا(180 - 45) تساوي:",
+          "choices": [
+            "0",
+            "1",
+            "غير معرفة",
+            "-1"
+          ],
+          "answer": 3,
+          "explain": "الظل فردية حول 180: -ظا 45.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-t5",
+      "lessonId": "eg-les-g10-mt4-t5",
+      "topicId": "eg-top-g10-mt4-trig",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: التمثيل البياني للدوال المثلثية",
+      "questions": [
+        {
+          "id": "t5q1",
+          "type": "mcq",
+          "body": "اتساع y = 5 جتا x هو:",
+          "choices": [
+            "1",
+            "10",
+            "5",
+            "2.5"
+          ],
+          "answer": 2,
+          "explain": "المعامل a.",
+          "difficulty": 1
+        },
+        {
+          "id": "t5q2",
+          "type": "mcq",
+          "body": "دور y = جا(4x) هو:",
+          "choices": [
+            "45",
+            "90 درجة",
+            "180",
+            "360"
+          ],
+          "answer": 1,
+          "explain": "360/4 = 90.",
+          "difficulty": 2
+        },
+        {
+          "id": "t5q3",
+          "type": "tf",
+          "body": "منحنى الظل له خطوط تقارب رأسية حيث ينعدم جيب التمام.",
+          "answer": true,
+          "explain": "ظا = جا/جتا.",
+          "difficulty": 1
+        },
+        {
+          "id": "t5q4",
+          "type": "mcq",
+          "body": "y = جا(x - 30) هو منحنى الجيب مزاحا:",
+          "choices": [
+            "30 لأعلى",
+            "30 يسارا",
+            "دوره 30",
+            "30 درجة يمينا"
+          ],
+          "answer": 3,
+          "explain": "x - d تزيح يمينا بمقدار d.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mt4-t6",
+      "lessonId": "eg-les-g10-mt4-t6",
+      "topicId": "eg-top-g10-mt4-trig",
+      "subjectId": "eg-subj-g10-math",
+      "title": "اختبار: إيجاد قياس زاوية بدلالة إحدى نسبها المثلثية",
+      "questions": [
+        {
+          "id": "t6q1",
+          "type": "mcq",
+          "body": "حلّا جتا θ = 1/2 في [0, 360) هما:",
+          "choices": [
+            "60 و120",
+            "30 و330",
+            "60 فقط",
+            "60 و300"
+          ],
+          "answer": 3,
+          "explain": "جتا 60 = 1/2 والتماثل.",
+          "difficulty": 1
+        },
+        {
+          "id": "t6q2",
+          "type": "mcq",
+          "body": "المعادلة جا θ = 2 لها:",
+          "choices": [
+            "عدد لا نهائي",
+            "لا حل",
+            "حلان",
+            "حل واحد"
+          ],
+          "answer": 1,
+          "explain": "خارج المدى [-1, 1].",
+          "difficulty": 2
+        },
+        {
+          "id": "t6q3",
+          "type": "tf",
+          "body": "حلول ظا θ = 1 هي 45 + 180k درجة.",
+          "answer": true,
+          "explain": "دور الظل 180.",
+          "difficulty": 1
+        },
+        {
+          "id": "t6q4",
+          "type": "mcq",
+          "body": "جا θ = 1 في [0, 360) تعطي:",
+          "choices": [
+            "90 و270",
+            "0 و180",
+            "45",
+            "90 فقط"
+          ],
+          "answer": 3,
+          "explain": "القيمة العظمى في الأعلى.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
