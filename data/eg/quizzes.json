@@ -147789,6 +147789,478 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-pq-c1",
+      "lessonId": "eg-les-g12-pq-c1",
+      "topicId": "eg-top-g12-pq-u1",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Chapter 1: Electric current and Ohm's law",
+      "questions": [
+        {
+          "id": "c1q1",
+          "type": "mcq",
+          "body": "Ohm's law is written:",
+          "choices": [
+            "V = I R",
+            "V = I / R",
+            "V = I + R",
+            "V = R / I"
+          ],
+          "answer": 0,
+          "explain": "Voltage proportional to current.",
+          "difficulty": 1
+        },
+        {
+          "id": "c1q2",
+          "type": "mcq",
+          "body": "Two resistors in series have total resistance:",
+          "choices": [
+            "1/R1 + 1/R2",
+            "R1 + R2",
+            "R1 - R2",
+            "R1 times R2"
+          ],
+          "answer": 1,
+          "explain": "Series resistors add.",
+          "difficulty": 2
+        },
+        {
+          "id": "c1q3",
+          "type": "tf",
+          "body": "The resistance of a wire increases as its length increases.",
+          "answer": true,
+          "explain": "R is proportional to L.",
+          "difficulty": 1
+        },
+        {
+          "id": "c1q4",
+          "type": "mcq",
+          "body": "The terminal voltage of a source with internal resistance r is:",
+          "choices": [
+            "emf times r",
+            "emf plus I r",
+            "emf minus I r",
+            "emf over r"
+          ],
+          "answer": 2,
+          "explain": "Voltage lost inside the source.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-c2",
+      "lessonId": "eg-les-g12-pq-c2",
+      "topicId": "eg-top-g12-pq-u1",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Chapter 2: Magnetic effects of electric current and measuring instruments",
+      "questions": [
+        {
+          "id": "c2q1",
+          "type": "mcq",
+          "body": "The force on a current-carrying wire in a magnetic field is:",
+          "choices": [
+            "F = B I L sin theta",
+            "F = B / I",
+            "F = B I / L",
+            "F = I L"
+          ],
+          "answer": 0,
+          "explain": "Magnetic force law.",
+          "difficulty": 1
+        },
+        {
+          "id": "c2q2",
+          "type": "mcq",
+          "body": "To turn a galvanometer into an ammeter we connect a:",
+          "choices": [
+            "battery in series",
+            "high resistance in series",
+            "low resistance in parallel",
+            "capacitor"
+          ],
+          "answer": 2,
+          "explain": "The shunt carries most of the current.",
+          "difficulty": 2
+        },
+        {
+          "id": "c2q3",
+          "type": "tf",
+          "body": "A voltmeter is made by adding a high resistance in series with a galvanometer.",
+          "answer": true,
+          "explain": "The multiplier limits the current.",
+          "difficulty": 1
+        },
+        {
+          "id": "c2q4",
+          "type": "mcq",
+          "body": "The magnetic field inside a long solenoid is:",
+          "choices": [
+            "mu n I",
+            "zero",
+            "mu I / 2 pi d",
+            "mu I L"
+          ],
+          "answer": 0,
+          "explain": "Uniform inside.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-c3",
+      "lessonId": "eg-les-g12-pq-c3",
+      "topicId": "eg-top-g12-pq-u1",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Chapter 3: Electromagnetic induction",
+      "questions": [
+        {
+          "id": "c3q1",
+          "type": "mcq",
+          "body": "Faraday's law relates the induced emf to the:",
+          "choices": [
+            "color of the wire",
+            "rate of change of flux",
+            "mass of the coil",
+            "length of time only"
+          ],
+          "answer": 1,
+          "explain": "Statement of the law.",
+          "difficulty": 1
+        },
+        {
+          "id": "c3q2",
+          "type": "mcq",
+          "body": "Lenz's law says the induced current:",
+          "choices": [
+            "opposes the change causing it",
+            "is always constant",
+            "aids the change",
+            "is always zero"
+          ],
+          "answer": 0,
+          "explain": "Conservation of energy.",
+          "difficulty": 2
+        },
+        {
+          "id": "c3q3",
+          "type": "tf",
+          "body": "In a transformer, Vs/Vp equals Ns/Np.",
+          "answer": true,
+          "explain": "Ratio of turns.",
+          "difficulty": 1
+        },
+        {
+          "id": "c3q4",
+          "type": "mcq",
+          "body": "The unit of inductance is the:",
+          "choices": [
+            "farad",
+            "henry",
+            "tesla",
+            "ohm"
+          ],
+          "answer": 1,
+          "explain": "Unit of L.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-c4",
+      "lessonId": "eg-les-g12-pq-c4",
+      "topicId": "eg-top-g12-pq-u1",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Chapter 4: AC circuits",
+      "questions": [
+        {
+          "id": "c4q1",
+          "type": "mcq",
+          "body": "The rms value of an alternating voltage is:",
+          "choices": [
+            "maximum times 2",
+            "twice the average",
+            "maximum divided by root 2",
+            "maximum squared"
+          ],
+          "answer": 2,
+          "explain": "Effective value.",
+          "difficulty": 1
+        },
+        {
+          "id": "c4q2",
+          "type": "mcq",
+          "body": "At resonance in a series RLC circuit:",
+          "choices": [
+            "current is zero",
+            "R is zero",
+            "XL is zero",
+            "XL equals XC"
+          ],
+          "answer": 3,
+          "explain": "Impedance is smallest.",
+          "difficulty": 2
+        },
+        {
+          "id": "c4q3",
+          "type": "tf",
+          "body": "In a pure resistor the current and voltage are in phase.",
+          "answer": true,
+          "explain": "No phase difference.",
+          "difficulty": 1
+        },
+        {
+          "id": "c4q4",
+          "type": "mcq",
+          "body": "The impedance of a series RLC circuit is:",
+          "choices": [
+            "XL / XC",
+            "R + XL + XC",
+            "root of R squared plus (XL - XC) squared",
+            "R times XL"
+          ],
+          "answer": 2,
+          "explain": "Phasor sum.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-c5",
+      "lessonId": "eg-les-g12-pq-c5",
+      "topicId": "eg-top-g12-pq-u2",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Chapter 5: Wave-particle duality",
+      "questions": [
+        {
+          "id": "c5q1",
+          "type": "mcq",
+          "body": "The energy of a photon is:",
+          "choices": [
+            "h f",
+            "h / f",
+            "h squared",
+            "f / h"
+          ],
+          "answer": 0,
+          "explain": "Planck relation.",
+          "difficulty": 1
+        },
+        {
+          "id": "c5q2",
+          "type": "mcq",
+          "body": "Raising the light intensity in the photoelectric effect increases the:",
+          "choices": [
+            "kinetic energy of each electron",
+            "number of ejected electrons",
+            "threshold frequency",
+            "work function"
+          ],
+          "answer": 1,
+          "explain": "Intensity means more photons.",
+          "difficulty": 2
+        },
+        {
+          "id": "c5q3",
+          "type": "tf",
+          "body": "Matter has wave properties with wavelength h over m v.",
+          "answer": true,
+          "explain": "De Broglie hypothesis.",
+          "difficulty": 1
+        },
+        {
+          "id": "c5q4",
+          "type": "mcq",
+          "body": "Electrons are ejected only when photon energy exceeds the:",
+          "choices": [
+            "charge",
+            "work function",
+            "mass",
+            "resistance"
+          ],
+          "answer": 1,
+          "explain": "Threshold condition.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-c6",
+      "lessonId": "eg-les-g12-pq-c6",
+      "topicId": "eg-top-g12-pq-u2",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Chapter 6: Atomic spectra",
+      "questions": [
+        {
+          "id": "c6q1",
+          "type": "mcq",
+          "body": "When an electron jumps to a lower level, the atom emits:",
+          "choices": [
+            "a proton",
+            "a neutron",
+            "nothing",
+            "a photon"
+          ],
+          "answer": 3,
+          "explain": "Energy difference becomes light.",
+          "difficulty": 1
+        },
+        {
+          "id": "c6q2",
+          "type": "mcq",
+          "body": "The Balmer series ends at the level:",
+          "choices": [
+            "n = 2",
+            "n = 4",
+            "n = 1",
+            "n = 3"
+          ],
+          "answer": 0,
+          "explain": "Visible hydrogen lines.",
+          "difficulty": 2
+        },
+        {
+          "id": "c6q3",
+          "type": "tf",
+          "body": "Each element has its own characteristic line spectrum.",
+          "answer": true,
+          "explain": "Used to identify elements.",
+          "difficulty": 1
+        },
+        {
+          "id": "c6q4",
+          "type": "mcq",
+          "body": "The energy of the nth hydrogen level is:",
+          "choices": [
+            "-13.6 n eV",
+            "-13.6 eV over n squared",
+            "n squared",
+            "13.6 n eV"
+          ],
+          "answer": 1,
+          "explain": "Bohr formula.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-c7",
+      "lessonId": "eg-les-g12-pq-c7",
+      "topicId": "eg-top-g12-pq-u2",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Chapter 7: Lasers and their applications",
+      "questions": [
+        {
+          "id": "c7q1",
+          "type": "mcq",
+          "body": "Laser light is:",
+          "choices": [
+            "coherent and monochromatic",
+            "random in phase",
+            "incoherent",
+            "white and scattered"
+          ],
+          "answer": 0,
+          "explain": "Key properties.",
+          "difficulty": 1
+        },
+        {
+          "id": "c7q2",
+          "type": "mcq",
+          "body": "Laser action needs:",
+          "choices": [
+            "a magnet",
+            "a large resistor",
+            "a transformer",
+            "population inversion"
+          ],
+          "answer": 3,
+          "explain": "More atoms excited.",
+          "difficulty": 2
+        },
+        {
+          "id": "c7q3",
+          "type": "tf",
+          "body": "Stimulated emission produces a photon identical to the stimulating one.",
+          "answer": true,
+          "explain": "Same frequency, phase and direction.",
+          "difficulty": 1
+        },
+        {
+          "id": "c7q4",
+          "type": "mcq",
+          "body": "The helium-neon laser is an example of a:",
+          "choices": [
+            "gas laser",
+            "nuclear laser",
+            "solid laser",
+            "liquid laser only"
+          ],
+          "answer": 0,
+          "explain": "Common gas laser.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-c8",
+      "lessonId": "eg-les-g12-pq-c8",
+      "topicId": "eg-top-g12-pq-u3",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Chapter 8: Modern electronics",
+      "questions": [
+        {
+          "id": "c8q1",
+          "type": "mcq",
+          "body": "A diode conducts when it is:",
+          "choices": [
+            "forward biased",
+            "unconnected",
+            "heated only",
+            "reverse biased"
+          ],
+          "answer": 0,
+          "explain": "Forward bias lets current pass.",
+          "difficulty": 1
+        },
+        {
+          "id": "c8q2",
+          "type": "mcq",
+          "body": "An n-type semiconductor is made by doping with:",
+          "choices": [
+            "a noble gas",
+            "a metal",
+            "a trivalent atom",
+            "a pentavalent atom"
+          ],
+          "answer": 3,
+          "explain": "Extra electrons.",
+          "difficulty": 2
+        },
+        {
+          "id": "c8q3",
+          "type": "tf",
+          "body": "A transistor can work as an amplifier and a switch.",
+          "answer": true,
+          "explain": "Base current controls collector current.",
+          "difficulty": 1
+        },
+        {
+          "id": "c8q4",
+          "type": "mcq",
+          "body": "An AND gate gives output 1 only when:",
+          "choices": [
+            "either input is 1",
+            "the input is 0",
+            "both inputs are 1",
+            "both inputs are 0"
+          ],
+          "answer": 2,
+          "explain": "Truth table of AND.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
