@@ -334049,6 +334049,140 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-pvsx-psh",
+      "lessonId": "les-pvsx-psh",
+      "topicId": "top-pvsx-1",
+      "subjectId": "subj-solarpv-dsol",
+      "title": "اختبار: القدرة والطاقة وساعات الذروة الشمسية",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "وحدة الطاقة اليومية:",
+          "choices": [
+            "واط ساعة",
+            "واط",
+            "فولت",
+            "أمبير"
+          ],
+          "answer": 0,
+          "explain": "الطاقة = قدرة × زمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "القدرة المطلوبة في المثال:",
+          "choices": [
+            "800 واط",
+            "600 واط",
+            "3000 واط",
+            "15000 واط"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 3000 ÷ 3.75.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "عدد ألواح 400 واط للمثال:",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 800 ÷ 400.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "الواط ساعة وحدة قدرة.",
+          "answer": false,
+          "explain": "هي وحدة طاقة والواط وحدة قدرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح حساب قدرة المصفوفة.",
+          "modelAnswer": "قدرة؛ طاقة؛ PSH؛ كفاءة؛ CED؛ SARE؛ 800؛ لوحان؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "القدرة = الطاقة ÷ (PSH × الكفاءة).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pvsx-energy",
+      "lessonId": "les-pvsx-energy",
+      "topicId": "top-pvsx-1",
+      "subjectId": "subj-solarpv-dsol",
+      "title": "اختبار: من الواط إلى الكيلوواط ساعة",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "500 واط بالكيلوواط:",
+          "choices": [
+            "0.5",
+            "5",
+            "50",
+            "0.05"
+          ],
+          "answer": 0,
+          "explain": "القسمة على 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "طاقة جهاز 0.5 كيلوواط لمدة 6 ساعات:",
+          "choices": [
+            "3 كيلوواط ساعة",
+            "6 كيلوواط ساعة",
+            "0.5 كيلوواط ساعة",
+            "12 كيلوواط ساعة"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 0.5 × 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "استهلاك 30 يوماً في المثال:",
+          "choices": [
+            "90 كيلوواط ساعة",
+            "30 كيلوواط ساعة",
+            "3 كيلوواط ساعة",
+            "180 كيلوواط ساعة"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 3 × 30.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "الكيلوواط ساعة وحدة قدرة.",
+          "answer": false,
+          "explain": "هي وحدة طاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "حول من واط إلى كيلوواط ساعة.",
+          "modelAnswer": "W؛ kW؛ 1000؛ ساعات؛ kWh؛ 3؛ 90؛ 75%؛ أرقام افتراضية؛ فاقد؛ والقاعدة.",
+          "explain": "kWh = kW × h.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
