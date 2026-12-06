@@ -124,7 +124,9 @@ if (!found) {
       ${quiz ? `<a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="clipboard-check"></i> اختبر نفسك في هذا الدرس</a>` : ''}
       ${mainVid ? `<a class="btn teal" href="${videoUrl(mainVid.video)}"><i data-lucide="play"></i> شاهد شرح الفيديو</a>` : ''}
       <a class="btn ghost" href="tutor.html?lesson=${encodeURIComponent(lesson.id)}"><i data-lucide="bot"></i> اسأل المدرس الذكي</a>
+      ${Array.isArray(lesson.terms) && lesson.terms.length ? `<a class="btn ghost" href="review.html?tab=cards&lesson=${encodeURIComponent(lesson.id)}"><i data-lucide="layers"></i> بطاقات هذا الدرس</a>` : ''}
     </div>
+    <div id="focus-box" style="margin:-8px 0 24px"></div>
     ${nb ? `<div class="card" id="next-lesson" style="margin:0 0 24px;border-color:var(--indigo-400)">
       <div class="muted small" style="margin-bottom:8px">الدرس ${nb.position} من ${nb.total} في ${subject.name}</div>
       <div class="row" style="flex-wrap:wrap;gap:8px">
@@ -150,6 +152,7 @@ if (!found) {
         <div class="between"><strong>${r.title}</strong><span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${r.verified_at}</span></div>
         <p class="muted small">${r.description}</p>
       </a>`).join('')}</div>` : ''}`;
+  import('./assets/js/focusui.js').then(m => { m.mountFocus(document.getElementById('focus-box')); refreshIcons(); });
   document.getElementById('lv-play')?.addEventListener('click', () => {
     const box = document.getElementById('lesson-video'), yt = box.dataset.yt;
     box.querySelector('#lv-play').outerHTML = `<div style="position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?rel=0&modestbranding=1&autoplay=1" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen title="فيديو الدرس" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>`;

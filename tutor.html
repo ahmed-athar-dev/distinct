@@ -14,7 +14,7 @@
 <main class="container section" style="max-width:820px">
   <div class="row" style="margin-bottom:6px">
     <span class="subject-icon" style="background:linear-gradient(135deg,var(--indigo-600),var(--purple-400))"><i data-lucide="brain-circuit"></i></span>
-    <div><h2 style="font-size:24px">المدرس الذكي</h2><p class="muted small">مدرس شخصي بأنماط تدريس سبعة</p></div>
+    <div><h2 style="font-size:24px">المدرس الذكي</h2><p class="muted small">مدرس شخصي بأنماط تدريس ثمانية</p></div>
   </div>
 
   <div class="card" id="ctx-card" style="display:none;margin:12px 0"></div>
@@ -27,6 +27,7 @@
     <button class="chip mode-pill" data-mode="review">مراجعة وتلخيص</button>
     <button class="chip mode-pill" data-mode="stepwise">خطوة بخطوة</button>
     <button class="chip mode-pill" data-mode="socratic">سقراطي (تلميحات بلا حل)</button>
+    <button class="chip mode-pill" data-mode="local">بلهجة قريبة</button>
   </div>
 
   <div class="card chat" id="chat">
@@ -83,6 +84,7 @@ const MODES = {
   exam: 'حاكي أسلوب أسئلة الامتحان على هذا الموضوع مع إجابات نموذجية.',
   review: 'لخّص الموضوع في نقاط مركزة للمراجعة السريعة.',
   stepwise: STEP_MODE,
+  local: 'اشرح بلهجة عامية بسيطة وقريبة من الطالب (بيضاء مفهومة في بلاد الشام ومصر)، بجمل قصيرة وأمثلة من حياته اليومية، وأبقِ المصطلحات العلمية بالفصحى بين قوسين عند أول ذكر.',
   socratic: 'لا تعط الإجابة مباشرة؛ وجّه السائل بتلميحات وأسئلة تقوده للحل.',
 };
 let mode = 'simple';

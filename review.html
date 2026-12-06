@@ -24,6 +24,7 @@
 import { boot, refreshIcons, md } from './assets/js/ui.js';
 import { getCurriculum, getQuizzes, getLessonBodies, getSubjectQuizzes } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
+import { weakTopics } from './assets/js/weakness.js';
 import { buildDeck, pickSession, currentMistakes, scheduleSummary, saveCardRating, RATINGS } from './assets/js/review.js';
 
 boot('dashboard.html');
@@ -39,7 +40,9 @@ const subjName = id => subjects.find(x => x.s.id === id)?.s.name || id;
 const lessonTitle = {}; for (const x of subjects) for (const t of x.s.topics) for (const l of t.lessons) lessonTitle[l.id] = l.title;
 const profile = store.getProfile();
 const params = new URLSearchParams(location.search);
-const state = { tab: params.get('tab') || 'cards', subject: params.get('subject') || (profile?.subjects || []).find(id => subjects.some(x => x.s.id === id)) || '' };
+const lessonParam = params.get('lesson') || '';
+const lessonSubject = lessonParam ? (subjects.find(x => x.s.topics.some(t => (t.lessons || []).some(l => l.id === lessonParam))) || {}).s?.id : '';
+const state = { tab: params.get('tab') || 'cards', topic: '', lesson: lessonParam, subject: lessonSubject || params.get('subject') || (profile?.subjects || []).find(id => subjects.some(x => x.s.id === id)) || '' };
 const day = iso => new Date(iso).toLocaleDateString('ar', { day: 'numeric', month: 'long' });
 
 function header() {
@@ -51,13 +54,31 @@ function header() {
     <div class="card" style="text-align:center;padding:12px 6px"><div class="stat-v" style="color:var(--warning)">${sc.dueLessons.length}</div><div class="muted small">درس للمراجعة</div></div>
     <div class="card" style="text-align:center;padding:12px 6px"><div class="stat-v" style="color:#ef4444">${mis.length}</div><div class="muted small">سؤال خاطئ</div></div>
   </div>
-  <div class="tabs">${[['cards', 'البطاقات'], ['mistakes', 'سجل الأخطاء'], ['schedule', 'جدولي']].map(([k, n]) => `<button class="btn sm ${state.tab === k ? '' : 'ghost'}" data-tab="${k}">${n}</button>`).join('')}</div><div id="pane"></div>`;
+  <div class="tabs">${[['weak', 'نقاط الضعف'], ['cards', 'البطاقات'], ['mistakes', 'سجل الأخطاء'], ['schedule', 'جدولي']].map(([k, n]) => `<button class="btn sm ${state.tab === k ? '' : 'ghost'}" data-tab="${k}">${n}</button>`).join('')}</div><div id="pane"></div>`;
 }
 function paint() {
   app.innerHTML = header();
-  app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { state.tab = b.dataset.tab; paint(); });
-  ({ cards: cardsTab, mistakes: mistakesTab, schedule: scheduleTab })[state.tab]();
+  app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { state.tab = b.dataset.tab; state.topic = ''; paint(); });
+  ({ weak: weakTab, cards: cardsTab, mistakes: mistakesTab, schedule: scheduleTab })[state.tab]();
   refreshIcons();
+}
+
+// ---- نقاط الضعف ----
+function weakTab() {
+  const pane = document.getElementById('pane');
+  const topics = subjects.flatMap(x => x.s.topics.map(t => ({ id: t.id, name: t.name, subjectId: x.s.id, subjectName: x.s.name, lessonIds: (t.lessons || []).map(l => l.id) })));
+  const rows = weakTopics(store.getMastery(), topics, store.getProgress().lessons);
+  if (!rows.length) { pane.innerHTML = '<div class="card muted" style="text-align:center"><i data-lucide="sparkles"></i><p style="margin:8px 0 0">لا نقاط ضعف مسجلة بعد. خذ اختبارًا أو اثنين وسنُظهر لك هنا الموضوعات التي تحتاج مراجعة، وماذا تفعل بها.</p></div>'; return; }
+  const mis = currentMistakes(store.getProgress().attempts);
+  pane.innerHTML = '<p class="muted small" style="margin:0 0 10px">مبنية على نتائج اختباراتك على هذا الجهاز. الأضعف أولًا. لا حكم بلا بيانات كافية.</p>' + rows.map((r, i) => {
+    const ls = new Set(r.topic.lessonIds), n = mis.filter(m => ls.has((lite.find(q => q.id === m.quizId) || {}).lessonId)).length;
+    const quiz = lite.find(q => ls.has(q.lessonId) && !q.placement);
+    const tone = r.status === 'review' ? 'var(--warning)' : 'var(--indigo-500)';
+    return `<div class="card" style="margin-bottom:10px;border-inline-start:4px solid ${tone}"><div class="between" style="gap:8px;flex-wrap:wrap"><div><strong>${esc(r.topic.name)}</strong><div class="muted small">${esc(r.topic.subjectName)} · ${r.attempts} ${r.attempts === 1 ? 'محاولة' : 'محاولات'}</div></div><span class="chip ${r.status === 'review' ? 'warn' : 'info'}">${r.pct}%</span></div>
+      <div class="progress" style="margin:8px 0"><span style="width:${r.pct}%;background:${tone}"></span></div>
+      <div class="row" style="gap:8px;flex-wrap:wrap">${r.lessonId ? `<a class="btn sm" href="lesson.html?lesson=${encodeURIComponent(r.lessonId)}"><i data-lucide="book-open"></i> راجع الدرس المقترح</a>` : ''}${quiz ? `<a class="btn sm ghost" href="quiz.html?quiz=${encodeURIComponent(quiz.id)}"><i data-lucide="clipboard-check"></i> أعد الاختبار</a>` : ''}${n ? `<button class="btn sm ghost" data-topic="${esc(r.topic.id)}"><i data-lucide="lightbulb"></i> أخطائي هنا (${n})</button>` : ''}</div></div>`;
+  }).join('');
+  pane.querySelectorAll('[data-topic]').forEach(b => b.onclick = () => { state.topic = b.dataset.topic; state.tab = 'mistakes'; paint(); });
 }
 
 // ---- بطاقات المصطلحات ----
@@ -76,8 +97,10 @@ async function cardsTab() {
     const sub = subjects.find(x => x.s.id === state.subject).s;
     lessons = sub.topics.flatMap(t => t.lessons).map(l => ({ id: l.id, title: l.title, terms: bodies[l.id]?.terms || [] }));
   } catch { deckEl.innerHTML = '<div class="card muted" style="text-align:center">تعذّر تحميل البطاقات. تحقق من الاتصال وحاول مجددًا.</div>'; return; }
-  const cards = buildDeck(lessons);
-  if (!cards.length) { deckEl.innerHTML = '<div class="card muted" style="text-align:center">لا توجد مصطلحات لهذه المادة بعد.</div>'; return; }
+  const cards = buildDeck(lessons).filter(c => !state.lesson || c.lessonId === state.lesson);
+  if (state.lesson) deckEl.insertAdjacentHTML('beforebegin', `<p class="muted small" style="margin:10px 0 0">بطاقات درس «${esc(lessonTitle[state.lesson] || '')}» فقط. <a href="#" id="all-cards">كل بطاقات المادة</a></p>`);
+  document.getElementById('all-cards')?.addEventListener('click', e => { e.preventDefault(); state.lesson = ''; session = null; cardsTab(); });
+  if (!cards.length) { deckEl.innerHTML = '<div class="card muted" style="text-align:center">لا توجد مصطلحات لهذا الدرس بعد.</div>'; return; }
   const rv = store.getProgress().review;
   if (!session) session = { ...pickSession(cards, rv), i: 0, done: 0, shown: false };
   const s = session;
@@ -96,16 +119,19 @@ async function cardsTab() {
 // ---- سجل الأخطاء ----
 async function mistakesTab() {
   const pane = document.getElementById('pane');
-  const mis = currentMistakes(store.getProgress().attempts);
+  const topicLessons = state.topic ? new Set(subjects.flatMap(x => x.s.topics).filter(t => t.id === state.topic).flatMap(t => (t.lessons || []).map(l => l.id))) : null;
+  const topicName = state.topic ? (subjects.flatMap(x => x.s.topics).find(t => t.id === state.topic) || {}).name : '';
+  const mis = currentMistakes(store.getProgress().attempts).filter(m => !topicLessons || topicLessons.has((lite.find(q => q.id === m.quizId) || {}).lessonId));
   if (!mis.length) { pane.innerHTML = '<div class="card muted" style="text-align:center">لا أخطاء مسجلة حاليًا. الأسئلة التي تخطئ فيها في الاختبارات وبنك الأسئلة تظهر هنا، وتختفي عندما تجيب عنها صحيحًا.</div>'; return; }
   pane.innerHTML = '<div class="card muted" style="text-align:center">جارٍ التحميل…</div>';
   const subs = [...new Set(mis.map(m => quizSubject[m.quizId]).filter(Boolean))].slice(0, 8);
   const qmap = {};
   await Promise.all(subs.map(async sid => { try { for (const q of (await getSubjectQuizzes(sid)).quizzes) for (const x of q.questions || []) qmap[q.id + '|' + x.id] = { ...x, quizId: q.id, lessonId: q.lessonId, subjectId: sid }; } catch {} }));
+  document.getElementById('all-mis')?.addEventListener('click', e => { e.preventDefault(); state.topic = ''; mistakesTab(); });
   const items = mis.map(m => qmap[m.quizId + '|' + m.questionId]).filter(Boolean).slice(0, 40);
   const hidden = mis.length - items.length;
   if (!items.length) { pane.innerHTML = '<div class="card muted" style="text-align:center">تعذّر تحميل نصوص الأسئلة الخاطئة. تحقق من الاتصال.</div>'; return; }
-  pane.innerHTML = `<p class="muted small">${mis.length} سؤالًا خاطئًا. أجب عن السؤال مجددًا؛ الإجابة الصحيحة تزيله من القائمة.</p>` + items.map((q, i) => `<div class="card" data-i="${i}" style="margin-bottom:12px"><div class="muted small" style="margin-bottom:6px">${esc(subjName(q.subjectId))}${q.lessonId ? ' · ' + esc(lessonTitle[q.lessonId] || '') : ''}</div><div style="font-weight:700">${md(String(q.body))}</div>${q.type === 'mcq' ? (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${md(String(c))}</button>`).join('') : q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>' : `<button class="btn sm ghost show" style="margin-top:8px">اعرض الإجابة النموذجية</button>`}<div class="fb" style="margin-top:10px"></div></div>`).join('') + (hidden > 0 ? `<p class="muted small">${hidden} سؤالًا آخر لم يُعرض (حد الجلسة 40 أو تعذّر تحميله).</p>` : '');
+  pane.innerHTML = (state.topic ? `<p class="small" style="margin:0 0 8px"><span class="chip info">الموضوع: ${esc(topicName)}</span> <a href="#" id="all-mis">إظهار كل الأخطاء</a></p>` : '') + `<p class="muted small">${mis.length} سؤالًا خاطئًا. أجب عن السؤال مجددًا؛ الإجابة الصحيحة تزيله من القائمة.</p>` + items.map((q, i) => `<div class="card" data-i="${i}" style="margin-bottom:12px"><div class="muted small" style="margin-bottom:6px">${esc(subjName(q.subjectId))}${q.lessonId ? ' · ' + esc(lessonTitle[q.lessonId] || '') : ''}</div><div style="font-weight:700">${md(String(q.body))}</div>${q.type === 'mcq' ? (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${md(String(c))}</button>`).join('') : q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>' : `<button class="btn sm ghost show" style="margin-top:8px">اعرض الإجابة النموذجية</button>`}<div class="fb" style="margin-top:10px"></div></div>`).join('') + (hidden > 0 ? `<p class="muted small">${hidden} سؤالًا آخر لم يُعرض (حد الجلسة 40 أو تعذّر تحميله).</p>` : '');
   pane.onclick = e => {
     const card = e.target.closest('[data-i]'); if (!card) return;
     const q = items[+card.dataset.i], fb = card.querySelector('.fb'), ch = e.target.closest('.ch');

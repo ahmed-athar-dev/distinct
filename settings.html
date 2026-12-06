@@ -26,6 +26,7 @@ app.innerHTML = `
   <h2>الإعدادات</h2>
   <p class="sub"></p>
   <div class="stack">
+    <div id="install-host"></div>
     <div class="card between">
       <div><strong>المسار التعليمي</strong><div class="muted small">${p ? 'محفوظ — عدّله متى شئت' : 'لم يُحدد بعد'}</div></div>
       <a class="btn sm ghost" href="onboarding.html"><i data-lucide="route"></i> تعديل</a>
@@ -83,6 +84,7 @@ refreshIcons();
   const mark = () => document.querySelectorAll('#fs-row [data-fs]').forEach(b => { const on = b.dataset.fs === String(localStorage.getItem('distinct.fs') || '100'); b.classList.toggle('sel', on); b.setAttribute('aria-pressed', on); });
   mark();
   document.getElementById('fs-row')?.addEventListener('click', e => { const b = e.target.closest('[data-fs]'); if (!b) return; applyFontScale(b.dataset.fs); mark(); toast('تم تغيير حجم الخط'); }); }
+import('./assets/js/pwa.js').then(m => { m.mountInstall(document.getElementById('install-host')); refreshIcons(); });
 </script>
 </body>
 </html>
