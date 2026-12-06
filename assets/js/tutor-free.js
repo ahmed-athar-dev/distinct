@@ -1,6 +1,6 @@
 // مساعد المدرس بلا ذكاء اصطناعي: أسئلة من بيانات الدرس نفسها، وشرح أخطائك الأخيرة من حقل الشرح المخزّن مع كل سؤال.
 // لا طلبات للخادم ولا استهلاك لحد الأسئلة اليومي: كل شيء محلي من ملفات المحتوى.
-import { getQuizzes, getSubjectQuizzes, getCurriculumFull, findLesson } from './data.js';
+import { getQuizzes, getSubjectQuizzes, getCurriculum, getLessonBodies, findLesson } from './data.js';
 import { store } from './store.js';
 import { md } from './ui.js';
 
@@ -47,8 +47,8 @@ export async function mountFreeHelper(host, lessonId) {
   });
   const lessonPart = async (kind) => {
     out.innerHTML = '<p class="muted small">جارٍ التحميل…</p>';
-    let hit = null; try { hit = findLesson(await getCurriculumFull(), lessonId); } catch {}
-    const l = hit && hit.lesson;
+    // نصوص الدرس من ملف مادته فقط (لا من المنهاج الكامل)
+    let l = null; try { const hit = findLesson(await getCurriculum(), lessonId); l = hit && (await getLessonBodies(hit.subject.id)).lessons[lessonId]; } catch {}
     const list = a => `<ul style="margin:6px 0 0;padding-inline-start:20px">${a.map(x => `<li>${md(String(x))}</li>`).join('')}</ul>`;
     let html = '';
     if (l && kind === 's') html = `${l.summary ? `<p style="margin:0">${md(String(l.summary))}</p>` : ''}${Array.isArray(l.points) && l.points.length ? `<strong style="display:block;margin-top:8px">أهم النقاط</strong>${list(l.points)}` : ''}`;

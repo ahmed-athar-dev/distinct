@@ -37,15 +37,16 @@
 
 <script type="module">
 import { boot } from './assets/js/ui.js';
-import { getCurriculumFull as getCurriculum, getQuizzesFull as getQuizzes, getResources } from './assets/js/data.js';
+import { getCurriculum, getCurriculumFull, getQuizzes, getResources } from './assets/js/data.js';
 boot('stats.html');
 
 const [cur, qz, res] = await Promise.all([getCurriculum(), getQuizzes(), getResources()]);
 
 const qByLesson = new Set(qz.quizzes.map(z => z.lessonId));
+// الملف المختصر يحمل معرّف كل سؤال، فالعدد نفسه دون تحميل نصوص الأسئلة (عشرات الميغابايتات)
 const nQuestions = qz.quizzes.reduce((n, z) => n + (z.questions || []).length, 0);
 
-let totalLessons = 0, thin = 0;
+let totalLessons = 0;
 const stageRows = [], subjectRows = [];
 for (const st of cur.stages) {
   let stLessons = 0; const subs = [];
@@ -57,9 +58,6 @@ for (const st of cur.stages) {
     subs.push({ name: s.name, track: tr.name || '', n: lessons.length });
     for (const l of lessons) {
       totalLessons++;
-      const summ = (l.summary || '').trim();
-      const pts = (l.points || []).length;
-      if (l.reviewStatus === 'original-intro' || summ.length < 120 || pts < 3) thin++;
     }
   }
   stageRows.push({ name: st.name, subjects: subs.length, lessons: stLessons });
@@ -85,10 +83,18 @@ document.getElementById('by-subject').innerHTML = subjectRows.map(g => `
     <div class="row" style="gap:6px;flex-wrap:wrap">${g.subs.map(s => `<span class="chip" style="font-size:13px">${s.name} · ${s.n}</span>`).join('')}</div>
   </div>`).join('');
 
-document.getElementById('honesty').innerHTML =
-  'من أصل ' + totalLessons + ' درسًا، يحمل ' + thin + ' درسًا وسم «محتوى أصلي من تأليفنا يحتاج مراجعة معلم» أو شرحًا مختصرًا. ' +
-  'هذه الدروس كُتبت بصياغتنا مستندة إلى الكتب الرسمية ومصادر مفتوحة موثقة في المكتبة، ولم تُراجَع بعد من معلمي الاختصاص، فقارنها دائمًا بالكتاب المدرسي. ' +
+// عدد الدروس المختصرة يحتاج نصوص كل الدروس (ملف ضخم): لا نحمّله إلا عند طلب الزائر
+const countThin = c => { let n = 0; for (const st of c.stages) for (const tr of st.tracks) for (const sb of tr.subjects) { if (sb.sharedAlias) continue; for (const l of (sb.topics || []).flatMap(t => t.lessons || [])) { const summ = (l.summary || '').trim(); if (l.reviewStatus === 'original-intro' || summ.length < 120 || (l.points || []).length < 3) n++; } } return n; };
+const tail = 'هذه الدروس كُتبت بصياغتنا مستندة إلى الكتب الرسمية ومصادر مفتوحة موثقة في المكتبة، ولم تُراجَع بعد من معلمي الاختصاص، فقارنها دائمًا بالكتاب المدرسي. ' +
   'مصادر المكتبة (' + res.resources.length + ') تحمل تاريخ تحقق ونطاق قراءة صريحًا على كل بطاقة، بما فيه ما قُرئ جزئيًا فقط.';
+const hon = document.getElementById('honesty');
+hon.innerHTML = 'من أصل ' + totalLessons + ' درسًا، بعضها وسم «محتوى أصلي من تأليفنا يحتاج مراجعة معلم» أو شرحه مختصر. ' + tail +
+  ' <button class="btn sm ghost" id="thin-go" type="button">احسب عدد الدروس المختصرة (تحميل أكبر)</button>';
+document.getElementById('thin-go').addEventListener('click', async e => {
+  e.target.disabled = true; e.target.textContent = 'جارٍ الحساب…';
+  try { const n = countThin(await getCurriculumFull()); hon.innerHTML = 'من أصل ' + totalLessons + ' درسًا، يحمل ' + n + ' درسًا وسم «محتوى أصلي من تأليفنا يحتاج مراجعة معلم» أو شرحًا مختصرًا. ' + tail; }
+  catch { e.target.disabled = false; e.target.textContent = 'تعذر التحميل، حاول مجددًا'; }
+});
 </script>
 </body>
 </html>
