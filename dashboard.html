@@ -103,7 +103,7 @@ app.innerHTML = `
         ${mySubjects.length ? mySubjects.map(s => subjectCard(s)).join('') : '<p class="muted small">لم تختر مواد — <a href="onboarding.html">عدّل مسارك</a></p>'}
       </div>
       <h3 style="margin:20px 0 12px">جلسات اليوم</h3>
-      ${todaySessions.length ? todaySessions.map(s => `<div class="card row" style="margin-bottom:8px"><i data-lucide="${s.done ? 'check-circle-2' : 'circle'}"></i><span style="${s.done ? 'text-decoration:line-through;opacity:.6' : ''}">${s.title} (${s.mins} دقيقة)</span></div>`).join('') : '<p class="muted small">لا جلسات اليوم — <a href="planner.html">نظم أسبوعك</a></p>'}
+      ${todaySessions.length ? todaySessions.map(s => `<div class="card row" style="margin-bottom:8px"><i data-lucide="${s.done ? 'circle-check' : 'circle'}"></i><span style="${s.done ? 'text-decoration:line-through;opacity:.6' : ''}">${s.title} (${s.mins} دقيقة)</span></div>`).join('') : '<p class="muted small">لا جلسات اليوم — <a href="planner.html">نظم أسبوعك</a></p>'}
     </div>
     <div>
       <h3 style="margin-bottom:12px">المفضلة</h3>

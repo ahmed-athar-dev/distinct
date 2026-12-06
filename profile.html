@@ -46,7 +46,7 @@ function render() {
   <div class="grid c2" style="align-items:start">
     <div>
       <h3 style="margin-bottom:12px">الدروس المكتملة</h3>
-      <div class="stack">${d.completed.length ? d.completed.slice(0, 10).map(c => `<a class="card hover row" style="color:var(--text);gap:10px" href="lesson.html?lesson=${esc(c.id)}"><i data-lucide="check-circle-2" style="color:var(--success)"></i><span style="flex:1"><strong>${esc(c.title)}</strong> <span class="muted small">· ${esc(c.subject)}</span></span><span class="muted small">${day(c.at)}</span></a>`).join('') : empty('book-open', 'لا دروس مكتملة بعد. يُحسب الدرس مكتملًا عند إنهاء اختباره.')}</div>
+      <div class="stack">${d.completed.length ? d.completed.slice(0, 10).map(c => `<a class="card hover row" style="color:var(--text);gap:10px" href="lesson.html?lesson=${esc(c.id)}"><i data-lucide="circle-check" style="color:var(--success)"></i><span style="flex:1"><strong>${esc(c.title)}</strong> <span class="muted small">· ${esc(c.subject)}</span></span><span class="muted small">${day(c.at)}</span></a>`).join('') : empty('book-open', 'لا دروس مكتملة بعد. يُحسب الدرس مكتملًا عند إنهاء اختباره.')}</div>
 
       <h3 style="margin:20px 0 12px">نتائج الاختبارات</h3>
       <div class="stack">${d.quizRows.length ? d.quizRows.map(q => `<div class="card" style="padding:12px"><div class="between"><strong>${esc(q.title)}</strong><span class="chip ${q.pct >= 80 ? 'ok' : q.pct >= 60 ? 'info' : 'warn'}">${q.pct}%</span></div><div class="muted small">${q.score} من ${q.total} · ${day(q.at)}</div></div>`).join('') : empty('clipboard-check', 'لم تنهِ أي اختبار بعد.')}</div>
