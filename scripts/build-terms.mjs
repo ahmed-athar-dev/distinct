@@ -3,7 +3,7 @@
 // 2) سطر «المصدر: كتاب ...، الجزء الأول/الثاني» داخل نقاط الدرس 3) لاحقة معرّف الوحدة -p1/-p2 4) المرحلة الجامعية = 0.
 // أي درس لا يملك مصدرًا يبقى بلا وسم (غير مُصنَّف) ويظهر في تقرير الفجوات؛ لا نخمّن.
 import fs from 'node:fs';
-const D = 'data';
+const D = process.env.DATA_DIR || 'data';
 const cur = JSON.parse(fs.readFileSync(D + '/curriculum.json', 'utf8'));
 const ovPath = D + '/terms.overrides.json';
 const ov = fs.existsSync(ovPath) ? JSON.parse(fs.readFileSync(ovPath, 'utf8')) : {};
