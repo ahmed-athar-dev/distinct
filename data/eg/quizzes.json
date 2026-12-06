@@ -151819,6 +151819,854 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-pq-d1",
+      "lessonId": "eg-les-g12-pq-d1",
+      "topicId": "eg-top-g12-pq-u1",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Kirchhoff's laws and the Wheatstone bridge",
+      "questions": [
+        {
+          "id": "d1q1",
+          "type": "mcq",
+          "body": "Kirchhoff's first law expresses conservation of:",
+          "choices": [
+            "mass",
+            "momentum",
+            "charge",
+            "temperature"
+          ],
+          "answer": 2,
+          "explain": "Current in equals current out at a node.",
+          "difficulty": 1
+        },
+        {
+          "id": "d1q2",
+          "type": "mcq",
+          "body": "A Wheatstone bridge is balanced when:",
+          "choices": [
+            "the current is maximum",
+            "the battery is removed",
+            "all resistances are equal",
+            "the galvanometer shows no current"
+          ],
+          "answer": 3,
+          "explain": "The potentials at the two middle points match.",
+          "difficulty": 2
+        },
+        {
+          "id": "d1q3",
+          "type": "tf",
+          "body": "The loop rule expresses conservation of energy.",
+          "answer": true,
+          "explain": "The potential changes sum to zero around a loop.",
+          "difficulty": 1
+        },
+        {
+          "id": "d1q4",
+          "type": "tf",
+          "body": "A negative current in a Kirchhoff solution means the equations are wrong.",
+          "answer": false,
+          "explain": "It only means the real direction is opposite to the assumed one.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-d2",
+      "lessonId": "eg-les-g12-pq-d2",
+      "topicId": "eg-top-g12-pq-u1",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: The electric motor and forces between parallel currents",
+      "questions": [
+        {
+          "id": "d2q1",
+          "type": "mcq",
+          "body": "Two parallel wires with currents in the same direction:",
+          "choices": [
+            "do not interact",
+            "rotate",
+            "repel each other",
+            "attract each other"
+          ],
+          "answer": 3,
+          "explain": "Each wire is in the field of the other.",
+          "difficulty": 1
+        },
+        {
+          "id": "d2q2",
+          "type": "mcq",
+          "body": "The role of the commutator in a DC motor is to:",
+          "choices": [
+            "store energy",
+            "reverse the current each half turn",
+            "cool the coil",
+            "increase the voltage"
+          ],
+          "answer": 1,
+          "explain": "It keeps the torque in one sense.",
+          "difficulty": 2
+        },
+        {
+          "id": "d2q3",
+          "type": "tf",
+          "body": "A larger number of turns gives a larger torque on the coil.",
+          "answer": true,
+          "explain": "The torque is proportional to N.",
+          "difficulty": 1
+        },
+        {
+          "id": "d2q4",
+          "type": "tf",
+          "body": "The force between parallel wires does not depend on the distance between them.",
+          "answer": false,
+          "explain": "F is inversely proportional to the distance d.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-d3",
+      "lessonId": "eg-les-g12-pq-d3",
+      "topicId": "eg-top-g12-pq-u1",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Generators, transformers and power transmission",
+      "questions": [
+        {
+          "id": "d3q1",
+          "type": "mcq",
+          "body": "Laminating the transformer core reduces:",
+          "choices": [
+            "the voltage",
+            "the number of turns",
+            "the frequency",
+            "eddy current losses"
+          ],
+          "answer": 3,
+          "explain": "Thin insulated sheets break up eddy paths.",
+          "difficulty": 1
+        },
+        {
+          "id": "d3q2",
+          "type": "mcq",
+          "body": "Power is transmitted at high voltage to:",
+          "choices": [
+            "increase frequency",
+            "reduce the I squared R loss",
+            "make cables heavier",
+            "increase the current"
+          ],
+          "answer": 1,
+          "explain": "Lower current means less heating of cables.",
+          "difficulty": 2
+        },
+        {
+          "id": "d3q3",
+          "type": "tf",
+          "body": "An ideal transformer has the same input and output power.",
+          "answer": true,
+          "explain": "No energy is lost in an ideal one.",
+          "difficulty": 1
+        },
+        {
+          "id": "d3q4",
+          "type": "tf",
+          "body": "A step-up transformer has fewer turns on the secondary.",
+          "answer": false,
+          "explain": "It has more turns on the secondary.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-d4",
+      "lessonId": "eg-les-g12-pq-d4",
+      "topicId": "eg-top-g12-pq-u1",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Resonance in RLC circuits and tuning",
+      "questions": [
+        {
+          "id": "d4q1",
+          "type": "mcq",
+          "body": "At resonance in a series RLC circuit the impedance is:",
+          "choices": [
+            "equal to XL only",
+            "minimum and equal to R",
+            "zero",
+            "maximum"
+          ],
+          "answer": 1,
+          "explain": "The reactances cancel.",
+          "difficulty": 1
+        },
+        {
+          "id": "d4q2",
+          "type": "mcq",
+          "body": "To tune a radio to a different station you change the:",
+          "choices": [
+            "resistance only",
+            "battery",
+            "antenna colour",
+            "capacitance"
+          ],
+          "answer": 3,
+          "explain": "This changes the resonance frequency.",
+          "difficulty": 2
+        },
+        {
+          "id": "d4q3",
+          "type": "tf",
+          "body": "At resonance the current is in phase with the voltage.",
+          "answer": true,
+          "explain": "The net reactance is zero.",
+          "difficulty": 1
+        },
+        {
+          "id": "d4q4",
+          "type": "tf",
+          "body": "A larger resistance gives a sharper resonance peak.",
+          "answer": false,
+          "explain": "A smaller resistance gives a sharper peak and higher Q.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-d5",
+      "lessonId": "eg-les-g12-pq-d5",
+      "topicId": "eg-top-g12-pq-u2",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: The photoelectric effect in more detail",
+      "questions": [
+        {
+          "id": "d5q1",
+          "type": "mcq",
+          "body": "The slope of a graph of maximum kinetic energy against frequency equals:",
+          "choices": [
+            "the work function",
+            "the intensity",
+            "Planck's constant",
+            "the charge of the electron"
+          ],
+          "answer": 2,
+          "explain": "KEmax = h f - W.",
+          "difficulty": 1
+        },
+        {
+          "id": "d5q2",
+          "type": "mcq",
+          "body": "Increasing the light intensity above the threshold increases:",
+          "choices": [
+            "the number of electrons per second",
+            "the threshold frequency",
+            "the work function",
+            "their maximum kinetic energy"
+          ],
+          "answer": 0,
+          "explain": "More photons arrive each second.",
+          "difficulty": 2
+        },
+        {
+          "id": "d5q3",
+          "type": "tf",
+          "body": "Below the threshold frequency no electrons are emitted even for very bright light.",
+          "answer": true,
+          "explain": "Each photon is too weak.",
+          "difficulty": 1
+        },
+        {
+          "id": "d5q4",
+          "type": "tf",
+          "body": "The stopping potential depends on the intensity of the light.",
+          "answer": false,
+          "explain": "It depends on the frequency, not intensity.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-d6",
+      "lessonId": "eg-les-g12-pq-d6",
+      "topicId": "eg-top-g12-pq-u2",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: The hydrogen spectrum and energy level calculations",
+      "questions": [
+        {
+          "id": "d6q1",
+          "type": "mcq",
+          "body": "The Lyman series lies in the:",
+          "choices": [
+            "visible region",
+            "infrared",
+            "microwave region",
+            "ultraviolet"
+          ],
+          "answer": 3,
+          "explain": "Its large jumps give high-energy photons.",
+          "difficulty": 1
+        },
+        {
+          "id": "d6q2",
+          "type": "mcq",
+          "body": "The ionisation energy of hydrogen is:",
+          "choices": [
+            "0.85 eV",
+            "1.51 eV",
+            "13.6 eV",
+            "3.4 eV"
+          ],
+          "answer": 2,
+          "explain": "The energy of the ground level, with sign changed.",
+          "difficulty": 2
+        },
+        {
+          "id": "d6q3",
+          "type": "tf",
+          "body": "Balmer series lines end at the level n = 2.",
+          "answer": true,
+          "explain": "Some of them are visible.",
+          "difficulty": 1
+        },
+        {
+          "id": "d6q4",
+          "type": "tf",
+          "body": "Absorption lines appear at different wavelengths from the emission lines of the same element.",
+          "answer": false,
+          "explain": "They appear at the same wavelengths.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-d7",
+      "lessonId": "eg-les-g12-pq-d7",
+      "topicId": "eg-top-g12-pq-u2",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Lasers: stimulated emission and uses",
+      "questions": [
+        {
+          "id": "d7q1",
+          "type": "mcq",
+          "body": "A population inversion means:",
+          "choices": [
+            "all atoms are cold",
+            "equal numbers in both",
+            "no atoms are excited",
+            "more atoms in the excited level than the lower level"
+          ],
+          "answer": 3,
+          "explain": "This is needed for net amplification.",
+          "difficulty": 1
+        },
+        {
+          "id": "d7q2",
+          "type": "mcq",
+          "body": "Photons from stimulated emission have the same:",
+          "choices": [
+            "frequency, phase and direction",
+            "mass only",
+            "charge",
+            "speed in other media only"
+          ],
+          "answer": 0,
+          "explain": "They are identical copies.",
+          "difficulty": 2
+        },
+        {
+          "id": "d7q3",
+          "type": "tf",
+          "body": "One mirror of the laser cavity is partly transmitting.",
+          "answer": true,
+          "explain": "The beam leaves through it.",
+          "difficulty": 1
+        },
+        {
+          "id": "d7q4",
+          "type": "tf",
+          "body": "Laser light is made of many different colours.",
+          "answer": false,
+          "explain": "It is monochromatic.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pq-d8",
+      "lessonId": "eg-les-g12-pq-d8",
+      "topicId": "eg-top-g12-pq-u2",
+      "subjectId": "eg-subj-g12-phys-en",
+      "title": "اختبار: Semiconductors, the diode and logic gates",
+      "questions": [
+        {
+          "id": "d8q1",
+          "type": "mcq",
+          "body": "A diode in reverse bias:",
+          "choices": [
+            "passes a large current",
+            "amplifies",
+            "emits laser light",
+            "passes almost no current"
+          ],
+          "answer": 3,
+          "explain": "The barrier is larger.",
+          "difficulty": 1
+        },
+        {
+          "id": "d8q2",
+          "type": "mcq",
+          "body": "An OR gate gives output 1 when:",
+          "choices": [
+            "both inputs are 1 only",
+            "at least one input is 1",
+            "both inputs are 0",
+            "the input is 0"
+          ],
+          "answer": 1,
+          "explain": "Any high input gives a high output.",
+          "difficulty": 2
+        },
+        {
+          "id": "d8q3",
+          "type": "tf",
+          "body": "Doping with phosphorus makes n-type silicon.",
+          "answer": true,
+          "explain": "Phosphorus donates extra electrons.",
+          "difficulty": 1
+        },
+        {
+          "id": "d8q4",
+          "type": "tf",
+          "body": "The conductivity of a semiconductor falls as temperature rises.",
+          "answer": false,
+          "explain": "It rises because more carriers are freed.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-d1",
+      "lessonId": "eg-les-g12-pg-d1",
+      "topicId": "eg-top-g12-pg-u1",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Les lois de Kirchhoff et le pont de Wheatstone",
+      "questions": [
+        {
+          "id": "d1q1",
+          "type": "mcq",
+          "body": "La première loi de Kirchhoff traduit la conservation de la :",
+          "choices": [
+            "température",
+            "quantité de mouvement",
+            "masse",
+            "charge"
+          ],
+          "answer": 3,
+          "explain": "Le courant entrant égale le courant sortant.",
+          "difficulty": 1
+        },
+        {
+          "id": "d1q2",
+          "type": "mcq",
+          "body": "Un pont de Wheatstone est équilibré quand :",
+          "choices": [
+            "le courant est maximal",
+            "la pile est retirée",
+            "le galvanomètre ne montre aucun courant",
+            "toutes les résistances sont égales"
+          ],
+          "answer": 2,
+          "explain": "Les potentiels des deux points médians sont égaux.",
+          "difficulty": 2
+        },
+        {
+          "id": "d1q3",
+          "type": "tf",
+          "body": "La loi des mailles traduit la conservation de l'énergie.",
+          "answer": true,
+          "explain": "Les variations de potentiel s'annulent sur une maille.",
+          "difficulty": 1
+        },
+        {
+          "id": "d1q4",
+          "type": "tf",
+          "body": "Un courant négatif dans une solution de Kirchhoff signifie que les équations sont fausses.",
+          "answer": false,
+          "explain": "Il signifie seulement que le vrai sens est opposé au sens supposé.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-d2",
+      "lessonId": "eg-les-g12-pg-d2",
+      "topicId": "eg-top-g12-pg-u1",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Le moteur électrique et les forces entre courants parallèles",
+      "questions": [
+        {
+          "id": "d2q1",
+          "type": "mcq",
+          "body": "Deux fils parallèles dont les courants ont le même sens :",
+          "choices": [
+            "tournent",
+            "s'attirent",
+            "n'interagissent pas",
+            "se repoussent"
+          ],
+          "answer": 1,
+          "explain": "Chaque fil est dans le champ de l'autre.",
+          "difficulty": 1
+        },
+        {
+          "id": "d2q2",
+          "type": "mcq",
+          "body": "Le rôle du collecteur dans un moteur à courant continu est d' :",
+          "choices": [
+            "inverser le courant à chaque demi-tour",
+            "augmenter la tension",
+            "emmagasiner l'énergie",
+            "refroidir la bobine"
+          ],
+          "answer": 0,
+          "explain": "Il garde le couple dans un seul sens.",
+          "difficulty": 2
+        },
+        {
+          "id": "d2q3",
+          "type": "tf",
+          "body": "Un plus grand nombre de spires donne un plus grand couple sur la bobine.",
+          "answer": true,
+          "explain": "Le couple est proportionnel à N.",
+          "difficulty": 1
+        },
+        {
+          "id": "d2q4",
+          "type": "tf",
+          "body": "La force entre fils parallèles ne dépend pas de la distance qui les sépare.",
+          "answer": false,
+          "explain": "F est inversement proportionnelle à la distance d.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-d3",
+      "lessonId": "eg-les-g12-pg-d3",
+      "topicId": "eg-top-g12-pg-u1",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Les générateurs, les transformateurs et le transport de l'énergie",
+      "questions": [
+        {
+          "id": "d3q1",
+          "type": "mcq",
+          "body": "Feuilleter le noyau du transformateur réduit :",
+          "choices": [
+            "les pertes par courants de Foucault",
+            "le nombre de spires",
+            "la tension",
+            "la fréquence"
+          ],
+          "answer": 0,
+          "explain": "Des tôles minces isolées coupent les trajets des courants.",
+          "difficulty": 1
+        },
+        {
+          "id": "d3q2",
+          "type": "mcq",
+          "body": "On transporte l'énergie sous haute tension pour :",
+          "choices": [
+            "réduire la perte I carré R",
+            "alourdir les câbles",
+            "augmenter le courant",
+            "augmenter la fréquence"
+          ],
+          "answer": 0,
+          "explain": "Un courant plus faible échauffe moins les câbles.",
+          "difficulty": 2
+        },
+        {
+          "id": "d3q3",
+          "type": "tf",
+          "body": "Un transformateur idéal a la même puissance d'entrée et de sortie.",
+          "answer": true,
+          "explain": "Il ne perd pas d'énergie.",
+          "difficulty": 1
+        },
+        {
+          "id": "d3q4",
+          "type": "tf",
+          "body": "Un transformateur élévateur a moins de spires au secondaire.",
+          "answer": false,
+          "explain": "Il a plus de spires au secondaire.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-d4",
+      "lessonId": "eg-les-g12-pg-d4",
+      "topicId": "eg-top-g12-pg-u1",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: La résonance dans les circuits RLC et l'accord",
+      "questions": [
+        {
+          "id": "d4q1",
+          "type": "mcq",
+          "body": "À la résonance d'un circuit RLC série, l'impédance est :",
+          "choices": [
+            "minimale et égale à R",
+            "nulle",
+            "maximale",
+            "égale à XL seulement"
+          ],
+          "answer": 0,
+          "explain": "Les réactances s'annulent.",
+          "difficulty": 1
+        },
+        {
+          "id": "d4q2",
+          "type": "mcq",
+          "body": "Pour accorder une radio sur une autre station, on change :",
+          "choices": [
+            "la couleur de l'antenne",
+            "la résistance seulement",
+            "la pile",
+            "la capacité"
+          ],
+          "answer": 3,
+          "explain": "Cela change la fréquence de résonance.",
+          "difficulty": 2
+        },
+        {
+          "id": "d4q3",
+          "type": "tf",
+          "body": "À la résonance, le courant est en phase avec la tension.",
+          "answer": true,
+          "explain": "La réactance nette est nulle.",
+          "difficulty": 1
+        },
+        {
+          "id": "d4q4",
+          "type": "tf",
+          "body": "Une plus grande résistance donne un pic de résonance plus fin.",
+          "answer": false,
+          "explain": "Une résistance plus faible donne un pic plus fin et un Q plus grand.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-d5",
+      "lessonId": "eg-les-g12-pg-d5",
+      "topicId": "eg-top-g12-pg-u2",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: L'effet photoélectrique en détail",
+      "questions": [
+        {
+          "id": "d5q1",
+          "type": "mcq",
+          "body": "La pente du graphe de l'énergie cinétique maximale en fonction de la fréquence égale :",
+          "choices": [
+            "la constante de Planck",
+            "la charge de l'électron",
+            "le travail d'extraction",
+            "l'intensité"
+          ],
+          "answer": 0,
+          "explain": "Ec max = h f - W.",
+          "difficulty": 1
+        },
+        {
+          "id": "d5q2",
+          "type": "mcq",
+          "body": "Augmenter l'intensité lumineuse au-dessus du seuil accroît :",
+          "choices": [
+            "la fréquence seuil",
+            "leur énergie cinétique maximale",
+            "le nombre d'électrons par seconde",
+            "le travail d'extraction"
+          ],
+          "answer": 2,
+          "explain": "Plus de photons arrivent chaque seconde.",
+          "difficulty": 2
+        },
+        {
+          "id": "d5q3",
+          "type": "tf",
+          "body": "Sous la fréquence seuil, aucun électron n'est émis même avec une lumière très vive.",
+          "answer": true,
+          "explain": "Chaque photon est trop faible.",
+          "difficulty": 1
+        },
+        {
+          "id": "d5q4",
+          "type": "tf",
+          "body": "Le potentiel d'arrêt dépend de l'intensité de la lumière.",
+          "answer": false,
+          "explain": "Il dépend de la fréquence, non de l'intensité.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-d6",
+      "lessonId": "eg-les-g12-pg-d6",
+      "topicId": "eg-top-g12-pg-u2",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Le spectre de l'hydrogène et les calculs de niveaux d'énergie",
+      "questions": [
+        {
+          "id": "d6q1",
+          "type": "mcq",
+          "body": "La série de Lyman se situe dans :",
+          "choices": [
+            "l'ultraviolet",
+            "le visible",
+            "les micro-ondes",
+            "l'infrarouge"
+          ],
+          "answer": 0,
+          "explain": "Ses grands sauts donnent des photons très énergétiques.",
+          "difficulty": 1
+        },
+        {
+          "id": "d6q2",
+          "type": "mcq",
+          "body": "L'énergie d'ionisation de l'hydrogène est :",
+          "choices": [
+            "13,6 eV",
+            "1,51 eV",
+            "3,4 eV",
+            "0,85 eV"
+          ],
+          "answer": 0,
+          "explain": "Énergie du niveau fondamental, au signe près.",
+          "difficulty": 2
+        },
+        {
+          "id": "d6q3",
+          "type": "tf",
+          "body": "Les raies de la série de Balmer finissent au niveau n = 2.",
+          "answer": true,
+          "explain": "Certaines sont visibles.",
+          "difficulty": 1
+        },
+        {
+          "id": "d6q4",
+          "type": "tf",
+          "body": "Les raies d'absorption apparaissent à d'autres longueurs d'onde que les raies d'émission du même élément.",
+          "answer": false,
+          "explain": "Elles apparaissent aux mêmes longueurs d'onde.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-d7",
+      "lessonId": "eg-les-g12-pg-d7",
+      "topicId": "eg-top-g12-pg-u2",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Les lasers : émission stimulée et usages",
+      "questions": [
+        {
+          "id": "d7q1",
+          "type": "mcq",
+          "body": "Une inversion de population signifie :",
+          "choices": [
+            "autant dans les deux",
+            "aucun atome n'est excité",
+            "plus d'atomes au niveau excité qu'au niveau bas",
+            "tous les atomes sont froids"
+          ],
+          "answer": 2,
+          "explain": "Elle est nécessaire à l'amplification nette.",
+          "difficulty": 1
+        },
+        {
+          "id": "d7q2",
+          "type": "mcq",
+          "body": "Les photons de l'émission stimulée ont la même :",
+          "choices": [
+            "fréquence, phase et direction",
+            "vitesse dans d'autres milieux seulement",
+            "masse seulement",
+            "charge"
+          ],
+          "answer": 0,
+          "explain": "Ce sont des copies identiques.",
+          "difficulty": 2
+        },
+        {
+          "id": "d7q3",
+          "type": "tf",
+          "body": "Un miroir de la cavité laser est partiellement transparent.",
+          "answer": true,
+          "explain": "Le faisceau sort par lui.",
+          "difficulty": 1
+        },
+        {
+          "id": "d7q4",
+          "type": "tf",
+          "body": "La lumière laser est faite de nombreuses couleurs différentes.",
+          "answer": false,
+          "explain": "Elle est monochromatique.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-d8",
+      "lessonId": "eg-les-g12-pg-d8",
+      "topicId": "eg-top-g12-pg-u2",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Les semi-conducteurs, la diode et les portes logiques",
+      "questions": [
+        {
+          "id": "d8q1",
+          "type": "mcq",
+          "body": "Une diode en polarisation inverse :",
+          "choices": [
+            "amplifie",
+            "laisse passer presque aucun courant",
+            "émet de la lumière laser",
+            "laisse passer un grand courant"
+          ],
+          "answer": 1,
+          "explain": "La barrière est plus grande.",
+          "difficulty": 1
+        },
+        {
+          "id": "d8q2",
+          "type": "mcq",
+          "body": "Une porte OU donne la sortie 1 quand :",
+          "choices": [
+            "les deux entrées valent 0",
+            "au moins une entrée vaut 1",
+            "l'entrée vaut 0",
+            "les deux entrées valent 1 seulement"
+          ],
+          "answer": 1,
+          "explain": "Toute entrée haute donne une sortie haute.",
+          "difficulty": 2
+        },
+        {
+          "id": "d8q3",
+          "type": "tf",
+          "body": "Doper du silicium avec du phosphore donne du silicium de type n.",
+          "answer": true,
+          "explain": "Le phosphore donne des électrons en plus.",
+          "difficulty": 1
+        },
+        {
+          "id": "d8q4",
+          "type": "tf",
+          "body": "La conductivité d'un semi-conducteur diminue quand la température monte.",
+          "answer": false,
+          "explain": "Elle augmente car plus de porteurs sont libérés.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }

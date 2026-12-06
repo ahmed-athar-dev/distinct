@@ -14721,6 +14721,158 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-pq-d1",
+                      "title": "Kirchhoff's laws and the Wheatstone bridge",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Complex circuits with several sources and branches are solved with Kirchhoff's two laws. The first law, the junction rule, says that the sum of currents entering a node equals the sum leaving it, which expresses conservation of charge. The second law, the loop rule, says that the algebraic sum of the emfs and potential drops around any closed loop is zero, which expresses conservation of energy. To use them, assume a direction for each current, write one equation per independent node and loop, treat a drop across a resistor as I R with a sign set by the direction chosen, and solve the equations; a negative answer means the real current runs the other way. The Wheatstone bridge has four resistances in a diamond with a galvanometer across the middle. It is balanced when the galvanometer shows no current, and then P over Q equals R over X, so an unknown resistance X can be found. The metre bridge uses a uniform wire, and then the ratio of resistances equals the ratio of the lengths of wire on the two sides of the jockey, which makes it a precise way to measure resistance.",
+                      "points": [
+                        "Junction rule: current in equals current out.",
+                        "Loop rule: the sum of emfs and drops around a loop is zero.",
+                        "A balanced Wheatstone bridge has no galvanometer current: P/Q = R/X.",
+                        "The metre bridge uses wire lengths as the resistance ratio."
+                      ],
+                      "terms": [
+                        {
+                          "t": "node",
+                          "d": "a point where conductors meet"
+                        },
+                        {
+                          "t": "loop",
+                          "d": "a closed path in a circuit"
+                        },
+                        {
+                          "t": "balanced bridge",
+                          "d": "a bridge with zero current through the galvanometer"
+                        },
+                        {
+                          "t": "metre bridge",
+                          "d": "a Wheatstone bridge made of a uniform wire"
+                        }
+                      ],
+                      "examples": [
+                        "If P = 10, Q = 20 and R = 30 ohms balance the bridge, then X = 60 ohms."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pq-d2",
+                      "title": "The electric motor and forces between parallel currents",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Two long parallel wires carrying currents exert forces on each other because each lies in the magnetic field of the other. The field of wire one at wire two is B = mu I1 over 2 pi d, so the force on a length L of wire two is F = mu I1 I2 L over 2 pi d. Currents in the same direction attract, and currents in opposite directions repel. This defines the ampere: one ampere is the constant current that, in two long parallel wires one metre apart in vacuum, produces a force of 2 times 10 to the minus 7 newton per metre of length. A coil in a magnetic field feels a torque, tau = N B I A sin theta, where A is the coil area and theta the angle between the field and the normal to the coil. This is the principle of the DC motor. A commutator of split rings reverses the current every half turn so the torque keeps the same sense and the rotation continues. A stronger field, more turns, a larger current or a larger area gives a larger torque. Back emf in a running motor opposes the supply and limits the current once the motor speeds up.",
+                      "points": [
+                        "Parallel currents in the same direction attract.",
+                        "F = mu I1 I2 L / 2 pi d; this defines the ampere.",
+                        "Coil torque = N B I A sin theta.",
+                        "The commutator reverses the current each half turn; back emf limits current."
+                      ],
+                      "terms": [
+                        {
+                          "t": "ampere",
+                          "d": "the current giving 2e-7 N per metre between wires 1 m apart"
+                        },
+                        {
+                          "t": "torque on a coil",
+                          "d": "turning effect N B I A sin theta"
+                        },
+                        {
+                          "t": "commutator",
+                          "d": "split rings that reverse the coil current"
+                        },
+                        {
+                          "t": "back emf",
+                          "d": "emf induced in a motor that opposes the supply"
+                        }
+                      ],
+                      "examples": [
+                        "Two wires 0.1 m apart each carrying 10 A attract with 2e-4 N per metre."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pq-d3",
+                      "title": "Generators, transformers and power transmission",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A generator turns mechanical energy into electrical energy by rotating a coil in a magnetic field. The emf is e = N B A omega sin of omega t, so the maximum emf is N B A omega and it grows with turns, field, area and speed. An alternator uses slip rings and gives alternating current, while a dynamo uses a commutator and gives pulsating direct current. A transformer changes an alternating voltage using mutual induction between two coils on a soft iron core. A step-up transformer has more turns on the secondary, and a step-down transformer has fewer. For an ideal one, Vs over Vp equals Ns over Np and Vp Ip equals Vs Is. Real transformers lose energy as heat in the coils, called copper loss, eddy currents in the core, reduced by laminating the core, hysteresis in the iron, and leakage of flux. Efficiency is output power divided by input power. Electric power is sent at very high voltage because for the same power the current is small, and the loss I squared R in the cables falls greatly. Step-down transformers then lower the voltage for homes.",
+                      "points": [
+                        "Generator emf maximum = N B A omega.",
+                        "Alternator gives AC with slip rings; dynamo gives DC with a commutator.",
+                        "Ideal transformer: Vs/Vp = Ns/Np and equal power.",
+                        "High voltage transmission lowers the I^2 R loss."
+                      ],
+                      "terms": [
+                        {
+                          "t": "alternator",
+                          "d": "a generator giving alternating current"
+                        },
+                        {
+                          "t": "eddy currents",
+                          "d": "circulating currents induced in the core"
+                        },
+                        {
+                          "t": "efficiency",
+                          "d": "output power divided by input power"
+                        },
+                        {
+                          "t": "step-up transformer",
+                          "d": "one that raises voltage"
+                        }
+                      ],
+                      "examples": [
+                        "Sending 100 kW at 10000 V needs 10 A, while at 200 V it would need 500 A."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pq-d4",
+                      "title": "Resonance in RLC circuits and tuning",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "In a series RLC circuit, the current is greatest when the frequency is such that inductive reactance equals capacitive reactance, XL = XC, which gives the resonance frequency f0 = 1 over 2 pi square root of L C. At this frequency the impedance is at its minimum and equals R, the voltage and current are in phase, and the power factor is one. The voltages across L and C can each be larger than the supply voltage but are opposite and cancel. A graph of current against frequency has a peak at f0. The sharpness of the peak is described by the quality factor Q = XL over R at resonance, so a smaller resistance gives a sharper peak. In radio, a tuning circuit has a variable capacitor, and the listener changes C until f0 matches the frequency of the chosen station, so that station gives the largest current while the others are weak. At frequencies below f0 the circuit is capacitive and above it is inductive. A parallel circuit at resonance has minimum current from the supply, and is used as a rejector circuit.",
+                      "points": [
+                        "Resonance: XL = XC and f0 = 1 / 2 pi sqrt(LC).",
+                        "At resonance Z = R, current is maximum and in phase with voltage.",
+                        "Quality factor Q = XL / R; lower R gives a sharper peak.",
+                        "Radio tuning varies C to match a station frequency."
+                      ],
+                      "terms": [
+                        {
+                          "t": "resonance frequency",
+                          "d": "the frequency at which XL equals XC"
+                        },
+                        {
+                          "t": "quality factor",
+                          "d": "a measure of the sharpness of resonance"
+                        },
+                        {
+                          "t": "tuning",
+                          "d": "adjusting C so f0 matches a station"
+                        },
+                        {
+                          "t": "power factor",
+                          "d": "cos of the phase angle between V and I"
+                        }
+                      ],
+                      "examples": [
+                        "With L = 1 mH and C = 1 microfarad, the resonance frequency is about 5 kHz."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -14874,6 +15026,158 @@
                       ],
                       "examples": [
                         "A diode rectifier turns the 50 Hz AC supply into pulsating DC."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pq-d5",
+                      "title": "The photoelectric effect in more detail",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The photoelectric effect is the emission of electrons from a metal when light of high enough frequency falls on it. Experiments show: no emission occurs below a threshold frequency f0 whatever the intensity; above it emission is instant; the number of electrons per second is proportional to intensity; and the maximum kinetic energy rises linearly with frequency but does not depend on intensity. The wave theory cannot explain these, but the photon theory can. Einstein's equation is h f = W + KEmax, with W = h f0 the work function. A stopping potential V0 just stops the fastest electrons, so e V0 = KEmax. A graph of KEmax against f is a straight line with slope h and intercept on the frequency axis equal to f0, and the intercept on the energy axis equals minus W. Different metals have parallel lines because h is the same. In a photocell, light on the cathode frees electrons that flow to the anode, giving a current proportional to intensity. Photocells are used in light meters, automatic doors, burglar alarms and solar cells.",
+                      "points": [
+                        "No emission below the threshold frequency, whatever the intensity.",
+                        "h f = W + KEmax and e V0 = KEmax.",
+                        "KEmax against f is a line with slope h and intercept f0.",
+                        "Photocells are used in light meters, doors, alarms and solar cells."
+                      ],
+                      "terms": [
+                        {
+                          "t": "threshold frequency",
+                          "d": "lowest frequency that releases electrons"
+                        },
+                        {
+                          "t": "work function",
+                          "d": "minimum energy to free an electron, W = h f0"
+                        },
+                        {
+                          "t": "stopping potential",
+                          "d": "potential that stops the fastest photoelectrons"
+                        },
+                        {
+                          "t": "photocell",
+                          "d": "a device turning light into current"
+                        }
+                      ],
+                      "examples": [
+                        "A metal with work function 2 eV needs photons above 2 eV, about 4.8e14 Hz."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pq-d6",
+                      "title": "The hydrogen spectrum and energy level calculations",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "In the Bohr model the energy of the hydrogen electron in level n is En = minus 13.6 eV divided by n squared, and the radius grows as n squared. A photon emitted when the electron falls from level ni to nf has energy equal to the difference in levels, and its wavelength satisfies 1 over lambda = R times (1 over nf squared minus 1 over ni squared), where R is the Rydberg constant, about 1.097 times 10 to the 7 per metre. The Lyman series ends at nf = 1 and is in the ultraviolet. The Balmer series ends at nf = 2 and has four visible lines, red at 656 nm from n = 3 to 2, and blue-green, blue and violet from n = 4, 5 and 6. The Paschen series ends at nf = 3 and lies in the infrared. The ionisation energy of hydrogen is 13.6 eV, the energy needed to move the electron from n = 1 to infinity. Absorption spectra show dark lines at the same wavelengths as the emission lines. Astronomers use spectral lines to find the composition and motion of stars.",
+                      "points": [
+                        "En = -13.6 eV / n^2.",
+                        "1/lambda = R (1/nf^2 - 1/ni^2).",
+                        "Lyman (UV) nf=1, Balmer (visible) nf=2, Paschen (IR) nf=3.",
+                        "Ionisation energy of hydrogen is 13.6 eV."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Rydberg constant",
+                          "d": "R, about 1.097e7 per metre"
+                        },
+                        {
+                          "t": "ionisation energy",
+                          "d": "energy to remove the electron from the atom"
+                        },
+                        {
+                          "t": "Balmer series",
+                          "d": "visible lines ending at n = 2"
+                        },
+                        {
+                          "t": "absorption spectrum",
+                          "d": "dark lines on a continuous background"
+                        }
+                      ],
+                      "examples": [
+                        "The jump from n = 3 to n = 2 releases 1.89 eV, red light at 656 nm."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pq-d7",
+                      "title": "Lasers: stimulated emission and uses",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Laser stands for light amplification by stimulated emission of radiation. An atom in an excited state can drop to a lower level by spontaneous emission, giving light in random direction and phase. In stimulated emission a passing photon of the right energy makes the atom emit a second photon of the same frequency, phase and direction. To get net amplification there must be a population inversion, with more atoms in the upper state than in the lower, which is achieved by pumping energy in with a lamp, electric discharge or current, and a metastable level that lasts long enough. The active medium sits in an optical cavity with two mirrors, one fully reflecting and one partly transmitting, so photons pass back and forth and the beam builds up before leaving through the partial mirror. Laser light is monochromatic, coherent, highly directional and intense. Examples are the ruby laser, the helium-neon laser and semiconductor diode lasers. Uses include eye surgery, cutting and welding, barcode scanners, optical fibre communication, CD and DVD players, measuring distances and holography.",
+                      "points": [
+                        "Stimulated emission gives photons identical in frequency, phase and direction.",
+                        "Population inversion and pumping are needed.",
+                        "The cavity with two mirrors builds up the beam.",
+                        "Laser light is monochromatic, coherent, directional and intense."
+                      ],
+                      "terms": [
+                        {
+                          "t": "stimulated emission",
+                          "d": "emission triggered by a passing photon"
+                        },
+                        {
+                          "t": "population inversion",
+                          "d": "more atoms in the upper level than the lower"
+                        },
+                        {
+                          "t": "metastable state",
+                          "d": "an excited level lasting a long time"
+                        },
+                        {
+                          "t": "coherent light",
+                          "d": "light waves in phase"
+                        }
+                      ],
+                      "examples": [
+                        "A helium-neon laser gives a red beam used in barcode scanners."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pq-d8",
+                      "title": "Semiconductors, the diode and logic gates",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Semiconductors such as silicon and germanium have a small energy gap, so their conductivity rises with temperature, unlike metals. Doping adds impurities: phosphorus gives extra electrons and makes n-type material, while boron creates holes and makes p-type. A p-n junction forms a depletion layer with a barrier potential about 0.7 V for silicon. With forward bias the barrier shrinks and current flows, and with reverse bias the barrier grows and almost no current flows. So a diode passes current in one direction, and a half-wave rectifier changes AC to pulsating DC, while four diodes in a bridge give full-wave rectification, smoothed by a capacitor. A transistor has emitter, base and collector. A small base current controls a large collector current, so it works as an amplifier, and with no base current it is off, so it works as a switch. Logic gates work on binary values 1 and 0. AND gives 1 only when both inputs are 1, OR gives 1 when any input is 1, NOT inverts, NAND and NOR are AND and OR followed by NOT. Integrated circuits pack millions of these on a chip.",
+                      "points": [
+                        "Doping gives n-type (extra electrons) and p-type (holes) semiconductors.",
+                        "A diode conducts in forward bias only; it rectifies AC.",
+                        "A transistor amplifies or acts as a switch.",
+                        "AND, OR, NOT, NAND and NOR are the basic logic gates."
+                      ],
+                      "terms": [
+                        {
+                          "t": "doping",
+                          "d": "adding impurities to change conductivity"
+                        },
+                        {
+                          "t": "depletion layer",
+                          "d": "region at a p-n junction without free carriers"
+                        },
+                        {
+                          "t": "rectification",
+                          "d": "changing AC into DC"
+                        },
+                        {
+                          "t": "logic gate",
+                          "d": "a circuit giving a binary output from inputs"
+                        }
+                      ],
+                      "examples": [
+                        "A NOT gate with input 1 gives output 0."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -15046,6 +15350,158 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-pg-d1",
+                      "title": "Les lois de Kirchhoff et le pont de Wheatstone",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les circuits complexes à plusieurs sources et branches se résolvent avec les deux lois de Kirchhoff. La première, la loi des nœuds, dit que la somme des courants qui entrent dans un nœud égale celle des courants qui en sortent, ce qui traduit la conservation de la charge. La seconde, la loi des mailles, dit que la somme algébrique des fem et des chutes de potentiel le long d'une maille fermée est nulle, ce qui traduit la conservation de l'énergie. Pour les appliquer, on suppose un sens pour chaque courant, on écrit une équation par nœud et par maille indépendants, on traite la chute dans une résistance comme I R avec un signe fixé par le sens choisi, puis on résout ; une réponse négative signifie que le vrai courant va dans l'autre sens. Le pont de Wheatstone a quatre résistances en losange avec un galvanomètre au milieu. Il est équilibré quand le galvanomètre ne montre aucun courant, et alors P sur Q égale R sur X, ce qui permet de trouver une résistance inconnue X. Le pont à fil utilise un fil uniforme, et le rapport des résistances égale alors celui des longueurs de fil de part et d'autre du curseur, d'où une mesure précise.",
+                      "points": [
+                        "Loi des nœuds : courant entrant égale courant sortant.",
+                        "Loi des mailles : somme des fem et des chutes nulle sur une maille.",
+                        "Pont équilibré : pas de courant dans le galvanomètre, P/Q = R/X.",
+                        "Le pont à fil utilise les longueurs de fil comme rapport de résistances."
+                      ],
+                      "terms": [
+                        {
+                          "t": "nœud",
+                          "d": "point où se rejoignent des conducteurs"
+                        },
+                        {
+                          "t": "maille",
+                          "d": "chemin fermé d'un circuit"
+                        },
+                        {
+                          "t": "pont équilibré",
+                          "d": "pont sans courant dans le galvanomètre"
+                        },
+                        {
+                          "t": "pont à fil",
+                          "d": "pont de Wheatstone fait d'un fil uniforme"
+                        }
+                      ],
+                      "examples": [
+                        "Si P = 10, Q = 20 et R = 30 ohms équilibrent le pont, alors X = 60 ohms."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pg-d2",
+                      "title": "Le moteur électrique et les forces entre courants parallèles",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Deux longs fils parallèles parcourus par des courants exercent des forces l'un sur l'autre car chacun est dans le champ magnétique de l'autre. Le champ du fil un au niveau du fil deux est B = mu I1 sur 2 pi d, donc la force sur une longueur L du fil deux est F = mu I1 I2 L sur 2 pi d. Des courants de même sens s'attirent, et de sens opposés se repoussent. Cela définit l'ampère : un ampère est le courant constant qui, dans deux longs fils parallèles distants d'un mètre dans le vide, produit une force de 2 fois 10 puissance moins 7 newton par mètre de longueur. Une bobine dans un champ magnétique subit un couple, tau = N B I A sin theta, où A est l'aire de la bobine et theta l'angle entre le champ et la normale à la bobine. C'est le principe du moteur à courant continu. Un collecteur à demi-bagues inverse le courant à chaque demi-tour pour que le couple garde le même sens et que la rotation continue. Un champ plus fort, plus de spires, un courant plus grand ou une aire plus grande donne un couple plus grand. La force contre-électromotrice d'un moteur en marche s'oppose à l'alimentation et limite le courant quand le moteur accélère.",
+                      "points": [
+                        "Des courants parallèles de même sens s'attirent.",
+                        "F = mu I1 I2 L / 2 pi d ; cela définit l'ampère.",
+                        "Couple d'une bobine = N B I A sin theta.",
+                        "Le collecteur inverse le courant à chaque demi-tour ; la force contre-électromotrice limite le courant."
+                      ],
+                      "terms": [
+                        {
+                          "t": "ampère",
+                          "d": "courant donnant 2e-7 N par mètre entre fils distants de 1 m"
+                        },
+                        {
+                          "t": "couple sur une bobine",
+                          "d": "effet de rotation N B I A sin theta"
+                        },
+                        {
+                          "t": "collecteur",
+                          "d": "demi-bagues qui inversent le courant de la bobine"
+                        },
+                        {
+                          "t": "force contre-électromotrice",
+                          "d": "fem induite dans un moteur qui s'oppose à l'alimentation"
+                        }
+                      ],
+                      "examples": [
+                        "Deux fils distants de 0,1 m parcourus chacun par 10 A s'attirent avec 2e-4 N par mètre."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pg-d3",
+                      "title": "Les générateurs, les transformateurs et le transport de l'énergie",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Un générateur transforme l'énergie mécanique en énergie électrique en faisant tourner une bobine dans un champ magnétique. La fem est e = N B A omega sin de omega t, donc la fem maximale est N B A omega et elle croît avec les spires, le champ, l'aire et la vitesse. Un alternateur utilise des bagues collectrices et donne du courant alternatif, alors qu'une dynamo utilise un collecteur et donne un courant continu pulsé. Un transformateur modifie une tension alternative par induction mutuelle entre deux bobines sur un noyau de fer doux. Un transformateur élévateur a plus de spires au secondaire, un abaisseur en a moins. Pour un transformateur idéal, Vs sur Vp égale Ns sur Np et Vp Ip égale Vs Is. Les vrais transformateurs perdent de l'énergie en chaleur dans les bobines, pertes par effet Joule, par courants de Foucault dans le noyau, réduites en feuilletant le noyau, par hystérésis du fer et par fuites de flux. Le rendement est la puissance de sortie divisée par celle d'entrée. L'énergie électrique est transportée sous très haute tension car, pour la même puissance, le courant est faible et la perte I carré R dans les câbles diminue beaucoup. Des transformateurs abaisseurs réduisent ensuite la tension pour les foyers.",
+                      "points": [
+                        "Fem maximale du générateur = N B A omega.",
+                        "L'alternateur donne l'alternatif avec bagues ; la dynamo le continu avec collecteur.",
+                        "Transformateur idéal : Vs/Vp = Ns/Np et puissances égales.",
+                        "La haute tension réduit la perte I^2 R."
+                      ],
+                      "terms": [
+                        {
+                          "t": "alternateur",
+                          "d": "générateur donnant du courant alternatif"
+                        },
+                        {
+                          "t": "courants de Foucault",
+                          "d": "courants circulaires induits dans le noyau"
+                        },
+                        {
+                          "t": "rendement",
+                          "d": "puissance de sortie divisée par puissance d'entrée"
+                        },
+                        {
+                          "t": "transformateur élévateur",
+                          "d": "transformateur qui augmente la tension"
+                        }
+                      ],
+                      "examples": [
+                        "Transporter 100 kW sous 10000 V exige 10 A, contre 500 A sous 200 V."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pg-d4",
+                      "title": "La résonance dans les circuits RLC et l'accord",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Dans un circuit RLC série, le courant est le plus grand quand la fréquence est telle que la réactance inductive égale la réactance capacitive, XL = XC, ce qui donne la fréquence de résonance f0 = 1 sur 2 pi racine de L C. À cette fréquence, l'impédance est minimale et vaut R, la tension et le courant sont en phase, et le facteur de puissance vaut un. Les tensions aux bornes de L et de C peuvent chacune dépasser la tension d'alimentation mais sont opposées et s'annulent. La courbe du courant en fonction de la fréquence a un pic à f0. La finesse du pic se mesure par le facteur de qualité Q = XL sur R à la résonance : plus la résistance est faible, plus le pic est fin. En radio, un circuit d'accord a un condensateur variable, et l'auditeur change C jusqu'à ce que f0 égale la fréquence de la station choisie ; cette station donne alors le plus grand courant et les autres sont faibles. Aux fréquences inférieures à f0 le circuit est capacitif, au-dessus il est inductif. Un circuit parallèle à la résonance donne un courant minimal de l'alimentation et sert de circuit bouchon.",
+                      "points": [
+                        "Résonance : XL = XC et f0 = 1 / 2 pi racine(LC).",
+                        "À la résonance Z = R, le courant est maximal et en phase avec la tension.",
+                        "Facteur de qualité Q = XL / R ; R faible donne un pic fin.",
+                        "L'accord radio fait varier C pour correspondre à la fréquence d'une station."
+                      ],
+                      "terms": [
+                        {
+                          "t": "fréquence de résonance",
+                          "d": "fréquence à laquelle XL égale XC"
+                        },
+                        {
+                          "t": "facteur de qualité",
+                          "d": "mesure de la finesse de la résonance"
+                        },
+                        {
+                          "t": "accord",
+                          "d": "réglage de C pour que f0 égale la fréquence d'une station"
+                        },
+                        {
+                          "t": "facteur de puissance",
+                          "d": "cos de l'angle de phase entre V et I"
+                        }
+                      ],
+                      "examples": [
+                        "Avec L = 1 mH et C = 1 microfarad, la fréquence de résonance est d'environ 5 kHz."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -15199,6 +15655,158 @@
                       ],
                       "examples": [
                         "Un redresseur à diode transforme le secteur alternatif de 50 Hz en courant continu pulsé."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pg-d5",
+                      "title": "L'effet photoélectrique en détail",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "L'effet photoélectrique est l'émission d'électrons par un métal quand une lumière de fréquence assez élevée l'éclaire. Les expériences montrent : aucune émission en dessous d'une fréquence seuil f0, quelle que soit l'intensité ; au-dessus, l'émission est instantanée ; le nombre d'électrons par seconde est proportionnel à l'intensité ; et l'énergie cinétique maximale croît linéairement avec la fréquence mais ne dépend pas de l'intensité. La théorie ondulatoire ne l'explique pas, mais la théorie des photons si. L'équation d'Einstein est h f = W + Ec max, avec W = h f0 le travail d'extraction. Un potentiel d'arrêt V0 arrête juste les électrons les plus rapides, donc e V0 = Ec max. Le graphe de Ec max en fonction de f est une droite de pente h et d'intersection avec l'axe des fréquences égale à f0, et l'intersection avec l'axe des énergies vaut moins W. Des métaux différents donnent des droites parallèles car h est le même. Dans une cellule photoélectrique, la lumière sur la cathode libère des électrons qui vont à l'anode, donnant un courant proportionnel à l'intensité. Les cellules servent dans les posemètres, les portes automatiques, les alarmes et les cellules solaires.",
+                      "points": [
+                        "Pas d'émission sous la fréquence seuil, quelle que soit l'intensité.",
+                        "h f = W + Ec max et e V0 = Ec max.",
+                        "Ec max en fonction de f : droite de pente h et d'intersection f0.",
+                        "Les cellules servent dans les posemètres, portes, alarmes et panneaux solaires."
+                      ],
+                      "terms": [
+                        {
+                          "t": "fréquence seuil",
+                          "d": "plus basse fréquence qui libère des électrons"
+                        },
+                        {
+                          "t": "travail d'extraction",
+                          "d": "énergie minimale pour libérer un électron, W = h f0"
+                        },
+                        {
+                          "t": "potentiel d'arrêt",
+                          "d": "potentiel qui arrête les photoélectrons les plus rapides"
+                        },
+                        {
+                          "t": "cellule photoélectrique",
+                          "d": "dispositif qui transforme la lumière en courant"
+                        }
+                      ],
+                      "examples": [
+                        "Un métal de travail d'extraction 2 eV exige des photons de plus de 2 eV, soit environ 4,8e14 Hz."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pg-d6",
+                      "title": "Le spectre de l'hydrogène et les calculs de niveaux d'énergie",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Dans le modèle de Bohr, l'énergie de l'électron de l'hydrogène au niveau n est En = moins 13,6 eV divisé par n carré, et le rayon croît comme n carré. Un photon émis quand l'électron passe du niveau ni au niveau nf a une énergie égale à la différence des niveaux, et sa longueur d'onde vérifie 1 sur lambda = R fois (1 sur nf carré moins 1 sur ni carré), où R est la constante de Rydberg, environ 1,097 fois 10 puissance 7 par mètre. La série de Lyman finit à nf = 1 et est dans l'ultraviolet. La série de Balmer finit à nf = 2 et a quatre raies visibles, rouge à 656 nm de n = 3 à 2, puis bleu-vert, bleu et violet depuis n = 4, 5 et 6. La série de Paschen finit à nf = 3 et est dans l'infrarouge. L'énergie d'ionisation de l'hydrogène est 13,6 eV, énergie pour faire passer l'électron de n = 1 à l'infini. Les spectres d'absorption montrent des raies sombres aux mêmes longueurs d'onde que les raies d'émission. Les astronomes utilisent les raies spectrales pour trouver la composition et le mouvement des étoiles.",
+                      "points": [
+                        "En = -13,6 eV / n^2.",
+                        "1/lambda = R (1/nf^2 - 1/ni^2).",
+                        "Lyman (UV) nf=1, Balmer (visible) nf=2, Paschen (IR) nf=3.",
+                        "L'énergie d'ionisation de l'hydrogène est 13,6 eV."
+                      ],
+                      "terms": [
+                        {
+                          "t": "constante de Rydberg",
+                          "d": "R, environ 1,097e7 par mètre"
+                        },
+                        {
+                          "t": "énergie d'ionisation",
+                          "d": "énergie pour retirer l'électron de l'atome"
+                        },
+                        {
+                          "t": "série de Balmer",
+                          "d": "raies visibles finissant à n = 2"
+                        },
+                        {
+                          "t": "spectre d'absorption",
+                          "d": "raies sombres sur fond continu"
+                        }
+                      ],
+                      "examples": [
+                        "Le saut de n = 3 à n = 2 libère 1,89 eV, lumière rouge de 656 nm."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pg-d7",
+                      "title": "Les lasers : émission stimulée et usages",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Laser signifie amplification de lumière par émission stimulée de rayonnement. Un atome excité peut descendre à un niveau inférieur par émission spontanée, donnant de la lumière de direction et de phase aléatoires. Dans l'émission stimulée, un photon de bonne énergie qui passe pousse l'atome à émettre un second photon de même fréquence, phase et direction. Pour une amplification nette il faut une inversion de population, avec plus d'atomes dans l'état haut que dans l'état bas, obtenue par pompage d'énergie avec une lampe, une décharge électrique ou un courant, et par un niveau métastable assez durable. Le milieu actif est dans une cavité optique à deux miroirs, l'un totalement réfléchissant et l'autre partiellement transparent, donc les photons font des allers-retours et le faisceau se renforce avant de sortir par le miroir partiel. La lumière laser est monochromatique, cohérente, très directive et intense. Exemples : laser à rubis, laser hélium-néon et diodes laser à semi-conducteur. Usages : chirurgie de l'œil, découpe et soudure, lecteurs de codes-barres, communication par fibre optique, lecteurs de CD et DVD, mesure de distances et holographie.",
+                      "points": [
+                        "L'émission stimulée donne des photons identiques en fréquence, phase et direction.",
+                        "Il faut inversion de population et pompage.",
+                        "La cavité à deux miroirs renforce le faisceau.",
+                        "La lumière laser est monochromatique, cohérente, directive et intense."
+                      ],
+                      "terms": [
+                        {
+                          "t": "émission stimulée",
+                          "d": "émission déclenchée par un photon de passage"
+                        },
+                        {
+                          "t": "inversion de population",
+                          "d": "plus d'atomes dans le niveau haut que dans le bas"
+                        },
+                        {
+                          "t": "état métastable",
+                          "d": "niveau excité de longue durée"
+                        },
+                        {
+                          "t": "lumière cohérente",
+                          "d": "ondes lumineuses en phase"
+                        }
+                      ],
+                      "examples": [
+                        "Un laser hélium-néon donne un faisceau rouge utilisé dans les lecteurs de codes-barres."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pg-d8",
+                      "title": "Les semi-conducteurs, la diode et les portes logiques",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les semi-conducteurs comme le silicium et le germanium ont une petite bande interdite, donc leur conductivité augmente avec la température, contrairement aux métaux. Le dopage ajoute des impuretés : le phosphore apporte des électrons en plus et donne le type n, alors que le bore crée des trous et donne le type p. Une jonction p-n forme une zone de déplétion avec une barrière de potentiel d'environ 0,7 V pour le silicium. En polarisation directe la barrière diminue et le courant passe, en polarisation inverse la barrière augmente et presque aucun courant ne passe. Une diode laisse donc passer le courant dans un seul sens, et un redresseur simple alternance transforme l'alternatif en continu pulsé, tandis que quatre diodes en pont donnent un redressement double alternance, lissé par un condensateur. Un transistor a un émetteur, une base et un collecteur. Un petit courant de base commande un grand courant de collecteur, il sert donc d'amplificateur, et sans courant de base il est bloqué, il sert donc d'interrupteur. Les portes logiques travaillent sur des valeurs binaires 1 et 0. ET donne 1 seulement si les deux entrées valent 1, OU donne 1 si une entrée vaut 1, NON inverse, NON-ET et NON-OU sont ET et OU suivis de NON. Les circuits intégrés rassemblent des millions de portes sur une puce.",
+                      "points": [
+                        "Le dopage donne le type n (électrons en plus) et le type p (trous).",
+                        "Une diode conduit en polarisation directe seulement ; elle redresse l'alternatif.",
+                        "Un transistor amplifie ou sert d'interrupteur.",
+                        "ET, OU, NON, NON-ET et NON-OU sont les portes de base."
+                      ],
+                      "terms": [
+                        {
+                          "t": "dopage",
+                          "d": "ajout d'impuretés pour changer la conductivité"
+                        },
+                        {
+                          "t": "zone de déplétion",
+                          "d": "région d'une jonction p-n sans porteurs libres"
+                        },
+                        {
+                          "t": "redressement",
+                          "d": "transformation de l'alternatif en continu"
+                        },
+                        {
+                          "t": "porte logique",
+                          "d": "circuit donnant une sortie binaire à partir d'entrées"
+                        }
+                      ],
+                      "examples": [
+                        "Une porte NON dont l'entrée vaut 1 donne une sortie 0."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
