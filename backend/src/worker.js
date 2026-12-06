@@ -203,6 +203,14 @@ function arTokens(t) {
   }
   return out;
 }
+// ذاكرة إجابات: المفتاح = السؤال المُطبَّع + الدرس + الدولة + النمط. لا تُستعمل لأسئلة المتابعة القصيرة. تُحفظ الإجابات المبنية على درس فقط. صلاحية 30 يومًا.
+async function tutorCacheKey(question, lessonId, country, mode) {
+  const toks = arTokens(question);
+  if (toks.length < 3) return '';
+  const raw = [toks.join(' '), lessonId || '', country || 'ps', mode || ''].join('|');
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
 function flattenLessons(curr) {
   const out = [];
   const walk = (o, subj) => {
@@ -609,6 +617,18 @@ const routes = {
     const question = asStr(body.question, 2000);
     if (!question) return json(env, { error: 'سؤال غير صالح' }, 400);
     const context = asStr(body.context || '', 1000);
+    const cacheKey = await tutorCacheKey(question, asStr(body.lesson_id || '', 80), asStr(body.country || 'ps', 4), asStr(body.cache_mode || '', 20)).catch(() => '');
+    if (cacheKey) {
+      try {
+        const hit = await env.DB.prepare(`SELECT answer, sources FROM tutor_cache WHERE k = ? AND created_at >= datetime('now', '-30 days')`).bind(cacheKey).first();
+        if (hit && hit.answer) {
+          const srcs = JSON.parse(hit.sources || '[]');
+          env.DB.prepare('UPDATE tutor_cache SET hits = hits + 1 WHERE k = ?').bind(cacheKey).run().catch(() => {});
+          try { await env.DB.prepare('INSERT INTO tutor_history (id, user_id, question, answer, grounded, sources) VALUES (?,?,?,?,?,?)').bind(uuid(), u.id, question, hit.answer.slice(0, 6000), 1, JSON.stringify(srcs)).run(); } catch (e) {}
+          return json(env, { answer: hit.answer, grounded: true, retrieval: true, sources: srcs, cached: true });
+        }
+      } catch (e) { console.error('cache_read_failed', String(e && e.message || e).slice(0, 120)); }
+    }
     // الحد يُستهلك ذرّيًا قبل نداء المزود: فشل المزود لا يعيد الرصيد (فشل مغلق مقصود)
     const limit = TIER_LIMITS[u.tier] || TIER_LIMITS.free;
     const quota = await consumeAiQuota(env, u.id, limit);
@@ -652,6 +672,9 @@ const routes = {
         retrieval: retrievalOk,
         sources: modelSaysNoMatch ? [] : refs.map(r => ({ id: r.lesson.id, title: r.lesson.title, subject: r.lesson.subject || '' })),
       };
+      if (cacheKey && out.grounded && out.answer.length >= 60) {
+        try { await env.DB.prepare('INSERT OR REPLACE INTO tutor_cache (k, answer, sources) VALUES (?,?,?)').bind(cacheKey, out.answer.slice(0, 6000), JSON.stringify(out.sources)).run(); } catch (e) { console.error('cache_write_failed', String(e && e.message || e).slice(0, 120)); }
+      }
       // حفظ المحادثة لصاحبها فقط؛ فشل الحفظ لا يمنع الجواب
       try {
         if (out.answer) {

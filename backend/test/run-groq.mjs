@@ -44,7 +44,7 @@ r = await ask(env, tok, 'ما هي عاصمة اليابان؟ بدون مفتا
 t('no key: Cloudflare only', r.status === 200 && r.data.answer === 'جواب Cloudflare' && groqCalls === c2);
 // حد الطالب اليومي كما هو
 env = mk(); tok = await user(env, 'l@test.ps'); let last;
-for (let i = 0; i < 12; i++) last = await ask(env, tok, 'سؤال عام رقم ' + i);
+for (let i = 0; i < 17; i++) last = await ask(env, tok, 'سؤال عام رقم ' + i);
 t('per-student daily limit unchanged (429 after limit)', last.status === 429 && last.data.tier_limit === true);
 // اختبار الفشل القسري للمشرف فقط
 groqMode = 'ok'; env = mk(); tok = await user(env, 'ad@test.ps'); const c3 = groqCalls;

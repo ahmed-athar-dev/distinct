@@ -1,6 +1,6 @@
 // مساعد المدرس بلا ذكاء اصطناعي: أسئلة من بيانات الدرس نفسها، وشرح أخطائك الأخيرة من حقل الشرح المخزّن مع كل سؤال.
 // لا طلبات للخادم ولا استهلاك لحد الأسئلة اليومي: كل شيء محلي من ملفات المحتوى.
-import { getQuizzes, getSubjectQuizzes } from './data.js';
+import { getQuizzes, getSubjectQuizzes, getCurriculumFull, findLesson } from './data.js';
 import { store } from './store.js';
 import { md } from './ui.js';
 
@@ -32,7 +32,7 @@ function wire(box, qs) {
 export async function mountFreeHelper(host, lessonId) {
   host.innerHTML = `<strong>بدون ذكاء اصطناعي</strong>
     <p class="muted small" style="margin:4px 0 10px">لا يستهلك حدّ أسئلتك اليومي، ويعمل من محتوى المنصة على جهازك.</p>
-    <div class="row" style="gap:8px;flex-wrap:wrap">${lessonId ? '<button class="btn sm" id="tf-q" type="button">اختبرني بأسئلة من هذا الدرس</button>' : ''}<button class="btn sm ghost" id="tf-m" type="button">اشرح لي أخطائي الأخيرة</button></div>
+    <div class="row" style="gap:8px;flex-wrap:wrap">${lessonId ? '<button class="btn sm" id="tf-q" type="button">اختبرني بأسئلة من هذا الدرس</button><button class="btn sm ghost" id="tf-s" type="button">لخّص لي الدرس</button><button class="btn sm ghost" id="tf-t" type="button">مصطلحات الدرس</button><button class="btn sm ghost" id="tf-e" type="button">أمثلة محلولة من الدرس</button>' : ''}<button class="btn sm ghost" id="tf-m" type="button">اشرح لي أخطائي الأخيرة</button></div>
     <div class="stack" id="tf-out" style="margin-top:12px"></div>`;
   host.style.display = '';
   const out = host.querySelector('#tf-out');
@@ -45,6 +45,20 @@ export async function mountFreeHelper(host, lessonId) {
     if (!qs.length) { out.innerHTML = '<p class="muted small">لا أسئلة لهذا الدرس بعد.</p>'; return; }
     out.innerHTML = qs.map(qHtml).join(''); wire(out, qs);
   });
+  const lessonPart = async (kind) => {
+    out.innerHTML = '<p class="muted small">جارٍ التحميل…</p>';
+    let hit = null; try { hit = findLesson(await getCurriculumFull(), lessonId); } catch {}
+    const l = hit && hit.lesson;
+    const list = a => `<ul style="margin:6px 0 0;padding-inline-start:20px">${a.map(x => `<li>${md(String(x))}</li>`).join('')}</ul>`;
+    let html = '';
+    if (l && kind === 's') html = `${l.summary ? `<p style="margin:0">${md(String(l.summary))}</p>` : ''}${Array.isArray(l.points) && l.points.length ? `<strong style="display:block;margin-top:8px">أهم النقاط</strong>${list(l.points)}` : ''}`;
+    if (l && kind === 't' && Array.isArray(l.terms)) html = list(l.terms.map(t => typeof t === 'string' ? t : `**${t.t || t.term || ''}**: ${t.d || t.def || ''}`));
+    if (l && kind === 'e' && Array.isArray(l.examples)) html = list(l.examples.map(e => typeof e === 'string' ? e : JSON.stringify(e)));
+    out.innerHTML = html ? `<div class="card" style="padding:14px">${html}<div class="muted small" style="margin-top:8px">من محتوى الدرس نفسه، بدون ذكاء اصطناعي وبدون استهلاك من أسئلتك.</div></div>` : '<p class="muted small">لا يوجد محتوى من هذا النوع لهذا الدرس بعد.</p>';
+  };
+  host.querySelector('#tf-s')?.addEventListener('click', () => lessonPart('s'));
+  host.querySelector('#tf-t')?.addEventListener('click', () => lessonPart('t'));
+  host.querySelector('#tf-e')?.addEventListener('click', () => lessonPart('e'));
   host.querySelector('#tf-m').addEventListener('click', async () => {
     const wrong = recentWrong(store.getProgress().attempts, 6);
     if (!wrong.length) { out.innerHTML = '<p class="muted small">لا أخطاء مسجلة على هذا الجهاز بعد. حلّ اختبارًا ثم عد.</p>'; return; }

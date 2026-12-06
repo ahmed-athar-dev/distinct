@@ -106,7 +106,7 @@ if (ctxLessonId) {
   } catch {}
 }
 const withCtx = instruction => ctxInfo ? buildContext({ instruction, ...ctxInfo, results: store.getResults() }) : instruction;
-const ctxExtra = () => (ctxInfo ? { lesson_id: ctxInfo.lessonId } : undefined);
+const ctxExtra = () => ({ mode, ...(ctxInfo ? { lesson_id: ctxInfo.lessonId } : {}) });
 if (ctxInfo) {
   const cc = document.getElementById('ctx-card');
   cc.style.display = '';

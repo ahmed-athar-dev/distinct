@@ -1,0 +1,28 @@
+// ذاكرة إجابات المدرس: السؤال المتكرر لا يستهلك نداء نموذج ولا يخرق حماية الجلسة
+import worker from '../src/worker.js';
+import { makeEnv, call } from './harness.mjs';
+import { readFileSync } from 'node:fs';
+let pass = 0, fail = 0;
+const t = (n, c) => { c ? pass++ : fail++; console.log(`${c ? 'PASS' : 'FAIL'}  ${n}`); };
+const cur = JSON.parse(readFileSync(new URL('../../data/curriculum.json', import.meta.url), 'utf8'));
+const env = makeEnv({ aiImpl: () => ({ response: 'شرح قانون نيوتن الثاني: القوة تساوي الكتلة في التسارع، وهذه إجابة مبنية على الدرس بتفصيل كافٍ للتخزين.' }) });
+env.LESSONS_LOADER = async () => cur;
+const reg = async e => (await call(worker, env, 'POST', '/api/auth/register', { body: { email: e, password: 'password123', name: 'طالب' } })).data.token;
+const ask = (tok, q, extra = {}) => call(worker, env, 'POST', '/api/ai/tutor', { token: tok, body: { question: q, ...extra } });
+const a = await reg('a@test.ps'), b = await reg('b@test.ps');
+const Q = 'ما هو قانون نيوتن الثاني؟ اشرحه باختصار.';
+let r = await ask(a, Q, { cache_mode: 'simple' });
+t('first ask calls model', r.status === 200 && env.AI.calls === 1 && !r.data.cached);
+r = await ask(b, Q, { cache_mode: 'simple' });
+t('same question other student: served from cache, no model call', r.status === 200 && r.data.cached === true && env.AI.calls === 1 && r.data.grounded === true);
+const used = env.DB.prepare ? await env.DB.prepare("SELECT calls FROM ai_daily").first() : null;
+t('project daily counter counted only the model call', used && used.calls === 1);
+r = await ask(b, Q, { cache_mode: 'beginner' });
+t('different mode is a different key', env.AI.calls === 2 && !r.data.cached);
+r = await ask(b, 'سؤال قصير');
+t('short follow-up never cached', env.AI.calls === 3);
+r = await ask(b, 'سؤال قصير');
+t('short follow-up asked again calls model again', env.AI.calls === 4);
+const h = await call(worker, env, 'GET', '/api/ai/history', { token: b });
+t('cached answer still saved in own history', h.data.history.some(x => x.question === Q));
+console.log(`cache tests: ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
