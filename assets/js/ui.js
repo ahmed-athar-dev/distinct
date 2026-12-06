@@ -112,6 +112,7 @@ export function mountChrome(active) {
   if (!document.getElementById('skip-main')) { const sk = document.createElement('a'); sk.id = 'skip-main'; sk.className = 'skip-link'; sk.href = '#main'; sk.textContent = 'تخطَّ إلى المحتوى'; sk.addEventListener('click', () => { const m = document.querySelector('main'); if (m) { m.id = m.id || 'main'; m.setAttribute('tabindex', '-1'); m.focus(); } }); document.body.prepend(sk); }
   if (!window.__reportBound) { window.__reportBound = 1; document.addEventListener('click', e => { const b = e.target.closest('[data-report]'); if (!b) return; e.preventDefault(); import('./feedback.js').then(m => m.openFeedback('content', { question: b.dataset.report, answer: b.dataset.ref || '' })); }); }
   import('./gsearch.js').then(m => m.mountGlobalSearch(header.querySelector('#search-open-top')));
+  if (!window.__rateBound) { window.__rateBound = 1; document.addEventListener('click', e => { if (!e.target.closest('#rate-open')) return; e.preventDefault(); import('./rating.js').then(m => m.openRating()); }); }
   header.querySelector('#fb-open-top')?.addEventListener('click', () => { import('./feedback.js').then(m => m.openFeedback('general')); });
   // في الشاشات الصغيرة يبقى زر الثيم بجانب الشعار
   const nav = header.querySelector('.nav-links');
@@ -197,6 +198,7 @@ export function footer() {
         <ul>
           <li><a href="teachers.html">للمعلمين</a></li>
           <li><a href="about.html">عن المنصة</a></li>
+          <li><a href="#" id="rate-open">قيّم المنصة</a></li>
           <li><a href="tutor.html">المدرس الذكي</a></li>
           <li><a href="onboarding.html">ابدأ رحلتك</a></li>
         </ul>

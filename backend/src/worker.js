@@ -846,6 +846,27 @@ const routes = {
       .bind('fb-' + uuid().slice(0, 8), u ? u.id : null, kind, message.trim(), context, ip).run();
     return json(env, { ok: true });
   },
+  // ---------- تقييم المنصة: مجهول؛ لا يُخزَّن user_id، والبصمة المجزّأة للحد من التكرار فقط (3 في اليوم) ----------
+  'POST /api/rating': async (request, env) => {
+    const { body, error } = await readBody(request, env); if (error) return error;
+    const stars = body.stars;
+    if (!Number.isInteger(stars) || stars < 1 || stars > 5) return json(env, { error: 'اختر من 1 إلى 5 نجوم' }, 400);
+    const comment = (typeof body.comment === 'string' ? body.comment.trim().slice(0, 500) : '') || null;
+    const ip = await ipKey(request, env);
+    const since = new Date(Date.now() - 86400e3).toISOString().slice(0, 19).replace('T', ' ');
+    const recent = await env.DB.prepare('SELECT COUNT(*) AS c FROM platform_ratings WHERE created_at > ? AND ip_hash = ?').bind(since, ip).first();
+    if ((recent?.c || 0) >= 3) return json(env, { error: 'شكرًا، وصلت للحد اليومي للتقييم' }, 429);
+    await env.DB.prepare('INSERT INTO platform_ratings (id, stars, comment, ip_hash) VALUES (?,?,?,?)').bind('rt-' + uuid().slice(0, 8), stars, comment, ip).run();
+    return json(env, { ok: true });
+  },
+  'GET /api/admin/ratings': async (request, env) => {
+    const u = await getUser(request, env);
+    if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);
+    const sum = await env.DB.prepare('SELECT COUNT(*) AS n, AVG(stars) AS avg FROM platform_ratings').first();
+    const dist = await env.DB.prepare('SELECT stars, COUNT(*) AS c FROM platform_ratings GROUP BY stars').all();
+    const rows = await env.DB.prepare('SELECT id, stars, comment, created_at FROM platform_ratings ORDER BY created_at DESC LIMIT 200').all();
+    return json(env, { count: sum?.n || 0, average: sum?.avg ? Math.round(sum.avg * 10) / 10 : 0, distribution: dist.results || [], ratings: rows.results || [] });
+  },
   'GET /api/admin/feedback': async (request, env) => {
     const u = await getUser(request, env);
     if (!u || u.role !== 'admin') return json(env, { error: 'ممنوع' }, 403);

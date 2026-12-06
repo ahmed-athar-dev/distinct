@@ -45,14 +45,14 @@ async function renderPanel(me) {
       ${isAdmin ? '<button class="chip active" data-tab="users">المستخدمون</button>' : ''}
       <button class="chip ${isAdmin ? '' : 'active'}" data-tab="resources">مصادر المكتبة</button>
       ${isAdmin ? '<button class="chip" data-tab="reports">البلاغات</button>' : ''}
-      ${isAdmin ? '<button class="chip" data-tab="feedback">الملاحظات</button>' : ''}
+      ${isAdmin ? '<button class="chip" data-tab="feedback">الملاحظات</button><button class="chip" data-tab="ratings">التقييمات</button>' : ''}
       <button class="chip" data-tab="content">المحتوى والنسخ الاحتياطي</button>
     </div>
     <div id="panel"></div>`;
   document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
     document.querySelectorAll('[data-tab]').forEach(x => x.classList.remove('active'));
     b.classList.add('active');
-    ({ users: tabUsers, resources: tabResources, reports: tabReports, feedback: tabFeedback, content: () => renderContentTab(document.getElementById('panel'), { toast }) })[b.dataset.tab]();
+    ({ users: tabUsers, resources: tabResources, reports: tabReports, feedback: tabFeedback, ratings: tabRatings, content: () => renderContentTab(document.getElementById('panel'), { toast }) })[b.dataset.tab]();
   });
   if (isAdmin) tabUsers(); else tabResources();
 }
@@ -140,6 +140,18 @@ async function tabResources() {
 // ---------- ملاحظات الطلاب (صندوق «أبلغ عن خطأ») ----------
 const FB_KINDS = { tutor: 'إجابة المدرس', content: 'محتوى', account: 'حساب', general: 'عام' };
 const FB_STATUS = { new: 'جديد', seen: 'شوهد', done: 'أُنجز' };
+async function tabRatings() {
+  const p = document.getElementById('panel');
+  p.innerHTML = '<div class="card"><p class="muted">يُحمَّل…</p></div>';
+  const r = await api.admin.ratings();
+  if (r.status !== 200) { p.innerHTML = `<div class="card"><p>${esc(r.data?.error || 'تعذر التحميل')}</p></div>`; return; }
+  const d = r.data, byStar = Object.fromEntries((d.distribution || []).map(x => [x.stars, x.c]));
+  p.innerHTML = `<div class="card">
+    <h3 style="margin-bottom:6px">${d.count} تقييم · المتوسط ${d.average || 0} من 5</h3>
+    <p class="small" dir="ltr" style="margin:0 0 10px">${[5, 4, 3, 2, 1].map(n => `${n}★ ${byStar[n] || 0}`).join(' · ')}</p>
+    ${(d.ratings || []).map(x => `<div style="padding:8px 0;border-top:1px solid var(--border)"><span style="color:#f5a623">${'★'.repeat(x.stars)}${'☆'.repeat(5 - x.stars)}</span> <span class="muted small">${esc(String(x.created_at).slice(0, 16).replace('T', ' '))}</span>${x.comment ? `<p style="margin:4px 0 0">${esc(x.comment)}</p>` : ''}</div>`).join('') || '<p class="muted small">لا تقييمات بعد.</p>'}
+  </div>`;
+}
 async function tabFeedback() {
   const p = document.getElementById('panel');
   p.innerHTML = '<div class="card"><p class="muted">يُحمَّل…</p></div>';
