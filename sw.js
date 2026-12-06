@@ -1,9 +1,9 @@
 // Distinct — Service Worker: تخزين مسبق للصفحات الأساسية وعمل دون اتصال
-const CACHE = 'distinct-v1270';
+const CACHE = 'distinct-v1277';
 // قشرة خفيفة فقط تُخزَّن مسبقًا، كل ملف على حدة؛ أي انقطاع لا يُفشل التثبيت. البيانات والصفحات الأخرى تُخزَّن عند أول استخدام.
 const PRECACHE = [
   './', 'index.html', 'changelog.html', 'exams.html', 'assets/css/app.css', 'assets/vendor/lucide.min.js',
-  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/progress.js', 'assets/js/journey.js', 'assets/js/nextlesson.js', 'assets/js/exams.js', 'assets/js/tutor-free.js', 'assets/js/freecore.js', 'assets/js/gsearch.js', 'assets/js/oldcurr.js', 'assets/js/quizvariant.js', 'assets/js/ui.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/search.js',
+  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/progress.js', 'assets/js/journey.js', 'assets/js/nextlesson.js', 'assets/js/exams.js', 'assets/js/quizvariant.js', 'assets/js/ui.js', 'assets/js/freecore.js', 'assets/js/tutor-free.js', 'assets/js/oldcurr.js', 'assets/js/gsearch.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/search.js',
   'assets/img/logo.svg', 'data/curriculum.lite.json', 'data/quizzes.lite.json',
 ];
 

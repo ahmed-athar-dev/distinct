@@ -26704,6 +26704,232 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "id": "top-twjp-more",
+                  "name": "الطاقة والتخزين والذاكرة والشبكات والأمانة",
+                  "lessons": [
+                    {
+                      "id": "les-pcm-more-psu",
+                      "title": "مصدر الطاقة والبطارية",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "يحول مصدر الطاقة التيار المتناوب إلى تيار مستمر بجهود مناسبة لمكونات الحاسوب. تقاس قدرته بالواط ويجب أن تغطي استهلاك المكونات مع هامش. ومن أعطاله عدم التشغيل أو إعادة التشغيل العشوائي. وتحوي اللوحة الأم بطارية صغيرة تحفظ الساعة وإعدادات البيوس. ونفصل الكهرباء قبل فتح الجهاز ولا نفتح مصدر الطاقة لأنه يحتفظ بشحنة خطرة.",
+                      "points": [
+                        "تحويل AC إلى DC.",
+                        "قدرة بالواط.",
+                        "أعطال التشغيل.",
+                        "بطارية البيوس.",
+                        "لا نفتح مصدر الطاقة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "مصدر الطاقة",
+                          "d": "يزود المكونات بالكهرباء"
+                        },
+                        {
+                          "t": "الواط",
+                          "d": "وحدة القدرة"
+                        },
+                        {
+                          "t": "البيوس",
+                          "d": "برنامج بدء التشغيل"
+                        }
+                      ],
+                      "examples": [
+                        "نحسب القدرة اللازمة لحاسوب بسيط."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b577-pcmore"
+                      ]
+                    },
+                    {
+                      "id": "les-pcm-more-storage",
+                      "title": "وحدات التخزين",
+                      "minutes": 40,
+                      "requires": [
+                        "les-pcm-more-psu"
+                      ],
+                      "summary": "تخزن وحدات التخزين البيانات. القرص الصلب HDD ميكانيكي رخيص كبير السعة وأبطأ، والقرص SSD يعتمد على ذاكرة فلاش أسرع وأهدأ وأغلى. وتتصل بواجهات مثل SATA وNVMe. ويقسم القرص إلى أقسام ويهيأ بنظام ملفات كـ NTFS. وتفحص صحة القرص ويحتفظ بنسخة احتياطية لأن الأقراص قد تفشل. ولا يهز القرص الصلب أثناء التشغيل.",
+                      "points": [
+                        "HDD ميكانيكي.",
+                        "SSD أسرع.",
+                        "SATA وNVMe.",
+                        "أقسام ونظام ملفات.",
+                        "نسخ احتياطي."
+                      ],
+                      "terms": [
+                        {
+                          "t": "HDD",
+                          "d": "قرص صلب ميكانيكي"
+                        },
+                        {
+                          "t": "SSD",
+                          "d": "قرص بذاكرة فلاش"
+                        },
+                        {
+                          "t": "النسخ الاحتياطي",
+                          "d": "نسخة للأمان"
+                        }
+                      ],
+                      "examples": [
+                        "نقارن بين HDD وSSD."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b577-pcmore"
+                      ]
+                    },
+                    {
+                      "id": "les-pcm-more-ram",
+                      "title": "الذاكرة العشوائية والمعالج",
+                      "minutes": 40,
+                      "requires": [
+                        "les-pcm-more-storage"
+                      ],
+                      "summary": "الذاكرة العشوائية RAM تخزن مؤقتًا البيانات والبرامج الجاري تشغيلها وتفقد محتواها عند انقطاع الكهرباء. وكلما زادت زاد عدد البرامج التي تعمل بسلاسة. والمعالج CPU ينفذ التعليمات ويقاس بسرعة التردد بالجيجاهرتز وعدد الأنوية. ويحتاج المعالج إلى مبرد ومعجون حراري. ويتوافق المعالج والذاكرة مع اللوحة الأم بحسب نوع المقبس والجيل.",
+                      "points": [
+                        "RAM مؤقتة.",
+                        "تفقد عند الانقطاع.",
+                        "CPU ينفذ التعليمات.",
+                        "تردد وأنوية.",
+                        "مبرد ومعجون."
+                      ],
+                      "terms": [
+                        {
+                          "t": "RAM",
+                          "d": "ذاكرة مؤقتة سريعة"
+                        },
+                        {
+                          "t": "CPU",
+                          "d": "المعالج المركزي"
+                        },
+                        {
+                          "t": "النواة",
+                          "d": "وحدة معالجة داخل المعالج"
+                        }
+                      ],
+                      "examples": [
+                        "نحدد مواصفات حاسوب مكتبي."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b577-pcmore"
+                      ]
+                    },
+                    {
+                      "id": "les-pcm-more-network",
+                      "title": "الشبكات المنزلية وإعدادها",
+                      "minutes": 40,
+                      "requires": [
+                        "les-pcm-more-ram"
+                      ],
+                      "summary": "تتصل الأجهزة بالشبكة بكابل إيثرنت أو لاسلكيًا واي فاي. يوزع الموجه عناوين IP تلقائيًا بخدمة DHCP ويربط الشبكة بالإنترنت. ويفحص الفني الاتصال بأمر ping ويتأكد من الكابل وبطاقة الشبكة. ويحمي الشبكة اللاسلكية بكلمة مرور قوية وتشفير WPA2 أو أحدث، ولا يترك الإعدادات الافتراضية للموجه. ويحدث البرنامج الثابت للموجه.",
+                      "points": [
+                        "إيثرنت وواي فاي.",
+                        "الموجه وDHCP.",
+                        "ping.",
+                        "WPA2.",
+                        "تحديث البرنامج الثابت."
+                      ],
+                      "terms": [
+                        {
+                          "t": "الموجه",
+                          "d": "يربط الشبكة بالإنترنت"
+                        },
+                        {
+                          "t": "DHCP",
+                          "d": "يوزع العناوين تلقائيًا"
+                        },
+                        {
+                          "t": "ping",
+                          "d": "أمر لفحص الاتصال"
+                        }
+                      ],
+                      "examples": [
+                        "نفحص اتصال حاسوب بالشبكة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b577-pcmore"
+                      ]
+                    },
+                    {
+                      "id": "les-pcm-more-peripherals",
+                      "title": "الأجهزة الطرفية والتعريفات",
+                      "minutes": 40,
+                      "requires": [
+                        "les-pcm-more-network"
+                      ],
+                      "summary": "تشمل الأجهزة الطرفية الطابعة والماسح والكاميرا ولوحة المفاتيح والفأرة. وتحتاج غالبًا إلى برنامج تعريف يسمح لنظام التشغيل بالتعامل معها. وتحمل التعريفات من موقع الشركة المصنعة لا من مواقع مجهولة. وعند عدم عمل جهاز نفحص الكابل والمنفذ ومدير الأجهزة، ونعيد تثبيت التعريف. ونوصل الأجهزة بالمنافذ المناسبة كـ USB وHDMI.",
+                      "points": [
+                        "طابعة وماسح وكاميرا.",
+                        "برنامج تعريف.",
+                        "موقع المصنع.",
+                        "مدير الأجهزة.",
+                        "USB وHDMI."
+                      ],
+                      "terms": [
+                        {
+                          "t": "التعريف",
+                          "d": "برنامج يشغل الجهاز"
+                        },
+                        {
+                          "t": "USB",
+                          "d": "منفذ عام للأجهزة"
+                        },
+                        {
+                          "t": "HDMI",
+                          "d": "منفذ صوت وصورة"
+                        }
+                      ],
+                      "examples": [
+                        "نثبت تعريف طابعة من موقع الشركة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b577-pcmore"
+                      ]
+                    },
+                    {
+                      "id": "les-pcm-more-ethics",
+                      "title": "الصيانة والأمانة المهنية",
+                      "minutes": 40,
+                      "requires": [
+                        "les-pcm-more-peripherals"
+                      ],
+                      "summary": "يتعامل فني الصيانة مع بيانات الناس وأجهزتهم، فالأمانة جزء من عمله. لا يطلع على ملفات العميل الشخصية دون إذن، ولا يحتفظ بنسخ منها، ويخبره بالعطل والتكلفة بوضوح قبل الإصلاح، ويعطيه فاتورة، ويستعمل قطعًا أصلية، ويتخلص من النفايات الإلكترونية بطريقة آمنة بإعادة التدوير. ويتعلم باستمرار لمواكبة التطور.",
+                      "points": [
+                        "احترام الخصوصية.",
+                        "لا نسخ دون إذن.",
+                        "وضوح التكلفة.",
+                        "فاتورة.",
+                        "إعادة تدوير النفايات."
+                      ],
+                      "terms": [
+                        {
+                          "t": "الخصوصية",
+                          "d": "حق الشخص في حماية بياناته"
+                        },
+                        {
+                          "t": "النفايات الإلكترونية",
+                          "d": "أجهزة تالفة"
+                        },
+                        {
+                          "t": "الفاتورة",
+                          "d": "وثيقة بالتكلفة"
+                        }
+                      ],
+                      "examples": [
+                        "نكتب نموذج استلام جهاز."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b577-pcmore"
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -187211,6 +187437,330 @@
                       "reviewStatus": "original-intro",
                       "refs": [
                         "إدارة الأزمات والإسعاف النفسي (DSOC 2302 وفق خطة UCAS، دون قراءة المنهج الرسمي): المصادر المفتوحة: https://www.who.int/publications/i/item/9789241548205 و https://iris.who.int/server/api/core/bitstreams/e7e129fb-b306-496d-84a5-67bb70abc130/content و https://ptgmedia.pearsoncmg.com/images/9780132431774/downloads/Jackson_Ch1_OverviewofCrisisIntervention.pdf و https://umsystem.pressbooks.pub/aswbprep/chapter/crisis-intervention-theories/ و https://wisconsin.pressbooks.pub/social-work-methods/chapter/4-9-crisis-and-suicide-assessment/ ؛ تعليمي فقط دون إرشاد علاجي؛ لم تُسرد مراحل روبرتس الباقية لعدم قراءتها؛ 4 دروس و6 أسئلة للدرس بمستويات 1-3؛ للمراجعة من مختص؛ لا امتحانات موثقة."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "track-media",
+          "name": "الإعلام والعلاقات العامة",
+          "subjects": [
+            {
+              "id": "subj-race-dpub",
+              "name": "عملية العلاقات العامة: نموذج RACE (DPUB 1301)",
+              "icon": "megaphone",
+              "color": "#22D3EE",
+              "color2": "#6366F1",
+              "topics": [
+                {
+                  "id": "top-racx-1",
+                  "name": "الوحدة 1: التخطيط الاستراتيجي للعلاقات العامة",
+                  "lessons": [
+                    {
+                      "id": "les-racx-strategy",
+                      "title": "الاستراتيجية قبل الأدوات",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "يذكر كتاب Mastering Public Relations المفتوح أن العلاقات العامة تعمل أفضل حين تكون وظيفة إدارة استراتيجية تركز على أهداف تخدم رسالة المنظمة، وأن الممارس قد يغريه البدء بالأدوات مثل البيان الصحفي أو المدونة أو الفعالية، لكن الاستراتيجية المبنية على البحث يجب أن تقود الأدوات دائماً؛ ويحتاج الممارس معلومات دقيقة عن المواقف والجمهور وفعالية التواصل وأثر البرنامج في بناء العلاقات مع أصحاب المصلحة؛ مثال حسابي (أرقام افتراضية توضيحية): خطة تضم 10 أدوات اتصال، رُبط منها 7 بأهداف واضحة، فنسبة المرتبط 7 ÷ 10 = 70% والأدوات غير المبررة 3؛ ومحاذير: الأرقام افتراضية توضيحية، والمحتوى تعليمي عام وتختلف تسميات المراحل بين المراجع؛ والقاعدة الختامية: الاستراتيجية المبنية على البحث تقود الأدوات. الأرقام في الأمثلة افتراضية توضيحية؛ محتوى تعليمي أصلي مبني على كتب مفتوحة.",
+                      "points": [
+                        "الاستراتيجية المبنية على البحث تقود الأدوات",
+                        "العلاقات العامة وظيفة إدارية استراتيجية",
+                        "لا يبدأ الممارس بالأداة"
+                      ],
+                      "terms": [
+                        {
+                          "t": "الاستراتيجية",
+                          "d": "أهداف وخطة تخدم رسالة المنظمة"
+                        },
+                        {
+                          "t": "التكتيك",
+                          "d": "أداة تنفيذ كالبيان الصحفي"
+                        },
+                        {
+                          "t": "أصحاب المصلحة",
+                          "d": "من تعتمد عليهم المنظمة لتحقيق غايتها"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 10 - 7 = 3 أدوات غير مبررة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "عملية العلاقات العامة (DPUB 1301 وفق خطة UCAS، دون قراءة المنهج الرسمي). NEW TRACK: track-media (الإعلام والعلاقات العامة). المصادر المفتوحة: https://pressbooks.atlanticoer-relatlantique.ca/publicrelations/part/chapter-3-the-public-relations-process/ و https://socialsci.libretexts.org/Bookshelves/Communication/Journalism_and_Mass_Communication/Mastering_Public_Relations/09%3A_The_Public_Relations_ProcessRACE/9.01%3A_Constructing_the_Strategic_Plan_for_a_Public_Relations_Campaign و https://pressbooks.atlanticoer-relatlantique.ca/publicrelations/chapter/constructing-the-strategic-plan-for-a-public-relations-campaign/ و https://cwi.pressbooks.pub/introductiontopr/open/download?type=pdf ؛ يوجد les-pr-intro (مفهوم العلاقات العامة) ولا تداخل مباشر؛ لم تُقرأ مؤشرات القياس التفصيلية؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    },
+                    {
+                      "id": "les-racx-model",
+                      "title": "نموذج RACE: أربع مراحل",
+                      "minutes": 35,
+                      "requires": [
+                        "les-racx-strategy"
+                      ],
+                      "summary": "يذكر كتاب Public Relations المفتوح (Atlantic OER) أن الممارسين يستخدمون عملية من أربع خطوات تسمى RACE لضمان نهج استراتيجي، وأنها اختصار Research وAnalyze وCommunicate وEvaluate، بينما ينسب الكتاب الأصلي المفتوح الآخر الصيغة إلى مارستون عام 1963 بمعنى بحث وفعل واتصال وتقييم، ويقر بأن هناك تنويعات في التسمية والوصف وأن الخطوة الأولى بحث دائماً والأخيرة تقييم دائماً؛ مثال حسابي (أرقام افتراضية توضيحية): حملة مدتها 20 أسبوعاً، خُصص 5 للبحث و3 للتحليل و9 للتواصل و3 للتقييم، فالمجموع 5 + 3 + 9 + 3 = 20 ونسبة التواصل 9 ÷ 20 = 45%؛ ومحاذير: الأرقام افتراضية توضيحية، والمحتوى تعليمي عام وتختلف تسميات المراحل بين المراجع؛ والقاعدة الختامية: RACE أربع مراحل: بحث وتحليل واتصال وتقييم. الأرقام في الأمثلة افتراضية توضيحية؛ محتوى تعليمي أصلي مبني على كتب مفتوحة.",
+                      "points": [
+                        "RACE أربع مراحل: بحث وتحليل واتصال وتقييم",
+                        "الأولى دائماً بحث والأخيرة تقييم",
+                        "تختلف التسميات بين المراجع"
+                      ],
+                      "terms": [
+                        {
+                          "t": "RACE",
+                          "d": "نموذج رباعي لتخطيط العلاقات العامة"
+                        },
+                        {
+                          "t": "Evaluate",
+                          "d": "تقييم النتائج"
+                        },
+                        {
+                          "t": "Communicate",
+                          "d": "تنفيذ الاتصال والتكتيكات"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 9 ÷ 20 = 45%."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "عملية العلاقات العامة (DPUB 1301 وفق خطة UCAS، دون قراءة المنهج الرسمي). NEW TRACK: track-media (الإعلام والعلاقات العامة). المصادر المفتوحة: https://pressbooks.atlanticoer-relatlantique.ca/publicrelations/part/chapter-3-the-public-relations-process/ و https://socialsci.libretexts.org/Bookshelves/Communication/Journalism_and_Mass_Communication/Mastering_Public_Relations/09%3A_The_Public_Relations_ProcessRACE/9.01%3A_Constructing_the_Strategic_Plan_for_a_Public_Relations_Campaign و https://pressbooks.atlanticoer-relatlantique.ca/publicrelations/chapter/constructing-the-strategic-plan-for-a-public-relations-campaign/ و https://cwi.pressbooks.pub/introductiontopr/open/download?type=pdf ؛ يوجد les-pr-intro (مفهوم العلاقات العامة) ولا تداخل مباشر؛ لم تُقرأ مؤشرات القياس التفصيلية؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-racx-2",
+                  "name": "الوحدة 2: البحث والتنفيذ والتقييم",
+                  "lessons": [
+                    {
+                      "id": "les-racx-research",
+                      "title": "مرحلة البحث: الموقف والجمهور والبيئة",
+                      "minutes": 35,
+                      "requires": [
+                        "les-racx-model"
+                      ],
+                      "summary": "يوضح الكتاب المفتوح (CWI) أن مرحلة البحث هي فهم الموقف والجمهور والبيئة، وأن مرحلة الفعل أو التخطيط تحدد أهدافاً واضحة وتختار التكتيكات، وأن الاتصال يوصل الرسائل عبر القنوات المناسبة؛ وهكذا تسبق المعلومات الأهداف والأهداف تسبق الرسائل؛ مثال حسابي (أرقام افتراضية توضيحية): استطلاع شمل 200 شخص أجاب منهم 150، فنسبة الاستجابة 150 ÷ 200 = 75% وغير المجيبين 50؛ ومحاذير: الأرقام افتراضية توضيحية، والمحتوى تعليمي عام وتختلف تسميات المراحل بين المراجع؛ والقاعدة الختامية: البحث يفهم الموقف والجمهور والبيئة. الأرقام في الأمثلة افتراضية توضيحية؛ محتوى تعليمي أصلي مبني على كتب مفتوحة.",
+                      "points": [
+                        "البحث يفهم الموقف والجمهور والبيئة",
+                        "الأهداف تُبنى بعد البحث",
+                        "الرسائل عبر قنوات مناسبة"
+                      ],
+                      "terms": [
+                        {
+                          "t": "البيئة",
+                          "d": "العوامل المحيطة بالمنظمة"
+                        },
+                        {
+                          "t": "الجمهور",
+                          "d": "من توجه إليهم الرسالة"
+                        },
+                        {
+                          "t": "نسبة الاستجابة",
+                          "d": "المجيبون ÷ المستهدفون"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 150 ÷ 200 = 75%."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "عملية العلاقات العامة (DPUB 1301 وفق خطة UCAS، دون قراءة المنهج الرسمي). NEW TRACK: track-media (الإعلام والعلاقات العامة). المصادر المفتوحة: https://pressbooks.atlanticoer-relatlantique.ca/publicrelations/part/chapter-3-the-public-relations-process/ و https://socialsci.libretexts.org/Bookshelves/Communication/Journalism_and_Mass_Communication/Mastering_Public_Relations/09%3A_The_Public_Relations_ProcessRACE/9.01%3A_Constructing_the_Strategic_Plan_for_a_Public_Relations_Campaign و https://pressbooks.atlanticoer-relatlantique.ca/publicrelations/chapter/constructing-the-strategic-plan-for-a-public-relations-campaign/ و https://cwi.pressbooks.pub/introductiontopr/open/download?type=pdf ؛ يوجد les-pr-intro (مفهوم العلاقات العامة) ولا تداخل مباشر؛ لم تُقرأ مؤشرات القياس التفصيلية؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    },
+                    {
+                      "id": "les-racx-evaluate",
+                      "title": "التقييم وقياس النتائج",
+                      "minutes": 35,
+                      "requires": [
+                        "les-racx-research"
+                      ],
+                      "summary": "يذكر الكتاب المفتوح أن المرحلة الأخيرة في أي تنويع لعملية التخطيط هي التقييم، وأن الممارس يحتاج معلومات عن فعالية جهود الاتصال وأثر البرنامج في بناء العلاقات مع أصحاب المصلحة؛ ولم تُقرأ هنا أنواع مؤشرات محددة فيقتصر الدرس على المفهوم والحساب البسيط؛ مثال حسابي (أرقام افتراضية توضيحية): كان الهدف الوصول إلى 8000 شخص وتحقق 6000، فنسبة الإنجاز 6000 ÷ 8000 = 75% والفجوة 2000؛ ومحاذير: الأرقام افتراضية توضيحية، والمحتوى تعليمي عام وتختلف تسميات المراحل بين المراجع؛ والقاعدة الختامية: التقييم المرحلة الأخيرة. الأرقام في الأمثلة افتراضية توضيحية؛ محتوى تعليمي أصلي مبني على كتب مفتوحة.",
+                      "points": [
+                        "التقييم المرحلة الأخيرة",
+                        "يقيس فعالية الاتصال وأثر العلاقات",
+                        "يقارن النتائج بالأهداف"
+                      ],
+                      "terms": [
+                        {
+                          "t": "التقييم",
+                          "d": "قياس النتائج مقابل الأهداف"
+                        },
+                        {
+                          "t": "الفجوة",
+                          "d": "الفرق بين الهدف والمتحقق"
+                        },
+                        {
+                          "t": "الأثر",
+                          "d": "التغير الناتج في العلاقات والمواقف"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 8000 - 6000 = 2000 فجوة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "عملية العلاقات العامة (DPUB 1301 وفق خطة UCAS، دون قراءة المنهج الرسمي). NEW TRACK: track-media (الإعلام والعلاقات العامة). المصادر المفتوحة: https://pressbooks.atlanticoer-relatlantique.ca/publicrelations/part/chapter-3-the-public-relations-process/ و https://socialsci.libretexts.org/Bookshelves/Communication/Journalism_and_Mass_Communication/Mastering_Public_Relations/09%3A_The_Public_Relations_ProcessRACE/9.01%3A_Constructing_the_Strategic_Plan_for_a_Public_Relations_Campaign و https://pressbooks.atlanticoer-relatlantique.ca/publicrelations/chapter/constructing-the-strategic-plan-for-a-public-relations-campaign/ و https://cwi.pressbooks.pub/introductiontopr/open/download?type=pdf ؛ يوجد les-pr-intro (مفهوم العلاقات العامة) ولا تداخل مباشر؛ لم تُقرأ مؤشرات القياس التفصيلية؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "subj-verify-mdia",
+              "name": "مهارات التحقق الإعلامي (MDIA 2201)",
+              "icon": "search-check",
+              "color": "#22D3EE",
+              "color2": "#6366F1",
+              "topics": [
+                {
+                  "id": "top-vrfx-1",
+                  "name": "الوحدة 1: التحقق من المحتوى",
+                  "lessons": [
+                    {
+                      "id": "les-vrfx-four",
+                      "title": "عناصر التحقق الأربعة",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "يذكر دليل التحقق (Verification Handbook) أن الصحفي أو العامل الإنساني حين يجد معلومة عبر وسائل التواصل أو تصله يجب أن يتحقق من أربعة عناصر: المصدر الأصلي للمحتوى (Provenance) هل هو النسخة الأصلية، ومن رفع المحتوى (Source)، ومتى أُنشئ (Date)، وأين أُنشئ (Location)؛ مثال حسابي (أرقام افتراضية توضيحية): تحقق محرر من 3 عناصر من الأربعة لمقطع، فنسبة ما أُنجز 3 ÷ 4 = 75% والعنصر الباقي واحد؛ ومحاذير: الأرقام افتراضية توضيحية، والمحتوى تعليمي عام ولا يغني عن التدريب الصحفي والتحقق الميداني؛ والقاعدة الختامية: أربعة عناصر: الأصل والمصدر والتاريخ والمكان. الأرقام في الأمثلة افتراضية توضيحية؛ محتوى تعليمي أصلي مبني على مصادر مفتوحة.",
+                      "points": [
+                        "أربعة عناصر: الأصل والمصدر والتاريخ والمكان",
+                        "لا يُنشر قبل استكمال التحقق اللازم",
+                        "المحتوى المرسل يخضع للتحقق نفسه"
+                      ],
+                      "terms": [
+                        {
+                          "t": "Provenance",
+                          "d": "أصالة المحتوى هل هو الأصل"
+                        },
+                        {
+                          "t": "Source",
+                          "d": "من رفعه أو التقطه"
+                        },
+                        {
+                          "t": "Location",
+                          "d": "مكان إنشاء المحتوى"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 4 - 3 = 1 عنصر باقٍ."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مهارات التحقق الإعلامي (MDIA 2201 وفق خطة UCAS، دون قراءة المنهج الرسمي): المصادر المفتوحة: https://verificationhandbook.com/downloads/verification.handbook.pdf و https://oer.journalism.cuny.edu/verification/verification-of-social-media/ و https://open.maricopa.edu/infoskillsforcommunitycollegeresearchers/chapter/chapter-7-evaluating-sources-with-sift/ و https://openoregon.pressbooks.pub/nutritionscience2e/chapter/__unknown__-13/ و https://library-guides.imperial.ac.uk/critical-evaluation/sift ؛ track-media أُرسل في b805 (لا يتكرر كمسار جديد إن طُبقت b805 أولاً، وإلا فهو معرّف في هذه الحزمة أيضاً)؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    },
+                    {
+                      "id": "les-vrfx-limits",
+                      "title": "حدود الأدوات: الجمع بين التقنية والصحافة التقليدية",
+                      "minutes": 35,
+                      "requires": [
+                        "les-vrfx-four"
+                      ],
+                      "summary": "يؤكد الدليل أن التحقق مهارة تتيحها أدوات مجانية على الإنترنت وتقنيات الصحافة التقليدية، وأنه لا تقنية تتحقق تلقائياً من محتوى المستخدم بيقين كامل، وأن العين البشرية أو التحقيق التقليدي وحدهما لا يكفيان، فالمطلوب مزيج من الاثنين؛ مثال حسابي (أرقام افتراضية توضيحية): 12 مقطعاً فُحصت بأداة آلية وحدها فتوقف الحكم في 5 منها، فنسبة غير المحسوم 5 ÷ 12 ≈ 42%، وتُراجع بالتحقيق التقليدي؛ ومحاذير: الأرقام افتراضية توضيحية، والمحتوى تعليمي عام ولا يغني عن التدريب الصحفي والتحقق الميداني؛ والقاعدة الختامية: لا تقنية تضمن يقيناً كاملاً. الأرقام في الأمثلة افتراضية توضيحية؛ محتوى تعليمي أصلي مبني على مصادر مفتوحة.",
+                      "points": [
+                        "لا تقنية تضمن يقيناً كاملاً",
+                        "التحقق مزيج من أدوات وتحقيق بشري",
+                        "لا يكفي أحدهما وحده"
+                      ],
+                      "terms": [
+                        {
+                          "t": "المحتوى المنتج من المستخدم",
+                          "d": "مواد يصورها الجمهور وينشرها"
+                        },
+                        {
+                          "t": "التحقيق التقليدي",
+                          "d": "اتصال ومقابلة وزيارة"
+                        },
+                        {
+                          "t": "اليقين الكامل",
+                          "d": "لا تضمنه أداة آلية وحدها"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 5 ÷ 12 ≈ 42%."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مهارات التحقق الإعلامي (MDIA 2201 وفق خطة UCAS، دون قراءة المنهج الرسمي): المصادر المفتوحة: https://verificationhandbook.com/downloads/verification.handbook.pdf و https://oer.journalism.cuny.edu/verification/verification-of-social-media/ و https://open.maricopa.edu/infoskillsforcommunitycollegeresearchers/chapter/chapter-7-evaluating-sources-with-sift/ و https://openoregon.pressbooks.pub/nutritionscience2e/chapter/__unknown__-13/ و https://library-guides.imperial.ac.uk/critical-evaluation/sift ؛ track-media أُرسل في b805 (لا يتكرر كمسار جديد إن طُبقت b805 أولاً، وإلا فهو معرّف في هذه الحزمة أيضاً)؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "top-vrfx-2",
+                  "name": "الوحدة 2: تقييم المصادر عبر SIFT",
+                  "lessons": [
+                    {
+                      "id": "les-vrfx-sift",
+                      "title": "طريقة SIFT: التوقف والتحقيق في المصدر",
+                      "minutes": 35,
+                      "requires": [
+                        "les-vrfx-limits"
+                      ],
+                      "summary": "تنص مصادر جامعية مفتوحة على أن SIFT طريقة وضعها خبير الثقافة الرقمية مايك كولفيلد لتقييم المعلومات عبر الإنترنت، وهي أربع خطوات: توقف (Stop) فتسأل هل تعرف المصدر وتثق به قبل المتابعة، وحقق في المصدر (Investigate)، وابحث عن تغطية أفضل (Find)، وتتبع الادعاء إلى سياقه الأصلي (Trace)؛ وتشير مادة إمبريال إلى أن الخطوة الثانية تقدم القراءة الجانبية لتقييم المنتج والمؤلف والمصدر؛ مثال حسابي (أرقام افتراضية توضيحية): قيّم طالب 8 مصادر ونجح في تتبع ادعاءاتها حتى الأصل في 6 منها، فنسبة التتبع 6 ÷ 8 = 75%؛ ومحاذير: الأرقام افتراضية توضيحية، والمحتوى تعليمي عام ولا يغني عن التدريب الصحفي والتحقق الميداني؛ والقاعدة الختامية: SIFT أربع خطوات: توقف وحقق وابحث وتتبع. الأرقام في الأمثلة افتراضية توضيحية؛ محتوى تعليمي أصلي مبني على مصادر مفتوحة.",
+                      "points": [
+                        "SIFT أربع خطوات: توقف وحقق وابحث وتتبع",
+                        "التوقف أولاً لتسأل عن المصدر",
+                        "القراءة الجانبية في الخطوة الثانية"
+                      ],
+                      "terms": [
+                        {
+                          "t": "SIFT",
+                          "d": "Stop Investigate Find Trace"
+                        },
+                        {
+                          "t": "القراءة الجانبية",
+                          "d": "البحث عن المصدر خارج صفحته"
+                        },
+                        {
+                          "t": "تتبع الادعاء",
+                          "d": "الرجوع إلى سياقه الأصلي"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 6 ÷ 8 = 75%."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مهارات التحقق الإعلامي (MDIA 2201 وفق خطة UCAS، دون قراءة المنهج الرسمي): المصادر المفتوحة: https://verificationhandbook.com/downloads/verification.handbook.pdf و https://oer.journalism.cuny.edu/verification/verification-of-social-media/ و https://open.maricopa.edu/infoskillsforcommunitycollegeresearchers/chapter/chapter-7-evaluating-sources-with-sift/ و https://openoregon.pressbooks.pub/nutritionscience2e/chapter/__unknown__-13/ و https://library-guides.imperial.ac.uk/critical-evaluation/sift ؛ track-media أُرسل في b805 (لا يتكرر كمسار جديد إن طُبقت b805 أولاً، وإلا فهو معرّف في هذه الحزمة أيضاً)؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    },
+                    {
+                      "id": "les-vrfx-trace",
+                      "title": "تتبع الادعاء وإيجاد تغطية أفضل",
+                      "minutes": 35,
+                      "requires": [
+                        "les-vrfx-sift"
+                      ],
+                      "summary": "تشرح المصادر المفتوحة أن الخطوة الثالثة هي البحث عن تغطية أفضل أي مصادر أخرى تناولت الادعاء نفسه، وأن الرابعة هي تتبع الادعاءات والاقتباسات والوسائط إلى أصل سياقها لأن المحتوى قد يُقتطع أو يُنقل من سياقه؛ ولم تُقرأ هنا أمثلة تفصيلية فيقتصر الدرس على المفهوم؛ مثال حسابي (أرقام افتراضية توضيحية): وُجد لادعاء 5 تغطيات مستقلة اتفقت منها 4، فنسبة الاتفاق 4 ÷ 5 = 80% ولا تعني النسبة صحة الادعاء وحدها؛ ومحاذير: الأرقام افتراضية توضيحية، والمحتوى تعليمي عام ولا يغني عن التدريب الصحفي والتحقق الميداني؛ والقاعدة الختامية: ابحث عن تغطية أخرى مستقلة. الأرقام في الأمثلة افتراضية توضيحية؛ محتوى تعليمي أصلي مبني على مصادر مفتوحة.",
+                      "points": [
+                        "ابحث عن تغطية أخرى مستقلة",
+                        "تتبع الادعاء إلى سياقه الأصلي",
+                        "الاقتطاع قد يغير المعنى"
+                      ],
+                      "terms": [
+                        {
+                          "t": "تغطية أفضل",
+                          "d": "مصادر أخرى تتناول الادعاء"
+                        },
+                        {
+                          "t": "السياق الأصلي",
+                          "d": "الموضع الذي ظهر فيه الادعاء أول مرة"
+                        },
+                        {
+                          "t": "الاقتطاع",
+                          "d": "أخذ جزء يغير المعنى"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 4 ÷ 5 = 80% اتفاق."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مهارات التحقق الإعلامي (MDIA 2201 وفق خطة UCAS، دون قراءة المنهج الرسمي): المصادر المفتوحة: https://verificationhandbook.com/downloads/verification.handbook.pdf و https://oer.journalism.cuny.edu/verification/verification-of-social-media/ و https://open.maricopa.edu/infoskillsforcommunitycollegeresearchers/chapter/chapter-7-evaluating-sources-with-sift/ و https://openoregon.pressbooks.pub/nutritionscience2e/chapter/__unknown__-13/ و https://library-guides.imperial.ac.uk/critical-evaluation/sift ؛ track-media أُرسل في b805 (لا يتكرر كمسار جديد إن طُبقت b805 أولاً، وإلا فهو معرّف في هذه الحزمة أيضاً)؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
                       ]
                     }
                   ]
