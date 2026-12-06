@@ -139555,6 +139555,91 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "subj-circuits-dtec",
+              "name": "الدوائر الكهربائية الأساسية (DTEC 1203)",
+              "icon": "zap",
+              "color": "#22D3EE",
+              "color2": "#6366F1",
+              "topics": [
+                {
+                  "id": "top-ohmx-1",
+                  "name": "الوحدة 1: قانون أوم والمقاومات",
+                  "lessons": [
+                    {
+                      "id": "les-ohmx-ohm",
+                      "title": "قانون أوم والتوالي",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "يشرح AllAboutCircuits طريقة الجدول لتحليل دوائر التوالي والتوازي، ومن قواعدها أنه لا يسمح بتطبيق قانون أوم V = I × R إلا على قيم عمود واحد في الجدول في كل مرة، أي على مقاومة واحدة أو على المجموع الكلي، فلا يطبق جهد المصدر على مقاومة جزئية؛ وتبين Electronics Tutorials أن المقاومات المتصلة على التوالي تجمع قيمها فتكون المقاومة الكلية R_T = R1 + R2 + …؛ وتورد جامعة Guelph مثالاً لأربع مقاومات على التوالي يمر فيها التيار نفسه؛ ومثال حسابي (أرقام افتراضية توضيحية): مقاومتان 12 أوم و8 أوم على التوالي مع مصدر 20 فولت، فالمقاومة الكلية 12 + 8 = 20 أوم، والتيار I = V ÷ R = 20 ÷ 20 = 1 أمبير، والجهد على الأولى 1 × 12 = 12 فولت وعلى الثانية 1 × 8 = 8 فولت، ومجموعهما 12 + 8 = 20 فولت يساوي جهد المصدر؛ والقدرة الكلية P = V × I = 20 × 1 = 20 واط؛ ومحاذير: الأرقام افتراضية، وهذا حساب نظري لا يغني عن قواعد السلامة الكهربائية في المختبر؛ والقاعدة الختامية: التوالي تيار واحد وجهود تتجزأ، وR_T مجموع المقاومات، وV = I × R. للمراجعة من مهندس إلكترونيات: محتوى تعليمي أصلي مبني على مصادر Electronics Tutorials وAllAboutCircuits وGuelph المفتوحة؛ حساب فقط؛ الأرقام في الأمثلة افتراضية توضيحية، وليس نصاً رسمياً من الكلية.",
+                      "points": [
+                        "V = I × R.",
+                        "التوالي: R_T مجموع المقاومات.",
+                        "التيار واحد في التوالي.",
+                        "مجموع الجهود = جهد المصدر."
+                      ],
+                      "terms": [
+                        {
+                          "t": "أوم",
+                          "d": "وحدة المقاومة"
+                        },
+                        {
+                          "t": "التوالي",
+                          "d": "توصيل يمر فيه التيار نفسه"
+                        },
+                        {
+                          "t": "القدرة",
+                          "d": "V × I بالواط"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 12 + 8 = 20 أوم و1 أمبير."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "الدوائر الكهربائية الأساسية (DTEC 1203 وفق خطة UCAS، مختبر الدوائر): المصادر المفتوحة: https://www.electronics-tutorials.ws/dccircuits/combination-series-and-parallel-circuits.html و https://www.electroniclinic.com/how-to-calculate-resistors-in-series-and-parallel-30-solved-examples-circuit-diagram/ و https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/solving-series-and-parallel-circuits-with-the-table-method-and-ohms-law/ و https://www.allaboutcircuits.com/textbook/direct-current/chpt-7/analysis-technique/ و https://www.physics.uoguelph.ca/dc-circuits-problem-solving ؛ حساب فقط؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    },
+                    {
+                      "id": "les-ohmx-par",
+                      "title": "التوازي والتحليل المركب",
+                      "minutes": 35,
+                      "requires": [
+                        "les-ohmx-ohm"
+                      ],
+                      "summary": "يعرض موقع electroniclinic مثالاً لثلاث مقاومات 4 و6 و8 أوم على التوازي: 1/R = 1/4 + 1/6 + 1/8 = (6 + 4 + 3) ÷ 24 = 13 ÷ 24، فالمقاومة المكافئة 24 ÷ 13 = 1.846 أوم تقريباً؛ وتوصي AllAboutCircuits في دوائر التوالي والتوازي المركبة بتقييم المقاومات المتصلة بتوالي أو توازٍ بسيط، ثم إعادة رسم الدائرة مبسطة، وتكرار ذلك؛ وتبين Electronics Tutorials مثالاً R_T = 12 + 8 = 20 أوم لمقاومة على التوالي مع مكافئ؛ والقاعدة أن المقاومة المكافئة للتوازي أصغر من أصغر مقاومة فيه؛ ومثال حسابي (أرقام افتراضية توضيحية): مقاومتان 6 أوم و12 أوم على التوازي، فالمقاومة المكافئة (6 × 12) ÷ (6 + 12) = 72 ÷ 18 = 4 أوم وهي أصغر من 6؛ ولو وصل المجموع بمصدر 12 فولت فالتيار 12 ÷ 4 = 3 أمبير، وفي الفرع الأول 12 ÷ 6 = 2 أمبير وفي الثاني 12 ÷ 12 = 1 أمبير ومجموعهما 3؛ ومحاذير: الأرقام افتراضية وهذا حساب نظري فقط؛ والقاعدة الختامية: في التوازي الجهد واحد والتيارات تجمع، والمكافئ أصغر من أصغر مقاومة. للمراجعة من مهندس إلكترونيات: محتوى تعليمي أصلي مبني على مصادر Electronics Tutorials وAllAboutCircuits وGuelph المفتوحة؛ حساب فقط؛ الأرقام في الأمثلة افتراضية توضيحية، وليس نصاً رسمياً من الكلية.",
+                      "points": [
+                        "التوازي: الجهد واحد.",
+                        "1/R = مجموع المقلوبات.",
+                        "المكافئ أصغر من أصغر مقاومة.",
+                        "التيارات تجمع."
+                      ],
+                      "terms": [
+                        {
+                          "t": "التوازي",
+                          "d": "توصيل له جهد مشترك"
+                        },
+                        {
+                          "t": "المقاومة المكافئة",
+                          "d": "مقاومة واحدة تحل محل المجموعة"
+                        },
+                        {
+                          "t": "الفرع",
+                          "d": "مسار تيار في التوازي"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 72 ÷ 18 = 4 أوم."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "الدوائر الكهربائية الأساسية (DTEC 1203 وفق خطة UCAS، مختبر الدوائر): المصادر المفتوحة: https://www.electronics-tutorials.ws/dccircuits/combination-series-and-parallel-circuits.html و https://www.electroniclinic.com/how-to-calculate-resistors-in-series-and-parallel-30-solved-examples-circuit-diagram/ و https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/solving-series-and-parallel-circuits-with-the-table-method-and-ohms-law/ و https://www.allaboutcircuits.com/textbook/direct-current/chpt-7/analysis-technique/ و https://www.physics.uoguelph.ca/dc-circuits-problem-solving ؛ حساب فقط؛ الأرقام افتراضية موسومة؛ لا امتحانات موثقة."
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
