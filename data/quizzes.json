@@ -339722,6 +339722,1074 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-mmtx-equil",
+      "lessonId": "les-mmtx-equil",
+      "topicId": "top-mmtx-2",
+      "subjectId": "subj-statics-dciv",
+      "title": "اختبار: شروط الاتزان للجسم الجاسئ",
+      "questions": [
+        {
+          "id": "qb807x11",
+          "type": "mcq",
+          "body": "عدد معادلات الاتزان في المستوى:",
+          "choices": [
+            "اثنتان",
+            "ثلاث",
+            "خمس",
+            "واحدة"
+          ],
+          "answer": 1,
+          "explain": "ΣFx وΣFy وΣM.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb807x12",
+          "type": "mcq",
+          "body": "شرط العزوم للاتزان:",
+          "choices": [
+            "مجموعها واحد",
+            "مجموعها كبير",
+            "مجموعها صفر",
+            "لا شرط"
+          ],
+          "answer": 2,
+          "explain": "يتحقق ΣM = 0 حول أي نقطة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb807x13",
+          "type": "mcq",
+          "body": "x في المثال:",
+          "choices": [
+            "18",
+            "12",
+            "30",
+            "42"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 30 + 12 - x = 0 فـ x = 42.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb807x14",
+          "type": "tf",
+          "body": "في الاتزان يكون مجموع القوى الأفقية صفراً.",
+          "answer": true,
+          "explain": "هذا هو الشرط ΣFx = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb807x15",
+          "type": "tf",
+          "body": "يكفي تحقق ΣFx = 0 وحده لاتزان الجسم.",
+          "answer": false,
+          "explain": "يلزم أيضاً ΣFy وΣM في المستوى.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb807x16",
+          "type": "mcq",
+          "body": "إذا كانت ΣFx وΣFy صفراً وΣM لا تساوي صفراً فالجسم:",
+          "choices": [
+            "قد يدور",
+            "متزن",
+            "ساكن تماماً",
+            "لا قوى عليه"
+          ],
+          "answer": 0,
+          "explain": "العزم غير الصفري يسبب دوراناً.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb807x17",
+          "type": "written",
+          "body": "اذكر شروط الاتزان في المستوى.",
+          "modelAnswer": "ΣFx؛ ΣFy؛ ΣM؛ صفر؛ 42؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "ثلاثة شروط: قوى أفقية ورأسية وعزوم مجموعها صفر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mmtx-reactions",
+      "lessonId": "les-mmtx-reactions",
+      "topicId": "top-mmtx-2",
+      "subjectId": "subj-statics-dciv",
+      "title": "اختبار: حساب ردود الأفعال لعارضة بسيطة",
+      "questions": [
+        {
+          "id": "qb807x21",
+          "type": "mcq",
+          "body": "لإيجاد RB نأخذ العزوم حول:",
+          "choices": [
+            "منتصف العارضة دائماً",
+            "المسند A",
+            "نقطة خارج العارضة",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "العزم حول A يحذف RA من المعادلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb807x22",
+          "type": "mcq",
+          "body": "مجموع RA وRB لحمل مركز P:",
+          "choices": [
+            "2P",
+            "صفر",
+            "P",
+            "P÷2"
+          ],
+          "answer": 2,
+          "explain": "من ΣFy = 0 يكون RA + RB = P.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb807x23",
+          "type": "mcq",
+          "body": "RB في المثال:",
+          "choices": [
+            "12",
+            "20",
+            "4",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 20 × 4 ÷ 10 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb807x24",
+          "type": "tf",
+          "body": "RA في المثال تساوي 12.",
+          "answer": true,
+          "explain": "لأن 20 - 8 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb807x25",
+          "type": "tf",
+          "body": "RB تساوي P دائماً.",
+          "answer": false,
+          "explain": "تعتمد على موضع الحمل a وطول L.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb807x26",
+          "type": "mcq",
+          "body": "إذا تحرك الحمل نحو B فإن RB:",
+          "choices": [
+            "تزداد",
+            "تنقص",
+            "ثابتة",
+            "تصبح سالبة دائماً"
+          ],
+          "answer": 0,
+          "explain": "RB = P·a ÷ L تزداد مع a.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb807x27",
+          "type": "written",
+          "body": "كيف تحسب ردود أفعال عارضة بسيطة؟",
+          "modelAnswer": "عزوم؛ حول A؛ RB؛ ΣFy؛ 8؛ 12؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "نأخذ العزوم حول مسند ثم نستخدم ΣFy.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ohmx-kvl",
+      "lessonId": "les-ohmx-kvl",
+      "topicId": "top-ohmx-2",
+      "subjectId": "subj-circuits-dtec",
+      "title": "اختبار: قانون كيرشوف للجهد KVL",
+      "questions": [
+        {
+          "id": "qb808x11",
+          "type": "mcq",
+          "body": "KVL يتعلق بـ:",
+          "choices": [
+            "التيارات عند عقدة",
+            "الجهود حول مسار مغلق",
+            "القدرة فقط",
+            "الحرارة"
+          ],
+          "answer": 1,
+          "explain": "ينص على صفرية مجموع الجهود في الحلقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x12",
+          "type": "mcq",
+          "body": "مجموع ارتفاعات الجهد يساوي:",
+          "choices": [
+            "صفراً دائماً دون هبوط",
+            "ضعفه",
+            "مجموع الهبوط",
+            "نصفه"
+          ],
+          "answer": 2,
+          "explain": "ارتفاع المصدر = هبوط المقاومات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x13",
+          "type": "mcq",
+          "body": "الهبوط على المقاومة الثانية في المثال:",
+          "choices": [
+            "5 فولت",
+            "12 فولت",
+            "17 فولت",
+            "7 فولت"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 12 - 5 = 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb808x14",
+          "type": "tf",
+          "body": "KVL يطبق على أي مسار مغلق.",
+          "answer": true,
+          "explain": "هذا نص القانون.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x15",
+          "type": "tf",
+          "body": "KVL يعني أن التيارات الداخلة لعقدة تساوي الخارجة.",
+          "answer": false,
+          "explain": "هذا قانون كيرشوف للتيار وليس الجهد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb808x16",
+          "type": "mcq",
+          "body": "إذا كان المصدر 20 فولت وهبط 8 و7 على عنصرين فالهبوط الثالث:",
+          "choices": [
+            "5 فولت",
+            "15 فولت",
+            "35 فولت",
+            "1 فولت"
+          ],
+          "answer": 0,
+          "explain": "20 - 8 - 7 = 5.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb808x17",
+          "type": "written",
+          "body": "اذكر قانون كيرشوف للجهد.",
+          "modelAnswer": "مسار مغلق؛ مجموع جبري؛ صفر؛ ارتفاع؛ هبوط؛ 7؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "مجموع الجهود حول حلقة مغلقة يساوي صفراً.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ohmx-kcl",
+      "lessonId": "les-ohmx-kcl",
+      "topicId": "top-ohmx-2",
+      "subjectId": "subj-circuits-dtec",
+      "title": "اختبار: قانون كيرشوف للتيار KCL",
+      "questions": [
+        {
+          "id": "qb808x21",
+          "type": "mcq",
+          "body": "KCL يتعلق بـ:",
+          "choices": [
+            "الجهود حول حلقة",
+            "التيارات عند عقدة",
+            "المقاومة فقط",
+            "الجهد فقط"
+          ],
+          "answer": 1,
+          "explain": "يربط التيارات الداخلة والخارجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x22",
+          "type": "mcq",
+          "body": "التيارات الداخلة للعقدة تساوي:",
+          "choices": [
+            "صفراً دائماً",
+            "ضعفها",
+            "التيارات الخارجة",
+            "نصفها"
+          ],
+          "answer": 2,
+          "explain": "لا تتراكم الشحنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x23",
+          "type": "mcq",
+          "body": "التيار المجهول في المثال:",
+          "choices": [
+            "10 أمبير",
+            "2 أمبير",
+            "8 أمبير",
+            "6 أمبير"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 5 + 3 - 2 = 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb808x24",
+          "type": "tf",
+          "body": "KCL يستخدم لإيجاد تيار فرع مجهول.",
+          "answer": true,
+          "explain": "يعطي معادلة من توازن التيارات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x25",
+          "type": "tf",
+          "body": "KCL يقول إن الجهد حول الحلقة صفر.",
+          "answer": false,
+          "explain": "ذلك نص قانون الجهد KVL وليس التيار.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb808x26",
+          "type": "mcq",
+          "body": "إذا خرج من عقدة 4 و6 أمبير فالداخل إليها:",
+          "choices": [
+            "10 أمبير",
+            "2 أمبير",
+            "24 أمبير",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "الداخل يساوي الخارج: 4 + 6 = 10.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb808x27",
+          "type": "written",
+          "body": "اذكر قانون كيرشوف للتيار.",
+          "modelAnswer": "عقدة؛ داخلة؛ خارجة؛ تساوي؛ شحنة؛ 6؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "الداخل إلى العقدة يساوي الخارج منها.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ohmx-power",
+      "lessonId": "les-ohmx-power",
+      "topicId": "top-ohmx-2",
+      "subjectId": "subj-circuits-dtec",
+      "title": "اختبار: القدرة الكهربائية P = V·I",
+      "questions": [
+        {
+          "id": "qb808x31",
+          "type": "mcq",
+          "body": "قانون القدرة:",
+          "choices": [
+            "P = V + I",
+            "P = V × I",
+            "P = V ÷ I فقط",
+            "P = R"
+          ],
+          "answer": 1,
+          "explain": "القدرة جهد في تيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x32",
+          "type": "mcq",
+          "body": "وحدة القدرة:",
+          "choices": [
+            "فولت",
+            "أوم",
+            "واط",
+            "أمبير"
+          ],
+          "answer": 2,
+          "explain": "الواط هو وحدة القدرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x33",
+          "type": "mcq",
+          "body": "القدرة في المثال:",
+          "choices": [
+            "20 واط",
+            "12 واط",
+            "5 واط",
+            "40 واط"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 20 × 2 = 40.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb808x34",
+          "type": "tf",
+          "body": "P = I²R صحيحة مع قانون أوم.",
+          "answer": true,
+          "explain": "بالتعويض V = IR في P = VI.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb808x35",
+          "type": "tf",
+          "body": "تزداد القدرة دائماً بزيادة المقاومة عند ثبات الجهد.",
+          "answer": false,
+          "explain": "عند ثبات الجهد P = V²/R فتنقص بزيادة R.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb808x36",
+          "type": "mcq",
+          "body": "مقاومة 5 أوم عليها 10 فولت: القدرة:",
+          "choices": [
+            "20 واط",
+            "50 واط",
+            "2 واط",
+            "15 واط"
+          ],
+          "answer": 0,
+          "explain": "P = V²/R = 100 ÷ 5 = 20.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb808x37",
+          "type": "written",
+          "body": "اشرح علاقات القدرة الكهربائية.",
+          "modelAnswer": "P؛ V؛ I؛ واط؛ I²R؛ V²/R؛ 40؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "P=VI وتصبح I²R أو V²/R بقانون أوم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dgtx-binary",
+      "lessonId": "les-dgtx-binary",
+      "topicId": "top-dgtx-2",
+      "subjectId": "subj-digital-dtec",
+      "title": "اختبار: النظام الثنائي والتحويل إلى العشري",
+      "questions": [
+        {
+          "id": "qb809x11",
+          "type": "mcq",
+          "body": "الرقمان في النظام الثنائي:",
+          "choices": [
+            "1 و2",
+            "0 و1",
+            "0 و9",
+            "1 و10"
+          ],
+          "answer": 1,
+          "explain": "يستخدم 0 و1 فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x12",
+          "type": "mcq",
+          "body": "قيمة ثالث خانة من اليمين:",
+          "choices": [
+            "3",
+            "6",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "القيم 1 و2 و4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x13",
+          "type": "mcq",
+          "body": "قيمة 1011 بالعشري:",
+          "choices": [
+            "13",
+            "9",
+            "10",
+            "11"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 8 + 2 + 1 = 11.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb809x14",
+          "type": "tf",
+          "body": "قيمة الخانة اليمنى القصوى هي 1.",
+          "answer": true,
+          "explain": "هي 2 أس صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x15",
+          "type": "tf",
+          "body": "قيمة كل خانة ثنائية تزداد بمقدار 1 عن السابقة.",
+          "answer": false,
+          "explain": "تتضاعف ولا تزيد 1 فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb809x16",
+          "type": "mcq",
+          "body": "قيمة 1100 بالعشري:",
+          "choices": [
+            "12",
+            "11",
+            "14",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 8 + 4 = 12.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb809x17",
+          "type": "written",
+          "body": "كيف يحوَّل ثنائي إلى عشري؟",
+          "modelAnswer": "خانات؛ 2؛ 1 2 4 8؛ جمع؛ 11؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "نجمع قيم الخانات التي تحمل 1.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dgtx-hex",
+      "lessonId": "les-dgtx-hex",
+      "topicId": "top-dgtx-2",
+      "subjectId": "subj-digital-dtec",
+      "title": "اختبار: النظام السداسي عشر والتحويل من الثنائي",
+      "questions": [
+        {
+          "id": "qb809x21",
+          "type": "mcq",
+          "body": "عدد رموز النظام السداسي عشر:",
+          "choices": [
+            "10",
+            "16",
+            "8",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "له 16 رمزاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x22",
+          "type": "mcq",
+          "body": "الرمز F يساوي:",
+          "choices": [
+            "16",
+            "14",
+            "15",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "A=10 حتى F=15.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x23",
+          "type": "mcq",
+          "body": "قيمة AF بالعشري:",
+          "choices": [
+            "165",
+            "150",
+            "255",
+            "175"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 10 × 16 + 15 = 175.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb809x24",
+          "type": "tf",
+          "body": "كل رمز سداسي عشر يقابل أربع خانات ثنائية.",
+          "answer": true,
+          "explain": "لأن 16 تساوي 2 أس 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x25",
+          "type": "tf",
+          "body": "الرمز A يساوي 11.",
+          "answer": false,
+          "explain": "الرمز A يساوي 10 وليس 11.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb809x26",
+          "type": "mcq",
+          "body": "0110 بالسداسي عشر:",
+          "choices": [
+            "6",
+            "A",
+            "3",
+            "F"
+          ],
+          "answer": 0,
+          "explain": "0110 تساوي 6.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb809x27",
+          "type": "written",
+          "body": "كيف نحول ثنائياً إلى سداسي عشر؟",
+          "modelAnswer": "أربع خانات؛ A إلى F؛ 16؛ 175؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "نقسم إلى مجموعات من أربعة ونقابل كل مجموعة برمز.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dgtx-adder",
+      "lessonId": "les-dgtx-adder",
+      "topicId": "top-dgtx-2",
+      "subjectId": "subj-digital-dtec",
+      "title": "اختبار: جامع نصفي وجامع كامل",
+      "questions": [
+        {
+          "id": "qb809x31",
+          "type": "mcq",
+          "body": "مجموع الجامع النصفي:",
+          "choices": [
+            "A AND B",
+            "A XOR B",
+            "A OR B فقط",
+            "NOT A"
+          ],
+          "answer": 1,
+          "explain": "المجموع هو XOR.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x32",
+          "type": "mcq",
+          "body": "حامل الجامع النصفي:",
+          "choices": [
+            "A XOR B",
+            "NOT B",
+            "A AND B",
+            "A OR B"
+          ],
+          "answer": 2,
+          "explain": "الحامل هو AND.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x33",
+          "type": "mcq",
+          "body": "ناتج 1 + 1 ثنائياً:",
+          "choices": [
+            "11",
+            "01",
+            "2 ثنائياً",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "مجموع 0 وحامل 1 فيكون 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb809x34",
+          "type": "tf",
+          "body": "الجامع الكامل يستقبل حاملاً داخلاً.",
+          "answer": true,
+          "explain": "هذا ما يميزه عن النصفي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb809x35",
+          "type": "tf",
+          "body": "حامل الجامع النصفي يساوي XOR.",
+          "answer": false,
+          "explain": "حامل الجامع النصفي هو AND وليس XOR.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb809x36",
+          "type": "mcq",
+          "body": "مجموع الجامع النصفي عند 1 و0:",
+          "choices": [
+            "1",
+            "0",
+            "2",
+            "حامل 1"
+          ],
+          "answer": 0,
+          "explain": "1 XOR 0 = 1.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb809x37",
+          "type": "written",
+          "body": "اشرح الجامع النصفي.",
+          "modelAnswer": "XOR؛ AND؛ مجموع؛ حامل؛ 10؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "المجموع XOR والحامل AND.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pvsx-series",
+      "lessonId": "les-pvsx-series",
+      "topicId": "top-pvsx-2",
+      "subjectId": "subj-solarpv-dsol",
+      "title": "اختبار: توصيل الألواح على التوالي",
+      "questions": [
+        {
+          "id": "qb810x11",
+          "type": "mcq",
+          "body": "في التوالي يجمع:",
+          "choices": [
+            "التيار",
+            "الجهد",
+            "المقاومة الحرارية",
+            "الظل"
+          ],
+          "answer": 1,
+          "explain": "تتجمع الجهود ويبقى التيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb810x12",
+          "type": "mcq",
+          "body": "تيار سلسلة ألواح متماثلة:",
+          "choices": [
+            "مجموع التيارات",
+            "صفر",
+            "تيار لوح واحد",
+            "ضعف التيار"
+          ],
+          "answer": 2,
+          "explain": "التيار لا يتغير في التوالي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb810x13",
+          "type": "mcq",
+          "body": "جهد السلسلة في المثال:",
+          "choices": [
+            "30 فولت",
+            "24 فولت",
+            "10 فولت",
+            "90 فولت"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 3 × 30 = 90.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb810x14",
+          "type": "tf",
+          "body": "تيار السلسلة يساوي تيار اللوح الواحد.",
+          "answer": true,
+          "explain": "التوالي يحافظ على التيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb810x15",
+          "type": "tf",
+          "body": "في التوالي يجمع التيار ويبقى الجهد.",
+          "answer": false,
+          "explain": "العكس: الجهد يجمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb810x16",
+          "type": "mcq",
+          "body": "5 ألواح 20 فولت توالياً:",
+          "choices": [
+            "100 فولت",
+            "20 فولت",
+            "25 فولت",
+            "4 فولت"
+          ],
+          "answer": 0,
+          "explain": "5 × 20 = 100.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb810x17",
+          "type": "written",
+          "body": "اشرح التوصيل على التوالي.",
+          "modelAnswer": "تجمع جهود؛ تيار ثابت؛ 90؛ 8؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "تتجمع الجهود ويبقى التيار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pvsx-parallel",
+      "lessonId": "les-pvsx-parallel",
+      "topicId": "top-pvsx-2",
+      "subjectId": "subj-solarpv-dsol",
+      "title": "اختبار: توصيل الألواح على التوازي",
+      "questions": [
+        {
+          "id": "qb810x21",
+          "type": "mcq",
+          "body": "في التوازي يجمع:",
+          "choices": [
+            "الجهد",
+            "التيار",
+            "الظل",
+            "الزمن"
+          ],
+          "answer": 1,
+          "explain": "تتجمع التيارات.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb810x22",
+          "type": "mcq",
+          "body": "جهد المجموعة المتوازية:",
+          "choices": [
+            "مجموع الجهود",
+            "صفر",
+            "جهد سلسلة واحدة",
+            "نصف الجهد"
+          ],
+          "answer": 2,
+          "explain": "يبقى الجهد كما هو.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb810x23",
+          "type": "mcq",
+          "body": "التيار الكلي في المثال:",
+          "choices": [
+            "8 أمبير",
+            "90 أمبير",
+            "11 أمبير",
+            "24 أمبير"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 3 × 8 = 24.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb810x24",
+          "type": "tf",
+          "body": "القدرة الكلية في المثال 2160 واط.",
+          "answer": true,
+          "explain": "الحساب: 90 × 24 = 2160.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb810x25",
+          "type": "tf",
+          "body": "في التوازي تتجمع الجهود.",
+          "answer": false,
+          "explain": "في التوازي تتجمع التيارات ويبقى الجهد ثابتاً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb810x26",
+          "type": "mcq",
+          "body": "4 سلاسل 6 أمبير توازياً:",
+          "choices": [
+            "24 أمبير",
+            "6 أمبير",
+            "10 أمبير",
+            "1.5 أمبير"
+          ],
+          "answer": 0,
+          "explain": "التيارات تتجمع: 4 × 6 = 24 أمبير.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb810x27",
+          "type": "written",
+          "body": "اشرح التوصيل على التوازي.",
+          "modelAnswer": "تجمع تيارات؛ جهد ثابت؛ 24؛ 2160؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "في التوازي تتجمع التيارات ويبقى الجهد ثابتاً.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-strx-shear",
+      "lessonId": "les-strx-shear",
+      "topicId": "top-strx-2",
+      "subjectId": "subj-statmat-dciv",
+      "title": "اختبار: إجهاد القص المتوسط",
+      "questions": [
+        {
+          "id": "qb811x11",
+          "type": "mcq",
+          "body": "إجهاد القص المتوسط:",
+          "choices": [
+            "V × A",
+            "V ÷ A",
+            "A ÷ V",
+            "V + A"
+          ],
+          "answer": 1,
+          "explain": "قوة القص مقسومة على المساحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb811x12",
+          "type": "mcq",
+          "body": "وحدة إجهاد القص:",
+          "choices": [
+            "فولت",
+            "واط",
+            "باسكال",
+            "أوم"
+          ],
+          "answer": 2,
+          "explain": "نيوتن لكل متر مربع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb811x13",
+          "type": "mcq",
+          "body": "الإجهاد في المثال بالميغاباسكال:",
+          "choices": [
+            "50",
+            "0.5",
+            "500",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "20000 ÷ 0.004 = 5,000,000 باسكال = 5 ميغاباسكال.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb811x14",
+          "type": "tf",
+          "body": "القص يوازي سطح المقطع.",
+          "answer": true,
+          "explain": "هذا ما يميزه عن الإجهاد العمودي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb811x15",
+          "type": "tf",
+          "body": "إجهاد القص = V × A.",
+          "answer": false,
+          "explain": "التعريف الصحيح هو V ÷ A وليس الضرب.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb811x16",
+          "type": "mcq",
+          "body": "مضاعفة المساحة مع ثبات V تجعل الإجهاد:",
+          "choices": [
+            "النصف",
+            "الضعف",
+            "ثابتاً",
+            "صفراً"
+          ],
+          "answer": 0,
+          "explain": "τ = V ÷ A فينقص للنصف.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb811x17",
+          "type": "written",
+          "body": "عرّف إجهاد القص المتوسط.",
+          "modelAnswer": "V؛ A؛ قسمة؛ باسكال؛ 5؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "قوة القص مقسومة على المساحة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-strx-fos",
+      "lessonId": "les-strx-fos",
+      "topicId": "top-strx-2",
+      "subjectId": "subj-statmat-dciv",
+      "title": "اختبار: معامل الأمان كنسبة",
+      "questions": [
+        {
+          "id": "qb811x21",
+          "type": "mcq",
+          "body": "معامل الأمان له:",
+          "choices": [
+            "وحدة باسكال",
+            "لا وحدة",
+            "وحدة نيوتن",
+            "وحدة متر"
+          ],
+          "answer": 1,
+          "explain": "هو نسبة بين كميتين من النوع نفسه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb811x22",
+          "type": "mcq",
+          "body": "يقسم في الحساب:",
+          "choices": [
+            "الفعلي على المساحة",
+            "المساحة على القوة",
+            "إجهاد الفشل على الإجهاد الفعلي",
+            "الطول على العرض"
+          ],
+          "answer": 2,
+          "explain": "تعريف النسبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb811x23",
+          "type": "mcq",
+          "body": "المعامل في المثال:",
+          "choices": [
+            "30",
+            "0.33",
+            "200",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "الحساب: 300 ÷ 100 = 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb811x24",
+          "type": "tf",
+          "body": "معامل الأمان عدد بلا وحدة.",
+          "answer": true,
+          "explain": "لأنه نسبة بين كميتين متماثلتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb811x25",
+          "type": "tf",
+          "body": "يحدد الدرس معامل أمان مقبولاً لكل حالة.",
+          "answer": false,
+          "explain": "الدرس يعرّف الحساب فقط ولا يحدد قيمة مقبولة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb811x26",
+          "type": "mcq",
+          "body": "إذا زاد الإجهاد الفعلي مع ثبات إجهاد الفشل فإن المعامل:",
+          "choices": [
+            "ينقص",
+            "يزداد",
+            "ثابت",
+            "يصبح صفراً"
+          ],
+          "answer": 0,
+          "explain": "القسمة على مقام أكبر تعطي ناتجاً أصغر.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb811x27",
+          "type": "written",
+          "body": "عرّف معامل الأمان.",
+          "modelAnswer": "نسبة؛ إجهاد الفشل؛ الفعلي؛ بلا وحدة؛ 3؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "نسبة إجهاد الفشل إلى الفعلي بلا وحدة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
