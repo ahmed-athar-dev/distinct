@@ -330498,6 +330498,207 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-amc-more-engine",
+      "lessonId": "les-amc-more-engine",
+      "topicId": "top-amc-more",
+      "subjectId": "subj-sec-automech",
+      "title": "اختبار: المحرك رباعي الأشواط",
+      "questions": [
+        {
+          "id": "amcmore560-more-engine-1",
+          "type": "mcq",
+          "body": "الشوط الذي يضغط الخليط:",
+          "choices": [
+            "الانضغاط",
+            "السحب",
+            "العادم",
+            "القدرة"
+          ],
+          "answer": 0,
+          "explain": "قبل الاشتعال.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-engine-2",
+          "type": "mcq",
+          "body": "تشعل الخليط:",
+          "choices": [
+            "المكبس",
+            "شمعة الاحتراق",
+            "الصمام",
+            "الأسطوانة"
+          ],
+          "answer": 1,
+          "explain": "تعطي شرارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-engine-3",
+          "type": "mcq",
+          "body": "يحول حركة المكبس إلى دوران:",
+          "choices": [
+            "الصمام",
+            "المرشح",
+            "العمود المرفقي",
+            "الشمعة"
+          ],
+          "answer": 2,
+          "explain": "وظيفته. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-engine-4",
+          "type": "tf",
+          "body": "للمحرك رباعي الأشواط أربعة أشواط.",
+          "answer": true,
+          "explain": "سحب وانضغاط وقدرة وعادم.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-engine-5",
+          "type": "tf",
+          "body": "يتم الاشتعال في شوط السحب.",
+          "answer": false,
+          "explain": "يتم في شوط القدرة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-amc-more-lube",
+      "lessonId": "les-amc-more-lube",
+      "topicId": "top-amc-more",
+      "subjectId": "subj-sec-automech",
+      "title": "اختبار: نظام التزييت والتبريد",
+      "questions": [
+        {
+          "id": "amcmore560-more-lube-1",
+          "type": "mcq",
+          "body": "وظيفة الزيت في المحرك:",
+          "choices": [
+            "زيادة الاحتكاك",
+            "إشعال الوقود",
+            "تسخين الهواء",
+            "تقليل الاحتكاك"
+          ],
+          "answer": 3,
+          "explain": "يحمي الأجزاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-lube-2",
+          "type": "mcq",
+          "body": "ننظم الحرارة بـ:",
+          "choices": [
+            "الثرموستات",
+            "الشمعة",
+            "العادم",
+            "المصباح"
+          ],
+          "answer": 0,
+          "explain": "يفتح ويغلق.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-lube-3",
+          "type": "mcq",
+          "body": "لا نفتح غطاء الرادياتير:",
+          "choices": [
+            "والمحرك بارد",
+            "والمحرك ساخن",
+            "صباحًا",
+            "عند الفحص"
+          ],
+          "answer": 1,
+          "explain": "خطر الحروق.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-lube-4",
+          "type": "tf",
+          "body": "نغير الزيت دوريًا.",
+          "answer": true,
+          "explain": "يفقد خصائصه.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-lube-5",
+          "type": "tf",
+          "body": "نفتح الغطاء والمحرك ساخن.",
+          "answer": false,
+          "explain": "قد يسبب حروقًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-amc-more-brake",
+      "lessonId": "les-amc-more-brake",
+      "topicId": "top-amc-more",
+      "subjectId": "subj-sec-automech",
+      "title": "اختبار: نظام الفرامل",
+      "questions": [
+        {
+          "id": "amcmore560-more-brake-1",
+          "type": "mcq",
+          "body": "تنقل القوة في الفرامل بـ:",
+          "choices": [
+            "حبل",
+            "هواء فقط",
+            "سائل هيدروليكي",
+            "كهرباء فقط"
+          ],
+          "answer": 2,
+          "explain": "ضغط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-brake-2",
+          "type": "mcq",
+          "body": "تحتك الفحمات بـ:",
+          "choices": [
+            "الزجاج",
+            "الزيت",
+            "المقود",
+            "القرص"
+          ],
+          "answer": 3,
+          "explain": "لتبطئ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-brake-3",
+          "type": "mcq",
+          "body": "الفحمات المتآكلة:",
+          "choices": [
+            "نستبدلها",
+            "نتركها",
+            "نشحمها",
+            "نغسلها"
+          ],
+          "answer": 0,
+          "explain": "للسلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-brake-4",
+          "type": "tf",
+          "body": "الفرامل عنصر أمان أساسي.",
+          "answer": true,
+          "explain": "تحتاج فحصًا دوريًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "amcmore560-more-brake-5",
+          "type": "tf",
+          "body": "نتجاهل تآكل الفحمات.",
+          "answer": false,
+          "explain": "نستبدلها فورًا.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
