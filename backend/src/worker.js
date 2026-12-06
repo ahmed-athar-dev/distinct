@@ -211,6 +211,15 @@ async function tutorCacheKey(question, lessonId, country, mode) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
 }
+// الذاكرة المشتركة للأسئلة العامة فقط: لا سياق ولا تاريخ محادثة ولا تفاصيل شخصية ولا نصوص طويلة (مقتطفات مرفوعة)
+function sharedCacheEligible(question, context, prior) {
+  if (context || (prior && prior.length)) return false;
+  if (question.length > 300) return false;
+  if (/[^\s@]+@[^\s@]+/.test(question)) return false;
+  if (/\d[\d\s\-+()]{6,}\d/.test(question)) return false;
+  if (/(اسمي|إسمي|أنا اسمي|رقمي|هاتفي|بريدي|عنواني|my name|my email|my phone)/i.test(question)) return false;
+  return true;
+}
 function flattenLessons(curr) {
   const out = [];
   const walk = (o, subj) => {
@@ -617,7 +626,14 @@ const routes = {
     const question = asStr(body.question, 2000);
     if (!question) return json(env, { error: 'سؤال غير صالح' }, 400);
     const context = asStr(body.context || '', 1000);
-    const cacheKey = await tutorCacheKey(question, asStr(body.lesson_id || '', 80), asStr(body.country || 'ps', 4), asStr(body.cache_mode || '', 20)).catch(() => '');
+    const block_key = await tutorCacheKey(question, asStr(body.lesson_id || '', 80), asStr(body.country || 'ps', 4), asStr(body.cache_mode || '', 20)).catch(() => '');
+    // آخر 3 تبادلات خلال ساعتين لهذا المستخدم فقط؛ تُقرأ قبل الذاكرة المشتركة لأن وجودها يُخرج السؤال منها
+    let prior = [];
+    try {
+      const pr = await env.DB.prepare(`SELECT question, answer FROM tutor_history WHERE user_id = ? AND created_at >= datetime('now', '-2 hours') ORDER BY created_at DESC, rowid DESC LIMIT 3`).bind(u.id).all();
+      prior = (pr.results || []).reverse();
+    } catch (e) { console.error('history_read_failed', String(e && e.message || e).slice(0, 200)); }
+    const cacheKey = sharedCacheEligible(question, context, prior) ? block_key : '';
     if (cacheKey) {
       try {
         const hit = await env.DB.prepare(`SELECT answer, sources FROM tutor_cache WHERE k = ? AND created_at >= datetime('now', '-30 days')`).bind(cacheKey).first();
@@ -634,12 +650,6 @@ const routes = {
     const quota = await consumeAiQuota(env, u.id, limit);
     if (quota === 'user') return json(env, { error: `وصلت للحد اليومي (${limit} سؤالًا)`, tier_limit: true }, 429);
     if (quota === 'global') return json(env, { error: 'خدمة المدرس متوقفة مؤقتًا (حد المشروع اليومي)' }, 503);
-    // آخر 3 تبادلات خلال ساعتين لهذا المستخدم فقط؛ فشل القراءة لا يمنع الجواب
-    let prior = [];
-    try {
-      const pr = await env.DB.prepare(`SELECT question, answer FROM tutor_history WHERE user_id = ? AND created_at >= datetime('now', '-2 hours') ORDER BY created_at DESC, rowid DESC LIMIT 3`).bind(u.id).all();
-      prior = (pr.results || []).reverse();
-    } catch (e) { console.error('history_read_failed', String(e && e.message || e).slice(0, 200)); }
     let refs = [], retrievalOk = true;
     try {
       // سؤال متابعة قصير: نضيف السؤال السابق لاستعلام البحث فقط
