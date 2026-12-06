@@ -809782,6 +809782,792 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-es-m6-pow",
+      "lessonId": "jo-les-m6-pow",
+      "topicId": "jo-top-m6-alg",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: القوى والأسس",
+      "questions": [
+        {
+          "id": "j946m5a1",
+          "type": "mcq",
+          "body": "اكتب 6 × 6 × 6 بالصيغة الأسية:",
+          "choices": [
+            "3⁶",
+            "6 × 3",
+            "18",
+            "6³"
+          ],
+          "answer": 3,
+          "explain": "العدد 6 تكرر 3 مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5a2",
+          "type": "mcq",
+          "body": "ما قيمة 2⁵؟",
+          "choices": [
+            "25",
+            "32",
+            "16",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "2 × 2 × 2 × 2 × 2 = 32.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5a3",
+          "type": "mcq",
+          "body": "ما قيمة (-4)³؟",
+          "choices": [
+            "-12",
+            "-64",
+            "12",
+            "64"
+          ],
+          "answer": 1,
+          "explain": "-4 × -4 = 16 ثم × -4 = -64.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5a4",
+          "type": "mcq",
+          "body": "ما قيمة (-5)²؟",
+          "choices": [
+            "-10",
+            "-25",
+            "10",
+            "25"
+          ],
+          "answer": 3,
+          "explain": "سالبان فالناتج موجب.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5a5",
+          "type": "mcq",
+          "body": "ما قيمة 13⁰؟",
+          "choices": [
+            "1",
+            "لا يوجد",
+            "13",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "أي عدد غير الصفر أسه 0 يساوي 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5a6",
+          "type": "mcq",
+          "body": "ما قيمة 2⁶؟",
+          "choices": [
+            "12",
+            "32",
+            "64",
+            "128"
+          ],
+          "answer": 2,
+          "explain": "2⁶ = 2⁵ × 2 = 64.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5a7",
+          "type": "mcq",
+          "body": "حلل 180 إلى عوامله الأولية بالأسس:",
+          "choices": [
+            "2 × 3 × 30",
+            "5 × 3² × 2²",
+            "5 × 3 × 2",
+            "10 × 18"
+          ],
+          "answer": 1,
+          "explain": "180 = 5 × 3 × 3 × 2 × 2.",
+          "difficulty": 3
+        },
+        {
+          "id": "j946m5a8",
+          "type": "tf",
+          "body": "7¹ = 7.",
+          "answer": true,
+          "explain": "أي عدد أسه 1 يساوي نفسه.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5a9",
+          "type": "tf",
+          "body": "(-8)⁰ = 0.",
+          "answer": false,
+          "explain": "الناتج يساوي 1 وليس صفرا.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5a10",
+          "type": "written",
+          "body": "اكتب 3 × 3 × 3 × 3 بالصيغة الأسية واذكر الأساس والأس وقيمتها.",
+          "modelAnswer": "3⁴، الأساس 3 والأس 4، وقيمتها 81.",
+          "explain": "3 تكرر 4 مرات.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-root",
+      "lessonId": "jo-les-m6-root",
+      "topicId": "jo-top-m6-alg",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: الجذر التربيعي والجذر التكعيبي",
+      "questions": [
+        {
+          "id": "j946m5b1",
+          "type": "mcq",
+          "body": "ما قيمة √81؟",
+          "choices": [
+            "9",
+            "162",
+            "8",
+            "81"
+          ],
+          "answer": 0,
+          "explain": "9 × 9 = 81.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5b2",
+          "type": "mcq",
+          "body": "ما قيمة ∛27؟",
+          "choices": [
+            "9",
+            "3",
+            "27",
+            "81"
+          ],
+          "answer": 1,
+          "explain": "3 × 3 × 3 = 27.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5b3",
+          "type": "mcq",
+          "body": "ما قيمة ∛-8؟",
+          "choices": [
+            "-2",
+            "-4",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "-2 × -2 × -2 = -8.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5b4",
+          "type": "mcq",
+          "body": "ما قيمة √49؟",
+          "choices": [
+            "14",
+            "7",
+            "6",
+            "49"
+          ],
+          "answer": 1,
+          "explain": "7 × 7 = 49.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5b5",
+          "type": "mcq",
+          "body": "ما قيمة √324؟",
+          "choices": [
+            "16",
+            "12",
+            "18",
+            "162"
+          ],
+          "answer": 2,
+          "explain": "18 × 18 = 324.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5b6",
+          "type": "mcq",
+          "body": "ما قيمة ∛1728؟",
+          "choices": [
+            "9",
+            "12",
+            "24",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "12 × 12 × 12 = 1728.",
+          "difficulty": 3
+        },
+        {
+          "id": "j946m5b7",
+          "type": "mcq",
+          "body": "ما قيمة ∛1000؟",
+          "choices": [
+            "10",
+            "30",
+            "1",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "10 × 10 × 10 = 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5b8",
+          "type": "tf",
+          "body": "الجذر التربيعي للعدد 9 هو 3.",
+          "answer": true,
+          "explain": "3 × 3 = 9.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5b9",
+          "type": "tf",
+          "body": "∛8 = 4.",
+          "answer": false,
+          "explain": "∛8 = 2 لأن 2 × 2 × 2 = 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5b10",
+          "type": "written",
+          "body": "أجد √484 بتحليل العدد إلى عوامله الأولية.",
+          "modelAnswer": "484 = 2 × 2 × 11 × 11 فالجذر = 2 × 11 = 22.",
+          "explain": "عامل من كل زوجين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-ops",
+      "lessonId": "jo-les-m6-ops",
+      "topicId": "jo-top-m6-alg",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: أولويات العمليات الحسابية",
+      "questions": [
+        {
+          "id": "j946m5c1",
+          "type": "mcq",
+          "body": "ما قيمة 13 - 2 × 6؟",
+          "choices": [
+            "-1",
+            "25",
+            "66",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "نضرب أولا ثم نطرح: 13 - 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5c2",
+          "type": "mcq",
+          "body": "ما قيمة 7 × 5 + 3؟",
+          "choices": [
+            "35",
+            "56",
+            "50",
+            "38"
+          ],
+          "answer": 3,
+          "explain": "35 + 3 = 38.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5c3",
+          "type": "mcq",
+          "body": "ما قيمة (38 - 30) ÷ 4؟",
+          "choices": [
+            "2",
+            "8",
+            "5",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "الأقواس أولا: 8 ÷ 4 = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5c4",
+          "type": "mcq",
+          "body": "ما قيمة 4² + 2² + 3؟",
+          "choices": [
+            "47",
+            "11",
+            "15",
+            "23"
+          ],
+          "answer": 3,
+          "explain": "16 + 4 + 3 = 23.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5c5",
+          "type": "mcq",
+          "body": "ما قيمة 40 ÷ ((3 + 1) × 5)؟",
+          "choices": [
+            "8",
+            "200",
+            "2",
+            "50"
+          ],
+          "answer": 2,
+          "explain": "(4 × 5) = 20 و 40 ÷ 20 = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5c6",
+          "type": "mcq",
+          "body": "ما قيمة 22 ÷ (3 + 2³) × √49؟",
+          "choices": [
+            "154",
+            "2",
+            "14",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "22 ÷ 11 × 7 = 14.",
+          "difficulty": 3
+        },
+        {
+          "id": "j946m5c7",
+          "type": "mcq",
+          "body": "ما قيمة 5 + 2⁴ - 1؟",
+          "choices": [
+            "28",
+            "20",
+            "25",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "5 + 16 - 1 = 20.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5c8",
+          "type": "tf",
+          "body": "نحسب القوى والجذور قبل الضرب والقسمة.",
+          "answer": true,
+          "explain": "هذا ترتيب الأولويات.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5c9",
+          "type": "tf",
+          "body": "6 + 4 × 2 = 20.",
+          "answer": false,
+          "explain": "الناتج 14 لأننا نضرب أولا.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5c10",
+          "type": "written",
+          "body": "أجد قيمة 19 + (5² - 1) ÷ 8 مبينا الخطوات.",
+          "modelAnswer": "5² = 25، 25 - 1 = 24، 24 ÷ 8 = 3، 19 + 3 = 22.",
+          "explain": "الأقواس والقوى أولا.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-prop",
+      "lessonId": "jo-les-m6-prop",
+      "topicId": "jo-top-m6-alg",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: الخصائص الجبرية",
+      "questions": [
+        {
+          "id": "j946m5d1",
+          "type": "mcq",
+          "body": "ما قيمة 8 + 5c عندما c = -2/5؟",
+          "choices": [
+            "-6",
+            "10",
+            "8 - 2/5",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "5 × (-2/5) = -2 ثم 8 - 2 = 6.",
+          "difficulty": 3
+        },
+        {
+          "id": "j946m5d2",
+          "type": "mcq",
+          "body": "ما قيمة 7 + n⁴ عندما n = 2؟",
+          "choices": [
+            "30",
+            "11",
+            "15",
+            "23"
+          ],
+          "answer": 3,
+          "explain": "2⁴ = 16 و 7 + 16 = 23.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5d3",
+          "type": "mcq",
+          "body": "أي خاصية: a + b = b + a؟",
+          "choices": [
+            "المحايدة",
+            "التبديلية",
+            "التجميعية",
+            "التوزيع"
+          ],
+          "answer": 1,
+          "explain": "تغيير الترتيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5d4",
+          "type": "mcq",
+          "body": "أي خاصية: (a + b) + c = a + (b + c)؟",
+          "choices": [
+            "التبديلية",
+            "التوزيع",
+            "الصفرية",
+            "التجميعية"
+          ],
+          "answer": 3,
+          "explain": "تغيير التجميع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5d5",
+          "type": "mcq",
+          "body": "بسط 4 + (6 + x):",
+          "choices": [
+            "4 + 6x",
+            "10 + x",
+            "10x",
+            "24x"
+          ],
+          "answer": 1,
+          "explain": "4 + 6 = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5d6",
+          "type": "mcq",
+          "body": "بسط 3(7h):",
+          "choices": [
+            "3 + 7h",
+            "10h",
+            "21h",
+            "21 + h"
+          ],
+          "answer": 2,
+          "explain": "3 × 7 = 21.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5d7",
+          "type": "mcq",
+          "body": "ناتج 3(5 + 1) بخاصية التوزيع:",
+          "choices": [
+            "3 × 5 + 1",
+            "3 × 5 + 3 × 1",
+            "5 + 3 × 1",
+            "3 + 5 + 1"
+          ],
+          "answer": 1,
+          "explain": "نضرب 3 في كل حد.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5d8",
+          "type": "tf",
+          "body": "3x تعني 3 × x.",
+          "answer": true,
+          "explain": "الضرب بين العدد والمتغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5d9",
+          "type": "tf",
+          "body": "الخاصية التبديلية صحيحة للطرح: a - b = b - a.",
+          "answer": false,
+          "explain": "مثلا 5 - 3 ≠ 3 - 5.",
+          "difficulty": 3
+        },
+        {
+          "id": "j946m5d10",
+          "type": "written",
+          "body": "بسط 8.3 + (m + 3.1) مبينا الخاصية المستعملة.",
+          "modelAnswer": "بالخاصية التجميعية: (8.3 + m) + 3.1، ثم التبديلية: (8.3 + 3.1) + m = 11.4 + m.",
+          "explain": "التبديل ثم التجميع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-eq",
+      "lessonId": "jo-les-m6-eq",
+      "topicId": "jo-top-m6-alg",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: المعادلات",
+      "questions": [
+        {
+          "id": "j946m5e1",
+          "type": "mcq",
+          "body": "ما حل المعادلة y + 5 = 18؟",
+          "choices": [
+            "13",
+            "90",
+            "-13",
+            "23"
+          ],
+          "answer": 0,
+          "explain": "نطرح 5 من الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5e2",
+          "type": "mcq",
+          "body": "أي مما يأتي معادلة؟",
+          "choices": [
+            "2x + 1",
+            "2x + 1 = 11",
+            "1 - t",
+            "y + 6"
+          ],
+          "answer": 1,
+          "explain": "المعادلة فيها إشارة مساواة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5e3",
+          "type": "mcq",
+          "body": "هل x = 6 حل للمعادلة 2x + 1 = 11؟",
+          "choices": [
+            "لا يمكن التحقق",
+            "نعم لأن 6 + 1 = 11",
+            "لا، لأن 2(6) + 1 = 13",
+            "نعم"
+          ],
+          "answer": 2,
+          "explain": "13 لا تساوي 11.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5e4",
+          "type": "mcq",
+          "body": "هل m = -1 حل للمعادلة 3 + 2m = 1؟",
+          "choices": [
+            "لأن الناتج 5",
+            "لا يمكن",
+            "لا",
+            "نعم"
+          ],
+          "answer": 3,
+          "explain": "3 + 2(-1) = 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5e5",
+          "type": "mcq",
+          "body": "ما حل y + 3 = 7؟",
+          "choices": [
+            "-4",
+            "21",
+            "10",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "7 - 3 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5e6",
+          "type": "mcq",
+          "body": "ما حل -2 + z = 8؟",
+          "choices": [
+            "-6",
+            "10",
+            "6",
+            "-10"
+          ],
+          "answer": 1,
+          "explain": "نجمع 2 للطرفين: z = 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5e7",
+          "type": "mcq",
+          "body": "المعادلات المتكافئة هي التي:",
+          "choices": [
+            "فيها متغيران",
+            "لها الحل نفسه",
+            "ليس لها حل",
+            "لها صيغة واحدة"
+          ],
+          "answer": 1,
+          "explain": "تعريف التكافؤ.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5e8",
+          "type": "tf",
+          "body": "إذا قسمنا طرفي معادلة على العدد نفسه غير الصفر بقيت متساوية.",
+          "answer": true,
+          "explain": "خاصية المساواة للقسمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5e9",
+          "type": "tf",
+          "body": "y = -2 حل للمعادلة 5y + 8 = -3.",
+          "answer": false,
+          "explain": "5(-2) + 8 = -2 وليس -3.",
+          "difficulty": 3
+        },
+        {
+          "id": "j946m5e10",
+          "type": "written",
+          "body": "أحل المعادلة x + 4 = 9 وأتحقق من الحل.",
+          "modelAnswer": "x = 9 - 4 = 5. التحقق: 5 + 4 = 9 ✓.",
+          "explain": "نطرح 4 من الطرفين ثم نعوض.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-seqn",
+      "lessonId": "jo-les-m6-seqn",
+      "topicId": "jo-top-m6-alg",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: المتتاليات",
+      "questions": [
+        {
+          "id": "j946m5f1",
+          "type": "mcq",
+          "body": "ما القاعدة في المتتالية 4, 6, 8, 10؟",
+          "choices": [
+            "ضرب 2",
+            "طرح 2",
+            "إضافة 2",
+            "إضافة 4"
+          ],
+          "answer": 2,
+          "explain": "كل حد يزيد 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5f2",
+          "type": "mcq",
+          "body": "ما الحد التالي في 4, 6, 8, 10؟",
+          "choices": [
+            "14",
+            "12",
+            "11",
+            "16"
+          ],
+          "answer": 1,
+          "explain": "10 + 2 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5f3",
+          "type": "mcq",
+          "body": "الحد الأول -7 والقاعدة إضافة 3. ما الحد الثاني؟",
+          "choices": [
+            "-4",
+            "-10",
+            "-21",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "-7 + 3 = -4.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5f4",
+          "type": "mcq",
+          "body": "الحد الأول 3 والقاعدة (×2 ثم +1). ما الحد الثالث؟",
+          "choices": [
+            "9",
+            "13",
+            "12",
+            "15"
+          ],
+          "answer": 3,
+          "explain": "3 ثم 7 ثم 15.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5f5",
+          "type": "mcq",
+          "body": "ما القاعدة في 4, 1, -2, -5؟",
+          "choices": [
+            "طرح 3",
+            "ضرب 3",
+            "إضافة 3",
+            "طرح 4"
+          ],
+          "answer": 0,
+          "explain": "كل حد ينقص 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5f6",
+          "type": "mcq",
+          "body": "ما الحدود الثلاثة التالية في 4, 1, -2, -5؟",
+          "choices": [
+            "-8, -11, -14",
+            "-8, -12, -16",
+            "-6, -7, -8",
+            "-7, -9, -11"
+          ],
+          "answer": 0,
+          "explain": "نطرح 3 كل مرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5f7",
+          "type": "mcq",
+          "body": "ما الحد التالي في 32, 16, 8, ...؟",
+          "choices": [
+            "2",
+            "4",
+            "6",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "نقسم على 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "j946m5f8",
+          "type": "tf",
+          "body": "كل عدد في المتتالية يسمى حدا.",
+          "answer": true,
+          "explain": "تعريف الحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "j946m5f9",
+          "type": "tf",
+          "body": "في المتتالية 3, 7, 15 القاعدة إضافة 4.",
+          "answer": false,
+          "explain": "القاعدة ضرب 2 وإضافة 1.",
+          "difficulty": 3
+        },
+        {
+          "id": "j946m5f10",
+          "type": "written",
+          "body": "اكتب القاعدة وأكمل: 11, 20, 29, ...",
+          "modelAnswer": "القاعدة إضافة 9، والحدود التالية 38, 47, 56.",
+          "explain": "الفرق ثابت 9.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
