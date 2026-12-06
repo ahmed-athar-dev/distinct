@@ -334786,6 +334786,140 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-mmtx-moment",
+      "lessonId": "les-mmtx-moment",
+      "topicId": "top-mmtx-1",
+      "subjectId": "subj-statics-dciv",
+      "title": "اختبار: عزم القوة والازدواج",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "عزم القوة:",
+          "choices": [
+            "F × d",
+            "F ÷ d",
+            "F + d",
+            "F − d"
+          ],
+          "answer": 0,
+          "explain": "القوة في الذراع العمودي.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "عزم القوة 200 نيوتن على ذراع 0.5 م:",
+          "choices": [
+            "100 نيوتن.متر",
+            "400 نيوتن.متر",
+            "0.0025",
+            "200 نيوتن.متر"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 200 × 0.5.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "عزم الازدواج 50 نيوتن بمسافة 0.4 م:",
+          "choices": [
+            "20 نيوتن.متر",
+            "125 نيوتن.متر",
+            "0 نيوتن.متر",
+            "50 نيوتن.متر"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 50 × 0.4.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "في المستوى تحل معادلات الاتزان خمسة مجاهيل.",
+          "answer": false,
+          "explain": "هي ثلاث معادلات تحل ثلاثة مجاهيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح العزم والازدواج.",
+          "modelAnswer": "ΣF؛ ΣM؛ Purdue؛ IITG؛ F×d؛ ازدواج؛ 100؛ 20؛ ثلاث معادلات؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "M = F × d وΣM = 0.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mmtx-udl",
+      "lessonId": "les-mmtx-udl",
+      "topicId": "top-mmtx-1",
+      "subjectId": "subj-statics-dciv",
+      "title": "اختبار: الحمل الموزع المنتظم ومحصلته",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "محصلة حمل منتظم w على طول L:",
+          "choices": [
+            "w × L",
+            "w ÷ L",
+            "w + L",
+            "L ÷ w"
+          ],
+          "answer": 0,
+          "explain": "الحمل لكل متر في الطول.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "المحصلة في المثال:",
+          "choices": [
+            "60 كيلونيوتن",
+            "16 كيلونيوتن",
+            "30 كيلونيوتن",
+            "600 كيلونيوتن"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 10 × 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "رد كل مسند بالتماثل:",
+          "choices": [
+            "30 كيلونيوتن",
+            "60 كيلونيوتن",
+            "15 كيلونيوتن",
+            "10 كيلونيوتن"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 60 ÷ 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "تؤثر المحصلة عند طرف الحمل المنتظم.",
+          "answer": false,
+          "explain": "تؤثر عند منتصف طوله.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "كيف تحسب ردود كمرة بحمل منتظم؟",
+          "modelAnswer": "Assakkaf؛ w؛ L؛ محصلة؛ منتصف؛ 60؛ 30؛ تحقق؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "R = w × L ثم الاتزان.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
