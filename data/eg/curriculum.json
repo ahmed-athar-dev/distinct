@@ -18294,6 +18294,44 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-me-s1",
+                      "title": "Equilibrium of a system of coplanar forces",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A body acted on by coplanar forces is in equilibrium when it has neither translation nor rotation. Two conditions are needed. First, the resultant force is zero, which means the sum of the components along the x axis is zero and the sum along the y axis is zero. Second, the algebraic sum of the moments of all forces about any point in the plane is zero. For three non-parallel forces in equilibrium, their lines of action meet at one point and the vector triangle of the forces closes; Lami's theorem says that each force is proportional to the sine of the angle between the other two, P over sin alpha equals Q over sin beta equals R over sin gamma. For parallel forces, the sum of the forces upward equals the sum downward, and moments about any point balance. A uniform beam resting on two supports, for example, has its weight acting at the midpoint, and the two reactions follow from taking moments about one support and then balancing forces. To solve a problem, draw a clear diagram of all forces, choose axes and a point for moments that removes unknown forces, write the equations, and solve.",
+                      "points": [
+                        "Equilibrium needs zero resultant force and zero total moment.",
+                        "Lami's theorem applies to three concurrent forces in equilibrium.",
+                        "Take moments about a point where unknown forces act to remove them.",
+                        "A uniform beam has its weight at its midpoint."
+                      ],
+                      "terms": [
+                        {
+                          "t": "equilibrium",
+                          "d": "state with no net force and no net moment"
+                        },
+                        {
+                          "t": "Lami's theorem",
+                          "d": "each force is proportional to the sine of the opposite angle"
+                        },
+                        {
+                          "t": "reaction",
+                          "d": "the force exerted by a support"
+                        },
+                        {
+                          "t": "concurrent forces",
+                          "d": "forces whose lines meet at one point"
+                        }
+                      ],
+                      "examples": [
+                        "A 6 m uniform beam of weight 120 N on supports at its ends has a reaction of 60 N at each end."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -18426,6 +18464,82 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-me-s2",
+                      "title": "Connected bodies: strings and pulleys",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Two bodies joined by a light inextensible string move with the same acceleration magnitude. For a body of mass m1 on a smooth horizontal table pulled by a string over a smooth pulley carrying a hanging mass m2, we write Newton's second law for each body separately. On the table T = m1 a, and on the hanging mass m2 g minus T = m2 a. Adding gives a = m2 g over (m1 + m2) and T = m1 m2 g over (m1 + m2). If the table is rough with coefficient of friction mu, the friction mu m1 g opposes motion, so m2 g minus mu m1 g equals (m1 + m2) a. For two masses hanging over a pulley, the atwood machine gives a = (m1 minus m2) g over (m1 + m2) and T = 2 m1 m2 g over (m1 + m2). For a body on an incline connected to a hanging mass, the component of weight along the plane, m g sin theta, enters the equation. The tension is the same throughout a light string over a smooth pulley. Check results with limits, for example a is zero when masses are equal and approaches g when one mass is much larger.",
+                      "points": [
+                        "Connected bodies share the same acceleration magnitude.",
+                        "Write F = m a for each body and eliminate T.",
+                        "Table and hanging mass: a = m2 g / (m1 + m2).",
+                        "Atwood machine: a = (m1 - m2) g / (m1 + m2)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "tension",
+                          "d": "force transmitted along a string"
+                        },
+                        {
+                          "t": "smooth pulley",
+                          "d": "a pulley with no friction, giving equal tension"
+                        },
+                        {
+                          "t": "Atwood machine",
+                          "d": "two masses hanging over a pulley"
+                        },
+                        {
+                          "t": "coefficient of friction",
+                          "d": "ratio of friction to normal reaction"
+                        }
+                      ],
+                      "examples": [
+                        "With m1 = 3 kg on a smooth table and m2 = 2 kg hanging, a = 2g over 5 = 3.92 m per s squared."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-me-s3",
+                      "title": "Impulse and linear momentum",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Linear momentum is the product of mass and velocity, p = m v, and is a vector. Newton's second law in its general form says that the force equals the rate of change of momentum. Impulse is the product of a force and the time it acts, I = F t, and for a variable force it is the integral of F with respect to time, or the area under the force-time graph. The impulse-momentum theorem states that the impulse of the resultant force equals the change in momentum, F t = m v minus m u. This explains why a longer contact time reduces the force, as with a cricket ball being caught by drawing the hands back. The principle of conservation of linear momentum says that when no external force acts on a system, the total momentum is constant. In a collision of two bodies, m1 u1 + m2 u2 = m1 v1 + m2 v2. In a perfectly inelastic collision the bodies move together after it, so the final velocity is the total momentum divided by the total mass. In recoil of a gun, the momentum of the bullet and the gun are equal in size and opposite, so the gun moves back with a small speed.",
+                      "points": [
+                        "p = m v; force = rate of change of momentum.",
+                        "Impulse = F t = change in momentum.",
+                        "Momentum is conserved when no external force acts.",
+                        "Perfectly inelastic collision: the bodies move together."
+                      ],
+                      "terms": [
+                        {
+                          "t": "momentum",
+                          "d": "mass times velocity"
+                        },
+                        {
+                          "t": "impulse",
+                          "d": "force times time of action"
+                        },
+                        {
+                          "t": "recoil",
+                          "d": "backward motion of a gun on firing"
+                        },
+                        {
+                          "t": "inelastic collision",
+                          "d": "collision where bodies stick together"
+                        }
+                      ],
+                      "examples": [
+                        "A 2 kg body at 3 m per s meets a 1 kg body at rest and sticks: the final speed is 2 m per s."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -18465,6 +18579,44 @@
                       ],
                       "examples": [
                         "A 1000 N resistance at 20 m/s needs power 1000 times 20 = 20000 W."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-me-s4",
+                      "title": "Power: rate of doing work",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Power is the rate of doing work, P = W over t, measured in watts, where one watt is one joule per second. The horsepower equals about 746 watts. For a force moving a body at velocity v along its line, instantaneous power is P = F v, and if the force makes an angle theta with the velocity it is F v cos theta. For a vehicle moving at constant speed, the engine force equals resistance, so power equals resistance times speed. When the vehicle climbs a slope of angle theta at constant speed, the force is the resistance plus the component of weight, m g sin theta. For acceleration, F minus resistances equals m a. A pump lifting water, or a crane lifting a load at constant speed, has power equal to weight times speed. Efficiency is useful output power divided by input power, expressed as a percentage, and is always less than 100 percent because of friction and heat. Energy used is power times time, with the kilowatt-hour equal to 3.6 million joules. Maximum speed is reached when the driving force falls to equal the resistance, so there is no more acceleration.",
+                      "points": [
+                        "P = W / t in watts; P = F v.",
+                        "At constant speed, driving force equals resistance.",
+                        "On a slope add m g sin theta to the resistance.",
+                        "Efficiency = useful output power / input power."
+                      ],
+                      "terms": [
+                        {
+                          "t": "watt",
+                          "d": "one joule per second"
+                        },
+                        {
+                          "t": "instantaneous power",
+                          "d": "power at an instant, F v"
+                        },
+                        {
+                          "t": "efficiency",
+                          "d": "useful output divided by input"
+                        },
+                        {
+                          "t": "kilowatt-hour",
+                          "d": "3.6 million joules of energy"
+                        }
+                      ],
+                      "examples": [
+                        "A car with a resistance of 500 N at 20 m per s needs an engine power of 10 kW."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -18562,6 +18714,44 @@
                       ],
                       "examples": [
                         "Une poutre homogène de 100 N sur deux appuis aux extrémités donne une réaction de 50 N à chaque bout."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-s1",
+                      "title": "L'équilibre d'un système de forces coplanaires",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Un corps soumis à des forces coplanaires est en équilibre quand il n'a ni translation ni rotation. Il faut deux conditions. D'abord, la résultante des forces est nulle, c'est-à-dire que la somme des composantes selon l'axe x est nulle et celle selon l'axe y aussi. Ensuite, la somme algébrique des moments de toutes les forces par rapport à un point quelconque du plan est nulle. Pour trois forces non parallèles en équilibre, leurs droites d'action se coupent en un point et le triangle vectoriel des forces se ferme ; le théorème de Lami dit que chaque force est proportionnelle au sinus de l'angle entre les deux autres, P sur sin alpha égale Q sur sin bêta égale R sur sin gamma. Pour des forces parallèles, la somme des forces vers le haut égale celle vers le bas, et les moments par rapport à un point s'équilibrent. Une poutre uniforme posée sur deux appuis, par exemple, a son poids au milieu, et les deux réactions s'obtiennent en prenant les moments par rapport à un appui puis en équilibrant les forces. Pour résoudre un problème, on fait un schéma net de toutes les forces, on choisit des axes et un point pour les moments qui élimine des forces inconnues, on écrit les équations puis on résout.",
+                      "points": [
+                        "L'équilibre exige une résultante nulle et un moment total nul.",
+                        "Le théorème de Lami s'applique à trois forces concourantes en équilibre.",
+                        "Prendre les moments en un point où agissent des forces inconnues les élimine.",
+                        "Une poutre uniforme a son poids en son milieu."
+                      ],
+                      "terms": [
+                        {
+                          "t": "équilibre",
+                          "d": "état sans force résultante ni moment résultant"
+                        },
+                        {
+                          "t": "théorème de Lami",
+                          "d": "chaque force est proportionnelle au sinus de l'angle opposé"
+                        },
+                        {
+                          "t": "réaction",
+                          "d": "force exercée par un appui"
+                        },
+                        {
+                          "t": "forces concourantes",
+                          "d": "forces dont les droites se coupent en un point"
+                        }
+                      ],
+                      "examples": [
+                        "Une poutre uniforme de 6 m et de poids 120 N sur deux appuis aux extrémités a une réaction de 60 N à chaque bout."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -18699,6 +18889,82 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-s2",
+                      "title": "Les corps liés : fils et poulies",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Deux corps reliés par un fil léger inextensible ont une accélération de même grandeur. Pour un corps de masse m1 sur une table lisse tiré par un fil sur une poulie lisse portant une masse suspendue m2, on écrit la deuxième loi de Newton pour chaque corps séparément. Sur la table T = m1 a, et pour la masse suspendue m2 g moins T = m2 a. En additionnant, a = m2 g sur (m1 + m2) et T = m1 m2 g sur (m1 + m2). Si la table est rugueuse de coefficient de frottement mu, le frottement mu m1 g s'oppose au mouvement, donc m2 g moins mu m1 g égale (m1 + m2) a. Pour deux masses suspendues de part et d'autre d'une poulie, la machine d'Atwood donne a = (m1 moins m2) g sur (m1 + m2) et T = 2 m1 m2 g sur (m1 + m2). Pour un corps sur un plan incliné relié à une masse suspendue, la composante du poids le long du plan, m g sin theta, entre dans l'équation. La tension est la même tout le long d'un fil léger sur une poulie lisse. On vérifie les résultats par des cas limites : a est nulle quand les masses sont égales et tend vers g quand l'une est bien plus grande.",
+                      "points": [
+                        "Les corps liés ont une accélération de même grandeur.",
+                        "On écrit F = m a pour chaque corps puis on élimine T.",
+                        "Table et masse suspendue : a = m2 g / (m1 + m2).",
+                        "Machine d'Atwood : a = (m1 - m2) g / (m1 + m2)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "tension",
+                          "d": "force transmise le long d'un fil"
+                        },
+                        {
+                          "t": "poulie lisse",
+                          "d": "poulie sans frottement, qui donne une tension égale"
+                        },
+                        {
+                          "t": "machine d'Atwood",
+                          "d": "deux masses suspendues sur une poulie"
+                        },
+                        {
+                          "t": "coefficient de frottement",
+                          "d": "rapport du frottement à la réaction normale"
+                        }
+                      ],
+                      "examples": [
+                        "Avec m1 = 3 kg sur une table lisse et m2 = 2 kg suspendue, a = 2g sur 5 = 3,92 m par s carré."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-s3",
+                      "title": "L'impulsion et la quantité de mouvement",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La quantité de mouvement est le produit de la masse et de la vitesse, p = m v, et c'est un vecteur. La deuxième loi de Newton, sous sa forme générale, dit que la force égale la variation de la quantité de mouvement par unité de temps. L'impulsion est le produit d'une force par sa durée d'action, I = F t, et pour une force variable c'est l'intégrale de F par rapport au temps, ou l'aire sous la courbe force-temps. Le théorème de l'impulsion dit que l'impulsion de la force résultante égale la variation de la quantité de mouvement, F t = m v moins m u. Cela explique qu'un temps de contact plus long réduise la force, comme quand on rattrape une balle de cricket en reculant les mains. Le principe de conservation de la quantité de mouvement dit que, sans force extérieure, la quantité de mouvement totale d'un système est constante. Dans une collision de deux corps, m1 u1 + m2 u2 = m1 v1 + m2 v2. Dans une collision parfaitement inélastique, les corps restent ensemble, donc la vitesse finale est la quantité de mouvement totale divisée par la masse totale. Dans le recul d'une arme, les quantités de mouvement de la balle et de l'arme sont égales en grandeur et opposées, donc l'arme recule à faible vitesse.",
+                      "points": [
+                        "p = m v ; force = variation de la quantité de mouvement par unité de temps.",
+                        "Impulsion = F t = variation de la quantité de mouvement.",
+                        "La quantité de mouvement se conserve sans force extérieure.",
+                        "Collision parfaitement inélastique : les corps restent ensemble."
+                      ],
+                      "terms": [
+                        {
+                          "t": "quantité de mouvement",
+                          "d": "masse fois vitesse"
+                        },
+                        {
+                          "t": "impulsion",
+                          "d": "force fois durée d'action"
+                        },
+                        {
+                          "t": "recul",
+                          "d": "mouvement vers l'arrière d'une arme au tir"
+                        },
+                        {
+                          "t": "collision inélastique",
+                          "d": "collision où les corps restent collés"
+                        }
+                      ],
+                      "examples": [
+                        "Un corps de 2 kg à 3 m par s heurte un corps de 1 kg au repos et reste collé : la vitesse finale est 2 m par s."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -18738,6 +19004,44 @@
                       ],
                       "examples": [
                         "Une résistance de 1000 N à 20 m/s exige une puissance de 1000 fois 20 = 20000 W."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-s4",
+                      "title": "La puissance : rythme du travail",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La puissance est le rythme du travail, P = W sur t, mesurée en watts, un watt valant un joule par seconde. Le cheval-vapeur vaut environ 736 watts. Pour une force qui déplace un corps à la vitesse v le long de sa direction, la puissance instantanée est P = F v, et si la force fait un angle theta avec la vitesse elle vaut F v cos theta. Pour un véhicule à vitesse constante, la force du moteur égale la résistance, donc la puissance égale la résistance fois la vitesse. Quand le véhicule monte une pente d'angle theta à vitesse constante, la force est la résistance plus la composante du poids, m g sin theta. Pour l'accélération, F moins les résistances égale m a. Une pompe qui élève de l'eau, ou une grue qui lève une charge à vitesse constante, a une puissance égale au poids fois la vitesse. Le rendement est la puissance utile de sortie divisée par la puissance d'entrée, en pourcentage, toujours inférieur à 100 pour cent à cause du frottement et de la chaleur. L'énergie consommée est la puissance fois le temps, le kilowattheure valant 3,6 millions de joules. La vitesse maximale est atteinte quand la force motrice tombe au niveau de la résistance, donc il n'y a plus d'accélération.",
+                      "points": [
+                        "P = W / t en watts ; P = F v.",
+                        "À vitesse constante, la force motrice égale la résistance.",
+                        "Dans une pente, on ajoute m g sin theta à la résistance.",
+                        "Rendement = puissance utile de sortie / puissance d'entrée."
+                      ],
+                      "terms": [
+                        {
+                          "t": "watt",
+                          "d": "un joule par seconde"
+                        },
+                        {
+                          "t": "puissance instantanée",
+                          "d": "puissance à un instant, F v"
+                        },
+                        {
+                          "t": "rendement",
+                          "d": "sortie utile divisée par l'entrée"
+                        },
+                        {
+                          "t": "kilowattheure",
+                          "d": "3,6 millions de joules d'énergie"
+                        }
+                      ],
+                      "examples": [
+                        "Une voiture de résistance 500 N à 20 m par s exige une puissance moteur de 10 kW."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
