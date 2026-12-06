@@ -14,14 +14,14 @@
 <main class="container section" id="app" style="max-width:720px"></main>
 <script type="module">
 import { boot, refreshIcons, emptyState, toast } from './assets/js/ui.js';
-import { getQuizzesFull as getQuizzes, getCurriculum, findSubject } from './assets/js/data.js';
+import { getQuizzes, getSubjectQuizzes, getCurriculum, findSubject } from './assets/js/data.js';
 import { api } from './assets/js/api.js';
 import { LS } from './assets/js/config.js';
 boot('quiz.html');
 
 const app = document.getElementById('app');
 const cur = await getCurriculum();
-const qz = await getQuizzes();
+let qz = null; // الملف المختصر يُحمَّل بعد بوّابة الخطة فقط
 const subjName = (id) => findSubject(cur, id)?.subject.name || id;
 
 // بوّابة الخطة: MAX حسب التقسيم المقترح. وضع الاختبار المحلي (بدون خادم) يسمح بالمعاينة.
@@ -40,6 +40,7 @@ if (!allowed) {
   refreshIcons();
 } else {
   // تجميع بنك الأسئلة: كل أسئلة الاختبارات الموجودة، مع مادة وموضوع وصعوبة كل سؤال
+  qz = await getQuizzes(); // مختصر: معرّف السؤال وصعوبته ونوعه فقط. نصوص الأسئلة تُحمَّل لمادة واحدة عند التركيب.
   const pool = [];
   for (const q of qz.quizzes)
     for (const question of q.questions)
@@ -97,7 +98,7 @@ if (!allowed) {
   $('diff').addEventListener('change', updateAvail);
   updateAvail();
 
-  $('f').addEventListener('submit', (e) => {
+  $('f').addEventListener('submit', async (e) => {
     e.preventDefault();
     const s = $('subject').value;
     const n = parseInt($('count').value, 10);
@@ -106,7 +107,14 @@ if (!allowed) {
     // خلط عشوائي ثم اختيار N (أو كل المتاح إن كان أقل)
     // بعض المعرّفات القديمة مشتركة بين سؤالين في اختبارين: لا يدخل اختبارًا مخصصًا إلا سؤال واحد لكل معرّف.
     const seenIds = new Set();
-    const shuffled = qs.slice().sort(() => Math.random() - 0.5).filter(q => !seenIds.has(q.id) && seenIds.add(q.id)).slice(0, n);
+    const picked = qs.slice().sort(() => Math.random() - 0.5).filter(q => !seenIds.has(q.id) && seenIds.add(q.id)).slice(0, n);
+    // نصوص الأسئلة من ملف المادة المختارة فقط (لا الملف الكامل لكل المواد)
+    $('f').querySelector('button[type=submit]').disabled = true;
+    let full = new Map();
+    try { for (const z of (await getSubjectQuizzes(s)).quizzes) for (const x of z.questions || []) if (!full.has(x.id)) full.set(x.id, x); }
+    catch { toast('تعذر تحميل أسئلة المادة. تحقق من الاتصال وحاول مجددًا.'); $('f').querySelector('button[type=submit]').disabled = false; return; }
+    const shuffled = picked.map(q => full.has(q.id) ? { ...full.get(q.id), subjectId: q.subjectId, topicId: q.topicId } : null).filter(Boolean);
+    if (!shuffled.length) { toast('تعذر العثور على نصوص الأسئلة'); $('f').querySelector('button[type=submit]').disabled = false; return; }
     const quiz = {
       id: '__custom__',
       title: `اختبار مخصص — ${subjName(s)}`,
@@ -115,7 +123,8 @@ if (!allowed) {
       topicId: shuffled[0].topicId || null,
       questions: shuffled.map(q => ({ ...q, id: 'custom-' + q.id })),
     };
-    if (shuffled.length < n) toast(`المتاح لهذا الاختيار ${shuffled.length} سؤالًا فقط — رُكّب الاختبار بكل المتاح`);
+    if (shuffled.length < n && qs.length >= n) toast('بعض الأسئلة غير متاحة الآن، رُكّب الاختبار بما توفّر');
+    else if (shuffled.length < n) toast(`المتاح لهذا الاختيار ${shuffled.length} سؤالًا فقط — رُكّب الاختبار بكل المتاح`);
     sessionStorage.setItem('distinct.customQuiz', JSON.stringify(quiz));
     const t = parseInt($('timer').value || '0', 10) || 0;
     location.href = 'quiz.html?quiz=__custom__' + (t ? '&timer=' + t : '');
