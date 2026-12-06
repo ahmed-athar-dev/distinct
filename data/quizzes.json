@@ -334920,6 +334920,140 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-trfx-qkv",
+      "lessonId": "les-trfx-qkv",
+      "topicId": "top-trfx-1",
+      "subjectId": "subj-traffic-beng",
+      "title": "اختبار: العلاقة بين التدفق والكثافة والسرعة",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "العلاقة الأساسية للانسياب:",
+          "choices": [
+            "q = k × u",
+            "q = k + u",
+            "q = u ÷ k",
+            "q = k − u"
+          ],
+          "answer": 0,
+          "explain": "التدفق = كثافة × سرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "التدفق عند k = 20 وu = 60:",
+          "choices": [
+            "1200",
+            "80",
+            "3",
+            "40"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 20 × 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "التباعد المتوسط عند k = 20 مركبة/كم:",
+          "choices": [
+            "50 م",
+            "20 م",
+            "500 م",
+            "5 م"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 1000 ÷ 20.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "يستحيل تساوي التدفق عند حالتي كثافة مختلفتين.",
+          "answer": false,
+          "explain": "ممكن كما في 20×60 و40×30.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح العلاقة بين q وk وu.",
+          "modelAnswer": "حجم؛ كثافة؛ سرعة؛ Austroads؛ Memphis؛ q=ku؛ 1200؛ 50 م؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "التدفق q يساوي الكثافة k في السرعة u.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-trfx-headway",
+      "lessonId": "les-trfx-headway",
+      "topicId": "top-trfx-1",
+      "subjectId": "subj-traffic-beng",
+      "title": "اختبار: الفاصل الزمني والتباعد",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "الفاصل الزمني عند q = 1200:",
+          "choices": [
+            "3 ثوانٍ",
+            "12 ثانية",
+            "0.3 ثانية",
+            "30 ثانية"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 3600 ÷ 1200.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "التباعد يساوي:",
+          "choices": [
+            "السرعة × الفاصل",
+            "السرعة + الفاصل",
+            "الفاصل ÷ السرعة",
+            "الكثافة × الفاصل"
+          ],
+          "answer": 0,
+          "explain": "مسافة = سرعة × زمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "60 كم/س بوحدة م/ث تقريباً:",
+          "choices": [
+            "16.7",
+            "60",
+            "3.6",
+            "216"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 60 × 1000 ÷ 3600.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "الفاصل الزمني مسافة بين مركبتين.",
+          "answer": false,
+          "explain": "هو زمن؛ والمسافة هي التباعد.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "ميز بين الفاصل والتباعد.",
+          "modelAnswer": "تباعد؛ فاصل؛ ممفيس؛ 3600؛ 1000؛ q؛ k؛ 3 ثوانٍ؛ 50 م؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "فاصل زمن وتباعد مسافة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
