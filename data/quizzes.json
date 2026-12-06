@@ -335054,6 +335054,140 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-lmnx-units",
+      "lessonId": "les-lmnx-units",
+      "topicId": "top-lmnx-1",
+      "subjectId": "subj-lightcalc-bint",
+      "title": "اختبار: اللومن واللوكس والإضاءة السطحية",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "اللوكس يساوي:",
+          "choices": [
+            "لومن لكل متر مربع",
+            "لومن لكل قدم",
+            "واط لكل متر",
+            "كانديلا"
+          ],
+          "answer": 0,
+          "explain": "تعريف اللوكس.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "الإضاءة السطحية عند 4000 لومن على 20 م²:",
+          "choices": [
+            "200 لوكس",
+            "80000 لوكس",
+            "20 لوكس",
+            "2000 لوكس"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 4000 ÷ 20.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "مضاعفة التدفق مع ثبات المساحة تجعل الإضاءة:",
+          "choices": [
+            "الضعف",
+            "النصف",
+            "كما هي",
+            "أربعة أضعاف"
+          ],
+          "answer": 0,
+          "explain": "E تتناسب طردياً مع Φ.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "الإضاءة السطحية تتناسب طردياً مع المساحة.",
+          "answer": false,
+          "explain": "هي عكسية مع المساحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "عرّف الإضاءة السطحية وأوجدها.",
+          "modelAnswer": "E؛ Φ؛ A؛ لوكس؛ قدم شمعة؛ 10.752؛ Edinburgh؛ CVUT؛ 200؛ 400؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "E = Φ ÷ A باللوكس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-lmnx-lumen",
+      "lessonId": "les-lmnx-lumen",
+      "topicId": "top-lmnx-1",
+      "subjectId": "subj-lightcalc-bint",
+      "title": "اختبار: طريقة اللومن لتقدير الإضاءة المتوسطة",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "المساحة في طريقة اللومن:",
+          "choices": [
+            "في المقام",
+            "في البسط",
+            "لا تدخل",
+            "تضرب في UF"
+          ],
+          "answer": 0,
+          "explain": "E = التدفق ÷ المساحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "التدفق الكلي الخام في المثال:",
+          "choices": [
+            "8000 لومن",
+            "2000 لومن",
+            "4000 لومن",
+            "1000 لومن"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 1000 × 2 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "الإضاءة المتوسطة في المثال:",
+          "choices": [
+            "160 لوكس",
+            "400 لوكس",
+            "320 لوكس",
+            "8000 لوكس"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 3200 ÷ 20.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "تظهر طريقة اللومن توزيع الإضاءة نقطة بنقطة.",
+          "answer": false,
+          "explain": "تعطي متوسطاً فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح طريقة اللومن.",
+          "modelAnswer": "IBSE؛ F؛ n؛ N؛ UF؛ MF؛ A؛ Ohio؛ 8000؛ 160؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "التدفق × UF × MF ÷ المساحة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
