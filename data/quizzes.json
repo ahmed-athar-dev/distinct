@@ -331436,6 +331436,207 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-elv-more-parts",
+      "lessonId": "les-elv-more-parts",
+      "topicId": "top-elv-more",
+      "subjectId": "subj-sec-elevators",
+      "title": "اختبار: أجزاء المصعد وعمله",
+      "questions": [
+        {
+          "id": "elvmore564-more-parts-1",
+          "type": "mcq",
+          "body": "يخفف حمل المحرك:",
+          "choices": [
+            "الثقل الموازن",
+            "الباب",
+            "الأرضية",
+            "المصباح"
+          ],
+          "answer": 0,
+          "explain": "يوازن الكابينة.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-parts-2",
+          "type": "mcq",
+          "body": "تدير حركة المصعد:",
+          "choices": [
+            "الحساس",
+            "لوحة التحكم",
+            "الباب",
+            "الزر الخارجي"
+          ],
+          "answer": 1,
+          "explain": "العقل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-parts-3",
+          "type": "mcq",
+          "body": "يصلح المصعد:",
+          "choices": [
+            "أي شخص",
+            "الراكب",
+            "مختص مرخص",
+            "الطفل"
+          ],
+          "answer": 2,
+          "explain": "أمان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-parts-4",
+          "type": "tf",
+          "body": "الثقل الموازن يوفر طاقة.",
+          "answer": true,
+          "explain": "يقلل الحمل.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-parts-5",
+          "type": "tf",
+          "body": "يصلح المصعد أي شخص.",
+          "answer": false,
+          "explain": "مختص مرخص فقط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-elv-more-safety",
+      "lessonId": "les-elv-more-safety",
+      "topicId": "top-elv-more",
+      "subjectId": "subj-sec-elevators",
+      "title": "اختبار: أجهزة أمان المصعد",
+      "questions": [
+        {
+          "id": "elvmore564-more-safety-1",
+          "type": "mcq",
+          "body": "عند توقف المصعد:",
+          "choices": [
+            "نفتح الباب بالقوة",
+            "نقفز",
+            "نصرخ فقط",
+            "نبقى هادئين ونضغط الإنذار"
+          ],
+          "answer": 3,
+          "explain": "ننتظر المساعدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-safety-2",
+          "type": "mcq",
+          "body": "يوقف الكابينة عند السرعة الزائدة:",
+          "choices": [
+            "منظم السرعة",
+            "المصباح",
+            "الزر",
+            "السجاد"
+          ],
+          "answer": 0,
+          "explain": "حماية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-safety-3",
+          "type": "mcq",
+          "body": "يمتص الصدمة في قاع البئر:",
+          "choices": [
+            "الباب",
+            "المصد",
+            "الكابل",
+            "الزر"
+          ],
+          "answer": 1,
+          "explain": "أمان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-safety-4",
+          "type": "tf",
+          "body": "للمصعد أجهزة أمان متعددة.",
+          "answer": true,
+          "explain": "لحماية الركاب.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-safety-5",
+          "type": "tf",
+          "body": "نفتح أبواب المصعد المتوقف بالقوة.",
+          "answer": false,
+          "explain": "خطر شديد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-elv-more-maint",
+      "lessonId": "les-elv-more-maint",
+      "topicId": "top-elv-more",
+      "subjectId": "subj-sec-elevators",
+      "title": "اختبار: الصيانة الدورية للمصاعد",
+      "questions": [
+        {
+          "id": "elvmore564-more-maint-1",
+          "type": "mcq",
+          "body": "يحتفظ الفني بـ:",
+          "choices": [
+            "الصور فقط",
+            "الأسعار",
+            "سجل الصيانة",
+            "الأسماء"
+          ],
+          "answer": 2,
+          "explain": "توثيق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-maint-2",
+          "type": "mcq",
+          "body": "قبل العمل في المصعد:",
+          "choices": [
+            "نشغله",
+            "نتجاهل",
+            "نضغط الأزرار",
+            "نفصل الكهرباء ونقفلها"
+          ],
+          "answer": 3,
+          "explain": "أمان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-maint-3",
+          "type": "mcq",
+          "body": "نضع عند الصيانة:",
+          "choices": [
+            "لافتة قيد الصيانة",
+            "زهرة",
+            "إعلانًا",
+            "صورة"
+          ],
+          "answer": 0,
+          "explain": "لتحذير الآخرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-maint-4",
+          "type": "tf",
+          "body": "الصيانة الدورية تقلل الأعطال.",
+          "answer": true,
+          "explain": "تكشف المشكلات مبكرًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "elvmore564-more-maint-5",
+          "type": "tf",
+          "body": "لا حاجة لسجل الصيانة.",
+          "answer": false,
+          "explain": "التوثيق مهم.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
