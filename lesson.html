@@ -16,7 +16,7 @@
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 import { oldChip } from './assets/js/oldcurr.js';
 import { boot, refreshIcons, emptyState, toast, md } from './assets/js/ui.js';
-import { getCurriculum, hydrateLesson, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl, allVideos } from './assets/js/data.js';
+import { getCurriculum, hydrateLesson, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl, allVideos, getExams } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 import { lessonNeighbors } from './assets/js/nextlesson.js';
 import { attachVoiceButton } from './assets/js/voice.js';
@@ -54,6 +54,11 @@ if (!found) {
   const srcs = res.resources.filter(r => (r.subjects || []).includes(subject.id) && !refIds.includes(r.id));
   const reqs = (lesson.requires || []).map(rid => findLesson(cur, rid)).filter(Boolean);
   const nb = lessonNeighbors(cur, lesson.id);
+  // امتحانات سابقة لنفس المادة (والدولة): اختيارية، تختفي بهدوء إن لم يوجد أو فشل التحميل
+  let pastExams = [];
+  try { pastExams = (((await getExams()).subjects || {})[subject.id] || []).filter(e => e && e.title && /^https?:\/\//i.test(e.source_url || '')).sort((a, b) => (b.year || 0) - (a.year || 0)); } catch {}
+  const exTerm = t => t === 1 || t === '1' ? 'الفصل الأول' : t === 2 || t === '2' ? 'الفصل الثاني' : 'امتحان شامل';
+  const exEsc = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const favs = store.getFavs();
   const isFav = favs.some(f => f.id === lesson.id && f.kind === 'lesson');
   store.logActivity({ kind: 'lesson', id: lesson.id, title: lesson.title, subject: subject.name });
@@ -82,7 +87,7 @@ if (!found) {
     </div>
     <div class="card" style="margin-bottom:20px">
       <h3 style="margin-bottom:12px"><i data-lucide="list-checks"></i> النقاط الأساسية</h3>
-      <ul class="clean">${(lesson.points || []).map(p => `<li class="tick"><i data-lucide="check-circle-2"></i><span>${md(p)}</span></li>`).join('')}</ul>
+      <ul class="clean">${(lesson.points || []).map(p => `<li class="tick"><i data-lucide="circle-check"></i><span>${md(p)}</span></li>`).join('')}</ul>
     </div>
     ${(lesson.terms || []).length ? `<div class="card" style="margin-bottom:20px">
       <h3 style="margin-bottom:12px"><i data-lucide="shapes"></i> المصطلحات المهمة</h3>
@@ -127,6 +132,11 @@ if (!found) {
         ${nb.prev ? `<a class="btn ghost" href="lesson.html?lesson=${encodeURIComponent(nb.prev.lesson.id)}"><i data-lucide="arrow-right"></i> الدرس السابق</a>` : ''}
       </div>
       ${nb.next && nb.nextTopicChanged ? `<p class="muted small" style="margin:8px 0 0">ينقلك هذا إلى موضوع جديد: ${nb.next.topic.name}</p>` : ''}
+    </div>` : ''}
+    ${pastExams.length ? `<div class="card" id="past-exams" style="margin:0 0 24px">
+      <div class="between" style="gap:8px;flex-wrap:wrap;margin-bottom:8px"><strong><i data-lucide="clock"></i> امتحانات سابقة في ${exEsc(subject.name)}</strong><span class="chip small">${pastExams.length}</span></div>
+      <div class="stack" style="gap:6px">${pastExams.slice(0, 3).map(e => `<a class="row" style="justify-content:space-between;gap:8px" href="${exEsc(e.source_url)}" target="_blank" rel="noopener"><span>${exEsc(e.title)} <span class="muted small">· ${exEsc(e.year || '')} · ${exTerm(e.term)}</span></span><i data-lucide="arrow-left"></i></a>`).join('')}</div>
+      <p style="margin:10px 0 0"><a class="btn sm ghost" href="exams.html?subject=${encodeURIComponent(subject.id)}">كل امتحانات المادة وتدرّب بمؤقت</a></p>
     </div>` : ''}
     ${subjVids.length ? `<h3 style="margin-bottom:6px">فيديوهات في مادة ${subject.name}</h3>
     <p class="muted small" style="margin-bottom:12px">لا يوجد بعد فيديو مرتبط بهذا الدرس تحديدًا. هذه فيديوهات عامة من المادة نفسها، قد لا تغطي موضوع هذا الدرس.</p>
