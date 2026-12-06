@@ -150,7 +150,7 @@ export function mountChrome(active) {
   const sheet = document.createElement('div');
   sheet.className = 'more-sheet'; sheet.id = 'more-sheet'; sheet.hidden = true;
   sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-label', 'كل الأقسام');
-  sheet.innerHTML = `<div class="more-grid">${MORE.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}"><i data-lucide="${n.icon}"></i><span>${n.label}</span></a>`).join('')}</div>`;
+  sheet.innerHTML = `<div class="more-grid">${MORE.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}"><i data-lucide="${n.icon}"></i><span>${n.label}</span></a>`).join('')}<a href="#" id="rate-open" onclick="document.getElementById('more-sheet').hidden=true"><i data-lucide="star"></i><span>قيّم المنصة</span></a></div>`;
   document.body.appendChild(sheet);
   const moreBtn = bottom.querySelector('#more-open');
   moreBtn.addEventListener('click', e => { e.stopPropagation(); sheet.hidden = !sheet.hidden; });
