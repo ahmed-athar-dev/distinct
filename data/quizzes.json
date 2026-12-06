@@ -334652,6 +334652,140 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-rmsx-basics",
+      "lessonId": "les-rmsx-basics",
+      "topicId": "top-rmsx-1",
+      "subjectId": "subj-remotesens-dgis",
+      "title": "اختبار: الاستشعار عن بعد والدقة المكانية",
+      "questions": [
+        {
+          "id": "undefined11",
+          "type": "mcq",
+          "body": "الدقة المكانية تتعلق بـ:",
+          "choices": [
+            "حجم البكسل",
+            "عدد الألوان",
+            "سرعة القمر",
+            "لون الصورة"
+          ],
+          "answer": 0,
+          "explain": "تعني حجم البكسل على الأرض.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined12",
+          "type": "mcq",
+          "body": "مساحة بكسل 30 م × 30 م:",
+          "choices": [
+            "900 م²",
+            "60 م²",
+            "30 م²",
+            "9000 م²"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 30 × 30.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined13",
+          "type": "mcq",
+          "body": "عدد البكسلات لمنطقة 90000 م² ببكسل 900 م²:",
+          "choices": [
+            "100",
+            "900",
+            "10",
+            "1000"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 90000 ÷ 900.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined14",
+          "type": "tf",
+          "body": "البكسل الأكبر يعني دقة مكانية أعلى.",
+          "answer": false,
+          "explain": "البكسل الأصغر هو الأعلى دقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined15",
+          "type": "written",
+          "body": "اشرح الدقة المكانية.",
+          "modelAnswer": "استشعار؛ بكسل؛ دقة مكانية؛ NASA؛ 900؛ 100 بكسل؛ 900 بكسل؛ تسعة أضعاف؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "البكسل الأصغر دقة أعلى.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-rmsx-ndvi",
+      "lessonId": "les-rmsx-ndvi",
+      "topicId": "top-rmsx-1",
+      "subjectId": "subj-remotesens-dgis",
+      "title": "اختبار: مؤشر الغطاء النباتي NDVI",
+      "questions": [
+        {
+          "id": "undefined21",
+          "type": "mcq",
+          "body": "صيغة NDVI:",
+          "choices": [
+            "(NIR − Red) ÷ (NIR + Red)",
+            "NIR ÷ Red",
+            "NIR + Red",
+            "Red − NIR"
+          ],
+          "answer": 0,
+          "explain": "فرق على مجموع.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined22",
+          "type": "mcq",
+          "body": "مدى NDVI:",
+          "choices": [
+            "من −1 إلى +1",
+            "من 0 إلى 100",
+            "من 0 إلى 255",
+            "من 1 إلى 10"
+          ],
+          "answer": 0,
+          "explain": "نسبة طبيعية محصورة.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined23",
+          "type": "mcq",
+          "body": "NDVI عند NIR = 0.50 وRed = 0.10:",
+          "choices": [
+            "0.67",
+            "0.40",
+            "0.60",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "الحساب: 0.40 ÷ 0.60.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined24",
+          "type": "tf",
+          "body": "النبات يمتص الأشعة تحت الحمراء القريبة بقوة.",
+          "answer": false,
+          "explain": "يعكسها بقوة ويمتص الأحمر.",
+          "difficulty": 1
+        },
+        {
+          "id": "undefined25",
+          "type": "written",
+          "body": "اشرح NDVI.",
+          "modelAnswer": "NIR؛ أحمر؛ كلوروفيل؛ −1 إلى +1؛ NASA؛ 0.67؛ 0.09؛ أرقام افتراضية؛ بلا عتبات؛ محاذير؛ والقاعدة.",
+          "explain": "فرق على مجموع بين NIR والأحمر.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
