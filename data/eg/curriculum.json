@@ -42996,6 +42996,1038 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "eg-subj-g11-phys-en",
+              "name": "Physics (English) - Grade 11",
+              "icon": "flask",
+              "color": "#1E3A8A",
+              "color2": "#BFDBFE",
+              "topics": [
+                {
+                  "id": "eg-top-g11-pn-u1",
+                  "name": "Unit 1: Physical Quantities and Units of Measurement",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pn-c1",
+                      "title": "Chapter 1: Physical Measurement",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Physics begins with measurement. A physical quantity is anything that can be measured, and it is expressed as a number multiplied by a unit. The International System of Units (SI) defines seven base units: the metre for length, the kilogram for mass, the second for time, the ampere for electric current, the kelvin for temperature, the mole for amount of substance and the candela for luminous intensity; all other units are derived from these. Measuring instruments are chosen for precision: a ruler measures centimetres, a Vernier caliper reads to a tenth of a millimetre, a micrometer to a hundredth. Every measurement carries uncertainty, so physicists record the absolute uncertainty and the relative uncertainty, and distinguish systematic errors, which repeat in the same direction, from random errors, which scatter around the true value. Significant figures and scientific notation keep results honest: 2.50 cm shows three significant figures and precision to a hundredth of a centimetre.",
+                      "points": [
+                        "A physical quantity = number times unit.",
+                        "Seven SI base units; other units are derived.",
+                        "Instruments: ruler, Vernier caliper, micrometer.",
+                        "Uncertainty, systematic vs random errors, significant figures."
+                      ],
+                      "terms": [
+                        {
+                          "t": "physical quantity",
+                          "d": "anything that can be measured"
+                        },
+                        {
+                          "t": "SI base unit",
+                          "d": "metre, kilogram, second and four more"
+                        },
+                        {
+                          "t": "absolute uncertainty",
+                          "d": "the plus-minus range of a measurement"
+                        },
+                        {
+                          "t": "systematic error",
+                          "d": "error repeating in the same direction"
+                        }
+                      ],
+                      "examples": [
+                        "A micrometer measures a wire diameter as 1.25 mm with three significant figures and an uncertainty of 0.01 mm."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-pn-u2",
+                  "name": "Unit 2: Linear Motion",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pn-c2",
+                      "title": "Chapter 2: Motion in a Straight Line",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Motion in a straight line is described by displacement, velocity and acceleration. Displacement is the change of position in a given direction, measured in metres; it differs from distance, which counts the whole path. Velocity is the rate of change of displacement, in metres per second; uniform velocity means equal displacements in equal times. Acceleration is the rate of change of velocity, in metres per second squared. Graphs tell the story: on a displacement-time graph the slope gives velocity, and on a velocity-time graph the slope gives acceleration while the area under the curve gives displacement. The equations of uniformly accelerated motion connect the quantities: v = u + at, s = ut + half at squared, and v squared = u squared + 2as. Free fall near Earth is the classic example: all bodies fall with the gravitational acceleration g of about 9.8 metres per second squared when air resistance is neglected.",
+                      "points": [
+                        "Displacement vs distance; velocity = rate of change of displacement.",
+                        "Acceleration in metres per second squared.",
+                        "Graph slopes and areas give velocity, acceleration, displacement.",
+                        "Equations of uniform acceleration; free fall with g = 9.8."
+                      ],
+                      "terms": [
+                        {
+                          "t": "displacement",
+                          "d": "change of position in a direction"
+                        },
+                        {
+                          "t": "velocity",
+                          "d": "rate of change of displacement"
+                        },
+                        {
+                          "t": "acceleration",
+                          "d": "rate of change of velocity"
+                        },
+                        {
+                          "t": "free fall",
+                          "d": "motion under gravity alone"
+                        }
+                      ],
+                      "examples": [
+                        "A car starting from rest reaches 20 m/s in 5 seconds; its acceleration is 4 m/s squared and it covers 50 metres."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-c3",
+                      "title": "Chapter 3: Force and Motion",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Force changes motion, and Newton's three laws organize the whole chapter. The first law says a body keeps its state of rest or uniform straight-line motion unless a resultant force acts on it; this tendency is inertia, and mass measures it. The second law quantifies the effect: the resultant force equals mass times acceleration, F = ma, measured in newtons; doubling the force on the same mass doubles the acceleration. The third law pairs every action with an equal and opposite reaction on the other body: a rocket pushes gases downward and the gases push the rocket upward. Weight is the gravitational force on a mass, W = mg, and it differs from mass, which stays constant everywhere. Friction opposes sliding between surfaces and can be useful, as in walking and braking, or harmful, as in machine wear. Momentum, mass times velocity, connects force and time: the impulse equals the change of momentum, which is why airbags extend the stopping time and reduce the force in collisions.",
+                      "points": [
+                        "Newton 1: inertia; motion continues without resultant force.",
+                        "Newton 2: F = ma, the newton.",
+                        "Newton 3: action and reaction pairs.",
+                        "Weight = mg; friction; momentum and impulse."
+                      ],
+                      "terms": [
+                        {
+                          "t": "inertia",
+                          "d": "tendency to keep the state of motion"
+                        },
+                        {
+                          "t": "newton",
+                          "d": "the force giving 1 kg an acceleration of 1 m/s squared"
+                        },
+                        {
+                          "t": "momentum",
+                          "d": "mass times velocity"
+                        },
+                        {
+                          "t": "impulse",
+                          "d": "force times time, equals momentum change"
+                        }
+                      ],
+                      "examples": [
+                        "A 1000 kg car accelerating at 2 m/s squared needs a resultant force of 2000 newtons."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-pn-u3",
+                  "name": "Unit 3: Properties of Matter",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pn-c4",
+                      "title": "Chapter 4: Hydrodynamics",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Hydrodynamics studies fluids in motion. An ideal fluid flows steadily, without viscosity and without compression; real fluids approach this model when friction is small. The continuity equation says that what flows in must flow out: the product of cross-sectional area and speed stays constant along a pipe, so water speeds up in a narrow section and slows in a wide one. Bernoulli's equation adds energy: where the speed is higher, the pressure is lower, which explains how airplane wings generate lift and why a fast stream of air can hold a ball in place. Streamlines visualize the flow, and laminar flow in smooth layers differs from turbulent flow with swirls and eddies, which wastes energy. Applications surround us: atomizers and spray bottles, the Venturi meter that measures flow speed from the pressure difference, and the curve of a spinning ball in football.",
+                      "points": [
+                        "Ideal fluid: steady, non-viscous, incompressible.",
+                        "Continuity: area times speed stays constant.",
+                        "Bernoulli: faster flow means lower pressure.",
+                        "Laminar vs turbulent flow; applications: wings, Venturi meter."
+                      ],
+                      "terms": [
+                        {
+                          "t": "hydrodynamics",
+                          "d": "study of fluids in motion"
+                        },
+                        {
+                          "t": "continuity equation",
+                          "d": "area times speed is constant"
+                        },
+                        {
+                          "t": "Bernoulli's principle",
+                          "d": "higher speed, lower pressure"
+                        },
+                        {
+                          "t": "turbulent flow",
+                          "d": "flow with swirls and eddies"
+                        }
+                      ],
+                      "examples": [
+                        "A garden hose narrows at the nozzle; by continuity the water leaves faster and by Bernoulli its pressure there drops."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-c5",
+                      "title": "Chapter 5: Properties of Hydrostatics",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Hydrostatics studies fluids at rest. Pressure is force per unit area, measured in pascals, and in a liquid it increases with depth: p equals rho g h, so the pressure on a diver grows by about one atmosphere every ten metres of water. Pascal's principle says pressure applied to a confined fluid is transmitted equally in all directions; the hydraulic press and car brakes multiply force using a large piston and a small one. Archimedes' principle states that a body immersed in a fluid is buoyed up by a force equal to the weight of the displaced fluid; a body floats when its average density is less than the fluid and sinks when greater. Buoyancy explains ships of steel floating, submarines adjusting their density with ballast tanks, and balloons rising in air. Surface tension, arising from molecular attraction, lets insects walk on water and shapes droplets into spheres.",
+                      "points": [
+                        "Pressure = force over area, the pascal; p = rho g h.",
+                        "Pascal: pressure transmits equally; hydraulic press.",
+                        "Archimedes: buoyancy equals weight of displaced fluid.",
+                        "Floating and sinking by density; surface tension."
+                      ],
+                      "terms": [
+                        {
+                          "t": "pressure",
+                          "d": "force per unit area"
+                        },
+                        {
+                          "t": "buoyancy",
+                          "d": "upward force equal to displaced fluid weight"
+                        },
+                        {
+                          "t": "density",
+                          "d": "mass per unit volume"
+                        },
+                        {
+                          "t": "surface tension",
+                          "d": "skin-like effect at a liquid surface"
+                        }
+                      ],
+                      "examples": [
+                        "A hydraulic press with pistons of areas 1 and 100 multiplies the applied force by 100."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-pn-u4",
+                  "name": "Unit 4: Heat",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pn-c6",
+                      "title": "Chapter 6: Gas Laws",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The gas laws connect pressure, volume and temperature of a fixed mass of gas. Boyle's law says that at constant temperature, pressure times volume is constant: compress a gas to half the volume and its pressure doubles. Charles's law says that at constant pressure, volume is proportional to absolute temperature in kelvin. The pressure law (Gay-Lussac) says that at constant volume, pressure is proportional to absolute temperature. The three combine into the ideal gas equation pV over T equals a constant, written pV = nRT for n moles with the universal gas constant R. Temperature must be in kelvin, where zero is absolute zero, the lowest possible temperature, and degrees shift by 273 from Celsius. The kinetic theory explains the laws: gas molecules move randomly and collide with the walls, and pressure is the result of countless collisions; heating speeds the molecules, so collisions grow harder and more frequent.",
+                      "points": [
+                        "Boyle: pV constant at constant temperature.",
+                        "Charles: V proportional to T at constant pressure.",
+                        "Ideal gas: pV = nRT; temperature in kelvin.",
+                        "Kinetic theory: pressure from molecular collisions."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Boyle's law",
+                          "d": "pV constant at constant temperature"
+                        },
+                        {
+                          "t": "absolute zero",
+                          "d": "the lowest possible temperature, 0 K"
+                        },
+                        {
+                          "t": "the kelvin",
+                          "d": "SI temperature unit, Celsius plus 273"
+                        },
+                        {
+                          "t": "kinetic theory",
+                          "d": "explains gas behavior by moving molecules"
+                        }
+                      ],
+                      "examples": [
+                        "A gas at 2 litres and 1 atmosphere compressed to 1 litre at the same temperature reaches 2 atmospheres by Boyle's law."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g11-phys-fr",
+              "name": "Physique (francais) - Grade 11",
+              "icon": "flask",
+              "color": "#3730A3",
+              "color2": "#C7D2FE",
+              "topics": [
+                {
+                  "id": "eg-top-g11-pf-u1",
+                  "name": "Unite 1: Les grandeurs physiques et les unites de mesure",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pf-c1",
+                      "title": "Chapitre 1: La mesure physique",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La physique commence par la mesure. Une grandeur physique est tout ce qui peut etre mesure, et elle s'exprime par un nombre multiplie par une unite. Le Systeme International d'unites (SI) definit sept unites de base: le metre pour la longueur, le kilogramme pour la masse, la seconde pour le temps, l'ampere pour le courant electrique, le kelvin pour la temperature, la mole pour la quantite de matiere et la candela pour l'intensite lumineuse; toutes les autres unites en derivent. Les instruments se choisissent selon la precision: la regle mesure les centimetres, le pied a coulisse lit le dixieme de millimetre, le micrometre le centieme. Toute mesure comporte une incertitude, absolue ou relative, et on distingue les erreurs systematiques, qui se repetent dans le meme sens, des erreurs aleatoires, dispersees autour de la vraie valeur. Les chiffres significatifs et la notation scientifique gardent l'honnetete du resultat: 2,50 cm montre trois chiffres significatifs.",
+                      "points": [
+                        "Grandeur physique = nombre fois unite.",
+                        "Sept unites SI de base; les autres en derivent.",
+                        "Instruments: regle, pied a coulisse, micrometre.",
+                        "Incertitudes, erreurs systematiques et aleatoires, chiffres significatifs."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la grandeur physique",
+                          "d": "tout ce qui peut etre mesure"
+                        },
+                        {
+                          "t": "l'unite de base SI",
+                          "d": "metre, kilogramme, seconde et quatre autres"
+                        },
+                        {
+                          "t": "l'incertitude absolue",
+                          "d": "l'intervalle plus-moins d'une mesure"
+                        },
+                        {
+                          "t": "l'erreur systematique",
+                          "d": "erreur repetee dans le meme sens"
+                        }
+                      ],
+                      "examples": [
+                        "Un micrometre mesure le diametre d'un fil: 1,25 mm avec trois chiffres significatifs et une incertitude de 0,01 mm."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-pf-u2",
+                  "name": "Unite 2: Le mouvement lineaire",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pf-c2",
+                      "title": "Chapitre 2: Le mouvement en ligne droite",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Le mouvement en ligne droite se decrit par le deplacement, la vitesse et l'acceleration. Le deplacement est le changement de position dans une direction donnee, mesure en metres; il differe de la distance, qui compte tout le trajet. La vitesse est le taux de variation du deplacement, en metres par seconde; une vitesse uniforme donne des deplacements egaux en temps egaux. L'acceleration est le taux de variation de la vitesse, en metres par seconde carree. Les graphiques racontent le mouvement: sur un graphique deplacement-temps, la pente donne la vitesse; sur un graphique vitesse-temps, la pente donne l'acceleration et l'aire sous la courbe donne le deplacement. Les equations du mouvement uniformement accelere relient les grandeurs: v = u + at, s = ut + la moitie de at carre, et v carre = u carre + 2as. La chute libre pres de la Terre est l'exemple classique: tous les corps tombent avec l'acceleration de pesanteur g d'environ 9,8 metres par seconde carree quand on neglige la resistance de l'air.",
+                      "points": [
+                        "Deplacement contre distance; vitesse = taux de variation du deplacement.",
+                        "Acceleration en metres par seconde carree.",
+                        "Pentes et aires des graphiques.",
+                        "Equations du mouvement; chute libre g = 9,8."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le deplacement",
+                          "d": "changement de position dans une direction"
+                        },
+                        {
+                          "t": "la vitesse",
+                          "d": "taux de variation du deplacement"
+                        },
+                        {
+                          "t": "l'acceleration",
+                          "d": "taux de variation de la vitesse"
+                        },
+                        {
+                          "t": "la chute libre",
+                          "d": "mouvement sous la gravite seule"
+                        }
+                      ],
+                      "examples": [
+                        "Une voiture partant du repos atteint 20 m/s en 5 secondes: acceleration 4 m/s carre et 50 metres parcourus."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pf-c3",
+                      "title": "Chapitre 3: La force et le mouvement",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La force change le mouvement, et les trois lois de Newton organisent tout le chapitre. La premiere loi dit qu'un corps garde son etat de repos ou de mouvement rectiligne uniforme si aucune force resultante n'agit sur lui; cette tendance est l'inertie, et la masse la mesure. La deuxieme loi quantifie l'effet: la force resultante egale la masse fois l'acceleration, F = ma, mesuree en newtons; doubler la force sur la meme masse double l'acceleration. La troisieme loi associe a toute action une reaction egale et opposee sur l'autre corps: une fusee pousse les gaz vers le bas et les gaz poussent la fusee vers le haut. Le poids est la force de gravite sur une masse, P = mg, et il differe de la masse, constante partout. Le frottement s'oppose au glissement entre surfaces, utile pour marcher et freiner, nuisible pour l'usure des machines. La quantite de mouvement, masse fois vitesse, relie force et temps: l'impulsion egale la variation de la quantite de mouvement, c'est pourquoi les airbags prolongent le temps d'arret et reduisent la force dans les collisions.",
+                      "points": [
+                        "Newton 1: inertie; le mouvement continue sans force resultante.",
+                        "Newton 2: F = ma, le newton.",
+                        "Newton 3: couples action-reaction.",
+                        "Poids = mg; frottement; quantite de mouvement et impulsion."
+                      ],
+                      "terms": [
+                        {
+                          "t": "l'inertie",
+                          "d": "tendance a garder l'etat de mouvement"
+                        },
+                        {
+                          "t": "le newton",
+                          "d": "force donnant a 1 kg une acceleration de 1 m/s carre"
+                        },
+                        {
+                          "t": "la quantite de mouvement",
+                          "d": "masse fois vitesse"
+                        },
+                        {
+                          "t": "l'impulsion",
+                          "d": "force fois temps, egale la variation de quantite de mouvement"
+                        }
+                      ],
+                      "examples": [
+                        "Une voiture de 1000 kg accelerant a 2 m/s carre exige une force resultante de 2000 newtons."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-pf-u3",
+                  "name": "Unite 3: Les proprietes de la matiere",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pf-c4",
+                      "title": "Chapitre 4: Proprietes des fluides en mouvement",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "L'hydrodynamique etudie les fluides en mouvement. Un fluide parfait s'ecoule de facon stationnaire, sans viscosite et sans compression; les fluides reels s'en approchent quand les frottements sont faibles. L'equation de continuite dit que ce qui entre doit sortir: le produit de la section par la vitesse reste constant le long d'un tuyau, donc l'eau accelere dans une section etroite et ralentit dans une section large. L'equation de Bernoulli ajoute l'energie: la ou la vitesse est plus grande, la pression est plus faible, ce qui explique la portance des ailes d'avion et pourquoi un jet d'air rapide peut tenir une balle en place. Les lignes de courant visualisent l'ecoulement, et l'ecoulement laminaire en couches regulieres differe de l'ecoulement turbulent avec ses tourbillons, qui gaspille l'energie. Les applications nous entourent: les pulverisateurs, le tube de Venturi qui mesure la vitesse d'ecoulement par la difference de pression, et la trajectoire courbe d'un ballon qui tourne.",
+                      "points": [
+                        "Fluide parfait: stationnaire, non visqueux, incompressible.",
+                        "Continuite: section fois vitesse constante.",
+                        "Bernoulli: plus de vitesse, moins de pression.",
+                        "Laminaire contre turbulent; applications: ailes, Venturi."
+                      ],
+                      "terms": [
+                        {
+                          "t": "l'hydrodynamique",
+                          "d": "etude des fluides en mouvement"
+                        },
+                        {
+                          "t": "l'equation de continuite",
+                          "d": "section fois vitesse constante"
+                        },
+                        {
+                          "t": "le principe de Bernoulli",
+                          "d": "plus grande vitesse, plus faible pression"
+                        },
+                        {
+                          "t": "l'ecoulement turbulent",
+                          "d": "ecoulement avec tourbillons"
+                        }
+                      ],
+                      "examples": [
+                        "Un tuyau d'arrosage retreci a l'embout: par continuite l'eau sort plus vite et par Bernoulli sa pression y baisse."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pf-c5",
+                      "title": "Chapitre 5: Proprietes des fluides au repos",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "L'hydrostatique etudie les fluides au repos. La pression est la force par unite de surface, mesuree en pascals, et dans un liquide elle augmente avec la profondeur: p egale rho g h, donc la pression sur un plongeur croit d'environ une atmosphere tous les dix metres d'eau. Le principe de Pascal dit que la pression appliquee a un fluide confine se transmet egalement dans toutes les directions; la presse hydraulique et les freins de voiture multiplient la force avec un grand et un petit piston. Le principe d'Archimede dit qu'un corps immerge dans un fluide est pousse vers le haut par une force egale au poids du fluide deplace; un corps flotte quand sa densite moyenne est inferieure a celle du fluide et coule quand elle est superieure. La poussee explique les navires d'acier qui flottent, les sous-marins qui reglent leur densite avec des ballasts et les ballons qui montent dans l'air. La tension superficielle, nee de l'attraction moleculaire, laisse les insectes marcher sur l'eau et donne aux gouttes leur forme spherique.",
+                      "points": [
+                        "Pression = force sur surface, le pascal; p = rho g h.",
+                        "Pascal: la pression se transmet egalement; presse hydraulique.",
+                        "Archimede: poussee egale au poids du fluide deplace.",
+                        "Flotter et couler selon la densite; tension superficielle."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la pression",
+                          "d": "force par unite de surface"
+                        },
+                        {
+                          "t": "la poussee",
+                          "d": "force vers le haut egale au poids du fluide deplace"
+                        },
+                        {
+                          "t": "la densite",
+                          "d": "masse par unite de volume"
+                        },
+                        {
+                          "t": "la tension superficielle",
+                          "d": "effet de peau a la surface d'un liquide"
+                        }
+                      ],
+                      "examples": [
+                        "Une presse hydraulique avec des pistons de sections 1 et 100 multiplie la force appliquee par 100."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-pf-u4",
+                  "name": "Unite 4: La chaleur",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pf-c6",
+                      "title": "Chapitre 6: Les lois des gaz",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les lois des gaz relient la pression, le volume et la temperature d'une masse fixe de gaz. La loi de Boyle dit qu'a temperature constante, le produit pression fois volume est constant: comprimer un gaz a la moitie du volume double sa pression. La loi de Charles dit qu'a pression constante, le volume est proportionnel a la temperature absolue en kelvin. La loi de Gay-Lussac dit qu'a volume constant, la pression est proportionnelle a la temperature absolue. Les trois se combinent dans l'equation des gaz parfaits pV sur T constant, ecrite pV = nRT pour n moles avec la constante universelle R. La temperature doit etre en kelvin, dont le zero est le zero absolu, la temperature la plus basse possible, decale de 273 degres par rapport au Celsius. La theorie cinetique explique les lois: les molecules de gaz se deplacent au hasard et percutent les parois, et la pression resulte d'innombrables collisions; chauffer accelere les molecules, donc les collisions deviennent plus fortes et plus frequentes.",
+                      "points": [
+                        "Boyle: pV constant a temperature constante.",
+                        "Charles: V proportionnel a T a pression constante.",
+                        "Gaz parfaits: pV = nRT; temperature en kelvin.",
+                        "Theorie cinetique: pression nee des collisions moleculaires."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la loi de Boyle",
+                          "d": "pV constant a temperature constante"
+                        },
+                        {
+                          "t": "le zero absolu",
+                          "d": "la temperature la plus basse possible, 0 K"
+                        },
+                        {
+                          "t": "le kelvin",
+                          "d": "unite SI de temperature, Celsius plus 273"
+                        },
+                        {
+                          "t": "la theorie cinetique",
+                          "d": "explique les gaz par des molecules en mouvement"
+                        }
+                      ],
+                      "examples": [
+                        "Un gaz de 2 litres a 1 atmosphere comprime a 1 litre a la meme temperature atteint 2 atmospheres selon Boyle."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g11-chem-en",
+              "name": "Chemistry (English) - Grade 11",
+              "icon": "flask",
+              "color": "#065F46",
+              "color2": "#A7F3D0",
+              "topics": [
+                {
+                  "id": "eg-top-g11-cn-c1",
+                  "name": "Chapter 1: Chemical Calculation",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-cn-k1",
+                      "title": "The mole, molar mass and Avogadro's number",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Chemical calculation begins with the mole, the SI unit for the amount of substance. One mole of any substance contains a fixed number of particles, Avogadro's number, about 6.022 times 10 to the 23 atoms, molecules or ions; the mole is the bridge between the microscopic world of particles and the grams we weigh in the laboratory. The molar mass of a substance is the mass of one mole, numerically equal to its atomic or molecular mass expressed in grams: one mole of water, with molecular mass 18, weighs 18 grams and contains Avogadro's number of molecules. From this follow the key conversions: number of moles equals mass divided by molar mass, and number of particles equals moles times Avogadro's number. At standard temperature and pressure, one mole of any gas occupies 22.4 litres, the molar volume, which lets chemists count gas molecules by measuring volume. Percentage composition by mass compares each element's share in a compound, and the empirical and molecular formulas connect: the molecular formula is a whole-number multiple of the empirical formula, found from the ratio of their molar masses.",
+                      "points": [
+                        "The mole: 6.022e23 particles, Avogadro's number.",
+                        "Molar mass: grams per mole, equals atomic or molecular mass.",
+                        "Moles = mass over molar mass; particles = moles times Avogadro.",
+                        "Molar volume 22.4 L at STP; empirical and molecular formulas."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the mole",
+                          "d": "amount containing Avogadro's number of particles"
+                        },
+                        {
+                          "t": "molar mass",
+                          "d": "mass of one mole in grams"
+                        },
+                        {
+                          "t": "molar volume",
+                          "d": "22.4 litres per mole of gas at STP"
+                        },
+                        {
+                          "t": "empirical formula",
+                          "d": "simplest whole-number ratio of atoms"
+                        }
+                      ],
+                      "examples": [
+                        "36 grams of water is 2 moles, containing about 1.2 times 10 to the 24 molecules."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-cn-k2",
+                      "title": "Concentration and molarity in solutions",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Solutions need a precise way to say how much solute is dissolved. Molarity is the number of moles of solute per litre of solution, written mol per litre or M: a 1 M sodium chloride solution contains one mole of salt in every litre of solution. Molarity is calculated by dividing moles by volume in litres, and it guides dilution: when water is added, the moles of solute stay the same while the volume grows, so the product of molarity and volume before dilution equals the product after, M1V1 = M2V2. Concentration can also be expressed in grams per litre, the mass concentration, which converts to molarity through the molar mass. Titration uses these ideas to find an unknown concentration: a solution of known molarity is added gradually until the reaction completes at the equivalence point, and the volumes and the balanced equation reveal the unknown. Careful units and balanced equations turn every chemical calculation into a chain of mole ratios.",
+                      "points": [
+                        "Molarity = moles of solute per litre of solution.",
+                        "Dilution: M1V1 = M2V2, moles stay constant.",
+                        "Mass concentration in grams per litre.",
+                        "Titration finds unknown concentrations at equivalence."
+                      ],
+                      "terms": [
+                        {
+                          "t": "molarity",
+                          "d": "moles of solute per litre of solution"
+                        },
+                        {
+                          "t": "dilution",
+                          "d": "adding solvent to lower concentration"
+                        },
+                        {
+                          "t": "titration",
+                          "d": "measuring an unknown concentration by reaction"
+                        },
+                        {
+                          "t": "equivalence point",
+                          "d": "when the reacting amounts match the equation"
+                        }
+                      ],
+                      "examples": [
+                        "Diluting 100 mL of a 2 M solution to 400 mL gives a 0.5 M solution, since 2 times 100 equals 0.5 times 400."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-cn-c2",
+                  "name": "Chapter 2: Atomic Structure",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-cn-k3",
+                      "title": "Subatomic particles and atomic models",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The atom is built from three subatomic particles: the proton with positive charge, the neutron with no charge, both packed in the tiny central nucleus, and the electron with negative charge, moving around the nucleus. The atomic number Z counts the protons and fixes the element's identity; the mass number A counts protons plus neutrons; isotopes are atoms of the same element with the same Z but different numbers of neutrons, like carbon-12 and carbon-14. Atomic models evolved with the evidence: Dalton pictured indivisible spheres, Thomson found the electron and proposed the plum pudding model, Rutherford's gold foil experiment revealed the nucleus when a few alpha particles bounced back, and Bohr placed electrons in fixed energy levels, explaining the line spectra of hydrogen. The modern quantum model describes electrons in orbitals, regions of probable location, organized in shells and subshells, and the emission spectrum of each element works like a fingerprint because electrons jump between fixed energy levels and release light of exact colors.",
+                      "points": [
+                        "Protons and neutrons in the nucleus; electrons outside.",
+                        "Atomic number Z = protons; mass number A = p + n; isotopes.",
+                        "Models: Dalton, Thomson, Rutherford, Bohr, quantum.",
+                        "Line spectra as element fingerprints from energy levels."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the atomic number",
+                          "d": "number of protons in the nucleus"
+                        },
+                        {
+                          "t": "isotopes",
+                          "d": "same element, different neutron numbers"
+                        },
+                        {
+                          "t": "the nucleus",
+                          "d": "tiny central core with protons and neutrons"
+                        },
+                        {
+                          "t": "the orbital",
+                          "d": "region of probable electron location"
+                        }
+                      ],
+                      "examples": [
+                        "Rutherford's gold foil experiment: most alpha particles passed through, a few bounced back, revealing the nucleus."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-cn-k4",
+                      "title": "Electron configuration and quantum numbers",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Electrons fill the atom according to rules, and the electron configuration records the result. Shells are numbered n = 1, 2, 3 outward from the nucleus, and each shell holds subshells s, p, d, f that take 2, 6, 10 and 14 electrons at most. The Aufbau principle fills orbitals from lowest energy upward: 1s, 2s, 2p, 3s, 3p, 4s, 3d; the Pauli exclusion principle allows at most two electrons per orbital with opposite spins; Hund's rule spreads electrons singly across equal-energy orbitals before pairing. Writing configurations: sodium with 11 electrons is 1s2 2s2 2p6 3s1, and its single outer electron explains its chemical behavior. The electrons in the outermost shell, the valence electrons, control bonding and reactivity: elements with full outer shells, the noble gases, are inert, while those with one or seven valence electrons react eagerly. Four quantum numbers describe each electron: the principal n, the angular l, the magnetic m and the spin, giving every electron in an atom a unique address.",
+                      "points": [
+                        "Shells and subshells s, p, d, f with capacities 2, 6, 10, 14.",
+                        "Aufbau fills low energy first; Pauli: two per orbital; Hund: singly first.",
+                        "Electron configurations, e.g. sodium 1s2 2s2 2p6 3s1.",
+                        "Valence electrons control bonding; four quantum numbers."
+                      ],
+                      "terms": [
+                        {
+                          "t": "electron configuration",
+                          "d": "the arrangement of electrons in orbitals"
+                        },
+                        {
+                          "t": "the Aufbau principle",
+                          "d": "fill orbitals from lowest energy up"
+                        },
+                        {
+                          "t": "valence electrons",
+                          "d": "electrons in the outermost shell"
+                        },
+                        {
+                          "t": "quantum numbers",
+                          "d": "four numbers addressing each electron"
+                        }
+                      ],
+                      "examples": [
+                        "Chlorine, 17 electrons: 1s2 2s2 2p6 3s2 3p5, with seven valence electrons, reacts strongly with sodium."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-cn-c3",
+                  "name": "Chapter 3: The Periodic Table and Classification of Elements",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-cn-k5",
+                      "title": "Organization of the modern periodic table",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The modern periodic table arranges the elements by increasing atomic number, and the arrangement reveals repeating patterns. Horizontal rows are periods; a new period begins when a new electron shell starts filling, so the period number equals the number of occupied shells. Vertical columns are groups; elements in the same group share the number of valence electrons and therefore similar chemical behavior: the alkali metals of group 1 all react violently with water, and the noble gases of group 18 all refuse to react. The table divides into blocks named by the subshell being filled: s-block on the left, p-block on the right, d-block transition metals in the middle and f-block below. Metals occupy the left and centre, giving up electrons and conducting electricity; nonmetals sit on the right, gaining or sharing electrons; metalloids on the staircase line show mixed behavior. Mendeleev predicted undiscovered elements from gaps in his table, a triumph of classification, and today the table predicts properties before experiments confirm them.",
+                      "points": [
+                        "Arranged by atomic number; patterns repeat.",
+                        "Periods = shells; groups = valence electrons.",
+                        "Blocks s, p, d, f; metals, nonmetals, metalloids.",
+                        "Mendeleev predicted missing elements."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the period",
+                          "d": "horizontal row, equals the number of shells"
+                        },
+                        {
+                          "t": "the group",
+                          "d": "vertical column, same valence electrons"
+                        },
+                        {
+                          "t": "the alkali metals",
+                          "d": "group 1, reactive with water"
+                        },
+                        {
+                          "t": "the noble gases",
+                          "d": "group 18, chemically inert"
+                        }
+                      ],
+                      "examples": [
+                        "Sodium and potassium both sit in group 1, both have one valence electron, and both react strongly with water."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-cn-k6",
+                      "title": "Periodic trends across the table",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Properties change in regular trends across periods and down groups, and electron configuration explains them all. Atomic radius decreases across a period because the nuclear charge grows while electrons enter the same shell, pulling them closer; it increases down a group as new shells are added. Ionization energy, the energy needed to remove an electron, rises across a period as the hold tightens and falls down a group as the outer electron sits farther away; metals therefore lose electrons easily on the left. Electronegativity, the pull on bonding electrons, increases across a period and decreases down a group, peaking at fluorine, the most electronegative element. Metallic character grows down a group and toward the left of a period, so the most metallic elements sit at the bottom left and the most nonmetallic at the top right. These trends let chemists predict reactivity, the type of bond an element will form, and the acidity of its oxides before touching a test tube.",
+                      "points": [
+                        "Atomic radius: smaller across a period, larger down a group.",
+                        "Ionization energy: up across a period, down a group.",
+                        "Electronegativity peaks at fluorine.",
+                        "Metallic character grows to the bottom left."
+                      ],
+                      "terms": [
+                        {
+                          "t": "atomic radius",
+                          "d": "size of an atom, set by its shells"
+                        },
+                        {
+                          "t": "ionization energy",
+                          "d": "energy to remove an electron"
+                        },
+                        {
+                          "t": "electronegativity",
+                          "d": "pull on bonding electrons"
+                        },
+                        {
+                          "t": "metallic character",
+                          "d": "tendency to lose electrons"
+                        }
+                      ],
+                      "examples": [
+                        "Lithium, sodium and potassium react more violently with water down the group as ionization energy falls."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g11-chem-fr",
+              "name": "Chimie (francais) - Grade 11",
+              "icon": "flask",
+              "color": "#065F46",
+              "color2": "#6EE7B7",
+              "topics": [
+                {
+                  "id": "eg-top-g11-cf-c1",
+                  "name": "Chapitre 1: Le calcul chimique",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-cf-k1",
+                      "title": "La mole, la masse molaire et le nombre d'Avogadro",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Le calcul chimique commence avec la mole, l'unite SI de la quantite de matiere. Une mole de toute substance contient un nombre fixe de particules, le nombre d'Avogadro, environ 6,022 fois 10 puissance 23 atomes, molecules ou ions; la mole est le pont entre le monde microscopique des particules et les grammes que l'on pese au laboratoire. La masse molaire d'une substance est la masse d'une mole, numeriquement egale a sa masse atomique ou moleculaire exprimee en grammes: une mole d'eau, de masse moleculaire 18, pese 18 grammes et contient le nombre d'Avogadro de molecules. De la decoulent les conversions cles: le nombre de moles egale la masse divisee par la masse molaire, et le nombre de particules egale les moles fois le nombre d'Avogadro. Dans les conditions normales, une mole de tout gaz occupe 22,4 litres, le volume molaire, ce qui permet de compter les molecules de gaz en mesurant le volume. Le pourcentage massique compare la part de chaque element dans un compose, et les formules brute et moleculaire se relient: la formule moleculaire est un multiple entier de la formule brute.",
+                      "points": [
+                        "La mole: 6,022e23 particules, le nombre d'Avogadro.",
+                        "Masse molaire: grammes par mole.",
+                        "Moles = masse sur masse molaire.",
+                        "Volume molaire 22,4 L; formules brute et moleculaire."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la mole",
+                          "d": "quantite contenant le nombre d'Avogadro de particules"
+                        },
+                        {
+                          "t": "la masse molaire",
+                          "d": "masse d'une mole en grammes"
+                        },
+                        {
+                          "t": "le volume molaire",
+                          "d": "22,4 litres par mole de gaz aux conditions normales"
+                        },
+                        {
+                          "t": "la formule brute",
+                          "d": "plus simple rapport entier des atomes"
+                        }
+                      ],
+                      "examples": [
+                        "36 grammes d'eau font 2 moles, soit environ 1,2 fois 10 puissance 24 molecules."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-cf-k2",
+                      "title": "La concentration et la molarite des solutions",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les solutions exigent une facon precise de dire combien de solute est dissous. La molarite est le nombre de moles de solute par litre de solution, notee mol par litre ou M: une solution 1 M de chlorure de sodium contient une mole de sel dans chaque litre de solution. La molarite se calcule en divisant les moles par le volume en litres, et elle guide la dilution: quand on ajoute de l'eau, les moles de solute restent les memes tandis que le volume croit, donc le produit molarite fois volume avant dilution egale le produit apres, M1V1 = M2V2. La concentration peut aussi s'exprimer en grammes par litre, la concentration massique, qui se convertit en molarite par la masse molaire. Le titrage utilise ces idees pour trouver une concentration inconnue: une solution de molarite connue est ajoutee progressivement jusqu'a ce que la reaction s'acheve au point d'equivalence, et les volumes avec l'equation equilibree revelent l'inconnue. Des unites soigneuses et des equations equilibrees transforment tout calcul chimique en chaine de rapports de moles.",
+                      "points": [
+                        "Molarite = moles de solute par litre de solution.",
+                        "Dilution: M1V1 = M2V2, les moles restent constantes.",
+                        "Concentration massique en grammes par litre.",
+                        "Le titrage trouve les concentrations inconnues."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la molarite",
+                          "d": "moles de solute par litre de solution"
+                        },
+                        {
+                          "t": "la dilution",
+                          "d": "ajouter du solvant pour baisser la concentration"
+                        },
+                        {
+                          "t": "le titrage",
+                          "d": "mesurer une concentration inconnue par reaction"
+                        },
+                        {
+                          "t": "le point d'equivalence",
+                          "d": "quand les quantites correspondent a l'equation"
+                        }
+                      ],
+                      "examples": [
+                        "Diluer 100 mL d'une solution 2 M jusqu'a 400 mL donne une solution 0,5 M, car 2 fois 100 egale 0,5 fois 400."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-cf-c2",
+                  "name": "Chapitre 2: La structure de l'atome",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-cf-k3",
+                      "title": "Les particules subatomiques et les modeles atomiques",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "L'atome est construit de trois particules subatomiques: le proton de charge positive, le neutron sans charge, tous deux serres dans le minuscule noyau central, et l'electron de charge negative, qui se deplace autour du noyau. Le numero atomique Z compte les protons et fixe l'identite de l'element; le nombre de masse A compte protons plus neutrons; les isotopes sont des atomes du meme element avec le meme Z mais des nombres de neutrons differents, comme le carbone-12 et le carbone-14. Les modeles atomiques ont evolue avec les preuves: Dalton imaginait des spheres indivisibles, Thomson a trouve l'electron, l'experience de la feuille d'or de Rutherford a revele le noyau quand quelques particules alpha ont rebondi, et Bohr a place les electrons sur des niveaux d'energie fixes, expliquant les spectres de raies de l'hydrogene. Le modele quantique moderne decrit les electrons dans des orbitales, regions de localisation probable, et le spectre d'emission de chaque element fonctionne comme une empreinte digitale car les electrons sautent entre des niveaux fixes et emettent une lumiere de couleurs exactes.",
+                      "points": [
+                        "Protons et neutrons dans le noyau; electrons a l'exterieur.",
+                        "Numero atomique Z = protons; A = p + n; isotopes.",
+                        "Modeles: Dalton, Thomson, Rutherford, Bohr, quantique.",
+                        "Spectres de raies comme empreintes des elements."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le numero atomique",
+                          "d": "nombre de protons dans le noyau"
+                        },
+                        {
+                          "t": "les isotopes",
+                          "d": "meme element, nombres de neutrons differents"
+                        },
+                        {
+                          "t": "le noyau",
+                          "d": "minuscule coeur central avec protons et neutrons"
+                        },
+                        {
+                          "t": "l'orbitale",
+                          "d": "region de localisation probable de l'electron"
+                        }
+                      ],
+                      "examples": [
+                        "L'experience de la feuille d'or de Rutherford: la plupart des particules alpha passent, quelques-unes rebondissent, revelant le noyau."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-cf-k4",
+                      "title": "La configuration electronique et les nombres quantiques",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les electrons remplissent l'atome selon des regles, et la configuration electronique enregistre le resultat. Les couches sont numerotees n = 1, 2, 3 vers l'exterieur du noyau, et chaque couche contient des sous-couches s, p, d, f qui acceptent au maximum 2, 6, 10 et 14 electrons. Le principe d'Aufbau remplit les orbitales de la plus basse energie vers le haut: 1s, 2s, 2p, 3s, 3p, 4s, 3d; le principe d'exclusion de Pauli autorise au plus deux electrons par orbitale avec des spins opposes; la regle de Hund repartit les electrons un par un sur les orbitales de meme energie avant l'appariement. Ecrire les configurations: le sodium avec 11 electrons est 1s2 2s2 2p6 3s1, et son unique electron externe explique son comportement chimique. Les electrons de la couche la plus externe, les electrons de valence, controlent la liaison et la reactivite: les elements a couche complete, les gaz nobles, sont inertes, tandis que ceux avec un ou sept electrons de valence reagissent avec ardeur. Quatre nombres quantiques decrivent chaque electron: le principal n, l'azimutal l, le magnetique m et le spin, donnant a chaque electron d'un atome une adresse unique.",
+                      "points": [
+                        "Couches et sous-couches s, p, d, f de capacites 2, 6, 10, 14.",
+                        "Aufbau remplit du bas vers le haut; Pauli: deux par orbitale; Hund: un par un d'abord.",
+                        "Configurations, par exemple sodium 1s2 2s2 2p6 3s1.",
+                        "Electrons de valence et liaisons; quatre nombres quantiques."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la configuration electronique",
+                          "d": "l'arrangement des electrons dans les orbitales"
+                        },
+                        {
+                          "t": "le principe d'Aufbau",
+                          "d": "remplir les orbitales de la plus basse energie"
+                        },
+                        {
+                          "t": "les electrons de valence",
+                          "d": "electrons de la couche la plus externe"
+                        },
+                        {
+                          "t": "les nombres quantiques",
+                          "d": "quatre nombres adressant chaque electron"
+                        }
+                      ],
+                      "examples": [
+                        "Le chlore, 17 electrons: 1s2 2s2 2p6 3s2 3p5, avec sept electrons de valence, reagit fortement avec le sodium."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-cf-c3",
+                  "name": "Chapitre 3: Le tableau periodique et la classification des elements",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-cf-k5",
+                      "title": "L'organisation du tableau periodique moderne",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Le tableau periodique moderne range les elements par numero atomique croissant, et l'arrangement revele des motifs repetitifs. Les lignes horizontales sont les periodes; une nouvelle periode commence quand une nouvelle couche electronique commence a se remplir, donc le numero de la periode egale le nombre de couches occupees. Les colonnes verticales sont les groupes; les elements d'un meme groupe partagent le nombre d'electrons de valence et donc un comportement chimique semblable: les metaux alcalins du groupe 1 reagissent tous violemment avec l'eau, et les gaz nobles du groupe 18 refusent tous de reagir. Le tableau se divise en blocs nommes d'apres la sous-couche en cours de remplissage: bloc s a gauche, bloc p a droite, bloc d des metaux de transition au centre et bloc f en bas. Les metaux occupent la gauche et le centre, cedant des electrons et conduisant l'electricite; les non-metaux sont a droite, gagnant ou partageant des electrons; les metalloides sur la ligne en escalier montrent un comportement mixte. Mendeleiev a predit des elements inconnus a partir des cases vides de son tableau, un triomphe de la classification.",
+                      "points": [
+                        "Rangement par numero atomique; motifs repetitifs.",
+                        "Periodes = couches; groupes = electrons de valence.",
+                        "Blocs s, p, d, f; metaux, non-metaux, metalloides.",
+                        "Mendeleiev a predit les elements manquants."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la periode",
+                          "d": "ligne horizontale, egale au nombre de couches"
+                        },
+                        {
+                          "t": "le groupe",
+                          "d": "colonne verticale, memes electrons de valence"
+                        },
+                        {
+                          "t": "les metaux alcalins",
+                          "d": "groupe 1, reactifs avec l'eau"
+                        },
+                        {
+                          "t": "les gaz nobles",
+                          "d": "groupe 18, chimiquement inertes"
+                        }
+                      ],
+                      "examples": [
+                        "Le sodium et le potassium sont dans le groupe 1, ont un electron de valence et reagissent fortement avec l'eau."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-cf-k6",
+                      "title": "Les tendances periodiques dans le tableau",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les proprietes changent selon des tendances regulieres le long des periodes et des groupes, et la configuration electronique les explique toutes. Le rayon atomique diminue le long d'une periode car la charge nucleaire croit tandis que les electrons entrent dans la meme couche, les attirant plus pres; il augmente en descendant un groupe avec l'ajout de nouvelles couches. L'energie d'ionisation, l'energie necessaire pour arracher un electron, monte le long d'une periode quand l'attraction se resserre et descend dans un groupe quand l'electron externe est plus loin; les metaux a gauche perdent donc facilement des electrons. L'electronegativite, l'attraction sur les electrons de liaison, augmente le long d'une periode et diminue dans un groupe, avec un sommet au fluor, l'element le plus electronegatif. Le caractere metallique croit en descendant un groupe et vers la gauche d'une periode, donc les elements les plus metalliques sont en bas a gauche et les plus non-metalliques en haut a droite. Ces tendances permettent de predire la reactivite, le type de liaison et l'acidite des oxydes avant de toucher un tube a essai.",
+                      "points": [
+                        "Rayon atomique: diminue sur une periode, augmente dans un groupe.",
+                        "Energie d'ionisation: monte sur une periode, descend dans un groupe.",
+                        "Electronegativite maximale au fluor.",
+                        "Caractere metallique vers le bas a gauche."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le rayon atomique",
+                          "d": "taille d'un atome, fixee par ses couches"
+                        },
+                        {
+                          "t": "l'energie d'ionisation",
+                          "d": "energie pour arracher un electron"
+                        },
+                        {
+                          "t": "l'electronegativite",
+                          "d": "attraction sur les electrons de liaison"
+                        },
+                        {
+                          "t": "le caractere metallique",
+                          "d": "tendance a perdre des electrons"
+                        }
+                      ],
+                      "examples": [
+                        "Lithium, sodium et potassium reagissent de plus en plus violemment avec l'eau en descendant le groupe."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
