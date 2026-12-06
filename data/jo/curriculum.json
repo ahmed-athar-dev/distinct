@@ -158438,6 +158438,304 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "jo-subj-g4-eng",
+              "name": "اللغة الإنجليزية - الصف الرابع",
+              "icon": "message-circle",
+              "color": "#0ea5e9",
+              "topics": [
+                {
+                  "id": "jo-top-en4-welcome",
+                  "name": "Welcome: New neighbours",
+                  "lessons": [
+                    {
+                      "id": "jo-les-en4-w-countries",
+                      "title": "Welcome: Countries and nationalities",
+                      "minutes": 20,
+                      "requires": [],
+                      "summary": "Hamed and his family are the new neighbours. In Lesson 1 we meet them and learn countries and nationalities. Hamed asks: Where are you from? Katy answers: I am from the United Kingdom. I am British. Hamed says: I am from Aqaba. I am Jordanian. Countries: Egypt, Jordan, Qatar, Spain, the United Kingdom, the United Arab Emirates. Nationalities: Egyptian, Jordanian, Qatari, Spanish, British, Emirati. The country is مكان البلد and the nationality tells who a person is: Qatar becomes Qatari. To ask about a person we say: Where is she from? and we answer: She is from the United Kingdom. She is British. We also learn to say our age: I am eight. Katy is nine. How old are you?",
+                      "points": [
+                        "Where are you from? I am from Jordan.",
+                        "I am Jordanian: nationality.",
+                        "Countries: Egypt, Jordan, Qatar, Spain, the UK, the UAE.",
+                        "Nationalities: Egyptian, Jordanian, Qatari, Spanish, British, Emirati."
+                      ],
+                      "terms": [
+                        {
+                          "t": "country",
+                          "d": "بلد: Jordan, Egypt"
+                        },
+                        {
+                          "t": "nationality",
+                          "d": "جنسية: Jordanian, Egyptian"
+                        },
+                        {
+                          "t": "neighbour",
+                          "d": "جار"
+                        },
+                        {
+                          "t": "from",
+                          "d": "من: I am from Aqaba"
+                        }
+                      ],
+                      "examples": [
+                        "Mona asked: Where are you from? Sam said: I am from Spain. I am Spanish."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-nccd-g4-en-s1"
+                      ]
+                    },
+                    {
+                      "id": "jo-les-en4-w-hobbies",
+                      "title": "Welcome: Hobbies",
+                      "minutes": 20,
+                      "requires": [
+                        "jo-les-en4-w-countries"
+                      ],
+                      "summary": "Lesson 2 is about hobbies. Hamed likes canoeing, going shopping with his dad, playing football, playing basketball, playing table tennis, reading and swimming. He does not like tennis. To talk about hobbies we say: I like playing football. I do not like reading. We use like + verb + ing: I like swimming. He likes swimming, too! We use does not for he and she: She does not like tennis. A friend says: Me, too! when he likes the same thing. Look at Katy and Millie room: Katy likes animals and playing football, Millie likes arts and crafts, reading and playing video games. Ask your partner: What do you like doing? I like reading. What do you not like doing? I do not like building machines.",
+                      "points": [
+                        "Hobbies: canoeing, swimming, reading, playing football.",
+                        "I like + verb + ing.",
+                        "He/She likes ...; I do not like ...",
+                        "Me, too! = أنا أيضا."
+                      ],
+                      "terms": [
+                        {
+                          "t": "hobby",
+                          "d": "هواية"
+                        },
+                        {
+                          "t": "canoeing",
+                          "d": "التجديف بالقارب"
+                        },
+                        {
+                          "t": "I like swimming",
+                          "d": "أحب السباحة"
+                        },
+                        {
+                          "t": "Me, too!",
+                          "d": "وأنا أيضا"
+                        }
+                      ],
+                      "examples": [
+                        "Hamed likes canoeing and swimming. He does not like tennis."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-nccd-g4-en-s1"
+                      ]
+                    },
+                    {
+                      "id": "jo-les-en4-w-numbers",
+                      "title": "Welcome: Numbers 1 to 100",
+                      "minutes": 20,
+                      "requires": [
+                        "jo-les-en4-w-hobbies"
+                      ],
+                      "summary": "Lesson 3 teaches numbers to one hundred. Count from one to ten: one, two, three, four, five, six, seven, eight, nine, ten. Count from eleven to twenty: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty. Count in tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. For the numbers between the tens we write the tens word, a hyphen, and the one: twenty-one, twenty-two, twenty-eight, twenty-nine. Maths words: plus is +, minus is -, equals is =. Thirty plus five minus seven equals twenty-eight. We can write riddles: What number is it? It is twenty-eight.",
+                      "points": [
+                        "Count 1 to 100.",
+                        "Tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.",
+                        "Use a hyphen: twenty-one.",
+                        "plus, minus, equals."
+                      ],
+                      "terms": [
+                        {
+                          "t": "plus",
+                          "d": "زائد: +"
+                        },
+                        {
+                          "t": "minus",
+                          "d": "ناقص: -"
+                        },
+                        {
+                          "t": "equals",
+                          "d": "يساوي: ="
+                        },
+                        {
+                          "t": "hundred",
+                          "d": "مئة"
+                        }
+                      ],
+                      "examples": [
+                        "Count: twenty, thirty, forty. Twenty plus ten equals thirty."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-nccd-g4-en-s1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "jo-top-en4-u1",
+                  "name": "Unit 1: New school",
+                  "lessons": [
+                    {
+                      "id": "jo-les-en4-u1-vocab",
+                      "title": "Unit 1 New school: School words",
+                      "minutes": 20,
+                      "requires": [
+                        "jo-les-en4-w-numbers"
+                      ],
+                      "summary": "Unit 1 is about school. School subjects: Arabic, Art, Digital Skills, English, Islamic Studies, Maths, PE, Science, Social Studies. People and places in school: headteacher, school nurse, science lab. We can sort the words into subjects, people and places. Maths, Science and Art are subjects. The headteacher and the school nurse are people. The science lab is a place. To talk about favourite subjects we say: What is your favourite subject? My favourite subject is English. I like Maths and Digital Skills, but English is my favourite subject. Laila likes Maths and Digital Skills. Her favourite subject is English.",
+                      "points": [
+                        "School subjects: Maths, Science, Arabic, English, Art, PE, Digital Skills.",
+                        "People: headteacher, school nurse.",
+                        "Places: science lab, school office.",
+                        "My favourite subject is ..."
+                      ],
+                      "terms": [
+                        {
+                          "t": "subject",
+                          "d": "مادة دراسية"
+                        },
+                        {
+                          "t": "headteacher",
+                          "d": "مدير المدرسة"
+                        },
+                        {
+                          "t": "school nurse",
+                          "d": "ممرضة المدرسة"
+                        },
+                        {
+                          "t": "science lab",
+                          "d": "مختبر العلوم"
+                        }
+                      ],
+                      "examples": [
+                        "Laila likes Maths. Her favourite subject is English."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-nccd-g4-en-s1"
+                      ]
+                    },
+                    {
+                      "id": "jo-les-en4-u1-story",
+                      "title": "Unit 1 Story: Hamed at his new school",
+                      "minutes": 20,
+                      "requires": [
+                        "jo-les-en4-u1-vocab"
+                      ],
+                      "summary": "Hamed starts a new school. He is a little nervous, but his friend Jamal shows him around. First Hamed goes to the school office. Then Jamal shows the science lab: We have Science at 10 o'clock on Mondays and Wednesdays. Science is my favourite subject! They meet the headteacher, Mr Ahmed. They see the Art room: We have Art there once a week. The teacher says: Everybody, this is Hamed. He is from Aqaba and it is his first day today at Amman Primary School. Then there is a loud noise. It is the Digital Skills classroom! Later that day everybody meets Bo, the robot, but he has a problem. The correct order of the story: Hamed arrives at school. Hamed meets the headteacher. Jamal shows Hamed the school. Hamed meets his new class. There is a loud noise. Everyone meets Bo. We can retell a story with First, Then, Later.",
+                      "points": [
+                        "Hamed arrives at a new school.",
+                        "Jamal shows him the school office, science lab and Art room.",
+                        "There is a loud noise in the Digital Skills room.",
+                        "Retell with First, Then, Later."
+                      ],
+                      "terms": [
+                        {
+                          "t": "nervous",
+                          "d": "متوتر"
+                        },
+                        {
+                          "t": "show around",
+                          "d": "يعرّف على المكان"
+                        },
+                        {
+                          "t": "loud noise",
+                          "d": "صوت عال"
+                        },
+                        {
+                          "t": "retell",
+                          "d": "يعيد رواية القصة"
+                        }
+                      ],
+                      "examples": [
+                        "First Hamed arrives. Then he meets the headteacher. Later everyone meets Bo."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-nccd-g4-en-s1"
+                      ]
+                    },
+                    {
+                      "id": "jo-les-en4-u1-timetable",
+                      "title": "Unit 1 Grammar: Present simple, dates and times",
+                      "minutes": 20,
+                      "requires": [
+                        "jo-les-en4-u1-story"
+                      ],
+                      "summary": "We use the present simple with days and times. I have Science at 11 o'clock. Amani does not have PE on Wednesdays. When do we have Maths? We have Maths on Tuesdays at 11 o'clock. We use on with days: on Mondays, on Tuesdays. We use at with clock times: at 11 o'clock, at half past twelve. Negative with he or she: does not have. Negative with I, you, we, they: do not have. Questions: When do you have Science? When does she have Art? Read Hamed timetable: 8-9 Maths, 9-9.30 Science, 9.30-10.30 break, 10.30-11.30 Islamic Studies, 11.30-12.30 PE, 12.30-1 break, 1-2 English, 4.30 after school swimming lesson. So Hamed has Maths at eight o'clock on Mondays. At half past twelve he has a break. On Mondays at half past four he goes swimming.",
+                      "points": [
+                        "on + day; at + time.",
+                        "I have Science at 11 o'clock.",
+                        "She does not have PE on Wednesdays.",
+                        "When do we have Maths?"
+                      ],
+                      "terms": [
+                        {
+                          "t": "timetable",
+                          "d": "جدول الحصص"
+                        },
+                        {
+                          "t": "on",
+                          "d": "تستخدم مع الأيام"
+                        },
+                        {
+                          "t": "at",
+                          "d": "تستخدم مع الساعة"
+                        },
+                        {
+                          "t": "half past",
+                          "d": "والنصف"
+                        }
+                      ],
+                      "examples": [
+                        "We have Maths on Tuesdays at 11 o'clock. Amani does not have PE on Wednesdays."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-nccd-g4-en-s1"
+                      ]
+                    },
+                    {
+                      "id": "jo-les-en4-u1-frequency",
+                      "title": "Unit 1: Adverbs of frequency",
+                      "minutes": 20,
+                      "requires": [
+                        "jo-les-en4-u1-timetable"
+                      ],
+                      "summary": "Adverbs of frequency tell us how often we do something. always means every day or all the time; often means many times; sometimes means a few times; never means not at all. Adverbial phrases: every day, once a week, twice a week, three times a week, at the weekend. Rory is very busy. He plays tennis twice a week. He plays basketball every day. He goes swimming three times a week. He never comes out to play! Sentences: I do my homework every day. She is always busy. She always eats fish for lunch. Position: the adverb goes after the verb to be (She is always busy) and before other verbs (She always eats fish). Ask and answer: What do you do every day? I do my homework every day. What do you never do? I never play golf.",
+                      "points": [
+                        "always, often, sometimes, never.",
+                        "every day, once a week, twice a week, three times a week.",
+                        "After to be: She is always busy.",
+                        "Before other verbs: She always eats fish."
+                      ],
+                      "terms": [
+                        {
+                          "t": "always",
+                          "d": "دائما"
+                        },
+                        {
+                          "t": "often",
+                          "d": "غالبا"
+                        },
+                        {
+                          "t": "sometimes",
+                          "d": "أحيانا"
+                        },
+                        {
+                          "t": "never",
+                          "d": "أبدا"
+                        }
+                      ],
+                      "examples": [
+                        "Rory plays tennis twice a week and he never comes out to play."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-nccd-g4-en-s1"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
