@@ -811223,6 +811223,274 @@
           "difficulty": 2
         }
       ]
+    },
+    {
+      "id": "q-es-m6-pctcmp",
+      "lessonId": "jo-les-m6-pctcmp",
+      "topicId": "jo-top-m6-pctof",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: مقارنة الكسور والنسب المئوية",
+      "questions": [
+        {
+          "id": "j948m6a1",
+          "type": "mcq",
+          "body": "أيهما أكبر: 0.14 أم 9%؟",
+          "choices": [
+            "0.14",
+            "9%",
+            "لا يمكن",
+            "متساويان"
+          ],
+          "answer": 0,
+          "explain": "9% = 0.09.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6a2",
+          "type": "mcq",
+          "body": "اكتب 1/20 نسبة مئوية:",
+          "choices": [
+            "5%",
+            "1%",
+            "20%",
+            "50%"
+          ],
+          "answer": 0,
+          "explain": "1/20 = 5/100.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6a3",
+          "type": "mcq",
+          "body": "اكتب 0.3 نسبة مئوية:",
+          "choices": [
+            "300%",
+            "30%",
+            "0.3%",
+            "3%"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 30%. 0.30.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6a4",
+          "type": "mcq",
+          "body": "ضع علامة: 50% ... 3/6",
+          "choices": [
+            "لا يمكن",
+            "=",
+            ">",
+            "<"
+          ],
+          "answer": 1,
+          "explain": "3/6 = 1/2 = 50%.",
+          "difficulty": 2
+        },
+        {
+          "id": "j948m6a5",
+          "type": "mcq",
+          "body": "ضع علامة: 25/100 ... 30%",
+          "choices": [
+            "لا يمكن",
+            "=",
+            "<",
+            ">"
+          ],
+          "answer": 2,
+          "explain": "25% أقل من 30%.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6a6",
+          "type": "mcq",
+          "body": "ضع علامة: 3/20 ... 12%",
+          "choices": [
+            ">",
+            "<",
+            "=",
+            "لا يمكن"
+          ],
+          "answer": 0,
+          "explain": "3/20 = 15%.",
+          "difficulty": 2
+        },
+        {
+          "id": "j948m6a7",
+          "type": "mcq",
+          "body": "أي الأعداد الآتية الأكبر: 0.5، 45%، 2/5؟",
+          "choices": [
+            "متساوية",
+            "45%",
+            "0.5",
+            "2/5"
+          ],
+          "answer": 2,
+          "explain": "50% و 45% و 40%.",
+          "difficulty": 2
+        },
+        {
+          "id": "j948m6a8",
+          "type": "tf",
+          "body": "0.07 أكبر من 8%.",
+          "answer": false,
+          "explain": "0.07 = 7% وهي أقل من 8%.",
+          "difficulty": 2
+        },
+        {
+          "id": "j948m6a9",
+          "type": "tf",
+          "body": "3/4 = 75%.",
+          "answer": true,
+          "explain": "75/100 وهي نسبة مئوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6a10",
+          "type": "written",
+          "body": "قارن بين 2/25 و 9% مبينا الخطوات.",
+          "modelAnswer": "2/25 = 8/100 = 8%، و 8% < 9%.",
+          "explain": "نحول إلى نسبة مئوية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-pctof",
+      "lessonId": "jo-les-m6-pctof",
+      "topicId": "jo-top-m6-pctof",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: النسبة المئوية من عدد",
+      "questions": [
+        {
+          "id": "j948m6b1",
+          "type": "mcq",
+          "body": "ما 20% من 80؟",
+          "choices": [
+            "16",
+            "20",
+            "160",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 16. 0.2 × 80.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6b2",
+          "type": "mcq",
+          "body": "ما 12% من 50؟",
+          "choices": [
+            "6",
+            "0.6",
+            "60",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "0.12 × 50.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6b3",
+          "type": "mcq",
+          "body": "ما 10% من 7500؟",
+          "choices": [
+            "750",
+            "7500",
+            "75000",
+            "75"
+          ],
+          "answer": 0,
+          "explain": "نقسم على 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6b4",
+          "type": "mcq",
+          "body": "ما 50% من 880 km؟",
+          "choices": [
+            "880 km",
+            "440 km",
+            "44 km",
+            "88 km"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 440 km. النصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6b5",
+          "type": "mcq",
+          "body": "ما 15% من 1600؟",
+          "choices": [
+            "24",
+            "240",
+            "320",
+            "160"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 240. 160 + 80.",
+          "difficulty": 2
+        },
+        {
+          "id": "j948m6b6",
+          "type": "mcq",
+          "body": "ما 25% من 20 cm؟",
+          "choices": [
+            "25 cm",
+            "10 cm",
+            "2 cm",
+            "5 cm"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 5 cm. الربع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6b7",
+          "type": "mcq",
+          "body": "خصم 15% على غرفة ثمنها 900 دينار. ما قيمة الخصم؟",
+          "choices": [
+            "15 دينارا",
+            "90 دينارا",
+            "135 دينارا",
+            "765 دينارا"
+          ],
+          "answer": 2,
+          "explain": "0.15 × 900.",
+          "difficulty": 2
+        },
+        {
+          "id": "j948m6b8",
+          "type": "mcq",
+          "body": "ما الثمن بعد الخصم في السؤال السابق؟",
+          "choices": [
+            "900 دينار",
+            "1035 دينارا",
+            "765 دينارا",
+            "135 دينارا"
+          ],
+          "answer": 2,
+          "explain": "900 - 135.",
+          "difficulty": 2
+        },
+        {
+          "id": "j948m6b9",
+          "type": "tf",
+          "body": "20% من 80 تساوي 16.",
+          "answer": true,
+          "explain": "0.2 × 80 = 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "j948m6b10",
+          "type": "written",
+          "body": "سعر حاسوب 400 دينار وعليه خصم 25%. جد الثمن بعد الخصم.",
+          "modelAnswer": "الخصم 100 دينار، فالثمن 400 - 100 = 300 دينار.",
+          "explain": "احسب الخصم ثم اطرحه.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
