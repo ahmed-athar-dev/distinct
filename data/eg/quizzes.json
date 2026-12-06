@@ -146963,6 +146963,832 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-pr-p1",
+      "lessonId": "eg-les-g12-pr-p1",
+      "topicId": "eg-top-g12-pr-a1",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Formule du binôme pour une puissance entière positive",
+      "questions": [
+        {
+          "id": "p1q1",
+          "type": "mcq",
+          "body": "Le développement de (a + b)^n a combien de termes ?",
+          "choices": [
+            "n - 1",
+            "n + 1",
+            "n",
+            "2n"
+          ],
+          "answer": 1,
+          "explain": "r va de 0 à n.",
+          "difficulty": 1
+        },
+        {
+          "id": "p1q2",
+          "type": "mcq",
+          "body": "nCr égale :",
+          "choices": [
+            "nC(r + 1)",
+            "n - r",
+            "n fois r",
+            "nC(n - r)"
+          ],
+          "answer": 3,
+          "explain": "Symétrie des coefficients.",
+          "difficulty": 2
+        },
+        {
+          "id": "p1q3",
+          "type": "tf",
+          "body": "La somme des coefficients de (1 + x)^n vaut 2^n.",
+          "answer": true,
+          "explain": "On prend x égal à 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "p1q4",
+          "type": "mcq",
+          "body": "Le coefficient de x^2 dans (1 + x)^4 est :",
+          "choices": [
+            "8",
+            "2",
+            "6",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "Le coefficient est 4C2 = 6.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p2",
+      "lessonId": "eg-les-g12-pr-p2",
+      "topicId": "eg-top-g12-pr-a1",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Le terme général et le rapport de termes consécutifs",
+      "questions": [
+        {
+          "id": "p2q1",
+          "type": "mcq",
+          "body": "Dans le terme général T(r+1), le premier terme correspond à :",
+          "choices": [
+            "r = n",
+            "r = 1",
+            "r = 0",
+            "r = -1"
+          ],
+          "answer": 2,
+          "explain": "Le compte commence à r = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "p2q2",
+          "type": "mcq",
+          "body": "Un développement avec n impair a combien de termes du milieu ?",
+          "choices": [
+            "aucun",
+            "un",
+            "deux",
+            "trois"
+          ],
+          "answer": 2,
+          "explain": "n + 1 est pair.",
+          "difficulty": 2
+        },
+        {
+          "id": "p2q3",
+          "type": "tf",
+          "body": "Un terme indépendant de x a x à la puissance zéro.",
+          "answer": true,
+          "explain": "Définition.",
+          "difficulty": 1
+        },
+        {
+          "id": "p2q4",
+          "type": "mcq",
+          "body": "Le rapport T(r+2)/T(r+1) contient le facteur :",
+          "choices": [
+            "(n - r)/(r + 1)",
+            "n r",
+            "(r + 1)/(n - r)",
+            "n/r"
+          ],
+          "answer": 0,
+          "explain": "Rapport des coefficients.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p3",
+      "lessonId": "eg-les-g12-pr-p3",
+      "topicId": "eg-top-g12-pr-a2",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: La forme trigonométrique d'un nombre complexe",
+      "questions": [
+        {
+          "id": "p3q1",
+          "type": "mcq",
+          "body": "Le module de 3 + 4i est :",
+          "choices": [
+            "7",
+            "5",
+            "25",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "Racine de 9 + 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "p3q2",
+          "type": "mcq",
+          "body": "Quand on multiplie des nombres complexes, les arguments sont :",
+          "choices": [
+            "divisés",
+            "multipliés",
+            "additionnés",
+            "soustraits"
+          ],
+          "answer": 2,
+          "explain": "Règle des produits.",
+          "difficulty": 2
+        },
+        {
+          "id": "p3q3",
+          "type": "tf",
+          "body": "Le conjugué de z a l'argument opposé.",
+          "answer": true,
+          "explain": "Symétrie par rapport à l'axe réel.",
+          "difficulty": 1
+        },
+        {
+          "id": "p3q4",
+          "type": "mcq",
+          "body": "L'argument du nombre i est :",
+          "choices": [
+            "0",
+            "pi/2",
+            "pi",
+            "pi/4"
+          ],
+          "answer": 1,
+          "explain": "Il est sur l'axe imaginaire positif.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p4",
+      "lessonId": "eg-les-g12-pr-p4",
+      "topicId": "eg-top-g12-pr-a2",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Le théorème de Moivre et les racines cubiques de l'unité",
+      "questions": [
+        {
+          "id": "p4q1",
+          "type": "mcq",
+          "body": "Le théorème de Moivre donne (cos t + i sin t)^n =",
+          "choices": [
+            "cos t + n sin t",
+            "cos nt seulement",
+            "n cos t + n i sin t",
+            "cos nt + i sin nt"
+          ],
+          "answer": 3,
+          "explain": "Énoncé du théorème.",
+          "difficulty": 1
+        },
+        {
+          "id": "p4q2",
+          "type": "mcq",
+          "body": "La somme 1 + w + w^2 des racines cubiques de l'unité vaut :",
+          "choices": [
+            "3",
+            "1",
+            "0",
+            "-1"
+          ],
+          "answer": 2,
+          "explain": "Propriété des racines de l'unité.",
+          "difficulty": 2
+        },
+        {
+          "id": "p4q3",
+          "type": "tf",
+          "body": "Les racines n-ièmes d'un nombre complexe sont régulièrement réparties sur un cercle.",
+          "answer": true,
+          "explain": "Pas angulaire de 2 pi / n.",
+          "difficulty": 1
+        },
+        {
+          "id": "p4q4",
+          "type": "mcq",
+          "body": "La valeur de w au cube est :",
+          "choices": [
+            "-1",
+            "1",
+            "0",
+            "w"
+          ],
+          "answer": 1,
+          "explain": "w est une racine cubique de l'unité.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p5",
+      "lessonId": "eg-les-g12-pr-p5",
+      "topicId": "eg-top-g12-pr-a3",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Le repère orthogonal à trois dimensions et les vecteurs",
+      "questions": [
+        {
+          "id": "p5q1",
+          "type": "mcq",
+          "body": "La norme du vecteur (3, 4, 12) est :",
+          "choices": [
+            "19",
+            "13",
+            "7",
+            "25"
+          ],
+          "answer": 1,
+          "explain": "Racine de 9 + 16 + 144.",
+          "difficulty": 1
+        },
+        {
+          "id": "p5q2",
+          "type": "mcq",
+          "body": "Le vecteur de A à B égale :",
+          "choices": [
+            "A moins B",
+            "A fois B",
+            "A plus B",
+            "B moins A"
+          ],
+          "answer": 3,
+          "explain": "Extrémité moins origine.",
+          "difficulty": 2
+        },
+        {
+          "id": "p5q3",
+          "type": "tf",
+          "body": "Deux vecteurs parallèles sont multiples réels l'un de l'autre.",
+          "answer": true,
+          "explain": "Définition du parallélisme.",
+          "difficulty": 1
+        },
+        {
+          "id": "p5q4",
+          "type": "mcq",
+          "body": "Un vecteur unitaire a pour norme :",
+          "choices": [
+            "0",
+            "1",
+            "le vecteur lui-même",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "Longueur un.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p6",
+      "lessonId": "eg-les-g12-pr-p6",
+      "topicId": "eg-top-g12-pr-a3",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Produit des vecteurs : produit scalaire et produit vectoriel",
+      "questions": [
+        {
+          "id": "p6q1",
+          "type": "mcq",
+          "body": "Deux vecteurs sont perpendiculaires quand leur produit scalaire est :",
+          "choices": [
+            "un",
+            "nul",
+            "négatif",
+            "maximal"
+          ],
+          "answer": 1,
+          "explain": "cos 90 = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "p6q2",
+          "type": "mcq",
+          "body": "Le produit vectoriel de deux vecteurs est :",
+          "choices": [
+            "un vecteur perpendiculaire aux deux",
+            "un nombre",
+            "toujours nul",
+            "parallèle aux deux"
+          ],
+          "answer": 0,
+          "explain": "Règle de direction.",
+          "difficulty": 2
+        },
+        {
+          "id": "p6q3",
+          "type": "tf",
+          "body": "La norme de A x B égale l'aire du parallélogramme construit sur A et B.",
+          "answer": true,
+          "explain": "Sens géométrique.",
+          "difficulty": 1
+        },
+        {
+          "id": "p6q4",
+          "type": "mcq",
+          "body": "Inverser l'ordre dans un produit vectoriel :",
+          "choices": [
+            "ne change rien",
+            "le double",
+            "change le signe",
+            "le rend nul"
+          ],
+          "answer": 2,
+          "explain": "Anticommutatif.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p7",
+      "lessonId": "eg-les-g12-pr-p7",
+      "topicId": "eg-top-g12-pr-a4",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: L'équation d'une droite dans l'espace",
+      "questions": [
+        {
+          "id": "p7q1",
+          "type": "mcq",
+          "body": "L'équation vectorielle d'une droite est :",
+          "choices": [
+            "r = t seulement",
+            "r = a + t d",
+            "r = a + d au carré",
+            "r = a fois d"
+          ],
+          "answer": 1,
+          "explain": "Point plus multiple de la direction.",
+          "difficulty": 1
+        },
+        {
+          "id": "p7q2",
+          "type": "mcq",
+          "body": "Deux droites sont perpendiculaires quand le produit scalaire de leurs directions est :",
+          "choices": [
+            "infini",
+            "nul",
+            "égal",
+            "un"
+          ],
+          "answer": 1,
+          "explain": "Test de perpendicularité.",
+          "difficulty": 2
+        },
+        {
+          "id": "p7q3",
+          "type": "tf",
+          "body": "Des droites ni parallèles ni sécantes sont dites non coplanaires.",
+          "answer": true,
+          "explain": "Possible seulement dans l'espace.",
+          "difficulty": 1
+        },
+        {
+          "id": "p7q4",
+          "type": "mcq",
+          "body": "Une droite par deux points a pour vecteur directeur leur :",
+          "choices": [
+            "différence",
+            "somme",
+            "quotient",
+            "produit"
+          ],
+          "answer": 0,
+          "explain": "B moins A.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p8",
+      "lessonId": "eg-les-g12-pr-p8",
+      "topicId": "eg-top-g12-pr-a4",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: L'équation d'un plan dans l'espace",
+      "questions": [
+        {
+          "id": "p8q1",
+          "type": "mcq",
+          "body": "Dans ax + by + cz + d = 0, le vecteur normal est :",
+          "choices": [
+            "(a, b, d)",
+            "(x, y, z)",
+            "(a, b, c)",
+            "(d, d, d)"
+          ],
+          "answer": 2,
+          "explain": "Coefficients de x, y, z.",
+          "difficulty": 1
+        },
+        {
+          "id": "p8q2",
+          "type": "mcq",
+          "body": "Deux plans sont perpendiculaires quand leurs normales ont un produit scalaire :",
+          "choices": [
+            "indéfini",
+            "un",
+            "maximal",
+            "nul"
+          ],
+          "answer": 3,
+          "explain": "Test des normales perpendiculaires.",
+          "difficulty": 2
+        },
+        {
+          "id": "p8q3",
+          "type": "tf",
+          "body": "Un plan par trois points a une normale obtenue par un produit vectoriel.",
+          "answer": true,
+          "explain": "Produit vectoriel de deux vecteurs d'arête.",
+          "difficulty": 1
+        },
+        {
+          "id": "p8q4",
+          "type": "mcq",
+          "body": "Des plans de normales proportionnelles sont :",
+          "choices": [
+            "parallèles",
+            "sécants à angle droit",
+            "perpendiculaires",
+            "non coplanaires"
+          ],
+          "answer": 0,
+          "explain": "Même direction des normales.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p9",
+      "lessonId": "eg-les-g12-pr-p9",
+      "topicId": "eg-top-g12-pr-c1",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Dérivation implicite, paramétrique et d'ordre supérieur",
+      "questions": [
+        {
+          "id": "p9q1",
+          "type": "mcq",
+          "body": "Pour x^2 + y^2 = 25, la dérivée dy/dx vaut :",
+          "choices": [
+            "-x/y",
+            "2x",
+            "x/y",
+            "-y/x"
+          ],
+          "answer": 0,
+          "explain": "Dérivation implicite.",
+          "difficulty": 1
+        },
+        {
+          "id": "p9q2",
+          "type": "mcq",
+          "body": "Pour une courbe paramétrique, dy/dx vaut :",
+          "choices": [
+            "dy/dt fois dx/dt",
+            "dx/dy",
+            "(dy/dt)/(dx/dt)",
+            "dy/dt + dx/dt"
+          ],
+          "answer": 2,
+          "explain": "Dérivation composée.",
+          "difficulty": 2
+        },
+        {
+          "id": "p9q3",
+          "type": "tf",
+          "body": "Une dérivée seconde positive signifie une courbe convexe vers le haut.",
+          "answer": true,
+          "explain": "La pente augmente.",
+          "difficulty": 1
+        },
+        {
+          "id": "p9q4",
+          "type": "mcq",
+          "body": "Un point d'inflexion est où :",
+          "choices": [
+            "la fonction est nulle",
+            "la courbe s'arrête",
+            "la pente est toujours nulle",
+            "la concavité change"
+          ],
+          "answer": 3,
+          "explain": "Définition.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p10",
+      "lessonId": "eg-les-g12-pr-p10",
+      "topicId": "eg-top-g12-pr-c1",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Dérivées des fonctions exponentielle et logarithme, taux liés",
+      "questions": [
+        {
+          "id": "p10q1",
+          "type": "mcq",
+          "body": "La dérivée de e^x est :",
+          "choices": [
+            "1/x",
+            "ln x",
+            "e^x",
+            "x e^(x-1)"
+          ],
+          "answer": 2,
+          "explain": "e^x est sa propre dérivée.",
+          "difficulty": 1
+        },
+        {
+          "id": "p10q2",
+          "type": "mcq",
+          "body": "La dérivée de ln x est :",
+          "choices": [
+            "1/x",
+            "x",
+            "ln x sur x",
+            "e^x"
+          ],
+          "answer": 0,
+          "explain": "Dérivée de base.",
+          "difficulty": 2
+        },
+        {
+          "id": "p10q3",
+          "type": "tf",
+          "body": "Les problèmes de taux liés dérivent une équation par rapport au temps.",
+          "answer": true,
+          "explain": "Dérivation composée en temps.",
+          "difficulty": 1
+        },
+        {
+          "id": "p10q4",
+          "type": "mcq",
+          "body": "La dérivée de ln f(x) est :",
+          "choices": [
+            "1/x",
+            "f'(x)/f(x)",
+            "f(x)/f'(x)",
+            "f(x) ln x"
+          ],
+          "answer": 1,
+          "explain": "Dérivation composée du log.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p11",
+      "lessonId": "eg-les-g12-pr-p11",
+      "topicId": "eg-top-g12-pr-c2",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Monotonie et valeurs extrêmes",
+      "questions": [
+        {
+          "id": "p11q1",
+          "type": "mcq",
+          "body": "Où f prime est positive, la fonction est :",
+          "choices": [
+            "non définie",
+            "croissante",
+            "constante",
+            "décroissante"
+          ],
+          "answer": 1,
+          "explain": "Signe de la pente.",
+          "difficulty": 1
+        },
+        {
+          "id": "p11q2",
+          "type": "mcq",
+          "body": "En un point critique avec f seconde négative, il y a un :",
+          "choices": [
+            "maximum local",
+            "aucun extremum",
+            "tangente verticale",
+            "minimum local"
+          ],
+          "answer": 0,
+          "explain": "Test de la dérivée seconde.",
+          "difficulty": 2
+        },
+        {
+          "id": "p11q3",
+          "type": "tf",
+          "body": "Les extrema absolus sur un intervalle fermé peuvent se produire aux bornes.",
+          "answer": true,
+          "explain": "Comparer aussi les valeurs aux bornes.",
+          "difficulty": 1
+        },
+        {
+          "id": "p11q4",
+          "type": "mcq",
+          "body": "Un changement de signe de f prime de positif à négatif donne un :",
+          "choices": [
+            "minimum local",
+            "zéro",
+            "inflexion seulement",
+            "maximum local"
+          ],
+          "answer": 3,
+          "explain": "Montée puis descente.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p12",
+      "lessonId": "eg-les-g12-pr-p12",
+      "topicId": "eg-top-g12-pr-c2",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Étude de courbes et optimisation",
+      "questions": [
+        {
+          "id": "p12q1",
+          "type": "mcq",
+          "body": "La concavité d'une courbe s'étudie avec :",
+          "choices": [
+            "les intersections seulement",
+            "le domaine seulement",
+            "la dérivée seconde",
+            "l'image seulement"
+          ],
+          "answer": 2,
+          "explain": "Signes de f seconde.",
+          "difficulty": 1
+        },
+        {
+          "id": "p12q2",
+          "type": "mcq",
+          "body": "Un problème d'optimisation demande d'abord :",
+          "choices": [
+            "un point d'inflexion",
+            "un tableau de valeurs",
+            "un cercle",
+            "une fonction d'une variable"
+          ],
+          "answer": 3,
+          "explain": "Éliminer les variables avec la contrainte.",
+          "difficulty": 2
+        },
+        {
+          "id": "p12q3",
+          "type": "tf",
+          "body": "Les asymptotes verticales apparaissent où la fonction explose.",
+          "answer": true,
+          "explain": "Typiquement aux zéros du dénominateur.",
+          "difficulty": 1
+        },
+        {
+          "id": "p12q4",
+          "type": "mcq",
+          "body": "Un rectangle de périmètre 40 a une aire maximale quand c'est :",
+          "choices": [
+            "très long",
+            "un carré",
+            "un cercle",
+            "très mince"
+          ],
+          "answer": 1,
+          "explain": "Côtés égaux à 10.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p13",
+      "lessonId": "eg-les-g12-pr-p13",
+      "topicId": "eg-top-g12-pr-c3",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Intégration des fonctions exponentielle et logarithme et méthodes d'intégration",
+      "questions": [
+        {
+          "id": "p13q1",
+          "type": "mcq",
+          "body": "L'intégrale de 1/x est :",
+          "choices": [
+            "1/x^2",
+            "e^x + C",
+            "x + C",
+            "ln |x| + C"
+          ],
+          "answer": 3,
+          "explain": "Intégrale usuelle.",
+          "difficulty": 1
+        },
+        {
+          "id": "p13q2",
+          "type": "mcq",
+          "body": "L'intégration par parties suit la formule :",
+          "choices": [
+            "intégrale u dv = u v",
+            "intégrale u dv = u v - intégrale v du",
+            "intégrale u dv = du dv",
+            "intégrale u dv = u + v"
+          ],
+          "answer": 1,
+          "explain": "Règle du produit inversée.",
+          "difficulty": 2
+        },
+        {
+          "id": "p13q3",
+          "type": "tf",
+          "body": "Toute intégrale indéfinie comporte une constante d'intégration.",
+          "answer": true,
+          "explain": "Les primitives diffèrent d'une constante.",
+          "difficulty": 1
+        },
+        {
+          "id": "p13q4",
+          "type": "mcq",
+          "body": "L'intégrale de e^x est :",
+          "choices": [
+            "ln x",
+            "x e^x",
+            "e^(x+1)",
+            "e^x + C"
+          ],
+          "answer": 3,
+          "explain": "C'est sa propre primitive.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-p14",
+      "lessonId": "eg-les-g12-pr-p14",
+      "topicId": "eg-top-g12-pr-c3",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Intégrales définies et applications",
+      "questions": [
+        {
+          "id": "p14q1",
+          "type": "mcq",
+          "body": "L'intégrale de x^2 de 0 à 3 vaut :",
+          "choices": [
+            "3",
+            "27",
+            "6",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "F(3) - F(0) = 27/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "p14q2",
+          "type": "mcq",
+          "body": "Le volume de révolution autour de l'axe des x est :",
+          "choices": [
+            "pi fois l'intégrale de y au carré dx",
+            "l'intégrale de x dx",
+            "l'intégrale de y dx",
+            "2 pi y"
+          ],
+          "answer": 0,
+          "explain": "Méthode des disques.",
+          "difficulty": 2
+        },
+        {
+          "id": "p14q3",
+          "type": "tf",
+          "body": "Échanger les bornes d'une intégrale change son signe.",
+          "answer": true,
+          "explain": "Propriété des intégrales définies.",
+          "difficulty": 1
+        },
+        {
+          "id": "p14q4",
+          "type": "mcq",
+          "body": "L'aire entre deux courbes est l'intégrale de :",
+          "choices": [
+            "leur somme",
+            "leur produit",
+            "bas moins haut",
+            "haut moins bas"
+          ],
+          "answer": 3,
+          "explain": "Hauteur positive.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
