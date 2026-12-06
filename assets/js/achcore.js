@@ -102,18 +102,19 @@ export function compute({ lessons = {}, results = [], attempts = [] }, topics = 
   const next = LEVELS[li + 1] || null;
   const level = { index: li + 1, name: LEVELS[li][1], from: LEVELS[li][0], next: next ? next[0] : null, nextName: next ? next[1] : null, pct: next ? Math.round(100 * (points - LEVELS[li][0]) / (next[0] - LEVELS[li][0])) : 100 };
 
-  const B = (id, title, desc, ok, icon) => ({ id, title, desc, earned: !!ok, icon });
+  // shape: شكل الوسام، tier: bronze|silver|gold، value/target: تقدّم الوسام المقفل
+  const B = (id, title, desc, value, target, icon, shape, tier) => ({ id, title, desc, earned: value >= target, icon, shape, tier, value: Math.min(value, target), target });
   const badges = [
-    B('first-lesson', 'الخطوة الأولى', 'أكمل درسك الأول', lessonsDone >= 1, 'rocket'),
-    B('lessons-10', 'عشرة دروس', 'أكمل 10 دروس', lessonsDone >= 10, 'book-open'),
-    B('lessons-50', 'خمسون درسًا', 'أكمل 50 درسًا', lessonsDone >= 50, 'library'),
-    B('first-quiz', 'أول اختبار', 'أنهِ اختبارًا واحدًا', quizzes.length >= 1, 'clipboard-check'),
-    B('quizzes-10', 'عشرة اختبارات', 'أنهِ 10 اختبارات', quizzes.length >= 10, 'list-checks'),
-    B('mastery-5', 'إتقان', 'احصل على 80% أو أكثر في 5 اختبارات', masteryQuizzes >= 5, 'target'),
-    B('days-3', 'ثلاثة أيام', 'ادرس في 3 أيام مختلفة', activeDays.size >= 3, 'calendar'),
-    B('days-7', 'أسبوع من الجهد', 'ادرس في 7 أيام مختلفة (ليست بالضرورة متتالية)', activeDays.size >= 7, 'calendar-days'),
-    B('answers-100', 'مئة سؤال', 'أجب عن 100 سؤال', answers >= 100, 'lightbulb'),
-    B('challenge-1', 'متحدٍّ', 'أنجز تحديًا أسبوعيًا', doneChallenges >= 1, 'flag'),
+    B('first-lesson', 'الخطوة الأولى', 'أكمل درسك الأول', lessonsDone, 1, 'rocket', 'star', 'bronze'),
+    B('lessons-10', 'عشرة دروس', 'أكمل 10 دروس', lessonsDone, 10, 'book-open', 'medal', 'silver'),
+    B('lessons-50', 'خمسون درسًا', 'أكمل 50 درسًا', lessonsDone, 50, 'library', 'trophy', 'gold'),
+    B('first-quiz', 'أول اختبار', 'أنهِ اختبارًا واحدًا', quizzes.length, 1, 'clipboard-check', 'medal', 'bronze'),
+    B('quizzes-10', 'عشرة اختبارات', 'أنهِ 10 اختبارات', quizzes.length, 10, 'list-checks', 'shield', 'silver'),
+    B('mastery-5', 'إتقان', 'احصل على 80% أو أكثر في 5 اختبارات', masteryQuizzes, 5, 'target', 'star', 'gold'),
+    B('days-3', 'ثلاثة أيام', 'ادرس في 3 أيام مختلفة', activeDays.size, 3, 'calendar', 'shield', 'bronze'),
+    B('days-7', 'أسبوع من الجهد', 'ادرس في 7 أيام مختلفة (ليست بالضرورة متتالية)', activeDays.size, 7, 'calendar-days', 'medal', 'silver'),
+    B('answers-100', 'مئة سؤال', 'أجب عن 100 سؤال', answers, 100, 'lightbulb', 'trophy', 'gold'),
+    B('challenge-1', 'متحدٍّ', 'أنجز تحديًا أسبوعيًا', doneChallenges, 1, 'flag', 'shield', 'silver'),
   ];
   return { points, level, badges, units, challenges: current, week, stats: { lessonsDone, quizzes: quizzes.length, masteryQuizzes, activeDays: activeDays.size, answers, doneChallenges } };
 }

@@ -9,6 +9,7 @@
 <noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="assets/css/app.css">
 <script src="assets/vendor/lucide.min.js" defer></script>
+<style id="bdg-css"></style>
 </head>
 <body>
 <main class="container section" id="app" style="max-width:760px">
@@ -21,6 +22,7 @@ import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
 import { getCurriculum } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 import { compute, POINTS } from './assets/js/achcore.js';
+import { badgeHtml, BADGE_CSS, showUnlock, showLevelUp } from './assets/js/achbadge.js';
 boot('achievements.html');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const cur = await getCurriculum();
@@ -47,7 +49,7 @@ document.getElementById('ach').innerHTML = `<div class="stack">
   <div class="card">
     <h2 style="font-size:18px;margin-bottom:10px">الأوسمة <span class="muted small">(${earned} من ${r.badges.length})</span></h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px">
-      ${r.badges.map(b => `<div style="border:1px solid var(--border);border-radius:14px;padding:12px;text-align:center;${b.earned ? '' : 'opacity:.5'}"><span class="subject-icon" style="width:40px;height:40px;margin:0 auto 8px;${b.earned ? 'background:linear-gradient(135deg,var(--indigo-500),var(--purple-400))' : ''}"><i data-lucide="${b.earned ? b.icon : 'lock'}"></i></span><div style="font-weight:700;font-size:14px">${esc(b.title)}</div><div class="muted small" style="font-size:12px">${esc(b.desc)}</div></div>`).join('')}
+      ${r.badges.map(b => `<div class="bdg-cell ${b.earned ? 'on' : 'off'}">${badgeHtml(b, 84)}<div style="font-weight:800;margin-top:8px">${esc(b.title)}</div><div class="muted small" style="min-height:34px">${esc(b.desc)}</div>${b.earned ? '<span class="chip ok small">حصلت عليه</span>' : `<div class="bdg-prog muted">${b.value} / ${b.target}</div>`}</div>`).join('')}
     </div>
   </div>
   <div class="card">
@@ -58,7 +60,20 @@ document.getElementById('ach').innerHTML = `<div class="stack">
     <p class="muted small" style="margin:0;line-height:1.9">درس مكتمل ${POINTS.lesson}، اختبار منتهٍ ${POINTS.quiz} (+${POINTS.quizMastery} عند 80% فأكثر)، وحدة مكتملة ${POINTS.unit}، كل يوم دراسة ${POINTS.day}، ونقطة لكل إجابة بحد ${POINTS.answersPerDayCap} في اليوم. تُحسب من بيانات هذا الجهاز ولا تُرسل لأحد.</p></div>
   <a class="btn ghost" href="profile.html"><i data-lucide="arrow-right"></i> ملفي</a>
 </div>`;
+document.getElementById('bdg-css').textContent = BADGE_CSS;
 refreshIcons();
+// لحظة الاحتفال: وسام جديد أو مستوى جديد، مرة واحدة فقط لكل منهما، محليًا على هذا الجهاز
+try {
+  const SEEN = 'distinct.ach.seen', LV = 'distinct.ach.level';
+  const seen = JSON.parse(localStorage.getItem(SEEN) || '[]'), lvPrev = +localStorage.getItem(LV) || 0;
+  const fresh = r.badges.filter(b => b.earned && !seen.includes(b.id));
+  localStorage.setItem(SEEN, JSON.stringify(r.badges.filter(b => b.earned).map(b => b.id)));
+  localStorage.setItem(LV, String(L.index));
+  const queue = fresh.slice(0, 3).map(b => cb => showUnlock(b, cb));
+  if (lvPrev && L.index > lvPrev) queue.push(cb => showLevelUp(L, cb));
+  const next = () => { const f = queue.shift(); if (f) { const m = f(next); refreshIcons(); } };
+  next();
+} catch {}
 </script>
 </body>
 </html>
