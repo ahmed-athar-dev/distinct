@@ -15208,6 +15208,996 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "eg-subj-g12-chem-en",
+              "name": "Chemistry (English) - Grade 12",
+              "icon": "flask",
+              "color": "#047857",
+              "color2": "#D1FAE5",
+              "topics": [
+                {
+                  "id": "eg-top-g12-ce-c1",
+                  "name": "Chapter 1: Transition Elements",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-ce-c1a",
+                      "title": "First transition series: electron configuration and properties",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The d-block elements fill the d sublevel, which holds ten electrons, so they form ten columns. The first transition series runs from scandium to zinc and fills the 3d sublevel. Its general configuration is 3d with 1 to 10 electrons and 4s with one or two electrons. Chromium (3d5 4s1) and copper (3d10 4s1) are exceptions because half-filled and filled d sublevels are especially stable. A transition element is one whose atom or at least one of its ions has a partly filled d sublevel, so zinc is not a true transition element. Common properties are: several oxidation states, coloured ions, paramagnetism, hard metals with high melting points, and use as catalysts. Ions with unpaired electrons are paramagnetic and are pulled into a magnetic field, while ions with all electrons paired are diamagnetic and weakly repelled. The colour of an ion arises when unpaired d electrons absorb part of visible light; Zn2+ with a full 3d10 is colourless. Iron(II) is oxidised to iron(III) easily because Fe3+ has the stable half-filled 3d5, while Mn2+ with 3d5 is hard to oxidise further. Catalysis works because variable oxidation states and empty orbitals let these elements form temporary intermediates.",
+                      "points": [
+                        "The 3d series runs from Sc to Zn; Cr and Cu are configuration exceptions.",
+                        "A transition element has a partly filled d sublevel in the atom or an ion.",
+                        "Properties: variable oxidation states, coloured ions, paramagnetism, catalysis.",
+                        "Unpaired d electrons give colour and paramagnetism; Zn2+ is colourless."
+                      ],
+                      "terms": [
+                        {
+                          "t": "paramagnetic",
+                          "d": "attracted by a magnetic field because of unpaired electrons"
+                        },
+                        {
+                          "t": "diamagnetic",
+                          "d": "weakly repelled because all electrons are paired"
+                        },
+                        {
+                          "t": "oxidation state",
+                          "d": "the apparent charge of an atom in a compound"
+                        },
+                        {
+                          "t": "catalyst",
+                          "d": "a substance that speeds up a reaction without being used up"
+                        }
+                      ],
+                      "examples": [
+                        "Fe3+ is 3d5 and stable, so Fe2+ changes to Fe3+ easily."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ce-c1b",
+                      "title": "Iron: ores, extraction in the blast furnace, and alloys",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The main iron ores are haematite Fe2O3, magnetite Fe3O4, limonite and siderite FeCO3. Iron is extracted in the blast furnace by mixing ore with coke and limestone and blowing in hot air. Coke burns to give carbon dioxide and then carbon monoxide, which is the main reducing agent: Fe2O3 + 3CO gives 2Fe + 3CO2. Limestone decomposes to calcium oxide, which combines with silica impurities to make slag, a molten waste floating on the iron. Iron from the furnace is cast iron, which is brittle because of its high carbon content. Steel is made by lowering the carbon and adding other elements. Iron forms the oxides FeO, Fe2O3 and Fe3O4. It reacts with dilute acids to give hydrogen and iron(II) salts, and rusts in damp air to hydrated iron(III) oxide. An alloy is a mixture of a metal with other elements that improves hardness, strength or corrosion resistance. Stainless steel has chromium and nickel, and manganese steel is very hard and used for rails and crushers.",
+                      "points": [
+                        "Ores: haematite, magnetite, limonite, siderite.",
+                        "Blast furnace: CO reduces Fe2O3; limestone forms slag with silica.",
+                        "Cast iron is brittle; steel has less carbon and added elements.",
+                        "Alloys improve hardness, strength and corrosion resistance."
+                      ],
+                      "terms": [
+                        {
+                          "t": "haematite",
+                          "d": "the iron ore Fe2O3"
+                        },
+                        {
+                          "t": "slag",
+                          "d": "molten calcium silicate waste from the furnace"
+                        },
+                        {
+                          "t": "alloy",
+                          "d": "a mixture of a metal with other elements"
+                        },
+                        {
+                          "t": "stainless steel",
+                          "d": "steel alloyed with chromium and nickel"
+                        }
+                      ],
+                      "examples": [
+                        "Fe2O3 + 3CO gives 2Fe + 3CO2 in the blast furnace."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-ce-c2",
+                  "name": "Chapter 2: Chemical Calculations and Quantitative Analysis",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-ce-c2a",
+                      "title": "The mole, stoichiometry and percentage yield",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The mole is the amount of substance containing 6.02 times 10 to the 23 particles, and its mass in grams equals the relative atomic or molecular mass. The number of moles is mass divided by molar mass. At standard temperature and pressure, one mole of any gas occupies 22.4 litres. A balanced equation gives the mole ratio of reactants and products, and this ratio is the key to every calculation: convert the given quantity to moles, use the ratio, then convert to the quantity asked for. The limiting reactant is the one that runs out first and fixes the amount of product, while the other reactant is in excess. The theoretical yield is the product calculated from the equation, and the percentage yield is actual yield divided by theoretical yield, multiplied by 100. The percentage composition of a compound is the mass of an element divided by the molar mass of the compound. Empirical formulas come from dividing percentage masses by atomic masses and then by the smallest result.",
+                      "points": [
+                        "Moles = mass / molar mass; 1 mole of gas = 22.4 L at STP.",
+                        "The balanced equation gives the mole ratio.",
+                        "The limiting reactant fixes the amount of product.",
+                        "Percentage yield = actual / theoretical times 100."
+                      ],
+                      "terms": [
+                        {
+                          "t": "mole",
+                          "d": "6.02e23 particles of a substance"
+                        },
+                        {
+                          "t": "limiting reactant",
+                          "d": "the reactant that is used up first"
+                        },
+                        {
+                          "t": "theoretical yield",
+                          "d": "the product predicted by the equation"
+                        },
+                        {
+                          "t": "empirical formula",
+                          "d": "the simplest whole-number ratio of atoms"
+                        }
+                      ],
+                      "examples": [
+                        "2 mol of H2 reacts with 1 mol of O2 to give 2 mol of water, so 4 g of H2 gives 36 g of water."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ce-c2b",
+                      "title": "Volumetric analysis and titration",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Volumetric analysis finds the concentration of a solution by reacting a measured volume of it with a standard solution of known concentration. Molarity is moles of solute per litre of solution. In a titration, the standard solution is added from a burette to the sample in a flask until the end point, which an indicator shows by a colour change. At the equivalence point the moles of acid and base match the equation. The working formula for an acid-base titration is Ma Va over na equals Mb Vb over nb, where n is the coefficient of each substance in the balanced equation. Phenolphthalein suits a strong base with a weak acid, methyl orange suits a strong acid with a weak base, and either works for strong acid with strong base. Good practice includes rinsing the burette with the solution it will hold, reading the meniscus at eye level and repeating until two readings agree. Redox titration of iron(II) with potassium permanganate needs no indicator because the permanganate colour marks the end point.",
+                      "points": [
+                        "Molarity = moles of solute per litre of solution.",
+                        "Ma Va / na = Mb Vb / nb at the equivalence point.",
+                        "The indicator shows the end point; choose it by acid and base strength.",
+                        "Permanganate acts as its own indicator in redox titrations."
+                      ],
+                      "terms": [
+                        {
+                          "t": "titration",
+                          "d": "adding a standard solution until the reaction is complete"
+                        },
+                        {
+                          "t": "end point",
+                          "d": "the colour change shown by the indicator"
+                        },
+                        {
+                          "t": "molarity",
+                          "d": "moles of solute per litre of solution"
+                        },
+                        {
+                          "t": "standard solution",
+                          "d": "a solution of accurately known concentration"
+                        }
+                      ],
+                      "examples": [
+                        "25 mL of NaOH needs 20 mL of 0.1 M HCl, so the NaOH is 0.08 M."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-ce-c3",
+                  "name": "Chapter 3: Chemical Equilibrium",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-ce-c3a",
+                      "title": "Reversible reactions, the equilibrium constant and Le Chatelier",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A reversible reaction proceeds in both directions. Chemical equilibrium is reached when the forward and backward rates are equal, so concentrations stop changing although both reactions continue. For aA + bB giving cC + dD, the equilibrium constant is Kc equals [C]c [D]d over [A]a [B]b, with pure solids and liquids left out. A large Kc means products are favoured; a small Kc means reactants are favoured. Kc depends only on temperature. Le Chatelier said that if a stress is applied to a system at equilibrium, the system shifts to oppose it. Adding reactant shifts the reaction forward. Raising pressure favours the side with fewer gas moles. Raising temperature favours the endothermic direction, and cooling favours the exothermic one. A catalyst speeds both directions equally, so it does not change the position of equilibrium or Kc. In the Haber process, N2 + 3H2 giving 2NH3 is exothermic with fewer gas moles on the right, so high pressure and a moderate temperature with an iron catalyst are used.",
+                      "points": [
+                        "At equilibrium the forward and backward rates are equal.",
+                        "Kc = products over reactants raised to their coefficients; only temperature changes it.",
+                        "Le Chatelier: the system shifts to oppose a change.",
+                        "A catalyst does not shift equilibrium."
+                      ],
+                      "terms": [
+                        {
+                          "t": "equilibrium constant",
+                          "d": "Kc, ratio of product to reactant concentrations"
+                        },
+                        {
+                          "t": "reversible reaction",
+                          "d": "a reaction that can go both ways"
+                        },
+                        {
+                          "t": "Le Chatelier principle",
+                          "d": "a system shifts to oppose an applied stress"
+                        },
+                        {
+                          "t": "Haber process",
+                          "d": "industrial synthesis of ammonia"
+                        }
+                      ],
+                      "examples": [
+                        "In N2 + 3H2 giving 2NH3, raising pressure shifts the equilibrium toward ammonia."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ce-c3b",
+                      "title": "The rate of a chemical reaction",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The rate of reaction is the change in concentration of a reactant or product per unit time. Collision theory says that a reaction needs particles to collide with enough energy, called the activation energy, and with a suitable orientation. Factors that speed a reaction are: higher concentration, which gives more collisions; larger surface area of a solid; higher temperature, which raises the share of particles with enough energy; and a catalyst, which gives another path with lower activation energy. The rate law links rate to concentrations, for example rate equals k [A] to the power m, where k is the rate constant and the order m is found by experiment, not from the equation. A reaction with rate that doubles when concentration doubles is first order. Many reactions happen in steps, and the slowest step, the rate-determining step, controls the overall rate. A rise of about ten degrees often doubles the rate of a reaction.",
+                      "points": [
+                        "Rate = change in concentration per unit time.",
+                        "Collisions need activation energy and the right orientation.",
+                        "Concentration, surface area, temperature and catalyst change the rate.",
+                        "The order comes from experiment; the slowest step controls the rate."
+                      ],
+                      "terms": [
+                        {
+                          "t": "rate of reaction",
+                          "d": "change in concentration per unit time"
+                        },
+                        {
+                          "t": "activation energy",
+                          "d": "minimum energy needed for a successful collision"
+                        },
+                        {
+                          "t": "rate constant",
+                          "d": "k in the rate law"
+                        },
+                        {
+                          "t": "rate-determining step",
+                          "d": "the slowest step in a mechanism"
+                        }
+                      ],
+                      "examples": [
+                        "Powdered marble reacts faster with acid than a marble chip because of its larger surface area."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ce-c3c",
+                      "title": "Ionic equilibrium, acids, bases and pH",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Weak electrolytes ionise only partly, so their solutions reach an ionic equilibrium. For a weak acid HA, the acid dissociation constant is Ka equals [H+][A-] over [HA]; a larger Ka means a stronger acid. Water ionises slightly, and the ionic product of water is Kw equals [H+][OH-], which is 1 times 10 to the minus 14 at 25 degrees Celsius. pH is minus log of [H+], so a neutral solution has pH 7, acids are below 7 and bases above 7. pOH is minus log of [OH-] and pH + pOH equals 14. A strong acid ionises completely, so 0.01 M HCl has pH 2. The common ion effect lowers the ionisation of a weak electrolyte when a salt with the same ion is added. A buffer solution resists changes in pH and is made from a weak acid with its salt, such as acetic acid with sodium acetate. Salt hydrolysis explains why sodium carbonate solutions are basic and ammonium chloride solutions are acidic.",
+                      "points": [
+                        "Ka = [H+][A-] / [HA]; larger Ka means a stronger acid.",
+                        "Kw = [H+][OH-] = 1e-14 at 25 C; pH = -log [H+].",
+                        "The common ion effect lowers ionisation.",
+                        "A buffer is a weak acid with its salt and resists pH change."
+                      ],
+                      "terms": [
+                        {
+                          "t": "pH",
+                          "d": "minus the log of the hydrogen ion concentration"
+                        },
+                        {
+                          "t": "buffer solution",
+                          "d": "a solution that resists pH change"
+                        },
+                        {
+                          "t": "common ion effect",
+                          "d": "reduced ionisation caused by an added common ion"
+                        },
+                        {
+                          "t": "hydrolysis",
+                          "d": "reaction of salt ions with water"
+                        }
+                      ],
+                      "examples": [
+                        "A 0.001 M HCl solution has pH 3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-ce-c4",
+                  "name": "Chapter 4: Electrochemistry",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-ce-c4a",
+                      "title": "Galvanic cells and electrode potentials",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Electrochemistry links chemical reactions with electrical energy. A galvanic cell turns the energy of a spontaneous redox reaction into electrical energy. It has two half-cells joined by a salt bridge and an external wire. At the anode oxidation happens and electrons are released; at the cathode reduction happens and electrons are taken up. Electrons flow in the wire from anode to cathode, and the salt bridge keeps the solutions neutral by letting ions move. The standard hydrogen electrode has the potential zero, and the standard electrode potential of any other half-cell is measured against it at 1 M and 25 degrees Celsius. A higher reduction potential means a stronger tendency to be reduced. The cell potential equals E cathode minus E anode, and a positive value means a spontaneous reaction. The Daniell cell uses zinc and copper, with zinc as anode and copper as cathode, giving about 1.1 volts. Batteries such as the dry cell, the lead storage battery and the lithium-ion cell are practical galvanic cells.",
+                      "points": [
+                        "Galvanic cell: oxidation at the anode, reduction at the cathode.",
+                        "Electrons flow from anode to cathode; the salt bridge keeps charge balanced.",
+                        "Standard hydrogen electrode: 0 V.",
+                        "E cell = E cathode - E anode; positive means spontaneous."
+                      ],
+                      "terms": [
+                        {
+                          "t": "anode",
+                          "d": "the electrode where oxidation occurs"
+                        },
+                        {
+                          "t": "cathode",
+                          "d": "the electrode where reduction occurs"
+                        },
+                        {
+                          "t": "salt bridge",
+                          "d": "a tube of ions that completes the circuit"
+                        },
+                        {
+                          "t": "standard electrode potential",
+                          "d": "potential of a half-cell against the hydrogen electrode"
+                        }
+                      ],
+                      "examples": [
+                        "Zn (-0.76 V) and Cu (+0.34 V) give a cell potential of 1.10 V."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ce-c4b",
+                      "title": "Electrolysis, Faraday's laws and corrosion",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Electrolysis uses electrical energy to drive a non-spontaneous reaction in an electrolytic cell. Here the anode is positive and the cathode is negative, but oxidation still happens at the anode and reduction at the cathode. Positive ions go to the cathode and negative ions to the anode. In molten sodium chloride, sodium forms at the cathode and chlorine at the anode. In aqueous solutions water can compete, so the ion with the easier discharge reacts. Faraday's first law says that the mass of a substance deposited is proportional to the quantity of electricity, m = Z I t. The second law says that equal quantities of electricity deposit masses proportional to their equivalent masses. One faraday, 96500 coulombs, deposits one mole of electrons worth of a substance. Uses include electroplating, refining copper and extracting aluminium. Corrosion is the slow oxidation of a metal, and rusting needs oxygen and water. It can be prevented by painting, galvanising with zinc, and sacrificial anodes of a more active metal.",
+                      "points": [
+                        "Electrolysis forces a non-spontaneous reaction; anode is positive.",
+                        "Faraday 1: mass deposited is proportional to charge, m = Z I t.",
+                        "Faraday 2: masses are proportional to equivalent masses; 1 F = 96500 C.",
+                        "Corrosion is prevented by coating or by a sacrificial anode."
+                      ],
+                      "terms": [
+                        {
+                          "t": "electrolysis",
+                          "d": "chemical change driven by an electric current"
+                        },
+                        {
+                          "t": "faraday",
+                          "d": "96500 coulombs per mole of electrons"
+                        },
+                        {
+                          "t": "electroplating",
+                          "d": "coating a metal using electrolysis"
+                        },
+                        {
+                          "t": "sacrificial anode",
+                          "d": "a more active metal that corrodes instead"
+                        }
+                      ],
+                      "examples": [
+                        "Passing 96500 C through Cu2+ deposits 31.75 g of copper, half a mole."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-ce-c5",
+                  "name": "Chapter 5: Organic Chemistry",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-ce-c5a",
+                      "title": "Hydrocarbons and IUPAC naming",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Organic chemistry studies carbon compounds. Carbon forms four covalent bonds and long chains, so very many compounds exist. Hydrocarbons contain only carbon and hydrogen. Alkanes are saturated with single bonds and the general formula CnH2n+2; alkenes have a double bond with CnH2n; alkynes have a triple bond with CnH2n-2. Aromatic compounds such as benzene C6H6 have a stable ring. In IUPAC naming, find the longest carbon chain for the parent name (meth, eth, prop, but, pent, hex), number from the end nearest the first branch or multiple bond, and name side chains as alkyl groups with their positions, for example 2-methylbutane. Isomers have the same molecular formula but different structures. Alkanes mainly react by substitution with halogens in light, while alkenes and alkynes react by addition, for example with bromine, which is decolourised in a test for unsaturation. Combustion of hydrocarbons gives carbon dioxide and water.",
+                      "points": [
+                        "Alkanes CnH2n+2; alkenes CnH2n; alkynes CnH2n-2.",
+                        "Name by the longest chain, numbering and alkyl groups.",
+                        "Alkanes substitute; alkenes and alkynes add.",
+                        "Bromine water is decolourised by unsaturated compounds."
+                      ],
+                      "terms": [
+                        {
+                          "t": "hydrocarbon",
+                          "d": "a compound of carbon and hydrogen only"
+                        },
+                        {
+                          "t": "isomers",
+                          "d": "compounds with the same formula but different structures"
+                        },
+                        {
+                          "t": "addition reaction",
+                          "d": "a reaction at a multiple bond that joins atoms on"
+                        },
+                        {
+                          "t": "saturated",
+                          "d": "containing only single carbon bonds"
+                        }
+                      ],
+                      "examples": [
+                        "Propane is C3H8 and propene is C3H6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ce-c5b",
+                      "title": "Alcohols and phenols",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Alcohols contain the hydroxyl group OH attached to a saturated carbon, with the general formula CnH2n+1OH. They are named with the ending -ol, such as ethanol. They are classed as primary, secondary or tertiary by the carbon bearing the OH. The OH group allows hydrogen bonding, so alcohols boil at much higher temperatures than alkanes of similar mass and the small ones dissolve in water. Ethanol is made by fermentation of sugars with yeast or by hydration of ethene. Alcohols react with sodium to give hydrogen and an alkoxide, with carboxylic acids to give esters, and with concentrated sulphuric acid by dehydration to give alkenes or ethers. Primary alcohols oxidise to aldehydes and then acids, secondary alcohols to ketones, and tertiary alcohols resist oxidation. Phenol has OH on a benzene ring and is weakly acidic, more than alcohols, so it reacts with sodium hydroxide. Phenol gives a white precipitate with bromine water and a violet colour with iron(III) chloride.",
+                      "points": [
+                        "Alcohols have OH on a saturated carbon: CnH2n+1OH.",
+                        "Hydrogen bonding raises boiling points and solubility.",
+                        "Primary alcohol gives aldehyde then acid; secondary gives ketone.",
+                        "Phenol is weakly acidic and reacts with NaOH."
+                      ],
+                      "terms": [
+                        {
+                          "t": "hydroxyl group",
+                          "d": "the OH functional group"
+                        },
+                        {
+                          "t": "esterification",
+                          "d": "alcohol plus acid giving an ester and water"
+                        },
+                        {
+                          "t": "primary alcohol",
+                          "d": "an alcohol with OH on a carbon bonded to one other carbon"
+                        },
+                        {
+                          "t": "phenol",
+                          "d": "a compound with OH on a benzene ring"
+                        }
+                      ],
+                      "examples": [
+                        "Ethanol and sodium give sodium ethoxide and hydrogen."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-ce-c5c",
+                      "title": "Carboxylic acids and esters",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Carboxylic acids contain the carboxyl group COOH and have the general formula CnH2n+1COOH. They are named with the ending -oic acid, so ethanoic acid is acetic acid, the acid in vinegar. They are weak acids that turn litmus red, react with metals to release hydrogen, with carbonates to release carbon dioxide, and with bases to form salts. Their boiling points are high because acid molecules form pairs through hydrogen bonds. Acids are made by oxidising primary alcohols or aldehydes. Esterification is the reaction of an acid with an alcohol, catalysed by concentrated sulphuric acid, to give an ester and water. It is reversible, so it reaches equilibrium. Esters have the group COO between two carbon groups, are named alkyl alkanoate, as in ethyl ethanoate, and often have fruity smells used in flavours and perfumes. Hydrolysis of an ester with acid gives back acid and alcohol, while hydrolysis with sodium hydroxide, called saponification, gives alcohol and a soap-type salt from fats.",
+                      "points": [
+                        "Carboxylic acids have COOH; they are weak acids.",
+                        "Esterification: acid + alcohol gives ester + water, reversible, with acid catalyst.",
+                        "Esters are named alkyl alkanoate and smell fruity.",
+                        "Saponification is ester hydrolysis with a base and makes soap."
+                      ],
+                      "terms": [
+                        {
+                          "t": "carboxyl group",
+                          "d": "the COOH functional group"
+                        },
+                        {
+                          "t": "ester",
+                          "d": "a compound with the group COO between carbon groups"
+                        },
+                        {
+                          "t": "saponification",
+                          "d": "alkaline hydrolysis of fats giving soap"
+                        },
+                        {
+                          "t": "acetic acid",
+                          "d": "ethanoic acid in vinegar"
+                        }
+                      ],
+                      "examples": [
+                        "Ethanoic acid and ethanol give ethyl ethanoate and water."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g12-chem-fr",
+              "name": "Chimie (Français) - Grade 12",
+              "icon": "flask",
+              "color": "#047857",
+              "color2": "#D1FAE5",
+              "topics": [
+                {
+                  "id": "eg-top-g12-cf-c1",
+                  "name": "Chapitre 1 : Les éléments de transition",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-cf-c1a",
+                      "title": "Première série de transition : configuration électronique et propriétés",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les éléments du bloc d remplissent le sous-niveau d, qui contient dix électrons, et forment donc dix colonnes. La première série de transition va du scandium au zinc et remplit le sous-niveau 3d. Sa configuration générale est 3d avec 1 à 10 électrons et 4s avec un ou deux électrons. Le chrome (3d5 4s1) et le cuivre (3d10 4s1) font exception, car un sous-niveau d à moitié plein ou plein est particulièrement stable. Un élément de transition est un élément dont l'atome ou au moins un ion a un sous-niveau d partiellement rempli ; le zinc n'en est donc pas un vrai. Les propriétés courantes sont : plusieurs états d'oxydation, ions colorés, paramagnétisme, métaux durs à haut point de fusion et usage comme catalyseurs. Les ions à électrons non appariés sont paramagnétiques et attirés par un champ magnétique, tandis que ceux dont tous les électrons sont appariés sont diamagnétiques et faiblement repoussés. La couleur d'un ion vient des électrons d non appariés qui absorbent une partie de la lumière visible ; Zn2+ avec 3d10 complet est incolore. Le fer(II) s'oxyde facilement en fer(III) car Fe3+ a le 3d5 stable à moitié plein, alors que Mn2+ en 3d5 s'oxyde difficilement. La catalyse s'explique par les états d'oxydation variables et les orbitales vides, qui permettent des intermédiaires temporaires.",
+                      "points": [
+                        "La série 3d va de Sc à Zn ; Cr et Cu sont des exceptions.",
+                        "Un élément de transition a un sous-niveau d partiellement rempli dans l'atome ou un ion.",
+                        "Propriétés : états d'oxydation variables, ions colorés, paramagnétisme, catalyse.",
+                        "Électrons d non appariés : couleur et paramagnétisme ; Zn2+ est incolore."
+                      ],
+                      "terms": [
+                        {
+                          "t": "paramagnétique",
+                          "d": "attiré par un champ magnétique à cause d'électrons non appariés"
+                        },
+                        {
+                          "t": "diamagnétique",
+                          "d": "faiblement repoussé car tous les électrons sont appariés"
+                        },
+                        {
+                          "t": "état d'oxydation",
+                          "d": "charge apparente d'un atome dans un composé"
+                        },
+                        {
+                          "t": "catalyseur",
+                          "d": "substance qui accélère une réaction sans être consommée"
+                        }
+                      ],
+                      "examples": [
+                        "Fe3+ est 3d5 et stable, donc Fe2+ passe facilement à Fe3+."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-cf-c1b",
+                      "title": "Le fer : minerais, extraction au haut fourneau et alliages",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les principaux minerais de fer sont l'hématite Fe2O3, la magnétite Fe3O4, la limonite et la sidérite FeCO3. Le fer est extrait au haut fourneau en mélangeant minerai, coke et calcaire et en soufflant de l'air chaud. Le coke brûle en donnant du dioxyde de carbone puis du monoxyde de carbone, principal réducteur : Fe2O3 + 3CO donne 2Fe + 3CO2. Le calcaire se décompose en oxyde de calcium, qui se combine à la silice pour former le laitier, déchet fondu qui flotte sur le fer. Le fer sortant du fourneau est la fonte, cassante à cause de sa forte teneur en carbone. L'acier s'obtient en abaissant le carbone et en ajoutant d'autres éléments. Le fer forme les oxydes FeO, Fe2O3 et Fe3O4. Il réagit avec les acides dilués en donnant de l'hydrogène et des sels de fer(II), et rouille à l'air humide en oxyde de fer(III) hydraté. Un alliage est un mélange d'un métal avec d'autres éléments qui améliore la dureté, la résistance ou la tenue à la corrosion. L'acier inoxydable contient du chrome et du nickel, et l'acier au manganèse, très dur, sert pour les rails et les concasseurs.",
+                      "points": [
+                        "Minerais : hématite, magnétite, limonite, sidérite.",
+                        "Haut fourneau : CO réduit Fe2O3 ; le calcaire forme le laitier avec la silice.",
+                        "La fonte est cassante ; l'acier a moins de carbone et des éléments ajoutés.",
+                        "Les alliages améliorent dureté, résistance et tenue à la corrosion."
+                      ],
+                      "terms": [
+                        {
+                          "t": "hématite",
+                          "d": "le minerai de fer Fe2O3"
+                        },
+                        {
+                          "t": "laitier",
+                          "d": "déchet fondu de silicate de calcium"
+                        },
+                        {
+                          "t": "alliage",
+                          "d": "mélange d'un métal avec d'autres éléments"
+                        },
+                        {
+                          "t": "acier inoxydable",
+                          "d": "acier allié au chrome et au nickel"
+                        }
+                      ],
+                      "examples": [
+                        "Fe2O3 + 3CO donne 2Fe + 3CO2 dans le haut fourneau."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-cf-c2",
+                  "name": "Chapitre 2 : Le calcul chimique et l'analyse quantitative",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-cf-c2a",
+                      "title": "La mole, la stœchiométrie et le rendement",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La mole est la quantité de matière qui contient 6,02 fois 10 puissance 23 particules, et sa masse en grammes égale la masse atomique ou moléculaire relative. Le nombre de moles est la masse divisée par la masse molaire. Dans les conditions normales, une mole de gaz occupe 22,4 litres. Une équation équilibrée donne le rapport molaire des réactifs et des produits, clé de tout calcul : convertir la quantité donnée en moles, utiliser le rapport, puis convertir vers la quantité demandée. Le réactif limitant est celui qui s'épuise le premier et fixe la quantité de produit, l'autre étant en excès. Le rendement théorique est le produit calculé par l'équation, et le rendement en pourcentage est le rendement réel divisé par le théorique, multiplié par 100. La composition centésimale d'un composé est la masse d'un élément divisée par la masse molaire du composé. Les formules brutes empiriques s'obtiennent en divisant les pourcentages massiques par les masses atomiques, puis par le plus petit résultat.",
+                      "points": [
+                        "Moles = masse / masse molaire ; 1 mole de gaz = 22,4 L en CNTP.",
+                        "L'équation équilibrée donne le rapport molaire.",
+                        "Le réactif limitant fixe la quantité de produit.",
+                        "Rendement = réel / théorique fois 100."
+                      ],
+                      "terms": [
+                        {
+                          "t": "mole",
+                          "d": "6,02e23 particules d'une substance"
+                        },
+                        {
+                          "t": "réactif limitant",
+                          "d": "le réactif qui est consommé en premier"
+                        },
+                        {
+                          "t": "rendement théorique",
+                          "d": "le produit prévu par l'équation"
+                        },
+                        {
+                          "t": "formule empirique",
+                          "d": "le plus simple rapport entier d'atomes"
+                        }
+                      ],
+                      "examples": [
+                        "2 mol de H2 et 1 mol de O2 donnent 2 mol d'eau, donc 4 g de H2 donnent 36 g d'eau."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-cf-c2b",
+                      "title": "L'analyse volumétrique et le dosage",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "L'analyse volumétrique détermine la concentration d'une solution en la faisant réagir, par volume mesuré, avec une solution étalon de concentration connue. La molarité est le nombre de moles de soluté par litre de solution. Lors d'un dosage, la solution étalon est ajoutée avec une burette à l'échantillon dans un erlenmeyer jusqu'au point de virage, que l'indicateur montre par un changement de couleur. À l'équivalence, les quantités d'acide et de base correspondent à l'équation. La formule de travail d'un dosage acide-base est Ma Va sur na égale Mb Vb sur nb, où n est le coefficient de chaque substance dans l'équation équilibrée. La phénolphtaléine convient à une base forte avec un acide faible, l'hélianthine à un acide fort avec une base faible, et l'un ou l'autre à un acide fort avec une base forte. Les bonnes pratiques sont : rincer la burette avec la solution qu'elle contiendra, lire le ménisque à hauteur des yeux et répéter jusqu'à ce que deux lectures concordent. Le dosage redox du fer(II) par le permanganate de potassium n'a pas besoin d'indicateur, car la couleur du permanganate marque la fin.",
+                      "points": [
+                        "Molarité = moles de soluté par litre de solution.",
+                        "Ma Va / na = Mb Vb / nb à l'équivalence.",
+                        "L'indicateur montre le point de virage ; on le choisit selon la force de l'acide et de la base.",
+                        "Le permanganate est son propre indicateur dans un dosage redox."
+                      ],
+                      "terms": [
+                        {
+                          "t": "dosage",
+                          "d": "ajout d'une solution étalon jusqu'à la fin de la réaction"
+                        },
+                        {
+                          "t": "point de virage",
+                          "d": "changement de couleur de l'indicateur"
+                        },
+                        {
+                          "t": "molarité",
+                          "d": "moles de soluté par litre de solution"
+                        },
+                        {
+                          "t": "solution étalon",
+                          "d": "solution de concentration connue avec précision"
+                        }
+                      ],
+                      "examples": [
+                        "25 mL de NaOH demandent 20 mL de HCl 0,1 M, donc NaOH vaut 0,08 M."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-cf-c3",
+                  "name": "Chapitre 3 : L'équilibre chimique",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-cf-c3a",
+                      "title": "Réactions réversibles, constante d'équilibre et Le Chatelier",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Une réaction réversible se déroule dans les deux sens. L'équilibre chimique est atteint quand les vitesses directe et inverse sont égales, donc les concentrations ne changent plus bien que les deux réactions continuent. Pour aA + bB donnant cC + dD, la constante d'équilibre est Kc égale [C]c [D]d sur [A]a [B]b, les solides et liquides purs étant exclus. Un grand Kc favorise les produits, un petit Kc les réactifs. Kc ne dépend que de la température. Selon Le Chatelier, si l'on perturbe un système à l'équilibre, il se déplace pour s'opposer à la perturbation. Ajouter un réactif déplace la réaction vers l'avant. Augmenter la pression favorise le côté qui a le moins de moles de gaz. Chauffer favorise le sens endothermique, et refroidir le sens exothermique. Un catalyseur accélère les deux sens également, donc ne change ni la position de l'équilibre ni Kc. Dans le procédé Haber, N2 + 3H2 donnant 2NH3 est exothermique avec moins de moles de gaz à droite, on emploie donc une pression élevée, une température modérée et un catalyseur de fer.",
+                      "points": [
+                        "À l'équilibre, les vitesses directe et inverse sont égales.",
+                        "Kc = produits sur réactifs aux puissances des coefficients ; seule la température le change.",
+                        "Le Chatelier : le système s'oppose à la perturbation.",
+                        "Un catalyseur ne déplace pas l'équilibre."
+                      ],
+                      "terms": [
+                        {
+                          "t": "constante d'équilibre",
+                          "d": "Kc, rapport des concentrations produits sur réactifs"
+                        },
+                        {
+                          "t": "réaction réversible",
+                          "d": "réaction qui peut aller dans les deux sens"
+                        },
+                        {
+                          "t": "principe de Le Chatelier",
+                          "d": "un système se déplace pour s'opposer à une perturbation"
+                        },
+                        {
+                          "t": "procédé Haber",
+                          "d": "synthèse industrielle de l'ammoniac"
+                        }
+                      ],
+                      "examples": [
+                        "Dans N2 + 3H2 donnant 2NH3, augmenter la pression déplace l'équilibre vers l'ammoniac."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-cf-c3b",
+                      "title": "La vitesse d'une réaction chimique",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La vitesse de réaction est la variation de concentration d'un réactif ou d'un produit par unité de temps. La théorie des collisions dit qu'une réaction exige que des particules se heurtent avec assez d'énergie, l'énergie d'activation, et avec une orientation convenable. Les facteurs qui accélèrent une réaction sont : une concentration plus élevée, qui donne plus de collisions ; une plus grande surface d'un solide ; une température plus élevée, qui augmente la part des particules assez énergétiques ; et un catalyseur, qui offre un autre chemin d'énergie d'activation plus basse. La loi de vitesse relie la vitesse aux concentrations, par exemple vitesse égale k [A] puissance m, où k est la constante de vitesse et l'ordre m se trouve par l'expérience, non par l'équation. Une réaction dont la vitesse double quand la concentration double est d'ordre un. Beaucoup de réactions se font par étapes, et l'étape la plus lente, déterminante, contrôle la vitesse globale. Une hausse d'environ dix degrés double souvent la vitesse.",
+                      "points": [
+                        "Vitesse = variation de concentration par unité de temps.",
+                        "Les collisions exigent énergie d'activation et bonne orientation.",
+                        "Concentration, surface, température et catalyseur changent la vitesse.",
+                        "L'ordre vient de l'expérience ; l'étape la plus lente contrôle la vitesse."
+                      ],
+                      "terms": [
+                        {
+                          "t": "vitesse de réaction",
+                          "d": "variation de concentration par unité de temps"
+                        },
+                        {
+                          "t": "énergie d'activation",
+                          "d": "énergie minimale d'une collision efficace"
+                        },
+                        {
+                          "t": "constante de vitesse",
+                          "d": "k dans la loi de vitesse"
+                        },
+                        {
+                          "t": "étape déterminante",
+                          "d": "l'étape la plus lente d'un mécanisme"
+                        }
+                      ],
+                      "examples": [
+                        "Le marbre en poudre réagit plus vite avec l'acide qu'un morceau, grâce à sa plus grande surface."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-cf-c3c",
+                      "title": "L'équilibre ionique, les acides, les bases et le pH",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les électrolytes faibles ne s'ionisent que partiellement, et leurs solutions atteignent un équilibre ionique. Pour un acide faible HA, la constante d'acidité est Ka égale [H+][A-] sur [HA] ; un Ka plus grand signifie un acide plus fort. L'eau s'ionise légèrement, et son produit ionique est Kw égal [H+][OH-], soit 1 fois 10 puissance moins 14 à 25 degrés Celsius. Le pH est moins le log de [H+] : une solution neutre a un pH de 7, les acides sont sous 7 et les bases au-dessus. Le pOH est moins le log de [OH-], et pH + pOH égale 14. Un acide fort s'ionise totalement, donc HCl 0,01 M a un pH de 2. L'effet d'ion commun réduit l'ionisation d'un électrolyte faible quand on ajoute un sel de même ion. Une solution tampon résiste aux variations de pH ; elle est faite d'un acide faible et de son sel, comme l'acide acétique avec l'acétate de sodium. L'hydrolyse des sels explique que le carbonate de sodium soit basique et le chlorure d'ammonium acide.",
+                      "points": [
+                        "Ka = [H+][A-] / [HA] ; plus Ka est grand, plus l'acide est fort.",
+                        "Kw = [H+][OH-] = 1e-14 à 25 C ; pH = -log [H+].",
+                        "L'effet d'ion commun réduit l'ionisation.",
+                        "Un tampon est un acide faible avec son sel et résiste aux variations de pH."
+                      ],
+                      "terms": [
+                        {
+                          "t": "pH",
+                          "d": "moins le log de la concentration en ions hydrogène"
+                        },
+                        {
+                          "t": "solution tampon",
+                          "d": "solution qui résiste aux variations de pH"
+                        },
+                        {
+                          "t": "effet d'ion commun",
+                          "d": "ionisation réduite par un ion commun ajouté"
+                        },
+                        {
+                          "t": "hydrolyse",
+                          "d": "réaction des ions d'un sel avec l'eau"
+                        }
+                      ],
+                      "examples": [
+                        "Une solution de HCl 0,001 M a un pH de 3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-cf-c4",
+                  "name": "Chapitre 4 : L'électrochimie",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-cf-c4a",
+                      "title": "Les piles galvaniques et les potentiels d'électrode",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "L'électrochimie relie les réactions chimiques à l'énergie électrique. Une pile galvanique transforme l'énergie d'une réaction redox spontanée en énergie électrique. Elle a deux demi-piles reliées par un pont salin et un fil extérieur. À l'anode a lieu l'oxydation, qui libère des électrons ; à la cathode a lieu la réduction, qui en capte. Les électrons circulent dans le fil de l'anode vers la cathode, et le pont salin garde les solutions neutres en laissant passer des ions. L'électrode normale à hydrogène a un potentiel nul, et le potentiel standard d'une autre demi-pile se mesure par rapport à elle à 1 M et 25 degrés Celsius. Un potentiel de réduction plus élevé signifie une plus forte tendance à être réduit. Le potentiel de la pile égale E cathode moins E anode, et une valeur positive indique une réaction spontanée. La pile Daniell emploie zinc et cuivre, le zinc en anode et le cuivre en cathode, pour environ 1,1 volt. La pile sèche, l'accumulateur au plomb et la pile lithium-ion sont des piles galvaniques pratiques.",
+                      "points": [
+                        "Pile galvanique : oxydation à l'anode, réduction à la cathode.",
+                        "Les électrons vont de l'anode à la cathode ; le pont salin équilibre les charges.",
+                        "Électrode normale à hydrogène : 0 V.",
+                        "E pile = E cathode - E anode ; positif signifie spontané."
+                      ],
+                      "terms": [
+                        {
+                          "t": "anode",
+                          "d": "l'électrode où a lieu l'oxydation"
+                        },
+                        {
+                          "t": "cathode",
+                          "d": "l'électrode où a lieu la réduction"
+                        },
+                        {
+                          "t": "pont salin",
+                          "d": "tube d'ions qui ferme le circuit"
+                        },
+                        {
+                          "t": "potentiel standard d'électrode",
+                          "d": "potentiel d'une demi-pile par rapport à l'électrode à hydrogène"
+                        }
+                      ],
+                      "examples": [
+                        "Zn (-0,76 V) et Cu (+0,34 V) donnent une tension de pile de 1,10 V."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-cf-c4b",
+                      "title": "L'électrolyse, les lois de Faraday et la corrosion",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "L'électrolyse utilise l'énergie électrique pour provoquer une réaction non spontanée dans une cellule électrolytique. L'anode y est positive et la cathode négative, mais l'oxydation a toujours lieu à l'anode et la réduction à la cathode. Les ions positifs vont à la cathode et les ions négatifs à l'anode. Dans le chlorure de sodium fondu, le sodium se forme à la cathode et le chlore à l'anode. En solution aqueuse, l'eau peut intervenir, et c'est l'ion de décharge la plus facile qui réagit. La première loi de Faraday dit que la masse déposée est proportionnelle à la quantité d'électricité, m = Z I t. La seconde loi dit que des quantités d'électricité égales déposent des masses proportionnelles aux masses équivalentes. Un faraday, 96500 coulombs, correspond à une mole d'électrons. Les usages sont la galvanoplastie, l'affinage du cuivre et l'extraction de l'aluminium. La corrosion est l'oxydation lente d'un métal, et la rouille exige oxygène et eau. On l'évite par peinture, galvanisation au zinc et anodes sacrificielles d'un métal plus actif.",
+                      "points": [
+                        "L'électrolyse force une réaction non spontanée ; l'anode est positive.",
+                        "Faraday 1 : masse déposée proportionnelle à la charge, m = Z I t.",
+                        "Faraday 2 : masses proportionnelles aux masses équivalentes ; 1 F = 96500 C.",
+                        "On évite la corrosion par un revêtement ou une anode sacrificielle."
+                      ],
+                      "terms": [
+                        {
+                          "t": "électrolyse",
+                          "d": "changement chimique provoqué par un courant électrique"
+                        },
+                        {
+                          "t": "faraday",
+                          "d": "96500 coulombs par mole d'électrons"
+                        },
+                        {
+                          "t": "galvanoplastie",
+                          "d": "revêtement d'un métal par électrolyse"
+                        },
+                        {
+                          "t": "anode sacrificielle",
+                          "d": "métal plus actif qui se corrode à la place"
+                        }
+                      ],
+                      "examples": [
+                        "96500 C à travers Cu2+ déposent 31,75 g de cuivre, une demi-mole."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-cf-c5",
+                  "name": "Chapitre 5 : La chimie organique",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-cf-c5a",
+                      "title": "Les hydrocarbures et la nomenclature IUPAC",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La chimie organique étudie les composés du carbone. Le carbone forme quatre liaisons covalentes et de longues chaînes, d'où l'immense nombre de composés. Les hydrocarbures ne contiennent que du carbone et de l'hydrogène. Les alcanes sont saturés, à liaisons simples, de formule générale CnH2n+2 ; les alcènes ont une double liaison, CnH2n ; les alcynes une triple liaison, CnH2n-2. Les composés aromatiques comme le benzène C6H6 ont un cycle stable. En nomenclature IUPAC, on cherche la plus longue chaîne carbonée pour le nom de base (méth, éth, prop, but, pent, hex), on numérote depuis l'extrémité la plus proche de la première ramification ou liaison multiple, et on nomme les chaînes latérales comme groupes alkyle avec leur position, par exemple 2-méthylbutane. Les isomères ont la même formule moléculaire mais des structures différentes. Les alcanes réagissent surtout par substitution avec les halogènes à la lumière, les alcènes et alcynes par addition, par exemple avec le brome, décoloré dans le test d'insaturation. La combustion des hydrocarbures donne du dioxyde de carbone et de l'eau.",
+                      "points": [
+                        "Alcanes CnH2n+2 ; alcènes CnH2n ; alcynes CnH2n-2.",
+                        "On nomme par la plus longue chaîne, la numérotation et les groupes alkyle.",
+                        "Les alcanes se substituent ; alcènes et alcynes s'additionnent.",
+                        "L'eau de brome est décolorée par les composés insaturés."
+                      ],
+                      "terms": [
+                        {
+                          "t": "hydrocarbure",
+                          "d": "composé de carbone et d'hydrogène seulement"
+                        },
+                        {
+                          "t": "isomères",
+                          "d": "composés de même formule mais de structures différentes"
+                        },
+                        {
+                          "t": "réaction d'addition",
+                          "d": "réaction sur une liaison multiple qui fixe des atomes"
+                        },
+                        {
+                          "t": "saturé",
+                          "d": "ne contenant que des liaisons simples carbone-carbone"
+                        }
+                      ],
+                      "examples": [
+                        "Le propane est C3H8 et le propène est C3H6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-cf-c5b",
+                      "title": "Les alcools et les phénols",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les alcools contiennent le groupe hydroxyle OH lié à un carbone saturé, de formule générale CnH2n+1OH. Leur nom se termine en -ol, comme l'éthanol. On les classe en primaires, secondaires ou tertiaires selon le carbone qui porte l'OH. Le groupe OH permet des liaisons hydrogène, donc les alcools bouillent à bien plus haute température que les alcanes de masse voisine et les petits se dissolvent dans l'eau. L'éthanol se prépare par fermentation des sucres avec la levure ou par hydratation de l'éthène. Les alcools réagissent avec le sodium en donnant de l'hydrogène et un alcoolate, avec les acides carboxyliques en donnant des esters, et avec l'acide sulfurique concentré par déshydratation en alcènes ou en éthers. Les alcools primaires s'oxydent en aldéhydes puis en acides, les secondaires en cétones, et les tertiaires résistent à l'oxydation. Le phénol a un OH sur un cycle benzénique et est faiblement acide, plus que les alcools, donc il réagit avec la soude. Le phénol donne un précipité blanc avec l'eau de brome et une couleur violette avec le chlorure de fer(III).",
+                      "points": [
+                        "Les alcools ont un OH sur un carbone saturé : CnH2n+1OH.",
+                        "Les liaisons hydrogène élèvent points d'ébullition et solubilité.",
+                        "Alcool primaire : aldéhyde puis acide ; secondaire : cétone.",
+                        "Le phénol est faiblement acide et réagit avec NaOH."
+                      ],
+                      "terms": [
+                        {
+                          "t": "groupe hydroxyle",
+                          "d": "le groupe fonctionnel OH"
+                        },
+                        {
+                          "t": "estérification",
+                          "d": "alcool plus acide donnant un ester et de l'eau"
+                        },
+                        {
+                          "t": "alcool primaire",
+                          "d": "alcool dont le carbone portant OH est lié à un seul autre carbone"
+                        },
+                        {
+                          "t": "phénol",
+                          "d": "composé à OH sur un cycle benzénique"
+                        }
+                      ],
+                      "examples": [
+                        "L'éthanol et le sodium donnent l'éthanolate de sodium et de l'hydrogène."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-cf-c5c",
+                      "title": "Les acides carboxyliques et les esters",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les acides carboxyliques contiennent le groupe carboxyle COOH et ont la formule générale CnH2n+1COOH. Leur nom se termine en acide -oïque ; l'acide éthanoïque est l'acide acétique du vinaigre. Ce sont des acides faibles qui rougissent le tournesol, réagissent avec les métaux en libérant de l'hydrogène, avec les carbonates en libérant du dioxyde de carbone, et avec les bases en formant des sels. Leurs points d'ébullition sont élevés car les molécules d'acide s'associent par paires par liaisons hydrogène. On les prépare par oxydation d'alcools primaires ou d'aldéhydes. L'estérification est la réaction d'un acide avec un alcool, catalysée par l'acide sulfurique concentré, qui donne un ester et de l'eau. Elle est réversible et atteint donc un équilibre. Les esters ont le groupe COO entre deux groupes carbonés, se nomment alcanoate d'alkyle, comme l'éthanoate d'éthyle, et ont souvent des odeurs fruitées utilisées en arômes et parfums. L'hydrolyse d'un ester par un acide redonne acide et alcool, tandis que l'hydrolyse par la soude, la saponification, donne un alcool et un sel de type savon à partir des graisses.",
+                      "points": [
+                        "Les acides carboxyliques ont COOH ; ce sont des acides faibles.",
+                        "Estérification : acide + alcool donne ester + eau, réversible, catalyse acide.",
+                        "Les esters se nomment alcanoate d'alkyle et sentent le fruit.",
+                        "La saponification est l'hydrolyse basique d'un ester et fait le savon."
+                      ],
+                      "terms": [
+                        {
+                          "t": "groupe carboxyle",
+                          "d": "le groupe fonctionnel COOH"
+                        },
+                        {
+                          "t": "ester",
+                          "d": "composé à groupe COO entre deux groupes carbonés"
+                        },
+                        {
+                          "t": "saponification",
+                          "d": "hydrolyse alcaline des graisses donnant du savon"
+                        },
+                        {
+                          "t": "acide acétique",
+                          "d": "acide éthanoïque du vinaigre"
+                        }
+                      ],
+                      "examples": [
+                        "L'acide éthanoïque et l'éthanol donnent l'éthanoate d'éthyle et de l'eau."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
