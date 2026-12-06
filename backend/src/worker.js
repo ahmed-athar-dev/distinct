@@ -3,8 +3,8 @@
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' };
 const MAX_BODY = 65536;          // حد أقصى لجسم الطلب قبل أي parsing
 const MAX_FIELD = 20000;         // حد حمولة profile/plan
-// حدود المدرس الذكي اليومية لكل خطة — اعتمد المالك 10 أسئلة للمجاني و120 للمشروع يوميًا في 01-12-2026، وتُرفع لاحقًا عند توفر دخل. PRO/MAX غير مفعّلة
-const TIER_LIMITS = { free: 10, pro: 120, max: 300 };
+// حدود المدرس الذكي اليومية لكل خطة — اعتمد المالك 15 سؤالًا للمجاني و120 للمشروع يوميًا في 01-12-2026، وتُرفع لاحقًا عند توفر دخل. PRO/MAX غير مفعّلة
+const TIER_LIMITS = { free: 15, pro: 120, max: 300 };
 const TIERS = Object.keys(TIER_LIMITS);
 
 function cors(env, extra = {}) {

@@ -58,7 +58,7 @@
   </div>
   <div class="notice" id="tutor-notice" style="margin-top:18px"></div>
   <div class="notice" id="tutor-warning" style="margin-top:12px"><i data-lucide="shield-alert"></i><div><strong>تنبيه:</strong> المدرس الذكي برنامج ذكاء اصطناعي وقد يخطئ في أي مادة، في الحساب والعلوم واللغة والوقائع. لا تعتمد على إجابته وحدها؛ تحقق منها في الكتاب المدرسي أو من مصدر رسمي.</div></div>
-  <div class="notice" id="tutor-limits" style="margin-top:12px"><i data-lucide="info"></i><div><strong>مرحلة تجريبية وحدود الاستخدام:</strong> 10 أسئلة في اليوم لكل طالب. قد تتوقف الخدمة مؤقتًا لبقية اليوم إذا اكتمل الحد اليومي للمشروع كله، وتعود تلقائيًا في اليوم التالي. إذا لاحظت إجابة خاطئة اضغط <button class="chip" id="fb-open" type="button">أبلغ عن خطأ</button> وسيُرفق آخر سؤال وجواب مع البلاغ تلقائيًا.</div></div>
+  <div class="notice" id="tutor-limits" style="margin-top:12px"><i data-lucide="info"></i><div><strong>مرحلة تجريبية وحدود الاستخدام:</strong> 15 سؤالًا في اليوم لكل طالب. قد تتوقف الخدمة مؤقتًا لبقية اليوم إذا اكتمل الحد اليومي للمشروع كله، وتعود تلقائيًا في اليوم التالي. إذا لاحظت إجابة خاطئة اضغط <button class="chip" id="fb-open" type="button">أبلغ عن خطأ</button> وسيُرفق آخر سؤال وجواب مع البلاغ تلقائيًا.</div></div>
 </main>
 <script src="assets/js/extract.js"></script>
 <script type="module">
@@ -278,7 +278,7 @@ if (!api.configured()) {
 } else if (!api.loggedIn()) {
   notice.innerHTML = `<i data-lucide="log-in"></i>
     <div><strong>سجّل الدخول لاستخدام حسابك.</strong><br>
-    المدرس الذكي متاح للطلاب مجانًا في مرحلة تجريبية: 10 أسئلة في اليوم لكل طالب. سجّل الدخول أو أنشئ حسابًا لاستخدامه، ولمزامنة تقدمك والدروس والاختبارات.
+    المدرس الذكي متاح للطلاب مجانًا في مرحلة تجريبية: 15 سؤالًا في اليوم لكل طالب. سجّل الدخول أو أنشئ حسابًا لاستخدامه، ولمزامنة تقدمك والدروس والاختبارات.
     <div class="row" style="margin-top:8px"><a class="chip" href="account.html">تسجيل الدخول</a></div></div>`;
 } else {
   const r = await api.me();
