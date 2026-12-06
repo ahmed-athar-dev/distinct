@@ -135812,6 +135812,360 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g10-me-g1",
+      "lessonId": "eg-les-g10-me-g1",
+      "topicId": "eg-top-g10-me-alg",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Complex numbers and the discriminant of a quadratic equation",
+      "questions": [
+        {
+          "id": "g1q1",
+          "type": "mcq",
+          "body": "The value of i^2 is:",
+          "choices": [
+            "-1",
+            "1",
+            "i",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "Definition of i.",
+          "difficulty": 1
+        },
+        {
+          "id": "g1q2",
+          "type": "mcq",
+          "body": "If the discriminant is negative, the two roots are:",
+          "choices": [
+            "complex conjugates",
+            "equal real roots",
+            "two real roots",
+            "zero"
+          ],
+          "answer": 0,
+          "explain": "Complex case.",
+          "difficulty": 2
+        },
+        {
+          "id": "g1q3",
+          "type": "tf",
+          "body": "The discriminant of ax^2 + bx + c = 0 is b^2 - 4ac.",
+          "answer": true,
+          "explain": "Discriminant formula.",
+          "difficulty": 1
+        },
+        {
+          "id": "g1q4",
+          "type": "mcq",
+          "body": "For x^2 - 5x + 6 = 0 the discriminant equals:",
+          "choices": [
+            "-1",
+            "1",
+            "49",
+            "25"
+          ],
+          "answer": 1,
+          "explain": "25 minus 24.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-me-g2",
+      "lessonId": "eg-les-g10-me-g2",
+      "topicId": "eg-top-g10-me-alg",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: The relation between roots and coefficients; sign of a function; quadratic inequalities",
+      "questions": [
+        {
+          "id": "g2q1",
+          "type": "mcq",
+          "body": "The product of the roots of ax^2 + bx + c = 0 is:",
+          "choices": [
+            "c/a",
+            "-c/a",
+            "b/a",
+            "-b/a"
+          ],
+          "answer": 0,
+          "explain": "Product formula.",
+          "difficulty": 1
+        },
+        {
+          "id": "g2q2",
+          "type": "mcq",
+          "body": "The solution of x^2 - 5x + 6 < 0 is:",
+          "choices": [
+            "2 < x < 3",
+            "x < 2 or x > 3",
+            "all real numbers",
+            "x > 2"
+          ],
+          "answer": 0,
+          "explain": "Between the roots.",
+          "difficulty": 2
+        },
+        {
+          "id": "g2q3",
+          "type": "tf",
+          "body": "The sum of the roots equals -b/a.",
+          "answer": true,
+          "explain": "Sum formula.",
+          "difficulty": 1
+        },
+        {
+          "id": "g2q4",
+          "type": "mcq",
+          "body": "If the discriminant is negative and a is positive, the function is:",
+          "choices": [
+            "always negative",
+            "zero everywhere",
+            "undefined",
+            "always positive"
+          ],
+          "answer": 3,
+          "explain": "Keeps sign of a.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-me-g3",
+      "lessonId": "eg-les-g10-me-g3",
+      "topicId": "eg-top-g10-me-sim",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Similarity of polygons and triangles",
+      "questions": [
+        {
+          "id": "g3q1",
+          "type": "mcq",
+          "body": "Two polygons are similar when angles are equal and sides are:",
+          "choices": [
+            "parallel",
+            "proportional",
+            "perpendicular",
+            "equal"
+          ],
+          "answer": 1,
+          "explain": "Definition of similarity.",
+          "difficulty": 1
+        },
+        {
+          "id": "g3q2",
+          "type": "mcq",
+          "body": "Triangles with sides 3, 4, 5 and 6, 8, 10 have scale factor:",
+          "choices": [
+            "3",
+            "2",
+            "5",
+            "1.5"
+          ],
+          "answer": 1,
+          "explain": "Doubled sides.",
+          "difficulty": 2
+        },
+        {
+          "id": "g3q3",
+          "type": "tf",
+          "body": "In similar triangles, the ratio of perimeters equals the scale factor.",
+          "answer": true,
+          "explain": "Lengths ratio.",
+          "difficulty": 1
+        },
+        {
+          "id": "g3q4",
+          "type": "mcq",
+          "body": "The AA case needs:",
+          "choices": [
+            "one right angle",
+            "two equal sides",
+            "three equal sides",
+            "two pairs of equal angles"
+          ],
+          "answer": 3,
+          "explain": "Angles prove it.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-me-g4",
+      "lessonId": "eg-les-g10-me-g4",
+      "topicId": "eg-top-g10-me-sim",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Areas of similar polygons and applications of similarity in the circle",
+      "questions": [
+        {
+          "id": "g4q1",
+          "type": "mcq",
+          "body": "If the scale factor is 3, the area ratio is:",
+          "choices": [
+            "3",
+            "27",
+            "6",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "k squared.",
+          "difficulty": 1
+        },
+        {
+          "id": "g4q2",
+          "type": "mcq",
+          "body": "Two chords intersect inside a circle; the products of their parts are:",
+          "choices": [
+            "opposite",
+            "equal",
+            "doubled",
+            "zero"
+          ],
+          "answer": 1,
+          "explain": "Chords theorem.",
+          "difficulty": 2
+        },
+        {
+          "id": "g4q3",
+          "type": "tf",
+          "body": "Inscribed angles subtended by the same arc are equal.",
+          "answer": true,
+          "explain": "Circle angles.",
+          "difficulty": 1
+        },
+        {
+          "id": "g4q4",
+          "type": "mcq",
+          "body": "An angle inscribed in a semicircle equals:",
+          "choices": [
+            "180 degrees",
+            "90 degrees",
+            "60 degrees",
+            "45 degrees"
+          ],
+          "answer": 1,
+          "explain": "Right angle.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-me-g5",
+      "lessonId": "eg-les-g10-me-g5",
+      "topicId": "eg-top-g10-me-trig",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Parallel lines, proportional parts and angle bisectors in a triangle",
+      "questions": [
+        {
+          "id": "g5q1",
+          "type": "mcq",
+          "body": "If DE is parallel to BC, then AD/DB equals:",
+          "choices": [
+            "AB/AC",
+            "DE/BC",
+            "EC/AE",
+            "AE/EC"
+          ],
+          "answer": 3,
+          "explain": "Proportional parts.",
+          "difficulty": 1
+        },
+        {
+          "id": "g5q2",
+          "type": "mcq",
+          "body": "The angle bisector divides the opposite side in the ratio of:",
+          "choices": [
+            "the adjacent sides",
+            "the heights",
+            "the areas",
+            "the angles"
+          ],
+          "answer": 0,
+          "explain": "Bisector theorem.",
+          "difficulty": 2
+        },
+        {
+          "id": "g5q3",
+          "type": "tf",
+          "body": "Parallel lines cut any two transversals into proportional segments.",
+          "answer": true,
+          "explain": "Thales theorem.",
+          "difficulty": 1
+        },
+        {
+          "id": "g5q4",
+          "type": "mcq",
+          "body": "If AD/DB = AE/EC, then DE is:",
+          "choices": [
+            "half of BC",
+            "parallel to BC",
+            "perpendicular to BC",
+            "equal to BC"
+          ],
+          "answer": 1,
+          "explain": "Converse direction.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-me-g6",
+      "lessonId": "eg-les-g10-me-g6",
+      "topicId": "eg-top-g10-me-trig",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Directed angles, measuring systems and trigonometric functions",
+      "questions": [
+        {
+          "id": "g6q1",
+          "type": "mcq",
+          "body": "pi radians equal:",
+          "choices": [
+            "90 degrees",
+            "360 degrees",
+            "180 degrees",
+            "45 degrees"
+          ],
+          "answer": 2,
+          "explain": "Conversion rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "g6q2",
+          "type": "mcq",
+          "body": "For a point (x, y) at distance r, cos A equals:",
+          "choices": [
+            "y/x",
+            "x/r",
+            "r/x",
+            "y/r"
+          ],
+          "answer": 1,
+          "explain": "Cosine definition.",
+          "difficulty": 2
+        },
+        {
+          "id": "g6q3",
+          "type": "tf",
+          "body": "The sine function is periodic with period 360 degrees.",
+          "answer": true,
+          "explain": "Sine period.",
+          "difficulty": 1
+        },
+        {
+          "id": "g6q4",
+          "type": "mcq",
+          "body": "In the second quadrant, the positive ratio is:",
+          "choices": [
+            "all three",
+            "tan",
+            "cos",
+            "sin"
+          ],
+          "answer": 3,
+          "explain": "Quadrant signs.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
