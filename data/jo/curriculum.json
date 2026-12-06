@@ -193512,6 +193512,198 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "id": "jo-top-m6-soc-climate",
+                  "name": "Grade 6 Social Studies: Climate elements (Term 2, unit 7)",
+                  "lessons": [
+                    {
+                      "id": "jo-les-m6-soc-temp",
+                      "title": "Climate: factors that affect temperature",
+                      "minutes": 40,
+                      "requires": [
+                        "jo-les-m6-soc-coop"
+                      ],
+                      "summary": "Explain how latitude, altitude, plant cover and distance from the sea change temperature.",
+                      "points": [
+                        "Weather is the state of the air over a short time. Climate is the average weather over a long time. Climate elements are temperature, precipitation, condensation, air pressure and wind.",
+                        "Latitude: places near the equator get direct sunlight, so they are hot. Temperature falls gradually toward the poles. In Jordan, the Jordan Valley is warmer than the north and the highlands.",
+                        "Altitude: temperature falls about 1 degree Celsius for every 150 metres of height. Worked example: a town at 750 m is 5 degrees colder than the sea-level place near it (750 / 150 = 5).",
+                        "Plant cover: plants cool the air, give shade and add moisture. Areas without plants heat up fast in the day and lose heat fast at night, so the temperature range is large (desert).",
+                        "Planting shade trees in cities helps to lower temperature and gives shade.",
+                        "Distance from the sea: the sea heats and cools slowly, so coastal places have a mild climate. Inland places have a bigger range."
+                      ],
+                      "terms": [
+                        {
+                          "t": "climate",
+                          "d": "المناخ"
+                        },
+                        {
+                          "t": "latitude",
+                          "d": "دائرة العرض"
+                        },
+                        {
+                          "t": "altitude",
+                          "d": "الارتفاع"
+                        },
+                        {
+                          "t": "temperature range",
+                          "d": "المدى الحراري"
+                        }
+                      ],
+                      "examples": [
+                        "Altitude 600 m: 600 / 150 = 4 degrees colder.",
+                        "Direct sunlight near the equator means high temperature."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        {
+                          "resourceId": "res-nccd-g6-soc-f2",
+                          "note": "Term 2, unit 7, lesson 1, pp26-29"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "jo-les-m6-soc-cond",
+                      "title": "Condensation and its forms",
+                      "minutes": 40,
+                      "requires": [
+                        "jo-les-m6-soc-temp"
+                      ],
+                      "summary": "Describe how water vapour becomes clouds, fog, dew and frost.",
+                      "points": [
+                        "Condensation is the change of water vapour in the air into liquid droplets when the air cools.",
+                        "The water cycle: the sun heats seas and plants, water evaporates, vapour rises, cools and condenses into clouds, then falls as precipitation and returns to rivers and seas.",
+                        "Clouds: groups of tiny water drops high in the atmosphere. They are the main source of rain, snow and hail.",
+                        "Fog: tiny water droplets near the ground that reduce visibility. It forms when cold air near the surface cools and vapour condenses.",
+                        "Dew: small drops that form at night or early morning on cool surfaces such as leaves, car windows and grass.",
+                        "Frost: tiny ice crystals that form when vapour turns to ice at a temperature below freezing. It can damage crops and cause road accidents.",
+                        "Worked example: on a cold clear night the grass cools, vapour touches it and becomes dew. If the temperature falls below 0 degrees, the same vapour makes frost."
+                      ],
+                      "terms": [
+                        {
+                          "t": "condensation",
+                          "d": "التكاثف"
+                        },
+                        {
+                          "t": "fog",
+                          "d": "الضباب"
+                        },
+                        {
+                          "t": "dew",
+                          "d": "الندى"
+                        },
+                        {
+                          "t": "frost",
+                          "d": "الصقيع"
+                        }
+                      ],
+                      "examples": [
+                        "Cooling vapour becomes droplets.",
+                        "Below 0 degrees: frost."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        {
+                          "resourceId": "res-nccd-g6-soc-f2",
+                          "note": "Term 2, unit 7, lesson 2, pp30-33"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "jo-les-m6-soc-precip",
+                      "title": "Precipitation and rainfall in Jordan",
+                      "minutes": 40,
+                      "requires": [
+                        "jo-les-m6-soc-cond"
+                      ],
+                      "summary": "Name the forms of precipitation and describe rainfall distribution in Jordan.",
+                      "points": [
+                        "Precipitation is water falling from the atmosphere to the ground as rain, hail or snow.",
+                        "Rain: the most important form. It gives drinking water, waters crops and feeds groundwater, rivers and springs.",
+                        "Hail: forms when rising air currents carry water to cold layers where it freezes into ice balls. When the balls get heavy, they fall.",
+                        "Snow: forms when vapour condenses below 0 degrees into thin ice crystals. Snow is a good water source because it melts slowly and feeds groundwater, springs and rivers.",
+                        "Rainfall in Jordan decreases from the north and west to the south and east. The reasons are distance from the Mediterranean, and the mountain heights that block rain from the east and south.",
+                        "Worked example: Ajloun in the north-west receives much more rain than Aqaba in the south, because it is closer to the Mediterranean and in the high mountains."
+                      ],
+                      "terms": [
+                        {
+                          "t": "precipitation",
+                          "d": "التساقط"
+                        },
+                        {
+                          "t": "rain",
+                          "d": "المطر"
+                        },
+                        {
+                          "t": "hail",
+                          "d": "البرد"
+                        },
+                        {
+                          "t": "snow",
+                          "d": "الثلج"
+                        }
+                      ],
+                      "examples": [
+                        "Rain is heaviest in the north-west highlands."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        {
+                          "resourceId": "res-nccd-g6-soc-f2",
+                          "note": "Term 2, unit 7, lesson 3, pp32-35"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "jo-les-m6-soc-wind",
+                      "title": "Air pressure and winds",
+                      "minutes": 40,
+                      "requires": [
+                        "jo-les-m6-soc-precip"
+                      ],
+                      "summary": "Explain air pressure, how wind forms and the types of winds.",
+                      "points": [
+                        "Air pressure is the weight of the column of air above one square unit of the Earth. It is measured in millibars with a barometer. At sea level it is about 1013 millibars.",
+                        "Pressure falls as you go up, because the air gets thinner. That is why climbers feel difficulty breathing high on mountains.",
+                        "Warm air rises, so pressure is low. Cold air sinks, so pressure is high.",
+                        "Wind is the horizontal movement of air from high pressure to low pressure. Speed is measured by an anemometer. A wind is named by the direction it comes from: a wind from the west is a west wind.",
+                        "Permanent winds: trade winds, westerlies and polar winds, linked to permanent pressure belts.",
+                        "Seasonal winds (monsoons) blow over large areas and change with the season.",
+                        "Local winds blow in a small area for a short time, for example the Khamasin winds that blow from Egypt and the Arabian Peninsula between mid-March and May. They carry dust, hurt crops and the respiratory system, and reduce visibility.",
+                        "Daily winds: sea breeze and land breeze. In the day, land heats faster than sea, so air rises over land and cool sea air moves in (sea breeze). At night the land cools faster, so the wind blows toward the sea (land breeze)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "air pressure",
+                          "d": "الضغط الجوي"
+                        },
+                        {
+                          "t": "wind",
+                          "d": "الرياح"
+                        },
+                        {
+                          "t": "anemometer",
+                          "d": "مقياس سرعة الرياح"
+                        },
+                        {
+                          "t": "sea breeze",
+                          "d": "نسيم البحر"
+                        }
+                      ],
+                      "examples": [
+                        "Wind goes from high to low pressure.",
+                        "Day: sea breeze. Night: land breeze."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        {
+                          "resourceId": "res-nccd-g6-soc-f2",
+                          "note": "Term 2, unit 7, lesson 4, pp36-39"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
