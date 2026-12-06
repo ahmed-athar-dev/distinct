@@ -46,5 +46,5 @@ export function practiceQuiz(row) {
     else if (q.type === 'written' && q.modelAnswer) qs.push({ difficulty: 2, ...q, id });
   });
   if (!qs.length) return null;
-  return { id: '__custom__', title: `${e.title} (تدريب)`, subjectId: row.subjectId, lessonId: null, topicId: null, questions: qs };
+  return { id: '__custom__', exam: { id: e.id || '', title: e.title, year: e.year || null, duration_min: e.duration_min || null, source: srcLabel(e) }, title: `${e.title} (تدريب)`, subjectId: row.subjectId, lessonId: null, topicId: null, questions: qs };
 }

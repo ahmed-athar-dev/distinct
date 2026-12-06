@@ -44,11 +44,13 @@
     <span id="hist-stat" role="status"></span>
   </div>
 
+  <div class="card" id="free-box" style="display:none;margin-top:14px"></div>
+
   <div class="card" id="file-box" style="margin-top:14px;display:none">
     <strong>سؤال عن ملف</strong>
-    <p class="muted" style="margin:6px 0 10px;font-size:.92rem">يُقبل DOCX أو TXT أو CSV حتى 3 ميغابايت. يُقرأ الملف على جهازك ولا يُرفع. يُرسل إلى المدرس مقطع نصي واحد فقط (حتى 1200 حرف) هو الأقرب لكلمات سؤالك، ويظهر لك المقطع المرسل. PDF غير مدعوم حاليًا.</p>
+    <p class="muted" style="margin:6px 0 10px;font-size:.92rem">يُقبل DOCX أو TXT أو CSV أو PDF نصي حتى 3 ميغابايت (PDF الصور الممسوحة غير مدعوم). يُقرأ الملف على جهازك ولا يُرفع. يُرسل إلى المدرس مقطع نصي واحد فقط (حتى 1200 حرف) هو الأقرب لكلمات سؤالك، ويظهر لك المقطع المرسل. PDF غير مدعوم حاليًا.</p>
     <div class="row" style="flex-wrap:wrap;gap:8px">
-      <input id="f" type="file" accept=".docx,.txt,.csv" aria-label="الملف">
+      <input id="f" type="file" accept=".docx,.txt,.csv,.pdf" aria-label="الملف">
       <input id="fq" type="text" placeholder="سؤالك عن الملف…" aria-label="سؤالك عن الملف" style="flex:1;min-width:180px;padding:10px 14px;border:1px solid var(--border,#cbd5e1);border-radius:999px;background:var(--card,#fff);color:inherit;font:inherit">
       <div id="fstat" class="muted" role="status" style="flex-basis:100%;font-size:.88rem"></div>
       <button class="btn sm" id="fsend" type="button">إرسال المقطع</button>
@@ -68,6 +70,7 @@ import { getCurriculum, findLesson } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 import { buildContext, STEP_MODE, QUICK } from './assets/js/tutor-ctx.js';
 boot('tutor.html');
+import('./assets/js/tutor-free.js').then(m => m.mountFreeHelper(document.getElementById('free-box'), new URLSearchParams(location.search).get('lesson') || ''));
 
 let lastQA = null;
 document.getElementById('fb-open').addEventListener('click', () => openFeedback('tutor', lastQA));

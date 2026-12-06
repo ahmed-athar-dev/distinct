@@ -80,7 +80,7 @@ document.getElementById('wipe').addEventListener('click', () => {
 refreshIcons();
 
 { const cur = String(localStorage.getItem('distinct.fs') || '100');
-  const mark = () => document.querySelectorAll('#fs-row [data-fs]').forEach(b => { const on = b.dataset.fs === String(localStorage.getItem('distinct.fs') || '100'); b.classList.toggle('info', on); b.setAttribute('aria-pressed', on); });
+  const mark = () => document.querySelectorAll('#fs-row [data-fs]').forEach(b => { const on = b.dataset.fs === String(localStorage.getItem('distinct.fs') || '100'); b.classList.toggle('sel', on); b.setAttribute('aria-pressed', on); });
   mark();
   document.getElementById('fs-row')?.addEventListener('click', e => { const b = e.target.closest('[data-fs]'); if (!b) return; applyFontScale(b.dataset.fs); mark(); toast('تم تغيير حجم الخط'); }); }
 </script>

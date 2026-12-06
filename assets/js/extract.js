@@ -133,6 +133,25 @@ const Extract = (() => {
     return out.join('\n');
   }
 
+  // PDF: pdf.js (Apache-2.0) محلي على الموقع نفسه، يُحمَّل عند اختيار PDF فقط، ويعمل على جهازك بلا رفع. نصوص فقط (لا OCR للصور الممسوحة).
+  async function pdf(file) {
+    let lib;
+    try { lib = await import('../vendor/pdfjs/pdf.min.mjs'); } catch (e) { fail('pdf', 'تعذر تحميل قارئ PDF. تحقق من الاتصال وأعد المحاولة'); }
+    lib.GlobalWorkerOptions.workerSrc = new URL('assets/vendor/pdfjs/pdf.worker.min.mjs', document.baseURI).href;
+    let doc;
+    try { doc = await lib.getDocument({ data: new Uint8Array(await file.arrayBuffer()), isEvalSupported: false, enableXfa: false, disableFontFace: true }).promise; }
+    catch (e) { fail('corrupt', /password/i.test(String(e && e.name || e && e.message)) ? 'ملف PDF محمي بكلمة سر' : 'ملف PDF غير صالح'); }
+    const out = [], pages = Math.min(doc.numPages, 80);
+    for (let i = 1; i <= pages; i++) {
+      const c = await (await doc.getPage(i)).getTextContent();
+      out.push(c.items.map(x => x.str).join(' '));
+      if (out.join('\n').length > MAX_TEXT * 2) break;
+    }
+    const t = out.join('\n').trim();
+    if (!t) fail('empty', 'لا نص في هذا PDF (قد يكون صفحات ممسوحة كصور)');
+    return t;
+  }
+
   async function plain(file) {
     const bytes = new Uint8Array(await file.arrayBuffer());
     // UTF-16 مع BOM
@@ -153,7 +172,7 @@ const Extract = (() => {
     let text;
     if (name.endsWith('.docx')) text = await docx(file);
     else if (name.endsWith('.txt') || name.endsWith('.csv')) text = await plain(file);
-    else if (name.endsWith('.pdf')) fail('pdf', 'PDF غير مدعوم محليًا بعد');
+    else if (name.endsWith('.pdf')) text = await pdf(file);
     else fail('type', 'نوع الملف غير مدعوم');
     text = text.replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim();
     if (!text) fail('empty', 'لم أجد نصًا في الملف');
