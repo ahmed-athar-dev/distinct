@@ -148206,7 +148206,7 @@
     {
       "id": "eg-q-g12-pq-c8",
       "lessonId": "eg-les-g12-pq-c8",
-      "topicId": "eg-top-g12-pq-u3",
+      "topicId": "eg-top-g12-pq-u2",
       "subjectId": "eg-subj-g12-phys-en",
       "title": "اختبار: Chapter 8: Modern electronics",
       "questions": [
@@ -148258,6 +148258,478 @@
           ],
           "answer": 2,
           "explain": "Truth table of AND.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-c1",
+      "lessonId": "eg-les-g12-pg-c1",
+      "topicId": "eg-top-g12-pg-u1",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Chapitre 1 : Le courant électrique et la loi d'Ohm",
+      "questions": [
+        {
+          "id": "c1q1",
+          "type": "mcq",
+          "body": "La loi d'Ohm s'écrit :",
+          "choices": [
+            "V = I + R",
+            "V = I R",
+            "V = R / I",
+            "V = I / R"
+          ],
+          "answer": 1,
+          "explain": "Tension proportionnelle au courant.",
+          "difficulty": 1
+        },
+        {
+          "id": "c1q2",
+          "type": "mcq",
+          "body": "Deux résistances en série ont pour résistance totale :",
+          "choices": [
+            "R1 fois R2",
+            "R1 + R2",
+            "1/R1 + 1/R2",
+            "R1 - R2"
+          ],
+          "answer": 1,
+          "explain": "Les résistances en série s'additionnent.",
+          "difficulty": 2
+        },
+        {
+          "id": "c1q3",
+          "type": "tf",
+          "body": "La résistance d'un fil augmente quand sa longueur augmente.",
+          "answer": true,
+          "explain": "R est proportionnelle à L.",
+          "difficulty": 1
+        },
+        {
+          "id": "c1q4",
+          "type": "mcq",
+          "body": "La tension aux bornes d'une source de résistance interne r est :",
+          "choices": [
+            "fem sur r",
+            "fem plus I r",
+            "fem fois r",
+            "fem moins I r"
+          ],
+          "answer": 3,
+          "explain": "Tension perdue dans la source.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-c2",
+      "lessonId": "eg-les-g12-pg-c2",
+      "topicId": "eg-top-g12-pg-u1",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Chapitre 2 : L'effet magnétique du courant et les instruments de mesure",
+      "questions": [
+        {
+          "id": "c2q1",
+          "type": "mcq",
+          "body": "La force sur un fil parcouru par un courant dans un champ magnétique est :",
+          "choices": [
+            "F = B / I",
+            "F = I L",
+            "F = B I L sin theta",
+            "F = B I / L"
+          ],
+          "answer": 2,
+          "explain": "Loi de la force magnétique.",
+          "difficulty": 1
+        },
+        {
+          "id": "c2q2",
+          "type": "mcq",
+          "body": "Pour transformer un galvanomètre en ampèremètre on branche une :",
+          "choices": [
+            "capacité",
+            "forte résistance en série",
+            "pile en série",
+            "faible résistance en parallèle"
+          ],
+          "answer": 3,
+          "explain": "Le shunt prend la plus grande part du courant.",
+          "difficulty": 2
+        },
+        {
+          "id": "c2q3",
+          "type": "tf",
+          "body": "Un voltmètre se fait en ajoutant une forte résistance en série avec un galvanomètre.",
+          "answer": true,
+          "explain": "La résistance multiplicatrice limite le courant.",
+          "difficulty": 1
+        },
+        {
+          "id": "c2q4",
+          "type": "mcq",
+          "body": "Le champ magnétique à l'intérieur d'un long solénoïde est :",
+          "choices": [
+            "mu I / 2 pi d",
+            "mu n I",
+            "mu I L",
+            "nul"
+          ],
+          "answer": 1,
+          "explain": "Uniforme à l'intérieur.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-c3",
+      "lessonId": "eg-les-g12-pg-c3",
+      "topicId": "eg-top-g12-pg-u1",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Chapitre 3 : L'induction électromagnétique",
+      "questions": [
+        {
+          "id": "c3q1",
+          "type": "mcq",
+          "body": "La loi de Faraday relie la fem induite à :",
+          "choices": [
+            "la couleur du fil",
+            "la masse de la bobine",
+            "la vitesse de variation du flux",
+            "la durée seulement"
+          ],
+          "answer": 2,
+          "explain": "Énoncé de la loi.",
+          "difficulty": 1
+        },
+        {
+          "id": "c3q2",
+          "type": "mcq",
+          "body": "La loi de Lenz dit que le courant induit :",
+          "choices": [
+            "s'oppose à la cause qui le produit",
+            "favorise la variation",
+            "est toujours constant",
+            "est toujours nul"
+          ],
+          "answer": 0,
+          "explain": "Conservation de l'énergie.",
+          "difficulty": 2
+        },
+        {
+          "id": "c3q3",
+          "type": "tf",
+          "body": "Dans un transformateur, Vs/Vp égale Ns/Np.",
+          "answer": true,
+          "explain": "Rapport des spires.",
+          "difficulty": 1
+        },
+        {
+          "id": "c3q4",
+          "type": "mcq",
+          "body": "L'unité d'inductance est :",
+          "choices": [
+            "le henry",
+            "l'ohm",
+            "le farad",
+            "le tesla"
+          ],
+          "answer": 0,
+          "explain": "Unité de L.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-c4",
+      "lessonId": "eg-les-g12-pg-c4",
+      "topicId": "eg-top-g12-pg-u1",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Chapitre 4 : Les circuits à courant alternatif",
+      "questions": [
+        {
+          "id": "c4q1",
+          "type": "mcq",
+          "body": "La valeur efficace d'une tension alternative est :",
+          "choices": [
+            "le maximum divisé par racine de 2",
+            "le maximum fois 2",
+            "le double de la moyenne",
+            "le maximum au carré"
+          ],
+          "answer": 0,
+          "explain": "Valeur effective.",
+          "difficulty": 1
+        },
+        {
+          "id": "c4q2",
+          "type": "mcq",
+          "body": "À la résonance d'un circuit RLC série :",
+          "choices": [
+            "XL est nul",
+            "R est nul",
+            "XL égale XC",
+            "le courant est nul"
+          ],
+          "answer": 2,
+          "explain": "L'impédance est la plus petite.",
+          "difficulty": 2
+        },
+        {
+          "id": "c4q3",
+          "type": "tf",
+          "body": "Dans une résistance pure, le courant et la tension sont en phase.",
+          "answer": true,
+          "explain": "Aucun déphasage.",
+          "difficulty": 1
+        },
+        {
+          "id": "c4q4",
+          "type": "mcq",
+          "body": "L'impédance d'un circuit RLC série est :",
+          "choices": [
+            "R + XL + XC",
+            "R fois XL",
+            "XL / XC",
+            "la racine de R au carré plus (XL - XC) au carré"
+          ],
+          "answer": 3,
+          "explain": "Somme de phaseurs.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-c5",
+      "lessonId": "eg-les-g12-pg-c5",
+      "topicId": "eg-top-g12-pg-u2",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Chapitre 5 : La dualité onde-corpuscule",
+      "questions": [
+        {
+          "id": "c5q1",
+          "type": "mcq",
+          "body": "L'énergie d'un photon est :",
+          "choices": [
+            "h / f",
+            "f / h",
+            "h f",
+            "h au carré"
+          ],
+          "answer": 2,
+          "explain": "Relation de Planck.",
+          "difficulty": 1
+        },
+        {
+          "id": "c5q2",
+          "type": "mcq",
+          "body": "Augmenter l'intensité lumineuse dans l'effet photoélectrique accroît :",
+          "choices": [
+            "l'énergie cinétique de chaque électron",
+            "la fréquence seuil",
+            "le travail d'extraction",
+            "le nombre d'électrons éjectés"
+          ],
+          "answer": 3,
+          "explain": "Plus d'intensité signifie plus de photons.",
+          "difficulty": 2
+        },
+        {
+          "id": "c5q3",
+          "type": "tf",
+          "body": "La matière a des propriétés ondulatoires de longueur d'onde h sur m v.",
+          "answer": true,
+          "explain": "Hypothèse de De Broglie.",
+          "difficulty": 1
+        },
+        {
+          "id": "c5q4",
+          "type": "mcq",
+          "body": "Les électrons sont éjectés seulement quand l'énergie du photon dépasse :",
+          "choices": [
+            "la charge",
+            "la masse",
+            "le travail d'extraction",
+            "la résistance"
+          ],
+          "answer": 2,
+          "explain": "Condition de seuil.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-c6",
+      "lessonId": "eg-les-g12-pg-c6",
+      "topicId": "eg-top-g12-pg-u2",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Chapitre 6 : Les spectres atomiques",
+      "questions": [
+        {
+          "id": "c6q1",
+          "type": "mcq",
+          "body": "Quand un électron passe à un niveau inférieur, l'atome émet :",
+          "choices": [
+            "un neutron",
+            "un proton",
+            "un photon",
+            "rien"
+          ],
+          "answer": 2,
+          "explain": "La différence d'énergie devient lumière.",
+          "difficulty": 1
+        },
+        {
+          "id": "c6q2",
+          "type": "mcq",
+          "body": "La série de Balmer se termine au niveau :",
+          "choices": [
+            "n = 1",
+            "n = 3",
+            "n = 4",
+            "n = 2"
+          ],
+          "answer": 3,
+          "explain": "Raies visibles de l'hydrogène.",
+          "difficulty": 2
+        },
+        {
+          "id": "c6q3",
+          "type": "tf",
+          "body": "Chaque élément a son spectre de raies caractéristique.",
+          "answer": true,
+          "explain": "Sert à identifier les éléments.",
+          "difficulty": 1
+        },
+        {
+          "id": "c6q4",
+          "type": "mcq",
+          "body": "L'énergie du niveau n de l'hydrogène est :",
+          "choices": [
+            "-13,6 n eV",
+            "13,6 n eV",
+            "-13,6 eV sur n au carré",
+            "n au carré"
+          ],
+          "answer": 2,
+          "explain": "Formule de Bohr.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-c7",
+      "lessonId": "eg-les-g12-pg-c7",
+      "topicId": "eg-top-g12-pg-u2",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Chapitre 7 : Le laser",
+      "questions": [
+        {
+          "id": "c7q1",
+          "type": "mcq",
+          "body": "La lumière laser est :",
+          "choices": [
+            "cohérente et monochromatique",
+            "de phase aléatoire",
+            "blanche et diffuse",
+            "incohérente"
+          ],
+          "answer": 0,
+          "explain": "Propriétés clés.",
+          "difficulty": 1
+        },
+        {
+          "id": "c7q2",
+          "type": "mcq",
+          "body": "L'action laser exige :",
+          "choices": [
+            "une grande résistance",
+            "une inversion de population",
+            "un transformateur",
+            "un aimant"
+          ],
+          "answer": 1,
+          "explain": "Plus d'atomes excités.",
+          "difficulty": 2
+        },
+        {
+          "id": "c7q3",
+          "type": "tf",
+          "body": "L'émission stimulée produit un photon identique au photon stimulant.",
+          "answer": true,
+          "explain": "Même fréquence, phase et direction.",
+          "difficulty": 1
+        },
+        {
+          "id": "c7q4",
+          "type": "mcq",
+          "body": "Le laser hélium-néon est un exemple de :",
+          "choices": [
+            "laser à gaz",
+            "laser à liquide seulement",
+            "laser à solide",
+            "laser nucléaire"
+          ],
+          "answer": 0,
+          "explain": "Laser à gaz courant.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pg-c8",
+      "lessonId": "eg-les-g12-pg-c8",
+      "topicId": "eg-top-g12-pg-u2",
+      "subjectId": "eg-subj-g12-phys-fr",
+      "title": "اختبار: Chapitre 8 : L'électronique moderne",
+      "questions": [
+        {
+          "id": "c8q1",
+          "type": "mcq",
+          "body": "Une diode conduit quand elle est :",
+          "choices": [
+            "polarisée en inverse",
+            "polarisée en direct",
+            "chauffée seulement",
+            "non connectée"
+          ],
+          "answer": 1,
+          "explain": "La polarisation directe laisse passer le courant.",
+          "difficulty": 1
+        },
+        {
+          "id": "c8q2",
+          "type": "mcq",
+          "body": "Un semi-conducteur de type n s'obtient en dopant avec :",
+          "choices": [
+            "un métal",
+            "un atome pentavalent",
+            "un gaz rare",
+            "un atome trivalent"
+          ],
+          "answer": 1,
+          "explain": "Électrons en excès.",
+          "difficulty": 2
+        },
+        {
+          "id": "c8q3",
+          "type": "tf",
+          "body": "Un transistor peut servir d'amplificateur et d'interrupteur.",
+          "answer": true,
+          "explain": "Le courant de base commande le courant de collecteur.",
+          "difficulty": 1
+        },
+        {
+          "id": "c8q4",
+          "type": "mcq",
+          "body": "Une porte ET donne la sortie 1 seulement quand :",
+          "choices": [
+            "une entrée vaut 1",
+            "les deux entrées valent 0",
+            "les deux entrées valent 1",
+            "l'entrée vaut 0"
+          ],
+          "answer": 2,
+          "explain": "Table de vérité du ET.",
           "difficulty": 1
         }
       ]
