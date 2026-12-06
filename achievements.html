@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إنجازاتي — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:760px">
+  <div class="section-head"><h1 style="font-size:26px;margin:0">إنجازاتي</h1></div>
+  <p class="muted" style="margin:0 0 16px">تقدّمك خاص بك وحدك: لا لوحة ترتيب ولا مقارنة بغيرك، ولا تخسر نقاطًا إن غبت. النقاط تكافئ التعلم والجهد.</p>
+  <div id="ach"></div>
+</main>
+<script type="module">
+import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
+import { getCurriculum } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+import { compute, POINTS } from './assets/js/achcore.js';
+boot('achievements.html');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const cur = await getCurriculum();
+const topics = [];
+for (const st of cur.stages || []) for (const tr of st.tracks || []) for (const s of tr.subjects || []) { if (s.sharedAlias) continue; for (const tp of s.topics || []) topics.push({ id: tp.id, name: `${tp.name}`, lessonIds: (tp.lessons || []).map(l => l.id) }); }
+const prog = store.getProgress();
+const r = compute({ lessons: prog.lessons, results: store.getResults(), attempts: prog.attempts }, topics, new Date());
+const L = r.level;
+const bar = (pct, tone = 'var(--indigo-500)') => `<div class="progress" style="margin:6px 0"><span style="width:${pct}%;background:${tone}"></span></div>`;
+const earned = r.badges.filter(b => b.earned).length;
+document.getElementById('ach').innerHTML = `<div class="stack">
+  <div class="card" style="text-align:center;padding:22px">
+    <div class="muted small">مستواك</div>
+    <h2 style="font-size:28px;margin:4px 0">${L.index}. ${esc(L.name)}</h2>
+    <div style="font-size:20px;font-weight:800">${r.points} <span class="muted small" style="font-weight:600">نقطة</span></div>
+    ${bar(L.pct)}
+    <div class="muted small">${L.next ? `${L.next - r.points} نقطة للوصول إلى «${esc(L.nextName)}»` : 'وصلت إلى أعلى مستوى. بارك الله في جهدك.'}</div>
+  </div>
+  <div class="card">
+    <h2 style="font-size:18px;margin-bottom:4px">تحديات هذا الأسبوع</h2>
+    <p class="muted small" style="margin:0 0 10px">تبدأ الأسبوع من السبت وتتجدد معه. كل تحدٍّ منجز يمنحك ${POINTS.challenge} نقطة.</p>
+    ${r.challenges.map(c => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div class="between"><strong>${c.done ? '✓ ' : ''}${esc(c.title)}</strong><span class="muted small">${c.value} / ${c.target}</span></div>${bar(Math.round(100 * c.value / c.target), c.done ? 'var(--teal-400,#14b8a6)' : 'var(--indigo-500)')}</div>`).join('')}
+  </div>
+  <div class="card">
+    <h2 style="font-size:18px;margin-bottom:10px">الأوسمة <span class="muted small">(${earned} من ${r.badges.length})</span></h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px">
+      ${r.badges.map(b => `<div style="border:1px solid var(--border);border-radius:14px;padding:12px;text-align:center;${b.earned ? '' : 'opacity:.5'}"><span class="subject-icon" style="width:40px;height:40px;margin:0 auto 8px;${b.earned ? 'background:linear-gradient(135deg,var(--indigo-500),var(--purple-400))' : ''}"><i data-lucide="${b.earned ? b.icon : 'lock'}"></i></span><div style="font-weight:700;font-size:14px">${esc(b.title)}</div><div class="muted small" style="font-size:12px">${esc(b.desc)}</div></div>`).join('')}
+    </div>
+  </div>
+  <div class="card">
+    <h2 style="font-size:18px;margin-bottom:10px">وحدات أتممتها (${r.units.length})</h2>
+    ${r.units.length ? r.units.map(u => `<div style="padding:8px 0;border-top:1px solid var(--border)"><i data-lucide="badge-check"></i> ${esc(u.name)}</div>`).join('') : '<p class="muted small" style="margin:0">أكمل كل دروس وحدة واحدة لتحصل على وسامها (+' + POINTS.unit + ' نقطة).</p>'}
+  </div>
+  <div class="card"><h2 style="font-size:16px;margin-bottom:6px">كيف تُحسب النقاط؟</h2>
+    <p class="muted small" style="margin:0;line-height:1.9">درس مكتمل ${POINTS.lesson}، اختبار منتهٍ ${POINTS.quiz} (+${POINTS.quizMastery} عند 80% فأكثر)، وحدة مكتملة ${POINTS.unit}، كل يوم دراسة ${POINTS.day}، ونقطة لكل إجابة بحد ${POINTS.answersPerDayCap} في اليوم. تُحسب من بيانات هذا الجهاز ولا تُرسل لأحد.</p></div>
+  <a class="btn ghost" href="profile.html"><i data-lucide="arrow-right"></i> ملفي</a>
+</div>`;
+refreshIcons();
+</script>
+</body>
+</html>
