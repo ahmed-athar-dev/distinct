@@ -141476,6 +141476,1776 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-gn-g1",
+      "lessonId": "eg-les-g11-gn-g1",
+      "topicId": "eg-top-g11-gn-u1",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Real functions, monotony and even and odd functions",
+      "questions": [
+        {
+          "id": "g1q1",
+          "type": "mcq",
+          "body": "An even function has a graph symmetric about:",
+          "choices": [
+            "the x-axis",
+            "the line y = x",
+            "the y-axis",
+            "the origin"
+          ],
+          "answer": 2,
+          "explain": "Even symmetry.",
+          "difficulty": 1
+        },
+        {
+          "id": "g1q2",
+          "type": "mcq",
+          "body": "If f(-x) = -f(x), the function is:",
+          "choices": [
+            "linear only",
+            "constant",
+            "even",
+            "odd"
+          ],
+          "answer": 3,
+          "explain": "Odd symmetry.",
+          "difficulty": 2
+        },
+        {
+          "id": "g1q3",
+          "type": "tf",
+          "body": "A function is increasing on an interval when outputs grow as inputs grow.",
+          "answer": true,
+          "explain": "Increasing defined.",
+          "difficulty": 1
+        },
+        {
+          "id": "g1q4",
+          "type": "mcq",
+          "body": "The domain of f(x) = square root of x excludes:",
+          "choices": [
+            "zero",
+            "positive numbers",
+            "negative numbers",
+            "fractions"
+          ],
+          "answer": 2,
+          "explain": "Under the root.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-g2",
+      "lessonId": "eg-les-g11-gn-g2",
+      "topicId": "eg-top-g11-gn-u1",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Graphical representation with transformations and absolute value problems",
+      "questions": [
+        {
+          "id": "g2q1",
+          "type": "mcq",
+          "body": "The graph of f(x) + 2 is the graph of f shifted:",
+          "choices": [
+            "down by 2",
+            "up by 2",
+            "right by 2",
+            "left by 2"
+          ],
+          "answer": 1,
+          "explain": "Outside constant.",
+          "difficulty": 1
+        },
+        {
+          "id": "g2q2",
+          "type": "mcq",
+          "body": "Multiplying f(x) by 3 performs a:",
+          "choices": [
+            "rotation",
+            "horizontal shift",
+            "reflection",
+            "vertical stretching"
+          ],
+          "answer": 3,
+          "explain": "Scaling the graph.",
+          "difficulty": 2
+        },
+        {
+          "id": "g2q3",
+          "type": "tf",
+          "body": "|x - 2| < 3 is equivalent to -3 < x - 2 < 3.",
+          "answer": true,
+          "explain": "Absolute value cases.",
+          "difficulty": 1
+        },
+        {
+          "id": "g2q4",
+          "type": "mcq",
+          "body": "The solutions of f(x) = g(x) appear graphically as:",
+          "choices": [
+            "asymptotes",
+            "axes",
+            "endpoints",
+            "intersection points"
+          ],
+          "answer": 3,
+          "explain": "Reading solutions.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-g3",
+      "lessonId": "eg-les-g11-gn-g3",
+      "topicId": "eg-top-g11-gn-u2",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Rational exponents and exponential functions and equations",
+      "questions": [
+        {
+          "id": "g3q1",
+          "type": "mcq",
+          "body": "The nth root of x equals x to the power:",
+          "choices": [
+            "n",
+            "-n",
+            "1/n",
+            "n squared"
+          ],
+          "answer": 2,
+          "explain": "Roots as powers.",
+          "difficulty": 1
+        },
+        {
+          "id": "g3q2",
+          "type": "mcq",
+          "body": "An exponential function with base 3 shows:",
+          "choices": [
+            "decay",
+            "growth",
+            "a circle",
+            "no change"
+          ],
+          "answer": 1,
+          "explain": "Base greater than 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "g3q3",
+          "type": "tf",
+          "body": "A negative exponent means a reciprocal: x^-2 = 1/x^2.",
+          "answer": true,
+          "explain": "Negative exponents.",
+          "difficulty": 1
+        },
+        {
+          "id": "g3q4",
+          "type": "mcq",
+          "body": "Solving 3^x = 81 gives x equal to:",
+          "choices": [
+            "4",
+            "9",
+            "3",
+            "27"
+          ],
+          "answer": 0,
+          "explain": "81 is 3 to the 4.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-g4",
+      "lessonId": "eg-les-g11-gn-g4",
+      "topicId": "eg-top-g11-gn-u2",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: The logarithmic function and properties of logarithms",
+      "questions": [
+        {
+          "id": "g4q1",
+          "type": "mcq",
+          "body": "log base 10 of 100 equals:",
+          "choices": [
+            "1",
+            "10",
+            "2",
+            "100"
+          ],
+          "answer": 2,
+          "explain": "10 squared is 100.",
+          "difficulty": 1
+        },
+        {
+          "id": "g4q2",
+          "type": "mcq",
+          "body": "The power rule turns log of x cubed into:",
+          "choices": [
+            "(log x)^3",
+            "log 3x",
+            "x + 3",
+            "3 log x"
+          ],
+          "answer": 3,
+          "explain": "Exponent as multiplier.",
+          "difficulty": 2
+        },
+        {
+          "id": "g4q3",
+          "type": "tf",
+          "body": "Only positive numbers have real logarithms.",
+          "answer": true,
+          "explain": "Domain of the logarithm.",
+          "difficulty": 1
+        },
+        {
+          "id": "g4q4",
+          "type": "mcq",
+          "body": "The natural logarithm uses the base:",
+          "choices": [
+            "pi",
+            "2",
+            "e",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "Base of ln.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-g5",
+      "lessonId": "eg-les-g11-gn-g5",
+      "topicId": "eg-top-g11-gn-u3",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Introduction to limits and algebraic evaluation",
+      "questions": [
+        {
+          "id": "g5q1",
+          "type": "mcq",
+          "body": "The first step in evaluating a limit algebraically is:",
+          "choices": [
+            "factoring",
+            "the conjugate",
+            "graphing",
+            "direct substitution"
+          ],
+          "answer": 3,
+          "explain": "Try substituting first.",
+          "difficulty": 1
+        },
+        {
+          "id": "g5q2",
+          "type": "mcq",
+          "body": "The form 0/0 is called:",
+          "choices": [
+            "impossible",
+            "infinite",
+            "final",
+            "indeterminate"
+          ],
+          "answer": 3,
+          "explain": "More work needed.",
+          "difficulty": 2
+        },
+        {
+          "id": "g5q3",
+          "type": "tf",
+          "body": "A function can have a limit at a point where it is undefined.",
+          "answer": true,
+          "explain": "Approach, not arrival.",
+          "difficulty": 1
+        },
+        {
+          "id": "g5q4",
+          "type": "mcq",
+          "body": "Rationalizing uses multiplication by the:",
+          "choices": [
+            "denominator only",
+            "derivative",
+            "reciprocal",
+            "conjugate"
+          ],
+          "answer": 3,
+          "explain": "Clearing roots.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-g6",
+      "lessonId": "eg-les-g11-gn-g6",
+      "topicId": "eg-top-g11-gn-u3",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Limits at infinity",
+      "questions": [
+        {
+          "id": "g6q1",
+          "type": "mcq",
+          "body": "In a polynomial at infinity, the dominant part is:",
+          "choices": [
+            "the sign only",
+            "the leading term",
+            "the middle term",
+            "the constant"
+          ],
+          "answer": 1,
+          "explain": "Highest degree wins.",
+          "difficulty": 1
+        },
+        {
+          "id": "g6q2",
+          "type": "mcq",
+          "body": "If the denominator has the higher degree, the rational function approaches:",
+          "choices": [
+            "the numerator",
+            "infinity",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "Shrinking to zero.",
+          "difficulty": 2
+        },
+        {
+          "id": "g6q3",
+          "type": "tf",
+          "body": "Equal degrees give a limit equal to the ratio of the leading coefficients.",
+          "answer": true,
+          "explain": "Matching degrees.",
+          "difficulty": 1
+        },
+        {
+          "id": "g6q4",
+          "type": "mcq",
+          "body": "A finite limit at infinity draws on the graph a:",
+          "choices": [
+            "circle",
+            "corner",
+            "vertical asymptote",
+            "horizontal asymptote"
+          ],
+          "answer": 3,
+          "explain": "End behavior line.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-g7",
+      "lessonId": "eg-les-g11-gn-g7",
+      "topicId": "eg-top-g11-gn-u4",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: The sine rule",
+      "questions": [
+        {
+          "id": "g7q1",
+          "type": "mcq",
+          "body": "The sine rule sets side a over sin A equal to:",
+          "choices": [
+            "b plus sin B",
+            "cos B over b",
+            "b times sin B",
+            "b over sin B"
+          ],
+          "answer": 3,
+          "explain": "The sine rule formula.",
+          "difficulty": 1
+        },
+        {
+          "id": "g7q2",
+          "type": "mcq",
+          "body": "The ambiguous case arises because sin of an angle equals sin of its:",
+          "choices": [
+            "complement",
+            "supplement",
+            "double",
+            "half"
+          ],
+          "answer": 1,
+          "explain": "Two angles, one sine.",
+          "difficulty": 2
+        },
+        {
+          "id": "g7q3",
+          "type": "tf",
+          "body": "The area of a triangle equals half of a times b times sin C.",
+          "answer": true,
+          "explain": "Area by sine rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "g7q4",
+          "type": "mcq",
+          "body": "With two angles and one side known, the third angle comes from:",
+          "choices": [
+            "the sine rule only",
+            "guessing",
+            "the cosine rule",
+            "180 minus the sum of the two"
+          ],
+          "answer": 3,
+          "explain": "Angles sum to 180.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-g8",
+      "lessonId": "eg-les-g11-gn-g8",
+      "topicId": "eg-top-g11-gn-u4",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: The cosine rule",
+      "questions": [
+        {
+          "id": "g8q1",
+          "type": "mcq",
+          "body": "The cosine rule states a^2 = b^2 + c^2 minus:",
+          "choices": [
+            "bc cos 2A",
+            "2ab cos A",
+            "2bc cos A",
+            "2bc sin A"
+          ],
+          "answer": 2,
+          "explain": "The cosine rule formula.",
+          "difficulty": 1
+        },
+        {
+          "id": "g8q2",
+          "type": "mcq",
+          "body": "With three sides known, the cosine rule finds first:",
+          "choices": [
+            "a circle",
+            "a median",
+            "an angle",
+            "an area only"
+          ],
+          "answer": 2,
+          "explain": "Rearrange for cos A.",
+          "difficulty": 2
+        },
+        {
+          "id": "g8q3",
+          "type": "tf",
+          "body": "The cosine rule reduces to the Pythagorean theorem when the angle is 90 degrees.",
+          "answer": true,
+          "explain": "Cos 90 is zero.",
+          "difficulty": 1
+        },
+        {
+          "id": "g8q4",
+          "type": "mcq",
+          "body": "The best first tool when no side matches a known opposite angle is:",
+          "choices": [
+            "the sine rule",
+            "the cosine rule",
+            "the area rule",
+            "graphing"
+          ],
+          "answer": 1,
+          "explain": "Choosing the rule.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-a1",
+      "lessonId": "eg-les-g11-an-a1",
+      "topicId": "eg-top-g11-an-u1",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Forces",
+      "questions": [
+        {
+          "id": "a1q1",
+          "type": "mcq",
+          "body": "A force is fully described by magnitude, direction and:",
+          "choices": [
+            "color",
+            "point of application",
+            "mass only",
+            "time"
+          ],
+          "answer": 1,
+          "explain": "Vector nature of force.",
+          "difficulty": 1
+        },
+        {
+          "id": "a1q2",
+          "type": "mcq",
+          "body": "Forces whose lines of action meet at one point are called:",
+          "choices": [
+            "parallel",
+            "normal",
+            "concurrent",
+            "frictional"
+          ],
+          "answer": 2,
+          "explain": "Classification of forces.",
+          "difficulty": 2
+        },
+        {
+          "id": "a1q3",
+          "type": "tf",
+          "body": "Weight always acts vertically downward.",
+          "answer": true,
+          "explain": "Direction of gravity.",
+          "difficulty": 1
+        },
+        {
+          "id": "a1q4",
+          "type": "mcq",
+          "body": "Friction acts:",
+          "choices": [
+            "only on ropes",
+            "with the motion",
+            "vertically upward",
+            "opposite to the tendency of motion"
+          ],
+          "answer": 3,
+          "explain": "Role of friction.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-a2",
+      "lessonId": "eg-les-g11-an-a2",
+      "topicId": "eg-top-g11-an-u1",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Resolution of forces",
+      "questions": [
+        {
+          "id": "a2q1",
+          "type": "mcq",
+          "body": "The horizontal component of F at angle theta to the horizontal is:",
+          "choices": [
+            "F cos theta",
+            "F sin theta",
+            "F over theta",
+            "F tan theta"
+          ],
+          "answer": 0,
+          "explain": "Resolution rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "a2q2",
+          "type": "mcq",
+          "body": "Two perpendicular components 3 N and 4 N give a resultant of:",
+          "choices": [
+            "7 N",
+            "1 N",
+            "5 N",
+            "12 N"
+          ],
+          "answer": 2,
+          "explain": "Pythagorean triple.",
+          "difficulty": 2
+        },
+        {
+          "id": "a2q3",
+          "type": "tf",
+          "body": "If the angle is measured from the vertical, the vertical component is F cos theta.",
+          "answer": true,
+          "explain": "Sine and cosine swap.",
+          "difficulty": 1
+        },
+        {
+          "id": "a2q4",
+          "type": "mcq",
+          "body": "The tangent of the resultant angle equals:",
+          "choices": [
+            "X over Y",
+            "X plus Y",
+            "X times Y",
+            "Y over X"
+          ],
+          "answer": 3,
+          "explain": "Direction of the resultant.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-a3",
+      "lessonId": "eg-les-g11-an-a3",
+      "topicId": "eg-top-g11-an-u1",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Resultant of coplanar concurrent forces",
+      "questions": [
+        {
+          "id": "a3q1",
+          "type": "mcq",
+          "body": "The resultant of perpendicular 6 N and 8 N forces is:",
+          "choices": [
+            "2 N",
+            "14 N",
+            "10 N",
+            "48 N"
+          ],
+          "answer": 2,
+          "explain": "Square root of 100.",
+          "difficulty": 1
+        },
+        {
+          "id": "a3q2",
+          "type": "mcq",
+          "body": "Three forces in equilibrium drawn head to tail form a:",
+          "choices": [
+            "circle",
+            "closed triangle",
+            "parallelogram",
+            "straight line"
+          ],
+          "answer": 1,
+          "explain": "Triangle of forces.",
+          "difficulty": 2
+        },
+        {
+          "id": "a3q3",
+          "type": "tf",
+          "body": "The polygon rule draws forces head to tail.",
+          "answer": true,
+          "explain": "Graphical addition.",
+          "difficulty": 1
+        },
+        {
+          "id": "a3q4",
+          "type": "mcq",
+          "body": "If the resultant of all forces on a body is zero, the body is in:",
+          "choices": [
+            "rotation",
+            "acceleration",
+            "free fall",
+            "equilibrium"
+          ],
+          "answer": 3,
+          "explain": "Meaning of zero resultant.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-a4",
+      "lessonId": "eg-les-g11-an-a4",
+      "topicId": "eg-top-g11-an-u1",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Equilibrium under coplanar concurrent forces",
+      "questions": [
+        {
+          "id": "a4q1",
+          "type": "mcq",
+          "body": "Equilibrium of concurrent forces requires the resultant to be:",
+          "choices": [
+            "zero",
+            "maximum",
+            "vertical",
+            "horizontal"
+          ],
+          "answer": 0,
+          "explain": "Condition of balance.",
+          "difficulty": 1
+        },
+        {
+          "id": "a4q2",
+          "type": "mcq",
+          "body": "Lami's theorem applies to how many concurrent forces in equilibrium?",
+          "choices": [
+            "three",
+            "two",
+            "four",
+            "any number"
+          ],
+          "answer": 0,
+          "explain": "Exactly three forces.",
+          "difficulty": 2
+        },
+        {
+          "id": "a4q3",
+          "type": "tf",
+          "body": "In equilibrium the sum of vertical components is zero.",
+          "answer": true,
+          "explain": "Balance equation.",
+          "difficulty": 1
+        },
+        {
+          "id": "a4q4",
+          "type": "mcq",
+          "body": "Two symmetric strings holding a weight share it:",
+          "choices": [
+            "unequally always",
+            "only horizontally",
+            "equally",
+            "not at all"
+          ],
+          "answer": 2,
+          "explain": "Symmetry of tensions.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-a5",
+      "lessonId": "eg-les-g11-an-a5",
+      "topicId": "eg-top-g11-an-u1",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Equilibrium on a horizontal rough plane",
+      "questions": [
+        {
+          "id": "a5q1",
+          "type": "mcq",
+          "body": "The limiting friction equals:",
+          "choices": [
+            "mu plus R",
+            "R over mu",
+            "mu over R",
+            "mu R"
+          ],
+          "answer": 3,
+          "explain": "Friction law.",
+          "difficulty": 1
+        },
+        {
+          "id": "a5q2",
+          "type": "mcq",
+          "body": "On a horizontal plane with no vertical pull, the reaction R equals:",
+          "choices": [
+            "mu W",
+            "the weight",
+            "zero",
+            "half the weight"
+          ],
+          "answer": 1,
+          "explain": "Vertical balance.",
+          "difficulty": 2
+        },
+        {
+          "id": "a5q3",
+          "type": "tf",
+          "body": "Pulling upward at an angle reduces the normal reaction.",
+          "answer": true,
+          "explain": "Vertical component lifts.",
+          "difficulty": 1
+        },
+        {
+          "id": "a5q4",
+          "type": "mcq",
+          "body": "A body slides when the pull:",
+          "choices": [
+            "is less than friction",
+            "equals zero",
+            "exceeds the limiting friction",
+            "is vertical"
+          ],
+          "answer": 2,
+          "explain": "Condition of motion.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-a6",
+      "lessonId": "eg-les-g11-an-a6",
+      "topicId": "eg-top-g11-an-u1",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Equilibrium on an inclined rough plane",
+      "questions": [
+        {
+          "id": "a6q1",
+          "type": "mcq",
+          "body": "The normal reaction on a slope of angle alpha is:",
+          "choices": [
+            "W",
+            "W cos alpha",
+            "W tan alpha",
+            "W sin alpha"
+          ],
+          "answer": 1,
+          "explain": "Resolution into the plane.",
+          "difficulty": 1
+        },
+        {
+          "id": "a6q2",
+          "type": "mcq",
+          "body": "A body rests freely on a rough slope while tan alpha is:",
+          "choices": [
+            "at least mu",
+            "at most mu",
+            "equal to W",
+            "zero only"
+          ],
+          "answer": 1,
+          "explain": "Angle of friction.",
+          "difficulty": 2
+        },
+        {
+          "id": "a6q3",
+          "type": "tf",
+          "body": "The angle of friction satisfies tan alpha = mu.",
+          "answer": true,
+          "explain": "Definition.",
+          "difficulty": 1
+        },
+        {
+          "id": "a6q4",
+          "type": "mcq",
+          "body": "To drag a body UP a rough slope, P must overcome:",
+          "choices": [
+            "the reaction only",
+            "gravity and friction",
+            "gravity only",
+            "friction only"
+          ],
+          "answer": 1,
+          "explain": "The heaviest case.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-b1",
+      "lessonId": "eg-les-g11-an-b1",
+      "topicId": "eg-top-g11-an-u2",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Straight lines and planes in space",
+      "questions": [
+        {
+          "id": "b1q1",
+          "type": "mcq",
+          "body": "Two lines in different planes that never meet are called:",
+          "choices": [
+            "parallel",
+            "skew",
+            "perpendicular",
+            "concurrent"
+          ],
+          "answer": 1,
+          "explain": "Space geometry.",
+          "difficulty": 1
+        },
+        {
+          "id": "b1q2",
+          "type": "mcq",
+          "body": "A line is perpendicular to a plane if it is perpendicular to how many intersecting lines of the plane?",
+          "choices": [
+            "three",
+            "one",
+            "two",
+            "four"
+          ],
+          "answer": 2,
+          "explain": "Perpendicularity test.",
+          "difficulty": 2
+        },
+        {
+          "id": "b1q3",
+          "type": "tf",
+          "body": "The angle between a line and a plane equals the angle between the line and its projection.",
+          "answer": true,
+          "explain": "Definition.",
+          "difficulty": 1
+        },
+        {
+          "id": "b1q4",
+          "type": "mcq",
+          "body": "The shortest distance from a point to a plane is along the:",
+          "choices": [
+            "projection",
+            "perpendicular",
+            "slanted line",
+            "plane itself"
+          ],
+          "answer": 1,
+          "explain": "Shortest path.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-b2",
+      "lessonId": "eg-les-g11-an-b2",
+      "topicId": "eg-top-g11-an-u2",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Pyramid and cone",
+      "questions": [
+        {
+          "id": "b2q1",
+          "type": "mcq",
+          "body": "A pyramid is named according to its:",
+          "choices": [
+            "base",
+            "height",
+            "vertex",
+            "color"
+          ],
+          "answer": 0,
+          "explain": "Naming rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "b2q2",
+          "type": "mcq",
+          "body": "The slant height of a cone with h = 4 and r = 3 is:",
+          "choices": [
+            "1",
+            "12",
+            "5",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "Pythagorean triple.",
+          "difficulty": 2
+        },
+        {
+          "id": "b2q3",
+          "type": "tf",
+          "body": "In a right cone the vertex is above the center of the base.",
+          "answer": true,
+          "explain": "Definition of right cone.",
+          "difficulty": 1
+        },
+        {
+          "id": "b2q4",
+          "type": "mcq",
+          "body": "Cutting a right cone parallel to its base gives a:",
+          "choices": [
+            "smaller circle",
+            "ellipse only",
+            "triangle",
+            "square"
+          ],
+          "answer": 0,
+          "explain": "Similar cones.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-b3",
+      "lessonId": "eg-les-g11-an-b3",
+      "topicId": "eg-top-g11-an-u2",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Total surface area of a pyramid and a cone",
+      "questions": [
+        {
+          "id": "b3q1",
+          "type": "mcq",
+          "body": "The lateral area of a cone is:",
+          "choices": [
+            "pi r squared",
+            "pi r h",
+            "2 pi r",
+            "pi r l"
+          ],
+          "answer": 3,
+          "explain": "Sector formula.",
+          "difficulty": 1
+        },
+        {
+          "id": "b3q2",
+          "type": "mcq",
+          "body": "The total area of a cone with r = 3 and l = 5 is:",
+          "choices": [
+            "24 pi",
+            "30 pi",
+            "15 pi",
+            "9 pi"
+          ],
+          "answer": 0,
+          "explain": "pi r (l + r).",
+          "difficulty": 2
+        },
+        {
+          "id": "b3q3",
+          "type": "tf",
+          "body": "The lateral area of a regular pyramid is half the base perimeter times the slant height.",
+          "answer": true,
+          "explain": "Pyramid formula.",
+          "difficulty": 1
+        },
+        {
+          "id": "b3q4",
+          "type": "mcq",
+          "body": "The cone surface unrolls into a:",
+          "choices": [
+            "rectangle only",
+            "triangle",
+            "sector of a circle",
+            "full circle"
+          ],
+          "answer": 2,
+          "explain": "Net of the cone.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-b4",
+      "lessonId": "eg-les-g11-an-b4",
+      "topicId": "eg-top-g11-an-u2",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Volume of a pyramid and a right cone",
+      "questions": [
+        {
+          "id": "b4q1",
+          "type": "mcq",
+          "body": "The volume of a pyramid equals:",
+          "choices": [
+            "half B h",
+            "B h",
+            "one third B h",
+            "2 B h"
+          ],
+          "answer": 2,
+          "explain": "Pyramid rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "b4q2",
+          "type": "mcq",
+          "body": "A cone fills its matching cylinder in how many pourings?",
+          "choices": [
+            "three",
+            "four",
+            "two",
+            "one"
+          ],
+          "answer": 0,
+          "explain": "One third volume.",
+          "difficulty": 2
+        },
+        {
+          "id": "b4q3",
+          "type": "tf",
+          "body": "The height in the volume formula is the perpendicular height.",
+          "answer": true,
+          "explain": "Not the slant height.",
+          "difficulty": 1
+        },
+        {
+          "id": "b4q4",
+          "type": "mcq",
+          "body": "Doubling all lengths of a cone multiplies its volume by:",
+          "choices": [
+            "4",
+            "2",
+            "6",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "k cubed with k = 2.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-an-b5",
+      "lessonId": "eg-les-g11-an-b5",
+      "topicId": "eg-top-g11-an-u2",
+      "subjectId": "eg-subj-g11-amath-en",
+      "title": "اختبار: Equation of a circle",
+      "questions": [
+        {
+          "id": "b5q1",
+          "type": "mcq",
+          "body": "The circle with center (2, -1) and radius 3 has equation:",
+          "choices": [
+            "(x - 2)^2 + (y + 1)^2 = 3",
+            "x^2 + y^2 = 9",
+            "(x + 2)^2 + (y - 1)^2 = 9",
+            "(x - 2)^2 + (y + 1)^2 = 9"
+          ],
+          "answer": 3,
+          "explain": "Standard form.",
+          "difficulty": 1
+        },
+        {
+          "id": "b5q2",
+          "type": "mcq",
+          "body": "The center of x^2 + y^2 + 2gx + 2fy + c = 0 is:",
+          "choices": [
+            "(g, f)",
+            "(-f, -g)",
+            "(-g, -f)",
+            "(c, 0)"
+          ],
+          "answer": 2,
+          "explain": "Sign change.",
+          "difficulty": 2
+        },
+        {
+          "id": "b5q3",
+          "type": "tf",
+          "body": "The tangent is perpendicular to the radius at the point of contact.",
+          "answer": true,
+          "explain": "Tangent property.",
+          "difficulty": 1
+        },
+        {
+          "id": "b5q4",
+          "type": "mcq",
+          "body": "The radius from the general form is the square root of:",
+          "choices": [
+            "c only",
+            "g + f - c",
+            "g^2 + f^2 - c",
+            "g^2 + f^2 + c"
+          ],
+          "answer": 2,
+          "explain": "Radius formula.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-a1",
+      "lessonId": "eg-les-g11-af-a1",
+      "topicId": "eg-top-g11-af-u1",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Les forces",
+      "questions": [
+        {
+          "id": "a1q1",
+          "type": "mcq",
+          "body": "Une force est décrite par son intensité, sa direction et :",
+          "choices": [
+            "sa couleur",
+            "son point d'application",
+            "le temps",
+            "sa masse seulement"
+          ],
+          "answer": 1,
+          "explain": "Nature vectorielle de la force.",
+          "difficulty": 1
+        },
+        {
+          "id": "a1q2",
+          "type": "mcq",
+          "body": "Des forces dont les lignes d'action se coupent en un point sont dites :",
+          "choices": [
+            "normales",
+            "concourantes",
+            "de frottement",
+            "parallèles"
+          ],
+          "answer": 1,
+          "explain": "Classification des forces.",
+          "difficulty": 2
+        },
+        {
+          "id": "a1q3",
+          "type": "tf",
+          "body": "Le poids agit toujours verticalement vers le bas.",
+          "answer": true,
+          "explain": "Direction de la gravité.",
+          "difficulty": 1
+        },
+        {
+          "id": "a1q4",
+          "type": "mcq",
+          "body": "Le frottement agit :",
+          "choices": [
+            "seulement sur les cordes",
+            "en sens inverse de la tendance au mouvement",
+            "verticalement vers le haut",
+            "dans le sens du mouvement"
+          ],
+          "answer": 1,
+          "explain": "Rôle du frottement.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-a2",
+      "lessonId": "eg-les-g11-af-a2",
+      "topicId": "eg-top-g11-af-u1",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Décomposition des forces",
+      "questions": [
+        {
+          "id": "a2q1",
+          "type": "mcq",
+          "body": "La composante horizontale de F à l'angle theta avec l'horizontale est :",
+          "choices": [
+            "F cos theta",
+            "F sur theta",
+            "F sin theta",
+            "F tan theta"
+          ],
+          "answer": 0,
+          "explain": "Règle de décomposition.",
+          "difficulty": 1
+        },
+        {
+          "id": "a2q2",
+          "type": "mcq",
+          "body": "Deux composantes perpendiculaires de 3 N et 4 N donnent une résultante de :",
+          "choices": [
+            "1 N",
+            "5 N",
+            "12 N",
+            "7 N"
+          ],
+          "answer": 1,
+          "explain": "Triplet pythagoricien.",
+          "difficulty": 2
+        },
+        {
+          "id": "a2q3",
+          "type": "tf",
+          "body": "Si l'angle est mesuré depuis la verticale, la composante verticale est F cos theta.",
+          "answer": true,
+          "explain": "Sinus et cosinus échangés.",
+          "difficulty": 1
+        },
+        {
+          "id": "a2q4",
+          "type": "mcq",
+          "body": "La tangente de l'angle de la résultante vaut :",
+          "choices": [
+            "X fois Y",
+            "Y sur X",
+            "X plus Y",
+            "X sur Y"
+          ],
+          "answer": 1,
+          "explain": "Direction de la résultante.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-a3",
+      "lessonId": "eg-les-g11-af-a3",
+      "topicId": "eg-top-g11-af-u1",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Résultante de forces coplanaires concourantes",
+      "questions": [
+        {
+          "id": "a3q1",
+          "type": "mcq",
+          "body": "La résultante de forces perpendiculaires de 6 N et 8 N vaut :",
+          "choices": [
+            "10 N",
+            "2 N",
+            "14 N",
+            "48 N"
+          ],
+          "answer": 0,
+          "explain": "Racine carrée de 100.",
+          "difficulty": 1
+        },
+        {
+          "id": "a3q2",
+          "type": "mcq",
+          "body": "Trois forces en équilibre dessinées bout à bout forment un :",
+          "choices": [
+            "parallélogramme",
+            "cercle",
+            "triangle fermé",
+            "segment de droite"
+          ],
+          "answer": 2,
+          "explain": "Triangle des forces.",
+          "difficulty": 2
+        },
+        {
+          "id": "a3q3",
+          "type": "tf",
+          "body": "La règle du polygone dessine les forces bout à bout.",
+          "answer": true,
+          "explain": "Addition graphique.",
+          "difficulty": 1
+        },
+        {
+          "id": "a3q4",
+          "type": "mcq",
+          "body": "Si la résultante de toutes les forces sur un corps est nulle, le corps est en :",
+          "choices": [
+            "accélération",
+            "rotation",
+            "équilibre",
+            "chute libre"
+          ],
+          "answer": 2,
+          "explain": "Signification de la résultante nulle.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-a4",
+      "lessonId": "eg-les-g11-af-a4",
+      "topicId": "eg-top-g11-af-u1",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Équilibre sous des forces coplanaires concourantes",
+      "questions": [
+        {
+          "id": "a4q1",
+          "type": "mcq",
+          "body": "L'équilibre des forces concourantes exige que la résultante soit :",
+          "choices": [
+            "horizontale",
+            "verticale",
+            "nulle",
+            "maximale"
+          ],
+          "answer": 2,
+          "explain": "Condition d'équilibre.",
+          "difficulty": 1
+        },
+        {
+          "id": "a4q2",
+          "type": "mcq",
+          "body": "Le théorème de Lami s'applique à combien de forces concourantes en équilibre ?",
+          "choices": [
+            "deux",
+            "quatre",
+            "trois",
+            "un nombre quelconque"
+          ],
+          "answer": 2,
+          "explain": "Exactement trois forces.",
+          "difficulty": 2
+        },
+        {
+          "id": "a4q3",
+          "type": "tf",
+          "body": "En équilibre, la somme des composantes verticales est nulle.",
+          "answer": true,
+          "explain": "Équation d'équilibre.",
+          "difficulty": 1
+        },
+        {
+          "id": "a4q4",
+          "type": "mcq",
+          "body": "Deux cordes symétriques portant un poids le partagent :",
+          "choices": [
+            "seulement horizontalement",
+            "également",
+            "pas du tout",
+            "inégalement toujours"
+          ],
+          "answer": 1,
+          "explain": "Symétrie des tensions.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-a5",
+      "lessonId": "eg-les-g11-af-a5",
+      "topicId": "eg-top-g11-af-u1",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Équilibre sur un plan horizontal rugueux",
+      "questions": [
+        {
+          "id": "a5q1",
+          "type": "mcq",
+          "body": "Le frottement limite vaut :",
+          "choices": [
+            "R sur mu",
+            "mu sur R",
+            "mu plus R",
+            "mu R"
+          ],
+          "answer": 3,
+          "explain": "Loi du frottement.",
+          "difficulty": 1
+        },
+        {
+          "id": "a5q2",
+          "type": "mcq",
+          "body": "Sur un plan horizontal sans traction verticale, la réaction R égale :",
+          "choices": [
+            "zéro",
+            "la moitié du poids",
+            "le poids",
+            "mu W"
+          ],
+          "answer": 2,
+          "explain": "Équilibre vertical.",
+          "difficulty": 2
+        },
+        {
+          "id": "a5q3",
+          "type": "tf",
+          "body": "Tirer vers le haut avec un angle réduit la réaction normale.",
+          "answer": true,
+          "explain": "La composante verticale soulève.",
+          "difficulty": 1
+        },
+        {
+          "id": "a5q4",
+          "type": "mcq",
+          "body": "Un corps glisse quand la traction :",
+          "choices": [
+            "dépasse le frottement limite",
+            "vaut zéro",
+            "est verticale",
+            "est inférieure au frottement"
+          ],
+          "answer": 0,
+          "explain": "Condition du mouvement.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-a6",
+      "lessonId": "eg-les-g11-af-a6",
+      "topicId": "eg-top-g11-af-u1",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Équilibre sur un plan incliné rugueux",
+      "questions": [
+        {
+          "id": "a6q1",
+          "type": "mcq",
+          "body": "La réaction normale sur une pente d'angle alpha vaut :",
+          "choices": [
+            "W cos alpha",
+            "W",
+            "W sin alpha",
+            "W tan alpha"
+          ],
+          "answer": 0,
+          "explain": "Décomposition contre le plan.",
+          "difficulty": 1
+        },
+        {
+          "id": "a6q2",
+          "type": "mcq",
+          "body": "Un corps repose librement sur une pente rugueuse tant que tan alpha est :",
+          "choices": [
+            "égal à W",
+            "au moins mu",
+            "zéro seulement",
+            "au plus mu"
+          ],
+          "answer": 3,
+          "explain": "Angle de frottement.",
+          "difficulty": 2
+        },
+        {
+          "id": "a6q3",
+          "type": "tf",
+          "body": "L'angle de frottement vérifie tan alpha = mu.",
+          "answer": true,
+          "explain": "Définition.",
+          "difficulty": 1
+        },
+        {
+          "id": "a6q4",
+          "type": "mcq",
+          "body": "Pour traîner un corps vers le HAUT d'une pente rugueuse, P doit vaincre :",
+          "choices": [
+            "la gravité seule",
+            "la gravité et le frottement",
+            "le frottement seul",
+            "la réaction seule"
+          ],
+          "answer": 1,
+          "explain": "Le cas le plus lourd.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-b1",
+      "lessonId": "eg-les-g11-af-b1",
+      "topicId": "eg-top-g11-af-u2",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Droites et plans dans l'espace",
+      "questions": [
+        {
+          "id": "b1q1",
+          "type": "mcq",
+          "body": "Deux droites de plans différents qui ne se rencontrent jamais sont dites :",
+          "choices": [
+            "non coplanaires",
+            "parallèles",
+            "perpendiculaires",
+            "concourantes"
+          ],
+          "answer": 0,
+          "explain": "Géométrie de l'espace.",
+          "difficulty": 1
+        },
+        {
+          "id": "b1q2",
+          "type": "mcq",
+          "body": "Une droite est perpendiculaire à un plan si elle est perpendiculaire à combien de droites sécantes du plan ?",
+          "choices": [
+            "trois",
+            "quatre",
+            "une",
+            "deux"
+          ],
+          "answer": 3,
+          "explain": "Test de perpendicularité.",
+          "difficulty": 2
+        },
+        {
+          "id": "b1q3",
+          "type": "tf",
+          "body": "L'angle entre une droite et un plan égale l'angle entre la droite et sa projection.",
+          "answer": true,
+          "explain": "Définition.",
+          "difficulty": 1
+        },
+        {
+          "id": "b1q4",
+          "type": "mcq",
+          "body": "La plus courte distance d'un point à un plan suit la :",
+          "choices": [
+            "projection",
+            "perpendiculaire",
+            "ligne oblique",
+            "plan lui-même"
+          ],
+          "answer": 1,
+          "explain": "Chemin le plus court.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-b2",
+      "lessonId": "eg-les-g11-af-b2",
+      "topicId": "eg-top-g11-af-u2",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Pyramide et cône",
+      "questions": [
+        {
+          "id": "b2q1",
+          "type": "mcq",
+          "body": "Une pyramide porte le nom de sa :",
+          "choices": [
+            "hauteur",
+            "sommet",
+            "base",
+            "couleur"
+          ],
+          "answer": 2,
+          "explain": "Règle de nommage.",
+          "difficulty": 1
+        },
+        {
+          "id": "b2q2",
+          "type": "mcq",
+          "body": "L'apothème d'un cône avec h = 4 et r = 3 vaut :",
+          "choices": [
+            "12",
+            "5",
+            "1",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "Triplet pythagoricien.",
+          "difficulty": 2
+        },
+        {
+          "id": "b2q3",
+          "type": "tf",
+          "body": "Dans un cône droit, le sommet est au-dessus du centre de la base.",
+          "answer": true,
+          "explain": "Définition du cône droit.",
+          "difficulty": 1
+        },
+        {
+          "id": "b2q4",
+          "type": "mcq",
+          "body": "Couper un cône droit parallèlement à sa base donne un :",
+          "choices": [
+            "ellipse seulement",
+            "cercle plus petit",
+            "carré",
+            "triangle"
+          ],
+          "answer": 1,
+          "explain": "Cônes semblables.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-b3",
+      "lessonId": "eg-les-g11-af-b3",
+      "topicId": "eg-top-g11-af-u2",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Aire totale d'une pyramide et d'un cône",
+      "questions": [
+        {
+          "id": "b3q1",
+          "type": "mcq",
+          "body": "L'aire latérale d'un cône vaut :",
+          "choices": [
+            "pi r au carré",
+            "2 pi r",
+            "pi r l",
+            "pi r h"
+          ],
+          "answer": 2,
+          "explain": "Formule du secteur.",
+          "difficulty": 1
+        },
+        {
+          "id": "b3q2",
+          "type": "mcq",
+          "body": "L'aire totale d'un cône avec r = 3 et l = 5 vaut :",
+          "choices": [
+            "24 pi",
+            "15 pi",
+            "9 pi",
+            "30 pi"
+          ],
+          "answer": 0,
+          "explain": "pi r (l + r).",
+          "difficulty": 2
+        },
+        {
+          "id": "b3q3",
+          "type": "tf",
+          "body": "L'aire latérale d'une pyramide régulière est la moitié du périmètre de base fois l'apothème.",
+          "answer": true,
+          "explain": "Formule de la pyramide.",
+          "difficulty": 1
+        },
+        {
+          "id": "b3q4",
+          "type": "mcq",
+          "body": "La surface du cône se déroule en un :",
+          "choices": [
+            "rectangle seulement",
+            "cercle complet",
+            "secteur de cercle",
+            "triangle"
+          ],
+          "answer": 2,
+          "explain": "Patron du cône.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-b4",
+      "lessonId": "eg-les-g11-af-b4",
+      "topicId": "eg-top-g11-af-u2",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Volume d'une pyramide et d'un cône droit",
+      "questions": [
+        {
+          "id": "b4q1",
+          "type": "mcq",
+          "body": "Le volume d'une pyramide vaut :",
+          "choices": [
+            "un tiers B h",
+            "B h",
+            "2 B h",
+            "la moitié de B h"
+          ],
+          "answer": 0,
+          "explain": "Règle de la pyramide.",
+          "difficulty": 1
+        },
+        {
+          "id": "b4q2",
+          "type": "mcq",
+          "body": "Un cône remplit son cylindre correspondant en combien de versements ?",
+          "choices": [
+            "quatre",
+            "un",
+            "trois",
+            "deux"
+          ],
+          "answer": 2,
+          "explain": "Volume d'un tiers.",
+          "difficulty": 2
+        },
+        {
+          "id": "b4q3",
+          "type": "tf",
+          "body": "La hauteur de la formule de volume est la hauteur perpendiculaire.",
+          "answer": true,
+          "explain": "Pas l'apothème.",
+          "difficulty": 1
+        },
+        {
+          "id": "b4q4",
+          "type": "mcq",
+          "body": "Doubler toutes les longueurs d'un cône multiplie son volume par :",
+          "choices": [
+            "4",
+            "8",
+            "2",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "k au cube avec k = 2.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-af-b5",
+      "lessonId": "eg-les-g11-af-b5",
+      "topicId": "eg-top-g11-af-u2",
+      "subjectId": "eg-subj-g11-amath-fr",
+      "title": "اختبار: Équation du cercle",
+      "questions": [
+        {
+          "id": "b5q1",
+          "type": "mcq",
+          "body": "Le cercle de centre (2, -1) et de rayon 3 a pour équation :",
+          "choices": [
+            "x^2 + y^2 = 9",
+            "(x - 2)^2 + (y + 1)^2 = 3",
+            "(x - 2)^2 + (y + 1)^2 = 9",
+            "(x + 2)^2 + (y - 1)^2 = 9"
+          ],
+          "answer": 2,
+          "explain": "Forme standard.",
+          "difficulty": 1
+        },
+        {
+          "id": "b5q2",
+          "type": "mcq",
+          "body": "Le centre de x^2 + y^2 + 2gx + 2fy + c = 0 est :",
+          "choices": [
+            "(-g, -f)",
+            "(-f, -g)",
+            "(g, f)",
+            "(c, 0)"
+          ],
+          "answer": 0,
+          "explain": "Changement de signe.",
+          "difficulty": 2
+        },
+        {
+          "id": "b5q3",
+          "type": "tf",
+          "body": "La tangente est perpendiculaire au rayon au point de contact.",
+          "answer": true,
+          "explain": "Propriété de la tangente.",
+          "difficulty": 1
+        },
+        {
+          "id": "b5q4",
+          "type": "mcq",
+          "body": "Le rayon depuis la forme générale est la racine carrée de :",
+          "choices": [
+            "c seul",
+            "g + f - c",
+            "g^2 + f^2 + c",
+            "g^2 + f^2 - c"
+          ],
+          "answer": 3,
+          "explain": "Formule du rayon.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }

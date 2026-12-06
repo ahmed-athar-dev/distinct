@@ -44028,6 +44028,1221 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "eg-subj-g11-gmath-en",
+              "name": "General Mathematics (English) - Grade 11",
+              "icon": "calculator",
+              "color": "#713F12",
+              "color2": "#FDE68A",
+              "topics": [
+                {
+                  "id": "eg-top-g11-gn-u1",
+                  "name": "Unit 1: Real Functions and Graphing Curves",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-gn-g1",
+                      "title": "Real functions, monotony and even and odd functions",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A real function assigns to every input x from its domain exactly one output y = f(x), where both domain and co-domain are sets of real numbers. The domain excludes forbidden values: zeros of denominators and negative numbers under even roots. Monotony tracks the direction of change: on an interval the function is increasing when outputs grow with inputs, decreasing when outputs shrink, and constant when outputs never change; these intervals are read from the graph or proved by comparing f at two inputs. Even and odd functions carry symmetry: an even function keeps f(-x) = f(x) and its graph mirrors across the y-axis, like x squared; an odd function gives f(-x) = -f(x) and its graph rotates onto itself around the origin, like x cubed. Testing symmetry algebraically takes one substitution, and it halves the graphing work because one side copies the other. Real functions model life: weather prediction, electrocardiogram curves, profit against cost, and ideal weight formulas in sports medicine.",
+                      "points": [
+                        "Real function: one output per input, reals in and out.",
+                        "Domain excludes zeros of denominators and negative roots.",
+                        "Monotony: increasing, decreasing, constant intervals.",
+                        "Even mirrors the y-axis; odd rotates about the origin."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the domain",
+                          "d": "allowed inputs of the function"
+                        },
+                        {
+                          "t": "monotony",
+                          "d": "the direction of change of a function"
+                        },
+                        {
+                          "t": "an even function",
+                          "d": "f(-x) = f(x), mirror symmetry"
+                        },
+                        {
+                          "t": "an odd function",
+                          "d": "f(-x) = -f(x), origin symmetry"
+                        }
+                      ],
+                      "examples": [
+                        "f(x) = x squared is even and decreasing on negative x then increasing on positive x."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-gn-g2",
+                      "title": "Graphical representation with transformations and absolute value problems",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Graphing functions quickly starts from parent graphs and applies geometric transformations. A translation moves the whole graph: adding a constant inside the function, f(x + 2), shifts it left, and adding outside, f(x) + 2, shifts it up. A reflection flips the graph: -f(x) reflects across the x-axis and f(-x) across the y-axis. A stretching scales the graph: multiplying the function by a number greater than 1 stretches it vertically, while a factor between 0 and 1 compresses it. Absolute value equations and inequalities then use these graphs and algebraic cases: |x - 2| = 3 splits into x - 2 = 3 or x - 2 = -3, giving 5 and -1; the inequality |x - 2| < 3 becomes the interval -3 < x - 2 < 3, while |x - 2| > 3 takes the two outer rays. Graphing both sides of an equation shows the solutions as intersection points, connecting the algebra to the picture.",
+                      "points": [
+                        "Parent graphs plus transformations give fast graphing.",
+                        "Translations: inside shifts horizontally, outside vertically.",
+                        "Reflections and stretchings by negation and scaling.",
+                        "Absolute value cases and graphical solutions."
+                      ],
+                      "terms": [
+                        {
+                          "t": "a parent graph",
+                          "d": "the simplest graph of a family"
+                        },
+                        {
+                          "t": "a translation",
+                          "d": "a shift of the whole graph"
+                        },
+                        {
+                          "t": "a stretching",
+                          "d": "scaling a graph by a factor"
+                        },
+                        {
+                          "t": "an intersection point",
+                          "d": "where two graphs meet: a solution"
+                        }
+                      ],
+                      "examples": [
+                        "y = |x - 2| + 1 is the V shape shifted 2 right and 1 up; |x - 2| = 3 gives x = 5 or x = -1."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-gn-u2",
+                  "name": "Unit 2: Exponents and Logarithms",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-gn-g3",
+                      "title": "Rational exponents and exponential functions and equations",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Rational exponents give meaning to fractional powers: the nth root of a number is that number to the power 1/n, and x to the power m/n is the nth root of x to the m; all exponent laws continue to hold, including negative exponents, which mean reciprocals. The exponential function f(x) = a to the x, for positive base a different from 1, rises steeply for a > 1 and falls toward zero for 0 < a < 1, always passing through (0, 1) with the x-axis as asymptote. Its applications describe repeated multiplication in life: savings grow by compound interest, bacteria colonies multiply, and radioactive material decays by a fixed fraction each period, all following the model A times r to the t. Solving exponential equations uses equal bases: rewrite both sides with the same base and equate the exponents, as in 3 to the x equals 81, where 81 is 3 to the 4 and x is 4; harder cases wait for logarithms. Checking solutions in the original equation guards against errors from rounding.",
+                      "points": [
+                        "Rational exponents: roots as fractional powers.",
+                        "Exponential function: growth or decay by the base; through (0, 1).",
+                        "Models: interest, bacteria, radioactive decay.",
+                        "Exponential equations by equal bases."
+                      ],
+                      "terms": [
+                        {
+                          "t": "a rational exponent",
+                          "d": "a fractional power meaning a root"
+                        },
+                        {
+                          "t": "growth and decay",
+                          "d": "rising or falling exponential behavior"
+                        },
+                        {
+                          "t": "compound interest",
+                          "d": "interest added to the principal each period"
+                        },
+                        {
+                          "t": "equal bases method",
+                          "d": "rewrite both sides with one base"
+                        }
+                      ],
+                      "examples": [
+                        "A deposit doubling every 10 years follows A times 2 to the t/10; after 30 years it multiplies by 8."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-gn-g4",
+                      "title": "The logarithmic function and properties of logarithms",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The logarithmic function is the mirror of the exponential: y = log base a of x asks to which power we raise a to get x, so log base 10 of 100 is 2. Its graph is the reflection of the exponential across the line y = x, passing through (1, 0), climbing slowly, and hugging the y-axis as a vertical asymptote; only positive numbers have logarithms. The properties of logarithms compress calculation: the product rule adds logs, the quotient rule subtracts them, and the power rule multiplies by the exponent; together they expand or condense expressions and solve exponential equations that resist equal bases, since taking logs of both sides brings the unknown exponent down. The common logarithm uses base 10 and the natural logarithm uses base e, and the change of base formula connects them to any other base. Logarithmic scales tame huge ranges: earthquake magnitudes, sound intensity and acidity each jump by factors of ten per unit, so logs turn multiplication into readable addition.",
+                      "points": [
+                        "Logarithm = the exponent: a^y = x means y = log_a x.",
+                        "Graph: through (1, 0), vertical asymptote, positive inputs.",
+                        "Product, quotient and power rules.",
+                        "Common and natural logs; change of base; log scales."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the logarithm",
+                          "d": "the power giving a target from a base"
+                        },
+                        {
+                          "t": "the product rule",
+                          "d": "log of a product is a sum"
+                        },
+                        {
+                          "t": "the power rule",
+                          "d": "the exponent becomes a multiplier"
+                        },
+                        {
+                          "t": "the natural logarithm",
+                          "d": "logarithm with base e"
+                        }
+                      ],
+                      "examples": [
+                        "To solve 2^x = 10, take logs: x = log 10 over log 2, about 3.32."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-gn-u3",
+                  "name": "Unit 3: Limits",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-gn-g5",
+                      "title": "Introduction to limits and algebraic evaluation",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A limit asks where a function is heading: as x approaches a value a, the outputs f(x) approach a number L, and we write the limit of f(x) as x approaches a equals L, even if f(a) itself is undefined. The intuitive picture is the graph: follow the curve from both sides toward x = a and see whether the heights settle to one number. Algebraic evaluation begins with direct substitution, which works for polynomials and most well-behaved functions. When substitution yields 0/0, the form is indeterminate and more work is needed: factor and cancel common terms, rationalize roots by the conjugate, or simplify fractions within fractions; after the common factor disappears, substitution succeeds. For example the limit of (x squared - 9) over (x - 3) as x approaches 3 factors to (x - 3)(x + 3) over (x - 3), cancels, and gives 6. The limit is about approach, not arrival, which is why a hole in the graph does not stop a limit from existing.",
+                      "points": [
+                        "Limit: the value f(x) approaches as x approaches a.",
+                        "Approach from both sides must agree.",
+                        "Direct substitution first.",
+                        "0/0: factor and cancel, or rationalize."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the limit",
+                          "d": "the approached value near a point"
+                        },
+                        {
+                          "t": "an indeterminate form",
+                          "d": "0/0, needing simplification"
+                        },
+                        {
+                          "t": "the conjugate",
+                          "d": "partner expression clearing a root"
+                        },
+                        {
+                          "t": "a hole",
+                          "d": "a missing point where the function is undefined"
+                        }
+                      ],
+                      "examples": [
+                        "Limit of (x^2 - 9)/(x - 3) as x approaches 3 equals 6 after factoring and canceling."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-gn-g6",
+                      "title": "Limits at infinity",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Limits at infinity describe the long run: what happens to f(x) as x grows without bound, positively or negatively. For polynomials, the highest-degree term dominates, so a cubic eventually outruns every quadratic, and the limit follows the leading term with its sign. For rational functions, compare the degrees of numerator and denominator: if the denominator has the higher degree, the fraction shrinks to 0; if the degrees match, the limit is the ratio of the leading coefficients; if the numerator is higher, the limit is unbounded. Dividing every term by the highest power of x in the denominator makes these comparisons visible, since every term with x in the denominator vanishes at infinity. Graphically, finite limits at infinity draw horizontal asymptotes, the horizontal lines the curve approaches far to the right or left. These ideas measure real processes: drug concentration in the blood after a long time, or the terminal velocity a falling object approaches, are limits at infinity in disguise.",
+                      "points": [
+                        "Limits at infinity: the long-run behavior.",
+                        "Polynomials: the leading term dominates.",
+                        "Rational functions: compare degrees; 0, ratio, or unbounded.",
+                        "Horizontal asymptotes; real applications."
+                      ],
+                      "terms": [
+                        {
+                          "t": "a limit at infinity",
+                          "d": "behavior as x grows without bound"
+                        },
+                        {
+                          "t": "the leading term",
+                          "d": "the highest-degree term"
+                        },
+                        {
+                          "t": "a horizontal asymptote",
+                          "d": "a horizontal line approached at infinity"
+                        },
+                        {
+                          "t": "the ratio of leading coefficients",
+                          "d": "the limit when degrees match"
+                        }
+                      ],
+                      "examples": [
+                        "The limit of (3x^2 + 1)/(x^2 - 5) as x approaches infinity is 3, the ratio of leading coefficients."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-gn-u4",
+                  "name": "Unit 4: Trigonometry",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-gn-g7",
+                      "title": "The sine rule",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The sine rule opens the study of triangles without right angles: in any triangle, the ratio of each side to the sine of its opposite angle is constant, a over sin A equals b over sin B equals c over sin C. The rule applies in two data patterns. With two angles and one side, the third angle completes 180 degrees and the remaining sides come from proportions. With two sides and an angle opposite one of them, the other opposite angle comes from rearranging the rule, but here the ambiguous case lurks: the sine of an angle equals the sine of its supplement, so an acute solution may hide an obtuse twin, and both must be tested against the given lengths. The sine rule also measures area: half the product of two sides times the sine of the included angle gives the area without any height. Practical problems come alive: the distance across a river, the height of a lighthouse and the bearing of a ship all reduce to a measured baseline and measured angles processed by the sine rule.",
+                      "points": [
+                        "Sine rule: a/sin A = b/sin B = c/sin C.",
+                        "Two angles and a side: proportions finish the triangle.",
+                        "Two sides and an opposite angle: watch the ambiguous case.",
+                        "Area = half ab sin C; field applications."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the sine rule",
+                          "d": "side over sine of opposite angle is constant"
+                        },
+                        {
+                          "t": "the ambiguous case",
+                          "d": "a possible second triangle from the supplement"
+                        },
+                        {
+                          "t": "the supplement",
+                          "d": "angles summing to 180 degrees share a sine"
+                        },
+                        {
+                          "t": "the included angle",
+                          "d": "the angle between two sides"
+                        }
+                      ],
+                      "examples": [
+                        "Given A = 45 degrees, a = 10, and B = 90 degrees, b equals 10 sin 90 over sin 45, about 14.14."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-gn-g8",
+                      "title": "The cosine rule",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The cosine rule completes the trigonometric toolkit: a squared equals b squared plus c squared minus 2bc cos A, linking all three sides to any one angle. When the angle is right, cos 90 is zero and the rule collapses into Pythagoras, which is why it is called the generalized Pythagorean theorem. The rule answers two questions that the sine rule cannot start: given three sides, rearrange to find an angle through cos A equals (b squared + c squared - a squared) over 2bc; given two sides and the included angle, compute the third side directly. Strategy matters in mixed problems: start with the cosine rule when no side-angle pair matches, then switch to the sine rule once a pair exists, and finish by checking the angle sum. Navigation uses the rule to find the distance between two ships from their distances to port and the angle between their bearings; engineers use it to combine forces acting at an angle into one resultant. Together the sine and cosine rules solve every triangle given three appropriate measurements.",
+                      "points": [
+                        "Cosine rule: a^2 = b^2 + c^2 - 2bc cos A.",
+                        "Reduces to Pythagoras at 90 degrees.",
+                        "Three sides: find angles; two sides plus included angle: find the third side.",
+                        "Combine with the sine rule; navigation and forces."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the cosine rule",
+                          "d": "three sides linked to one angle"
+                        },
+                        {
+                          "t": "the generalized Pythagorean theorem",
+                          "d": "the cosine rule at 90 degrees"
+                        },
+                        {
+                          "t": "the resultant",
+                          "d": "one force replacing two at an angle"
+                        },
+                        {
+                          "t": "solving a triangle",
+                          "d": "finding all sides and angles"
+                        }
+                      ],
+                      "examples": [
+                        "Two ships 4 and 5 km from port with 60 degrees between bearings: distance squared = 16 + 25 - 40 times 0.5 = 21."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g11-amath-en",
+              "name": "Mathematics Applications (English) - Grade 11",
+              "icon": "calculator",
+              "color": "#713F12",
+              "color2": "#FDE047",
+              "topics": [
+                {
+                  "id": "eg-top-g11-an-u1",
+                  "name": "Unit 1: Mechanics (Statics)",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-an-a1",
+                      "title": "Forces",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A force is a physical influence that changes or tends to change the state of rest or motion of a body; it is a vector quantity, fully described by its magnitude, direction, and point of application, and it is measured in newtons. Forces are drawn as directed line segments whose length shows magnitude and whose arrow shows direction. Forces acting on the same body can be classified as concurrent when their lines of action meet at one point, parallel when they never meet, or coplanar when they lie in one plane. The weight of a body is the force of gravity acting on it, directed vertically downward toward the center of the Earth, while the normal reaction is the force a surface exerts perpendicular to itself. Friction is the force that resists sliding between two surfaces in contact, acting along the surface opposite to the tendency of motion, and tension is the pulling force transmitted through a rope or string. Representing all forces on a body in a free-body diagram is the first step in every mechanics problem.",
+                      "points": [
+                        "Force: vector with magnitude, direction, point of application; unit newton.",
+                        "Concurrent, parallel and coplanar forces.",
+                        "Weight acts downward; normal reaction is perpendicular to the surface.",
+                        "Friction opposes sliding; tension pulls along a rope."
+                      ],
+                      "terms": [
+                        {
+                          "t": "a force",
+                          "d": "a vector that changes rest or motion"
+                        },
+                        {
+                          "t": "the newton",
+                          "d": "the unit of force"
+                        },
+                        {
+                          "t": "concurrent forces",
+                          "d": "lines of action meet at one point"
+                        },
+                        {
+                          "t": "friction",
+                          "d": "resists sliding along the contact surface"
+                        }
+                      ],
+                      "examples": [
+                        "A 5 kg bag has weight about 5 times 9.8 = 49 newtons downward."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-a2",
+                      "title": "Resolution of forces",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Resolving a force means replacing it by two perpendicular components whose combined effect equals the original force, usually along horizontal and vertical axes. If a force F makes an angle theta with the horizontal, its horizontal component is F cos theta and its vertical component is F sin theta, following from the right triangle in which F is the hypotenuse. Resolution is the key tool of statics because equilibrium conditions apply separately in each direction: the sum of horizontal components and the sum of vertical components can each be studied alone. The process can be reversed: two perpendicular components X and Y combine into a resultant whose magnitude is the square root of X squared plus Y squared, and whose direction makes an angle with the horizontal whose tangent is Y over X. Care with angles matters: when the angle is measured from the vertical instead of the horizontal, the sine and cosine swap places.",
+                      "points": [
+                        "Resolve F at angle theta: F cos theta horizontal, F sin theta vertical.",
+                        "Components come from the right triangle with F as hypotenuse.",
+                        "Recombine: magnitude root(X^2 + Y^2), tan angle = Y over X.",
+                        "Angle measured from vertical swaps sine and cosine."
+                      ],
+                      "terms": [
+                        {
+                          "t": "resolution",
+                          "d": "splitting a force into perpendicular components"
+                        },
+                        {
+                          "t": "the horizontal component",
+                          "d": "F cos theta"
+                        },
+                        {
+                          "t": "the vertical component",
+                          "d": "F sin theta"
+                        },
+                        {
+                          "t": "the resultant of components",
+                          "d": "root of the sum of squares"
+                        }
+                      ],
+                      "examples": [
+                        "A 10 N force at 60 degrees to the horizontal has components 10 cos 60 = 5 N and 10 sin 60, about 8.66 N."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-a3",
+                      "title": "Resultant of coplanar concurrent forces",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The resultant of several coplanar forces meeting at a point is the single force that produces the same total effect, found by vector addition. Graphically, forces can be added by the parallelogram rule for two forces, or by the polygon rule for many: draw the forces head to tail and the resultant joins the start to the finish. Algebraically, resolve every force into horizontal and vertical components, sum the components to get total X and total Y, then the resultant has magnitude the square root of X squared plus Y squared and direction given by the tangent of its angle equals Y over X. When three forces keep a body in equilibrium, they can be drawn head to tail as a closed triangle, the triangle of forces, which lets unknown forces be found from known angles. The resultant tells us the net push on a body: if it is zero, the body stays in equilibrium.",
+                      "points": [
+                        "Resultant = single force with the same total effect.",
+                        "Parallelogram rule for two forces; polygon rule for many.",
+                        "Algebraic method: sum components, then root(X^2 + Y^2).",
+                        "Triangle of forces: three equilibrating forces form a closed triangle."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the resultant",
+                          "d": "the single force equal to the total effect"
+                        },
+                        {
+                          "t": "the polygon rule",
+                          "d": "drawing forces head to tail"
+                        },
+                        {
+                          "t": "the triangle of forces",
+                          "d": "closed triangle of three balanced forces"
+                        },
+                        {
+                          "t": "vector addition",
+                          "d": "adding forces with their directions"
+                        }
+                      ],
+                      "examples": [
+                        "Two perpendicular forces of 6 N and 8 N have resultant 10 N, since 36 + 64 = 100."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-a4",
+                      "title": "Equilibrium under coplanar concurrent forces",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A body is in equilibrium under a system of coplanar concurrent forces when the resultant is zero: the sum of the horizontal components equals zero and the sum of the vertical components equals zero, giving two equations that determine two unknowns. Lami's theorem gives a fast route for exactly three concurrent forces in equilibrium: each force is proportional to the sine of the angle between the other two, so F1 over sin of its opposite angle equals F2 over sin of its opposite angle equals F3 over sin of its opposite angle. Typical problems hang a body by two strings, or rest it against two supports, and ask for the tensions or reactions; drawing the free-body diagram and choosing axes wisely, often along and across a string, makes the equations short. Checking the solution by substituting back into both equilibrium equations guards against sign errors.",
+                      "points": [
+                        "Equilibrium: sum of X components = 0 and sum of Y components = 0.",
+                        "Two equations determine two unknowns.",
+                        "Lami's theorem: each force over sine of opposite angle is constant.",
+                        "Free-body diagram and smart axis choice shorten the work."
+                      ],
+                      "terms": [
+                        {
+                          "t": "equilibrium",
+                          "d": "zero resultant force"
+                        },
+                        {
+                          "t": "Lami's theorem",
+                          "d": "force over sine of opposite angle is equal for all three"
+                        },
+                        {
+                          "t": "the free-body diagram",
+                          "d": "sketch of all forces on the body"
+                        },
+                        {
+                          "t": "two equations",
+                          "d": "from horizontal and vertical balance"
+                        }
+                      ],
+                      "examples": [
+                        "A 100 N weight hangs from two symmetric strings at 30 degrees to the vertical: each tension satisfies 2T cos 30 = 100, so T is about 57.7 N."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-a5",
+                      "title": "Equilibrium on a horizontal rough plane",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A body resting on a horizontal rough plane experiences its weight downward, the normal reaction R perpendicular to the plane, and friction F along the plane opposing any tendency to slide. When a horizontal pull P acts on the body and it stays at rest, friction balances the pull exactly: F = P, up to a maximum value called the limiting friction. The limiting friction equals mu times R, where mu is the coefficient of static friction, a number depending on the two surfaces, and on a horizontal plane with no vertical pull, R equals the weight W. The body is on the point of moving when P reaches mu W; below that it rests, above that it slides. If the pull is inclined at an angle, its vertical component changes the reaction: pulling upward reduces R to W minus P sin theta, so the limiting friction falls, which is why pulling a heavy box slightly upward makes it easier to move.",
+                      "points": [
+                        "Forces on a rough plane: weight, normal reaction, friction.",
+                        "At rest, friction equals the applied pull, up to the limit.",
+                        "Limiting friction = mu R; on a flat plane R = W.",
+                        "Inclined pull changes R and therefore the limiting friction."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the normal reaction",
+                          "d": "surface force perpendicular to the plane"
+                        },
+                        {
+                          "t": "the limiting friction",
+                          "d": "maximum friction, mu times R"
+                        },
+                        {
+                          "t": "the coefficient of friction",
+                          "d": "mu, depends on the two surfaces"
+                        },
+                        {
+                          "t": "on the point of moving",
+                          "d": "friction at its limiting value"
+                        }
+                      ],
+                      "examples": [
+                        "A 20 N block on a plane with mu = 0.5 starts to slide when the horizontal pull reaches 0.5 times 20 = 10 N."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-a6",
+                      "title": "Equilibrium on an inclined rough plane",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "On an inclined rough plane making angle alpha with the horizontal, the weight W is resolved along and across the plane: the component W sin alpha pulls the body down the slope and W cos alpha presses it into the plane, so the normal reaction is R = W cos alpha. The limiting friction is then mu R = mu W cos alpha, acting up the slope when the body tends to slide down. A body resting freely on the slope stays at rest while W sin alpha does not exceed mu W cos alpha, that is while tan alpha does not exceed mu; the greatest angle at which rest is possible is called the angle of friction, whose tangent equals mu. To hold a body on a steeper slope, a force P is applied up the plane, and the least such force acts parallel to the plane: P plus limiting friction balances W sin alpha. To drag the body up the plane, the applied force must overcome both gravity and friction: P = W sin alpha plus mu W cos alpha, which is the heaviest case.",
+                      "points": [
+                        "Resolve W: W sin alpha down the slope, W cos alpha into the plane.",
+                        "R = W cos alpha; limiting friction = mu W cos alpha.",
+                        "Rest possible while tan alpha is at most mu; angle of friction.",
+                        "Up the plane: P = W sin alpha + mu W cos alpha."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the angle of friction",
+                          "d": "the greatest slope allowing rest; tan = mu"
+                        },
+                        {
+                          "t": "the component down the slope",
+                          "d": "W sin alpha"
+                        },
+                        {
+                          "t": "the reaction on the slope",
+                          "d": "W cos alpha"
+                        },
+                        {
+                          "t": "dragging up the plane",
+                          "d": "overcoming gravity and friction together"
+                        }
+                      ],
+                      "examples": [
+                        "For mu = 0.25, the angle of friction has tangent 0.25, about 14 degrees."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-an-u2",
+                  "name": "Unit 2: Geometry and Measurement",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-an-b1",
+                      "title": "Straight lines and planes in space",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Space geometry studies figures in three dimensions, where a straight line and a plane can relate in several ways: the line may lie in the plane, meet it at a single point, or be parallel to it, never meeting it. Two planes in space either intersect in a straight line or are parallel; two lines in space may intersect, be parallel, or be skew, meaning they lie in different planes and never meet. A line is perpendicular to a plane when it is perpendicular to every line in the plane through its foot, and it is enough to check perpendicularity to two intersecting lines of the plane. The projection of a line segment onto a plane is found by dropping perpendiculars from its endpoints; the angle between a line and a plane is the angle between the line and its projection, the smallest angle the line makes with any line of the plane. The distance from a point to a plane is the length of the perpendicular dropped from the point, the shortest of all distances to the plane.",
+                      "points": [
+                        "Line and plane: contained, intersecting, or parallel.",
+                        "Two lines in space: intersecting, parallel, or skew.",
+                        "Line perpendicular to a plane: perpendicular to two intersecting lines.",
+                        "Angle between line and plane = angle with its projection."
+                      ],
+                      "terms": [
+                        {
+                          "t": "skew lines",
+                          "d": "non-parallel lines in different planes"
+                        },
+                        {
+                          "t": "the projection",
+                          "d": "shadow cast by perpendiculars onto the plane"
+                        },
+                        {
+                          "t": "the angle with a plane",
+                          "d": "angle between line and its projection"
+                        },
+                        {
+                          "t": "the distance to a plane",
+                          "d": "length of the perpendicular"
+                        }
+                      ],
+                      "examples": [
+                        "A flagpole perpendicular to the ground is perpendicular to every ground line through its base."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-b2",
+                      "title": "Pyramid and cone",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A pyramid is a solid with a polygon base and triangular faces meeting at one point called the vertex; it is named by its base, so a triangular pyramid has a triangle base and a square pyramid a square base. A right pyramid has its vertex directly above the center of its base, making all its lateral edges equal. A cone is the round analogue: a circular base with a curved surface rising to a vertex, and in a right circular cone the vertex stands above the center of the circle. The slant height of a right cone is the distance from the vertex to any point of the base circle along the surface, and with the height h and base radius r it forms a right triangle: l squared equals h squared plus r squared. The generatrices of a cone are the straight lines from the vertex to the base circle, and cutting a right cone by a plane parallel to the base gives a smaller circle, the basis of similar-cone problems.",
+                      "points": [
+                        "Pyramid: polygon base, triangular faces, one vertex.",
+                        "Right pyramid: vertex above the center of the base.",
+                        "Right cone: vertex above the center of the circular base.",
+                        "Slant height: l^2 = h^2 + r^2."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the vertex",
+                          "d": "the top point where faces meet"
+                        },
+                        {
+                          "t": "a right pyramid",
+                          "d": "vertex above the base center"
+                        },
+                        {
+                          "t": "the slant height",
+                          "d": "vertex to base circle along the surface"
+                        },
+                        {
+                          "t": "a generatrix",
+                          "d": "straight line from vertex to base circle"
+                        }
+                      ],
+                      "examples": [
+                        "A cone with height 4 and radius 3 has slant height 5."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-b3",
+                      "title": "Total surface area of a pyramid and a cone",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The surface area of a solid is the total area of all its faces. For a right pyramid the lateral area is the sum of the triangular faces; for a regular pyramid with base perimeter p and slant height l, the lateral area equals half of p times l, and the total area adds the base area. For a right circular cone the curved surface unrolls into a sector of a circle whose radius is the slant height l and whose arc equals the base circumference 2 pi r, so the lateral area is pi r l; adding the base circle gives the total area pi r l plus pi r squared, which is pi r times (l + r). Problems usually give two of height, radius and slant height and ask for an area, so the first move is Pythagoras to find the missing length. Units matter: areas are measured in square units, and answers keep pi unless a decimal approximation is requested.",
+                      "points": [
+                        "Regular pyramid lateral area = half perimeter times slant height.",
+                        "Total area adds the base area.",
+                        "Cone lateral area = pi r l; total = pi r (l + r).",
+                        "Find missing lengths with Pythagoras first."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the lateral area",
+                          "d": "area of the side faces only"
+                        },
+                        {
+                          "t": "the cone lateral formula",
+                          "d": "pi r l"
+                        },
+                        {
+                          "t": "the cone total formula",
+                          "d": "pi r (l + r)"
+                        },
+                        {
+                          "t": "the unrolled cone",
+                          "d": "a sector of radius l"
+                        }
+                      ],
+                      "examples": [
+                        "A cone with r = 3 and l = 5 has total area pi times 3 times 8 = 24 pi."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-b4",
+                      "title": "Volume of a pyramid and a right cone",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The volume of any pyramid is one third of the base area times the perpendicular height: V equals one third of B times h, the same fraction whether the base is triangular, square or any polygon. The cone follows the same rule: its volume is one third of pi r squared times h, exactly one third of the cylinder with the same base and height, which can be shown by pouring sand or water from a cone into the matching cylinder three times. The height in these formulas is the perpendicular distance from the vertex to the base plane, not the slant height, so problems giving the slant height require Pythagoras first. Composite solids are handled by splitting them into pyramids, cones, prisms and cylinders and adding the volumes, while a frustum, a cone with its top cut off, is the difference of two cones. Volume is measured in cubic units, and scaling all lengths by a factor k multiplies the volume by k cubed.",
+                      "points": [
+                        "Pyramid volume = one third of base area times height.",
+                        "Cone volume = one third of pi r squared times h.",
+                        "Height is perpendicular, not slant; use Pythagoras when needed.",
+                        "Frustum = difference of two cones; scaling by k multiplies volume by k^3."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the pyramid volume",
+                          "d": "one third B h"
+                        },
+                        {
+                          "t": "the cone volume",
+                          "d": "one third pi r squared h"
+                        },
+                        {
+                          "t": "the frustum",
+                          "d": "cone minus its cut-off top"
+                        },
+                        {
+                          "t": "the scaling rule",
+                          "d": "lengths times k, volume times k cubed"
+                        }
+                      ],
+                      "examples": [
+                        "A cone with r = 3 and h = 4 has volume one third pi times 9 times 4 = 12 pi."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-an-b5",
+                      "title": "Equation of a circle",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "In coordinate geometry, the circle with center (a, b) and radius r consists of all points whose distance from the center equals r, so its equation is (x - a) squared plus (y - b) squared equals r squared, straight from the distance formula. When the center is the origin the equation simplifies to x squared plus y squared equals r squared. Expanding the brackets gives the general form x squared plus y squared plus 2gx plus 2fy plus c equals 0, where the center is (-g, -f) and the radius is the square root of g squared plus f squared minus c, provided that quantity is positive. To find the equation of a circle from three points on it, substitute the points into the general form and solve the three equations for g, f and c. A tangent to a circle is perpendicular to the radius at the point of contact, a fact that finds tangent equations: the tangent slope is the negative reciprocal of the radius slope.",
+                      "points": [
+                        "Center (a, b), radius r: (x - a)^2 + (y - b)^2 = r^2.",
+                        "Center at origin: x^2 + y^2 = r^2.",
+                        "General form: center (-g, -f), radius root(g^2 + f^2 - c).",
+                        "Tangent is perpendicular to the radius at contact."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the standard form",
+                          "d": "(x - a)^2 + (y - b)^2 = r^2"
+                        },
+                        {
+                          "t": "the general form",
+                          "d": "x^2 + y^2 + 2gx + 2fy + c = 0"
+                        },
+                        {
+                          "t": "the center from general form",
+                          "d": "(-g, -f)"
+                        },
+                        {
+                          "t": "the tangent property",
+                          "d": "perpendicular to the radius"
+                        }
+                      ],
+                      "examples": [
+                        "x^2 + y^2 - 4x + 6y - 12 = 0 has center (2, -3) and radius root(4 + 9 + 12) = 5."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eg-subj-g11-amath-fr",
+              "name": "Applications des Mathématiques (Français) - Grade 11",
+              "icon": "calculator",
+              "color": "#854D0E",
+              "color2": "#FEF08A",
+              "topics": [
+                {
+                  "id": "eg-top-g11-af-u1",
+                  "name": "Chapitre 1 : Mécanique (Statique)",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-af-a1",
+                      "title": "Les forces",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Une force est une influence physique qui change ou tend à changer l'état de repos ou de mouvement d'un corps ; c'est une grandeur vectorielle, entièrement décrite par son intensité, sa direction et son point d'application, et elle se mesure en newtons. On représente une force par un segment orienté dont la longueur montre l'intensité et dont la flèche montre le sens. Les forces qui agissent sur un même corps sont concourantes lorsque leurs lignes d'action se coupent en un point, parallèles lorsqu'elles ne se rencontrent jamais, et coplanaires lorsqu'elles appartiennent à un même plan. Le poids d'un corps est la force de gravité dirigée verticalement vers le centre de la Terre, tandis que la réaction normale est la force qu'une surface exerce perpendiculairement à elle-même. Le frottement est la force qui s'oppose au glissement entre deux surfaces en contact, dirigée le long de la surface en sens inverse de la tendance au mouvement, et la tension est la force de traction transmise par une corde. Le diagramme du corps libre, qui montre toutes les forces appliquées au corps, est la première étape de tout problème de mécanique.",
+                      "points": [
+                        "Force : vecteur avec intensité, direction et point d'application ; unité le newton.",
+                        "Forces concourantes, parallèles et coplanaires.",
+                        "Le poids agit vers le bas ; la réaction normale est perpendiculaire à la surface.",
+                        "Le frottement s'oppose au glissement ; la tension tire le long d'une corde."
+                      ],
+                      "terms": [
+                        {
+                          "t": "une force",
+                          "d": "un vecteur qui change le repos ou le mouvement"
+                        },
+                        {
+                          "t": "le newton",
+                          "d": "l'unité de force"
+                        },
+                        {
+                          "t": "des forces concourantes",
+                          "d": "leurs lignes d'action se coupent en un point"
+                        },
+                        {
+                          "t": "le frottement",
+                          "d": "s'oppose au glissement le long du contact"
+                        }
+                      ],
+                      "examples": [
+                        "Un sac de 5 kg a un poids d'environ 5 fois 9,8 = 49 newtons vers le bas."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-a2",
+                      "title": "Décomposition des forces",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Décomposer une force signifie la remplacer par deux composantes perpendiculaires dont l'effet combiné égale la force d'origine, en général selon des axes horizontal et vertical. Si une force F fait un angle theta avec l'horizontale, sa composante horizontale est F cos theta et sa composante verticale est F sin theta, ce qui vient du triangle rectangle dont F est l'hypoténuse. La décomposition est l'outil essentiel de la statique parce que les conditions d'équilibre s'appliquent séparément dans chaque direction : on étudie à part la somme des composantes horizontales et la somme des composantes verticales. Le procédé se renverse : deux composantes perpendiculaires X et Y se combinent en une résultante d'intensité la racine carrée de X au carré plus Y au carré, dont la direction fait avec l'horizontale un angle dont la tangente vaut Y sur X. Attention aux angles : quand l'angle est mesuré depuis la verticale au lieu de l'horizontale, le sinus et le cosinus échangent leurs places.",
+                      "points": [
+                        "Décomposer F à l'angle theta : F cos theta horizontal, F sin theta vertical.",
+                        "Les composantes viennent du triangle rectangle d'hypoténuse F.",
+                        "Recomposer : intensité racine(X^2 + Y^2), tangente de l'angle = Y sur X.",
+                        "Angle mesuré depuis la verticale : sinus et cosinus échangés."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la décomposition",
+                          "d": "partager une force en composantes perpendiculaires"
+                        },
+                        {
+                          "t": "la composante horizontale",
+                          "d": "F cos theta"
+                        },
+                        {
+                          "t": "la composante verticale",
+                          "d": "F sin theta"
+                        },
+                        {
+                          "t": "la résultante des composantes",
+                          "d": "racine de la somme des carrés"
+                        }
+                      ],
+                      "examples": [
+                        "Une force de 10 N à 60 degrés de l'horizontale a pour composantes 10 cos 60 = 5 N et 10 sin 60, environ 8,66 N."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-a3",
+                      "title": "Résultante de forces coplanaires concourantes",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La résultante de plusieurs forces coplanaires concourantes est la force unique qui produit le même effet total, obtenue par addition vectorielle. Graphiquement, on additionne deux forces par la règle du parallélogramme, et plusieurs forces par la règle du polygone : on dessine les forces bout à bout et la résultante joint le début à la fin. Algébriquement, on décompose chaque force en composantes horizontale et verticale, on somme les composantes pour obtenir le total X et le total Y, puis la résultante a pour intensité la racine carrée de X au carré plus Y au carré et pour direction la tangente de son angle égale Y sur X. Quand trois forces maintiennent un corps en équilibre, elles se dessinent bout à bout en un triangle fermé, le triangle des forces, qui permet de trouver les forces inconnues à partir des angles connus. La résultante indique la poussée nette sur un corps : si elle est nulle, le corps reste en équilibre.",
+                      "points": [
+                        "Résultante = force unique de même effet total.",
+                        "Règle du parallélogramme pour deux forces ; règle du polygone pour plusieurs.",
+                        "Méthode algébrique : sommer les composantes, puis racine(X^2 + Y^2).",
+                        "Triangle des forces : trois forces en équilibre forment un triangle fermé."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la résultante",
+                          "d": "la force unique égale à l'effet total"
+                        },
+                        {
+                          "t": "la règle du polygone",
+                          "d": "dessiner les forces bout à bout"
+                        },
+                        {
+                          "t": "le triangle des forces",
+                          "d": "triangle fermé de trois forces équilibrées"
+                        },
+                        {
+                          "t": "l'addition vectorielle",
+                          "d": "additionner les forces avec leurs directions"
+                        }
+                      ],
+                      "examples": [
+                        "Deux forces perpendiculaires de 6 N et 8 N ont une résultante de 10 N, car 36 + 64 = 100."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-a4",
+                      "title": "Équilibre sous des forces coplanaires concourantes",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Un corps est en équilibre sous un système de forces coplanaires concourantes lorsque la résultante est nulle : la somme des composantes horizontales vaut zéro et la somme des composantes verticales vaut zéro, ce qui donne deux équations pour déterminer deux inconnues. Le théorème de Lami offre une voie rapide pour exactement trois forces concourantes en équilibre : chaque force est proportionnelle au sinus de l'angle entre les deux autres, donc F1 sur le sinus de son angle opposé égale F2 sur le sinus de son angle opposé égale F3 sur le sinus de son angle opposé. Les problèmes typiques suspendent un corps à deux cordes, ou le posent contre deux supports, et demandent les tensions ou les réactions ; dessiner le diagramme du corps libre et choisir les axes avec soin, souvent le long et en travers d'une corde, raccourcit les équations. Vérifier la solution en la remettant dans les deux équations d'équilibre protège contre les erreurs de signe.",
+                      "points": [
+                        "Équilibre : somme des composantes X = 0 et somme des composantes Y = 0.",
+                        "Deux équations déterminent deux inconnues.",
+                        "Théorème de Lami : chaque force sur le sinus de l'angle opposé est constante.",
+                        "Diagramme du corps libre et choix judicieux des axes."
+                      ],
+                      "terms": [
+                        {
+                          "t": "l'équilibre",
+                          "d": "résultante nulle"
+                        },
+                        {
+                          "t": "le théorème de Lami",
+                          "d": "force sur sinus de l'angle opposé égale pour les trois"
+                        },
+                        {
+                          "t": "le diagramme du corps libre",
+                          "d": "croquis de toutes les forces sur le corps"
+                        },
+                        {
+                          "t": "deux équations",
+                          "d": "issues de l'équilibre horizontal et vertical"
+                        }
+                      ],
+                      "examples": [
+                        "Un poids de 100 N suspendu à deux cordes symétriques à 30 degrés de la verticale : chaque tension vérifie 2T cos 30 = 100, donc T vaut environ 57,7 N."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-a5",
+                      "title": "Équilibre sur un plan horizontal rugueux",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Un corps posé sur un plan horizontal rugueux subit son poids vers le bas, la réaction normale R perpendiculaire au plan, et le frottement F le long du plan qui s'oppose à toute tendance au glissement. Quand une traction horizontale P agit sur le corps et qu'il reste au repos, le frottement équilibre exactement la traction : F = P, jusqu'à une valeur maximale appelée frottement limite. Le frottement limite vaut mu fois R, où mu est le coefficient de frottement statique, un nombre qui dépend des deux surfaces, et sur un plan horizontal sans traction verticale, R égale le poids W. Le corps est sur le point de bouger quand P atteint mu W ; en dessous il reste au repos, au-dessus il glisse. Si la traction est inclinée d'un angle, sa composante verticale change la réaction : tirer vers le haut réduit R à W moins P sin theta, donc le frottement limite diminue, c'est pourquoi soulever légèrement une caisse lourde en la tirant la rend plus facile à déplacer.",
+                      "points": [
+                        "Forces sur un plan rugueux : poids, réaction normale, frottement.",
+                        "Au repos, le frottement égale la traction appliquée, jusqu'à la limite.",
+                        "Frottement limite = mu R ; sur un plan horizontal R = W.",
+                        "Une traction inclinée change R et donc le frottement limite."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la réaction normale",
+                          "d": "force de la surface perpendiculaire au plan"
+                        },
+                        {
+                          "t": "le frottement limite",
+                          "d": "frottement maximal, mu fois R"
+                        },
+                        {
+                          "t": "le coefficient de frottement",
+                          "d": "mu, dépend des deux surfaces"
+                        },
+                        {
+                          "t": "sur le point de bouger",
+                          "d": "frottement à sa valeur limite"
+                        }
+                      ],
+                      "examples": [
+                        "Un bloc de 20 N sur un plan avec mu = 0,5 commence à glisser quand la traction horizontale atteint 0,5 fois 20 = 10 N."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-a6",
+                      "title": "Équilibre sur un plan incliné rugueux",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Sur un plan incliné rugueux faisant un angle alpha avec l'horizontale, le poids W se décompose le long du plan et perpendiculairement au plan : la composante W sin alpha tire le corps vers le bas de la pente et W cos alpha le presse contre le plan, donc la réaction normale est R = W cos alpha. Le frottement limite vaut alors mu R = mu W cos alpha, dirigé vers le haut de la pente quand le corps tend à glisser vers le bas. Un corps posé librement sur la pente reste au repos tant que W sin alpha ne dépasse pas mu W cos alpha, c'est-à-dire tant que tan alpha ne dépasse pas mu ; le plus grand angle permettant le repos s'appelle l'angle de frottement, dont la tangente vaut mu. Pour retenir un corps sur une pente plus raide, on applique une force P vers le haut du plan, et la plus petite force de ce type agit parallèlement au plan : P plus le frottement limite équilibre W sin alpha. Pour traîner le corps vers le haut du plan, la force appliquée doit vaincre à la fois la gravité et le frottement : P = W sin alpha plus mu W cos alpha, le cas le plus lourd.",
+                      "points": [
+                        "Décomposer W : W sin alpha vers le bas de la pente, W cos alpha contre le plan.",
+                        "R = W cos alpha ; frottement limite = mu W cos alpha.",
+                        "Repos possible tant que tan alpha est au plus mu ; angle de frottement.",
+                        "Vers le haut du plan : P = W sin alpha + mu W cos alpha."
+                      ],
+                      "terms": [
+                        {
+                          "t": "l'angle de frottement",
+                          "d": "la plus grande pente permettant le repos ; tangente = mu"
+                        },
+                        {
+                          "t": "la composante le long de la pente",
+                          "d": "W sin alpha"
+                        },
+                        {
+                          "t": "la réaction sur la pente",
+                          "d": "W cos alpha"
+                        },
+                        {
+                          "t": "traîner vers le haut",
+                          "d": "vaincre gravité et frottement ensemble"
+                        }
+                      ],
+                      "examples": [
+                        "Pour mu = 0,25, l'angle de frottement a une tangente de 0,25, environ 14 degrés."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-af-u2",
+                  "name": "Chapitre 2 : Géométrie et mesure",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-af-b1",
+                      "title": "Droites et plans dans l'espace",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La géométrie dans l'espace étudie les figures en trois dimensions, où une droite et un plan peuvent être liés de plusieurs façons : la droite peut être contenue dans le plan, le rencontrer en un seul point, ou lui être parallèle sans jamais le rencontrer. Deux plans de l'espace soit se coupent selon une droite, soit sont parallèles ; deux droites de l'espace peuvent être sécantes, parallèles, ou non coplanaires, c'est-à-dire situées dans des plans différents sans jamais se rencontrer. Une droite est perpendiculaire à un plan lorsqu'elle est perpendiculaire à toute droite du plan passant par son pied, et il suffit de vérifier la perpendicularité à deux droites sécantes du plan. La projection d'un segment sur un plan s'obtient en abaissant des perpendiculaires depuis ses extrémités ; l'angle entre une droite et un plan est l'angle entre la droite et sa projection, le plus petit angle que la droite fait avec une droite du plan. La distance d'un point à un plan est la longueur de la perpendiculaire abaissée du point, la plus courte de toutes les distances au plan.",
+                      "points": [
+                        "Droite et plan : contenue, sécante ou parallèle.",
+                        "Deux droites de l'espace : sécantes, parallèles ou non coplanaires.",
+                        "Droite perpendiculaire à un plan : perpendiculaire à deux droites sécantes.",
+                        "Angle entre droite et plan = angle avec sa projection."
+                      ],
+                      "terms": [
+                        {
+                          "t": "des droites non coplanaires",
+                          "d": "droites non parallèles dans des plans différents"
+                        },
+                        {
+                          "t": "la projection",
+                          "d": "ombre portée par des perpendiculaires sur le plan"
+                        },
+                        {
+                          "t": "l'angle avec un plan",
+                          "d": "angle entre la droite et sa projection"
+                        },
+                        {
+                          "t": "la distance à un plan",
+                          "d": "longueur de la perpendiculaire"
+                        }
+                      ],
+                      "examples": [
+                        "Un mât perpendiculaire au sol est perpendiculaire à toute droite du sol passant par sa base."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-b2",
+                      "title": "Pyramide et cône",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Une pyramide est un solide dont la base est un polygone et dont les faces latérales sont des triangles qui se rejoignent en un point appelé sommet ; elle porte le nom de sa base, donc une pyramide triangulaire a une base triangulaire et une pyramide carrée une base carrée. Une pyramide droite a son sommet directement au-dessus du centre de sa base, ce qui rend toutes ses arêtes latérales égales. Le cône est l'analogue rond : une base circulaire avec une surface courbe qui s'élève vers un sommet, et dans un cône droit circulaire le sommet se trouve au-dessus du centre du cercle. L'apothème d'un cône droit est la distance du sommet à un point du cercle de base le long de la surface, et avec la hauteur h et le rayon r il forme un triangle rectangle : l au carré égale h au carré plus r au carré. Les génératrices d'un cône sont les droites qui joignent le sommet au cercle de base, et couper un cône droit par un plan parallèle à la base donne un cercle plus petit, base des problèmes de cônes semblables.",
+                      "points": [
+                        "Pyramide : base polygonale, faces triangulaires, un sommet.",
+                        "Pyramide droite : sommet au-dessus du centre de la base.",
+                        "Cône droit : sommet au-dessus du centre de la base circulaire.",
+                        "Apothème : l^2 = h^2 + r^2."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le sommet",
+                          "d": "le point où les faces se rejoignent"
+                        },
+                        {
+                          "t": "une pyramide droite",
+                          "d": "sommet au-dessus du centre de la base"
+                        },
+                        {
+                          "t": "l'apothème",
+                          "d": "du sommet au cercle de base le long de la surface"
+                        },
+                        {
+                          "t": "une génératrice",
+                          "d": "droite du sommet au cercle de base"
+                        }
+                      ],
+                      "examples": [
+                        "Un cône de hauteur 4 et de rayon 3 a un apothème de 5."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-b3",
+                      "title": "Aire totale d'une pyramide et d'un cône",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "L'aire d'un solide est l'aire totale de toutes ses faces. Pour une pyramide droite, l'aire latérale est la somme des faces triangulaires ; pour une pyramide régulière de périmètre de base p et d'apothème l, l'aire latérale vaut la moitié de p fois l, et l'aire totale ajoute l'aire de la base. Pour un cône droit circulaire, la surface courbe se déroule en un secteur de cercle dont le rayon est l'apothème l et dont l'arc égale la circonférence de base 2 pi r, donc l'aire latérale est pi r l ; en ajoutant le cercle de base, l'aire totale vaut pi r l plus pi r au carré, c'est-à-dire pi r fois (l + r). Les problèmes donnent en général deux des trois longueurs hauteur, rayon et apothème et demandent une aire, donc le premier geste est Pythagore pour trouver la longueur manquante. Les unités comptent : les aires se mesurent en unités carrées, et les réponses gardent pi sauf si une valeur approchée est demandée.",
+                      "points": [
+                        "Aire latérale d'une pyramide régulière = moitié du périmètre fois l'apothème.",
+                        "L'aire totale ajoute l'aire de la base.",
+                        "Aire latérale du cône = pi r l ; totale = pi r (l + r).",
+                        "Trouver les longueurs manquantes avec Pythagore d'abord."
+                      ],
+                      "terms": [
+                        {
+                          "t": "l'aire latérale",
+                          "d": "aire des faces latérales seulement"
+                        },
+                        {
+                          "t": "la formule latérale du cône",
+                          "d": "pi r l"
+                        },
+                        {
+                          "t": "la formule totale du cône",
+                          "d": "pi r (l + r)"
+                        },
+                        {
+                          "t": "le cône déroulé",
+                          "d": "un secteur de rayon l"
+                        }
+                      ],
+                      "examples": [
+                        "Un cône avec r = 3 et l = 5 a une aire totale de pi fois 3 fois 8 = 24 pi."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-b4",
+                      "title": "Volume d'une pyramide et d'un cône droit",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Le volume de toute pyramide vaut le tiers de l'aire de la base fois la hauteur perpendiculaire : V égale un tiers de B fois h, la même fraction que la base soit triangulaire, carrée ou un polygone quelconque. Le cône suit la même règle : son volume vaut un tiers de pi r au carré fois h, exactement le tiers du cylindre de même base et même hauteur, ce qu'on montre en versant du sable ou de l'eau d'un cône dans le cylindre correspondant trois fois. La hauteur de ces formules est la distance perpendiculaire du sommet au plan de base, et non l'apothème, donc les problèmes qui donnent l'apothème exigent d'abord Pythagore. Les solides composés se traitent en les découpant en pyramides, cônes, prismes et cylindres et en additionnant les volumes, tandis qu'un tronc, cône dont on a coupé le sommet, est la différence de deux cônes. Le volume se mesure en unités cubiques, et multiplier toutes les longueurs par un facteur k multiplie le volume par k au cube.",
+                      "points": [
+                        "Volume de la pyramide = un tiers de l'aire de base fois la hauteur.",
+                        "Volume du cône = un tiers de pi r au carré fois h.",
+                        "La hauteur est perpendiculaire, pas l'apothème ; Pythagore si besoin.",
+                        "Tronc = différence de deux cônes ; facteur k multiplie le volume par k^3."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le volume de la pyramide",
+                          "d": "un tiers B h"
+                        },
+                        {
+                          "t": "le volume du cône",
+                          "d": "un tiers pi r carré h"
+                        },
+                        {
+                          "t": "le tronc",
+                          "d": "cône moins son sommet coupé"
+                        },
+                        {
+                          "t": "la règle d'échelle",
+                          "d": "longueurs fois k, volume fois k au cube"
+                        }
+                      ],
+                      "examples": [
+                        "Un cône avec r = 3 et h = 4 a un volume d'un tiers pi fois 9 fois 4 = 12 pi."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-af-b5",
+                      "title": "Équation du cercle",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "En géométrie analytique, le cercle de centre (a, b) et de rayon r est l'ensemble des points dont la distance au centre égale r, donc son équation est (x - a) au carré plus (y - b) au carré égale r au carré, directement issue de la formule de distance. Quand le centre est l'origine, l'équation se simplifie en x au carré plus y au carré égale r au carré. En développant les parenthèses on obtient la forme générale x au carré plus y au carré plus 2gx plus 2fy plus c égale 0, où le centre est (-g, -f) et le rayon est la racine carrée de g au carré plus f au carré moins c, à condition que cette quantité soit positive. Pour trouver l'équation d'un cercle passant par trois points, on substitue les points dans la forme générale et on résout les trois équations en g, f et c. Une tangente à un cercle est perpendiculaire au rayon au point de contact, un fait qui donne les équations des tangentes : la pente de la tangente est l'opposé de l'inverse de la pente du rayon.",
+                      "points": [
+                        "Centre (a, b), rayon r : (x - a)^2 + (y - b)^2 = r^2.",
+                        "Centre à l'origine : x^2 + y^2 = r^2.",
+                        "Forme générale : centre (-g, -f), rayon racine(g^2 + f^2 - c).",
+                        "La tangente est perpendiculaire au rayon au contact."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la forme standard",
+                          "d": "(x - a)^2 + (y - b)^2 = r^2"
+                        },
+                        {
+                          "t": "la forme générale",
+                          "d": "x^2 + y^2 + 2gx + 2fy + c = 0"
+                        },
+                        {
+                          "t": "le centre depuis la forme générale",
+                          "d": "(-g, -f)"
+                        },
+                        {
+                          "t": "la propriété de la tangente",
+                          "d": "perpendiculaire au rayon"
+                        }
+                      ],
+                      "examples": [
+                        "x^2 + y^2 - 4x + 6y - 12 = 0 a pour centre (2, -3) et pour rayon racine(4 + 9 + 12) = 5."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
