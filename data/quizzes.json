@@ -347231,6 +347231,540 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-dlx-activation",
+      "lessonId": "les-dlx-activation",
+      "topicId": "top-dlx-2",
+      "subjectId": "subj-dsai-dl",
+      "title": "اختبار: دوال التنشيط وخسارة الإنتروبيا",
+      "questions": [
+        {
+          "id": "qb820x11",
+          "type": "mcq",
+          "body": "قيمة ReLU(-3):",
+          "choices": [
+            "-3",
+            "0",
+            "3",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "max(0,-3) = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb820x12",
+          "type": "mcq",
+          "body": "مجال السيغمويد:",
+          "choices": [
+            "بين -1 و1 دائماً فقط",
+            "أي عدد",
+            "بين 0 و1",
+            "أعداد صحيحة"
+          ],
+          "answer": 2,
+          "explain": "تحول القيمة إلى مجال بين 0 و1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb820x13",
+          "type": "mcq",
+          "body": "الخسارة التقريبية عند p = 0.5:",
+          "choices": [
+            "0.5",
+            "1.0",
+            "0.223",
+            "0.693"
+          ],
+          "answer": 3,
+          "explain": "-ln(0.5) ≈ 0.693.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb820x14",
+          "type": "tf",
+          "body": "كلما زاد احتمال الفئة الصحيحة قلت خسارة الإنتروبيا.",
+          "answer": true,
+          "explain": "لأن -ln(p) تتناقص مع زيادة p.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb820x15",
+          "type": "tf",
+          "body": "قيمة السيغمويد عند الصفر تساوي 1.",
+          "answer": false,
+          "explain": "قيمتها عند الصفر 0.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb820x16",
+          "type": "mcq",
+          "body": "أي احتمال للفئة الصحيحة يعطي خسارة أقل؟",
+          "choices": [
+            "0.8",
+            "0.5",
+            "0.2",
+            "0.1"
+          ],
+          "answer": 0,
+          "explain": "الأعلى احتمالاً يعطي خسارة أقل.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb820x17",
+          "type": "written",
+          "body": "اشرح ReLU وخسارة الإنتروبيا المتقاطعة.",
+          "modelAnswer": "max؛ سيغمويد؛ -ln؛ احتمال؛ 0.693؛ 0.223؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "ReLU تقطع السالب والخسارة تعاقب ضعف احتمال الفئة الصحيحة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dlx-overfit",
+      "lessonId": "les-dlx-overfit",
+      "topicId": "top-dlx-2",
+      "subjectId": "subj-dsai-dl",
+      "title": "اختبار: فرط التخصيص والتنظيم L2",
+      "questions": [
+        {
+          "id": "qb820x21",
+          "type": "mcq",
+          "body": "علامة فرط التخصيص:",
+          "choices": [
+            "خطآن مرتفعان",
+            "خطأ تدريب منخفض وتحقق مرتفع",
+            "خطآن متساويان صغيران",
+            "لا خطأ"
+          ],
+          "answer": 1,
+          "explain": "تكون الفجوة كبيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb820x22",
+          "type": "mcq",
+          "body": "حد L2 يساوي:",
+          "choices": [
+            "مجموع الأوزان",
+            "عدد الأوزان",
+            "λ × مجموع مربعات الأوزان",
+            "λ ÷ الأوزان"
+          ],
+          "answer": 2,
+          "explain": "هذا هو التعريف القياسي لها في المراجع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb820x23",
+          "type": "mcq",
+          "body": "حد L2 للأوزان 3 و4 وλ=0.1:",
+          "choices": [
+            "0.7",
+            "7",
+            "25",
+            "2.5"
+          ],
+          "answer": 3,
+          "explain": "0.1 × 25 = 2.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb820x24",
+          "type": "tf",
+          "body": "Dropout يُطبق أثناء التدريب.",
+          "answer": true,
+          "explain": "يعطل وحدات عشوائياً أثناء التدريب.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb820x25",
+          "type": "tf",
+          "body": "زيادة التنظيم دائماً تقلل خطأ التدريب والتحقق معاً.",
+          "answer": false,
+          "explain": "قد تزيد خطأ التدريب وتقلل الفجوة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb820x26",
+          "type": "mcq",
+          "body": "فجوة 12 نقطة تعني:",
+          "choices": [
+            "فرط تخصيص محتمل",
+            "تعميماً مثالياً",
+            "لا مشكلة",
+            "نقصاً في البيانات حتماً"
+          ],
+          "answer": 0,
+          "explain": "الفجوة الكبيرة تدل على احتمال فرط التخصيص.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb820x27",
+          "type": "written",
+          "body": "كيف نخفف فرط التخصيص؟",
+          "modelAnswer": "فجوة؛ L2؛ Dropout؛ تنظيم؛ 2.5؛ 12؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "بتنظيم الأوزان وتعطيل وحدات وتقليل التعقيد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-nlpx-cosine",
+      "lessonId": "les-nlpx-cosine",
+      "topicId": "top-nlpx-2",
+      "subjectId": "subj-dsai-nlp3",
+      "title": "اختبار: التشابه بجيب التمام بين المتجهات",
+      "questions": [
+        {
+          "id": "qb821x11",
+          "type": "mcq",
+          "body": "قيمة جيب التمام لمتجهين متطابقي الاتجاه:",
+          "choices": [
+            "0",
+            "1",
+            "-1",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "التطابق يعطي 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb821x12",
+          "type": "mcq",
+          "body": "حقيبة الكلمات:",
+          "choices": [
+            "تحفظ الترتيب",
+            "تحذف الأعداد",
+            "تهمل ترتيب الكلمات",
+            "تترجم النص"
+          ],
+          "answer": 2,
+          "explain": "ذكر Stanford IR أن الترتيب يهمل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb821x13",
+          "type": "mcq",
+          "body": "جيب التمام للمتجهين (1,2) و(2,1):",
+          "choices": [
+            "4",
+            "0.5",
+            "1",
+            "0.8"
+          ],
+          "answer": 3,
+          "explain": "4 ÷ (√5 × √5) = 4 ÷ 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb821x14",
+          "type": "tf",
+          "body": "جيب التمام لمتجهين متعامدين يساوي صفراً.",
+          "answer": true,
+          "explain": "الضرب الداخلي صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb821x15",
+          "type": "tf",
+          "body": "تختلف جملتا Mary is quicker than John وJohn is quicker than Mary في حقيبة الكلمات.",
+          "answer": false,
+          "explain": "تتطابقان لأن الترتيب مهمل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb821x16",
+          "type": "mcq",
+          "body": "متجهان (1,0) و(0,1):",
+          "choices": [
+            "تشابه 0",
+            "تشابه 1",
+            "تشابه 0.5",
+            "تشابه -1"
+          ],
+          "answer": 0,
+          "explain": "الضرب الداخلي صفر.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb821x17",
+          "type": "written",
+          "body": "اشرح جيب التمام وحقيبة الكلمات.",
+          "modelAnswer": "ضرب داخلي؛ طولان؛ 0.8؛ ترتيب؛ حقيبة؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "جيب التمام يقيس التشابه الاتجاهي والحقيبة تهمل الترتيب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-nlpx-prf",
+      "lessonId": "les-nlpx-prf",
+      "topicId": "top-nlpx-2",
+      "subjectId": "subj-dsai-nlp3",
+      "title": "اختبار: الدقة والاستدعاء ومقياس F1",
+      "questions": [
+        {
+          "id": "qb821x21",
+          "type": "mcq",
+          "body": "الدقة تساوي:",
+          "choices": [
+            "TP ÷ (TP + FN)",
+            "TP ÷ (TP + FP)",
+            "FP ÷ TP",
+            "TP × FP"
+          ],
+          "answer": 1,
+          "explain": "التعريف: صحيح موجب على كل الموجب المتنبأ.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb821x22",
+          "type": "mcq",
+          "body": "الاستدعاء يساوي:",
+          "choices": [
+            "TP ÷ (TP + FP)",
+            "FN ÷ TP",
+            "TP ÷ (TP + FN)",
+            "TP - FN"
+          ],
+          "answer": 2,
+          "explain": "صحيح موجب على كل موجب فعلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb821x23",
+          "type": "mcq",
+          "body": "الدقة في المثال:",
+          "choices": [
+            "0.667",
+            "0.727",
+            "0.2",
+            "0.8"
+          ],
+          "answer": 3,
+          "explain": "8 ÷ 10 = 0.8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb821x24",
+          "type": "tf",
+          "body": "F1 متوسط توافقي للدقة والاستدعاء.",
+          "answer": true,
+          "explain": "هذا هو التعريف القياسي لها في المراجع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb821x25",
+          "type": "tf",
+          "body": "F1 يساوي الدقة دائماً.",
+          "answer": false,
+          "explain": "F1 يجمع الدقة والاستدعاء.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb821x26",
+          "type": "mcq",
+          "body": "TP=5 وFP=5 وFN=0: الاستدعاء:",
+          "choices": [
+            "1",
+            "0.5",
+            "0",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "5 ÷ (5+0) = 1.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb821x27",
+          "type": "written",
+          "body": "عرّف الدقة والاستدعاء وF1.",
+          "modelAnswer": "TP؛ FP؛ FN؛ توافقي؛ 0.8؛ 0.667؛ 0.727؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "الدقة والاستدعاء نسبتان وF1 متوسطهما التوافقي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-bgdx-replication",
+      "lessonId": "les-bgdx-replication",
+      "topicId": "top-bgd-2",
+      "subjectId": "subj-big-data",
+      "title": "اختبار: الكتل والنسخ المتماثلة في التخزين الموزع",
+      "questions": [
+        {
+          "id": "qb822x11",
+          "type": "mcq",
+          "body": "عدد كتل ملف 512 وكتلة 128:",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "128"
+          ],
+          "answer": 1,
+          "explain": "512 ÷ 128 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb822x12",
+          "type": "mcq",
+          "body": "فائدة النسخ المتماثلة:",
+          "choices": [
+            "تقليل المساحة",
+            "تغيير البيانات",
+            "تحمل الأعطال",
+            "حذف الكتل"
+          ],
+          "answer": 2,
+          "explain": "تبقى نسخة متاحة عند فشل عقدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb822x13",
+          "type": "mcq",
+          "body": "المساحة الإجمالية في المثال بالميغابايت:",
+          "choices": [
+            "512",
+            "1024",
+            "4608",
+            "1536"
+          ],
+          "answer": 3,
+          "explain": "512 × 3 = 1536.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb822x14",
+          "type": "tf",
+          "body": "المساحة المخزنة تزيد مع معامل النسخ.",
+          "answer": true,
+          "explain": "تتضاعف بعدد النسخ.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb822x15",
+          "type": "tf",
+          "body": "النسخ تقلل المساحة المخزنة.",
+          "answer": false,
+          "explain": "بل تزيد المساحة بعدد النسخ.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb822x16",
+          "type": "mcq",
+          "body": "ملف 300 وكتلة 128: عدد الكتل:",
+          "choices": [
+            "3",
+            "2",
+            "4",
+            "300"
+          ],
+          "answer": 0,
+          "explain": "300 ÷ 128 ≈ 2.34 فتقرب إلى 3.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb822x17",
+          "type": "written",
+          "body": "كيف نحسب الكتل والمساحة؟",
+          "modelAnswer": "كتل؛ قسمة؛ تقريب؛ معامل نسخ؛ 4؛ 12؛ 1536؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "الكتل = الحجم ÷ الكتلة والمساحة = الحجم × النسخ.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-bgdx-amdahl",
+      "lessonId": "les-bgdx-amdahl",
+      "topicId": "top-bgd-2",
+      "subjectId": "subj-big-data",
+      "title": "اختبار: قانون أمدال وحدود التسريع",
+      "questions": [
+        {
+          "id": "qb822x21",
+          "type": "mcq",
+          "body": "الحد الأعلى للتسريع عند p=0.9:",
+          "choices": [
+            "9",
+            "10",
+            "100",
+            "0.9"
+          ],
+          "answer": 1,
+          "explain": "1 ÷ 0.1 = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb822x22",
+          "type": "mcq",
+          "body": "ما الذي يحد التسريع؟",
+          "choices": [
+            "عدد الملفات",
+            "لون الشاشة",
+            "الجزء المتسلسل",
+            "حجم الذاكرة فقط"
+          ],
+          "answer": 2,
+          "explain": "الجزء المتسلسل يحدد الحد الأعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb822x23",
+          "type": "mcq",
+          "body": "التسريع عند p=0.9 وn=10:",
+          "choices": [
+            "10",
+            "9",
+            "1.9",
+            "5.26"
+          ],
+          "answer": 3,
+          "explain": "1 ÷ 0.19 ≈ 5.26.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb822x24",
+          "type": "tf",
+          "body": "زيادة n لا تتجاوز الحد الأعلى للتسريع.",
+          "answer": true,
+          "explain": "الحد 1 ÷ (1 - p).",
+          "difficulty": 1
+        },
+        {
+          "id": "qb822x25",
+          "type": "tf",
+          "body": "التسريع يساوي n دائماً.",
+          "answer": false,
+          "explain": "يساوي n فقط إذا كان كل البرنامج متوازياً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb822x26",
+          "type": "mcq",
+          "body": "p = 0.5: الحد الأعلى للتسريع:",
+          "choices": [
+            "2",
+            "5",
+            "0.5",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "1 ÷ 0.5 = 2.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb822x27",
+          "type": "written",
+          "body": "اشرح قانون أمدال.",
+          "modelAnswer": "p؛ n؛ متسلسل؛ حد؛ 5.26؛ 10؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "التسريع محدود بالجزء المتسلسل.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
