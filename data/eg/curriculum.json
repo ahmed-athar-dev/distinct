@@ -34753,6 +34753,252 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "id": "eg-top-g10-mf-alg",
+                  "name": "Unite 1: Algebre - relations et fonctions",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g10-mf-r1",
+                      "title": "Les nombres complexes et le discriminant d'une equation du second degre",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Un nombre complexe s'ecrit sous la forme algebrique a + bi ou a et b sont des nombres reels et i est l'unite imaginaire avec i^2 = -1. Les puissances de i se repetent en cycle: i^1 = i, i^2 = -1, i^3 = -i, i^4 = 1, puis le cycle recommence. La partie reelle est a et la partie imaginaire est b; deux nombres complexes sont egaux quand leurs parties reelles et leurs parties imaginaires sont egales. Le discriminant de l'equation du second degre ax^2 + bx + c = 0 est b^2 - 4ac, et il determine la nature des racines: si le discriminant est positif, l'equation a deux racines reelles differentes; s'il est nul, deux racines reelles egales (une racine double); s'il est negatif, deux racines complexes conjuguees et pas de solution reelle. Exemple: pour x^2 - 5x + 6 = 0 le discriminant est 25 - 24 = 1 > 0, donc deux racines reelles (2 et 3). Pour x^2 + x + 1 = 0 le discriminant est 1 - 4 = -3 < 0, donc les racines sont complexes. Le discriminant revele la nature des racines avant de resoudre.",
+                      "points": [
+                        "Nombre complexe: a + bi, i^2 = -1.",
+                        "Puissances de i: i, -1, -i, 1 en cycle.",
+                        "Discriminant = b^2 - 4ac.",
+                        "Positif: 2 racines reelles; nul: racine double; negatif: racines complexes."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le nombre complexe",
+                          "d": "nombre de la forme a + bi"
+                        },
+                        {
+                          "t": "l'unite imaginaire",
+                          "d": "i avec i^2 = -1"
+                        },
+                        {
+                          "t": "le discriminant",
+                          "d": "b^2 - 4ac pour le second degre"
+                        },
+                        {
+                          "t": "les racines conjuguees",
+                          "d": "racines complexes a + bi et a - bi"
+                        }
+                      ],
+                      "examples": [
+                        "x^2 - 4x + 4 = 0 a un discriminant de 16 - 16 = 0, donc une racine double: x = 2."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mf-r2",
+                      "title": "Relations entre racines et coefficients; signe d'une fonction; inequations du second degre",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Pour l'equation du second degre ax^2 + bx + c = 0 de racines r1 et r2: la somme des racines r1 + r2 = -b/a et le produit r1 x r2 = c/a. On peut former une equation du second degre a partir de ses racines: x^2 - (somme)x + (produit) = 0. Exemple: les racines 2 et 5 donnent x^2 - 7x + 10 = 0. On peut aussi trouver des coefficients quand on connait des relations entre les racines. Le signe d'une fonction: la fonction f(x) = ax^2 + bx + c a le signe de a a l'exterieur de l'intervalle de ses racines reelles et le signe oppose entre elles (quand le discriminant est positif); si le discriminant est negatif, la fonction garde le signe de a pour tout x. Les inequations du second degre: pour resoudre x^2 - 5x + 6 > 0, on trouve les racines 2 et 3; la parabole est ouverte vers le haut, donc l'expression est positive a l'exterieur des racines: x < 2 ou x > 3; et x^2 - 5x + 6 < 0 entre les racines: 2 < x < 3. Ces outils resolvent des problemes reels d'aires, de vitesses et de profits ou l'inconnue est au carre.",
+                      "points": [
+                        "Somme des racines = -b/a; produit = c/a.",
+                        "Former une equation: x^2 - (somme)x + produit = 0.",
+                        "Regle des signes: signe de a a l'exterieur, oppose entre.",
+                        "Inequations resolues par racines et signes."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la somme des racines",
+                          "d": "egale -b/a"
+                        },
+                        {
+                          "t": "le produit des racines",
+                          "d": "egale c/a"
+                        },
+                        {
+                          "t": "le signe d'une fonction",
+                          "d": "ou la fonction est positive ou negative"
+                        },
+                        {
+                          "t": "l'inequation du second degre",
+                          "d": "inequation avec x au carre"
+                        }
+                      ],
+                      "examples": [
+                        "Racines 3 et 4: somme 7, produit 12, donc l'equation est x^2 - 7x + 12 = 0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g10-mf-sim",
+                  "name": "Unite 2: Similitude des polygones",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g10-mf-r3",
+                      "title": "Similitude des polygones et des triangles",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Deux polygones sont semblables si leurs angles correspondants sont egaux et leurs cotes correspondants proportionnels; le rapport des cotes correspondants est le rapport de similitude. Pour les triangles, on prouve la similitude par ces cas: AA (deux paires d'angles egaux suffisent), CCC (les trois paires de cotes proportionnels), CAC (deux cotes proportionnels avec un angle compris egal). Si deux triangles sont semblables avec un rapport k, alors toutes les longueurs correspondantes (hauteurs, medianes, perimetres) ont le meme rapport k. Exemple: des triangles de cotes 3, 4, 5 et 6, 8, 10 sont semblables avec un rapport de 2. Applications: mesurer la hauteur d'un arbre par son ombre avec un baton de hauteur connue; les cartes et les plans a l'echelle; l'agrandissement des photos. La similitude garde la forme et change la taille.",
+                      "points": [
+                        "Semblables: angles egaux, cotes proportionnels.",
+                        "Cas des triangles: AA, CCC, CAC.",
+                        "Le rapport k s'applique a toutes les longueurs.",
+                        "Applications: ombres, cartes, agrandissements."
+                      ],
+                      "terms": [
+                        {
+                          "t": "les polygones semblables",
+                          "d": "meme forme, taille differente"
+                        },
+                        {
+                          "t": "le rapport de similitude",
+                          "d": "rapport des cotes correspondants"
+                        },
+                        {
+                          "t": "le cas AA",
+                          "d": "deux angles egaux prouvent la similitude"
+                        },
+                        {
+                          "t": "les cotes correspondants",
+                          "d": "cotes qui se correspondent"
+                        }
+                      ],
+                      "examples": [
+                        "Un baton de 2 metres projette une ombre de 1 metre; un arbre avec une ombre de 6 metres mesure 12 metres par triangles semblables."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mf-r4",
+                      "title": "Aires des polygones semblables et applications de la similitude dans le cercle",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "La relation entre les aires de deux polygones semblables: si le rapport de similitude des longueurs est k, alors le rapport des aires est k^2. Des triangles de rapport de cotes 1:2 ont un rapport d'aires de 1:4; doubler chaque cote rend l'aire quatre fois plus grande. Cela explique pourquoi agrandir une photo au double de la longueur demande quatre fois plus d'encre. Applications de la similitude dans le cercle: quand deux cordes se coupent a l'interieur d'un cercle, les produits de leurs parties sont egaux, et cela se prouve par des triangles semblables (le theoreme des cordes). Les angles inscrits sous-tendus par le meme arc sont egaux, ce qui produit des triangles semblables dans le cercle; un angle inscrit dans un demi-cercle est un angle droit, ce qui donne des triangles rectangles semblables. Strategie de resolution: identifier les angles egaux (angles inscrits sur le meme arc), prouver la similitude, puis ecrire les proportions des cotes correspondants pour trouver les longueurs inconnues.",
+                      "points": [
+                        "Rapport des aires = k^2.",
+                        "Rapport 1:2 en longueurs donne 1:4 en aires.",
+                        "Cordes qui se coupent: produits egaux.",
+                        "Angles inscrits sur le meme arc: egaux."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le rapport des aires",
+                          "d": "carre du rapport de similitude"
+                        },
+                        {
+                          "t": "la corde",
+                          "d": "segment joignant deux points du cercle"
+                        },
+                        {
+                          "t": "l'angle inscrit",
+                          "d": "angle dont le sommet est sur le cercle"
+                        },
+                        {
+                          "t": "la tangente",
+                          "d": "droite touchant le cercle en un point"
+                        }
+                      ],
+                      "examples": [
+                        "Deux jardins semblables de rapport 1:3: le grand jardin demande 9 fois plus de graines que le petit."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g10-mf-trig",
+                  "name": "Unites 3-4: Theoremes de la proportion dans le triangle et trigonometrie",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g10-mf-r5",
+                      "title": "Droites paralleles, parties proportionnelles et bissectrice d'un angle",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Les theoremes de la proportion dans le triangle: une droite parallele a un cote d'un triangle divise les deux autres cotes en parties proportionnelles (le theoreme de Thales). Si dans le triangle ABC une droite DE est parallele a BC avec D sur AB et E sur AC, alors AD/DB = AE/EC. La reciproque fonctionne aussi: si une droite divise deux cotes proportionnellement, elle est parallele au troisieme cote. Plusieurs droites paralleles coupent deux secantes quelconques en parties proportionnelles: si trois paralleles ou plus coupent deux droites, les segments sont proportionnels. Le theoreme de la bissectrice: la bissectrice d'un angle interieur d'un triangle divise le cote oppose en parties proportionnelles aux cotes adjacents: dans le triangle ABC, si AD est la bissectrice de l'angle A avec D sur BC, alors BD/DC = AB/AC. Ces theoremes permettent de calculer des longueurs inconnues dans les figures avec paralleles et bissectrices, et ils sont le coeur algebrique de la similitude.",
+                      "points": [
+                        "Parallele a un cote: divise les autres proportionnellement.",
+                        "AD/DB = AE/EC quand DE est parallele a BC.",
+                        "Paralleles et secantes: segments proportionnels.",
+                        "Bissectrice: BD/DC = AB/AC."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la proportionnalite",
+                          "d": "egalite des rapports de segments"
+                        },
+                        {
+                          "t": "la secante",
+                          "d": "droite qui coupe des paralleles"
+                        },
+                        {
+                          "t": "la bissectrice",
+                          "d": "demi-droite qui partage un angle en deux"
+                        },
+                        {
+                          "t": "la reciproque",
+                          "d": "le sens inverse d'un theoreme"
+                        }
+                      ],
+                      "examples": [
+                        "Dans un triangle avec AB = 6 et AC = 9, la bissectrice issue de A divise BC selon BD:DC = 6:9 = 2:3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mf-r6",
+                      "title": "L'angle oriente, les systemes de mesure et les fonctions trigonometriques",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Un angle oriente a un cote initial, un cote terminal et un sens: positif dans le sens inverse des aiguilles d'une montre, negatif dans l'autre sens; les angles associes coterminaux different par des multiples de 360 degres. Les systemes de mesure des angles: le systeme sexagesimal (un tour complet = 360 degres) et le systeme en radians (un tour complet = 2 pi radians), donc pi radians = 180 degres; pour convertir, on multiplie les degres par pi/180 ou les radians par 180/pi. Pour un angle en position standard dont le cote terminal passe par le point (x, y) a la distance r de l'origine: sin = y/r, cos = x/r, tan = y/x. Les signes par quadrant: premier tous positifs, deuxieme sin seul, troisieme tan seul, quatrieme cos seul. Les angles associes: des identites comme sin(180 - A) = sin A et cos(180 - A) = -cos A ramenent tout angle a un angle aigu. La representation graphique: y = sin x et y = cos x sont des ondes periodiques d'amplitude 1 et de periode 360 degres (2 pi radians). Trouver la mesure d'un angle a partir d'un rapport trigonometrique: on utilise les fonctions inverses, puis on trouve toutes les solutions dans l'intervalle demande grace aux signes des quadrants.",
+                      "points": [
+                        "Angle oriente: positif dans le sens inverse des aiguilles.",
+                        "pi radians = 180 degres.",
+                        "sin = y/r, cos = x/r, tan = y/x.",
+                        "Sinus et cosinus: periode 360 degres, amplitude 1."
+                      ],
+                      "terms": [
+                        {
+                          "t": "l'angle oriente",
+                          "d": "angle avec un sens et un signe"
+                        },
+                        {
+                          "t": "le radian",
+                          "d": "unite d'angle: pi rad = 180 degres"
+                        },
+                        {
+                          "t": "les angles coterminaux",
+                          "d": "different par des tours complets"
+                        },
+                        {
+                          "t": "l'amplitude",
+                          "d": "hauteur de l'onde"
+                        }
+                      ],
+                      "examples": [
+                        "Convertir 60 degres en radians: 60 x pi/180 = pi/3 radians."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
                 }
               ]
             },

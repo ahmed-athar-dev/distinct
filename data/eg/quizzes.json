@@ -136166,6 +136166,360 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-g10-mf-r1",
+      "lessonId": "eg-les-g10-mf-r1",
+      "topicId": "eg-top-g10-mf-alg",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Les nombres complexes et le discriminant d'une equation du second degre",
+      "questions": [
+        {
+          "id": "r1q1",
+          "type": "mcq",
+          "body": "La valeur de i^2 est:",
+          "choices": [
+            "1",
+            "-1",
+            "i",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "Definition de i.",
+          "difficulty": 1
+        },
+        {
+          "id": "r1q2",
+          "type": "mcq",
+          "body": "Si le discriminant est negatif, les deux racines sont:",
+          "choices": [
+            "nulles",
+            "des racines reelles egales",
+            "deux racines reelles",
+            "complexes conjuguees"
+          ],
+          "answer": 3,
+          "explain": "Cas complexe.",
+          "difficulty": 2
+        },
+        {
+          "id": "r1q3",
+          "type": "tf",
+          "body": "Le discriminant de ax^2 + bx + c = 0 est b^2 - 4ac.",
+          "answer": true,
+          "explain": "Formule du discriminant.",
+          "difficulty": 1
+        },
+        {
+          "id": "r1q4",
+          "type": "mcq",
+          "body": "Pour x^2 - 5x + 6 = 0 le discriminant vaut:",
+          "choices": [
+            "-1",
+            "49",
+            "1",
+            "25"
+          ],
+          "answer": 2,
+          "explain": "25 moins 24.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mf-r2",
+      "lessonId": "eg-les-g10-mf-r2",
+      "topicId": "eg-top-g10-mf-alg",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Relations entre racines et coefficients; signe d'une fonction; inequations du second degre",
+      "questions": [
+        {
+          "id": "r2q1",
+          "type": "mcq",
+          "body": "Le produit des racines de ax^2 + bx + c = 0 est:",
+          "choices": [
+            "b/a",
+            "-b/a",
+            "-c/a",
+            "c/a"
+          ],
+          "answer": 3,
+          "explain": "Formule du produit.",
+          "difficulty": 1
+        },
+        {
+          "id": "r2q2",
+          "type": "mcq",
+          "body": "La solution de x^2 - 5x + 6 < 0 est:",
+          "choices": [
+            "x > 2",
+            "tous les reels",
+            "x < 2 ou x > 3",
+            "2 < x < 3"
+          ],
+          "answer": 3,
+          "explain": "Entre les racines.",
+          "difficulty": 2
+        },
+        {
+          "id": "r2q3",
+          "type": "tf",
+          "body": "La somme des racines est egale a -b/a.",
+          "answer": true,
+          "explain": "Formule de la somme.",
+          "difficulty": 1
+        },
+        {
+          "id": "r2q4",
+          "type": "mcq",
+          "body": "Si le discriminant est negatif et a positif, la fonction est:",
+          "choices": [
+            "toujours negative",
+            "toujours positive",
+            "non definie",
+            "nulle partout"
+          ],
+          "answer": 1,
+          "explain": "Garde le signe de a.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mf-r3",
+      "lessonId": "eg-les-g10-mf-r3",
+      "topicId": "eg-top-g10-mf-sim",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Similitude des polygones et des triangles",
+      "questions": [
+        {
+          "id": "r3q1",
+          "type": "mcq",
+          "body": "Deux polygones sont semblables quand les angles sont egaux et les cotes:",
+          "choices": [
+            "egaux",
+            "perpendiculaires",
+            "proportionnels",
+            "paralleles"
+          ],
+          "answer": 2,
+          "explain": "Definition.",
+          "difficulty": 1
+        },
+        {
+          "id": "r3q2",
+          "type": "mcq",
+          "body": "Des triangles de cotes 3, 4, 5 et 6, 8, 10 ont un rapport de similitude de:",
+          "choices": [
+            "1,5",
+            "2",
+            "5",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "Cotes doubles.",
+          "difficulty": 2
+        },
+        {
+          "id": "r3q3",
+          "type": "tf",
+          "body": "Dans des triangles semblables, le rapport des perimetres egale le rapport de similitude.",
+          "answer": true,
+          "explain": "Rapport des longueurs.",
+          "difficulty": 1
+        },
+        {
+          "id": "r3q4",
+          "type": "mcq",
+          "body": "Le cas AA necessite:",
+          "choices": [
+            "deux cotes egaux",
+            "trois cotes egaux",
+            "un angle droit",
+            "deux paires d'angles egaux"
+          ],
+          "answer": 3,
+          "explain": "Les angles suffisent.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mf-r4",
+      "lessonId": "eg-les-g10-mf-r4",
+      "topicId": "eg-top-g10-mf-sim",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Aires des polygones semblables et applications de la similitude dans le cercle",
+      "questions": [
+        {
+          "id": "r4q1",
+          "type": "mcq",
+          "body": "Si le rapport de similitude est 3, le rapport des aires est:",
+          "choices": [
+            "3",
+            "27",
+            "6",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "k au carre.",
+          "difficulty": 1
+        },
+        {
+          "id": "r4q2",
+          "type": "mcq",
+          "body": "Deux cordes qui se coupent dans un cercle: les produits de leurs parties sont:",
+          "choices": [
+            "nuls",
+            "opposes",
+            "egaux",
+            "doubles"
+          ],
+          "answer": 2,
+          "explain": "Theoreme des cordes.",
+          "difficulty": 2
+        },
+        {
+          "id": "r4q3",
+          "type": "tf",
+          "body": "Les angles inscrits sous-tendus par le meme arc sont egaux.",
+          "answer": true,
+          "explain": "Angles du cercle.",
+          "difficulty": 1
+        },
+        {
+          "id": "r4q4",
+          "type": "mcq",
+          "body": "Un angle inscrit dans un demi-cercle mesure:",
+          "choices": [
+            "60 degres",
+            "90 degres",
+            "45 degres",
+            "180 degres"
+          ],
+          "answer": 1,
+          "explain": "Angle droit.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mf-r5",
+      "lessonId": "eg-les-g10-mf-r5",
+      "topicId": "eg-top-g10-mf-trig",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Droites paralleles, parties proportionnelles et bissectrice d'un angle",
+      "questions": [
+        {
+          "id": "r5q1",
+          "type": "mcq",
+          "body": "Si DE est parallele a BC, alors AD/DB egale:",
+          "choices": [
+            "AB/AC",
+            "EC/AE",
+            "DE/BC",
+            "AE/EC"
+          ],
+          "answer": 3,
+          "explain": "Parties proportionnelles.",
+          "difficulty": 1
+        },
+        {
+          "id": "r5q2",
+          "type": "mcq",
+          "body": "La bissectrice divise le cote oppose selon le rapport:",
+          "choices": [
+            "des hauteurs",
+            "des aires",
+            "des cotes adjacents",
+            "des angles"
+          ],
+          "answer": 2,
+          "explain": "Theoreme de la bissectrice.",
+          "difficulty": 2
+        },
+        {
+          "id": "r5q3",
+          "type": "tf",
+          "body": "Des droites paralleles coupent deux secantes en segments proportionnels.",
+          "answer": true,
+          "explain": "Theoreme de Thales.",
+          "difficulty": 1
+        },
+        {
+          "id": "r5q4",
+          "type": "mcq",
+          "body": "Si AD/DB = AE/EC, alors DE est:",
+          "choices": [
+            "perpendiculaire a BC",
+            "egale a BC",
+            "la moitie de BC",
+            "parallele a BC"
+          ],
+          "answer": 3,
+          "explain": "Sens reciproque.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mf-r6",
+      "lessonId": "eg-les-g10-mf-r6",
+      "topicId": "eg-top-g10-mf-trig",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: L'angle oriente, les systemes de mesure et les fonctions trigonometriques",
+      "questions": [
+        {
+          "id": "r6q1",
+          "type": "mcq",
+          "body": "pi radians equivalent a:",
+          "choices": [
+            "90 degres",
+            "360 degres",
+            "180 degres",
+            "45 degres"
+          ],
+          "answer": 2,
+          "explain": "Regle de conversion.",
+          "difficulty": 1
+        },
+        {
+          "id": "r6q2",
+          "type": "mcq",
+          "body": "Pour un point (x, y) a la distance r, cos A vaut:",
+          "choices": [
+            "x/r",
+            "y/x",
+            "r/x",
+            "y/r"
+          ],
+          "answer": 0,
+          "explain": "Definition du cosinus.",
+          "difficulty": 2
+        },
+        {
+          "id": "r6q3",
+          "type": "tf",
+          "body": "La fonction sinus est periodique de periode 360 degres.",
+          "answer": true,
+          "explain": "Periode du sinus.",
+          "difficulty": 1
+        },
+        {
+          "id": "r6q4",
+          "type": "mcq",
+          "body": "Dans le deuxieme quadrant, le rapport positif est:",
+          "choices": [
+            "cos",
+            "tan",
+            "les trois",
+            "sin"
+          ],
+          "answer": 3,
+          "explain": "Signes des quadrants.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
