@@ -333848,6 +333848,207 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-hdt-more-isnad",
+      "lessonId": "les-hdt-more-isnad",
+      "topicId": "top-hdt-more",
+      "subjectId": "subj-twj-hadith",
+      "title": "اختبار: السند والمتن والراوي",
+      "questions": [
+        {
+          "id": "hdtmore574-more-isnad-1",
+          "type": "mcq",
+          "body": "سلسلة الرواة تسمى:",
+          "choices": [
+            "السند",
+            "المتن",
+            "الراوي",
+            "الشرح"
+          ],
+          "answer": 0,
+          "explain": "تعريفه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-isnad-2",
+          "type": "mcq",
+          "body": "نص الحديث يسمى:",
+          "choices": [
+            "السند",
+            "المتن",
+            "الإسناد",
+            "الجرح"
+          ],
+          "answer": 1,
+          "explain": "هو الكلام المنقول.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-isnad-3",
+          "type": "mcq",
+          "body": "علم تقويم الرواة:",
+          "choices": [
+            "النحو",
+            "الفقه",
+            "الجرح والتعديل",
+            "البلاغة"
+          ],
+          "answer": 2,
+          "explain": "للتحقق من النقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-isnad-4",
+          "type": "tf",
+          "body": "اعتنى العلماء بالسند للتحقق من صحة النقل.",
+          "answer": true,
+          "explain": "وسيلة توثيق.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-isnad-5",
+          "type": "tf",
+          "body": "الراوي هو نص الحديث.",
+          "answer": false,
+          "explain": "الراوي من ينقل الحديث.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-hdt-more-grades",
+      "lessonId": "les-hdt-more-grades",
+      "topicId": "top-hdt-more",
+      "subjectId": "subj-twj-hadith",
+      "title": "اختبار: أقسام الحديث من حيث القبول",
+      "questions": [
+        {
+          "id": "hdtmore574-more-grades-1",
+          "type": "mcq",
+          "body": "عدد شروط الحديث الصحيح:",
+          "choices": [
+            "ثلاثة",
+            "اثنان",
+            "عشرة",
+            "خمسة"
+          ],
+          "answer": 3,
+          "explain": "اتصال وعدالة وضبط وعدم شذوذ وعلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-grades-2",
+          "type": "mcq",
+          "body": "الحديث الذي فقد شرطًا من شروط القبول:",
+          "choices": [
+            "الضعيف",
+            "الصحيح",
+            "الحسن",
+            "المتواتر"
+          ],
+          "answer": 0,
+          "explain": "تعريفه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-grades-3",
+          "type": "mcq",
+          "body": "نرجع في الحكم على الحديث إلى:",
+          "choices": [
+            "أي شخص",
+            "علماء الحديث المتخصصين",
+            "وسائل التواصل",
+            "الإعلانات"
+          ],
+          "answer": 1,
+          "explain": "علم تخصصي.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-grades-4",
+          "type": "tf",
+          "body": "اتصال السند من شروط الحديث الصحيح.",
+          "answer": true,
+          "explain": "أحد الشروط الخمسة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-grades-5",
+          "type": "tf",
+          "body": "الحديث الحسن هو الضعيف.",
+          "answer": false,
+          "explain": "الحسن مقبول.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-hdt-more-books",
+      "lessonId": "les-hdt-more-books",
+      "topicId": "top-hdt-more",
+      "subjectId": "subj-twj-hadith",
+      "title": "اختبار: كتب الحديث الأساسية",
+      "questions": [
+        {
+          "id": "hdtmore574-more-books-1",
+          "type": "mcq",
+          "body": "الصحيحان هما:",
+          "choices": [
+            "أبو داود والنسائي",
+            "مالك وأحمد",
+            "البخاري ومسلم",
+            "الترمذي وابن ماجه"
+          ],
+          "answer": 2,
+          "explain": "أصح الكتب.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-books-2",
+          "type": "mcq",
+          "body": "من السنن الأربعة:",
+          "choices": [
+            "صحيح البخاري",
+            "الموطأ",
+            "مسند أحمد",
+            "سنن الترمذي"
+          ],
+          "answer": 3,
+          "explain": "من الأربعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-books-3",
+          "type": "mcq",
+          "body": "جامع الأحاديث الأربعين:",
+          "choices": [
+            "النووي",
+            "مالك",
+            "أحمد",
+            "البخاري"
+          ],
+          "answer": 0,
+          "explain": "الأربعون النووية.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-books-4",
+          "type": "tf",
+          "body": "الموطأ للإمام مالك.",
+          "answer": true,
+          "explain": "من كتب الحديث.",
+          "difficulty": 1
+        },
+        {
+          "id": "hdtmore574-more-books-5",
+          "type": "tf",
+          "body": "مسند أحمد من الصحيحين.",
+          "answer": false,
+          "explain": "ليس من الصحيحين.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
