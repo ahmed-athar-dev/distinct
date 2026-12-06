@@ -13392,6 +13392,589 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "eg-subj-g12-pmath-en",
+              "name": "Pure Mathematics (English) - Grade 12",
+              "icon": "calculator",
+              "color": "#7C2D12",
+              "color2": "#FED7AA",
+              "topics": [
+                {
+                  "id": "eg-top-g12-pw-a1",
+                  "name": "Algebra and Geometry Unit 1: Binomial Theorem",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-pw-p1",
+                      "title": "Binomial theorem for a positive integer power",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The binomial theorem expands (a + b) to the power n for a positive integer n into n + 1 terms: the sum over r from 0 to n of nCr times a to the n minus r times b to the r. The coefficients nCr form Pascal's triangle, each entry being the sum of the two above it, and they are symmetric because nCr equals nC(n-r). The signs alternate when b is negative, so (a - b) to the n has terms with signs plus, minus, plus and so on. The expansion lets us compute powers such as 1.02 to the 10 approximately by keeping the first few terms, and the sum of all coefficients of (1 + x) to the n is 2 to the n, found by setting x = 1.",
+                      "points": [
+                        "(a+b)^n = sum of nCr a^(n-r) b^r, n+1 terms.",
+                        "Coefficients from Pascal's triangle; nCr = nC(n-r).",
+                        "Alternating signs when b is negative.",
+                        "Sum of coefficients of (1+x)^n is 2^n."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the binomial theorem",
+                          "d": "expansion of (a + b) to a positive integer power"
+                        },
+                        {
+                          "t": "nCr",
+                          "d": "the number of ways to choose r from n"
+                        },
+                        {
+                          "t": "Pascal's triangle",
+                          "d": "triangle of binomial coefficients"
+                        },
+                        {
+                          "t": "an expansion term",
+                          "d": "one term of the expanded sum"
+                        }
+                      ],
+                      "examples": [
+                        "(1 + x)^3 = 1 + 3x + 3x^2 + x^3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-p2",
+                      "title": "The general term and the ratio between consecutive terms",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The general term of (a + b) to the n is T(r+1) = nCr times a to the n minus r times b to the r, with r starting from 0, so the first term has r = 0. To find the term containing a given power of x, write the general term, collect the power of x, set it equal to the wanted power, solve for r, and substitute back. The middle term is the term with r = n/2 when n is even, and there are two middle terms when n is odd. The ratio of two consecutive terms T(r+2) over T(r+1) equals (n - r) over (r + 1) times b over a, which is used to find the greatest term: terms increase while the ratio exceeds 1. A term independent of x is the one whose power of x is zero.",
+                      "points": [
+                        "General term T(r+1) = nCr a^(n-r) b^r.",
+                        "Find a given power of x by solving for r.",
+                        "Middle term at r = n/2 for even n; two for odd n.",
+                        "Ratio T(r+2)/T(r+1) = (n-r)/(r+1) times b/a."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the general term",
+                          "d": "T(r+1) = nCr a^(n-r) b^r"
+                        },
+                        {
+                          "t": "the middle term",
+                          "d": "the term at the center of the expansion"
+                        },
+                        {
+                          "t": "the term independent of x",
+                          "d": "the term where the power of x is zero"
+                        },
+                        {
+                          "t": "the ratio of terms",
+                          "d": "T(r+2) over T(r+1)"
+                        }
+                      ],
+                      "examples": [
+                        "In (1 + x)^6 the middle term is the 4th, 6C3 x^3 = 20 x^3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-pw-a2",
+                  "name": "Algebra and Geometry Unit 2: Complex Numbers in Trigonometric Form",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-pw-p3",
+                      "title": "The trigonometric form of a complex number",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A complex number z = x + iy corresponds to the point (x, y) in the Argand plane. Its modulus is r = the square root of x squared plus y squared, the distance from the origin, and its argument theta is the angle with the positive real axis, found from tan theta = y over x with the quadrant taken from the signs of x and y. The trigonometric form is z = r (cos theta + i sin theta), and the principal argument lies in the interval from minus pi to pi. In this form, multiplication multiplies the moduli and adds the arguments, while division divides the moduli and subtracts the arguments, which turns products into rotations and scalings of the plane. The conjugate has the same modulus and the opposite argument.",
+                      "points": [
+                        "Modulus r = root(x^2 + y^2); argument from tan theta = y/x.",
+                        "z = r (cos theta + i sin theta).",
+                        "Multiply: multiply moduli, add arguments; divide: subtract.",
+                        "Conjugate: same modulus, opposite argument."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the modulus",
+                          "d": "distance of z from the origin"
+                        },
+                        {
+                          "t": "the argument",
+                          "d": "the angle of z with the positive real axis"
+                        },
+                        {
+                          "t": "the Argand plane",
+                          "d": "plane representing complex numbers"
+                        },
+                        {
+                          "t": "the conjugate",
+                          "d": "x - iy, reflection in the real axis"
+                        }
+                      ],
+                      "examples": [
+                        "z = 1 + i has modulus root 2 and argument pi/4."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-p4",
+                      "title": "De Moivre's theorem and the cube roots of unity",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "De Moivre's theorem states that (cos theta + i sin theta) to the n equals cos n theta + i sin n theta for integer n, so raising a complex number r (cos theta + i sin theta) to the n gives r to the n times (cos n theta + i sin n theta). It gives quick powers and also formulas for cos n theta and sin n theta in terms of powers of cos and sin. For roots, the n-th roots of a complex number are found by taking the n-th root of the modulus and dividing the argument plus 2 pi k by n for k = 0 up to n minus 1; they lie evenly spaced on a circle. The cube roots of unity are 1, w and w squared, where w = cos 120 degrees + i sin 120 degrees; they satisfy 1 + w + w squared = 0 and w cubed = 1, facts used to simplify expressions.",
+                      "points": [
+                        "(cos t + i sin t)^n = cos nt + i sin nt.",
+                        "Powers: r^n (cos n theta + i sin n theta).",
+                        "n-th roots: evenly spaced on a circle, k = 0 to n-1.",
+                        "Cube roots of unity: 1 + w + w^2 = 0, w^3 = 1."
+                      ],
+                      "terms": [
+                        {
+                          "t": "De Moivre's theorem",
+                          "d": "power of cos t + i sin t"
+                        },
+                        {
+                          "t": "an n-th root",
+                          "d": "a number whose n-th power is the given number"
+                        },
+                        {
+                          "t": "a cube root of unity",
+                          "d": "a solution of z cubed = 1"
+                        },
+                        {
+                          "t": "w",
+                          "d": "cos 120 degrees + i sin 120 degrees"
+                        }
+                      ],
+                      "examples": [
+                        "(cos 30 + i sin 30)^3 = cos 90 + i sin 90 = i."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-pw-a3",
+                  "name": "Algebra and Geometry Unit 3: Vectors in Space",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-pw-p5",
+                      "title": "The three dimensional coordinate system and vectors",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Space needs three perpendicular axes x, y and z, and each point is written (x, y, z). The distance between two points is the square root of the sum of squared differences of the coordinates, and the midpoint averages each coordinate. A vector in space has components (a, b, c) and magnitude the square root of a squared plus b squared plus c squared; the unit vectors i, j and k along the axes let us write it as a i + b j + c k. A unit vector in the direction of v is v divided by its magnitude. Vectors add and subtract component by component and scale by multiplying each component; the vector from point A to point B is B minus A. Two vectors are parallel when one is a multiple of the other.",
+                      "points": [
+                        "Points (x, y, z); distance from squared differences.",
+                        "Vector (a, b, c); magnitude root(a^2 + b^2 + c^2).",
+                        "Unit vector = v over |v|; vector AB = B - A.",
+                        "Parallel vectors are scalar multiples."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the vector AB",
+                          "d": "B minus A"
+                        },
+                        {
+                          "t": "the magnitude",
+                          "d": "the length of a vector"
+                        },
+                        {
+                          "t": "a unit vector",
+                          "d": "a vector of length 1"
+                        },
+                        {
+                          "t": "parallel vectors",
+                          "d": "scalar multiples of each other"
+                        }
+                      ],
+                      "examples": [
+                        "The vector from (1, 2, 3) to (4, 6, 15) is (3, 4, 12), of magnitude 13."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-p6",
+                      "title": "Vector multiplication: dot and cross products",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The dot product of two vectors is a number: A dot B = a1 b1 + a2 b2 + a3 b3, which also equals the product of magnitudes times the cosine of the angle between them. It gives the angle between vectors, tests perpendicularity because the dot product is zero exactly for perpendicular vectors, and computes projections and work. The cross product of two vectors in space is a vector perpendicular to both, with magnitude the product of magnitudes times the sine of the angle; in components it is the determinant of the rows i j k, A and B. Reversing the order reverses the sign. The magnitude of the cross product equals the area of the parallelogram with the two vectors as sides, and the triple scalar product gives the volume of a parallelepiped.",
+                      "points": [
+                        "Dot product: a1b1 + a2b2 + a3b3 = |A||B| cos theta.",
+                        "Dot product zero means perpendicular.",
+                        "Cross product: perpendicular to both; magnitude |A||B| sin theta.",
+                        "|A x B| = parallelogram area; triple product = volume."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the dot product",
+                          "d": "a number giving projection and angle information"
+                        },
+                        {
+                          "t": "the cross product",
+                          "d": "a vector perpendicular to both factors"
+                        },
+                        {
+                          "t": "perpendicular vectors",
+                          "d": "vectors with dot product zero"
+                        },
+                        {
+                          "t": "the triple product",
+                          "d": "scalar giving a parallelepiped volume"
+                        }
+                      ],
+                      "examples": [
+                        "(1, 2, 3) dot (2, 0, -1) = 2 + 0 - 3 = -1."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-pw-a4",
+                  "name": "Algebra and Geometry Unit 4: Straight Lines and Planes in Space",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-pw-p7",
+                      "title": "The equation of a straight line in space",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A line in space is fixed by a point A with position vector a and a direction vector d: every point of the line has position r = a + t d for a real number t, the vector equation. Writing the components gives the parametric equations x = x1 + t l, y = y1 + t m, z = z1 + t n, and eliminating t gives the Cartesian form (x - x1)/l = (y - y1)/m = (z - z1)/n. The direction ratios l, m and n can be scaled by any nonzero number. A line through two points uses their difference as the direction vector. Two lines are parallel when their directions are proportional, perpendicular when the dot product of directions is zero, and otherwise they either intersect or are skew; solving the parametric equations tells which. The angle between two lines is the angle between their direction vectors.",
+                      "points": [
+                        "Vector form r = a + t d.",
+                        "Parametric and Cartesian forms from direction ratios.",
+                        "Through two points: direction = difference.",
+                        "Parallel, perpendicular, intersecting or skew lines."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the direction vector",
+                          "d": "a vector along the line"
+                        },
+                        {
+                          "t": "the parametric form",
+                          "d": "x, y, z each as a function of t"
+                        },
+                        {
+                          "t": "direction ratios",
+                          "d": "proportional components of the direction"
+                        },
+                        {
+                          "t": "skew lines",
+                          "d": "neither parallel nor intersecting"
+                        }
+                      ],
+                      "examples": [
+                        "The line through (1, 0, 2) with direction (2, 1, -1) has x = 1 + 2t, y = t, z = 2 - t."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-p8",
+                      "title": "The equation of a plane in space",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "A plane is fixed by a point A and a normal vector n perpendicular to the plane. Every point r of the plane satisfies n dot (r - a) = 0, which expands to the Cartesian form a x + b y + c z + d = 0 where (a, b, c) is the normal. A plane through three points uses the cross product of two edge vectors as normal. The distance from a point (x1, y1, z1) to the plane is the absolute value of a x1 + b y1 + c z1 + d divided by the square root of a squared plus b squared plus c squared. The angle between two planes is the angle between their normals, and planes are parallel when the normals are proportional and perpendicular when the normals have dot product zero. A line and a plane intersect at one point, are parallel, or the line lies in the plane.",
+                      "points": [
+                        "n dot (r - a) = 0; Cartesian: ax + by + cz + d = 0.",
+                        "Through three points: normal from a cross product.",
+                        "Distance = |a x1 + b y1 + c z1 + d| over root(a^2+b^2+c^2).",
+                        "Angle between planes = angle between normals."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the normal vector",
+                          "d": "a vector perpendicular to the plane"
+                        },
+                        {
+                          "t": "the Cartesian plane equation",
+                          "d": "ax + by + cz + d = 0"
+                        },
+                        {
+                          "t": "the point-plane distance",
+                          "d": "|ax1 + by1 + cz1 + d| over |n|"
+                        },
+                        {
+                          "t": "parallel planes",
+                          "d": "planes with proportional normals"
+                        }
+                      ],
+                      "examples": [
+                        "The plane 2x - y + 2z = 6 has normal (2, -1, 2) and is at distance 2 from the origin."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-pw-c1",
+                  "name": "Calculus Unit 1: Differentiation",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-pw-p9",
+                      "title": "Implicit, parametric and higher order differentiation",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "When y is not given explicitly, implicit differentiation differentiates both sides with respect to x and treats y as a function of x, so the derivative of y squared is 2y dy/dx; then we solve for dy/dx. For parametric curves x = f(t), y = g(t), the slope is dy/dx = (dy/dt)/(dx/dt), provided dx/dt is not zero. Higher derivatives repeat the process: the second derivative d2y/dx2 measures how the slope changes and describes concavity; for parametric curves it is the derivative of dy/dx with respect to t divided again by dx/dt. A positive second derivative means the curve is concave up and a negative one means concave down, and a point where the concavity changes is an inflection point.",
+                      "points": [
+                        "Implicit: differentiate both sides, y as a function of x.",
+                        "Parametric: dy/dx = (dy/dt)/(dx/dt).",
+                        "Second derivative measures concavity.",
+                        "Concavity change marks an inflection point."
+                      ],
+                      "terms": [
+                        {
+                          "t": "implicit differentiation",
+                          "d": "differentiating an equation in x and y"
+                        },
+                        {
+                          "t": "a parametric curve",
+                          "d": "x and y both functions of t"
+                        },
+                        {
+                          "t": "the second derivative",
+                          "d": "the derivative of the derivative"
+                        },
+                        {
+                          "t": "an inflection point",
+                          "d": "where concavity changes"
+                        }
+                      ],
+                      "examples": [
+                        "For x^2 + y^2 = 25, dy/dx = -x/y."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-p10",
+                      "title": "Derivatives of exponential and logarithmic functions, related rates",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The derivative of e to the x is e to the x, and of a to the x is a to the x times ln a; with the chain rule, the derivative of e to the f(x) is f prime of x times e to the f(x). The derivative of the natural logarithm ln x is 1 over x, and of log base a of x is 1 over x ln a; in general the derivative of ln f(x) is f prime over f. Logarithmic differentiation simplifies products, quotients and powers like x to the x by taking ln first. Related rates problems link two changing quantities through an equation, differentiate with respect to time using the chain rule, and substitute the known values: if the radius of a circle grows at a known rate, the area changes at 2 pi r times that rate.",
+                      "points": [
+                        "(e^x)' = e^x; (a^x)' = a^x ln a.",
+                        "(ln x)' = 1/x; (ln f)' = f'/f.",
+                        "Logarithmic differentiation for products and powers.",
+                        "Related rates: differentiate with respect to time."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the natural logarithm",
+                          "d": "ln x, inverse of e to the x"
+                        },
+                        {
+                          "t": "logarithmic differentiation",
+                          "d": "taking ln before differentiating"
+                        },
+                        {
+                          "t": "a related rate",
+                          "d": "rates of change linked by an equation"
+                        },
+                        {
+                          "t": "the chain rule",
+                          "d": "derivative of a composite function"
+                        }
+                      ],
+                      "examples": [
+                        "If the radius grows at 2 cm/s, at r = 5 the area grows at 2 pi times 5 times 2 = 20 pi cm^2/s."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-pw-c2",
+                  "name": "Calculus Unit 2: Applications of Differentiation",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-pw-p11",
+                      "title": "Monotony and extreme values",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The sign of the first derivative shows monotony: where f prime is positive the function increases and where it is negative the function decreases. Critical points occur where f prime is zero or does not exist, and the first derivative test classifies them: a change of sign from positive to negative gives a local maximum, from negative to positive a local minimum, and no change means neither. The second derivative test is a shortcut: at a critical point, f double prime positive gives a minimum and negative gives a maximum. Absolute maximum and minimum on a closed interval are found by comparing the function values at the critical points and at the endpoints, and the largest is the absolute maximum.",
+                      "points": [
+                        "f prime > 0 increasing; f prime < 0 decreasing.",
+                        "Critical points: f prime zero or undefined.",
+                        "First derivative test: sign change; second derivative test.",
+                        "Absolute extremes: compare critical points and endpoints."
+                      ],
+                      "terms": [
+                        {
+                          "t": "a critical point",
+                          "d": "where f prime is zero or undefined"
+                        },
+                        {
+                          "t": "a local maximum",
+                          "d": "a peak compared with nearby points"
+                        },
+                        {
+                          "t": "the first derivative test",
+                          "d": "classify by sign change of f prime"
+                        },
+                        {
+                          "t": "the absolute maximum",
+                          "d": "the largest value on the interval"
+                        }
+                      ],
+                      "examples": [
+                        "f(x) = x^2 - 4x has f prime = 2x - 4, so a minimum at x = 2 with value -4."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-p12",
+                      "title": "Curve sketching and optimization",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "Studying a curve combines all the tools in an orderly checklist: find the domain, intercepts and symmetry, then asymptotes from limits, then monotony and extreme points from f prime, then concavity and inflection points from f double prime, and finally plot the key points and join them smoothly. Vertical asymptotes appear where the function blows up, and horizontal or oblique asymptotes come from limits at infinity. Optimization turns a word problem into a function of one variable: write the quantity to maximize or minimize, use the constraint to eliminate extra variables, find the critical points, and check which gives the wanted extreme and that it fits the domain. Classic problems include the largest area with a given perimeter, the least material for a given volume and the greatest profit.",
+                      "points": [
+                        "Checklist: domain, intercepts, symmetry, asymptotes.",
+                        "Monotony and extremes from f prime; concavity from f double prime.",
+                        "Optimization: express, eliminate variables, find critical points.",
+                        "Check the domain and which critical point answers the question."
+                      ],
+                      "terms": [
+                        {
+                          "t": "an asymptote",
+                          "d": "a line the curve approaches"
+                        },
+                        {
+                          "t": "optimization",
+                          "d": "finding the best value of a quantity"
+                        },
+                        {
+                          "t": "a constraint",
+                          "d": "a condition linking the variables"
+                        },
+                        {
+                          "t": "curve sketching",
+                          "d": "drawing a curve using derivative information"
+                        }
+                      ],
+                      "examples": [
+                        "A rectangle of perimeter 40 has the largest area when it is a 10 by 10 square."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g12-pw-c3",
+                  "name": "Calculus Unit 3: Integration",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g12-pw-p13",
+                      "title": "Integration of exponential and logarithmic functions and methods of integration",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The integral of e to the x is e to the x plus a constant, the integral of a to the x is a to the x over ln a, and the integral of 1 over x is ln of the absolute value of x plus a constant; more generally the integral of f prime over f is ln of the absolute value of f. The main methods are substitution, which replaces an inner function u and its differential du to simplify the integrand, and integration by parts, the formula integral of u dv equals u v minus integral of v du, chosen so that the new integral is simpler. Partial fractions split a rational function into simple fractions that can each be integrated. Every indefinite integral carries a constant of integration, and differentiating the answer is the way to check it.",
+                      "points": [
+                        "Integral of e^x is e^x; of 1/x is ln |x|; of f'/f is ln |f|.",
+                        "Substitution: choose u and replace du.",
+                        "By parts: integral u dv = u v - integral v du.",
+                        "Partial fractions for rational functions; check by differentiating."
+                      ],
+                      "terms": [
+                        {
+                          "t": "substitution",
+                          "d": "replacing an inner function by u"
+                        },
+                        {
+                          "t": "integration by parts",
+                          "d": "u v minus the integral of v du"
+                        },
+                        {
+                          "t": "partial fractions",
+                          "d": "splitting a rational function into simple fractions"
+                        },
+                        {
+                          "t": "the constant of integration",
+                          "d": "C, added to every indefinite integral"
+                        }
+                      ],
+                      "examples": [
+                        "The integral of 2x e^(x^2) dx is e^(x^2) plus C by substituting u = x^2."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-p14",
+                      "title": "Definite integrals and their applications",
+                      "minutes": 30,
+                      "requires": [],
+                      "summary": "The definite integral from a to b of f(x) dx equals F(b) minus F(a), where F is any antiderivative of f; it measures the signed area between the curve and the x-axis. Its properties include linearity, splitting the interval at a point c, and a change of sign when the limits are swapped. Substitution in a definite integral changes the limits to match the new variable. The area between two curves is the integral of the upper function minus the lower one between their intersection points. Revolving a region around the x-axis produces a solid whose volume is pi times the integral of y squared dx. The average value of a function over an interval is the integral divided by the interval length, and areas below the axis count as negative in the signed total.",
+                      "points": [
+                        "Definite integral = F(b) - F(a); signed area.",
+                        "Linearity; splitting the interval; swap limits changes sign.",
+                        "Area between curves = integral of upper minus lower.",
+                        "Volume of revolution = pi times integral of y^2 dx."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the definite integral",
+                          "d": "F(b) minus F(a)"
+                        },
+                        {
+                          "t": "the signed area",
+                          "d": "area above the axis minus area below"
+                        },
+                        {
+                          "t": "area between curves",
+                          "d": "integral of upper minus lower"
+                        },
+                        {
+                          "t": "volume of revolution",
+                          "d": "pi times the integral of y squared"
+                        }
+                      ],
+                      "examples": [
+                        "The integral of x^2 from 0 to 3 is 9."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
