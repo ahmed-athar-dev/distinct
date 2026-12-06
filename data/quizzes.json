@@ -350343,6 +350343,540 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-pcalc-units",
+      "lessonId": "les-pcalc-units",
+      "topicId": "top-pcalc-1",
+      "subjectId": "subj-pharm-calc",
+      "title": "اختبار: تحويل الوحدات والتركيز المئوي",
+      "questions": [
+        {
+          "id": "qb830x11",
+          "type": "mcq",
+          "body": "عدد المليغرامات في 2 غرام:",
+          "choices": [
+            "200",
+            "2000",
+            "20",
+            "20000"
+          ],
+          "answer": 1,
+          "explain": "1 غرام = 1000 ملغ.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb830x12",
+          "type": "mcq",
+          "body": "معنى 5% وزن/حجم:",
+          "choices": [
+            "5 مل في 100 غرام",
+            "5 ملغ في 1 مل",
+            "5 غرام في 100 مل",
+            "5 غرام في 1 لتر"
+          ],
+          "answer": 2,
+          "explain": "التعريف المعتاد للنسبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb830x13",
+          "type": "mcq",
+          "body": "كمية المادة في 250 مل من محلول 5%:",
+          "choices": [
+            "5 غرام",
+            "50 غرام",
+            "1.25 غرام",
+            "12.5 غرام"
+          ],
+          "answer": 3,
+          "explain": "5 × 250 ÷ 100 = 12.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb830x14",
+          "type": "tf",
+          "body": "1 ملغ يساوي 1000 ميكروغرام.",
+          "answer": true,
+          "explain": "معامل التحويل ألف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb830x15",
+          "type": "tf",
+          "body": "1 لتر يساوي 100 ملليلتر.",
+          "answer": false,
+          "explain": "يساوي 1000 ملليلتر.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb830x16",
+          "type": "mcq",
+          "body": "500 ميكروغرام تساوي بالملغ:",
+          "choices": [
+            "0.5",
+            "5",
+            "50",
+            "0.05"
+          ],
+          "answer": 0,
+          "explain": "500 ÷ 1000 = 0.5.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb830x17",
+          "type": "written",
+          "body": "اشرح كيف نحسب كمية المادة من تركيز مئوي.",
+          "modelAnswer": "وزن؛ حجم؛ 100 مل؛ تحويل؛ 12.5؛ غرام؛ ملغ؛ أرقام افتراضية؛ حساب فقط؛ مراجعة صيدلاني؛ والقاعدة.",
+          "explain": "الكمية = النسبة × الحجم ÷ 100.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pcalc-dilute",
+      "lessonId": "les-pcalc-dilute",
+      "topicId": "top-pcalc-1",
+      "subjectId": "subj-pharm-calc",
+      "title": "اختبار: التخفيف وقاعدة C1V1=C2V2",
+      "questions": [
+        {
+          "id": "qb830x21",
+          "type": "mcq",
+          "body": "ما الثابت عند التخفيف؟",
+          "choices": [
+            "التركيز",
+            "كمية المذاب",
+            "الحجم",
+            "اللون"
+          ],
+          "answer": 1,
+          "explain": "المذاب لا يتغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb830x22",
+          "type": "mcq",
+          "body": "صيغة V1:",
+          "choices": [
+            "C1 × V1",
+            "C1 ÷ V2",
+            "C2 × V2 ÷ C1",
+            "V2 ÷ C2"
+          ],
+          "answer": 2,
+          "explain": "من C1V1=C2V2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb830x23",
+          "type": "mcq",
+          "body": "V1 في المثال:",
+          "choices": [
+            "20 مل",
+            "100 مل",
+            "4 مل",
+            "40 مل"
+          ],
+          "answer": 3,
+          "explain": "2 × 200 ÷ 10 = 40.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb830x24",
+          "type": "tf",
+          "body": "التخفيف يُنقص التركيز.",
+          "answer": true,
+          "explain": "الحجم يزيد والمذاب ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb830x25",
+          "type": "tf",
+          "body": "التخفيف يزيد كمية المذاب.",
+          "answer": false,
+          "explain": "المذاب ثابت.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb830x26",
+          "type": "mcq",
+          "body": "إذا ضاعفنا الحجم النهائي وبقي المذاب:",
+          "choices": [
+            "ينقص التركيز للنصف",
+            "يتضاعف التركيز",
+            "لا تغير",
+            "ينعدم"
+          ],
+          "answer": 0,
+          "explain": "التركيز يتناسب عكسياً.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb830x27",
+          "type": "written",
+          "body": "كيف نحضّر محلولاً مخففاً حسابياً؟",
+          "modelAnswer": "C1؛ V1؛ C2؛ V2؛ مذاب ثابت؛ مذيب؛ 40؛ أرقام افتراضية؛ حساب فقط؛ مراجعة صيدلاني؛ والقاعدة.",
+          "explain": "نحسب V1 ونكمل الحجم بالمذيب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pkin-adme",
+      "lessonId": "les-pkin-adme",
+      "topicId": "top-pkin-1",
+      "subjectId": "subj-pharm-kinetics",
+      "title": "اختبار: مراحل ADME",
+      "questions": [
+        {
+          "id": "qb831x11",
+          "type": "mcq",
+          "body": "الحرف M في ADME يدل على:",
+          "choices": [
+            "الامتصاص",
+            "الاستقلاب",
+            "الإطراح",
+            "التوزع"
+          ],
+          "answer": 1,
+          "explain": "M لـ Metabolism.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb831x12",
+          "type": "mcq",
+          "body": "المرحلة الأولى:",
+          "choices": [
+            "الإطراح",
+            "الاستقلاب",
+            "الامتصاص",
+            "التوزع"
+          ],
+          "answer": 2,
+          "explain": "تبدأ بالدخول للدم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb831x13",
+          "type": "mcq",
+          "body": "نسبة المراحل المكتملة في المثال:",
+          "choices": [
+            "25%",
+            "75%",
+            "100%",
+            "50%"
+          ],
+          "answer": 3,
+          "explain": "2 ÷ 4 = 0.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb831x14",
+          "type": "tf",
+          "body": "الكلى طريق رئيسي للإطراح.",
+          "answer": true,
+          "explain": "تخرج المواد عبر البول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb831x15",
+          "type": "tf",
+          "body": "الاستقلاب هو دخول المادة إلى الدم.",
+          "answer": false,
+          "explain": "ذلك الامتصاص.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb831x16",
+          "type": "mcq",
+          "body": "التوزع يعني:",
+          "choices": [
+            "انتقال المادة إلى الأنسجة",
+            "خروجها",
+            "تحولها",
+            "تناولها"
+          ],
+          "answer": 0,
+          "explain": "تعريف مرحلة التوزع.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb831x17",
+          "type": "written",
+          "body": "اشرح ADME.",
+          "modelAnswer": "امتصاص؛ توزع؛ استقلاب؛ إطراح؛ كبد؛ كلى؛ 50%؛ أرقام افتراضية؛ مراجعة صيدلاني؛ والقاعدة.",
+          "explain": "أربع مراحل متتابعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pkin-half",
+      "lessonId": "les-pkin-half",
+      "topicId": "top-pkin-1",
+      "subjectId": "subj-pharm-kinetics",
+      "title": "اختبار: عمر النصف حسابياً",
+      "questions": [
+        {
+          "id": "qb831x21",
+          "type": "mcq",
+          "body": "الباقي بعد عمري نصف:",
+          "choices": [
+            "نصف",
+            "ربع",
+            "ثمن",
+            "كل"
+          ],
+          "answer": 1,
+          "explain": "1/2 × 1/2 = 1/4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb831x22",
+          "type": "mcq",
+          "body": "عمر النصف هو:",
+          "choices": [
+            "زمن الامتصاص",
+            "زمن التناول",
+            "زمن نزول التركيز للنصف",
+            "عدد الأدوية"
+          ],
+          "answer": 2,
+          "explain": "هذا هو تعريف عمر النصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb831x23",
+          "type": "mcq",
+          "body": "الباقي في المثال بعد 6 ساعات:",
+          "choices": [
+            "20",
+            "40",
+            "5",
+            "10 وحدات"
+          ],
+          "answer": 3,
+          "explain": "3 أعمار: 80 ÷ 8 = 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb831x24",
+          "type": "tf",
+          "body": "بعد ثلاثة أعمار نصف يبقى ثمن التركيز.",
+          "answer": true,
+          "explain": "1/2 أس 3 = 1/8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb831x25",
+          "type": "tf",
+          "body": "يبقى نصف التركيز بعد عمري نصف.",
+          "answer": false,
+          "explain": "بعد عمري نصف يبقى ربع التركيز.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb831x26",
+          "type": "mcq",
+          "body": "تركيز 100 وعمر نصف ساعة، بعد ساعتين:",
+          "choices": [
+            "25",
+            "50",
+            "12.5",
+            "75"
+          ],
+          "answer": 0,
+          "explain": "بعد عمري نصف: 100 ÷ 4 = 25.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb831x27",
+          "type": "written",
+          "body": "كيف نحسب الباقي بعد عدة أعمار نصف؟",
+          "modelAnswer": "عمر نصف؛ قسمة؛ 2 أس n؛ 80؛ 10؛ ثمن؛ أرقام افتراضية؛ تعليمي فقط؛ مراجعة صيدلاني؛ والقاعدة.",
+          "explain": "نقسم على 2 لكل عمر نصف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dmk-funnel",
+      "lessonId": "les-dmk-funnel",
+      "topicId": "top-dmk-1",
+      "subjectId": "subj-dm-kpi",
+      "title": "اختبار: قمع التسويق ومعدل التحويل",
+      "questions": [
+        {
+          "id": "qb832x11",
+          "type": "mcq",
+          "body": "آخر مرحلة في القمع:",
+          "choices": [
+            "الانتباه",
+            "الشراء",
+            "الاهتمام",
+            "القرار"
+          ],
+          "answer": 1,
+          "explain": "ينتهي بالشراء.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb832x12",
+          "type": "mcq",
+          "body": "معدل التحويل يقيس:",
+          "choices": [
+            "عدد الإعلانات",
+            "سعر المنتج",
+            "نسبة المتمين للإجراء",
+            "عدد الصور"
+          ],
+          "answer": 2,
+          "explain": "المتمون ÷ الزوار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb832x13",
+          "type": "mcq",
+          "body": "معدل التحويل في المثال:",
+          "choices": [
+            "25%",
+            "5%",
+            "0.25%",
+            "2.5%"
+          ],
+          "answer": 3,
+          "explain": "50 ÷ 2000 = 0.025 أي 2.5%.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb832x14",
+          "type": "tf",
+          "body": "يقل العدد غالباً كلما تقدمنا في القمع.",
+          "answer": true,
+          "explain": "ليس كل زائر يشتري.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb832x15",
+          "type": "tf",
+          "body": "معدل التحويل يساوي الزوار ÷ المتمين.",
+          "answer": false,
+          "explain": "النسبة الصحيحة هي المقلوب.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb832x16",
+          "type": "mcq",
+          "body": "إن ارتفع المتمون وثبت الزوار:",
+          "choices": [
+            "يرتفع معدل التحويل",
+            "ينخفض",
+            "يثبت",
+            "ينعدم"
+          ],
+          "answer": 0,
+          "explain": "البسط يزيد والمقام ثابت.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb832x17",
+          "type": "written",
+          "body": "اشرح القمع ومعدل التحويل.",
+          "modelAnswer": "قمع؛ انتباه؛ اهتمام؛ قرار؛ شراء؛ تحويل؛ 2.5%؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "مراحل متتابعة ونسبة تحويل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dmk-ads",
+      "lessonId": "les-dmk-ads",
+      "topicId": "top-dmk-1",
+      "subjectId": "subj-dm-kpi",
+      "title": "اختبار: مؤشرات الإعلان CTR وCPC وROAS",
+      "questions": [
+        {
+          "id": "qb832x21",
+          "type": "mcq",
+          "body": "صيغة CTR:",
+          "choices": [
+            "ظهور ÷ نقرات",
+            "نقرات ÷ ظهور",
+            "إنفاق ÷ نقرات",
+            "إيراد ÷ إنفاق"
+          ],
+          "answer": 1,
+          "explain": "النقرات على الظهور.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb832x22",
+          "type": "mcq",
+          "body": "ROAS يقيس:",
+          "choices": [
+            "عدد الظهور",
+            "عدد النقرات",
+            "الإيراد لكل وحدة إنفاق",
+            "عدد الصور"
+          ],
+          "answer": 2,
+          "explain": "الإيراد ÷ الإنفاق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb832x23",
+          "type": "mcq",
+          "body": "CPC في المثال:",
+          "choices": [
+            "2",
+            "4",
+            "0.05",
+            "0.5"
+          ],
+          "answer": 3,
+          "explain": "100 ÷ 200 = 0.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb832x24",
+          "type": "tf",
+          "body": "CTR في المثال 2%.",
+          "answer": true,
+          "explain": "200 ÷ 10000 = 0.02.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb832x25",
+          "type": "tf",
+          "body": "CPC يساوي النقرات ÷ الإنفاق.",
+          "answer": false,
+          "explain": "العكس: الإنفاق ÷ النقرات.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb832x26",
+          "type": "mcq",
+          "body": "ROAS يساوي 4 يعني:",
+          "choices": [
+            "أربع وحدات إيراد لكل وحدة إنفاق",
+            "خسارة",
+            "لا إيراد",
+            "أربعة ظهور"
+          ],
+          "answer": 0,
+          "explain": "الإيراد 400 ÷ الإنفاق 100 = 4.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb832x27",
+          "type": "written",
+          "body": "كيف نحسب CTR وCPC وROAS؟",
+          "modelAnswer": "ظهور؛ نقرات؛ إنفاق؛ إيراد؛ 2%؛ 0.5؛ 4؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "ثلاث نسب من أربعة أعداد.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

@@ -811491,6 +811491,1298 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-es-m6-qang",
+      "lessonId": "jo-les-m6-qang",
+      "topicId": "jo-top-m6-meas",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: زوايا الشكل الرباعي",
+      "questions": [
+        {
+          "id": "j949m7a1",
+          "type": "mcq",
+          "body": "ما مجموع قياسات زوايا الشكل الرباعي؟",
+          "choices": [
+            "540°",
+            "270°",
+            "360°",
+            "180°"
+          ],
+          "answer": 2,
+          "explain": "ينقسم إلى مثلثين.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7a2",
+          "type": "mcq",
+          "body": "كم قياس زاوية رابعة إذا كانت الثلاث 90° و 80° و 100°؟",
+          "choices": [
+            "80°",
+            "90°",
+            "70°",
+            "100°"
+          ],
+          "answer": 1,
+          "explain": "360 - 270 = 90.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7a3",
+          "type": "mcq",
+          "body": "زوايا رباعي 92° و 41° و 100°. الرابعة:",
+          "choices": [
+            "117°",
+            "233°",
+            "137°",
+            "127°"
+          ],
+          "answer": 3,
+          "explain": "92 + 41 + 100 = 233.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7a4",
+          "type": "mcq",
+          "body": "من أي مجموع نشتق مجموع زوايا الرباعي؟",
+          "choices": [
+            "مثلثين مجموع زوايا كل منهما 180°",
+            "ثلاثة مثلثات",
+            "مربعين",
+            "دائرتين"
+          ],
+          "answer": 0,
+          "explain": "الرباعي يقسم بقطر إلى مثلثين.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7a5",
+          "type": "mcq",
+          "body": "رباعي زواياه 100° و 100° و 100°. الرابعة:",
+          "choices": [
+            "160°",
+            "80°",
+            "60°",
+            "100°"
+          ],
+          "answer": 2,
+          "explain": "360 - 300.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7a6",
+          "type": "tf",
+          "body": "مجموع زوايا الرباعي 180°.",
+          "answer": false,
+          "explain": "المجموع 360°.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7a7",
+          "type": "tf",
+          "body": "مجموع زوايا المثلث 180°.",
+          "answer": true,
+          "explain": "هذه الخاصية المعروفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7a8",
+          "type": "written",
+          "body": "رباعي زواياه 70° و 85° و 135° ، جد الرابعة.",
+          "modelAnswer": "70 + 85 + 135 = 290 فالرابعة 360 - 290 = 70°.",
+          "explain": "نطرح من 360.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-parea",
+      "lessonId": "jo-les-m6-parea",
+      "topicId": "jo-top-m6-meas",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: مساحة متوازي الأضلاع",
+      "questions": [
+        {
+          "id": "j949m7b1",
+          "type": "mcq",
+          "body": "قانون مساحة متوازي الأضلاع:",
+          "choices": [
+            "½ b h",
+            "b + h",
+            "b × h",
+            "2(b + h)"
+          ],
+          "answer": 2,
+          "explain": "القاعدة × الارتفاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7b2",
+          "type": "mcq",
+          "body": "b = 4 cm و h = 2 cm. المساحة:",
+          "choices": [
+            "6 cm²",
+            "4 cm²",
+            "8 cm²",
+            "16 cm²"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 8 cm². 4 × 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7b3",
+          "type": "mcq",
+          "body": "b = 24 cm و h = 15 cm. المساحة:",
+          "choices": [
+            "720 cm²",
+            "39 cm²",
+            "180 cm²",
+            "360 cm²"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 360 cm². 24 × 15.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7b4",
+          "type": "mcq",
+          "body": "مربع طول ضلعه 4 cm مساحته:",
+          "choices": [
+            "8 cm²",
+            "12 cm²",
+            "16 cm²",
+            "4 cm²"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 16 cm². 4 × 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7b5",
+          "type": "mcq",
+          "body": "مستطيل 5 × 12 مساحته:",
+          "choices": [
+            "17 cm²",
+            "120 cm²",
+            "34 cm²",
+            "60 cm²"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 60 cm². 5 × 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7b6",
+          "type": "mcq",
+          "body": "منطقة مساحتها 360 cm² يخرج منها مستطيل مساحته 60 cm². المتبقي:",
+          "choices": [
+            "420 cm²",
+            "360 cm²",
+            "6 cm²",
+            "300 cm²"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 300 cm². 360 - 60.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7b7",
+          "type": "tf",
+          "body": "ارتفاع متوازي الأضلاع هو طول ضلعه المائل.",
+          "answer": false,
+          "explain": "الارتفاع بعد عمودي.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7b8",
+          "type": "tf",
+          "body": "مساحة متوازي الأضلاع = القاعدة × الارتفاع.",
+          "answer": true,
+          "explain": "هذا قانونه.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7b9",
+          "type": "written",
+          "body": "جد مساحة متوازي أضلاع قاعدته 9 cm وارتفاعه 6 cm.",
+          "modelAnswer": "9 × 6 = 54 cm².",
+          "explain": "نضرب القاعدة في الارتفاع.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-tarea",
+      "lessonId": "jo-les-m6-tarea",
+      "topicId": "jo-top-m6-meas",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: مساحة المثلث",
+      "questions": [
+        {
+          "id": "j949m7c1",
+          "type": "mcq",
+          "body": "قانون مساحة المثلث:",
+          "choices": [
+            "b × h",
+            "2 × b × h",
+            "½ × b × h",
+            "b + h"
+          ],
+          "answer": 2,
+          "explain": "نصف متوازي الأضلاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7c2",
+          "type": "mcq",
+          "body": "b = 30 m و h = 40 m. المساحة:",
+          "choices": [
+            "70 m²",
+            "1200 m²",
+            "600 m²",
+            "300 m²"
+          ],
+          "answer": 2,
+          "explain": "½ × 30 × 40.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7c3",
+          "type": "mcq",
+          "body": "مثلث قاعدته 6 cm وارتفاعه 2 cm. مساحته:",
+          "choices": [
+            "3 cm²",
+            "12 cm²",
+            "6 cm²",
+            "8 cm²"
+          ],
+          "answer": 2,
+          "explain": "½ × 6 × 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7c4",
+          "type": "mcq",
+          "body": "مثلث قاعدته 10 وارتفاعه 8. مساحته:",
+          "choices": [
+            "40",
+            "18",
+            "20",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 40. ½ × 80.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7c5",
+          "type": "mcq",
+          "body": "مثلث 600 m² ومستطيل 2800 m² معا:",
+          "choices": [
+            "3400 m²",
+            "2200 m²",
+            "1680000 m²",
+            "3000 m²"
+          ],
+          "answer": 0,
+          "explain": "600 + 2800.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7c6",
+          "type": "mcq",
+          "body": "مساحة متوازي أضلاع 50 cm². المثلث الذي له القاعدة والارتفاع نفسهما:",
+          "choices": [
+            "50 cm²",
+            "25 cm²",
+            "12.5 cm²",
+            "100 cm²"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 25 cm². النصف.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7c7",
+          "type": "tf",
+          "body": "مساحة المثلث تساوي نصف مساحة متوازي أضلاع له القاعدة والارتفاع نفسهما.",
+          "answer": true,
+          "explain": "هذا أساس القانون.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7c8",
+          "type": "tf",
+          "body": "مساحة المثلث = القاعدة × الارتفاع.",
+          "answer": false,
+          "explain": "نصف حاصل الضرب.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7c9",
+          "type": "written",
+          "body": "جد مساحة مثلث قاعدته 12 cm وارتفاعه 5 cm.",
+          "modelAnswer": "½ × 12 × 5 = 30 cm².",
+          "explain": "نصف القاعدة × الارتفاع.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-trap",
+      "lessonId": "jo-les-m6-trap",
+      "topicId": "jo-top-m6-meas",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: مساحة شبه المنحرف",
+      "questions": [
+        {
+          "id": "j949m7d1",
+          "type": "mcq",
+          "body": "قانون مساحة شبه المنحرف:",
+          "choices": [
+            "b₁ × b₂ × h",
+            "½ × b × h",
+            "½ × (b₁ + b₂) × h",
+            "(b₁ + b₂) × 2"
+          ],
+          "answer": 2,
+          "explain": "نصف مجموع القاعدتين في الارتفاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7d2",
+          "type": "mcq",
+          "body": "b₁ = 4 و b₂ = 9 و h = 5. المساحة:",
+          "choices": [
+            "65 cm²",
+            "20 cm²",
+            "45 cm²",
+            "32.5 cm²"
+          ],
+          "answer": 3,
+          "explain": "½ × 13 × 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7d3",
+          "type": "mcq",
+          "body": "b₁ = 6 و b₂ = 4 و h = 3. المساحة:",
+          "choices": [
+            "30",
+            "15",
+            "13",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "½ × 10 × 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7d4",
+          "type": "mcq",
+          "body": "b₁ = 8 و b₂ = 12 و h = 5. المساحة:",
+          "choices": [
+            "60",
+            "100",
+            "25",
+            "50"
+          ],
+          "answer": 3,
+          "explain": "½ × 20 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7d5",
+          "type": "mcq",
+          "body": "في شبه المنحرف القاعدتان:",
+          "choices": [
+            "متوازيتان",
+            "متقاطعتان",
+            "متعامدتان",
+            "متساويتان دائما"
+          ],
+          "answer": 0,
+          "explain": "هذا هو التعريف الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7d6",
+          "type": "tf",
+          "body": "شبه المنحرف له ضلعان متوازيان.",
+          "answer": true,
+          "explain": "هذا هو التعريف الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7d7",
+          "type": "tf",
+          "body": "نحسب مساحته بضرب القاعدتين في الارتفاع فقط.",
+          "answer": false,
+          "explain": "نأخذ نصف المجموع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7d8",
+          "type": "written",
+          "body": "جد مساحة شبه منحرف قاعدتاه 10 و 6 وارتفاعه 4.",
+          "modelAnswer": "½ × 16 × 4 = 32.",
+          "explain": "نطبق القانون مباشرة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-vol",
+      "lessonId": "jo-les-m6-vol",
+      "topicId": "jo-top-m6-meas",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: حجم المنشور الرباعي",
+      "questions": [
+        {
+          "id": "j949m7e1",
+          "type": "mcq",
+          "body": "قانون حجم المنشور الرباعي:",
+          "choices": [
+            "½ B h",
+            "B + h",
+            "B × h",
+            "P × h"
+          ],
+          "answer": 2,
+          "explain": "مساحة القاعدة × الارتفاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7e2",
+          "type": "mcq",
+          "body": "منشور أبعاده 2 و 3 و 5 cm حجمه:",
+          "choices": [
+            "15 cm³",
+            "62 cm³",
+            "30 cm³",
+            "10 cm³"
+          ],
+          "answer": 2,
+          "explain": "2 × 3 × 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7e3",
+          "type": "mcq",
+          "body": "مكعب حجمه 125 cm³. طول حرفه:",
+          "choices": [
+            "10 cm",
+            "5 cm",
+            "25 cm",
+            "12.5 cm"
+          ],
+          "answer": 1,
+          "explain": "5 × 5 × 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7e4",
+          "type": "mcq",
+          "body": "مساحة القاعدة 20 cm² وارتفاعه 6 cm. الحجم:",
+          "choices": [
+            "60 cm³",
+            "120 cm³",
+            "26 cm³",
+            "240 cm³"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 120 cm³. 20 × 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7e5",
+          "type": "mcq",
+          "body": "وحدة قياس الحجم:",
+          "choices": [
+            "cm",
+            "cm²",
+            "cm³",
+            "kg"
+          ],
+          "answer": 2,
+          "explain": "وحدات مكعبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7e6",
+          "type": "tf",
+          "body": "الحجم يقاس بوحدات مربعة.",
+          "answer": false,
+          "explain": "يقاس بوحدات مكعبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7e7",
+          "type": "tf",
+          "body": "V = B × h.",
+          "answer": true,
+          "explain": "قانون المنشور.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7e8",
+          "type": "written",
+          "body": "منشور مستطيل أبعاده 8 و 4 و 3 cm. جد حجمه.",
+          "modelAnswer": "8 × 4 × 3 = 96 cm³.",
+          "explain": "نضرب الأبعاد.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-sa",
+      "lessonId": "jo-les-m6-sa",
+      "topicId": "jo-top-m6-meas",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: المساحة الجانبية والكلية للمنشور",
+      "questions": [
+        {
+          "id": "j949m7f1",
+          "type": "mcq",
+          "body": "قانون المساحة الجانبية للمنشور:",
+          "choices": [
+            "2B",
+            "P × h",
+            "P + h",
+            "B × h"
+          ],
+          "answer": 1,
+          "explain": "محيط القاعدة × الارتفاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7f2",
+          "type": "mcq",
+          "body": "قانون المساحة الكلية:",
+          "choices": [
+            "L.A + B",
+            "P × B",
+            "L.A × 2B",
+            "L.A + 2B"
+          ],
+          "answer": 3,
+          "explain": "نضيف القاعدتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7f3",
+          "type": "mcq",
+          "body": "قاعدة 3 × 2 وارتفاع 5. المساحة الجانبية:",
+          "choices": [
+            "30",
+            "10",
+            "50",
+            "62"
+          ],
+          "answer": 2,
+          "explain": "P = 10، 10 × 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7f4",
+          "type": "mcq",
+          "body": "في المثال السابق المساحة الكلية:",
+          "choices": [
+            "62",
+            "50",
+            "56",
+            "74"
+          ],
+          "answer": 0,
+          "explain": "الإجابة الصحيحة هي: 62. 50 + 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m7f5",
+          "type": "mcq",
+          "body": "كم وجها للمنشور الرباعي القائم؟",
+          "choices": [
+            "4",
+            "6",
+            "8",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "أربعة جانبية وقاعدتان.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7f6",
+          "type": "tf",
+          "body": "المساحة الكلية تشمل القاعدتين.",
+          "answer": true,
+          "explain": "S.A = L.A + 2B.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7f7",
+          "type": "tf",
+          "body": "المساحة الجانبية تشمل القاعدتين.",
+          "answer": false,
+          "explain": "تشمل أربعة أوجه جانبية فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m7f8",
+          "type": "written",
+          "body": "مكعب طول حرفه 2 cm. جد مساحته الكلية.",
+          "modelAnswer": "6 أوجه كل منها 4 فالكلية 24 cm².",
+          "explain": "ستة أوجه مساحة كل منها 4.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-pop",
+      "lessonId": "jo-les-m6-pop",
+      "topicId": "jo-top-m6-stat",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: المجتمع والعينة",
+      "questions": [
+        {
+          "id": "j949m8a1",
+          "type": "mcq",
+          "body": "جميع أفراد المجموعة المدروسة:",
+          "choices": [
+            "الاستبانة",
+            "العينة",
+            "المجتمع",
+            "الوسط"
+          ],
+          "answer": 2,
+          "explain": "هذا هو التعريف الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8a2",
+          "type": "mcq",
+          "body": "مجموعة صغيرة تمثل المجتمع:",
+          "choices": [
+            "المجتمع",
+            "المدى",
+            "العينة",
+            "المنوال"
+          ],
+          "answer": 2,
+          "explain": "هذا هو التعريف الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8a3",
+          "type": "mcq",
+          "body": "عدد أفراد العينة يسمى:",
+          "choices": [
+            "حجم المجتمع",
+            "التكرار",
+            "المدى",
+            "حجم العينة"
+          ],
+          "answer": 3,
+          "explain": "هذا هو التعريف الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8a4",
+          "type": "mcq",
+          "body": "اخترنا 50 طالبة من مدرسة. العينة هي:",
+          "choices": [
+            "الـ 50 طالبة",
+            "كل طالبات المدرسة",
+            "المعلمات",
+            "المدرسة"
+          ],
+          "answer": 0,
+          "explain": "جزء من المجتمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8a5",
+          "type": "mcq",
+          "body": "أنسب طريقة لاختيار العينة:",
+          "choices": [
+            "عشوائية غير منحازة",
+            "من فئة واحدة",
+            "من الأصدقاء فقط",
+            "الأسهل وصولا"
+          ],
+          "answer": 0,
+          "explain": "تمثل المجتمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m8a6",
+          "type": "tf",
+          "body": "يجب أن تمثل العينة المجتمع.",
+          "answer": true,
+          "explain": "حتى تكون النتائج صحيحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8a7",
+          "type": "tf",
+          "body": "الاستبانة مجموعة أسئلة إحصائية لجمع بيانات.",
+          "answer": true,
+          "explain": "هذا هو التعريف الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8a8",
+          "type": "written",
+          "body": "اوضح الفرق بين العينة والمجتمع بمثال.",
+          "modelAnswer": "المجتمع كل طلاب المدرسة والعينة 30 طالبا منهم.",
+          "explain": "عينة جزء من مجتمع.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-avg",
+      "lessonId": "jo-les-m6-avg",
+      "topicId": "jo-top-m6-stat",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: الوسط الحسابي والوسيط والمنوال",
+      "questions": [
+        {
+          "id": "j949m8b1",
+          "type": "mcq",
+          "body": "الوسط الحسابي للأعداد 2 و 4 و 6:",
+          "choices": [
+            "12",
+            "3",
+            "4",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 4. 12 ÷ 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8b2",
+          "type": "mcq",
+          "body": "وسيط الأعداد 3 و 1 و 5 و 9 و 7:",
+          "choices": [
+            "3",
+            "7",
+            "5",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "الترتيب 1,3,5,7,9.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8b3",
+          "type": "mcq",
+          "body": "منوال الأعداد 1,2,2,3,2,4:",
+          "choices": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "الأكثر تكرارا.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8b4",
+          "type": "mcq",
+          "body": "وسيط 2 و 4 و 6 و 8:",
+          "choices": [
+            "6",
+            "4",
+            "5",
+            "20"
+          ],
+          "answer": 2,
+          "explain": "وسط 4 و 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m8b5",
+          "type": "mcq",
+          "body": "وسط بيانات مجموعها 33 وعددها 12:",
+          "choices": [
+            "2.5",
+            "3",
+            "21",
+            "2.75"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 2.75. 33 ÷ 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m8b6",
+          "type": "tf",
+          "body": "المنوال هو القيمة الأكثر تكرارا.",
+          "answer": true,
+          "explain": "هذا هو التعريف الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8b7",
+          "type": "tf",
+          "body": "نحسب الوسيط دون ترتيب القيم.",
+          "answer": false,
+          "explain": "نرتبها أولا.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8b8",
+          "type": "written",
+          "body": "جد الوسط الحسابي للقيم 5, 7, 9, 11.",
+          "modelAnswer": "المجموع 32 ÷ 4 = 8.",
+          "explain": "المجموع على العدد.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-freq",
+      "lessonId": "jo-les-m6-freq",
+      "topicId": "jo-top-m6-stat",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: الجدول التكراري",
+      "questions": [
+        {
+          "id": "j949m8c1",
+          "type": "mcq",
+          "body": "التكرار هو:",
+          "choices": [
+            "عدد القيم في الفئة",
+            "المجموع",
+            "الوسط",
+            "أكبر قيمة"
+          ],
+          "answer": 0,
+          "explain": "هذا هو التعريف الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8c2",
+          "type": "mcq",
+          "body": "الفئة 3 ≤ l < 6 تحتوي القيمة:",
+          "choices": [
+            "3",
+            "6",
+            "7",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "تشمل 3 ولا تشمل 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m8c3",
+          "type": "mcq",
+          "body": "تكرارات الفئات الثلاث الأخيرة 4 و 2 و 3. المجموع:",
+          "choices": [
+            "8",
+            "9",
+            "7",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "4 + 2 + 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8c4",
+          "type": "mcq",
+          "body": "نضع الإشارات في الجدول التكراري:",
+          "choices": [
+            "لكل فئة",
+            "للمجموع",
+            "في آخر الجدول",
+            "لكل قيمة في فئتها"
+          ],
+          "answer": 3,
+          "explain": "إشارة لكل قيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8c5",
+          "type": "mcq",
+          "body": "تكرارات 1 و 3 و 5 و 4 و 2 و 3. مجموع القيم:",
+          "choices": [
+            "18",
+            "15",
+            "16",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "1+3+5+4+2+3.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m8c6",
+          "type": "tf",
+          "body": "الفئات في الجدول التكراري يجب ألا تتداخل.",
+          "answer": true,
+          "explain": "كي لا تحسب القيمة مرتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8c7",
+          "type": "tf",
+          "body": "التكرار هو أكبر قيمة في البيانات.",
+          "answer": false,
+          "explain": "هو عدد القيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8c8",
+          "type": "written",
+          "body": "بيانات 2,5,7,3,8 صنفها في فئات 0-3، 3-6، 6-9 بحسب 0 ≤ x < 3.",
+          "modelAnswer": "0-3: 1 (2)، 3-6: 2 (3,5)، 6-9: 2 (7,8).",
+          "explain": "القيمة 3 تقع في الفئة الثانية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-hist",
+      "lessonId": "jo-les-m6-hist",
+      "topicId": "jo-top-m6-stat",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: المدرج التكراري",
+      "questions": [
+        {
+          "id": "j949m8d1",
+          "type": "mcq",
+          "body": "أعمدة المدرج التكراري:",
+          "choices": [
+            "دائرية",
+            "متلاصقة",
+            "متقطعة",
+            "متباعدة"
+          ],
+          "answer": 1,
+          "explain": "بيانات متصلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8d2",
+          "type": "mcq",
+          "body": "ارتفاع العمود في المدرج يمثل:",
+          "choices": [
+            "المجموع",
+            "المنوال",
+            "طول الفئة",
+            "تكرار الفئة"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: تكرار الفئة. التكرار.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8d3",
+          "type": "mcq",
+          "body": "أي بيانات تمثل بمدرج تكراري؟",
+          "choices": [
+            "أسماء",
+            "ألوان",
+            "متصلة",
+            "وصفية"
+          ],
+          "answer": 2,
+          "explain": "مثل الأطوال.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8d4",
+          "type": "mcq",
+          "body": "تكرارات 14 و 15 و 6 و 5. مجموعها:",
+          "choices": [
+            "35",
+            "40",
+            "44",
+            "38"
+          ],
+          "answer": 1,
+          "explain": "14+15+6+5.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8d5",
+          "type": "mcq",
+          "body": "أي عمود هو الأطول؟",
+          "choices": [
+            "فئة تكرارها 15",
+            "فئة تكرارها 5",
+            "فئة تكرارها 14",
+            "فئة تكرارها 6"
+          ],
+          "answer": 0,
+          "explain": "الأكبر تكرارا.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8d6",
+          "type": "tf",
+          "body": "في المدرج التكراري لا توجد فراغات بين الأعمدة.",
+          "answer": true,
+          "explain": "للبيانات المتصلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8d7",
+          "type": "tf",
+          "body": "المدرج التكراري يمثل البيانات المنفصلة.",
+          "answer": false,
+          "explain": "يمثل البيانات المتصلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8d8",
+          "type": "written",
+          "body": "اشرح خطوات رسم المدرج التكراري.",
+          "modelAnswer": "رسم المحورين، تحديد الفئات والتكرار، رسم عمود لكل فئة بارتفاع تكرارها، كتابة العنوان.",
+          "explain": "الخطوات الثلاث.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-pie",
+      "lessonId": "jo-les-m6-pie",
+      "topicId": "jo-top-m6-stat",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: القطاعات الدائرية",
+      "questions": [
+        {
+          "id": "j949m8e1",
+          "type": "mcq",
+          "body": "زاوية قطاع نسبته 10%:",
+          "choices": [
+            "100°",
+            "36°",
+            "10°",
+            "60°"
+          ],
+          "answer": 1,
+          "explain": "360 × 0.1.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8e2",
+          "type": "mcq",
+          "body": "زاوية قطاع نسبته 20%:",
+          "choices": [
+            "20°",
+            "72°",
+            "36°",
+            "90°"
+          ],
+          "answer": 1,
+          "explain": "360 × 0.2.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8e3",
+          "type": "mcq",
+          "body": "زاوية قطاع نسبته 40%:",
+          "choices": [
+            "160°",
+            "40°",
+            "104°",
+            "144°"
+          ],
+          "answer": 3,
+          "explain": "360 × 0.4.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8e4",
+          "type": "mcq",
+          "body": "مجموع زوايا القطاعات في الدائرة:",
+          "choices": [
+            "360°",
+            "90°",
+            "100°",
+            "180°"
+          ],
+          "answer": 0,
+          "explain": "دائرة كاملة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8e5",
+          "type": "mcq",
+          "body": "عدد البيضاء 10% من 60 سيارة:",
+          "choices": [
+            "10",
+            "60",
+            "16",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 6. 0.1 × 60.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8e6",
+          "type": "mcq",
+          "body": "زاوية قطاع نسبته 25%:",
+          "choices": [
+            "100°",
+            "90°",
+            "45°",
+            "25°"
+          ],
+          "answer": 1,
+          "explain": "ربع الدائرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "j949m8e7",
+          "type": "tf",
+          "body": "مجموع النسب المئوية في التمثيل بالقطاعات 100%.",
+          "answer": true,
+          "explain": "تمثل الكل.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8e8",
+          "type": "tf",
+          "body": "زاوية قطاع نسبته 50% تساوي 90°.",
+          "answer": false,
+          "explain": "تساوي 180°.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8e9",
+          "type": "written",
+          "body": "قطاع يمثل 30% احسب زاويته.",
+          "modelAnswer": "360 × 30/100 = 108°.",
+          "explain": "360 في النسبة.",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "q-es-m6-prob",
+      "lessonId": "jo-les-m6-prob",
+      "topicId": "jo-top-m6-stat",
+      "subjectId": "jo-subj-g6-math",
+      "title": "اختبار: الاحتمال",
+      "questions": [
+        {
+          "id": "j949m8f1",
+          "type": "mcq",
+          "body": "احتمال ظهور عدد زوجي عند رمي حجر نرد:",
+          "choices": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 1/2. 3/6.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8f2",
+          "type": "mcq",
+          "body": "احتمال ظهور عدد أكبر من 4:",
+          "choices": [
+            "1/6",
+            "2/3",
+            "1/3",
+            "1/2"
+          ],
+          "answer": 2,
+          "explain": "الإجابة الصحيحة هي: 1/3. 5 و 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8f3",
+          "type": "mcq",
+          "body": "احتمال الحادث المستحيل:",
+          "choices": [
+            "1",
+            "لا يوجد",
+            "1/2",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "الإجابة الصحيحة هي: 0. لا يحدث.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8f4",
+          "type": "mcq",
+          "body": "احتمال الحادث المؤكد:",
+          "choices": [
+            "1",
+            "1/2",
+            "0",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "يحدث دائما.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8f5",
+          "type": "mcq",
+          "body": "كيس فيه 12 قطعة منها 11 ليست بنفسجية. احتمال سحب غير بنفسجية:",
+          "choices": [
+            "1/12",
+            "11/12",
+            "1",
+            "12/11"
+          ],
+          "answer": 1,
+          "explain": "الإجابة الصحيحة هي: 11/12. 11 من 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8f6",
+          "type": "mcq",
+          "body": "احتمال ظهور العدد 3 عند رمي حجر نرد:",
+          "choices": [
+            "1/6",
+            "1/2",
+            "1/3",
+            "3/6"
+          ],
+          "answer": 0,
+          "explain": "ناتج واحد من ستة.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8f7",
+          "type": "tf",
+          "body": "الاحتمال لا يزيد عن 1.",
+          "answer": true,
+          "explain": "يتراوح بين 0 و 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8f8",
+          "type": "tf",
+          "body": "احتمال حادث مستحيل يساوي 1.",
+          "answer": false,
+          "explain": "الحادث المستحيل احتماله صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "j949m8f9",
+          "type": "written",
+          "body": "كيس فيه 3 كرات حمراء و 5 زرقاء. احتمال سحب حمراء؟",
+          "modelAnswer": "عدد الحمراء 3 من 8 كرات فالاحتمال 3/8.",
+          "explain": "عدد الحمراء على الكل.",
+          "difficulty": 2
+        }
+      ]
     }
   ]
 }
