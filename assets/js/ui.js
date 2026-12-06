@@ -386,6 +386,7 @@ function guardBlank() {
   add('link', { rel: 'apple-touch-icon', href: 'assets/img/apple-touch-icon.png' });
 })();
 
+import './pwa.js';
 // تسجيل Service Worker للعمل دون اتصال
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));

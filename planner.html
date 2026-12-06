@@ -23,6 +23,14 @@ boot('planner.html');
 const DAYS = ['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
 const app = document.getElementById('app');
 let plan = store.getPlanner();
+import { planUntilExam } from './assets/js/studyplan.js';
+const curAll = await getCurriculum().catch(() => null);
+const myIds = store.getProfile()?.subjects || [];
+const planSubjects = [];
+for (const st of curAll?.stages || []) for (const tr of st.tracks || []) for (const sb of tr.subjects || []) if (!sb.sharedAlias && (sb.topics || []).some(t => (t.lessons || []).length) && !planSubjects.some(x => x.id === sb.id)) planSubjects.push(sb);
+planSubjects.sort((a, b) => (myIds.includes(b.id) ? 1 : 0) - (myIds.includes(a.id) ? 1 : 0));
+let planFor = '';
+const todayKey = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
 function save() { store.savePlanner(plan); render(); }
 function daysLeft(iso) {
@@ -93,8 +101,9 @@ function render() {
             <div class="between" style="padding:10px;border:1px solid var(--border);border-radius:10px;margin-bottom:8px">
               <span><strong>${e.title}</strong> <span class="muted small">${e.date}</span></span>
               <span class="row"><span class="chip ${d <= 3 ? 'warn' : 'info'}">${d < 0 ? 'انقضى' : d === 0 ? 'اليوم!' : 'بعد ' + d + ' يوم'}</span>
+              ${d > 0 ? `<button class="btn sm ghost" data-plan-e="${e.id}" type="button"><i data-lucide="calendar"></i> خطة حتى الامتحان</button>` : ''}
               <button class="icon-btn" style="width:30px;height:30px" data-del-e="${e.id}" aria-label="حذف"><i data-lucide="trash-2"></i></button></span>
-            </div>`; }).join('') || '<p class="muted small">لا امتحانات مسجلة.</p>'}
+            </div>${planFor === e.id ? `<div class="card" style="margin:-4px 0 8px"><label class="muted small">مادة الامتحان<select id="pl-sub" class="rs" style="width:100%">${planSubjects.map(x => `<option value="${x.id}">${x.name}</option>`).join('')}</select></label><p class="muted small" style="margin:8px 0">نوزّع دروس المادة غير المكتملة على الأيام المتبقية بمعدل يناسب الوقت، ونترك آخر يوم للمراجعة. تضاف الجلسات إلى جلساتك ويمكنك حذفها.</p><button class="btn sm teal" id="pl-go" type="button">أنشئ الخطة</button></div>` : ''}`; }).join('') || '<p class="muted small">لا امتحانات مسجلة.</p>'}
         </div>
 
         <div class="card">
@@ -131,6 +140,18 @@ function render() {
   document.querySelectorAll('[data-done]').forEach(c => c.addEventListener('change', () => { plan.sessions.find(s => s.id === c.dataset.done).done = c.checked; save(); }));
   document.querySelectorAll('[data-goal]').forEach(c => c.addEventListener('change', () => { plan.goals.find(g => g.id === c.dataset.goal).done = c.checked; save(); }));
   document.querySelectorAll('[data-del-s]').forEach(b => b.addEventListener('click', () => { plan.sessions = plan.sessions.filter(s => s.id !== b.dataset.delS); save(); }));
+  document.querySelectorAll('[data-plan-e]').forEach(b => b.addEventListener('click', () => { planFor = planFor === b.dataset.planE ? '' : b.dataset.planE; render(); }));
+  document.getElementById('pl-go')?.addEventListener('click', () => {
+    const ex = plan.exams.find(x => x.id === planFor), sb = planSubjects.find(x => x.id === document.getElementById('pl-sub').value);
+    if (!ex || !sb) return;
+    const lessons = (sb.topics || []).flatMap(t => (t.lessons || []).map(l => ({ id: l.id, title: l.title, minutes: l.minutes })));
+    const r = planUntilExam({ lessons, done: store.getProgress().lessons, examDate: ex.date, today: todayKey(), examTitle: ex.title });
+    if (!r.sessions.length) { toast(r.todo ? 'موعد الامتحان قريب جدًا لتوزيع الدروس' : 'أكملت كل دروس هذه المادة'); return; }
+    const stamp = Date.now(); let n = 0;
+    for (const x of r.sessions) if (!plan.sessions.some(y => y.title === x.title && y.forDate === x.forDate)) { plan.sessions.push({ id: 'p' + stamp + '-' + n++, title: x.title, weekday: x.weekday, mins: x.mins, done: false, forDate: x.forDate }); }
+    planFor = ''; save();
+    toast(`أُضيفت ${n} جلسة حتى «${ex.title}»${r.overflow ? ` (بقي ${r.overflow} درسًا لا يتسع لها الوقت)` : ''}`);
+  });
   document.querySelectorAll('[data-del-e]').forEach(b => b.addEventListener('click', () => { plan.exams = plan.exams.filter(x => x.id !== b.dataset.delE); save(); }));
   document.querySelectorAll('[data-del-g]').forEach(b => b.addEventListener('click', () => { plan.goals = plan.goals.filter(x => x.id !== b.dataset.delG); save(); }));
   const rs = document.getElementById('reshuffle');

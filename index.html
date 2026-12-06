@@ -36,6 +36,7 @@
     </div>
   </section>
 
+  <div class="container" id="install-host" style="margin-top:12px"></div>
   <section class="section" id="continue-section" hidden>
     <div class="container">
       <div class="section-head"><h2>أكمل من حيث توقفت</h2></div>
@@ -331,6 +332,7 @@ document.getElementById('search-form').addEventListener('submit', async e => {
 
 refreshIcons();
 initReveal();
+import('./assets/js/pwa.js').then(m => { m.mountInstall(document.getElementById('install-host'), { compact: true }); refreshIcons(); });
 </script>
 </body>
 </html>
