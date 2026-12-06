@@ -13,6 +13,7 @@
 <body>
 <main class="container section" style="max-width:760px" id="app"></main>
 <script type="module">
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 import { oldChip } from './assets/js/oldcurr.js';
 import { boot, refreshIcons, emptyState, toast, md } from './assets/js/ui.js';
 import { getCurriculum, hydrateLesson, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl, allVideos } from './assets/js/data.js';
@@ -58,7 +59,7 @@ if (!found) {
   store.logActivity({ kind: 'lesson', id: lesson.id, title: lesson.title, subject: subject.name });
 
   app.innerHTML = `
-    <p class="muted small" style="margin-bottom:8px"><a href="subjects.html">المواد</a> ← <a href="subject.html?subject=${subject.id}">${subject.name}</a> ← ${topic.name} ${oldChip(topic)}</p>
+    <p class="muted small" style="margin-bottom:8px"><a href="subjects.html">المواد</a> ← <a href="subject.html?subject=${subject.id}">${subject.name}</a> ← ${topic.name} ${oldChip(topic)} <button class="rep-btn" type="button" data-report="${esc(lesson.title)}" data-ref="درس ${esc(lesson.id)}" style="margin-inline-start:8px">⚑ أبلغ عن خطأ في الدرس</button></p>
     <div class="between" style="margin-bottom:16px">
       <h2 style="font-size:26px">${lesson.title}</h2>
       <button class="icon-btn" id="fav" aria-label="حفظ في المفضلة" title="مفضلة"><i data-lucide="${isFav ? 'bookmark-check' : 'bookmark'}"></i></button>

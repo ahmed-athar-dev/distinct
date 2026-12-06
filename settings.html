@@ -13,7 +13,7 @@
 <body>
 <main class="container section" style="max-width:640px" id="app"></main>
 <script type="module">
-import { boot, refreshIcons, toast, applyTheme, applyBg, BG_OPTIONS } from './assets/js/ui.js';
+import { boot, refreshIcons, toast, applyTheme, applyBg, applyFontScale, BG_OPTIONS } from './assets/js/ui.js';
 import { store } from './assets/js/store.js';
 import { mountCountrySwitch } from './assets/js/country.js';
 mountCountrySwitch(document.getElementById('country-switch'));
@@ -48,12 +48,20 @@ app.innerHTML = `
       </div>
     </div>
     <div class="card">
+      <strong>حجم الخط</strong>
+      <div class="row" style="margin-top:8px;flex-wrap:wrap;gap:8px" id="fs-row" role="group" aria-label="حجم الخط">
+        <button class="btn sm ghost" data-fs="100" type="button">عادي</button>
+        <button class="btn sm ghost" data-fs="115" type="button">كبير</button>
+        <button class="btn sm ghost" data-fs="130" type="button">كبير جدًا</button>
+      </div>
+    </div>
+    <div class="card">
       <strong>خصوصيتك</strong>
-      <p class="muted small" style="margin-top:6px">ملفك ونتائجك وخطتك محفوظة على جهازك فقط ولا تُرسل لأي خادم. الخط والأيقونات محفوظان داخل التطبيق نفسه ولا يُحمَّلان من أي خدمة خارجية. عند إنشاء حساب تُعرض سياسة الخصوصية الكاملة وتلزم الموافقة عليها قبل أي مزامنة: <a href="privacy.html">سياسة الخصوصية</a>.</p>
+      <p class="muted small" style="margin-top:6px">ملفك ونتائجك وخطتك محفوظة على جهازك افتراضيًا. إن أنشأت حسابًا تُزامَن على خادمنا (Cloudflare D1)، وأسئلة المدرس الذكي تُحفظ على الخادم بحسابك وحده ويمكنك حذفها من صفحة المدرس. الخط والأيقونات محفوظان داخل التطبيق نفسه ولا يُحمَّلان من أي خدمة خارجية. عند إنشاء حساب تُعرض سياسة الخصوصية الكاملة وتلزم الموافقة عليها قبل أي مزامنة: <a href="privacy.html">سياسة الخصوصية</a>.</p>
     </div>
     <div class="card">
       <strong>عن Distinct</strong>
-      <p class="muted small" style="margin-top:6px">${APP.name} — «${APP.slogan}»<br>الإصدار ${APP.version} · إعداد وتطوير ${APP.owner}</p>
+      <p class="muted small" style="margin-top:6px">${APP.name} — «${APP.slogan}»<br>الإصدار ${APP.version} · <a href="changelog.html">سجل الإصدارات</a> · إعداد وتطوير ${APP.owner}</p>
     </div>
     <div class="card between">
       <div><strong style="color:var(--danger)">مسح جميع بياناتي</strong><div class="muted small">يحذف الملف والنتائج والخطة من هذا الجهاز نهائيًا</div></div>
@@ -70,6 +78,11 @@ document.getElementById('wipe').addEventListener('click', () => {
   if (confirm('سيُحذف كل شيء نهائيًا من هذا الجهاز. متأكد؟')) { store.resetAll(); toast('حُذفت بياناتك'); setTimeout(() => location.href = 'index.html', 700); }
 });
 refreshIcons();
+
+{ const cur = String(localStorage.getItem('distinct.fs') || '100');
+  const mark = () => document.querySelectorAll('#fs-row [data-fs]').forEach(b => { const on = b.dataset.fs === String(localStorage.getItem('distinct.fs') || '100'); b.classList.toggle('info', on); b.setAttribute('aria-pressed', on); });
+  mark();
+  document.getElementById('fs-row')?.addEventListener('click', e => { const b = e.target.closest('[data-fs]'); if (!b) return; applyFontScale(b.dataset.fs); mark(); toast('تم تغيير حجم الخط'); }); }
 </script>
 </body>
 </html>

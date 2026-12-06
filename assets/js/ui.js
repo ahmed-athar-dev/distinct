@@ -65,7 +65,15 @@ export function applyTheme(t) {
   const btn = document.getElementById('theme-toggle');
   if (btn) { btn.innerHTML = `<i data-lucide="${t === 'dark' ? 'sun' : 'moon'}"></i>`; refreshIcons(); }
 }
+// حجم الخط: تكبير الصفحة كلها (100/115/130) ويُحفظ على الجهاز
+export function applyFontScale(p) {
+  p = [100, 115, 130].includes(+p) ? +p : 100;
+  document.documentElement.style.setProperty('--fs', String(p / 100)); document.documentElement.classList.toggle('fs-on', p !== 100);
+  try { localStorage.setItem('distinct.fs', String(p)); } catch {}
+  return p;
+}
 export function initTheme() {
+  try { const f = localStorage.getItem('distinct.fs'); if (f) applyFontScale(f); } catch {}
   const saved = localStorage.getItem(LS.theme);
   const t = saved || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
   applyTheme(t);
@@ -100,6 +108,8 @@ export function mountChrome(active) {
       <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري"><i data-lucide="moon"></i></button>
     </div>`;
   document.body.prepend(header);
+  if (!document.getElementById('skip-main')) { const sk = document.createElement('a'); sk.id = 'skip-main'; sk.className = 'skip-link'; sk.href = '#main'; sk.textContent = 'تخطَّ إلى المحتوى'; sk.addEventListener('click', () => { const m = document.querySelector('main'); if (m) { m.id = m.id || 'main'; m.setAttribute('tabindex', '-1'); m.focus(); } }); document.body.prepend(sk); }
+  if (!window.__reportBound) { window.__reportBound = 1; document.addEventListener('click', e => { const b = e.target.closest('[data-report]'); if (!b) return; e.preventDefault(); import('./feedback.js').then(m => m.openFeedback('content', { question: b.dataset.report, answer: b.dataset.ref || '' })); }); }
   import('./gsearch.js').then(m => m.mountGlobalSearch(header.querySelector('#search-open-top')));
   header.querySelector('#fb-open-top')?.addEventListener('click', () => { import('./feedback.js').then(m => m.openFeedback('general')); });
   // في الشاشات الصغيرة يبقى زر الثيم بجانب الشعار
@@ -169,6 +179,7 @@ export function footer() {
           <li><a href="quiz.html">الاختبارات</a></li>
           <li><a href="planner.html">منظم الدراسة</a></li>
           <li><a href="groups.html">مجموعات النقاش</a></li>
+          <li><a href="changelog.html">سجل الإصدارات</a></li>
         </ul>
       </div>
       <div>

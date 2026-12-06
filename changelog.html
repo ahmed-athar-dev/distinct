@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سجل الإصدارات — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:760px">
+  <div class="section-head"><h1 style="font-size:26px;margin:0">سجل الإصدارات</h1></div>
+  <p class="muted" style="margin-bottom:22px">أبرز ما تغيّر في المنصة، بالأحدث أولًا.</p>
+  <div class="stack">
+    <div class="card"><div class="muted small">2026-12-06</div><h2 style="font-size:18px;margin:4px 0 8px">بحث شامل وامتحانات أوضح</h2><ul style="margin:0;padding-inline-start:20px;line-height:2"><li>زر بحث في الشريط العلوي يبحث في الدروس والمواد والاختبارات والامتحانات والفيديوهات والمصادر.</li><li>فلاتر الامتحانات تغطي كل المراحل والمواد مع مربع بحث نصي.</li><li>وسم «منهج قديم» على الدروس التي بقيت للمراجعة من منهج سابق.</li><li>زر «أبلغ عن خطأ» على كل سؤال ودرس، وخيار حجم الخط في الإعدادات.</li><li>توضيح موقع حفظ بياناتك في الأسئلة الشائعة والإعدادات.</li></ul></div>
+    <div class="card"><div class="muted small">2026-12-05</div><h2 style="font-size:18px;margin:4px 0 8px">امتحانات سابقة وتجربة اختبار أفضل</h2><ul style="margin:0;padding-inline-start:20px;line-height:2"><li>صفحة الامتحانات السابقة بمصدر رسمي لكل امتحان وجلسة بمؤقت.</li><li>خلط ترتيب الأسئلة والخيارات في كل محاولة.</li><li>زر «الدرس التالي» في الدرس ونتيجة الاختبار.</li><li>بنك الأسئلة، ومسار الإتقان، ومختبر بايثون، والمدرس الذكي بسياق الدرس.</li></ul></div>
+    <div class="card"><div class="muted small">2026-12-04</div><h2 style="font-size:18px;margin:4px 0 8px">الدول والتحميل الأسرع</h2><ul style="margin:0;padding-inline-start:20px;line-height:2"><li>إضافة مصر والأردن مع مفتاح تبديل الدولة.</li><li>تحميل أخف للبيانات وعمل أفضل على الشبكات البطيئة.</li></ul></div>
+    <a class="btn ghost" href="settings.html"><i data-lucide="arrow-right"></i> العودة إلى الإعدادات</a>
+  </div>
+</main>
+
+<script type="module">
+import { boot } from './assets/js/ui.js';
+boot('changelog.html');
+</script>
+</body>
+</html>

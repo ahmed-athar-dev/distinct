@@ -85,7 +85,7 @@ function card(q, i) {
   if (q.type === 'mcq') body = (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${md(String(c))}</button>`).join('');
   else if (q.type === 'tf') body = `<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>`;
   else body = `<textarea class="wr" rows="3" placeholder="اكتب إجابتك هنا (لا تُحفظ)" style="width:100%;margin-top:8px"></textarea><button class="btn sm ghost show" style="margin-top:8px">اعرض الإجابة النموذجية</button>`;
-  return `<div class="card qc" data-i="${i}" style="margin-bottom:12px">${head}<div style="font-weight:700">${md(String(q.body))}</div>${body}<div class="fb" style="margin-top:10px"></div></div>`;
+  return `<div class="card qc" data-i="${i}" style="margin-bottom:12px">${head}<div style="font-weight:700">${md(String(q.body))}</div>${body}<div class="fb" style="margin-top:10px"></div><button class="rep-btn" type="button" data-report="${esc(String(q.body).slice(0, 300))}" data-ref="سؤال ${esc(q.id || '')} في ${esc(q.quizId || '')}">⚑ أبلغ عن خطأ في هذا السؤال</button></div>`;
 }
 
 function list() {

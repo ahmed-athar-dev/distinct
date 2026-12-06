@@ -448,3 +448,9 @@ html[data-country="eg"][data-theme="dark"] .bottomnav a.active,html[data-country
 .gs-res{overflow:auto;-webkit-overflow-scrolling:touch}
 .gs-res .stack{gap:8px}
 .xf .xs{grid-column:1/-1}
+
+.skip-link{position:fixed;top:-60px;inset-inline-start:8px;z-index:200;background:var(--text,#111);color:var(--bg,#fff);padding:10px 14px;border-radius:10px;font-weight:700}
+.skip-link:focus{top:8px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.rep-btn{background:none;border:0;color:var(--muted);font:inherit;font-size:12.5px;cursor:pointer;padding:4px 0;text-decoration:underline}
+html.fs-on main,html.fs-on .footer2{zoom:var(--fs)}
