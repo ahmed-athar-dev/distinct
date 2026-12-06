@@ -94,15 +94,17 @@ export function mountChrome(active) {
       <nav class="nav-links" aria-label="التنقل الرئيسي">
         ${NAV.map(n => `<a href="${n.href}" class="${act === n.href ? 'active' : ''}">${n.label}</a>`).join('')}
       </nav>
+      <button class="icon-btn" id="search-open-top" type="button" aria-label="بحث في المنصة" title="بحث في المنصة"><i data-lucide="search"></i></button>
       <button class="icon-btn" id="fb-open-top" type="button" aria-label="إرسال ملاحظة للمشرف" title="إرسال ملاحظة للمشرف"><i data-lucide="send"></i><span class="about-lbl">المشرف</span></button>
       <a class="icon-btn" id="acc-open-top" href="account.html" aria-label="حسابي" title="حسابي"><i data-lucide="user-round"></i><span class="about-lbl">حسابي</span></a>
       <button class="icon-btn" id="theme-toggle" aria-label="تبديل الوضع الليلي/النهاري"><i data-lucide="moon"></i></button>
     </div>`;
   document.body.prepend(header);
+  import('./gsearch.js').then(m => m.mountGlobalSearch(header.querySelector('#search-open-top')));
   header.querySelector('#fb-open-top')?.addEventListener('click', () => { import('./feedback.js').then(m => m.openFeedback('general')); });
   // في الشاشات الصغيرة يبقى زر الثيم بجانب الشعار
   const nav = header.querySelector('.nav-links');
-  const firstBtn = header.querySelector('#fb-open-top') || header.querySelector('a[href="account.html"]');
+  const firstBtn = header.querySelector('#search-open-top') || header.querySelector('#fb-open-top') || header.querySelector('a[href="account.html"]');
   if (matchMedia('(min-width:900px)').matches) firstBtn.style.marginInlineStart = 'auto';
   else nav.style.marginInlineStart = '0';
 

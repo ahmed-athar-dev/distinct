@@ -26,6 +26,7 @@
   </div>
   <div class="card" style="margin-bottom:14px">
     <div class="xf">
+      <label class="xs">بحث في الامتحانات<input id="f-q-text" type="search" placeholder="اسم المادة أو السنة أو كلمة من العنوان" style="font:inherit;font-size:16px;padding:8px 10px;width:100%;border-radius:10px;border:1px solid var(--border,#ccc);background:transparent;color:inherit"></label>
       <label>المرحلة<select id="f-stage"></select></label>
       <label>المادة<select id="f-subject"></select></label>
       <label>السنة<select id="f-year"></select></label>
@@ -52,11 +53,13 @@ let data = null; try { data = await getExams(); } catch {}
 const rows = rowsFrom(cur, data);
 const cName = { ps: 'فلسطين', eg: 'مصر', jo: 'الأردن' }[getCountry()] || '';
 $('sub').textContent = `${cName}: امتحانات السنوات السابقة لكل مادة، مع المصدر. غيّر الدولة من الصفحة الرئيسية.`;
-const fc = facets(rows);
+const fc = facets(rows, cur);
 const fill = (id, items, all) => { $(id).innerHTML = `<option value="">${all}</option>` + items.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join(''); };
-fill('f-stage', fc.stages, 'كل المراحل'); fill('f-subject', fc.subjects, 'كل المواد'); fill('f-year', fc.years.map(y => [y, y]), 'كل السنوات');
+fill('f-stage', fc.stages, 'كل المراحل');
+const fillSubjects = () => { const st = $('f-stage').value, keep = $('f-subject').value; fill('f-subject', fc.subjects.filter(x => !st || fc.subjectStage[x[0]] === st), 'كل المواد'); if ([...$('f-subject').options].some(o => o.value === keep)) $('f-subject').value = keep; };
+fillSubjects(); fill('f-year', fc.years.map(y => [y, y]), 'كل السنوات');
 const q = new URLSearchParams(location.search);
-if (q.get('subject')) $('f-subject').value = q.get('subject');
+if (q.get('subject')) { $('f-stage').value = fc.subjectStage[q.get('subject')] || ''; fillSubjects(); $('f-subject').value = q.get('subject'); }
 let timerIv = null;
 function stopTimer() { clearInterval(timerIv); timerIv = null; $('xtimer').style.display = 'none'; }
 function startTimer(title, min) {
@@ -66,7 +69,7 @@ function startTimer(title, min) {
 }
 $('xt-stop').addEventListener('click', stopTimer);
 function draw() {
-  const list = applyFilters(rows, { stage: $('f-stage').value, subject: $('f-subject').value, year: $('f-year').value, term: $('f-term').value, solved: $('f-sol').checked, practice: $('f-q').checked });
+  const list = applyFilters(rows, { stage: $('f-stage').value, subject: $('f-subject').value, year: $('f-year').value, term: $('f-term').value, text: $('f-q-text').value, solved: $('f-sol').checked, practice: $('f-q').checked });
   $('count').textContent = list.length ? `${list.length} امتحانًا` : '';
   $('list').innerHTML = list.length ? list.map((r, k) => { const e = r.exam; return `<div class="card" style="padding:14px">
     <div class="between" style="gap:10px;flex-wrap:wrap;align-items:flex-start">
@@ -85,7 +88,9 @@ function draw() {
   $('list').querySelectorAll('[data-practice]').forEach(b => b.addEventListener('click', () => { const r = list[+b.dataset.practice], pq = practiceQuiz(r); if (!pq) return toast('لا أسئلة صالحة في هذا الامتحان'); sessionStorage.setItem('distinct.customQuiz', JSON.stringify(pq)); location.href = 'quiz.html?quiz=__custom__' + (r.exam.duration_min ? '&timer=' + Math.min(120, r.exam.duration_min) : ''); }));
   refreshIcons();
 }
-['f-stage', 'f-subject', 'f-year', 'f-term', 'f-sol', 'f-q'].forEach(id => $(id).addEventListener('change', draw));
+['f-subject', 'f-year', 'f-term', 'f-sol', 'f-q'].forEach(id => $(id).addEventListener('change', draw));
+$('f-stage').addEventListener('change', () => { fillSubjects(); draw(); });
+$('f-q-text').addEventListener('input', draw);
 draw();
 </script>
 </body>

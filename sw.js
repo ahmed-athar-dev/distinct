@@ -3,7 +3,7 @@ const CACHE = 'distinct-v1268';
 // قشرة خفيفة فقط تُخزَّن مسبقًا، كل ملف على حدة؛ أي انقطاع لا يُفشل التثبيت. البيانات والصفحات الأخرى تُخزَّن عند أول استخدام.
 const PRECACHE = [
   './', 'index.html', 'exams.html', 'assets/css/app.css', 'assets/vendor/lucide.min.js',
-  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/progress.js', 'assets/js/journey.js', 'assets/js/nextlesson.js', 'assets/js/exams.js', 'assets/js/quizvariant.js', 'assets/js/ui.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/search.js',
+  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/progress.js', 'assets/js/journey.js', 'assets/js/nextlesson.js', 'assets/js/exams.js', 'assets/js/gsearch.js', 'assets/js/oldcurr.js', 'assets/js/quizvariant.js', 'assets/js/ui.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/search.js',
   'assets/img/logo.svg', 'data/curriculum.lite.json', 'data/quizzes.lite.json',
 ];
 

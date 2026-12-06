@@ -13,6 +13,7 @@
 <body>
 <main class="container section" id="app"></main>
 <script type="module">
+import { oldChip } from './assets/js/oldcurr.js';
 import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
 import { getCurriculum, getQuizzes, findSubject, getExams } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
@@ -82,7 +83,7 @@ if (!found) {
     ${topics.map((t, ti) => `${grouped && (ti === 0 || gradeOf(topics[ti - 1]) !== gradeOf(t)) ? `<h2 id="g-${rank(gradeOf(t))}" style="margin:24px 0 10px;scroll-margin-top:80px">الصف ${gradeOf(t)}</h2>` : ''}
       <div class="card topic-card" style="margin-bottom:16px">
         <div class="between" style="margin-bottom:12px">
-          <h3 style="font-size:18px">${t.name}</h3>${statusChip(t)}
+          <h3 style="font-size:18px">${t.name}</h3><span class="row" style="gap:6px">${oldChip(t)}${statusChip(t)}</span>
         </div>
         <div class="stack">
           ${(t.lessons || []).map(l => {

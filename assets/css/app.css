@@ -437,3 +437,14 @@ html[data-country="eg"][data-theme="light"] a.btn{color:#fff}
 html[data-country="eg"][data-theme="light"] .chip.info,html[data-country="eg"][data-theme="light"] .bottomnav a.active{color:#9F1220}
 html[data-country="eg"][data-theme="dark"] .bottomnav a.active,html[data-country="eg"][data-theme="dark"] .chip.info{color:#E8B923}
 .eg-ico{display:block}
+
+.gs-wrap{position:fixed;inset:0;z-index:120;background:rgba(5,8,20,.6);display:flex;justify-content:center;align-items:flex-start;padding:max(12px,env(safe-area-inset-top)) 12px 12px}
+.gs-wrap[hidden]{display:none}
+.gs-card{width:100%;max-width:640px;max-height:calc(100vh - 24px);display:flex;flex-direction:column;background:var(--surface,#fff);border:1px solid var(--border,#ddd);border-radius:16px;padding:12px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.gs-bar{display:flex;gap:8px;align-items:center}
+.gs-bar input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--border,#ccc);background:transparent;color:inherit}
+.gs-chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.gs-chips .chip{cursor:pointer;border:0;font:inherit;font-size:13px}
+.gs-res{overflow:auto;-webkit-overflow-scrolling:touch}
+.gs-res .stack{gap:8px}
+.xf .xs{grid-column:1/-1}

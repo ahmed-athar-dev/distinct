@@ -1,6 +1,7 @@
 // البحث الذكي الموحد: مواد، دروس، فيديوهات، اختبارات، مصادر — نتائج حقيقية فقط
 // تطبيع عربي + مطابقة رموز متساهلة مع الأخطاء الإملائية الشائعة
-import { getCurriculum, getResources, getQuizzes, getVideos, allVideos, videoUrl } from './data.js';
+import { getCurriculum, getResources, getQuizzes, getVideos, getExams, allVideos, videoUrl } from './data.js';
+import { rowsFrom, termName } from './exams.js';
 import { emptyState } from './ui.js';
 
 // تطبيع: إزالة التشكيل والتطويل، توحيد الألف والهمزات والتاء المربوطة والياء
@@ -47,7 +48,7 @@ function tokenMatch(fieldTokens, queryTokens) {
 }
 
 async function corpus() {
-  const [cur, res, qz, vid] = await Promise.all([getCurriculum(), getResources(), getQuizzes(), getVideos()]);
+  const [cur, res, qz, vid, exd] = await Promise.all([getCurriculum(), getResources(), getQuizzes(), getVideos(), getExams().catch(() => null)]);
   const items = [];
   for (const stage of cur.stages)
     for (const track of stage.tracks)
@@ -62,14 +63,16 @@ async function corpus() {
     items.push({ type: 'quiz', title: q.title, sub: 'اختبار', href: `quiz.html?quiz=${q.id}`, hay: norm(q.title) });
   for (const x of allVideos(vid))
     items.push({ type: 'video', title: x.video.title, sub: `${x.video.channel} · ${x.video.kind}`, href: videoUrl(x.video), hay: norm(`${x.video.title} ${x.video.channel}`) });
-  for (const r of res.resources)
+  for (const r of rowsFrom(cur, exd))
+    items.push({ type: 'exam', title: r.exam.title, sub: `${r.subjectName} · ${r.stageName} · ${r.exam.year || ''} · ${termName(r.exam.term)}`, href: `exams.html?subject=${r.subjectId}`, hay: norm(`${r.exam.title} ${r.subjectName} ${r.stageName} ${r.exam.year || ''} امتحان امتحانات سابقه ${termName(r.exam.term)}`) });
+  for (const r of (res.resources || []))
     items.push({ type: 'resource', title: r.title, sub: r.org, href: r.url, external: true, hay: norm(`${r.title} ${r.description} ${r.org}`) });
   return items;
 }
 
 export async function runSearch(q) {
   const qt = norm(q).split(/\s+/).filter(Boolean);
-  const out = { lessons: [], subjects: [], quizzes: [], videos: [], resources: [] };
+  const out = { lessons: [], subjects: [], quizzes: [], videos: [], resources: [], exams: [] };
   if (!qt.length) return out;
   for (const it of await corpus()) {
     if (!tokenMatch(it.hay.split(/\s+/), qt)) continue;
@@ -77,6 +80,7 @@ export async function runSearch(q) {
     else if (it.type === 'subject') out.subjects.push(it);
     else if (it.type === 'quiz') out.quizzes.push(it);
     else if (it.type === 'video') out.videos.push(it);
+    else if (it.type === 'exam') out.exams.push(it);
     else out.resources.push(it);
   }
   return out;
@@ -86,13 +90,13 @@ export async function runSearch(q) {
 export async function suggest(q, limit = 7) {
   const r = await runSearch(q);
   const seq = [
-    ...r.subjects.slice(0, 2), ...r.lessons.slice(0, 3), ...r.videos.slice(0, 3), ...r.quizzes.slice(0, 2),
+    ...r.subjects.slice(0, 2), ...r.lessons.slice(0, 3), ...r.videos.slice(0, 3), ...r.quizzes.slice(0, 2), ...r.exams.slice(0, 2),
   ];
   return seq.slice(0, limit);
 }
 
 const TYPE_META = {
-  subject: ['مادة', 'info'], lesson: ['درس', ''], quiz: ['اختبار', 'warn'], video: ['فيديو', 'teal'], resource: ['مصدر', 'ok'],
+  subject: ['مادة', 'info'], lesson: ['درس', ''], quiz: ['اختبار', 'warn'], video: ['فيديو', 'teal'], resource: ['مصدر', 'ok'], exam: ['امتحان', 'warn'],
 };
 
 const row = (it) => {
@@ -101,12 +105,12 @@ const row = (it) => {
 };
 
 export const SEARCH_FILTERS = [
-  ['all', 'الكل'], ['lessons', 'دروس'], ['videos', 'فيديوهات'], ['quizzes', 'اختبارات'], ['subjects', 'مواد'], ['resources', 'مصادر'],
+  ['all', 'الكل'], ['lessons', 'دروس'], ['videos', 'فيديوهات'], ['quizzes', 'اختبارات'], ['exams', 'امتحانات'], ['subjects', 'مواد'], ['resources', 'مصادر'],
 ];
 
 export async function renderResults(q, filter = 'all') {
   const r = await runSearch(q);
-  const groups = [['lessons', r.lessons], ['videos', r.videos], ['quizzes', r.quizzes], ['subjects', r.subjects], ['resources', r.resources]];
+  const groups = [['lessons', r.lessons], ['videos', r.videos], ['quizzes', r.quizzes], ['exams', r.exams], ['subjects', r.subjects], ['resources', r.resources]];
   const shown = groups.filter(([k, arr]) => (filter === 'all' || filter === k) && arr.length);
   const total = groups.reduce((n, [, a]) => n + a.length, 0);
   if (!total) return emptyState('search-x', `لا نتائج عن «${q}»`, 'جرّب كلمة أخرى، أو تحقق من الإملاء — البحث يتساهل مع الأخطاء الشائعة.');

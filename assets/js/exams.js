@@ -21,16 +21,18 @@ export function rowsFrom(cur, data) {
   }
   return out.sort((a, b) => (b.exam.year || 0) - (a.exam.year || 0) || a.subjectName.localeCompare(b.subjectName, 'ar'));
 }
-export function facets(rows) {
-  const uniq = (f, g) => { const m = new Map(); rows.forEach(r => m.set(f(r), g(r))); return [...m.entries()]; };
-  return {
-    stages: uniq(r => r.stageId, r => r.stageName),
-    subjects: uniq(r => r.subjectId, r => r.subjectName).sort((a, b) => a[1].localeCompare(b[1], 'ar')),
-    years: [...new Set(rows.map(r => r.exam.year).filter(Boolean))].sort((a, b) => b - a),
-  };
+export function facets(rows, cur) {
+  // المراحل والمواد من المنهاج كله (لا من الامتحانات المتوفرة فقط) كي يغطي البحث كل المراحل
+  const stages = [], subjects = [], subjectStage = {};
+  if (cur && cur.stages) for (const st of cur.stages) {
+    stages.push([st.id, st.name]);
+    for (const tr of st.tracks || []) for (const sb of tr.subjects || []) if (!sb.sharedAlias && !(sb.id in subjectStage)) { subjectStage[sb.id] = st.id; subjects.push([sb.id, sb.name]); }
+  } else rows.forEach(r => { if (!(r.subjectId in subjectStage)) { subjectStage[r.subjectId] = r.stageId; subjects.push([r.subjectId, r.subjectName]); } if (!stages.some(x => x[0] === r.stageId)) stages.push([r.stageId, r.stageName]); });
+  return { stages, subjects: subjects.sort((a, b) => a[1].localeCompare(b[1], 'ar')), subjectStage, years: [...new Set(rows.map(r => r.exam.year).filter(Boolean))].sort((a, b) => b - a) };
 }
+const nz = t => String(t || '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase();
 export function applyFilters(rows, f = {}) {
-  return rows.filter(r => (!f.stage || r.stageId === f.stage) && (!f.subject || r.subjectId === f.subject) && (!f.year || String(r.exam.year) === String(f.year))
+  return rows.filter(r => (!f.text || String(f.text).trim().split(/\s+/).every(w => nz(`${r.exam.title} ${r.subjectName} ${r.stageName} ${r.exam.year || ''}`).includes(nz(w)))) && (!f.stage || r.stageId === f.stage) && (!f.subject || r.subjectId === f.subject) && (!f.year || String(r.exam.year) === String(f.year))
     && (f.term === undefined || f.term === '' || String(r.exam.term ?? 0) === String(f.term)) && (!f.solved || httpsOk(r.exam.solution_url)) && (!f.practice || (Array.isArray(r.exam.questions) && r.exam.questions.length > 0)));
 }
 // أسئلة صالحة فقط: اختيار من متعدد (إجابة رقمية ضمن الخيارات) أو صح/خطأ أو كتابي بإجابة نموذجية؛ بمعرّفات مسبوقة بـ exam- فلا تتصادم مع معرّفات الاختبارات
