@@ -426390,6 +426390,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-swex2-req",
+      "lessonId": "les-swex2-req",
+      "topicId": "top-swe-adv2",
+      "subjectId": "subj-se-comp",
+      "title": "اختبار: المتطلبات وقصص المستخدم",
+      "questions": [
+        {
+          "id": "swex2670-req-1",
+          "type": "mcq",
+          "body": "20 - 12 =",
+          "choices": [
+            "8",
+            "32",
+            "12",
+            "240"
+          ],
+          "answer": 0,
+          "explain": "غير وظيفية.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-req-2",
+          "type": "mcq",
+          "body": "3 - 2 =",
+          "choices": [
+            "5",
+            "1",
+            "6",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "تجاوز. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-req-3",
+          "type": "mcq",
+          "body": "قصة المستخدم تذكر:",
+          "choices": [
+            "الشيفرة",
+            "الألوان",
+            "الدور والهدف والفائدة",
+            "السعر"
+          ],
+          "answer": 2,
+          "explain": "صيغة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-req-4",
+          "type": "mcq",
+          "body": "متطلب غير وظيفي:",
+          "choices": [
+            "زر الدخول",
+            "حقل الاسم",
+            "قائمة",
+            "الأداء"
+          ],
+          "answer": 3,
+          "explain": "خصائص. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-req-5",
+          "type": "mcq",
+          "body": "المتطلب الجيد:",
+          "choices": [
+            "قابل للقياس",
+            "غامض",
+            "مخفي",
+            "متضارب"
+          ],
+          "answer": 0,
+          "explain": "جودة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-req-6",
+          "type": "tf",
+          "body": "معايير القبول تحدد اكتمال القصة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-req-7",
+          "type": "tf",
+          "body": "عبارة النظام سريع متطلب قابل للقياس.",
+          "answer": false,
+          "explain": "غامضة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-req-8",
+          "type": "tf",
+          "body": "الأداء متطلب غير وظيفي.",
+          "answer": true,
+          "explain": "تصنيف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-req-9",
+          "type": "tf",
+          "body": "أصحاب المصلحة لا يؤثرون في المتطلبات.",
+          "answer": false,
+          "explain": "يؤثرون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-swex2-design",
+      "lessonId": "les-swex2-design",
+      "topicId": "top-swe-adv2",
+      "subjectId": "subj-se-comp",
+      "title": "اختبار: مبادئ التصميم وUML",
+      "questions": [
+        {
+          "id": "swex2670-design-1",
+          "type": "mcq",
+          "body": "5 × 2 ÷ 2 =",
+          "choices": [
+            "10",
+            "5",
+            "7",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "علاقات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-design-2",
+          "type": "mcq",
+          "body": "تقسيم 3 مسؤوليات إلى أصناف:",
+          "choices": [
+            "1",
+            "6",
+            "3",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "مسؤولية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-design-3",
+          "type": "mcq",
+          "body": "نريد اقترانًا:",
+          "choices": [
+            "مرتفعًا جدًا",
+            "معدومًا فقط",
+            "عشوائيًا",
+            "منخفضًا"
+          ],
+          "answer": 3,
+          "explain": "جودة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-design-4",
+          "type": "mcq",
+          "body": "مخطط التتابع يبين:",
+          "choices": [
+            "تبادل الرسائل بالزمن",
+            "الألوان",
+            "الأسعار",
+            "الملفات"
+          ],
+          "answer": 0,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-design-5",
+          "type": "mcq",
+          "body": "مبدأ المسؤولية الواحدة:",
+          "choices": [
+            "كل شيء في صنف",
+            "سبب واحد للتغيير",
+            "لا أصناف",
+            "صنف بلا وظائف"
+          ],
+          "answer": 1,
+          "explain": "SOLID. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-design-6",
+          "type": "tf",
+          "body": "الاقتران المنخفض أفضل.",
+          "answer": true,
+          "explain": "صيانة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-design-7",
+          "type": "tf",
+          "body": "الصنف الجيد يحوي كل وظائف النظام.",
+          "answer": false,
+          "explain": "مسؤولية واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-design-8",
+          "type": "tf",
+          "body": "UML لغة نمذجة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-design-9",
+          "type": "tf",
+          "body": "الترابط المنخفض داخل الوحدة مطلوب.",
+          "answer": false,
+          "explain": "نريده عاليًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-swex2-test",
+      "lessonId": "les-swex2-test",
+      "topicId": "top-swe-adv2",
+      "subjectId": "subj-se-comp",
+      "title": "اختبار: مستويات الاختبار والتغطية",
+      "questions": [
+        {
+          "id": "swex2670-test-1",
+          "type": "mcq",
+          "body": "80 ÷ 100 =",
+          "choices": [
+            "8",
+            "0.08",
+            "0.8",
+            "1.8"
+          ],
+          "answer": 2,
+          "explain": "تغطية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-test-2",
+          "type": "mcq",
+          "body": "36 ÷ 40 =",
+          "choices": [
+            "0.36",
+            "3.6",
+            "0.4",
+            "0.9"
+          ],
+          "answer": 3,
+          "explain": "نجاح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-test-3",
+          "type": "mcq",
+          "body": "اختبار الوحدة يفحص:",
+          "choices": [
+            "جزءًا صغيرًا",
+            "النظام كله",
+            "الشاشة",
+            "الشبكة"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-test-4",
+          "type": "mcq",
+          "body": "الصندوق الأسود يعتمد على:",
+          "choices": [
+            "الشيفرة الداخلية",
+            "المدخلات والمخرجات",
+            "اللون",
+            "الاسم"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-test-5",
+          "type": "mcq",
+          "body": "اختبار الانحدار يعاد:",
+          "choices": [
+            "مرة واحدة",
+            "أبدًا",
+            "بعد التغييرات",
+            "قبل الكتابة"
+          ],
+          "answer": 2,
+          "explain": "غرضه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-test-6",
+          "type": "tf",
+          "body": "التغطية العالية تضمن غياب الأخطاء.",
+          "answer": false,
+          "explain": "لا تضمن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-test-7",
+          "type": "tf",
+          "body": "اختبارات الوحدة تفحص أجزاء صغيرة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-test-8",
+          "type": "tf",
+          "body": "أتمتة اختبارات الانحدار مفيدة.",
+          "answer": true,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-test-9",
+          "type": "tf",
+          "body": "الصندوق الأبيض لا يرى الشيفرة.",
+          "answer": false,
+          "explain": "يراها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-swex2-process",
+      "lessonId": "les-swex2-process",
+      "topicId": "top-swe-adv2",
+      "subjectId": "subj-se-comp",
+      "title": "اختبار: نماذج العملية: الشلال والرشيقة",
+      "questions": [
+        {
+          "id": "swex2670-process-1",
+          "type": "mcq",
+          "body": "6 × 2 =",
+          "choices": [
+            "8",
+            "62",
+            "4",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "أسابيع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-process-2",
+          "type": "mcq",
+          "body": "12 - 2 =",
+          "choices": [
+            "10",
+            "14",
+            "6",
+            "24"
+          ],
+          "answer": 0,
+          "explain": "توفير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-process-3",
+          "type": "mcq",
+          "body": "الشلال مناسب لـ:",
+          "choices": [
+            "تغيير مستمر",
+            "متطلبات ثابتة",
+            "لا مشروع",
+            "تجارب"
+          ],
+          "answer": 1,
+          "explain": "ملاءمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-process-4",
+          "type": "mcq",
+          "body": "الرشيقة تسلم:",
+          "choices": [
+            "نسخة واحدة في النهاية",
+            "لا شيء",
+            "نسخًا صغيرة متكررة",
+            "تقارير فقط"
+          ],
+          "answer": 2,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-process-5",
+          "type": "mcq",
+          "body": "الاختيار يعتمد على:",
+          "choices": [
+            "لون الشعار",
+            "اسم الفريق",
+            "اليوم",
+            "طبيعة المشروع"
+          ],
+          "answer": 3,
+          "explain": "قرار. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-process-6",
+          "type": "tf",
+          "body": "الشلال مراحله متتابعة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-process-7",
+          "type": "tf",
+          "body": "الرشيقة لا تتقبل تغيير المتطلبات.",
+          "answer": false,
+          "explain": "تتقبله. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-process-8",
+          "type": "tf",
+          "body": "الدورات القصيرة تكشف المشكلات مبكرًا.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-process-9",
+          "type": "tf",
+          "body": "نموذج واحد يناسب كل المشاريع.",
+          "answer": false,
+          "explain": "يختلف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-swex2-metric",
+      "lessonId": "les-swex2-metric",
+      "topicId": "top-swe-adv2",
+      "subjectId": "subj-se-comp",
+      "title": "اختبار: مقاييس الجودة وتعقيد الشيفرة",
+      "questions": [
+        {
+          "id": "swex2670-metric-1",
+          "type": "mcq",
+          "body": "9 - 7 + 2 =",
+          "choices": [
+            "4",
+            "18",
+            "0",
+            "14"
+          ],
+          "answer": 0,
+          "explain": "تعقيد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-metric-2",
+          "type": "mcq",
+          "body": "12 ÷ 4 =",
+          "choices": [
+            "8",
+            "3",
+            "48",
+            "16"
+          ],
+          "answer": 1,
+          "explain": "كثافة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-metric-3",
+          "type": "mcq",
+          "body": "التعقيد العالي يعني:",
+          "choices": [
+            "سهولة أكبر",
+            "لا أثر",
+            "صعوبة أكبر",
+            "سرعة أعلى دائمًا"
+          ],
+          "answer": 2,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-metric-4",
+          "type": "mcq",
+          "body": "V = E - N + 2P يقيس:",
+          "choices": [
+            "حجم الملف",
+            "سرعة الشبكة",
+            "الألوان",
+            "المسارات المستقلة"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-metric-5",
+          "type": "mcq",
+          "body": "نقلل التعقيد بـ:",
+          "choices": [
+            "تبسيط الشيفرة",
+            "نسخها",
+            "حذف الاختبارات",
+            "تعقيدها"
+          ],
+          "answer": 0,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-metric-6",
+          "type": "tf",
+          "body": "التعقيد الدوري يعد المسارات المستقلة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-metric-7",
+          "type": "tf",
+          "body": "عدد الأسطر وحده يقيس الجودة كلها.",
+          "answer": false,
+          "explain": "لا يكفي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-metric-8",
+          "type": "tf",
+          "body": "كثافة العيوب عيوب لكل ألف سطر.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "swex2670-metric-9",
+          "type": "tf",
+          "body": "التعقيد العالي يسهل الصيانة.",
+          "answer": false,
+          "explain": "يصعبها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
