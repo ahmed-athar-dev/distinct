@@ -421506,6 +421506,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-gdvx2-sprite",
+      "lessonId": "les-gdvx2-sprite",
+      "topicId": "top-gdv-adv2",
+      "subjectId": "subj-cs-gamedev",
+      "title": "اختبار: الرسومات ثنائية الأبعاد والرسوم المتحركة",
+      "questions": [
+        {
+          "id": "gdvx2664-sprite-1",
+          "type": "mcq",
+          "body": "8 ÷ 12 ≈",
+          "choices": [
+            "0.67",
+            "1.5",
+            "96",
+            "0.12"
+          ],
+          "answer": 0,
+          "explain": "ثوان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-sprite-2",
+          "type": "mcq",
+          "body": "128 × 8 =",
+          "choices": [
+            "136",
+            "1024",
+            "512",
+            "1280"
+          ],
+          "answer": 1,
+          "explain": "عرض. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-sprite-3",
+          "type": "mcq",
+          "body": "ورقة العفاريت تجمع:",
+          "choices": [
+            "أصواتًا",
+            "أكوادًا فقط",
+            "إطارات حركة",
+            "شبكات"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-sprite-4",
+          "type": "mcq",
+          "body": "الرسم المتحرك يعرض:",
+          "choices": [
+            "صورة واحدة",
+            "نصًا",
+            "ملفًا",
+            "إطارات متتابعة"
+          ],
+          "answer": 3,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-sprite-5",
+          "type": "mcq",
+          "body": "FPS تعني:",
+          "choices": [
+            "إطارات في الثانية",
+            "ملفات في الثانية",
+            "أحرف",
+            "ألوان"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-sprite-6",
+          "type": "tf",
+          "body": "العفريت صورة ثنائية الأبعاد.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-sprite-7",
+          "type": "tf",
+          "body": "الحركة تتم بعرض صورة واحدة فقط.",
+          "answer": false,
+          "explain": "إطارات متتابعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-sprite-8",
+          "type": "tf",
+          "body": "ورقة العفاريت تقلل عمليات التحميل.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-sprite-9",
+          "type": "tf",
+          "body": "12 إطارًا في الثانية تعني إطارًا كل 12 ثانية.",
+          "answer": false,
+          "explain": "12 كل ثانية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gdvx2-input",
+      "lessonId": "les-gdvx2-input",
+      "topicId": "top-gdv-adv2",
+      "subjectId": "subj-cs-gamedev",
+      "title": "اختبار: معالجة المدخلات",
+      "questions": [
+        {
+          "id": "gdvx2664-input-1",
+          "type": "mcq",
+          "body": "60 × 10 =",
+          "choices": [
+            "70",
+            "600",
+            "6",
+            "160"
+          ],
+          "answer": 1,
+          "explain": "قراءات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-input-2",
+          "type": "mcq",
+          "body": "هل 0.1 أقل من 0.15؟",
+          "choices": [
+            "لا",
+            "مساوٍ",
+            "نعم",
+            "لا يمكن"
+          ],
+          "answer": 2,
+          "explain": "مقبولة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-input-3",
+          "type": "mcq",
+          "body": "تحويل المدخلات إلى أفعال يسهل:",
+          "choices": [
+            "حذف اللعبة",
+            "الطباعة",
+            "الصوت فقط",
+            "إعادة تعيين الأزرار"
+          ],
+          "answer": 3,
+          "explain": "مرونة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-input-4",
+          "type": "mcq",
+          "body": "تقرأ المدخلات:",
+          "choices": [
+            "كل إطار",
+            "مرة واحدة",
+            "عند الإغلاق",
+            "لا تقرأ"
+          ],
+          "answer": 0,
+          "explain": "حلقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-input-5",
+          "type": "mcq",
+          "body": "لحظة الضغط تسمى:",
+          "choices": [
+            "حالة الضغط",
+            "حدث الضغط",
+            "فعل مجرد",
+            "عفريت"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-input-6",
+          "type": "tf",
+          "body": "تقرأ المدخلات في كل إطار.",
+          "answer": true,
+          "explain": "حلقة اللعبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-input-7",
+          "type": "tf",
+          "body": "الربط الثابت بالأزرار أفضل من الأفعال المجردة.",
+          "answer": false,
+          "explain": "المجردة أفضل.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-input-8",
+          "type": "tf",
+          "body": "تحمل الضغطة المبكرة يحسن الإحساس.",
+          "answer": true,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-input-9",
+          "type": "tf",
+          "body": "حدث الضغط هو نفسه حالة الضغط.",
+          "answer": false,
+          "explain": "يختلفان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gdvx2-phys",
+      "lessonId": "les-gdvx2-phys",
+      "topicId": "top-gdv-adv2",
+      "subjectId": "subj-cs-gamedev",
+      "title": "اختبار: الفيزياء: السرعة والجاذبية",
+      "questions": [
+        {
+          "id": "gdvx2664-phys-1",
+          "type": "mcq",
+          "body": "100 + 200 × 0.5 =",
+          "choices": [
+            "150",
+            "300",
+            "200",
+            "100"
+          ],
+          "answer": 2,
+          "explain": "موضع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-phys-2",
+          "type": "mcq",
+          "body": "9.8 × 2 =",
+          "choices": [
+            "11.8",
+            "4.9",
+            "98",
+            "19.6"
+          ],
+          "answer": 3,
+          "explain": "سرعة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-phys-3",
+          "type": "mcq",
+          "body": "0.5 × 9.8 × 4 =",
+          "choices": [
+            "19.6",
+            "9.8",
+            "39.2",
+            "4.9"
+          ],
+          "answer": 0,
+          "explain": "مسافة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-phys-4",
+          "type": "mcq",
+          "body": "dt هو:",
+          "choices": [
+            "لون",
+            "زمن بين إطارين",
+            "ملف",
+            "صوت"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-phys-5",
+          "type": "mcq",
+          "body": "التسارع يغير:",
+          "choices": [
+            "الاسم",
+            "اللون",
+            "السرعة",
+            "الملف"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-phys-6",
+          "type": "tf",
+          "body": "الموضع الجديد = الموضع + السرعة × dt.",
+          "answer": true,
+          "explain": "معادلة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-phys-7",
+          "type": "tf",
+          "body": "الجاذبية تنقص السرعة نحو الأعلى دائمًا.",
+          "answer": false,
+          "explain": "تزيدها نحو الأسفل.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-phys-8",
+          "type": "tf",
+          "body": "استعمال dt يوحد الحركة على أجهزة مختلفة.",
+          "answer": true,
+          "explain": "فائدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-phys-9",
+          "type": "tf",
+          "body": "dt لا علاقة له بالزمن.",
+          "answer": false,
+          "explain": "هو زمن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gdvx2-state",
+      "lessonId": "les-gdvx2-state",
+      "topicId": "top-gdv-adv2",
+      "subjectId": "subj-cs-gamedev",
+      "title": "اختبار: آلة الحالات وإدارة المشاهد",
+      "questions": [
+        {
+          "id": "gdvx2664-state-1",
+          "type": "mcq",
+          "body": "4 × 2 =",
+          "choices": [
+            "6",
+            "16",
+            "2",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "انتقالات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-state-2",
+          "type": "mcq",
+          "body": "4 × 6 =",
+          "choices": [
+            "24",
+            "10",
+            "46",
+            "64"
+          ],
+          "answer": 0,
+          "explain": "إطارات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-state-3",
+          "type": "mcq",
+          "body": "آلة الحالات تعني:",
+          "choices": [
+            "كل الحالات معًا",
+            "حالة واحدة في كل لحظة",
+            "لا حالات",
+            "صورة"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-state-4",
+          "type": "mcq",
+          "body": "الانتقال يحدث بـ:",
+          "choices": [
+            "لون",
+            "صوت فقط",
+            "حدث",
+            "طباعة"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-state-5",
+          "type": "mcq",
+          "body": "لحفظ التقدم نخزن:",
+          "choices": [
+            "الشاشة فقط",
+            "الأزرار",
+            "الصوت",
+            "الحالة في ملف"
+          ],
+          "answer": 3,
+          "explain": "تسلسل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-state-6",
+          "type": "tf",
+          "body": "الكائن يكون في حالة واحدة في اللحظة.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-state-7",
+          "type": "tf",
+          "body": "آلة الحالات تصعب تتبع الأخطاء.",
+          "answer": false,
+          "explain": "تسهله. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-state-8",
+          "type": "tf",
+          "body": "القائمة والإيقاف حالتان للعبة.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-state-9",
+          "type": "tf",
+          "body": "المشاهد لا تدار بحالات.",
+          "answer": false,
+          "explain": "يمكن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gdvx2-ai",
+      "lessonId": "les-gdvx2-ai",
+      "topicId": "top-gdv-adv2",
+      "subjectId": "subj-cs-gamedev",
+      "title": "اختبار: الذكاء الاصطناعي والبحث عن المسار",
+      "questions": [
+        {
+          "id": "gdvx2664-ai-1",
+          "type": "mcq",
+          "body": "5 + 3 =",
+          "choices": [
+            "8",
+            "2",
+            "15",
+            "53"
+          ],
+          "answer": 0,
+          "explain": "f. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-ai-2",
+          "type": "mcq",
+          "body": "min(8, 11) =",
+          "choices": [
+            "11",
+            "8",
+            "3",
+            "19"
+          ],
+          "answer": 1,
+          "explain": "الأصغر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-ai-3",
+          "type": "mcq",
+          "body": "A* تبحث عن:",
+          "choices": [
+            "أجمل لون",
+            "أسرع صوت",
+            "أقصر مسار",
+            "أكبر ملف"
+          ],
+          "answer": 2,
+          "explain": "هدف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-ai-4",
+          "type": "mcq",
+          "body": "h هو:",
+          "choices": [
+            "المقطوع",
+            "اللون",
+            "الاسم",
+            "تقدير المتبقي"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-ai-5",
+          "type": "mcq",
+          "body": "الذكاء الجيد في الألعاب:",
+          "choices": [
+            "ممتع ومتوازن",
+            "مستحيل دائمًا",
+            "عشوائي فقط",
+            "غير موجود"
+          ],
+          "answer": 0,
+          "explain": "تصميم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-ai-6",
+          "type": "tf",
+          "body": "f = g + h في A*.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-ai-7",
+          "type": "tf",
+          "body": "A* تبحث في كل الاتجاهات بالتساوي دائمًا.",
+          "answer": false,
+          "explain": "توجه بـ h.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-ai-8",
+          "type": "tf",
+          "body": "نختار الخلية ذات f الأصغر.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gdvx2664-ai-9",
+          "type": "tf",
+          "body": "الذكاء الأفضل هو الذي لا يهزم أبدًا.",
+          "answer": false,
+          "explain": "التوازن أهم.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
