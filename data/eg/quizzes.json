@@ -350656,6 +350656,782 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g10-mtf-p3-e427",
+      "lessonId": "eg-les-g10-mtf-p3",
+      "topicId": "eg-top-g10-mtf-prop",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Le theoreme de Thales generalise, sa reciproque et leurs applications",
+      "questions": [
+        {
+          "id": "e427-p3q1",
+          "type": "mcq",
+          "body": "Si DE est parallele a BC dans le triangle ABC, alors :",
+          "choices": [
+            "AD/DB = AE/EC",
+            "AD = AE",
+            "DB = EC toujours",
+            "BC = DE"
+          ],
+          "answer": 0,
+          "explain": "Le theoreme de Thales.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-p3q2",
+          "type": "mcq",
+          "body": "La reciproque de Thales sert a prouver :",
+          "choices": [
+            "l aire du triangle",
+            "l egalite des angles",
+            "la perpendicularite",
+            "le parallelisme d une droite avec un cote"
+          ],
+          "answer": 3,
+          "explain": "La reciproque.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-p3q3",
+          "type": "mcq",
+          "body": "Le segment des milieux est egal a :",
+          "choices": [
+            "le tiers du troisieme cote",
+            "le double du troisieme cote",
+            "le troisieme cote entier",
+            "la moitie du troisieme cote"
+          ],
+          "answer": 3,
+          "explain": "Le segment des milieux.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-p3q4",
+          "type": "mcq",
+          "body": "Si AD/DB = AE/EC dans le triangle ABC, alors DE est :",
+          "choices": [
+            "parallele a BC",
+            "la mediane",
+            "egale a BC",
+            "perpendiculaire a BC"
+          ],
+          "answer": 0,
+          "explain": "Application de la reciproque.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-p3q5",
+          "type": "tf",
+          "body": "La reciproque de Thales permet de prouver le parallelisme sans mesurer les angles.",
+          "answer": true,
+          "explain": "On verifie l egalite des rapports de segments.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-p3q6",
+          "type": "tf",
+          "body": "Le segment des milieux est parallele au troisieme cote du triangle.",
+          "answer": true,
+          "explain": "C est une consequence directe du theoreme de Thales.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-p3q7",
+          "type": "written",
+          "body": "Dans le triangle ABC, AD = 4, DB = 8, AE = 3; calcule EC pour que DE soit parallele a BC.",
+          "modelAnswer": "On applique AD/DB = AE/EC, donc 4/8 = 3/EC, d ou EC = 8 x 3 / 4 = 6.",
+          "explain": "Calcul avec Thales.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-p3q8",
+          "type": "written",
+          "body": "Enonce et applique le cas du segment des milieux avec BC = 18.",
+          "modelAnswer": "Le segment joignant les milieux de deux cotes est parallele au troisieme cote et egal a sa moitie; donc DE = 18/2 = 9.",
+          "explain": "Le segment des milieux.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mf-r7-e427",
+      "lessonId": "eg-les-g10-mf-r7",
+      "topicId": "eg-top-g10-mf-alg",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: La fonction du second degre: representation graphique, sommet et extremum",
+      "questions": [
+        {
+          "id": "e427-r7q1",
+          "type": "mcq",
+          "body": "Si a est positif, la parabole est tournee :",
+          "choices": [
+            "vers la gauche",
+            "vers le bas et la fonction a un maximum",
+            "vers le haut et la fonction a un minimum",
+            "vers la droite"
+          ],
+          "answer": 2,
+          "explain": "Le sens de la parabole.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r7q2",
+          "type": "mcq",
+          "body": "L abscisse du sommet de f(x) = ax^2 + bx + c est :",
+          "choices": [
+            "b/2a",
+            "-c/a",
+            "-b/2a",
+            "-b/a"
+          ],
+          "answer": 2,
+          "explain": "L abscisse du sommet.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r7q3",
+          "type": "mcq",
+          "body": "Si le discriminant est positif, la fonction entre ses racines est :",
+          "choices": [
+            "constante",
+            "nulle partout",
+            "du signe oppose a a",
+            "du signe de a"
+          ],
+          "answer": 2,
+          "explain": "La regle des signes.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r7q4",
+          "type": "mcq",
+          "body": "La forme canonique de x^2 - 4x + 3 est :",
+          "choices": [
+            "(x - 1)^2 - 2",
+            "(x - 2)^2 - 1",
+            "(x + 2)^2 + 1",
+            "(x - 2)^2 + 1"
+          ],
+          "answer": 1,
+          "explain": "Completion du carre.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r7q5",
+          "type": "tf",
+          "body": "Si a est negatif, la fonction du second degre admet un maximum.",
+          "answer": true,
+          "explain": "La parabole est tournee vers le bas.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r7q6",
+          "type": "tf",
+          "body": "Quand le discriminant est negatif, la fonction change de signe.",
+          "answer": false,
+          "explain": "Elle garde le signe de a partout car elle ne s annule pas.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r7q7",
+          "type": "written",
+          "body": "Determine le sommet de f(x) = -x^2 + 6x - 5 et la nature de l extremum.",
+          "modelAnswer": "L abscisse du sommet est -6/(-2) = 3 et f(3) = -9 + 18 - 5 = 4; comme a est negatif, la fonction admet un maximum egal a 4 au point (3, 4).",
+          "explain": "Etude du sommet.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r7q8",
+          "type": "written",
+          "body": "Montre que le rectangle d aire maximale a perimetre 40 est un carre.",
+          "modelAnswer": "L aire est A(x) = x(20 - x) = -x^2 + 20x; le maximum est atteint en x = -20/(-2) = 10, et alors l autre cote vaut aussi 10: c est un carre d aire 100.",
+          "explain": "Optimisation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mf-r8-e427",
+      "lessonId": "eg-les-g10-mf-r8",
+      "topicId": "eg-top-g10-mf-sim",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Les applications de la similitude: echelles, hauteurs inaccessibles et rapport des aires",
+      "questions": [
+        {
+          "id": "e427-r8q1",
+          "type": "mcq",
+          "body": "Si le rapport de similitude est k, le rapport des aires est :",
+          "choices": [
+            "la racine de k",
+            "k^2",
+            "k",
+            "2k"
+          ],
+          "answer": 1,
+          "explain": "Le rapport des aires.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r8q2",
+          "type": "mcq",
+          "body": "Sur une carte au 1/1000, un centimetre represente :",
+          "choices": [
+            "un kilometre",
+            "cent metres",
+            "un metre",
+            "dix metres"
+          ],
+          "answer": 3,
+          "explain": "Les echelles.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r8q3",
+          "type": "mcq",
+          "body": "Pour mesurer une hauteur inaccessible par les ombres on utilise :",
+          "choices": [
+            "les probabilites",
+            "la similitude des triangles",
+            "le theoreme de Pythagore seul",
+            "les nombres complexes"
+          ],
+          "answer": 1,
+          "explain": "La methode de Thales.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r8q4",
+          "type": "mcq",
+          "body": "Deux triangles semblables ont des aires dans le rapport 25; leur rapport de similitude est :",
+          "choices": [
+            "25",
+            "625",
+            "12,5",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "L application inverse.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r8q5",
+          "type": "tf",
+          "body": "Le rapport des aires de deux figures semblables egale le rapport de similitude.",
+          "answer": false,
+          "explain": "Le rapport des aires est le carre du rapport de similitude.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r8q6",
+          "type": "tf",
+          "body": "Les rayons du soleil permettent la methode des ombres car ils sont paralleles.",
+          "answer": true,
+          "explain": "Le parallelisme cree des triangles semblables.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r8q7",
+          "type": "written",
+          "body": "Une distance de 4,5 cm sur une carte au 1/50000: calcule la distance reelle.",
+          "modelAnswer": "4,5 x 50000 = 225000 cm = 2,25 km.",
+          "explain": "Calcul d echelle.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r8q8",
+          "type": "written",
+          "body": "Explique comment Thales mesura la hauteur de la pyramide.",
+          "modelAnswer": "Il planta un piquet vertical et compara les ombres: le piquet et son ombre forment un triangle semblable a celui de la pyramide et de son ombre, d ou la hauteur par proportionnalite.",
+          "explain": "La methode de Thales.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mf-r9-e427",
+      "lessonId": "eg-les-g10-mf-r9",
+      "topicId": "eg-top-g10-mf-trig",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: La resolution des triangles rectangles: angles d elevation et de depression et applications",
+      "questions": [
+        {
+          "id": "e427-r9q1",
+          "type": "mcq",
+          "body": "Le sinus d un angle aigu dans un triangle rectangle est :",
+          "choices": [
+            "oppose/hypotenuse",
+            "hypotenuse/oppose",
+            "adjacent/hypotenuse",
+            "oppose/adjacent"
+          ],
+          "answer": 0,
+          "explain": "Les rapports trigonometriques.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r9q2",
+          "type": "mcq",
+          "body": "L angle entre l horizontale et la ligne de visée vers le bas est l angle de :",
+          "choices": [
+            "sommet",
+            "elevation",
+            "vue",
+            "depression"
+          ],
+          "answer": 3,
+          "explain": "Elevation et depression.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r9q3",
+          "type": "mcq",
+          "body": "La valeur de tan(45) est :",
+          "choices": [
+            "1/2",
+            "1",
+            "racine de 3",
+            "racine de 2 sur 2"
+          ],
+          "answer": 1,
+          "explain": "Les valeurs remarquables.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r9q4",
+          "type": "mcq",
+          "body": "Pour trouver le cote oppose connaissant le cote adjacent et l angle, on utilise :",
+          "choices": [
+            "Pythagore seul",
+            "la tangente",
+            "le cosinus",
+            "le sinus"
+          ],
+          "answer": 1,
+          "explain": "Choisir le rapport.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r9q5",
+          "type": "tf",
+          "body": "L angle d elevation et l angle de depression entre les memes horizontales paralleles sont egaux.",
+          "answer": true,
+          "explain": "Ce sont des angles alternes-internes.",
+          "difficulty": 1
+        },
+        {
+          "id": "e427-r9q6",
+          "type": "tf",
+          "body": "Le cosinus est le rapport du cote oppose a l hypotenuse.",
+          "answer": false,
+          "explain": "Le cosinus est le rapport du cote adjacent a l hypotenuse.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r9q7",
+          "type": "written",
+          "body": "Un phare de 40 m voit un bateau sous un angle de depression de 45 degres; calcule la distance du bateau.",
+          "modelAnswer": "La distance = 40 / tan(45) = 40 / 1 = 40 m.",
+          "explain": "Application de la tangente.",
+          "difficulty": 2
+        },
+        {
+          "id": "e427-r9q8",
+          "type": "written",
+          "body": "Une echelle fait un angle de 60 degres avec le sol et atteint 5 m de hauteur; calcule sa longueur.",
+          "modelAnswer": "La longueur = 5 / sin(60) = 5 / (racine de 3 / 2) = 10/racine de 3 environ 5,77 m.",
+          "explain": "Application du sinus.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-mte-p3-e428",
+      "lessonId": "eg-les-g10-mte-p3",
+      "topicId": "eg-top-g10-mte-prop",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: The generalized Thales theorem, its converse and their applications",
+      "questions": [
+        {
+          "id": "e428-p3q1",
+          "type": "mcq",
+          "body": "If DE is parallel to BC in triangle ABC, then :",
+          "choices": [
+            "AD/DB = AE/EC",
+            "AD = AE",
+            "BC = DE",
+            "DB = EC always"
+          ],
+          "answer": 0,
+          "explain": "Thales theorem.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-p3q2",
+          "type": "mcq",
+          "body": "The converse of Thales theorem is used to prove :",
+          "choices": [
+            "that angles are equal",
+            "that a line is parallel to a side",
+            "perpendicularity",
+            "the area of the triangle"
+          ],
+          "answer": 1,
+          "explain": "The converse.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-p3q3",
+          "type": "mcq",
+          "body": "The midsegment equals :",
+          "choices": [
+            "the whole third side",
+            "half the third side",
+            "one third of the third side",
+            "twice the third side"
+          ],
+          "answer": 1,
+          "explain": "The midsegment.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-p3q4",
+          "type": "mcq",
+          "body": "If AD/DB = AE/EC in triangle ABC, then DE is :",
+          "choices": [
+            "the median",
+            "parallel to BC",
+            "equal to BC",
+            "perpendicular to BC"
+          ],
+          "answer": 1,
+          "explain": "Applying the converse.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-p3q5",
+          "type": "tf",
+          "body": "The converse of Thales theorem proves parallelism without measuring angles.",
+          "answer": true,
+          "explain": "We check the equality of segment ratios.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-p3q6",
+          "type": "tf",
+          "body": "The midsegment is parallel to the third side of the triangle.",
+          "answer": true,
+          "explain": "It follows directly from Thales theorem.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-p3q7",
+          "type": "written",
+          "body": "In triangle ABC, AD = 4, DB = 8, AE = 3; find EC so that DE is parallel to BC.",
+          "modelAnswer": "Apply AD/DB = AE/EC, so 4/8 = 3/EC, hence EC = 8 x 3 / 4 = 6.",
+          "explain": "Computing with Thales.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-p3q8",
+          "type": "written",
+          "body": "State the midsegment property and apply it with BC = 18.",
+          "modelAnswer": "The segment joining the midpoints of two sides is parallel to the third side and equals its half; so DE = 18/2 = 9.",
+          "explain": "The midsegment.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-me-g7-e428",
+      "lessonId": "eg-les-g10-me-g7",
+      "topicId": "eg-top-g10-me-alg",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: The quadratic function: graph, vertex and extremum",
+      "questions": [
+        {
+          "id": "e428-g7q1",
+          "type": "mcq",
+          "body": "If a is positive, the parabola opens :",
+          "choices": [
+            "to the left",
+            "downward and the function has a maximum",
+            "to the right",
+            "upward and the function has a minimum"
+          ],
+          "answer": 3,
+          "explain": "The opening direction.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g7q2",
+          "type": "mcq",
+          "body": "The x-coordinate of the vertex of f(x) = ax^2 + bx + c is :",
+          "choices": [
+            "-b/a",
+            "-b/2a",
+            "-c/a",
+            "b/2a"
+          ],
+          "answer": 1,
+          "explain": "The vertex كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g7q3",
+          "type": "mcq",
+          "body": "If the discriminant is positive, the function between its roots is :",
+          "choices": [
+            "same sign as a",
+            "opposite in sign to a",
+            "constant",
+            "zero everywhere"
+          ],
+          "answer": 1,
+          "explain": "The sign rule.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g7q4",
+          "type": "mcq",
+          "body": "The vertex form of x^2 - 4x + 3 is :",
+          "choices": [
+            "(x - 1)^2 - 2",
+            "(x - 2)^2 + 1",
+            "(x + 2)^2 + 1",
+            "(x - 2)^2 - 1"
+          ],
+          "answer": 3,
+          "explain": "Completing the square.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g7q5",
+          "type": "tf",
+          "body": "If a is negative, the quadratic function has a maximum.",
+          "answer": true,
+          "explain": "The parabola opens downward.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g7q6",
+          "type": "tf",
+          "body": "When the discriminant is negative, the function changes sign.",
+          "answer": false,
+          "explain": "It keeps the sign of a everywhere because it never vanishes.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g7q7",
+          "type": "written",
+          "body": "Find the vertex of f(x) = -x^2 + 6x - 5 and the nature of the extremum.",
+          "modelAnswer": "The x-coordinate is -6/(-2) = 3 and f(3) = -9 + 18 - 5 = 4; since a is negative, the function has a maximum of 4 at the point (3, 4).",
+          "explain": "Studying the vertex.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g7q8",
+          "type": "written",
+          "body": "Show that the rectangle of maximum area with perimeter 40 is a square.",
+          "modelAnswer": "The area is A(x) = x(20 - x) = -x^2 + 20x; the maximum is at x = -20/(-2) = 10, and the other side is also 10: it is a square with area 100.",
+          "explain": "Optimization.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-me-g8-e428",
+      "lessonId": "eg-les-g10-me-g8",
+      "topicId": "eg-top-g10-me-sim",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Applications of similarity: scales, inaccessible heights and the ratio of areas",
+      "questions": [
+        {
+          "id": "e428-g8q1",
+          "type": "mcq",
+          "body": "If the ratio of similarity is k, the ratio of areas is :",
+          "choices": [
+            "the square root of k",
+            "k^2",
+            "k",
+            "2k"
+          ],
+          "answer": 1,
+          "explain": "The ratio of areas.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g8q2",
+          "type": "mcq",
+          "body": "On a 1/1000 map, one centimetre represents :",
+          "choices": [
+            "one metre",
+            "one kilometre",
+            "one hundred metres",
+            "ten metres"
+          ],
+          "answer": 3,
+          "explain": "Scales كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g8q3",
+          "type": "mcq",
+          "body": "To measure an inaccessible height with shadows we use :",
+          "choices": [
+            "complex numbers",
+            "probability",
+            "similarity of triangles",
+            "Pythagoras theorem alone"
+          ],
+          "answer": 2,
+          "explain": "The Thales method.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g8q4",
+          "type": "mcq",
+          "body": "Two similar triangles have areas in the ratio 25; their ratio of similarity is :",
+          "choices": [
+            "25",
+            "12.5",
+            "625",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "The inverse application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g8q5",
+          "type": "tf",
+          "body": "The ratio of areas of two similar figures equals the ratio of similarity.",
+          "answer": false,
+          "explain": "The ratio of areas is the square of the ratio of similarity.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g8q6",
+          "type": "tf",
+          "body": "Sun rays allow the shadow method because they are parallel.",
+          "answer": true,
+          "explain": "Parallelism creates similar triangles.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g8q7",
+          "type": "written",
+          "body": "A distance of 4.5 cm on a 1/50000 map: find the real distance.",
+          "modelAnswer": "4.5 x 50000 = 225000 cm = 2.25 km.",
+          "explain": "Scale computation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g8q8",
+          "type": "written",
+          "body": "Explain how Thales measured the height of the pyramid.",
+          "modelAnswer": "He planted a vertical stick and compared the shadows: the stick and its shadow form a triangle similar to that of the pyramid and its shadow, hence the height by proportionality.",
+          "explain": "The Thales method.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-me-g9-e428",
+      "lessonId": "eg-les-g10-me-g9",
+      "topicId": "eg-top-g10-me-trig",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Solving right triangles: angles of elevation and depression with applications",
+      "questions": [
+        {
+          "id": "e428-g9q1",
+          "type": "mcq",
+          "body": "The sine of an acute angle in a right triangle is :",
+          "choices": [
+            "adjacent/hypotenuse",
+            "opposite/hypotenuse",
+            "opposite/adjacent",
+            "hypotenuse/opposite"
+          ],
+          "answer": 1,
+          "explain": "Trigonometric ratios.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g9q2",
+          "type": "mcq",
+          "body": "The angle between the horizontal and the line of sight downward is the angle of :",
+          "choices": [
+            "elevation",
+            "summit",
+            "depression",
+            "view"
+          ],
+          "answer": 2,
+          "explain": "Elevation and depression.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g9q3",
+          "type": "mcq",
+          "body": "The value of tan(45) is :",
+          "choices": [
+            "root 2 over 2",
+            "1/2",
+            "1",
+            "root 3"
+          ],
+          "answer": 2,
+          "explain": "Special values.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g9q4",
+          "type": "mcq",
+          "body": "To find the opposite side knowing the adjacent side and the angle, use :",
+          "choices": [
+            "Pythagoras alone",
+            "the cosine",
+            "the sine",
+            "the tangent"
+          ],
+          "answer": 3,
+          "explain": "Choosing the ratio.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g9q5",
+          "type": "tf",
+          "body": "The angles of elevation and depression between the same parallel horizontals are equal.",
+          "answer": true,
+          "explain": "They are alternate interior angles.",
+          "difficulty": 1
+        },
+        {
+          "id": "e428-g9q6",
+          "type": "tf",
+          "body": "The cosine is the ratio of the opposite side to the hypotenuse.",
+          "answer": false,
+          "explain": "The cosine is the ratio of the adjacent side to the hypotenuse.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g9q7",
+          "type": "written",
+          "body": "A 40 m lighthouse sees a boat at an angle of depression of 45 degrees; find the boat distance.",
+          "modelAnswer": "The distance = 40 / tan(45) = 40 / 1 = 40 m.",
+          "explain": "Applying the tangent.",
+          "difficulty": 2
+        },
+        {
+          "id": "e428-g9q8",
+          "type": "written",
+          "body": "A ladder makes 60 degrees with the ground and reaches 5 m high; find its length.",
+          "modelAnswer": "The length = 5 / sin(60) = 5 / (root 3 / 2) = 10/root 3, about 5.77 m.",
+          "explain": "Applying the sine.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

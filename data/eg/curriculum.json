@@ -49959,6 +49959,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-mte-p3",
+                      "title": "The generalized Thales theorem, its converse and their applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "This lesson deepens the theorems of proportionality in a triangle. The generalized Thales theorem: if two parallel lines cut two transversals, then the segments determined on the transversals are proportional; inside a triangle, a line parallel to one side divides the other two sides into proportional segments: in triangle ABC, if D is on AB and E is on AC and DE is parallel to BC, then AD/DB = AE/EC. The converse of the theorem: if a line divides two sides of a triangle into proportional segments, then it is parallel to the third side; this converse is a precious tool to prove parallelism without measuring angles: compute the two ratios and if they are equal, conclude parallelism. Numerical applications: in triangle ABC, D on AB with AD = 4 and DB = 8, and E on AC with AE = 3; for DE to be parallel to BC, we need EC such that 4/8 = 3/EC, so EC = 6; another application: finding an unknown length: if AD/AB = 1/3 and BC = 12, then DE = 4. The special case of the midsegment: the segment joining the midpoints of two sides of a triangle is parallel to the third side and equal to half of it; this follows directly from Thales because the ratios equal one; conversely, a line through the midpoint of one side and parallel to another side bisects the third side. Practical applications: measuring inaccessible heights with shadows and the parallelism of sun rays; dividing a segment into parts proportional to given lengths by geometric construction; maps and scales. Common mistakes: matching non-corresponding segments such as AD/AB with AE/AC carelessly; applying the converse after checking only one ratio instead of both. Strategy: identify the two cut sides and the third side, write the three corresponding ratios, then substitute the data. Exercise: in triangle ABC, D is the midpoint of AB and E is on AC with AE = 5 and EC = 5; prove DE is parallel to BC and find DE if BC = 18.",
+                      "points": [
+                        "Generalized Thales: two parallels cut transversals into proportional segments; in the triangle: AD/DB = AE/EC.",
+                        "The converse: proportional segments imply parallelism; a proof tool without angles.",
+                        "The midsegment: parallel to the third side and half of it; applications: heights by shadows, proportional division."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Thales theorem",
+                          "d": "two parallels determine proportional segments on two transversals"
+                        },
+                        {
+                          "t": "the converse",
+                          "d": "the reverse property: equal ratios imply parallelism"
+                        },
+                        {
+                          "t": "the midsegment",
+                          "d": "the segment joining two midpoints, parallel to the third side and half of it"
+                        }
+                      ],
+                      "examples": [
+                        "In triangle ABC, D and E are the midpoints of AB and AC; then DE is parallel to BC and DE = BC/2."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -50275,6 +50308,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-me-g7",
+                      "title": "The quadratic function: graph, vertex and extremum",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "This lesson deepens the study of the quadratic function f(x) = ax^2 + bx + c with a nonzero. Its graph is a parabola: if a is positive, the parabola opens upward and the function has a minimum; if a is negative, the parabola opens downward and the function has a maximum; the axis of symmetry is the vertical line x = -b/2a, and the vertex S has x-coordinate -b/2a and y-coordinate f(-b/2a); the vertex is the point where the function reaches its extremum: the least or greatest value of the function. The vertex form reveals the vertex: f(x) = a(x - h)^2 + k with h = -b/2a and k = f(h); it is obtained by completing the square: for f(x) = x^2 - 4x + 3, write (x - 2)^2 - 1, so the vertex is (2, -1) and the minimum is -1. The sign of the function: compute the discriminant delta = b^2 - 4ac; if delta is negative, the function keeps the sign of a everywhere; if delta is zero, the function vanishes once at the vertex and keeps the sign of a elsewhere; if delta is positive, the function vanishes at two roots and changes sign: it has the opposite sign of a between the roots and the sign of a outside. Intercepts: with the y-axis at (0, c); with the x-axis at the roots when they exist. Applications: optimization problems: maximizing an area or a profit, minimizing a cost; example: among all rectangles with perimeter 40, the one with maximum area is the square of side 10, because the area A(x) = x(20 - x) = -x^2 + 20x reaches its maximum at x = 10. Common mistakes: confusing the x and y coordinates of the vertex; forgetting that the sign of a decides the opening direction; applying the sign rule without checking the discriminant. Strategy: to study a quadratic function, compute the vertex and the discriminant, then deduce the sign table and the variations. Exercise: study f(x) = -x^2 + 6x - 5: vertex, extremum, roots and sign table.",
+                      "points": [
+                        "The parabola: a positive opens upward (minimum), a negative opens downward (maximum); axis x = -b/2a.",
+                        "The vertex form f(x) = a(x - h)^2 + k gives the vertex (h, k) and the extremum.",
+                        "The sign: delta negative keeps the sign of a; delta positive has the opposite sign between the roots; optimization applications."
+                      ],
+                      "terms": [
+                        {
+                          "t": "parabola",
+                          "d": "the graph of a quadratic function"
+                        },
+                        {
+                          "t": "vertex",
+                          "d": "the point of the parabola where the function reaches its extremum"
+                        },
+                        {
+                          "t": "vertex form",
+                          "d": "the writing a(x - h)^2 + k that reveals the vertex"
+                        }
+                      ],
+                      "examples": [
+                        "For f(x) = x^2 - 4x + 3 = (x - 2)^2 - 1, the vertex is (2, -1) and the minimum value is -1."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -50357,6 +50423,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-me-g8",
+                      "title": "Applications of similarity: scales, inaccessible heights and the ratio of areas",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "This lesson deepens the applications of similarity. The principle: two similar figures have equal corresponding angles and proportional corresponding lengths; the ratio of similarity k is the ratio of two corresponding lengths. Measuring inaccessible heights: since the sun rays are parallel, a vertical stick and its shadow form a triangle similar to the triangle formed by the tower and its shadow; if the stick is 2 m and its shadow 1.5 m, and the tower shadow is 12 m, then the tower height is 2 x 12 / 1.5 = 16 m; this method is attributed to Thales who measured the height of the pyramid. Scales: a map or a plan is a similar reduction of reality; the scale 1/1000 means one centimetre on the plan represents one thousand centimetres (ten metres) in reality; to go from the plan to reality, multiply by the denominator, and from reality to the plan, divide; example: a distance of 4.5 cm on a 1/50000 map represents 4.5 x 50000 = 225000 cm = 2.25 km. The ratio of areas: if the ratio of similarity of two figures is k, then the ratio of their areas is k^2; example: two similar triangles with ratio 3 have areas in the ratio 9; inverse application: if the ratio of areas is 25, the ratio of similarity is 5; attention: this rule concerns areas, not lengths. Applications in the circle: chords and tangents generate similar triangles that give metric relations between segments. Common mistakes: confusing the ratio of lengths with the ratio of areas (k and k^2); forgetting to convert units in scale problems. Strategy: in a similarity problem, first prove similarity by the angles, write the proportion with the corresponding sides in the right order, then compute. Exercise: a model car is at scale 1/24; the real length is 4.8 m; find the model length and the ratio between the roof areas of the model and the real car.",
+                      "points": [
+                        "Similarity: equal angles and proportional lengths; the ratio k links corresponding lengths.",
+                        "Inaccessible heights by shadows (Thales method); scales: plan x denominator = reality.",
+                        "Ratio of areas = k^2; inverse: area ratio 25 gives k = 5; watch the units."
+                      ],
+                      "terms": [
+                        {
+                          "t": "ratio of similarity",
+                          "d": "the ratio of two corresponding lengths in similar figures"
+                        },
+                        {
+                          "t": "scale",
+                          "d": "the ratio between a distance on the plan and the real distance"
+                        },
+                        {
+                          "t": "ratio of areas",
+                          "d": "the square of the ratio of similarity: k^2"
+                        }
+                      ],
+                      "examples": [
+                        "A 2 m stick casts a 1.5 m shadow and a tower casts a 12 m shadow; the tower height is 2 x 12 / 1.5 = 16 m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -50434,6 +50533,39 @@
                       ],
                       "examples": [
                         "To convert 60 degrees to radians: 60 x pi/180 = pi/3 radians."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-me-g9",
+                      "title": "Solving right triangles: angles of elevation and depression with applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "This lesson deepens the applications of trigonometry in the right triangle. Recall the ratios: in a right triangle, for an acute angle x: the sine is the ratio of the opposite side to the hypotenuse, the cosine is the ratio of the adjacent side to the hypotenuse, the tangent is the ratio of the opposite side to the adjacent side; the practical formula: required side = known side x suitable ratio. Solving a right triangle means finding its unknown sides and angles from two given elements including at least one side: if a side and an acute angle are known, choose the ratio that links the known to the required: to find the opposite side with the hypotenuse use the sine; with the adjacent side use the tangent; then complete with the Pythagorean theorem or the angle sum. The angle of elevation is the angle between the horizontal and the line of sight when the observer looks upward, for example at the top of a minaret; the angle of depression is the angle between the horizontal and the line of sight when the observer looks downward, for example at a boat from the top of a lighthouse; these two angles are equal when formed by the same parallel horizontals (alternate interior angles). Applications: finding the height of a minaret: from 50 m away, the angle of elevation of the top is 30 degrees; the height = 50 x tan(30) = 50 x 0.577, about 28.9 m; finding the distance of a boat from a 40 m lighthouse with an angle of depression of 45 degrees: the distance = 40 / tan(45) = 40 m; finding the length of a ladder leaning against a wall at 60 degrees with the ground to reach 5 m high: length = 5 / sin(60), about 5.77 m. Special values to memorize: sin(30) = 1/2, cos(30) = root 3 over 2, tan(30) = root 3 over 3; sin(45) = cos(45) = root 2 over 2, tan(45) = 1; sin(60) = root 3 over 2, cos(60) = 1/2, tan(60) = root 3. Common mistakes: confusing opposite and adjacent sides; forgetting that the angles of elevation and depression between two parallels are equal; choosing the wrong ratio. Strategy: draw the right triangle, mark the known and the required, choose the ratio that links them, then compute. Exercise: a plane flies at 9000 m altitude; the angle of depression of the airport is 30 degrees; find the horizontal distance between the plane and the airport.",
+                      "points": [
+                        "Ratios: sine = opposite/hypotenuse, cosine = adjacent/hypotenuse, tangent = opposite/adjacent; choose the ratio linking known and required.",
+                        "Angles of elevation (upward) and depression (downward); equal between parallel horizontals.",
+                        "Applications: height = distance x tan; special values of 30, 45, 60 degrees."
+                      ],
+                      "terms": [
+                        {
+                          "t": "angle of elevation",
+                          "d": "the angle between the horizontal and the line of sight upward"
+                        },
+                        {
+                          "t": "angle of depression",
+                          "d": "the angle between the horizontal and the line of sight downward"
+                        },
+                        {
+                          "t": "solving a triangle",
+                          "d": "finding its unknown sides and angles from the given data"
+                        }
+                      ],
+                      "examples": [
+                        "From 50 m away, the angle of elevation of the minaret top is 30 degrees; the height = 50 x tan(30), about 28.9 m."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -50884,6 +51016,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-mtf-p3",
+                      "title": "Le theoreme de Thales generalise, sa reciproque et leurs applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Ce cours approfondit les theoremes de la proportion dans le triangle. Le theoreme de Thales dans sa forme generale: si deux droites paralleles coupent deux secantes, alors les segments determines sur les secantes sont proportionnels; dans le triangle, une droite parallele a un cote partage les deux autres cotes en segments proportionnels: dans le triangle ABC, si D est sur AB et E est sur AC et DE est parallele a BC, alors AD/DB = AE/EC = DE/BC quand les segments sont pris sur les memes cotes correspondants. La reciproque du theoreme: si une droite partage deux cotes d un triangle en segments proportionnels, alors elle est parallele au troisieme cote; cette reciproque est un outil precieux pour prouver le parallelisme sans mesurer les angles: on calcule les deux rapports et s ils sont egaux on conclut au parallelisme. Applications numeriques: dans le triangle ABC, D sur AB avec AD = 4 et DB = 8, et E sur AC avec AE = 3; pour que DE soit parallele a BC, il faut EC tel que 4/8 = 3/EC, donc EC = 6; autre application: calculer une longueur inconnue: si AD/AB = 1/3 et BC = 12, alors DE = 4. Le cas particulier du segment des milieux: le segment qui joint les milieux de deux cotes d un triangle est parallele au troisieme cote et egal a sa moitie; c est une consequence directe de Thales car les rapports valent un; reciproquement, une droite passant par le milieu d un cote et parallele a un autre cote coupe le troisieme cote en son milieu. Applications pratiques: mesurer des hauteurs inaccessibles avec les ombres et le parallelisme des rayons du soleil; le partage d un segment en parties proportionnelles a des longueurs donnees par la construction geometrique; la carte et l echelle. Erreurs frequentes: mettre en rapport des segments non correspondants comme AD/AB avec AE/AC sans attention aux cotes; appliquer la reciproque en verifiant un seul rapport au lieu des deux. Strategie: identifie les deux cotes coupes et le troisieme cote, ecris les trois rapports correspondants, puis remplace les donnees. Exercice: dans le triangle ABC, D milieu de AB et E sur AC tel que AE = 5 et EC = 5; montre que DE est parallele a BC et calcule DE si BC = 18.",
+                      "points": [
+                        "Thales generalise: deux paralleles coupent deux secantes en segments proportionnels; dans le triangle: AD/DB = AE/EC.",
+                        "La reciproque: segments proportionnels impliquent parallelisme; outil de preuve sans angles.",
+                        "Segment des milieux: parallele au troisieme cote et egal a sa moitie; applications: hauteurs par les ombres, partage proportionnel."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le theoreme de Thales",
+                          "d": "deux paralleles determinant sur deux secantes des segments proportionnels"
+                        },
+                        {
+                          "t": "la reciproque",
+                          "d": "la propriete inverse: les rapports egaux impliquent le parallelisme"
+                        },
+                        {
+                          "t": "le segment des milieux",
+                          "d": "le segment joignant les milieux de deux cotes, parallele au troisieme et egal a sa moitie"
+                        }
+                      ],
+                      "examples": [
+                        "Dans le triangle ABC, D et E sont les milieux de AB et AC; alors DE est parallele a BC et DE = BC/2."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -51200,6 +51365,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-mf-r7",
+                      "title": "La fonction du second degre: representation graphique, sommet et extremum",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Ce cours approfondit l etude de la fonction du second degre f(x) = ax^2 + bx + c avec a non nul. Sa representation graphique est une parabole: si a est positif, la parabole est tournee vers le haut et la fonction admet un minimum; si a est negatif, la parabole est tournee vers le bas et la fonction admet un maximum; l axe de symetrie est la droite verticale x = -b/2a, et le sommet S a pour abscisse -b/2a et pour ordonnee f(-b/2a); ce sommet est le point ou la fonction atteint son extremum: la valeur minimale ou maximale de la fonction. La forme canonique met en evidence le sommet: f(x) = a(x - h)^2 + k avec h = -b/2a et k = f(h); elle se deduit par completion du carre: pour f(x) = x^2 - 4x + 3, on ecrit (x - 2)^2 - 1, donc le sommet est (2, -1) et le minimum vaut -1. Le signe de la fonction: on calcule le discriminant delta = b^2 - 4ac; si delta est negatif, la fonction garde le signe de a partout; si delta est nul, la fonction s annule une fois au sommet et garde le signe de a ailleurs; si delta est positif, la fonction s annule en deux racines et change de signe: elle est du signe oppose a a entre les racines et du signe de a a l exterieur. Les intersections avec les axes: avec l axe des ordonnees au point (0, c); avec l axe des abscisses aux racines si elles existent. Applications: problemes d optimisation: maximiser une aire ou un benefice, minimiser un cout; exemple: parmi tous les rectangles de perimetre 40, celui d aire maximale est le carre de cote 10, car l aire A(x) = x(20 - x) = -x^2 + 20x atteint son maximum en x = 10. Erreurs frequentes: confondre l abscisse et l ordonnee du sommet; oublier que le signe de a decide du sens de la parabole; appliquer la regle des signes sans verifier le discriminant. Strategie: pour etudier une fonction du second degre, calcule le sommet, le discriminant, puis deduis le tableau de signes et les variations. Exercice: etudie f(x) = -x^2 + 6x - 5: sommet, extremum, racines et tableau de signes.",
+                      "points": [
+                        "La parabole: a positif ouverte vers le haut (minimum), a negatif vers le bas (maximum); axe x = -b/2a.",
+                        "La forme canonique f(x) = a(x - h)^2 + k donne le sommet (h, k) et l extremum.",
+                        "Le signe: delta negatif signe de a partout; delta positif signe oppose a a entre les racines; applications d optimisation."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la parabole",
+                          "d": "la courbe representative de la fonction du second degre"
+                        },
+                        {
+                          "t": "le sommet",
+                          "d": "le point de la parabole ou la fonction atteint son extremum"
+                        },
+                        {
+                          "t": "la forme canonique",
+                          "d": "l ecriture a(x - h)^2 + k qui met en evidence le sommet"
+                        }
+                      ],
+                      "examples": [
+                        "Pour f(x) = x^2 - 4x + 3 = (x - 2)^2 - 1, le sommet est (2, -1) et le minimum de la fonction vaut -1."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -51282,6 +51480,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-mf-r8",
+                      "title": "Les applications de la similitude: echelles, hauteurs inaccessibles et rapport des aires",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Ce cours approfondit les applications de la similitude. Le principe: deux figures semblables ont leurs angles correspondants egaux et leurs longueurs correspondantes proportionnelles; le rapport de similitude k est le rapport de deux longueurs correspondantes. Mesurer les hauteurs inaccessibles: les rayons du soleil etant paralleles, un piquet vertical et son ombre forment un triangle semblable au triangle forme par la tour et son ombre; si le piquet mesure 2 m et son ombre 1,5 m, et que l ombre de la tour mesure 12 m, alors la hauteur de la tour est 2 x 12 / 1,5 = 16 m; cette methode est attribuee a Thales qui mesura la hauteur de la pyramide. Les echelles: une carte ou un plan est une reduction semblable de la realite; l echelle 1/1000 signifie qu un centimetre sur le plan represente mille centimetres (dix metres) en realite; pour passer du plan a la realite on multiplie par le denominateur, et de la realite au plan on divise; exemple: une distance de 4,5 cm sur une carte au 1/50000 represente 4,5 x 50000 = 225000 cm = 2,25 km. Le rapport des aires: si le rapport de similitude de deux figures est k, alors le rapport de leurs aires est k^2; exemple: deux triangles semblables de rapport 3 ont des aires dans le rapport 9; application inverse: si le rapport des aires est 25, le rapport de similitude est 5; attention: cette regle concerne les aires, pas les longueurs. Applications dans le cercle: les cordes et les tangentes engendrent des triangles semblables qui donnent des relations metriques entre segments. Erreurs frequentes: confondre le rapport des longueurs avec le rapport des aires (k et k^2); oublier de convertir les unites dans les problemes d echelle. Strategie: dans un probleme de similitude, prouve d abord la similitude par les angles, ecris le rapport de proportionnalite avec les cotes correspondants dans le bon ordre, puis calcule. Exercice: un modele reduit de voiture est au 1/24; la longueur reelle est 4,8 m; calcule la longueur du modele et le rapport entre l aire du toit du modele et celle du toit reel.",
+                      "points": [
+                        "Similitude: angles egaux et longueurs proportionnelles; le rapport k relie les longueurs correspondantes.",
+                        "Hauteurs inaccessibles par les ombres (methode de Thales); echelles: plan x denominateur = realite.",
+                        "Rapport des aires = k^2; inverse: rapport des aires 25 donne k = 5; attention aux unites."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le rapport de similitude",
+                          "d": "le rapport de deux longueurs correspondantes dans deux figures semblables"
+                        },
+                        {
+                          "t": "l echelle",
+                          "d": "le rapport entre une distance sur le plan et la distance reelle"
+                        },
+                        {
+                          "t": "le rapport des aires",
+                          "d": "le carre du rapport de similitude: k^2"
+                        }
+                      ],
+                      "examples": [
+                        "Un piquet de 2 m projette une ombre de 1,5 m et une tour projette une ombre de 12 m; la hauteur de la tour est 2 x 12 / 1,5 = 16 m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -51359,6 +51590,39 @@
                       ],
                       "examples": [
                         "Convertir 60 degres en radians: 60 x pi/180 = pi/3 radians."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-mf-r9",
+                      "title": "La resolution des triangles rectangles: angles d elevation et de depression et applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Ce cours approfondit les applications de la trigonometrie dans le triangle rectangle. Rappel des rapports: dans un triangle rectangle, pour un angle aigu x: le sinus est le rapport du cote oppose a l hypotenuse, le cosinus le rapport du cote adjacent a l hypotenuse, la tangente le rapport du cote oppose au cote adjacent; la formule pratique: cote cherche = cote connu x rapport convenable. Resoudre un triangle rectangle c est determiner ses cotes et angles inconnus a partir de deux elements donnes dont au moins un cote: si on connait un cote et un angle aigu, on choisit le rapport qui relie le connu au cherche: pour trouver le cote oppose avec l hypotenuse on utilise le sinus; avec le cote adjacent on utilise la tangente; puis on complete par le theoreme de Pythagore ou la somme des angles. L angle d elevation est l angle entre l horizontale et la ligne de visée quand l observateur regarde vers le haut, par exemple le sommet d un minaret; l angle de depression est l angle entre l horizontale et la ligne de visée quand l observateur regarde vers le bas, par exemple un bateau depuis le sommet d un phare; ces deux angles sont egaux quand ils sont formes par les memes horizontales paralleles (angles alternes-internes). Applications: calculer la hauteur d un minaret: a 50 m de distance, l angle d elevation du sommet est 30 degres; la hauteur = 50 x tan(30) = 50 x 0,577 environ 28,9 m; calculer la distance d un bateau a un phare de 40 m de hauteur avec un angle de depression de 45 degres: la distance = 40 / tan(45) = 40 m; calculer la longueur d une echelle appuyee contre un mur faisant un angle de 60 degres avec le sol pour atteindre 5 m de hauteur: longueur = 5 / sin(60) environ 5,77 m. Valeurs remarquables a memoriser: sin(30) = 1/2, cos(30) = racine de 3 sur 2, tan(30) = racine de 3 sur 3; sin(45) = cos(45) = racine de 2 sur 2, tan(45) = 1; sin(60) = racine de 3 sur 2, cos(60) = 1/2, tan(60) = racine de 3. Erreurs frequentes: confondre cote oppose et adjacent; oublier que l angle d elevation et l angle de depression entre deux paralleles sont egaux; mal choisir le rapport trigonometrique. Strategie: dessine le triangle rectangle, marque le connu et le cherche, choisis le rapport qui les relie, puis calcule. Exercice: un avion vole a 9000 m d altitude; l angle de depression de l aeroport est 30 degres; calcule la distance horizontale entre l avion et l aeroport.",
+                      "points": [
+                        "Rapports: sinus = oppose/hypotenuse, cosinus = adjacent/hypotenuse, tangente = oppose/adjacent; choisir le rapport qui relie connu et cherche.",
+                        "Angles d elevation (vers le haut) et de depression (vers le bas); egaux entre horizontales paralleles.",
+                        "Applications: hauteur = distance x tan; valeurs remarquables de 30, 45, 60 degres."
+                      ],
+                      "terms": [
+                        {
+                          "t": "l angle d elevation",
+                          "d": "l angle entre l horizontale et la ligne de visée vers le haut"
+                        },
+                        {
+                          "t": "l angle de depression",
+                          "d": "l angle entre l horizontale et la ligne de visée vers le bas"
+                        },
+                        {
+                          "t": "resoudre un triangle",
+                          "d": "determiner ses cotes et angles inconnus a partir des donnees"
+                        }
+                      ],
+                      "examples": [
+                        "A 50 m du minaret, l angle d elevation du sommet est 30 degres; la hauteur = 50 x tan(30) environ 28,9 m."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
