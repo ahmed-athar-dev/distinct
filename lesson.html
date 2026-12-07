@@ -98,6 +98,7 @@ if (!found) {
       <h3 style="margin-bottom:12px"><i data-lucide="target"></i> أمثلة محلولة</h3>
       <div class="stack" style="gap:10px">${lesson.examples.map(e => `<div class="explain" style="margin:0" data-ln><p style="margin:0">${md(e)}</p></div>`).join('')}</div>
     </div>` : ''}
+    ${quiz ? `<div id="lesson-quiz" data-q="${quiz.id}"></div>` : ''}
     ${contentRefs.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--teal,#14b8a6)">
       <h3 style="margin-bottom:8px"><i data-lucide="badge-check"></i> المرجع الذي قورن به هذا الدرس</h3>
       <p class="muted small" style="margin-bottom:10px">هذه المراجع هي التي قورنت بها مادة هذا الدرس تحديدًا. الشرح هنا بصياغة أصلية، وليس نسخة منها، ولا يعني المرجع مطابقة الدرس لمنهاج التوجيهي أو مراجعة معلم له.</p>
@@ -167,7 +168,11 @@ if (!found) {
 }
 { // استمع: مشغّل صوتي للدرس كله بصوت المتصفح المجاني مع تظليل المقطع المقروء (assets/js/listen.js)
   const slot = document.getElementById('voice-slot');
-  if (slot && found) import('./assets/js/listen.js').then(m => { m.mountListen(slot, found.lesson || {}); refreshIcons(); });
+  if (slot && found) import('./assets/js/listen.js').then(m => { m.mountListen(slot, found.lesson || {}); { // خانة اختبار الدرس أسفل الشرح (assets/js/lessonquiz.js)
+  const lq = document.getElementById('lesson-quiz');
+  if (lq && found) import('./assets/js/lessonquiz.js').then(m => m.mountLessonQuiz(lq, { subjectId: found.subject.id, lessonId: found.lesson.id, quizId: (lq.dataset.q || '') })).catch(() => {});
+}
+refreshIcons(); });
 }
 refreshIcons();
 </script>
