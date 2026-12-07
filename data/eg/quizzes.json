@@ -367437,6 +367437,297 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-self-py-rv1-e469",
+      "lessonId": "eg-les-self-py-rv1",
+      "topicId": "eg-top-self-py-start",
+      "subjectId": "eg-subj-self-python",
+      "title": "اختبار: إدخال البيانات وتحويل الأنواع",
+      "questions": [
+        {
+          "id": "e469-self-py-rv1q1",
+          "type": "mcq",
+          "body": "ما نوع القيمة التي تعيدها input؟",
+          "choices": [
+            "قيمة منطقية",
+            "عدد صحيح",
+            "عدد عشري",
+            "نص"
+          ],
+          "answer": 3,
+          "explain": "دائما نص كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e469-self-py-rv1q2",
+          "type": "mcq",
+          "body": "لتحويل نص إلى عدد صحيح نستخدم:",
+          "choices": [
+            "int",
+            "str",
+            "print",
+            "type"
+          ],
+          "answer": 0,
+          "explain": "int للتحويل.",
+          "difficulty": 1
+        },
+        {
+          "id": "e469-self-py-rv1q3",
+          "type": "mcq",
+          "body": "ناتج '2' + '3' هو:",
+          "choices": [
+            "5",
+            "خطأ دائما",
+            "'23'",
+            "'5'"
+          ],
+          "answer": 2,
+          "explain": "دمج نصوص كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e469-self-py-rv1q4",
+          "type": "mcq",
+          "body": "ماذا يحدث عند int('abc')؟",
+          "choices": [
+            "يعيد abc",
+            "يعيد صفرا",
+            "يعيد 1",
+            "خطأ"
+          ],
+          "answer": 3,
+          "explain": "لا يمكن التحويل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e469-self-py-rv1q5",
+          "type": "tf",
+          "body": "نحول ناتج input قبل الحساب.",
+          "answer": true,
+          "explain": "لأنه نص كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e469-self-py-rv1q6",
+          "type": "tf",
+          "body": "input تعيد عددا إذا كتب المستخدم رقما.",
+          "answer": false,
+          "explain": "تعيد نصا دائما.",
+          "difficulty": 2
+        },
+        {
+          "id": "e469-self-py-rv1q7",
+          "type": "written",
+          "body": "اكتب كودا يقرأ عددين ويطبع مجموعهما.",
+          "modelAnswer": "a = int(input()) ثم b = int(input()) ثم print(a + b).",
+          "explain": "تحويل ثم جمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "e469-self-py-rv1q8",
+          "type": "written",
+          "body": "لماذا نكتب رسالة داخل input؟",
+          "modelAnswer": "ليعرف المستخدم ما الذي يجب أن يكتبه.",
+          "explain": "وضوح كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-self-py-rv2-e469",
+      "lessonId": "eg-les-self-py-rv2",
+      "topicId": "eg-top-self-py-flow",
+      "subjectId": "eg-subj-self-python",
+      "title": "اختبار: الحلقات المتداخلة والشروط المركبة",
+      "questions": [
+        {
+          "id": "e469-self-py-rv2q1",
+          "type": "mcq",
+          "body": "ماذا تفعل and؟",
+          "choices": [
+            "تكرر الحلقة",
+            "تعكس الشرط",
+            "تكفي أحدهما",
+            "تتطلب تحقق الشرطين"
+          ],
+          "answer": 3,
+          "explain": "معناها و كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e469-self-py-rv2q2",
+          "type": "mcq",
+          "body": "كم مرة تنفذ print: for i in range(3): for j in range(2)؟",
+          "choices": [
+            "3",
+            "2",
+            "5",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "3 × 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e469-self-py-rv2q3",
+          "type": "mcq",
+          "body": "ماذا يفعل break؟",
+          "choices": [
+            "يتخطى الدورة",
+            "يطبع",
+            "يخرج من الحلقة",
+            "يكرر"
+          ],
+          "answer": 2,
+          "explain": "إنهاء الحلقة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e469-self-py-rv2q4",
+          "type": "mcq",
+          "body": "ماذا يفعل continue؟",
+          "choices": [
+            "يتخطى الدورة الحالية",
+            "يعيد الحلقة",
+            "يخرج",
+            "يوقف البرنامج"
+          ],
+          "answer": 0,
+          "explain": "ينتقل للتي بعدها.",
+          "difficulty": 2
+        },
+        {
+          "id": "e469-self-py-rv2q5",
+          "type": "tf",
+          "body": "or تتحقق إذا تحقق شرط واحد على الأقل.",
+          "answer": true,
+          "explain": "تكفي أحدهما.",
+          "difficulty": 1
+        },
+        {
+          "id": "e469-self-py-rv2q6",
+          "type": "tf",
+          "body": "المسافة البادئة ليست مهمة في بايثون.",
+          "answer": false,
+          "explain": "تحدد جسم الحلقة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e469-self-py-rv2q7",
+          "type": "written",
+          "body": "كم مرة تنفذ print في حلقة خارجية 4 وداخلية 3؟",
+          "modelAnswer": "12 مرة لأن 4 × 3.",
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e469-self-py-rv2q8",
+          "type": "written",
+          "body": "متى نستخدم and في شرط؟",
+          "modelAnswer": "عندما يجب أن يتحقق شرطان معا.",
+          "explain": "شرطان معا كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-self-en-rv1-e470",
+      "lessonId": "eg-les-self-en-rv1",
+      "topicId": "eg-top-self-en-basics",
+      "subjectId": "eg-subj-self-english",
+      "title": "اختبار: حروف الجر للمكان والزمن: in وon وat",
+      "questions": [
+        {
+          "id": "e470-self-en-rv1q1",
+          "type": "mcq",
+          "body": "Choose: I live ___ Egypt.",
+          "choices": [
+            "to",
+            "at",
+            "on",
+            "in"
+          ],
+          "answer": 3,
+          "explain": "بلد كبير كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e470-self-en-rv1q2",
+          "type": "mcq",
+          "body": "Choose: See you ___ Monday.",
+          "choices": [
+            "at",
+            "by",
+            "on",
+            "in"
+          ],
+          "answer": 2,
+          "explain": "يوم كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e470-self-en-rv1q3",
+          "type": "mcq",
+          "body": "Choose: The class starts ___ 8 o'clock.",
+          "choices": [
+            "in",
+            "at",
+            "on",
+            "for"
+          ],
+          "answer": 1,
+          "explain": "ساعة محددة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e470-self-en-rv1q4",
+          "type": "mcq",
+          "body": "Choose: She was born ___ 2010.",
+          "choices": [
+            "at",
+            "in",
+            "by",
+            "on"
+          ],
+          "answer": 1,
+          "explain": "سنة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e470-self-en-rv1q5",
+          "type": "tf",
+          "body": "We say in the morning.",
+          "answer": true,
+          "explain": "فترة من اليوم.",
+          "difficulty": 1
+        },
+        {
+          "id": "e470-self-en-rv1q6",
+          "type": "tf",
+          "body": "We say at Monday.",
+          "answer": false,
+          "explain": "الصحيح on Monday.",
+          "difficulty": 2
+        },
+        {
+          "id": "e470-self-en-rv1q7",
+          "type": "written",
+          "body": "اكتب جملة بـ on وأخرى بـ at.",
+          "modelAnswer": "The book is on the table. I wake up at 7.",
+          "explain": "سطح وساعة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e470-self-en-rv1q8",
+          "type": "written",
+          "body": "اشرح قاعدة اختيار in وon وat.",
+          "modelAnswer": "in للكبير والطويل، on للسطح واليوم، at للنقطة والساعة.",
+          "explain": "حجم المكان أو الزمن.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

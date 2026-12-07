@@ -127144,6 +127144,39 @@
                       "refs": [
                         "eg-res-self-python-tutorial"
                       ]
+                    },
+                    {
+                      "id": "eg-les-self-py-rv1",
+                      "title": "إدخال البيانات وتحويل الأنواع",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "الدالة input تقرأ ما يكتبه المستخدم وتعيده دائما كنص حتى لو كتب رقما. لذلك إذا أردنا عملية حسابية نحول النص إلى عدد صحيح بالدالة int أو عدد عشري بالدالة float. مثال: age = int(input('عمرك؟')) ثم print(age + 1). وللتحويل إلى نص نستخدم str. إذا كتب المستخدم حروفا بدل أرقام يحدث خطأ في int. نكتب رسالة واضحة داخل input ليعرف المستخدم ما المطلوب. خطأ شائع: جمع نصين بدل عددين لأن input أعادت نصا، فالناتج '2' + '3' هو '23'. استراتيجية: حول مباشرة بعد القراءة. تدريب: اطلب عددين واطبع مجموعهما.",
+                      "points": [
+                        "input تعيد نصا دائما.",
+                        "int وfloat وstr تحول الأنواع.",
+                        "التحويل مباشرة بعد القراءة يمنع الأخطاء."
+                      ],
+                      "terms": [
+                        {
+                          "t": "input",
+                          "d": "دالة تقرأ نصا من المستخدم"
+                        },
+                        {
+                          "t": "int",
+                          "d": "دالة تحول إلى عدد صحيح"
+                        },
+                        {
+                          "t": "str",
+                          "d": "دالة تحول إلى نص"
+                        }
+                      ],
+                      "examples": [
+                        "a = int(input('عدد؟')) ثم print(a + 1)."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -127268,6 +127301,39 @@
                       "source": "https://docs.python.org/3/tutorial/datastructures.html",
                       "refs": [
                         "eg-res-self-python-tutorial"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-self-py-rv2",
+                      "title": "الحلقات المتداخلة والشروط المركبة",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نستخدم الشروط المركبة بالكلمات and وor وnot. and تتطلب تحقق الشرطين، وor تكفي أحدهما، وnot تعكس النتيجة. مثال: if age >= 18 and has_id: فلا يدخل إلا من تحقق الشرطان. الحلقة المتداخلة هي حلقة داخل حلقة، فتنفذ الداخلية كاملة لكل دورة من الخارجية. for i in range(3): for j in range(2): print(i, j) تطبع 6 أسطر. نستخدم break للخروج من الحلقة وcontinue لتخطي الدورة الحالية. خطأ شائع: نسيان المسافة البادئة داخل الحلقة. استراتيجية: تتبع قيم المتغيرات بالورقة. تدريب: كم مرة تنفذ print في حلقة خارجية 4 وداخلية 3؟",
+                      "points": [
+                        "and تتطلب الشرطين وor تكفي أحدهما.",
+                        "الحلقة الداخلية تكتمل لكل دورة خارجية.",
+                        "break يخرج وcontinue يتخطى."
+                      ],
+                      "terms": [
+                        {
+                          "t": "and",
+                          "d": "شرط يتحقق عندما يتحقق الطرفان"
+                        },
+                        {
+                          "t": "حلقة متداخلة",
+                          "d": "حلقة داخل حلقة"
+                        },
+                        {
+                          "t": "break",
+                          "d": "أمر للخروج من الحلقة"
+                        }
+                      ],
+                      "examples": [
+                        "حلقتان 3 و2 تنفذان print ست مرات."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
                       ]
                     }
                   ]
@@ -127635,6 +127701,39 @@
                       "source": "https://www.bbc.co.uk/learningenglish/grammar",
                       "refs": [
                         "eg-res-self-bbc-grammar"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-self-en-rv1",
+                      "title": "حروف الجر للمكان والزمن: in وon وat",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نستخدم in للأماكن الكبيرة والفترات الطويلة: in Egypt, in the morning, in May, in 2024. ونستخدم on للأسطح والأيام والتواريخ: on the table, on Monday, on 5 May. ونستخدم at للنقاط الدقيقة والأوقات المحددة: at the door, at school, at 6 o'clock, at night. تقول: I live in Cairo وThe book is on the desk وWe meet at 5. أخطاء شائعة: on the morning بدل in the morning، وat Monday بدل on Monday. استراتيجية: فكر في الحجم: كبير in، سطح on، نقطة at. تدريب: أكمل بالحرف المناسب: the class starts ___ 8 o'clock.",
+                      "points": [
+                        "in للأماكن الكبيرة والشهور والسنوات.",
+                        "on للأسطح والأيام والتواريخ.",
+                        "at للنقاط والأوقات المحددة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "in",
+                          "d": "حرف جر لمكان كبير أو فترة طويلة"
+                        },
+                        {
+                          "t": "on",
+                          "d": "حرف جر لسطح أو يوم"
+                        },
+                        {
+                          "t": "at",
+                          "d": "حرف جر لنقطة أو ساعة"
+                        }
+                      ],
+                      "examples": [
+                        "I live in Cairo. The book is on the desk. We meet at 5."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
                       ]
                     }
                   ]
