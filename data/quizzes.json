@@ -434863,6 +434863,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-atox2-power",
+      "lessonId": "les-atox2-power",
+      "topicId": "top-ato-adv2",
+      "subjectId": "subj-auto-basics",
+      "title": "اختبار: العزم والقدرة ومنحنى المحرك",
+      "questions": [
+        {
+          "id": "atox2679-power-1",
+          "type": "mcq",
+          "body": "200 × 314.16 ≈",
+          "choices": [
+            "62832",
+            "6283",
+            "628",
+            "314"
+          ],
+          "answer": 0,
+          "explain": "واط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-power-2",
+          "type": "mcq",
+          "body": "62832 ÷ 1000 ≈",
+          "choices": [
+            "628",
+            "62.8",
+            "6.28",
+            "0.628"
+          ],
+          "answer": 1,
+          "explain": "كيلوواط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-power-3",
+          "type": "mcq",
+          "body": "2π × 3000 ÷ 60 ≈",
+          "choices": [
+            "3000",
+            "62.8",
+            "314.16",
+            "188.5"
+          ],
+          "answer": 2,
+          "explain": "راديان/ث. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-power-4",
+          "type": "mcq",
+          "body": "القدرة =",
+          "choices": [
+            "العزم + السرعة",
+            "العزم ÷ السرعة",
+            "السرعة فقط",
+            "العزم × السرعة الزاوية"
+          ],
+          "answer": 3,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-power-5",
+          "type": "mcq",
+          "body": "وحدة العزم:",
+          "choices": [
+            "نيوتن متر",
+            "واط",
+            "فولت",
+            "لتر"
+          ],
+          "answer": 0,
+          "explain": "وحدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-power-6",
+          "type": "tf",
+          "body": "القدرة = العزم × السرعة الزاوية.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-power-7",
+          "type": "tf",
+          "body": "قمة العزم وقمة القدرة عند السرعة نفسها دائمًا.",
+          "answer": false,
+          "explain": "تختلفان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-power-8",
+          "type": "tf",
+          "body": "rpm تقيس الدورات في الدقيقة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-power-9",
+          "type": "tf",
+          "body": "العزم يقاس بالواط.",
+          "answer": false,
+          "explain": "نيوتن متر.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-atox2-fuel",
+      "lessonId": "les-atox2-fuel",
+      "topicId": "top-ato-adv2",
+      "subjectId": "subj-auto-basics",
+      "title": "اختبار: نظام الوقود ونسبة الهواء إلى الوقود",
+      "questions": [
+        {
+          "id": "atox2679-fuel-1",
+          "type": "mcq",
+          "body": "14.7 × 2 =",
+          "choices": [
+            "16.7",
+            "29.4",
+            "7.35",
+            "14.7"
+          ],
+          "answer": 1,
+          "explain": "هواء. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-fuel-2",
+          "type": "mcq",
+          "body": "14.7 × 0.5 =",
+          "choices": [
+            "14.2",
+            "29.4",
+            "7.35",
+            "15.2"
+          ],
+          "answer": 2,
+          "explain": "هواء. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-fuel-3",
+          "type": "mcq",
+          "body": "الخليط الغني:",
+          "choices": [
+            "هواء أكثر",
+            "لا وقود",
+            "لا هواء",
+            "وقود أكثر"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-fuel-4",
+          "type": "mcq",
+          "body": "المحفز يحول:",
+          "choices": [
+            "الغازات الضارة",
+            "الماء",
+            "الزيت",
+            "الإطار"
+          ],
+          "answer": 0,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-fuel-5",
+          "type": "mcq",
+          "body": "الحقن الإلكتروني يعتمد على:",
+          "choices": [
+            "الصدفة",
+            "حساسات",
+            "القرعة",
+            "اللون"
+          ],
+          "answer": 1,
+          "explain": "تحكم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-fuel-6",
+          "type": "tf",
+          "body": "النسبة المتكافئة للبنزين نحو 14.7 إلى 1.",
+          "answer": true,
+          "explain": "قيمة معيارية.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-fuel-7",
+          "type": "tf",
+          "body": "الخليط الفقير يعني وقودًا أكثر.",
+          "answer": false,
+          "explain": "هواء أكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-fuel-8",
+          "type": "tf",
+          "body": "حساسات الأكسجين تساعد على ضبط الخليط.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-fuel-9",
+          "type": "tf",
+          "body": "المحفز يزيد الغازات الضارة.",
+          "answer": false,
+          "explain": "يقللها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-atox2-cool",
+      "lessonId": "les-atox2-cool",
+      "topicId": "top-ato-adv2",
+      "subjectId": "subj-auto-basics",
+      "title": "اختبار: التبريد والتزييت",
+      "questions": [
+        {
+          "id": "atox2679-cool-1",
+          "type": "mcq",
+          "body": "45000 ÷ 10000 =",
+          "choices": [
+            "45",
+            "0.45",
+            "4.5",
+            "450"
+          ],
+          "answer": 2,
+          "explain": "تغييرات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-cool-2",
+          "type": "mcq",
+          "body": "8 × 0.5 =",
+          "choices": [
+            "16",
+            "8.5",
+            "0.5",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "لترات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-cool-3",
+          "type": "mcq",
+          "body": "المشع يبدد:",
+          "choices": [
+            "الحرارة",
+            "الزيت",
+            "البنزين",
+            "الصوت"
+          ],
+          "answer": 0,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-cool-4",
+          "type": "mcq",
+          "body": "الزيت يقلل:",
+          "choices": [
+            "الوزن فقط",
+            "الاحتكاك",
+            "الحرارة دائمًا إلى صفر",
+            "الإطارات"
+          ],
+          "answer": 1,
+          "explain": "تزييت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-cool-5",
+          "type": "mcq",
+          "body": "الثرموستات ينظم:",
+          "choices": [
+            "الصوت",
+            "الإضاءة",
+            "التدفق بحسب الحرارة",
+            "الأبواب"
+          ],
+          "answer": 2,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-cool-6",
+          "type": "tf",
+          "body": "المشع ينقل الحرارة إلى الهواء.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-cool-7",
+          "type": "tf",
+          "body": "الزيت لا يبرد ولا ينظف.",
+          "answer": false,
+          "explain": "يفعل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-cool-8",
+          "type": "tf",
+          "body": "مانع التجمد يرفع درجة الغليان.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-cool-9",
+          "type": "tf",
+          "body": "نحتاج مراقبة مستوى الزيت.",
+          "answer": true,
+          "explain": "صيانة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-atox2-brake",
+      "lessonId": "les-atox2-brake",
+      "topicId": "top-ato-adv2",
+      "subjectId": "subj-auto-basics",
+      "title": "اختبار: الكبح والمسافة",
+      "questions": [
+        {
+          "id": "atox2679-brake-1",
+          "type": "mcq",
+          "body": "20² =",
+          "choices": [
+            "40",
+            "200",
+            "4000",
+            "400"
+          ],
+          "answer": 3,
+          "explain": "تربيع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-brake-2",
+          "type": "mcq",
+          "body": "400 ÷ 15.68 ≈",
+          "choices": [
+            "25.5",
+            "2.55",
+            "255",
+            "40"
+          ],
+          "answer": 0,
+          "explain": "مسافة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-brake-3",
+          "type": "mcq",
+          "body": "مضاعفة السرعة تضاعف المسافة:",
+          "choices": [
+            "مرتين",
+            "4 مرات",
+            "نصفًا",
+            "لا تغيير"
+          ],
+          "answer": 1,
+          "explain": "تربيع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-brake-4",
+          "type": "mcq",
+          "body": "ABS يمنع:",
+          "choices": [
+            "الإضاءة",
+            "الوقود",
+            "انغلاق العجلات",
+            "الصوت"
+          ],
+          "answer": 2,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-brake-5",
+          "type": "mcq",
+          "body": "الطريق المبتل μ فيه:",
+          "choices": [
+            "أعلى",
+            "نفسه",
+            "معدوم دائمًا",
+            "أقل"
+          ],
+          "answer": 3,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-brake-6",
+          "type": "tf",
+          "body": "مسافة التوقف تتناسب مع مربع السرعة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-brake-7",
+          "type": "tf",
+          "body": "الطريق المبتل يقلل مسافة التوقف.",
+          "answer": false,
+          "explain": "يزيدها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-brake-8",
+          "type": "tf",
+          "body": "ABS يحافظ على التوجيه أثناء الكبح.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-brake-9",
+          "type": "tf",
+          "body": "الفرامل تبدد الطاقة بالحرارة.",
+          "answer": true,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-atox2-eco",
+      "lessonId": "les-atox2-eco",
+      "topicId": "top-ato-adv2",
+      "subjectId": "subj-auto-basics",
+      "title": "اختبار: استهلاك الوقود والكفاءة",
+      "questions": [
+        {
+          "id": "atox2679-eco-1",
+          "type": "mcq",
+          "body": "6 × 450 ÷ 100 =",
+          "choices": [
+            "27",
+            "2.7",
+            "270",
+            "54"
+          ],
+          "answer": 0,
+          "explain": "لترات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-eco-2",
+          "type": "mcq",
+          "body": "100 × 0.3 =",
+          "choices": [
+            "3",
+            "30",
+            "70",
+            "300"
+          ],
+          "answer": 1,
+          "explain": "شغل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-eco-3",
+          "type": "mcq",
+          "body": "100 - 30 =",
+          "choices": [
+            "130",
+            "30",
+            "70",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "حرارة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-eco-4",
+          "type": "mcq",
+          "body": "كفاءة المحرك الداخلي نحو:",
+          "choices": [
+            "100%",
+            "5%",
+            "0%",
+            "30%"
+          ],
+          "answer": 3,
+          "explain": "تقريب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-eco-5",
+          "type": "mcq",
+          "body": "تحسن الاستهلاك:",
+          "choices": [
+            "القيادة الهادئة",
+            "القيادة العنيفة",
+            "إطارات مفرغة",
+            "وزن زائد"
+          ],
+          "answer": 0,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-eco-6",
+          "type": "tf",
+          "body": "معظم طاقة الوقود تتحول إلى حرارة في المحرك.",
+          "answer": true,
+          "explain": "كفاءة منخفضة.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-eco-7",
+          "type": "tf",
+          "body": "كفاءة المحرك الداخلي 100%.",
+          "answer": false,
+          "explain": "نحو 30%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-eco-8",
+          "type": "tf",
+          "body": "نفخ الإطارات جيدًا يساعد.",
+          "answer": true,
+          "explain": "مقاومة أقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "atox2679-eco-9",
+          "type": "tf",
+          "body": "مقاومة الهواء لا تتأثر بالسرعة.",
+          "answer": false,
+          "explain": "تتأثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
