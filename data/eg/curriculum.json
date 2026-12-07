@@ -61634,6 +61634,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-pq1",
+                      "title": "Physical quantities and units: SI system, measurement and dimensional analysis",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Physics begins with measurement: a physical quantity is any property that can be measured and expressed by a number multiplied by a unit, such as length, mass, time, velocity or energy; quantities divide into fundamental quantities, which are defined independently, and derived quantities, which are defined by combining the fundamental ones. The International System of Units, SI, fixes seven fundamental quantities with their units: length in meters, mass in kilograms, time in seconds, electric current in amperes, temperature in kelvins, amount of substance in moles, and luminous intensity in candelas; every other unit is built from these: velocity is meter per second, acceleration meter per second squared, force is the newton, equal to kilogram meter per second squared, energy is the joule, equal to newton meter, and power is the watt, equal to joule per second. Measurement always carries uncertainty: no instrument is perfect, so a result is written as a value with its unit and an idea of its precision; accuracy describes how close a result is to the true value, while precision describes how close repeated measurements are to each other; systematic errors, like a zero error in a balance, shift all readings the same way and must be corrected, while random errors scatter the readings and are reduced by repeating and averaging. Significant figures express the precision of a measurement: they are all the certain digits plus the first doubtful one; when multiplying or dividing, the result keeps as many significant figures as the least precise factor; when adding or subtracting, the result keeps the least number of decimal places; scientific notation, writing a number as a coefficient between 1 and 10 multiplied by a power of ten, makes very large and very small values clear and keeps significant figures honest. Dimensional analysis is a powerful checking tool: every physical equation must be dimensionally homogeneous, meaning both sides have the same combination of fundamental dimensions; writing quantities in terms of M, L and T, for example force as M L T^-2 and energy as M L^2 T^-2, lets us test a formula quickly: if the dimensions do not match, the formula is wrong; dimensional analysis can even suggest the form of a relation, such as the period of a pendulum depending on the square root of length over gravity. Prefixes scale the units by powers of ten: kilo for a thousand, mega for a million, giga for a billion, and downward milli for a thousandth, micro for a millionth, nano for a billionth; converting units means multiplying by the right power of ten, and converting derived units like kilometers per hour to meters per second uses the factor 3.6. Common errors: forgetting the unit, mixing prefixes, quoting more digits than the measurement deserves, and using formulas without checking their dimensions. Practice: express the density unit in SI base units, convert 72 km/h to m/s, and check dimensionally whether the formula for kinetic energy, half mass times velocity squared, is consistent.",
+                      "points": [
+                        "Seven SI fundamental quantities with units: m, kg, s, A, K, mol, cd; all other units are derived from them.",
+                        "Accuracy versus precision; systematic errors shift readings, random errors scatter them and are reduced by averaging.",
+                        "Dimensional analysis: equations must be dimensionally homogeneous; force is M L T^-2, energy M L^2 T^-2."
+                      ],
+                      "terms": [
+                        {
+                          "t": "physical quantity",
+                          "d": "a measurable property expressed by a number times a unit"
+                        },
+                        {
+                          "t": "fundamental quantity",
+                          "d": "one of the seven quantities defined independently in the SI system"
+                        },
+                        {
+                          "t": "dimensional analysis",
+                          "d": "checking that both sides of an equation have the same combination of fundamental dimensions"
+                        }
+                      ],
+                      "examples": [
+                        "72 km/h divided by 3.6 gives 20 m/s, the everyday conversion between road speed and SI speed."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -61711,6 +61744,39 @@
                       ],
                       "examples": [
                         "A 1000 kg car accelerating at 2 m/s squared needs a resultant force of 2000 newtons."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-lm1",
+                      "title": "Linear motion: scalars and vectors, velocity, acceleration and motion graphs",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Linear motion is motion along a straight line, and its description begins by distinguishing scalars from vectors: a scalar has magnitude only, like distance and speed, while a vector has magnitude and direction, like displacement, velocity and acceleration; confusing distance with displacement is the classic first error: a runner completing a full lap covers 400 m of distance but has zero displacement, because displacement measures only the change of position from start to finish. Average velocity is displacement divided by the time taken, and average speed is distance divided by time; instantaneous velocity is the velocity at one moment, the limit of average velocity as the interval shrinks, and it equals the slope of the position-time graph at that instant. Acceleration is the rate of change of velocity with time: a = (v - u) / t, where u is the initial and v the final velocity; a positive acceleration in the chosen direction increases the velocity, while a negative one decreases it, which is why deceleration is acceleration with the opposite sign; the SI unit is meter per second squared. For uniformly accelerated motion, the three equations of motion organize every problem: v = u + a t links the velocities and time; s = u t + (1/2) a t^2 links displacement and time; v^2 = u^2 + 2 a s links velocities and displacement without time; choosing the right equation means listing the known and wanted quantities first. Free fall is uniformly accelerated motion under gravity alone: near the Earth all objects fall with the same acceleration g, about 9.8 m/s^2 downward, independent of their mass, as Galileo showed; an object thrown upward slows at g until its velocity is zero at the maximum height, then speeds up downward, and returns to the launch level with the same speed it had when thrown. Motion graphs carry the same information visually: on a position-time graph the slope is the velocity, a horizontal line means rest, and a curve means changing velocity; on a velocity-time graph the slope is the acceleration and the area under the curve is the displacement; a velocity-time line below the axis means motion in the negative direction. Relative motion appears when two objects move along the same line: the relative velocity of A with respect to B is the velocity of A minus the velocity of B, which explains why two cars moving in the same direction approach slowly while cars moving in opposite directions approach fast. Common errors: mixing distance and displacement, using speed where velocity is needed, sign errors with directions, and reading the area of a position-time graph as if it were a velocity-time graph. Method: choose a positive direction, list the five quantities s, u, v, a, t, pick the equation that contains the three known and one wanted, solve, and check the sign and unit. Practice: a car accelerates uniformly from rest to 20 m/s in 8 s; find its acceleration and the distance covered, then describe both motion graphs.",
+                      "points": [
+                        "Scalars have magnitude only, vectors have magnitude and direction; distance is scalar, displacement vector.",
+                        "Equations of uniform acceleration: v = u + a t ; s = u t + (1/2) a t^2 ; v^2 = u^2 + 2 a s.",
+                        "Graphs: slope of position-time is velocity; slope of velocity-time is acceleration; area under velocity-time is displacement."
+                      ],
+                      "terms": [
+                        {
+                          "t": "displacement",
+                          "d": "the vector change of position from start to finish"
+                        },
+                        {
+                          "t": "acceleration",
+                          "d": "the rate of change of velocity with time, a = (v - u) / t"
+                        },
+                        {
+                          "t": "free fall",
+                          "d": "motion under gravity alone with acceleration g about 9.8 m/s^2"
+                        }
+                      ],
+                      "examples": [
+                        "A car accelerating from rest to 20 m/s in 8 s has a = 2.5 m/s^2 and covers s = (1/2) a t^2 = 80 m."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -61798,6 +61864,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-pm1",
+                      "title": "Properties of matter: states, density, pressure and elasticity",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Matter exists in three familiar states with distinct particle arrangements: in solids the particles are tightly packed in fixed positions and only vibrate, so solids keep their shape and volume; in liquids the particles are close but free to slide past each other, so liquids keep their volume but take the shape of the container; in gases the particles are far apart and move freely, so gases fill any container and are easily compressed; changes of state, melting, evaporation, condensation, freezing and sublimation, occur by adding or removing energy while the temperature stays constant during the change. Density links mass and volume: rho = m / V, measured in kilograms per cubic meter; it is a property of the material, not the object: a small nail and a large ship of the same steel have the same density; objects denser than a liquid sink in it, objects less dense float, which is why ice floats on water and a steel ship floats because its average density, including the air inside, is less than water. Pressure is force per unit area: p = F / A, measured in pascals, one newton per square meter; the same force gives more pressure on a smaller area, which is why knives are sharp and snowshoes are wide; pressure in a liquid increases with depth according to p = rho g h, acting equally in all directions at the same depth, which is why dams are thicker at the bottom and why the ears feel pressure when diving; atmospheric pressure, about 101 kilopascals at sea level, is the weight of the air above us and is measured by a barometer. Pascal's principle states that pressure applied to an enclosed fluid is transmitted equally to all parts of the fluid; hydraulic machines exploit it: a small force on a small piston creates a pressure that pushes a large piston with a multiplied force, the working secret of car brakes and hydraulic lifts, where the force multiplication equals the ratio of the piston areas. Archimedes' principle describes buoyancy: a body immersed in a fluid experiences an upthrust equal to the weight of the fluid it displaces; if the upthrust equals the weight, the body floats; if it is less, the body sinks; this single principle explains ships, balloons and submarines. Elasticity is the property of returning to the original shape after deformation: Hooke's law states that the extension of a spring is proportional to the applied force, F = k x, within the elastic limit; beyond that limit the material deforms permanently; the spring constant k measures stiffness. Common errors: confusing mass with weight, density with heaviness of the object, pressure with force, and applying Hooke's law beyond the elastic limit. Practice: compute the density of a 2 kg block of volume 0.001 m^3, the pressure at 10 m depth in water, and explain why a hydraulic lift multiplies force.",
+                      "points": [
+                        "States: solids fixed particles, liquids sliding particles, gases free particles; changes of state occur at constant temperature.",
+                        "Density rho = m / V ; pressure p = F / A ; liquid pressure grows with depth: p = rho g h.",
+                        "Pascal: pressure transmitted equally in an enclosed fluid (hydraulics); Archimedes: upthrust equals weight of displaced fluid; Hooke: F = k x."
+                      ],
+                      "terms": [
+                        {
+                          "t": "density",
+                          "d": "mass per unit volume, rho = m / V"
+                        },
+                        {
+                          "t": "pressure",
+                          "d": "force per unit area, p = F / A, measured in pascals"
+                        },
+                        {
+                          "t": "buoyancy",
+                          "d": "the upthrust on an immersed body, equal to the weight of displaced fluid"
+                        }
+                      ],
+                      "examples": [
+                        "At 10 m depth in water the extra pressure is rho g h = 1000 x 9.8 x 10 = 98 kPa, about one extra atmosphere."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -61875,6 +61974,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-ht1",
+                      "title": "Heat: temperature, thermal expansion, specific heat capacity and heat transfer",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Heat and temperature are related but distinct: temperature measures how hot a body is, the average kinetic energy of its particles, and is measured in degrees Celsius or kelvins, while heat is energy in transfer from a hotter body to a colder one, measured in joules; the kelvin scale starts at absolute zero, minus 273.15 degrees Celsius, the temperature at which particle motion is minimal, and converting is simple: K = C + 273. Thermal expansion is the increase in size of materials when heated: solids expand slightly, liquids more, gases most; it explains gaps in railway tracks, the sag of power lines in summer and the working of the bimetallic strip, two metals of different expansivities bonded together that bend when heated, used in thermostats; water behaves unusually between 0 and 4 degrees, contracting when heated, which is why ice floats and lakes freeze from the top. Specific heat capacity c is the energy needed to raise the temperature of one kilogram of a substance by one degree: Q = m c delta T; water has an unusually high specific heat, 4200 joules per kilogram per degree, which is why it heats and cools slowly, moderating coastal climates and serving as a coolant in car engines and a heat store in heating systems; metals have low specific heats and heat quickly. Latent heat is the energy absorbed or released during a change of state at constant temperature: the specific latent heat of fusion for melting, and of vaporization for boiling; Q = m L; boiling water stays at 100 degrees while it turns to steam, and steam burns are worse than boiling water burns because steam releases its large latent heat on condensing. Heat transfers by three mechanisms: conduction, the passing of energy through a material by particle collisions without the material moving, fast in metals which have free electrons, slow in insulators like wood and air; convection, the transfer by the bulk movement of fluids, where hot fluid rises because it is less dense and cold fluid sinks, creating the convection currents that heat rooms and drive sea breezes; and radiation, the transfer by electromagnetic waves that needs no medium, which is how the Sun warms the Earth and why dark matte surfaces absorb and emit better than shiny light ones. Applications of transfer principles fill daily life: the vacuum flask limits all three mechanisms, with a vacuum to stop conduction and convection and silvered walls to reflect radiation; radiator fins increase surface area; house insulation traps air, a poor conductor. Common errors: saying a body contains heat, confusing temperature with heat, forgetting that state changes occur at constant temperature, and thinking radiation needs a medium. Practice: compute the energy to heat 2 kg of water by 50 degrees, then to vaporize it, and explain each feature of the vacuum flask.",
+                      "points": [
+                        "Temperature is average particle kinetic energy; heat is energy in transfer; K = C + 273.",
+                        "Q = m c delta T for heating; water c = 4200 J/(kg.K); Q = m L for state changes at constant temperature.",
+                        "Transfer: conduction through materials, convection by fluid movement, radiation by waves needing no medium."
+                      ],
+                      "terms": [
+                        {
+                          "t": "specific heat capacity",
+                          "d": "energy to raise one kilogram of a substance by one degree"
+                        },
+                        {
+                          "t": "latent heat",
+                          "d": "energy absorbed or released during a change of state at constant temperature"
+                        },
+                        {
+                          "t": "convection",
+                          "d": "heat transfer by the bulk movement of fluids, hot rising and cold sinking"
+                        }
+                      ],
+                      "examples": [
+                        "Heating 2 kg of water by 50 degrees needs Q = 2 x 4200 x 50 = 420 kJ, before any boiling begins."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -61942,6 +62074,39 @@
                       ],
                       "examples": [
                         "In a fission station, heat boils water and steam turns turbines connected to generators."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-mp1",
+                      "title": "Modern physics: the structure of the atom, radioactivity and nuclear energy",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Modern physics begins where classical physics fails, at very small scales and very high speeds; its first revolution was the picture of the atom: Dalton imagined indivisible spheres, Thomson discovered the electron and proposed the plum pudding model, Rutherford's gold foil experiment, in which a few alpha particles bounced back from a thin foil, proved the atom is mostly empty space with a tiny dense positive nucleus, and Bohr placed the electrons in fixed energy levels, explaining why atoms emit and absorb light at definite wavelengths only; the modern quantum model replaces exact orbits with probability clouds, but the energy levels remain. The nucleus contains protons, positively charged, and neutrons, neutral; the atomic number Z is the number of protons and fixes the element, while the mass number A is the total of protons and neutrons; isotopes are atoms of the same element with different numbers of neutrons, chemically identical but with different nuclear stability; the strong nuclear force holds the nucleus together against the electrical repulsion of the protons, acting only at very short range. Radioactivity is the spontaneous decay of unstable nuclei into more stable ones, with three classic types of emission: alpha particles, helium nuclei, heavy and strongly ionizing but stopped by paper or skin; beta particles, fast electrons that penetrate further and are stopped by a few millimeters of aluminum; and gamma rays, high-energy electromagnetic waves, the most penetrating, needing thick lead or concrete; alpha decay lowers both A and Z, beta decay raises Z by one while A stays, and gamma emission carries away energy without changing A or Z. The half-life is the time for half the nuclei in a sample to decay: it is constant for each isotope, independent of temperature or chemical state, and after each half-life the remaining activity halves again; half-lives range from fractions of a second to billions of years, which is what makes carbon-14 dating of ancient remains possible and what makes some nuclear waste dangerous for so long. Nuclear energy comes from the binding energy of the nucleus: in fission, a heavy nucleus like uranium-235 absorbs a neutron and splits into two lighter nuclei plus neutrons and energy, and if each fission releases neutrons that cause further fissions, a chain reaction runs, controlled in reactors and uncontrolled in bombs; in fusion, light nuclei like hydrogen isotopes join into heavier ones, releasing even more energy per kilogram, the process that powers the Sun and the hope of future clean reactors, though achieving it on Earth needs extreme temperatures. Radiation is both useful and hazardous: medicine uses it in imaging and cancer treatment, industry in gauging and sterilization, and agriculture in tracing; but ionizing radiation damages living cells, so protection follows three principles: reduce time of exposure, increase distance from the source, and use shielding suited to the radiation type. Common errors: confusing isotopes with ions, thinking half-life halves the time rather than the amount, mixing alpha beta gamma penetration, and believing radiation is always harmful at any dose. Practice: compute the remaining fraction of an isotope after three half-lives, balance a simple alpha decay equation, and explain the three protection principles.",
+                      "points": [
+                        "Atom: Rutherford's tiny positive nucleus from the gold foil experiment; Bohr's fixed energy levels explain line spectra.",
+                        "Isotopes: same Z, different A; alpha, beta, gamma emissions differ in charge, mass and penetration; half-life halves the remaining nuclei each period.",
+                        "Fission splits heavy nuclei (reactors), fusion joins light ones (the Sun); protection: time, distance, shielding."
+                      ],
+                      "terms": [
+                        {
+                          "t": "isotope",
+                          "d": "atoms of the same element with different numbers of neutrons"
+                        },
+                        {
+                          "t": "half-life",
+                          "d": "the time for half the unstable nuclei in a sample to decay"
+                        },
+                        {
+                          "t": "fission",
+                          "d": "splitting of a heavy nucleus into lighter nuclei with release of energy"
+                        }
+                      ],
+                      "examples": [
+                        "After three half-lives, a sample keeps (1/2)^3 = 1/8 of its original radioactive nuclei."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

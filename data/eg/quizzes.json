@@ -343284,6 +343284,491 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-pn-pq1-e404",
+      "lessonId": "eg-les-g11-pn-pq1",
+      "topicId": "eg-top-g11-pn-u1",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Physical quantities and units: SI system, measurement and dimensional analysis",
+      "questions": [
+        {
+          "id": "e404-pq1q1",
+          "type": "mcq",
+          "body": "The SI unit of force, the newton, equals :",
+          "choices": [
+            "m / s^2",
+            "kg / m s^2",
+            "kg m s",
+            "kg m / s^2"
+          ],
+          "answer": 3,
+          "explain": "derived units.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-pq1q2",
+          "type": "mcq",
+          "body": "Accuracy means :",
+          "choices": [
+            "the number of digits",
+            "closeness to the true value",
+            "closeness of repeated readings",
+            "the size of the unit"
+          ],
+          "answer": 1,
+          "explain": "accuracy versus precision.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-pq1q3",
+          "type": "mcq",
+          "body": "The dimensions of energy are :",
+          "choices": [
+            "M L^2 T^-1",
+            "M L T^-1",
+            "M L T^-2",
+            "M L^2 T^-2"
+          ],
+          "answer": 3,
+          "explain": "dimensions كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-pq1q4",
+          "type": "mcq",
+          "body": "The prefix nano means :",
+          "choices": [
+            "one millionth",
+            "one billionth",
+            "one thousand",
+            "one thousandth"
+          ],
+          "answer": 1,
+          "explain": "prefixes كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-pq1q5",
+          "type": "tf",
+          "body": "Random errors are reduced by repeating the measurement and averaging.",
+          "answer": true,
+          "explain": "types of error.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-pq1q6",
+          "type": "tf",
+          "body": "A formula can be correct even if its two sides have different dimensions.",
+          "answer": false,
+          "explain": "Physical equations must be dimensionally homogeneous; different dimensions prove the formula is wrong.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-pq1q7",
+          "type": "written",
+          "body": "Convert 72 km/h to meters per second and explain the factor.",
+          "modelAnswer": "Multiply by 1000 meters per kilometer and divide by 3600 seconds per hour, which together give division by 3.6; so 72 / 3.6 = 20 m/s.",
+          "explain": "unit conversion.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-pq1q8",
+          "type": "written",
+          "body": "Use dimensional analysis to check v^2 = 2 a s.",
+          "modelAnswer": "v^2 has dimensions L^2 T^-2 ; 2 a s has (L T^-2) x L = L^2 T^-2 ; both sides match, so the formula is dimensionally consistent.",
+          "explain": "dimensional check.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pn-lm1-e404",
+      "lessonId": "eg-les-g11-pn-lm1",
+      "topicId": "eg-top-g11-pn-u2",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Linear motion: scalars and vectors, velocity, acceleration and motion graphs",
+      "questions": [
+        {
+          "id": "e404-lm1q1",
+          "type": "mcq",
+          "body": "Displacement is :",
+          "choices": [
+            "always equal to distance",
+            "the total path length",
+            "a vector: the change of position",
+            "a scalar"
+          ],
+          "answer": 2,
+          "explain": "scalars and vectors.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-lm1q2",
+          "type": "mcq",
+          "body": "The area under a velocity-time graph gives :",
+          "choices": [
+            "the force",
+            "the displacement",
+            "the acceleration",
+            "the speed"
+          ],
+          "answer": 1,
+          "explain": "motion graphs.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-lm1q3",
+          "type": "mcq",
+          "body": "In free fall near the Earth, all objects fall with :",
+          "choices": [
+            "constant velocity",
+            "acceleration depending on mass",
+            "zero acceleration",
+            "the same acceleration g independent of mass"
+          ],
+          "answer": 3,
+          "explain": "free fall كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-lm1q4",
+          "type": "mcq",
+          "body": "The equation linking velocities and displacement without time is :",
+          "choices": [
+            "a = v / t",
+            "v = u + a t",
+            "s = u t",
+            "v^2 = u^2 + 2 a s"
+          ],
+          "answer": 3,
+          "explain": "equations of motion.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-lm1q5",
+          "type": "tf",
+          "body": "A full lap on a track gives zero displacement but a distance equal to the track length.",
+          "answer": true,
+          "explain": "distance versus displacement.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-lm1q6",
+          "type": "tf",
+          "body": "On a velocity-time graph, the area under the curve equals the acceleration.",
+          "answer": false,
+          "explain": "The area is the displacement; the acceleration is the slope of the velocity-time graph.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-lm1q7",
+          "type": "written",
+          "body": "A ball is thrown straight up at 15 m/s: find the maximum height, taking g = 10 m/s^2.",
+          "modelAnswer": "At the top v = 0; from v^2 = u^2 + 2 a s with a = -10 : s = 225 / 20 = 11.25 m.",
+          "explain": "vertical motion.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-lm1q8",
+          "type": "written",
+          "body": "Explain why two cars moving in the same direction at 80 and 60 km/h approach slowly while two cars at the same speeds in opposite directions approach fast.",
+          "modelAnswer": "The relative velocity is the difference of velocities: in the same direction it is 20 km/h, in opposite directions it is 140 km/h; the rate of approach is the relative velocity, so opposite directions close the gap seven times faster.",
+          "explain": "relative motion.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pn-pm1-e404",
+      "lessonId": "eg-les-g11-pn-pm1",
+      "topicId": "eg-top-g11-pn-u3",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Properties of matter: states, density, pressure and elasticity",
+      "questions": [
+        {
+          "id": "e404-pm1q1",
+          "type": "mcq",
+          "body": "Density equals :",
+          "choices": [
+            "weight times volume",
+            "volume divided by mass",
+            "mass times volume",
+            "mass divided by volume"
+          ],
+          "answer": 3,
+          "explain": "density كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-pm1q2",
+          "type": "mcq",
+          "body": "The SI unit of pressure is :",
+          "choices": [
+            "the newton",
+            "the joule",
+            "the pascal",
+            "the watt"
+          ],
+          "answer": 2,
+          "explain": "pressure unit.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-pm1q3",
+          "type": "mcq",
+          "body": "Pressure in a liquid at a given depth acts :",
+          "choices": [
+            "only sideways",
+            "equally in all directions",
+            "only downward",
+            "only upward"
+          ],
+          "answer": 1,
+          "explain": "liquid pressure.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-pm1q4",
+          "type": "mcq",
+          "body": "Pascal's principle states that pressure in an enclosed fluid is :",
+          "choices": [
+            "doubled at the piston",
+            "zero at depth",
+            "lost at the walls",
+            "transmitted equally to all parts"
+          ],
+          "answer": 3,
+          "explain": "Pascal كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-pm1q5",
+          "type": "tf",
+          "body": "Archimedes' principle says the upthrust equals the weight of the displaced fluid.",
+          "answer": true,
+          "explain": "buoyancy كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-pm1q6",
+          "type": "tf",
+          "body": "Hooke's law holds for any extension of a spring, however large.",
+          "answer": false,
+          "explain": "Hooke's law holds only within the elastic limit; beyond it the spring deforms permanently.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-pm1q7",
+          "type": "written",
+          "body": "Explain why a hydraulic lift raises a car with a small applied force.",
+          "modelAnswer": "Pressure is transmitted equally through the oil: the small force on the small piston creates a pressure that pushes the large piston; since force equals pressure times area, the large piston gets a force multiplied by the ratio of the areas.",
+          "explain": "hydraulics كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-pm1q8",
+          "type": "written",
+          "body": "A block of mass 2 kg has volume 0.001 m^3: find its density and say whether it floats on water.",
+          "modelAnswer": "rho = m / V = 2 / 0.001 = 2000 kg/m^3, greater than water's 1000 kg/m^3, so the block sinks.",
+          "explain": "calculation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pn-ht1-e404",
+      "lessonId": "eg-les-g11-pn-ht1",
+      "topicId": "eg-top-g11-pn-u4",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Heat: temperature, thermal expansion, specific heat capacity and heat transfer",
+      "questions": [
+        {
+          "id": "e404-ht1q1",
+          "type": "mcq",
+          "body": "Heat is :",
+          "choices": [
+            "energy in transfer from hot to cold",
+            "a fluid in bodies",
+            "the same as temperature",
+            "stored coldness"
+          ],
+          "answer": 0,
+          "explain": "heat versus temperature.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-ht1q2",
+          "type": "mcq",
+          "body": "The specific heat capacity of water is unusually :",
+          "choices": [
+            "low",
+            "negative",
+            "high, about 4200 J/(kg.K)",
+            "zero"
+          ],
+          "answer": 2,
+          "explain": "specific heat.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-ht1q3",
+          "type": "mcq",
+          "body": "During a change of state, the temperature :",
+          "choices": [
+            "falls",
+            "doubles",
+            "stays constant",
+            "rises"
+          ],
+          "answer": 2,
+          "explain": "latent heat.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-ht1q4",
+          "type": "mcq",
+          "body": "Heat transfer that needs no medium is :",
+          "choices": [
+            "expansion",
+            "convection",
+            "radiation",
+            "conduction"
+          ],
+          "answer": 2,
+          "explain": "radiation كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-ht1q5",
+          "type": "tf",
+          "body": "Metals are good conductors because of their free electrons.",
+          "answer": true,
+          "explain": "conduction كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-ht1q6",
+          "type": "tf",
+          "body": "Steam at 100 degrees burns less than boiling water at 100 degrees.",
+          "answer": false,
+          "explain": "Steam burns more: it releases its large latent heat of vaporization on condensing on the skin.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-ht1q7",
+          "type": "written",
+          "body": "Explain how a vacuum flask keeps drinks hot.",
+          "modelAnswer": "The vacuum between the double walls stops conduction and convection, the silvered surfaces reflect radiation back inside, and the cork or plastic stopper is a poor conductor; all three transfer mechanisms are minimized.",
+          "explain": "applications.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-ht1q8",
+          "type": "written",
+          "body": "Calculate the energy to raise 3 kg of copper, c = 400 J/(kg.K), by 80 degrees.",
+          "modelAnswer": "Q = m c delta T = 3 x 400 x 80 = 96 kJ.",
+          "explain": "calculation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pn-mp1-e404",
+      "lessonId": "eg-les-g11-pn-mp1",
+      "topicId": "eg-top-g11-pn-md",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Modern physics: the structure of the atom, radioactivity and nuclear energy",
+      "questions": [
+        {
+          "id": "e404-mp1q1",
+          "type": "mcq",
+          "body": "Rutherford's gold foil experiment showed :",
+          "choices": [
+            "electrons in orbits",
+            "indivisible atoms",
+            "a plum pudding atom",
+            "a tiny dense positive nucleus"
+          ],
+          "answer": 3,
+          "explain": "atomic models.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-mp1q2",
+          "type": "mcq",
+          "body": "Isotopes of an element differ in :",
+          "choices": [
+            "the element name",
+            "the number of electrons",
+            "the number of protons",
+            "the number of neutrons"
+          ],
+          "answer": 3,
+          "explain": "isotopes كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-mp1q3",
+          "type": "mcq",
+          "body": "The most penetrating radiation is :",
+          "choices": [
+            "gamma",
+            "sound",
+            "alpha",
+            "beta"
+          ],
+          "answer": 0,
+          "explain": "radiation types.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-mp1q4",
+          "type": "mcq",
+          "body": "The half-life of an isotope is :",
+          "choices": [
+            "zero",
+            "constant for each isotope",
+            "halved by heating",
+            "dependent on temperature"
+          ],
+          "answer": 1,
+          "explain": "half-life كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-mp1q5",
+          "type": "tf",
+          "body": "Beta decay raises the atomic number by one while the mass number stays the same.",
+          "answer": true,
+          "explain": "decay types.",
+          "difficulty": 1
+        },
+        {
+          "id": "e404-mp1q6",
+          "type": "tf",
+          "body": "Fusion powers nuclear reactors used for electricity today.",
+          "answer": false,
+          "explain": "Today's reactors use fission; fusion powers the Sun and is still being developed for reactors.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-mp1q7",
+          "type": "written",
+          "body": "An isotope has a half-life of 5 days: what fraction remains after 15 days?",
+          "modelAnswer": "15 days is three half-lives; the remaining fraction is (1/2)^3 = 1/8 of the original amount.",
+          "explain": "calculation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e404-mp1q8",
+          "type": "written",
+          "body": "State the three principles of protection against ionizing radiation and why each works.",
+          "modelAnswer": "Time: less exposure time means less absorbed dose; distance: intensity falls rapidly with distance from the source; shielding: appropriate materials absorb the radiation, paper for alpha, aluminum for beta, thick lead or concrete for gamma.",
+          "explain": "radiation safety.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
