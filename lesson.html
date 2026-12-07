@@ -82,20 +82,20 @@ if (!found) {
     ${reqs.length ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="git-fork"></i><div>قبل هذا الدرس يُفترض إتقان: ${reqs.map(r => `<a href="lesson.html?lesson=${r.lesson.id}">${md(r.lesson.title)}</a>`).join('، ')}</div></div>` : ''}
     <div class="card" style="margin-bottom:16px">
       <h3 style="margin-bottom:10px"><i data-lucide="book-open"></i> الخلاصة</h3>
-      <p>${md(lesson.summary)}</p>
-      <div id="voice-slot"></div>
+      <div id="voice-slot" style="margin-bottom:10px"></div>
+      <p data-ln>${md(lesson.summary)}</p>
     </div>
     <div class="card" style="margin-bottom:20px">
       <h3 style="margin-bottom:12px"><i data-lucide="list-checks"></i> النقاط الأساسية</h3>
-      <ul class="clean">${(lesson.points || []).map(p => `<li class="tick"><i data-lucide="circle-check"></i><span>${md(p)}</span></li>`).join('')}</ul>
+      <ul class="clean">${(lesson.points || []).map(p => `<li class="tick" data-ln><i data-lucide="circle-check"></i><span>${md(p)}</span></li>`).join('')}</ul>
     </div>
     ${(lesson.terms || []).length ? `<div class="card" style="margin-bottom:20px">
       <h3 style="margin-bottom:12px"><i data-lucide="shapes"></i> المصطلحات المهمة</h3>
-      <div class="stack" style="gap:10px">${lesson.terms.map(t => `<div><strong>${md(t.t)}</strong> <span class="muted">— ${md(t.d)}</span></div>`).join('')}</div>
+      <div class="stack" style="gap:10px">${lesson.terms.map(t => `<div data-ln><strong>${md(t.t)}</strong> <span class="muted">— ${md(t.d)}</span></div>`).join('')}</div>
     </div>` : ''}
     ${(lesson.examples || []).length ? `<div class="card" style="margin-bottom:24px">
       <h3 style="margin-bottom:12px"><i data-lucide="target"></i> أمثلة محلولة</h3>
-      <div class="stack" style="gap:10px">${lesson.examples.map(e => `<div class="explain" style="margin:0"><p style="margin:0">${md(e)}</p></div>`).join('')}</div>
+      <div class="stack" style="gap:10px">${lesson.examples.map(e => `<div class="explain" style="margin:0" data-ln><p style="margin:0">${md(e)}</p></div>`).join('')}</div>
     </div>` : ''}
     ${contentRefs.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--teal,#14b8a6)">
       <h3 style="margin-bottom:8px"><i data-lucide="badge-check"></i> المرجع الذي قورن به هذا الدرس</h3>
@@ -164,13 +164,9 @@ if (!found) {
     refreshIcons();
   });
 }
-{ // استمع: قراءة الخلاصة والنقاط بصوت المتصفح المجاني (VOICE_ACCESS في voice.js)
+{ // استمع: مشغّل صوتي للدرس كله بصوت المتصفح المجاني مع تظليل المقطع المقروء (assets/js/listen.js)
   const slot = document.getElementById('voice-slot');
-  if (slot && found) {
-    const L = found.lesson || {};
-    const plain = t => String(t || '').replace(/[*_`#>]/g, '').replace(/\$[^$]*\$/g, ' ').trim();
-    attachVoiceButton(slot, [plain(L.summary), ...(L.points || []).map(plain)].filter(Boolean).join('. '));
-  }
+  if (slot && found) import('./assets/js/listen.js').then(m => { m.mountListen(slot, found.lesson || {}); refreshIcons(); });
 }
 refreshIcons();
 </script>
