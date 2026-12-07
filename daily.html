@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحدي اليوم — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.dq .ch{display:block;width:100%;text-align:start;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);font-family:inherit;cursor:pointer;margin-top:8px;font-size:15px}
+.dq .ch.ok{border-color:var(--success);background:rgba(34,197,94,.14)} .dq .ch.bad{border-color:var(--danger,#ef4444);background:rgba(239,68,68,.12)}
+.dstat{display:flex;gap:10px;flex-wrap:wrap}.dstat .card{flex:1;min-width:120px;text-align:center;padding:12px}.dstat b{display:block;font-size:26px}
+.dbar{height:8px;border-radius:99px;background:var(--surface-2,#e5e7eb);overflow:hidden;margin:10px 0}.dbar i{display:block;height:100%;background:linear-gradient(90deg,#4f46e5,#14b8a6);transition:width .3s}
+</style>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:720px"></main>
+<script type="module">
+import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { getCurriculum, getSubjectQuizzes } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+import { DAILY_SIZE, dateKey, seededPick, pickSubject, streak, complete } from './assets/js/dailycore.js';
+
+boot('daily.html');
+const app = document.getElementById('app');
+const KEY = 'nabiq.daily';
+const readState = () => { try { return JSON.parse(localStorage.getItem(KEY)) || { days: {}, points: 0 }; } catch { return { days: {}, points: 0 }; } };
+const saveState = s => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
+const today = dateKey();
+let country = 'ps'; try { country = localStorage.getItem('nabiq.country') || 'ps'; } catch {}
+
+const head = st => `<div class="between" style="margin-bottom:6px"><h2>تحدي اليوم</h2><span class="chip info">${today}</span></div>
+  <p class="sub">${DAILY_SIZE} أسئلة جديدة كل يوم من إحدى موادك. أنجزها كل يوم لتبني سلسلة أيام متتالية وتجمع نقاطًا. التقدم محفوظ على جهازك فقط.</p>
+  <div class="dstat" style="margin:12px 0"><div class="card"><b>${streak(st.days, today)}</b><span class="muted small">أيام متتالية</span></div><div class="card"><b>${st.points}</b><span class="muted small">نقاط التحدي</span></div></div>`;
+
+async function main() {
+  const st = readState();
+  const done = st.days[today];
+  if (done) {
+    app.innerHTML = head(st) + `<div class="card" style="text-align:center"><h3>أنجزت تحدي اليوم</h3><p>نتيجتك ${done.score} من ${done.total}. عُد غدًا لتحدٍّ جديد وحافظ على سلسلتك.</p>
+      <a class="btn" href="review.html?tab=mistakes">راجع أخطاءك</a></div>`;
+    refreshIcons(); return;
+  }
+  app.innerHTML = head(st) + '<div class="card muted" style="text-align:center">جارٍ تجهيز أسئلة اليوم…</div>';
+  const cur = await getCurriculum();
+  const all = [];
+  for (const sg of cur.stages) for (const tr of sg.tracks || []) for (const s of tr.subjects || []) if (!s.sharedAlias && (s.topics || []).some(t => (t.lessons || []).length)) all.push(s);
+  const prof = store.getProfile();
+  const mine = all.filter(s => (prof?.subjects || []).includes(s.id));
+  const pool = mine.length ? mine : all;
+  const sid = pickSubject(pool.map(s => s.id), today, country);
+  const subj = pool.find(s => s.id === sid);
+  let data; try { data = (await getSubjectQuizzes(sid)).quizzes; } catch { data = null; }
+  const qs = [];
+  const seen = new Set();
+  for (const qz of data || []) for (const q of qz.questions || []) {
+    if (q.type !== 'mcq' && q.type !== 'tf') continue;
+    const k = qz.id + '|' + q.id; if (seen.has(k)) continue; seen.add(k);
+    qs.push({ ...q, quizId: qz.id });
+  }
+  if (qs.length < 3) { app.innerHTML = head(st) + '<div class="card muted" style="text-align:center">تعذّر تجهيز تحدي اليوم الآن. تحقق من الاتصال وحاول لاحقًا.</div>'; return; }
+  const picked = seededPick(qs, today + '|' + sid + '|' + country, DAILY_SIZE);
+  let i = 0, score = 0;
+  const render = () => {
+    const q = picked[i];
+    const body = q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>'
+      : (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${md(String(c))}</button>`).join('');
+    app.innerHTML = head(st) + `<div class="card dq">
+      <div class="between"><span class="chip">${subj.name}</span><span class="muted small">السؤال ${i + 1} من ${picked.length}</span></div>
+      <div class="dbar"><i style="width:${(i / picked.length) * 100}%"></i></div>
+      <div style="font-weight:700;font-size:17px;margin-bottom:6px">${md(String(q.body))}</div>${body}
+      <div id="fb" style="margin-top:12px"></div></div>`;
+    refreshIcons();
+    app.querySelector('.dq').onclick = e => {
+      const ch = e.target.closest('.ch'); const dq = app.querySelector('.dq');
+      if (ch && !dq.dataset.done) {
+        dq.dataset.done = '1';
+        const ok = q.type === 'tf' ? String(q.answer) === ch.dataset.k : Number(ch.dataset.k) === Number(q.answer);
+        if (ok) score++;
+        dq.querySelectorAll('.ch').forEach(b => { const right = q.type === 'tf' ? String(q.answer) === b.dataset.k : Number(b.dataset.k) === Number(q.answer); if (right) b.classList.add('ok'); else if (b === ch) b.classList.add('bad'); });
+        try { store.recordAttempt(q.quizId, q.id, ok, ch.dataset.k); } catch {}
+        const last = i === picked.length - 1;
+        dq.querySelector('#fb').innerHTML = `<strong style="color:var(${ok ? '--success' : '--warning'})">${ok ? 'إجابة صحيحة' : 'إجابة غير صحيحة'}</strong>${q.explain ? `<div class="muted small" style="margin-top:6px">${md(String(q.explain))}</div>` : ''}<button class="btn" id="nx" style="margin-top:12px">${last ? 'أنهِ التحدي' : 'السؤال التالي'}</button>`;
+      } else if (e.target.closest('#nx')) {
+        if (i < picked.length - 1) { i++; render(); } else finish();
+      }
+    };
+  };
+  const finish = () => {
+    const r = complete(readState(), today, score, picked.length);
+    saveState(r.state);
+    const sk = streak(r.state.days, today);
+    app.innerHTML = head(r.state) + `<div class="card" style="text-align:center"><h3>${score === picked.length ? 'ممتاز! نتيجة كاملة' : 'أنهيت تحدي اليوم'}</h3>
+      <p style="font-size:20px;margin:6px 0">${score} من ${picked.length}</p>
+      <p>ربحت <strong>${r.gained}</strong> نقطة، وسلسلتك ${sk} ${sk === 1 ? 'يوم' : 'أيام'}.</p>
+      <p class="muted small">الأسئلة التي أخطأت فيها تظهر في سجل الأخطاء لتراجعها.</p>
+      <a class="btn" href="review.html?tab=mistakes">سجل الأخطاء</a></div>`;
+    refreshIcons();
+  };
+  render();
+}
+main().catch(() => { app.innerHTML = '<div class="card muted" style="text-align:center">تعذّر تحميل تحدي اليوم. حاول لاحقًا.</div>'; });
+</script>
+</body>
+</html>

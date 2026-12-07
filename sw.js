@@ -2,8 +2,8 @@
 const CACHE = 'distinct-v1389';
 // قشرة خفيفة فقط تُخزَّن مسبقًا، كل ملف على حدة؛ أي انقطاع لا يُفشل التثبيت. البيانات والصفحات الأخرى تُخزَّن عند أول استخدام.
 const PRECACHE = [
-  './', 'index.html', 'achievements.html', 'changelog.html', 'exams.html', 'assets/css/app.css', 'assets/vendor/lucide.min.js',
-  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/progress.js', 'assets/js/journey.js', 'assets/js/nextlesson.js', 'assets/js/exams.js', 'assets/js/quizvariant.js', 'assets/js/ui.js', 'assets/js/achcore.js', 'assets/js/achbadge.js', 'assets/js/freecore.js', 'assets/js/tutor-free.js', 'assets/js/pwa.js', 'assets/js/weakness.js', 'assets/js/studyplan.js', 'assets/js/focus.js', 'assets/js/focusui.js', 'assets/js/oldcurr.js', 'assets/js/gsearch.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/listen.js', 'assets/js/rating.js', 'assets/js/search.js',
+  './', 'index.html', 'achievements.html', 'daily.html', 'changelog.html', 'exams.html', 'assets/css/app.css', 'assets/vendor/lucide.min.js',
+  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/progress.js', 'assets/js/journey.js', 'assets/js/nextlesson.js', 'assets/js/exams.js', 'assets/js/quizvariant.js', 'assets/js/ui.js', 'assets/js/achcore.js', 'assets/js/achbadge.js', 'assets/js/freecore.js', 'assets/js/tutor-free.js', 'assets/js/pwa.js', 'assets/js/weakness.js', 'assets/js/studyplan.js', 'assets/js/focus.js', 'assets/js/focusui.js', 'assets/js/oldcurr.js', 'assets/js/gsearch.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/dailycore.js', 'assets/js/listen.js', 'assets/js/rating.js', 'assets/js/search.js',
   'assets/img/logo.svg', 'data/curriculum.lite.json', 'data/quizzes.lite.json',
 ];
 
