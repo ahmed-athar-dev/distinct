@@ -336688,6 +336688,685 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-pw-pe1-e390",
+      "lessonId": "eg-les-g12-pw-pe1",
+      "topicId": "eg-top-g12-pw-a1",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: The binomial theorem: coefficients, the general term, and applications",
+      "questions": [
+        {
+          "id": "e390-pe1q1",
+          "type": "mcq",
+          "body": "In (a+b)^n, the coefficient of a^(n-k) b^k is:",
+          "choices": [
+            "C(k,n)",
+            "n^k",
+            "C(n+1,k)",
+            "C(n,k)"
+          ],
+          "answer": 3,
+          "explain": "binomial كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe1q2",
+          "type": "mcq",
+          "body": "The sum of the coefficients of (a+b)^n, found with a=b=1, is:",
+          "choices": [
+            "2n",
+            "n!",
+            "n^2",
+            "2^n"
+          ],
+          "answer": 3,
+          "explain": "sum كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe1q3",
+          "type": "mcq",
+          "body": "The constant term of (x + 1/x)^6 is:",
+          "choices": [
+            "C(6,3)=20",
+            "6",
+            "C(6,2)=15",
+            "C(6,4)=15"
+          ],
+          "answer": 0,
+          "explain": "constant term.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe1q4",
+          "type": "mcq",
+          "body": "The number of terms in the expansion of (a+b)^9 is:",
+          "choices": [
+            "11",
+            "10",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "counting كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe1q5",
+          "type": "tf",
+          "body": "C(n,k) always equals C(n,n-k).",
+          "answer": true,
+          "explain": "symmetry كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe1q6",
+          "type": "tf",
+          "body": "The term of rank k contains b to the power k.",
+          "answer": false,
+          "explain": "The term of rank k+1 contains b^k; the rank exceeds the exponent by 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe1q7",
+          "type": "written",
+          "body": "Explain how to find the term independent of x in (x^2 + 1/x)^9.",
+          "modelAnswer": "Write the general term T(k+1)=C(9,k) x^(2(9-k)) x^(-k), combine exponents to get 18-3k, then solve 18-3k=0, so k=6; the term is C(9,6)=84.",
+          "explain": "constant term.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe1q8",
+          "type": "written",
+          "body": "Expand (x-2)^4 completely.",
+          "modelAnswer": "x^4 - 8x^3 + 24x^2 - 32x + 16, using row 4 of Pascal (1, 4, 6, 4, 1) with alternating signs because b=-2.",
+          "explain": "expansion كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pw-pe2-e390",
+      "lessonId": "eg-les-g12-pw-pe2",
+      "topicId": "eg-top-g12-pw-a2",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Trigonometric form of complex numbers: modulus, argument, product, quotient, and De Moivre's theorem",
+      "questions": [
+        {
+          "id": "e390-pe2q1",
+          "type": "mcq",
+          "body": "The principal argument of z = -1 + i sqrt(3) is:",
+          "choices": [
+            "π/3",
+            "-π/3",
+            "5π/3",
+            "2π/3"
+          ],
+          "answer": 3,
+          "explain": "argument كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe2q2",
+          "type": "mcq",
+          "body": "The modulus of a product of two complex numbers equals:",
+          "choices": [
+            "the product of the moduli",
+            "the difference of the moduli",
+            "the square of the modulus",
+            "the sum of the moduli"
+          ],
+          "answer": 0,
+          "explain": "modulus كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe2q3",
+          "type": "mcq",
+          "body": "By De Moivre, (cos θ + i sin θ)^5 equals:",
+          "choices": [
+            "cos θ^5 + i sin θ^5",
+            "5(cos θ + i sin θ)",
+            "cos 5θ + i sin 5θ",
+            "cos 5 + i sin 5"
+          ],
+          "answer": 2,
+          "explain": "demoivre كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe2q4",
+          "type": "mcq",
+          "body": "The number of fourth roots of unity is:",
+          "choices": [
+            "4",
+            "1",
+            "8",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "roots كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe2q5",
+          "type": "tf",
+          "body": "Multiplying by i is a rotation through angle π/2.",
+          "answer": true,
+          "explain": "rotation كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe2q6",
+          "type": "tf",
+          "body": "Equal complex numbers always have the same argument up to a multiple of π.",
+          "answer": false,
+          "explain": "The argument is defined modulo 2π, not modulo π.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe2q7",
+          "type": "written",
+          "body": "Compute (1 + i)^10 using the trigonometric form.",
+          "modelAnswer": "1 + i has modulus sqrt(2) and argument π/4; so (1+i)^10 = (sqrt(2))^10 (cos 10π/4 + i sin 10π/4) = 32(cos 5π/2 + i sin 5π/2) = 32i.",
+          "explain": "power كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe2q8",
+          "type": "written",
+          "body": "Find the cube roots of 1 and their sum.",
+          "modelAnswer": "They are 1, cos(2π/3)+i sin(2π/3) = -1/2 + i sqrt(3)/2, and cos(4π/3)+i sin(4π/3) = -1/2 - i sqrt(3)/2; their sum is 0, and they form an equilateral triangle on the unit circle.",
+          "explain": "roots كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pw-pe3-e390",
+      "lessonId": "eg-les-g12-pw-pe3",
+      "topicId": "eg-top-g12-pw-a3",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Vectors in space: coordinates, dot product, cross product, and applications",
+      "questions": [
+        {
+          "id": "e390-pe3q1",
+          "type": "mcq",
+          "body": "The dot product of u=(1,2,3) and v=(4,-1,1) is:",
+          "choices": [
+            "5",
+            "7",
+            "1",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "dot كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe3q2",
+          "type": "mcq",
+          "body": "The cross product of two nonzero parallel vectors is:",
+          "choices": [
+            "undefined",
+            "a unit vector",
+            "equal to their sum",
+            "the zero vector"
+          ],
+          "answer": 3,
+          "explain": "cross كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe3q3",
+          "type": "mcq",
+          "body": "The norm of u × v represents:",
+          "choices": [
+            "the volume of the tetrahedron",
+            "the angle of the two vectors",
+            "the projection of u on v",
+            "the area of the parallelogram built on u and v"
+          ],
+          "answer": 3,
+          "explain": "area كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe3q4",
+          "type": "mcq",
+          "body": "Three vectors are coplanar if and only if:",
+          "choices": [
+            "their norms are equal",
+            "their sum is zero",
+            "their triple product is zero",
+            "their dot product is zero"
+          ],
+          "answer": 2,
+          "explain": "triple كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe3q5",
+          "type": "tf",
+          "body": "The cross product is antisymmetric: v × u = -(u × v).",
+          "answer": true,
+          "explain": "antisymmetry.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe3q6",
+          "type": "tf",
+          "body": "The dot product of two nonzero perpendicular vectors equals their common norm.",
+          "answer": false,
+          "explain": "It equals zero, because cos θ = 0 when θ = π/2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe3q7",
+          "type": "written",
+          "body": "Compute the area of triangle ABC with A(0,0,0), B(2,0,0), C(0,3,0).",
+          "modelAnswer": "AB=(2,0,0) and AC=(0,3,0); AB × AC = (0,0,6) with norm 6; the triangle area is half: 3.",
+          "explain": "area كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe3q8",
+          "type": "written",
+          "body": "Decide whether A(1,0,0), B(0,1,0), C(0,0,1), D(1,1,1) are coplanar.",
+          "modelAnswer": "AB=(-1,1,0), AC=(-1,0,1), AD=(0,1,1); AB × AC = (1,1,1); triple product (AB × AC)·AD = 2, nonzero, so the four points are not coplanar and the parallelepiped volume is 2.",
+          "explain": "triple كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pw-pe4-e390",
+      "lessonId": "eg-les-g12-pw-pe4",
+      "topicId": "eg-top-g12-pw-a4",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Lines and planes in space: equations, relative positions, and distances",
+      "questions": [
+        {
+          "id": "e390-pe4q1",
+          "type": "mcq",
+          "body": "The plane 3x-2y+z-5=0 has normal vector:",
+          "choices": [
+            "(5,-2,1)",
+            "(3,2,1)",
+            "(3,-2,1)",
+            "only (-3,2,-1)"
+          ],
+          "answer": 2,
+          "explain": "plane كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe4q2",
+          "type": "mcq",
+          "body": "The line with direction (1,2,-1) and the plane 2x+y+4z=0 are:",
+          "choices": [
+            "perpendicular",
+            "parallel, or the line lies in the plane",
+            "coincident",
+            "meeting in one point"
+          ],
+          "answer": 1,
+          "explain": "position كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe4q3",
+          "type": "mcq",
+          "body": "Two planes are perpendicular when their normal vectors are:",
+          "choices": [
+            "opposite",
+            "parallel",
+            "perpendicular",
+            "equal"
+          ],
+          "answer": 2,
+          "explain": "planes كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe4q4",
+          "type": "mcq",
+          "body": "The intersection of two intersecting planes is:",
+          "choices": [
+            "empty",
+            "a plane",
+            "a line",
+            "a point"
+          ],
+          "answer": 2,
+          "explain": "intersection.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe4q5",
+          "type": "tf",
+          "body": "A line perpendicular to a plane has a direction vector parallel to the plane normal.",
+          "answer": true,
+          "explain": "perpendicularity.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe4q6",
+          "type": "tf",
+          "body": "Two lines in space that do not meet must be parallel.",
+          "answer": false,
+          "explain": "They can be skew: neither parallel nor intersecting.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe4q7",
+          "type": "written",
+          "body": "Find the intersection of the line x=1+t, y=2-t, z=3t with the plane x+y+z=6.",
+          "modelAnswer": "Substitute: (1+t)+(2-t)+3t=6, so 3+3t=6, giving t=1; the intersection point is (2,1,3).",
+          "explain": "intersection.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe4q8",
+          "type": "written",
+          "body": "Give the equation of the plane through A(1,1,0), B(0,1,1), C(1,0,1).",
+          "modelAnswer": "AB=(-1,0,1), AC=(0,-1,1); normal n = AB × AC = (1,1,1); equation: x+y+z-2=0.",
+          "explain": "plane through three points.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pw-pe5-e390",
+      "lessonId": "eg-les-g12-pw-pe5",
+      "topicId": "eg-top-g12-pw-c1",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Differentiation: rules of computation, composite derivatives, the tangent, and local study",
+      "questions": [
+        {
+          "id": "e390-pe5q1",
+          "type": "mcq",
+          "body": "The derivative of (uv) is:",
+          "choices": [
+            "uv' - u'v",
+            "(uv)'",
+            "u'v + uv'",
+            "u'v'"
+          ],
+          "answer": 2,
+          "explain": "product كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe5q2",
+          "type": "mcq",
+          "body": "The derivative of f(x)=(3x+1)^5 is:",
+          "choices": [
+            "15(3x+1)^4",
+            "(3x+1)^4",
+            "5(3x+1)^4",
+            "45x^4"
+          ],
+          "answer": 0,
+          "explain": "chain كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe5q3",
+          "type": "mcq",
+          "body": "The tangent at a is horizontal when:",
+          "choices": [
+            "f'(a)=1",
+            "f(a)=0",
+            "f''(a)=0",
+            "f'(a)=0"
+          ],
+          "answer": 3,
+          "explain": "tangent كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe5q4",
+          "type": "mcq",
+          "body": "f''(a) negative means the curve is locally:",
+          "choices": [
+            "convex, curving upward",
+            "concave, curving downward",
+            "stationary",
+            "increasing"
+          ],
+          "answer": 1,
+          "explain": "curvature كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe5q5",
+          "type": "tf",
+          "body": "Every function differentiable at a point is continuous there.",
+          "answer": true,
+          "explain": "continuity كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe5q6",
+          "type": "tf",
+          "body": "If f'(a)=0, then f always has an extremum at a.",
+          "answer": false,
+          "explain": "Counter-example: f(x)=x³ at 0, where the derivative vanishes with no extremum.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe5q7",
+          "type": "written",
+          "body": "Find the equation of the tangent to f(x)=x³-3x at abscissa 1.",
+          "modelAnswer": "f(1)=-2 and f'(x)=3x²-3 gives f'(1)=0; the tangent is y = -2, horizontal; the point (1,-2) is a local minimum.",
+          "explain": "tangent كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe5q8",
+          "type": "written",
+          "body": "Differentiate f(x) = x² sin(2x).",
+          "modelAnswer": "Product of u=x² and v=sin(2x): u'=2x, v'=2cos(2x); f'(x) = 2x sin(2x) + 2x² cos(2x).",
+          "explain": "differentiation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pw-pe6-e390",
+      "lessonId": "eg-les-g12-pw-pe6",
+      "topicId": "eg-top-g12-pw-c2",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Full function study: domain, limits, asymptotes, and curve sketching",
+      "questions": [
+        {
+          "id": "e390-pe6q1",
+          "type": "mcq",
+          "body": "A vertical asymptote x=a appears when:",
+          "choices": [
+            "f(a) is zero",
+            "the limit of f at a is infinite",
+            "f'(a) is zero",
+            "the limit at infinity is finite"
+          ],
+          "answer": 1,
+          "explain": "vertical كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe6q2",
+          "type": "mcq",
+          "body": "For f(x)=x²/(x-1), the oblique asymptote is:",
+          "choices": [
+            "y = x + 1",
+            "y = x",
+            "y = 1",
+            "y = x - 1"
+          ],
+          "answer": 0,
+          "explain": "oblique كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe6q3",
+          "type": "mcq",
+          "body": "An even function has a curve symmetric about:",
+          "choices": [
+            "the origin",
+            "the line y=x",
+            "the x-axis",
+            "the y-axis"
+          ],
+          "answer": 3,
+          "explain": "parity كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe6q4",
+          "type": "mcq",
+          "body": "The intermediate value theorem requires the function to be:",
+          "choices": [
+            "continuous on the closed interval",
+            "positive",
+            "increasing",
+            "differentiable everywhere"
+          ],
+          "answer": 0,
+          "explain": "IVT كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe6q5",
+          "type": "tf",
+          "body": "The position of the curve relative to its asymptote is read from the sign of f(x) - (ax+b).",
+          "answer": true,
+          "explain": "position كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe6q6",
+          "type": "tf",
+          "body": "A horizontal asymptote can never be crossed by the curve.",
+          "answer": false,
+          "explain": "It can be crossed: the asymptote describes behaviour at infinity, not common points.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe6q7",
+          "type": "written",
+          "body": "Study the asymptotes of f(x) = (2x+1)/(x-3).",
+          "modelAnswer": "Domain without 3; infinite limit at 3 gives vertical asymptote x=3; limit 2 at infinity gives horizontal asymptote y=2; f(x)-2 = 7/(x-3) gives the position: above on the right of 3, below on the left.",
+          "explain": "asymptotes كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe6q8",
+          "type": "written",
+          "body": "How many solutions does f(x)=m have for f(x)=x³-3x and m=1?",
+          "modelAnswer": "The table shows a local maximum 2 at x=-1 and a local minimum -2 at x=1; since 1 lies between -2 and 2, the line y=1 cuts the curve three times: three solutions.",
+          "explain": "solutions كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pw-pe7-e390",
+      "lessonId": "eg-les-g12-pw-pe7",
+      "topicId": "eg-top-g12-pw-c3",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: The definite integral: antiderivatives, areas, volumes, and properties",
+      "questions": [
+        {
+          "id": "e390-pe7q1",
+          "type": "mcq",
+          "body": "An antiderivative of f(x)=x^4 is:",
+          "choices": [
+            "x^5",
+            "5x^4",
+            "4x^3",
+            "x^5/5 + C"
+          ],
+          "answer": 3,
+          "explain": "antiderivative.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe7q2",
+          "type": "mcq",
+          "body": "The integral from 0 to 2 of 3x² dx equals:",
+          "choices": [
+            "6",
+            "4",
+            "8",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "computation.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe7q3",
+          "type": "mcq",
+          "body": "The average value of f on [a,b] is:",
+          "choices": [
+            "the integral from a to b of f divided by (b-a)",
+            "f(b)-f(a)",
+            "the integral from a to b of f",
+            "(f(a)+f(b))/2"
+          ],
+          "answer": 0,
+          "explain": "average كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe7q4",
+          "type": "mcq",
+          "body": "The volume of revolution about the x-axis is:",
+          "choices": [
+            "2π times the integral of f dx",
+            "the integral of π f²",
+            "π times the integral of f dx",
+            "π times the integral of f(x)² dx"
+          ],
+          "answer": 3,
+          "explain": "volume كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe7q5",
+          "type": "tf",
+          "body": "If f is positive on [a,b] with a less than b, its integral from a to b is positive.",
+          "answer": true,
+          "explain": "positivity كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e390-pe7q6",
+          "type": "tf",
+          "body": "The geometric area between the curve and the axis always equals the integral from a to b of f.",
+          "answer": false,
+          "explain": "Split at the zeros of f and take absolute values when f changes sign.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe7q7",
+          "type": "written",
+          "body": "Compute the integral from 0 to 1 of 2x(x²+1)³ dx.",
+          "modelAnswer": "Recognise a composite derivative: the derivative of (x²+1)^4 is 4·2x(x²+1)³; so an antiderivative of 2x(x²+1)³ is (x²+1)^4/4; the integral equals (2^4 - 1^4)/4 = 15/4.",
+          "explain": "composite antiderivative.",
+          "difficulty": 2
+        },
+        {
+          "id": "e390-pe7q8",
+          "type": "written",
+          "body": "Compute the area between y=x² and the x-axis from 0 to 2, then the average value of x² on [0,2].",
+          "modelAnswer": "Area: integral from 0 to 2 of x² dx = 8/3; average value: (8/3)/2 = 4/3.",
+          "explain": "area and average.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

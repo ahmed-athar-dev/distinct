@@ -16875,6 +16875,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-pe1",
+                      "title": "The binomial theorem: coefficients, the general term, and applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The binomial theorem turns a power of a sum into a sum of products: for every natural number n, (a+b)^n equals the sum, for k from 0 to n, of C(n,k) a^(n-k) b^k, where C(n,k) is the binomial coefficient n!/(k!(n-k)!). Pascal's triangle builds these coefficients row by row: every entry is the sum of the two entries above it, and row n gives exactly the coefficients of (a+b)^n; the key relation C(n,k)+C(n,k+1)=C(n+1,k+1) is the engine of the triangle. Essential coefficient facts: the symmetry C(n,k)=C(n,n-k) which halves the work; C(n,0)=C(n,n)=1; the sum of all coefficients in row n equals 2^n, proved by setting a=b=1; the alternating sum equals zero for n at least 1, by setting a=1 and b=-1. The general term of the expansion is T(k+1)=C(n,k) a^(n-k) b^k: watch the numbering, the term of rank k+1 contains b to the power k; to find a specific term, such as the term containing x^7 in (x+2)^10, solve the exponent equation instead of expanding everything. The term independent of x (the constant term) comes from zeroing the total exponent of x in the general term: in (x^2 + 1/x)^9 impose 2(9-k)-k=0, so k=6, and the term is C(9,6)=84. The number of terms in the expansion of (a+b)^n is n+1; the middle term or terms: if n is even there is one central term of rank n/2+1; if n is odd there are two central terms. The greatest coefficient: for even n it is C(n,n/2); for odd n the pair C(n,(n-1)/2) and C(n,(n+1)/2), equal by symmetry. Applications: expand (2x-3)^4 quickly with alternating signs because b is negative; approximate values like (1.02)^6 by truncating the expansion; prove divisibility, for example show that 11^n - 1 is divisible by 10 by writing 11^n=(10+1)^n. Typical errors: confusing the rank of the term with the exponent of b; forgetting signs when b is negative; writing C(n,k) with k greater than n. Method: always write the general term first, then translate the question into an equation on k. Practice: expand (x-2)^5, find the coefficient of x^3 in (2x+1)^8, and compute the sum of coefficients of (3x-1)^7 by setting x=1.",
+                      "points": [
+                        "Formula: (a+b)^n = sum of C(n,k) a^(n-k) b^k; general term T(k+1)=C(n,k) a^(n-k) b^k.",
+                        "Pascal: C(n,k)+C(n,k+1)=C(n+1,k+1); symmetry C(n,k)=C(n,n-k); row sum 2^n.",
+                        "Constant term: zero the exponent of x; alternating signs if b negative; n+1 terms in total."
+                      ],
+                      "terms": [
+                        {
+                          "t": "binomial coefficient",
+                          "d": "C(n,k)=n!/(k!(n-k)!), the number of ways to choose k objects from n"
+                        },
+                        {
+                          "t": "Pascal's triangle",
+                          "d": "table where each coefficient is the sum of the two above it"
+                        },
+                        {
+                          "t": "general term",
+                          "d": "T(k+1)=C(n,k) a^(n-k) b^k, the term of rank k+1"
+                        }
+                      ],
+                      "examples": [
+                        "The coefficient of x^7 in (x+2)^10 is C(10,3) times 2^3, that is 120 times 8 equals 960."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -16952,6 +16985,39 @@
                       ],
                       "examples": [
                         "(cos 30 + i sin 30)^3 = cos 90 + i sin 90 = i."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-pe2",
+                      "title": "Trigonometric form of complex numbers: modulus, argument, product, quotient, and De Moivre's theorem",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Every nonzero complex number z has a trigonometric form z = r(cos θ + i sin θ), where r is the modulus |z| = sqrt(x²+y²) and θ is an argument, the angle the image vector makes with the positive real axis; two arguments differ by a multiple of 2π, and one usually chooses the principal argument in ]-π, π]. From algebraic to trigonometric form: compute r, then cos θ = x/r and sin θ = y/r, and identify the angle in the correct quadrant; examples: z = 1 + i has r = sqrt(2) and θ = π/4; z = -1 + i sqrt(3) has r = 2 and θ = 2π/3 because the point lies in the second quadrant. The trigonometric form simplifies multiplication: the product of two complex numbers has modulus equal to the product of the moduli and argument equal to the sum of the arguments; the quotient has modulus equal to the quotient of the moduli and argument equal to the difference; this is the exact opposite of the algebraic form where multiplication expands brackets: here angles add like successive rotations. De Moivre's theorem: (cos θ + i sin θ)^n = cos(nθ) + i sin(nθ) for every integer n; it turns a power into a multiplication of the angle, and immediately gives powers of z: z^n = r^n (cos nθ + i sin nθ). Applications of De Moivre: express cos 3θ and sin 3θ in terms of cos θ and sin θ by expanding (cos θ + i sin θ)^3 with the binomial theorem and matching real and imaginary parts; linearize powers of cosine; solve trigonometric equations. The nth roots of unity: the solutions of z^n = 1 are the n numbers cos(2kπ/n) + i sin(2kπ/n) for k from 0 to n-1; they form a regular polygon inscribed in the unit circle, and their sum is zero; for the nth roots of a general complex number w, write w in trigonometric form and split the argument into n equal parts plus full turns. Geometric meaning: multiplying by z = r(cos θ + i sin θ) composes a dilation of ratio r with a rotation of angle θ; the conjugate has argument -θ, and z times its conjugate equals r². Typical errors: taking the argument in the wrong quadrant by trusting only the tangent; forgetting the factor r^n in powers; adding moduli instead of multiplying them. Method: sketch the image point before choosing θ, and check every result with the modulus. Practice: write z = -sqrt(3) - i in trigonometric form, compute z^6, and find the cube roots of -8.",
+                      "points": [
+                        "Form: z = r(cos θ + i sin θ); r modulus, θ argument defined up to 2π.",
+                        "Product: moduli multiplied, arguments added; quotient: moduli divided, arguments subtracted.",
+                        "De Moivre: z^n = r^n (cos nθ + i sin nθ); nth roots of 1: regular polygon, zero sum."
+                      ],
+                      "terms": [
+                        {
+                          "t": "modulus",
+                          "d": "distance of the image of z from the origin: r = sqrt(x²+y²)"
+                        },
+                        {
+                          "t": "argument",
+                          "d": "angle of the image vector with the positive real axis, defined modulo 2π"
+                        },
+                        {
+                          "t": "De Moivre's theorem",
+                          "d": "(cos θ + i sin θ)^n = cos(nθ) + i sin(nθ)"
+                        }
+                      ],
+                      "examples": [
+                        "z = 1 + i equals sqrt(2)(cos π/4 + i sin π/4), so z^8 = 16(cos 2π + i sin 2π) = 16."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -17039,6 +17105,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-pe3",
+                      "title": "Vectors in space: coordinates, dot product, cross product, and applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "In space with an orthonormal frame, a vector u has three coordinates (x, y, z), and operations follow the plane rules: addition coordinate by coordinate, multiplication by a real number, norm |u| = sqrt(x²+y²+z²); the vector AB has coordinates (xB-xA, yB-yA, zB-zA), and the distance AB is the norm of AB. The dot product u·v = xx' + yy' + zz' keeps its geometric meaning: u·v = |u||v| cos θ where θ is the angle between the vectors; it measures projection and detects perpendicularity: two nonzero vectors are perpendicular if and only if their dot product is zero; applications: compute the angle between two edges of a cube, check that a triangle is right-angled, project one vector onto another with ((u·v)/|v|²) v. The cross product u × v belongs to space alone: it is the vector (yz' - zy', zx' - xz', xy' - yx'); it is perpendicular to both vectors at once, its norm |u||v| sin θ gives the area of the parallelogram built on u and v, and the area of the matching triangle is half of that; it is antisymmetric: v × u = -(u × v), and it vanishes if and only if the vectors are parallel. The triple product (u × v)·w gives, in absolute value, the volume of the parallelepiped built on the three vectors; the volume of the tetrahedron is one sixth of that; three vectors are coplanar if and only if their triple product is zero, which also tests whether four points lie in one plane. Geometric applications: find a normal vector to a plane from two direction vectors in the plane; compute the distance from a point to a plane with |ax0+by0+cz0+d| / sqrt(a²+b²+c²) once the plane equation is known; show two lines are perpendicular or parallel through their direction vectors. Parallel vectors and collinear points: A, B, C are collinear when AB and AC are parallel, that is when their coordinates are proportional or their cross product vanishes. Typical errors: believing the cross product is commutative; using the dot product for area when it gives the cosine; forgetting that a zero triple product means coplanarity. Method: choose a frame adapted to the solid (often a vertex of the cube or box), write the coordinates, then let the formulas work. Practice: in a unit cube, compute the angle between a space diagonal and a face diagonal, then the volume of the tetrahedron formed by one vertex and its three neighbours.",
+                      "points": [
+                        "Coordinates: AB = (xB-xA, yB-yA, zB-zA); norm = sqrt(x²+y²+z²).",
+                        "Dot product: u·v = xx'+yy'+zz' = |u||v| cos θ; zero if and only if perpendicular.",
+                        "Cross product: perpendicular to both, norm = parallelogram area; triple product = volume, zero if coplanar."
+                      ],
+                      "terms": [
+                        {
+                          "t": "cross product",
+                          "d": "vector perpendicular to u and v, of norm |u||v| sin θ, antisymmetric"
+                        },
+                        {
+                          "t": "triple product",
+                          "d": "(u × v)·w: the signed volume of the parallelepiped"
+                        },
+                        {
+                          "t": "normal vector",
+                          "d": "vector perpendicular to every direction of a plane"
+                        }
+                      ],
+                      "examples": [
+                        "For u=(1,2,0) and v=(0,1,1), u × v = (2·1-0·1, 0·0-1·1, 1·1-2·0) = (2,-1,1), perpendicular to both."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -17116,6 +17215,39 @@
                       ],
                       "examples": [
                         "The plane 2x - y + 2z = 6 has normal (2, -1, 2) and is at distance 2 from the origin."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-pe4",
+                      "title": "Lines and planes in space: equations, relative positions, and distances",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "A plane in space is defined by a point and a normal vector: the Cartesian equation of the plane through A(x0,y0,z0) with normal n(a,b,c) is a(x-x0)+b(y-y0)+c(z-z0)=0, that is ax+by+cz+d=0; conversely, every equation of this form with (a,b,c) nonzero represents a plane whose normal is (a,b,c); special planes: the xOy plane has equation z=0, and a plane parallel to the z-axis has an equation with no z. A plane is also fixed by three non-collinear points or by a point and two direction vectors: the normal comes from the cross product of the two directions. A line in space is defined by a point and a direction vector u(α,β,γ): the parametric form x=x0+αt, y=y0+βt, z=z0+γt says that M runs along the line as t runs through the reals; the Cartesian equations (x-x0)/α = (y-y0)/β = (z-z0)/γ follow when no direction coordinate is zero; a line is also the intersection of two intersecting planes. Relative positions: two planes are parallel when their normals are parallel (proportional coefficients), coincident when the constants follow the same proportion, and intersecting otherwise, meeting in a line; they are perpendicular when their normals are perpendicular, meaning a zero dot product. A line and a plane: the line is parallel to the plane when its direction vector is perpendicular to the plane normal (zero dot product), lies in the plane when additionally one of its points does, and meets the plane in one point otherwise; the intersection point comes from substituting the parametric form into the plane equation and solving for t; the line is perpendicular to the plane when its direction vector is parallel to the normal. Two lines in space: parallel when their direction vectors are parallel, intersecting when they share a point (equate the two parametric forms with distinct parameters and check the three equations are consistent), or skew in the general case, a situation that cannot happen in plane geometry. Distances: point to plane, |ax0+by0+cz0+d| over sqrt(a²+b²+c²); point to line, the norm of the cross product AM × u divided by the norm of u; between two parallel planes, the distance from any point of one to the other. Typical errors: confusing line direction with plane normal in the parallelism conditions; using the same parameter for two lines; forgetting to check membership for the line-in-plane case. Method: always name what is normal and what is direction before writing any condition. Practice: find the intersection of the line x=1+t, y=2-t, z=3t with the plane x+y+z=6, then the distance from (1,1,1) to that plane.",
+                      "points": [
+                        "Plane: ax+by+cz+d=0, normal (a,b,c); through a point with two directions, the normal is their cross product.",
+                        "Line: parametric x=x0+αt, y=y0+βt, z=z0+γt; two lines: parallel, intersecting, or skew.",
+                        "Point-plane distance: |ax0+by0+cz0+d|/sqrt(a²+b²+c²); line parallel to plane when direction is perpendicular to normal."
+                      ],
+                      "terms": [
+                        {
+                          "t": "direction vector",
+                          "d": "vector that gives the direction of a line"
+                        },
+                        {
+                          "t": "parametric form",
+                          "d": "coordinates of the points expressed with a parameter t"
+                        },
+                        {
+                          "t": "skew lines",
+                          "d": "lines neither parallel nor intersecting, with no common plane"
+                        }
+                      ],
+                      "examples": [
+                        "The plane through A(1,0,2) with normal (2,-1,1): 2(x-1)-(y-0)+(z-2)=0, that is 2x-y+z-4=0."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -17203,6 +17335,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-pe5",
+                      "title": "Differentiation: rules of computation, composite derivatives, the tangent, and local study",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The derivative measures instantaneous change: f'(a) is the limit of the difference quotient (f(a+h)-f(a))/h as h tends to 0, and geometrically the slope of the tangent to the curve at the point of abscissa a; a function differentiable at a point is continuous there, but the converse fails: the absolute value function is continuous at 0 without being differentiable there, its curve forming a corner. The computation rules structure the whole chapter: derivative of a sum, sum of the derivatives; of a product, (uv)' = u'v + uv' and not u'v'; of a quotient, (u/v)' = (u'v - uv')/v²; of a power, (u^n)' = n u^(n-1) u'; of a root, (sqrt(u))' = u'/(2 sqrt(u)); and the chain rule for compositions, (f(g(x)))' = g'(x) f'(g(x)), the most used and most forgotten rule. Standard derivatives to know by heart: (x^n)' = n x^(n-1), (1/x)' = -1/x², (sqrt(x))' = 1/(2 sqrt(x)), (sin x)' = cos x, (cos x)' = -sin x, and their composite versions: (sin(ax+b))' = a cos(ax+b), ((ax+b)^n)' = an(ax+b)^(n-1). The tangent at a has equation y = f'(a)(x-a) + f(a): compute f(a) and f'(a), then assemble; a point with horizontal tangent satisfies f'(x)=0, which announces the extrema; the tangent is parallel to a given line when the slopes are equal. Higher derivatives: the second derivative f'' measures how the slope changes; f''(a) positive means the curve is locally convex (curving upward), negative concave; an inflection point is where the curvature changes direction, often spotted where f'' vanishes with a sign change; the curve crosses its tangent at an inflection point. Monotonicity: f' positive on an interval gives f strictly increasing, f' negative decreasing; the table of variations gathers the sign of f' and the arrows of f; local extremum: a maximum when f' vanishes passing from positive to negative, a minimum in the reverse case; the sign of f'' at the point confirms: f'' positive for a minimum. Typical errors: differentiating a product term by term; forgetting the factor u' in compositions; confusing a zero of f' with an extremum (f(x)=x³ has f'(0)=0 with no extremum). Method: for a complicated function, spot the outer structure first (sum, product, composition) before differentiating. Practice: differentiate f(x) = (2x+1)^3 sqrt(x), find the tangent of x³ - 3x at 1, and the inflection points of x³ - 3x² + 1.",
+                      "points": [
+                        "Definition: f'(a) = limit of the difference quotient; slope of the tangent; differentiable implies continuous.",
+                        "Rules: (uv)'=u'v+uv'; (u/v)'=(u'v-uv')/v²; chain (f∘g)'=g'·(f'∘g); (u^n)'=n u^(n-1) u'.",
+                        "Tangent y=f'(a)(x-a)+f(a); extremum: f' vanishes with a sign change; inflection: f'' changes sign."
+                      ],
+                      "terms": [
+                        {
+                          "t": "difference quotient",
+                          "d": "(f(a+h)-f(a))/h: the slope of the secant between a and a+h"
+                        },
+                        {
+                          "t": "second derivative",
+                          "d": "derivative of the derivative: measures the curvature of the curve"
+                        },
+                        {
+                          "t": "inflection point",
+                          "d": "point where the curve changes curvature and crosses its tangent"
+                        }
+                      ],
+                      "examples": [
+                        "The tangent of f(x)=x² at a=3: y = 6(x-3)+9 = 6x-9, since f(3)=9 and f'(3)=6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -17285,6 +17450,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-pe6",
+                      "title": "Full function study: domain, limits, asymptotes, and curve sketching",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The study of a function follows a methodical plan that turns computations into a faithful curve. Step one, the domain of definition: exclude values that zero a denominator, make the content of a square root negative, or zero a logarithm; example: for f(x) = sqrt(x-1)/(x-3), one needs x at least 1 and x different from 3; the domain guides everything after and is written as a union of intervals. Step two, limits at the boundaries: at infinite ends compare dominant powers for rational fractions (the limit of the quotient of highest-degree terms), and near forbidden values study the sign of the denominator to decide between plus and minus infinity, separating right and left limits. Step three, asymptotes: a vertical asymptote x=a when the limit at a is infinite; a horizontal asymptote y=b when the limit at infinity is the real number b; an oblique asymptote y=ax+b when f(x)-(ax+b) tends to 0, with a the limit of f(x)/x and b the limit of f(x)-ax; the position of the curve relative to the asymptote is read from the sign of the difference. Step four, the derivative and the table of variations: sign of f', arrows, extrema with their exact values, limits recorded at the boundaries; the table is the skeleton of the sketch. Step five, remarkable points: intercepts with the axes (f(0) for the y-axis, the equation f(x)=0 for the x-axis), inflection points, symmetry elements: even function (curve symmetric about the y-axis), odd function (symmetric about the origin), periodic (a portion repeated by translation). The number of solutions of an equation f(x)=m is read from the table: count the intersections of the curve with the horizontal line y=m, using strict monotonicity and the intermediate value theorem on each interval; the theorem says a function continuous on a closed interval takes every value between f(a) and f(b), which guarantees a solution exists, and strict monotonicity guarantees uniqueness. Comparing two curves: the sign of f(x)-g(x) decides which one is above; intersection points solve f(x)=g(x). Typical errors: missing a forbidden value in the domain; concluding a horizontal asymptote from only one end of infinity; placing an extremum without checking the sign change of f'. Method: never sketch before the complete table of variations, and verify the sketch with two or three computed points. Practice: study f(x) = x²/(x-1) from start to finish: domain, limits, vertical asymptote x=1, oblique asymptote y=x+1, derivative x(x-2)/(x-1)², extrema at 0 and 2, then the sketch.",
+                      "points": [
+                        "Domain first: nonzero denominator, nonnegative root content; it guides everything else.",
+                        "Asymptotes: vertical (infinite limit at a), horizontal (finite limit at infinity), oblique y=ax+b with f(x)-(ax+b) tending to 0.",
+                        "Table of variations = skeleton of the sketch; solutions of f(x)=m read from the table with the intermediate value theorem."
+                      ],
+                      "terms": [
+                        {
+                          "t": "asymptote",
+                          "d": "line the curve approaches indefinitely without necessarily touching"
+                        },
+                        {
+                          "t": "intermediate value theorem",
+                          "d": "a function continuous on a closed interval takes every value between its endpoint values"
+                        },
+                        {
+                          "t": "even function",
+                          "d": "f(-x)=f(x): curve symmetric about the y-axis"
+                        }
+                      ],
+                      "examples": [
+                        "f(x)=x²/(x-1) has vertical asymptote x=1 and oblique asymptote y=x+1, since f(x)-(x+1)=1/(x-1) tends to 0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -17362,6 +17560,39 @@
                       ],
                       "examples": [
                         "The integral of x^2 from 0 to 3 is 9."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-pw-pe7",
+                      "title": "The definite integral: antiderivatives, areas, volumes, and properties",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The antiderivative reverses differentiation: F is an antiderivative of f on an interval when F' = f; two antiderivatives of the same function differ by a constant, hence the notation F + C; standard antiderivatives to master: of x^n, x^(n+1)/(n+1) for n different from -1; of 1/x, ln|x|; of cos x, sin x; of sin x, -cos x; of (ax+b)^n, (ax+b)^(n+1)/(a(n+1)); linearity allows integrating term by term with the coefficients. The definite integral from a to b of f(x) dx equals F(b) - F(a), the gap between the values of any antiderivative, the constant canceling in the difference; this is the fundamental theorem linking area and differentiation: the area function F(x) = integral from a to x of f has derivative f. Geometric meaning: for positive f, the integral measures the area under the curve between a and b; for f of general sign it gives the signed area, counting negatively what lies below the axis; the total geometric area between the curve and the axis comes from splitting at the zeros of f and taking absolute values of the pieces; the area between two curves from a to b is the integral of f-g when f stays above g on the whole interval, otherwise split at the intersection points. Algebraic properties: the Chasles relation, integral from a to b plus integral from b to c equals integral from a to c; linearity, the integral of a combination equals the combination of the integrals; swapping bounds, integral from b to a equals the opposite of integral from a to b; positivity, positive f gives a positive integral when a is less than b; and the mean inequality: if m is less than or equal to f, itself less than or equal to M on the interval, then m(b-a) is less than or equal to the integral, itself less than or equal to M(b-a), framing the area between two rectangles; the average value of f on the interval is the integral divided by b-a. Computation techniques: recognise the derivative of a composition to integrate forms like 2x cos(x²); integration by parts, integral of u v' equals uv minus the integral of u' v, choosing u easy to differentiate; for powers of trigonometric functions, linearize with double-angle formulas. Volumes of revolution: the solid generated by rotating the curve of f about the x-axis has volume π times the integral of f(x)² dx between a and b, a sum of disks of radius f(x); example: the sphere of radius R comes from rotating the semicircle and gives back 4πR³/3. Typical errors: forgetting the 1/a factor in antiderivatives of (ax+b)^n; reporting a negative area without splitting; forgetting the π in volumes. Method: check every antiderivative by differentiating it. Practice: compute the integral from 0 to 1 of x(x²+1)³ dx, the area between y=x² and y=x, and the volume generated by y=sqrt(x) between 0 and 4.",
+                      "points": [
+                        "Antiderivative: F'=f, unique up to a constant; x^n has antiderivative x^(n+1)/(n+1), n different from -1; 1/x gives ln|x|.",
+                        "Definite integral = F(b)-F(a); area under the curve for positive f; area between curves: integral of f-g, splitting at intersections.",
+                        "Chasles, linearity, average value = integral/(b-a); volume of revolution: π times the integral of f²."
+                      ],
+                      "terms": [
+                        {
+                          "t": "antiderivative",
+                          "d": "function F whose derivative is f, defined up to a constant"
+                        },
+                        {
+                          "t": "average value",
+                          "d": "integral from a to b of f divided by b-a"
+                        },
+                        {
+                          "t": "integration by parts",
+                          "d": "integral of u v' = uv - integral of u' v"
+                        }
+                      ],
+                      "examples": [
+                        "The area between y=x² and y=x on [0,1]: integral from 0 to 1 of (x - x²) dx = 1/2 - 1/3 = 1/6."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
