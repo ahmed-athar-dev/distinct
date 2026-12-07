@@ -62330,6 +62330,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-pf-pf1",
+                      "title": "Grandeurs physiques et unites : systeme SI, mesure et analyse dimensionnelle",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La physique commence par la mesure : une grandeur physique est toute propriete mesurable qui s'exprime par un nombre multiplie par une unite, comme la longueur, la masse, le temps, la vitesse ou l'energie ; les grandeurs se divisent en grandeurs fondamentales, definies independamment, et grandeurs derivees, definies en combinant les fondamentales. Le Systeme international d'unites, SI, fixe sept grandeurs fondamentales avec leurs unites : la longueur en metres, la masse en kilogrammes, le temps en secondes, le courant electrique en amperes, la temperature en kelvins, la quantite de matiere en moles et l'intensite lumineuse en candelas ; toute autre unite se construit a partir de celles-ci : la vitesse en metres par seconde, l'acceleration en metres par seconde carree, la force est le newton, egal au kilogramme metre par seconde carree, l'energie est le joule, egal au newton metre, et la puissance est le watt, egal au joule par seconde. La mesure comporte toujours une incertitude : aucun instrument n'est parfait, donc un resultat s'ecrit avec sa valeur, son unite et une idee de sa precision ; l'exactitude decrit la proximite du resultat a la valeur vraie, tandis que la precision decrit la proximite des mesures repetees entre elles ; les erreurs systematiques, comme un defaut de zero d'une balance, decalent toutes les lectures dans le meme sens et doivent etre corrigees, tandis que les erreurs aleatoires dispersent les lectures et se reduisent en repetant et en moyennant. Les chiffres significatifs expriment la precision d'une mesure : ce sont tous les chiffres certains plus le premier douteux ; en multipliant ou divisant, le resultat garde autant de chiffres significatifs que le facteur le moins precis ; en additionnant ou soustrayant, le resultat garde le moins de decimales ; la notation scientifique, un coefficient entre 1 et 10 multiplie par une puissance de dix, rend claires les tres grandes et tres petites valeurs. L'analyse dimensionnelle est un outil de verification puissant : toute equation physique doit etre dimensionnellement homogene, c'est-a-dire que ses deux membres ont la meme combinaison de dimensions fondamentales ; en ecrivant les grandeurs en M, L et T, par exemple la force M L T^-2 et l'energie M L^2 T^-2, on teste vite une formule : si les dimensions ne correspondent pas, la formule est fausse. Les prefixes multiplient les unites par des puissances de dix : kilo pour mille, mega pour un million, giga pour un milliard, et vers le bas milli pour un millieme, micro pour un millionieme, nano pour un milliardieme ; convertir les unites revient a multiplier par la bonne puissance de dix, et passer des kilometres par heure aux metres par seconde utilise le facteur 3.6. Erreurs typiques : oublier l'unite, melanger les prefixes, donner plus de chiffres que la mesure ne le merite, utiliser des formules sans verifier leurs dimensions. Entrainement : exprimer l'unite de densite en unites SI de base, convertir 72 km/h en m/s, et verifier dimensionnellement la formule de l'energie cinetique.",
+                      "points": [
+                        "Sept grandeurs fondamentales SI : m, kg, s, A, K, mol, cd ; toutes les autres unites en derivent.",
+                        "Exactitude contre precision ; erreurs systematiques constantes, erreurs aleatoires reduites par la moyenne.",
+                        "Analyse dimensionnelle : homogeneite obligatoire ; force M L T^-2, energie M L^2 T^-2."
+                      ],
+                      "terms": [
+                        {
+                          "t": "grandeur physique",
+                          "d": "propriete mesurable exprimee par un nombre multiplie par une unite"
+                        },
+                        {
+                          "t": "grandeur fondamentale",
+                          "d": "l'une des sept grandeurs definies independamment dans le SI"
+                        },
+                        {
+                          "t": "analyse dimensionnelle",
+                          "d": "verification que les deux membres d'une equation ont les memes dimensions"
+                        }
+                      ],
+                      "examples": [
+                        "72 km/h divise par 3.6 donne 20 m/s, la conversion quotidienne entre vitesse routiere et vitesse SI."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -62407,6 +62440,39 @@
                       ],
                       "examples": [
                         "Une voiture de 1000 kg accelerant a 2 m/s carre exige une force resultante de 2000 newtons."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pf-pf2",
+                      "title": "Le mouvement lineaire : scalaires et vecteurs, vitesse, acceleration et graphiques",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le mouvement lineaire est un mouvement en ligne droite, et sa description commence par distinguer scalaires et vecteurs : un scalaire n'a qu'une grandeur, comme la distance et la vitesse scalaire, tandis qu'un vecteur a une grandeur et une direction, comme le deplacement, la vitesse et l'acceleration ; confondre distance et deplacement est la premiere erreur classique : un coureur qui fait un tour complet parcourt 400 m de distance mais a un deplacement nul, car le deplacement ne mesure que le changement de position entre le depart et l'arrivee. La vitesse moyenne est le deplacement divise par la duree, et la vitesse scalaire moyenne est la distance divisee par la duree ; la vitesse instantanee est la vitesse a un moment, la limite de la vitesse moyenne quand l'intervalle se reduit, et elle egale la pente du graphique position-temps a cet instant. L'acceleration est le taux de variation de la vitesse dans le temps : a = (v - u) / t, ou u est la vitesse initiale et v la vitesse finale ; une acceleration positive dans le sens choisi augmente la vitesse, une negative la diminue, c'est pourquoi la deceleration est une acceleration de signe oppose ; l'unite SI est le metre par seconde carree. Pour le mouvement uniformement accelere, les trois equations du mouvement organisent tout probleme : v = u + a t relie les vitesses et le temps ; s = u t + (1/2) a t^2 relie deplacement et temps ; v^2 = u^2 + 2 a s relie vitesses et deplacement sans le temps ; choisir la bonne equation revient a lister d'abord les grandeurs connues et cherchees. La chute libre est un mouvement uniformement accelere sous la gravite seule : pres de la Terre tous les objets tombent avec la meme acceleration g, environ 9.8 m/s^2 vers le bas, independante de leur masse, comme l'a montre Galilee ; un objet lance vers le haut ralentit de g jusqu'a une vitesse nulle a la hauteur maximale, puis accelere vers le bas, et revient au niveau de lancement avec la meme vitesse. Les graphiques du mouvement portent la meme information visuellement : sur le graphique position-temps la pente est la vitesse, une ligne horizontale signifie le repos, une courbe une vitesse variable ; sur le graphique vitesse-temps la pente est l'acceleration et l'aire sous la courbe est le deplacement ; une ligne sous l'axe signifie un mouvement dans le sens negatif. Le mouvement relatif apparait quand deux objets bougent sur la meme ligne : la vitesse relative de A par rapport a B est la vitesse de A moins celle de B, ce qui explique pourquoi deux voitures dans le meme sens se rapprochent lentement tandis qu'en sens opposes elles se rapprochent vite. Erreurs typiques : melanger distance et deplacement, utiliser la vitesse scalaire pour la vitesse vectorielle, erreurs de signe avec les directions, lire l'aire d'un graphique position-temps comme un graphique vitesse-temps. Methode : choisir un sens positif, lister les cinq grandeurs s, u, v, a, t, choisir l'equation qui contient les trois connues et l'inconnue, resoudre, verifier le signe et l'unite. Entrainement : une voiture accelere uniformement du repos a 20 m/s en 8 s ; trouver son acceleration et la distance parcourue, puis decrire les deux graphiques.",
+                      "points": [
+                        "Scalaires : grandeur seule ; vecteurs : grandeur et direction ; distance scalaire, deplacement vecteur.",
+                        "Equations du mouvement uniforme : v = u + a t ; s = u t + (1/2) a t^2 ; v^2 = u^2 + 2 a s.",
+                        "Graphiques : pente de position-temps = vitesse ; pente de vitesse-temps = acceleration ; aire sous vitesse-temps = deplacement."
+                      ],
+                      "terms": [
+                        {
+                          "t": "deplacement",
+                          "d": "le changement vectoriel de position entre depart et arrivee"
+                        },
+                        {
+                          "t": "acceleration",
+                          "d": "le taux de variation de la vitesse dans le temps, a = (v - u) / t"
+                        },
+                        {
+                          "t": "chute libre",
+                          "d": "mouvement sous la gravite seule avec l'acceleration g environ 9.8 m/s^2"
+                        }
+                      ],
+                      "examples": [
+                        "Une voiture accelerant du repos a 20 m/s en 8 s a a = 2.5 m/s^2 et parcourt s = (1/2) a t^2 = 80 m."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -62494,6 +62560,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-pf-pf3",
+                      "title": "Proprietes de la matiere : etats, densite, pression et elasticite",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La matiere existe en trois etats familiers aux arrangements de particules distincts : dans les solides les particules sont serrees en positions fixes et ne font que vibrer, donc les solides gardent leur forme et leur volume ; dans les liquides les particules sont proches mais libres de glisser les unes sur les autres, donc les liquides gardent leur volume mais prennent la forme du recipient ; dans les gaz les particules sont lointaines et se deplacent librement, donc les gaz remplissent tout recipient et se compressent facilement ; les changements d'etat, fusion, evaporation, condensation, solidification et sublimation, se produisent en ajoutant ou retirant de l'energie tandis que la temperature reste constante pendant le changement. La densite relie masse et volume : rho = m / V, en kilogrammes par metre cube ; c'est une propriete du materiau, pas de l'objet : un petit clou et un grand navire du meme acier ont la meme densite ; les objets plus denses qu'un liquide y coulent, les moins denses flottent, c'est pourquoi la glace flotte sur l'eau et un navire d'acier flotte parce que sa densite moyenne, incluant l'air interieur, est moindre que celle de l'eau. La pression est la force par unite de surface : p = F / A, en pascals, un newton par metre carre ; la meme force donne plus de pression sur une surface plus petite, c'est pourquoi les couteaux sont tranchants et les raquettes a neige larges ; la pression dans un liquide augmente avec la profondeur selon p = rho g h, agissant egalement dans toutes les directions a la meme profondeur, c'est pourquoi les barrages sont plus epais en bas et les oreilles sentent la pression en plongee ; la pression atmospherique, environ 101 kilopascals au niveau de la mer, est le poids de l'air au-dessus de nous et se mesure au barometre. Le principe de Pascal enonce que la pression appliquee a un fluide enclos se transmet egalement a toutes les parties du fluide ; les machines hydrauliques l'exploitent : une petite force sur un petit piston cree une pression qui pousse un grand piston avec une force multipliee, le secret des freins de voiture et des elevateurs hydrauliques, ou la multiplication de la force egale le rapport des surfaces des pistons. Le principe d'Archimede decrit la flottabilite : un corps immerge dans un fluide subit une poussee egale au poids du fluide qu'il deplace ; si la poussee egale le poids, le corps flotte ; si elle est moindre, il coule ; ce principe unique explique les navires, les ballons et les sous-marins. L'elasticite est la propriete de reprendre sa forme apres deformation : la loi de Hooke enonce que l'allongement d'un ressort est proportionnel a la force appliquee, F = k x, dans la limite elastique ; au-dela, le materiau se deforme definitivement ; la constante k mesure la rigidite. Erreurs typiques : confondre masse et poids, densite et lourdeur de l'objet, pression et force, appliquer la loi de Hooke au-dela de la limite elastique. Entrainement : calculer la densite d'un bloc de 2 kg de volume 0.001 m^3, la pression a 10 m de profondeur dans l'eau, et expliquer pourquoi un elevateur hydraulique multiplie la force.",
+                      "points": [
+                        "Etats : solides particules fixes, liquides particules glissantes, gaz particules libres ; changements d'etat a temperature constante.",
+                        "Densite rho = m / V ; pression p = F / A ; pression dans un liquide croit avec la profondeur : p = rho g h.",
+                        "Pascal : pression transmise egalement dans un fluide enclos (hydraulique) ; Archimede : poussee = poids du fluide deplace ; Hooke : F = k x."
+                      ],
+                      "terms": [
+                        {
+                          "t": "densite",
+                          "d": "masse par unite de volume, rho = m / V"
+                        },
+                        {
+                          "t": "pression",
+                          "d": "force par unite de surface, p = F / A, en pascals"
+                        },
+                        {
+                          "t": "flottabilite",
+                          "d": "la poussee sur un corps immerge, egale au poids du fluide deplace"
+                        }
+                      ],
+                      "examples": [
+                        "A 10 m de profondeur dans l'eau, la pression supplementaire est rho g h = 1000 x 9.8 x 10 = 98 kPa, environ une atmosphere de plus."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -62566,6 +62665,39 @@
                       ],
                       "examples": [
                         "Chauffer 2 kg d eau de 50°C demande 418600 J."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pf-pf4",
+                      "title": "La chaleur : temperature, dilatation, chaleur massique et transferts thermiques",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Chaleur et temperature sont liees mais distinctes : la temperature mesure combien un corps est chaud, l'energie cinetique moyenne de ses particules, en degres Celsius ou en kelvins, tandis que la chaleur est de l'energie en transfert d'un corps chaud vers un corps froid, mesuree en joules ; l'echelle kelvin part du zero absolu, moins 273.15 degres Celsius, la temperature ou le mouvement des particules est minimal, et la conversion est simple : K = C + 273. La dilatation thermique est l'augmentation de taille des materiaux chauffes : les solides se dilatent peu, les liquides plus, les gaz le plus ; elle explique les joints des rails, le flechissement des lignes electriques en ete et le fonctionnement du bilame, deux metaux de dilatabilites differentes soudes qui se courbent a la chaleur, utilise dans les thermostats ; l'eau se comporte curieusement entre 0 et 4 degres, se contractant quand on la chauffe, c'est pourquoi la glace flotte et les lacs gelent par le haut. La chaleur massique c est l'energie necessaire pour elever d'un degre la temperature d'un kilogramme de substance : Q = m c delta T ; l'eau a une chaleur massique exceptionnellement elevee, 4200 joules par kilogramme par degre, c'est pourquoi elle chauffe et refroidit lentement, moderant les climats cotiers et servant de fluide de refroidissement dans les moteurs et de reserve de chaleur dans le chauffage ; les metaux ont de faibles chaleurs massiques et chauffent vite. La chaleur latente est l'energie absorbee ou liberee pendant un changement d'etat a temperature constante : la chaleur latente de fusion pour fondre, de vaporisation pour bouillir ; Q = m L ; l'eau bouillante reste a 100 degres pendant qu'elle devient vapeur, et les brulures de vapeur sont pires que celles d'eau bouillante parce que la vapeur libere sa grande chaleur latente en se condensant. La chaleur se transfere par trois mecanismes : la conduction, le passage de l'energie a travers un materiau par collisions de particules sans que le materiau bouge, rapide dans les metaux qui ont des electrons libres, lente dans les isolants comme le bois et l'air ; la convection, le transfert par le mouvement d'ensemble des fluides, ou le fluide chaud monte parce qu'il est moins dense et le froid descend, creant les courants de convection qui chauffent les pieces et poussent les brises de mer ; et le rayonnement, le transfert par ondes electromagnetiques qui ne demande aucun milieu, c'est ainsi que le Soleil chauffe la Terre et que les surfaces sombres mates absorbent et emettent mieux que les claires et brillantes. Les applications remplissent la vie quotidienne : le thermos limite les trois mecanismes, avec un vide pour stopper conduction et convection et des parois argentees pour reflechir le rayonnement ; les ailettes de radiateur augmentent la surface ; l'isolation des maisons piege l'air, mauvais conducteur. Erreurs typiques : dire qu'un corps contient de la chaleur, confondre temperature et chaleur, oublier que les changements d'etat se font a temperature constante, croire que le rayonnement a besoin d'un milieu. Entrainement : calculer l'energie pour chauffer 2 kg d'eau de 50 degres, puis pour la vaporiser, et expliquer chaque element du thermos.",
+                      "points": [
+                        "Temperature : energie cinetique moyenne des particules ; chaleur : energie en transfert ; K = C + 273.",
+                        "Q = m c delta T pour chauffer ; eau c = 4200 J/(kg.K) ; Q = m L pour les changements d'etat a temperature constante.",
+                        "Transferts : conduction a travers les materiaux, convection par mouvement des fluides, rayonnement par ondes sans milieu."
+                      ],
+                      "terms": [
+                        {
+                          "t": "chaleur massique",
+                          "d": "energie pour elever un kilogramme d'une substance d'un degre"
+                        },
+                        {
+                          "t": "chaleur latente",
+                          "d": "energie absorbee ou liberee pendant un changement d'etat a temperature constante"
+                        },
+                        {
+                          "t": "convection",
+                          "d": "transfert de chaleur par le mouvement d'ensemble des fluides, le chaud montant et le froid descendant"
+                        }
+                      ],
+                      "examples": [
+                        "Chauffer 2 kg d'eau de 50 degres demande Q = 2 x 4200 x 50 = 420 kJ, avant toute ebullition."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

@@ -344933,6 +344933,394 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-pf-pf1-e408",
+      "lessonId": "eg-les-g11-pf-pf1",
+      "topicId": "eg-top-g11-pf-u1",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: Grandeurs physiques et unites : systeme SI, mesure et analyse dimensionnelle",
+      "questions": [
+        {
+          "id": "e408-pf1q1",
+          "type": "mcq",
+          "body": "Le newton, unite SI de force, vaut :",
+          "choices": [
+            "kg m / s^2",
+            "kg / m s^2",
+            "kg m s",
+            "m / s^2"
+          ],
+          "answer": 0,
+          "explain": "unites derivees.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf1q2",
+          "type": "mcq",
+          "body": "L'exactitude signifie :",
+          "choices": [
+            "la taille de l'unite",
+            "la proximite des mesures repetees",
+            "la proximite a la valeur vraie",
+            "le nombre de chiffres"
+          ],
+          "answer": 2,
+          "explain": "exactitude كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf1q3",
+          "type": "mcq",
+          "body": "Les dimensions de l'energie sont :",
+          "choices": [
+            "M L^2 T^-2",
+            "M L^2 T^-1",
+            "M L T^-2",
+            "M L T^-1"
+          ],
+          "answer": 0,
+          "explain": "dimensions كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf1q4",
+          "type": "mcq",
+          "body": "Le prefixe nano signifie :",
+          "choices": [
+            "un millionieme",
+            "un millieme",
+            "un milliardieme",
+            "mille"
+          ],
+          "answer": 2,
+          "explain": "prefixes كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf1q5",
+          "type": "tf",
+          "body": "Les erreurs aleatoires se reduisent en repetant la mesure et en moyennant.",
+          "answer": true,
+          "explain": "types d'erreurs.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf1q6",
+          "type": "tf",
+          "body": "Une formule peut etre juste meme si ses deux membres ont des dimensions differentes.",
+          "answer": false,
+          "explain": "Les equations physiques doivent etre dimensionnellement homogenes ; des dimensions differentes prouvent l'erreur.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf1q7",
+          "type": "written",
+          "body": "Convertis 72 km/h en metres par seconde en expliquant le facteur.",
+          "modelAnswer": "On multiplie par 1000 metres par kilometre et on divise par 3600 secondes par heure, ce qui donne une division par 3.6 ; donc 72 / 3.6 = 20 m/s.",
+          "explain": "conversion كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf1q8",
+          "type": "written",
+          "body": "Verifie dimensionnellement v^2 = 2 a s.",
+          "modelAnswer": "v^2 a pour dimensions L^2 T^-2 ; 2 a s a (L T^-2) x L = L^2 T^-2 ; les deux membres correspondent, la formule est homogene.",
+          "explain": "verification.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pf-pf2-e408",
+      "lessonId": "eg-les-g11-pf-pf2",
+      "topicId": "eg-top-g11-pf-u2",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: Le mouvement lineaire : scalaires et vecteurs, vitesse, acceleration et graphiques",
+      "questions": [
+        {
+          "id": "e408-pf2q1",
+          "type": "mcq",
+          "body": "Le deplacement est :",
+          "choices": [
+            "un vecteur : le changement de position",
+            "un scalaire",
+            "toujours egal a la distance",
+            "la longueur du trajet"
+          ],
+          "answer": 0,
+          "explain": "scalaires et vecteurs.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf2q2",
+          "type": "mcq",
+          "body": "L'aire sous un graphique vitesse-temps donne :",
+          "choices": [
+            "le deplacement",
+            "la force",
+            "la vitesse",
+            "l'acceleration"
+          ],
+          "answer": 0,
+          "explain": "graphiques كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf2q3",
+          "type": "mcq",
+          "body": "En chute libre pres de la Terre, tous les objets tombent avec :",
+          "choices": [
+            "une vitesse constante",
+            "une acceleration selon la masse",
+            "la meme acceleration g independante de la masse",
+            "une acceleration nulle"
+          ],
+          "answer": 2,
+          "explain": "chute libre.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf2q4",
+          "type": "mcq",
+          "body": "L'equation reliant vitesses et deplacement sans le temps est :",
+          "choices": [
+            "a = v / t",
+            "v^2 = u^2 + 2 a s",
+            "v = u + a t",
+            "s = u t"
+          ],
+          "answer": 1,
+          "explain": "equations كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf2q5",
+          "type": "tf",
+          "body": "Un tour complet de piste donne un deplacement nul mais une distance egale a la longueur de la piste.",
+          "answer": true,
+          "explain": "distance et deplacement.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf2q6",
+          "type": "tf",
+          "body": "Sur un graphique vitesse-temps, l'aire sous la courbe egale l'acceleration.",
+          "answer": false,
+          "explain": "L'aire est le deplacement ; l'acceleration est la pente du graphique vitesse-temps.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf2q7",
+          "type": "written",
+          "body": "Une balle est lancee vers le haut a 15 m/s : trouve la hauteur maximale avec g = 10 m/s^2.",
+          "modelAnswer": "Au sommet v = 0 ; avec v^2 = u^2 + 2 a s et a = -10 : s = 225 / 20 = 11.25 m.",
+          "explain": "mouvement vertical.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf2q8",
+          "type": "written",
+          "body": "Explique pourquoi deux voitures dans le meme sens a 80 et 60 km/h se rapprochent lentement alors qu'en sens opposes elles se rapprochent vite.",
+          "modelAnswer": "La vitesse relative est la difference des vitesses : dans le meme sens 20 km/h, en sens opposes 140 km/h ; le taux de rapprochement est la vitesse relative, donc les sens opposites ferment l'ecart sept fois plus vite.",
+          "explain": "mouvement relatif.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pf-pf3-e408",
+      "lessonId": "eg-les-g11-pf-pf3",
+      "topicId": "eg-top-g11-pf-u3",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: Proprietes de la matiere : etats, densite, pression et elasticite",
+      "questions": [
+        {
+          "id": "e408-pf3q1",
+          "type": "mcq",
+          "body": "La densite egale :",
+          "choices": [
+            "la masse divisee par le volume",
+            "le poids fois le volume",
+            "le volume divise par la masse",
+            "la masse fois le volume"
+          ],
+          "answer": 0,
+          "explain": "densite كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf3q2",
+          "type": "mcq",
+          "body": "L'unite SI de pression est :",
+          "choices": [
+            "le watt",
+            "le pascal",
+            "le joule",
+            "le newton"
+          ],
+          "answer": 1,
+          "explain": "unite de pression.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf3q3",
+          "type": "mcq",
+          "body": "La pression dans un liquide a une profondeur donnee agit :",
+          "choices": [
+            "seulement lateralement",
+            "seulement vers le bas",
+            "seulement vers le haut",
+            "egalement dans toutes les directions"
+          ],
+          "answer": 3,
+          "explain": "pression dans les liquides.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf3q4",
+          "type": "mcq",
+          "body": "Le principe de Pascal enonce que la pression dans un fluide enclos est :",
+          "choices": [
+            "nulle en profondeur",
+            "perdue aux parois",
+            "transmise egalement a toutes les parties",
+            "doublee au piston"
+          ],
+          "answer": 2,
+          "explain": "Pascal كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf3q5",
+          "type": "tf",
+          "body": "Le principe d'Archimede dit que la poussee egale le poids du fluide deplace.",
+          "answer": true,
+          "explain": "flottabilite.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf3q6",
+          "type": "tf",
+          "body": "La loi de Hooke vaut pour tout allongement d'un ressort, si grand soit-il.",
+          "answer": false,
+          "explain": "La loi de Hooke ne vaut que dans la limite elastique ; au-dela le ressort se deforme definitivement.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf3q7",
+          "type": "written",
+          "body": "Explique pourquoi un elevateur hydraulique souleve une voiture avec une petite force.",
+          "modelAnswer": "La pression se transmet egalement a travers l'huile : la petite force sur le petit piston cree une pression qui pousse le grand piston ; comme la force egale la pression fois la surface, le grand piston recoit une force multipliee par le rapport des surfaces.",
+          "explain": "hydraulique.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf3q8",
+          "type": "written",
+          "body": "Un bloc de 2 kg a un volume de 0.001 m^3 : calcule sa densite et dis s'il flotte sur l'eau.",
+          "modelAnswer": "rho = m / V = 2 / 0.001 = 2000 kg/m^3, superieur aux 1000 kg/m^3 de l'eau, donc le bloc coule.",
+          "explain": "calcul كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pf-pf4-e408",
+      "lessonId": "eg-les-g11-pf-pf4",
+      "topicId": "eg-top-g11-pf-u4",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: La chaleur : temperature, dilatation, chaleur massique et transferts thermiques",
+      "questions": [
+        {
+          "id": "e408-pf4q1",
+          "type": "mcq",
+          "body": "La chaleur est :",
+          "choices": [
+            "un fluide dans les corps",
+            "du froid stocke",
+            "de l'energie en transfert du chaud vers le froid",
+            "la meme chose que la temperature"
+          ],
+          "answer": 2,
+          "explain": "chaleur et temperature.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf4q2",
+          "type": "mcq",
+          "body": "La chaleur massique de l'eau est exceptionnellement :",
+          "choices": [
+            "faible",
+            "nulle",
+            "elevee, environ 4200 J/(kg.K)",
+            "negative"
+          ],
+          "answer": 2,
+          "explain": "chaleur massique.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf4q3",
+          "type": "mcq",
+          "body": "Pendant un changement d'etat, la temperature :",
+          "choices": [
+            "double",
+            "descend",
+            "reste constante",
+            "monte"
+          ],
+          "answer": 2,
+          "explain": "chaleur latente.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf4q4",
+          "type": "mcq",
+          "body": "Le transfert de chaleur qui ne demande aucun milieu est :",
+          "choices": [
+            "le rayonnement",
+            "la convection",
+            "la dilatation",
+            "la conduction"
+          ],
+          "answer": 0,
+          "explain": "rayonnement.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf4q5",
+          "type": "tf",
+          "body": "Les metaux sont bons conducteurs grace a leurs electrons libres.",
+          "answer": true,
+          "explain": "conduction كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e408-pf4q6",
+          "type": "tf",
+          "body": "La vapeur a 100 degres brule moins que l'eau bouillante a 100 degres.",
+          "answer": false,
+          "explain": "La vapeur brule plus : elle libere sa grande chaleur latente de vaporisation en se condensant sur la peau.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf4q7",
+          "type": "written",
+          "body": "Explique comment un thermos garde les boissons chaudes.",
+          "modelAnswer": "Le vide entre les doubles parois stoppe conduction et convection, les surfaces argentees reflechissent le rayonnement vers l'interieur, et le bouchon est mauvais conducteur ; les trois mecanismes de transfert sont minimises.",
+          "explain": "applications.",
+          "difficulty": 2
+        },
+        {
+          "id": "e408-pf4q8",
+          "type": "written",
+          "body": "Calcule l'energie pour elever 3 kg de cuivre, c = 400 J/(kg.K), de 80 degres.",
+          "modelAnswer": "Q = m c delta T = 3 x 400 x 80 = 96 kJ.",
+          "explain": "calcul كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
