@@ -45678,6 +45678,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-math2-c1",
+                      "title": "حل المثلث القائم وزوايا الارتفاع والانخفاض",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "حل المثلث القائم يعني إيجاد جميع أضلاعه وزواياه من معلومات كافية. نستخدم جا هـ = المقابل ÷ الوتر وجتا هـ = المجاور ÷ الوتر وظا هـ = المقابل ÷ المجاور، ونظرية فيثاغورث لإيجاد الضلع الثالث، ومجموع زاويتي الحادتين 90 درجة. زاوية الارتفاع هي الزاوية بين الأفقي وخط النظر لأعلى إلى جسم، وزاوية الانخفاض بين الأفقي وخط النظر لأسفل. مثال: إذا كان ظل زاوية ارتفاع قمة برج عن نقطة تبعد 20 م يساوي 1 فارتفاع البرج 20 م. خطأ شائع: ضبط الآلة الحاسبة على الراديان بدل الدرجات. استراتيجية: ارسم المثلث وحدد المقابل والمجاور. تدريب: برج ارتفاعه 30 م وتبعد النقطة 30 م، ما زاوية الارتفاع؟",
+                      "points": [
+                        "جا = مقابل ÷ وتر، جتا = مجاور ÷ وتر، ظا = مقابل ÷ مجاور.",
+                        "زاويتا الارتفاع والانخفاض تقاسان من الأفقي.",
+                        "نرسم الشكل ثم نختار النسبة المناسبة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "زاوية الارتفاع",
+                          "d": "زاوية بين الأفقي وخط النظر لأعلى"
+                        },
+                        {
+                          "t": "زاوية الانخفاض",
+                          "d": "زاوية بين الأفقي وخط النظر لأسفل"
+                        },
+                        {
+                          "t": "حل المثلث",
+                          "d": "إيجاد أضلاعه وزواياه كلها"
+                        }
+                      ],
+                      "examples": [
+                        "ظا 45° = 1 فبرج يبعد 30 م عن نقطة وزاوية ارتفاعه 45° ارتفاعه 30 م."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -45783,6 +45816,39 @@
                       ],
                       "examples": [
                         "للقيم 2 و4 و4 و6 و9: الوسط 5 والوسيط 4 والمنوال 4 والمدى 7."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-math2-c2",
+                      "title": "التمثيل الإحصائي: المدرج التكراري والمنحنى والقيم الشاذة",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نرتب البيانات الكبيرة في جدول تكراري بفئات متساوية الطول، وطول الفئة = الفرق بين الحدين الأدنى والأعلى. المدرج التكراري أعمدة متلاصقة ارتفاعها التكرار. المضلع التكراري يصل منتصفات أعمدة المدرج بخط. المنحنى التكراري المتجمع يمثل التكرار التراكمي ومنه نقدر الوسيط. القيمة الشاذة قيمة بعيدة جدا عن باقي البيانات وتؤثر في الوسط الحسابي أكثر من الوسيط. وإذا تأثر الوسط بالقيم الشاذة نفضل الوسيط. خطأ شائع: ترك فراغات بين أعمدة المدرج. استراتيجية: احسب مراكز الفئات ثم التكرارات. تدريب: متى نفضل الوسيط على الوسط؟",
+                      "points": [
+                        "المدرج أعمدة متلاصقة ارتفاعها التكرار.",
+                        "القيم الشاذة تؤثر في الوسط أكثر من الوسيط.",
+                        "المنحنى المتجمع يقدر الوسيط."
+                      ],
+                      "terms": [
+                        {
+                          "t": "الجدول التكراري",
+                          "d": "جدول يبين تكرار كل فئة"
+                        },
+                        {
+                          "t": "القيمة الشاذة",
+                          "d": "قيمة بعيدة عن معظم البيانات"
+                        },
+                        {
+                          "t": "التكرار المتجمع",
+                          "d": "مجموع التكرارات حتى فئة معينة"
+                        }
+                      ],
+                      "examples": [
+                        "الرواتب 4 و5 و5 و6 و100: الوسط كبير والوسيط 5 فالوسيط أدق وصفا."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -56577,6 +56643,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-am-m4",
+                      "title": "عزم القوة وشروط الاتزان",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "عزم قوة حول نقطة هو حاصل ضرب مقدار القوة في البعد العمودي من النقطة إلى خط عمل القوة، ويقاس بالنيوتن متر. يكون العزم موجبا إذا أدار الجسم عكس عقارب الساعة. يتزن الجسم الجاسئ إذا كانت محصلة القوى صفرا ومجموع العزوم حول أي نقطة صفرا. مثال: قوة 20 نيوتن على بعد 0.5 م تعطي عزما 10 نيوتن متر. ويستخدم في الرافعة والميزان. خطأ شائع: استعمال المسافة المائلة بدل العمودية. استراتيجية: ارسم القوى واختر نقطة تحذف قوى مجهولة. تدريب: احسب عزم قوة 12 نيوتن على بعد 2 م.",
+                      "points": [
+                        "العزم = القوة × البعد العمودي.",
+                        "الاتزان: محصلة القوى صفر ومجموع العزوم صفر.",
+                        "نختار نقطة تقع عليها قوى مجهولة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "العزم",
+                          "d": "قدرة القوة على إحداث دوران"
+                        },
+                        {
+                          "t": "الاتزان",
+                          "d": "حالة عدم تغير حركة الجسم"
+                        },
+                        {
+                          "t": "خط عمل القوة",
+                          "d": "الخط المستقيم الذي تؤثر فيه القوة"
+                        }
+                      ],
+                      "examples": [
+                        "قوة 20 نيوتن على بعد 0.5 م: العزم 10 نيوتن متر."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -56692,6 +56791,39 @@
                       ],
                       "examples": [
                         "مدى برج إذاعة ٥٠ كم نمذجته بدائرة مركزها البرج ونصف قطرها ٥٠."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-am-g4",
+                      "title": "مماس الدائرة والعلاقة بين مستقيم ودائرة",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "معادلة الدائرة التي مركزها (أ، ب) ونصف قطرها نق: (س − أ)² + (ص − ب)² = نق². المستقيم والدائرة لهما ثلاث حالات: يقطعها في نقطتين إذا كانت المسافة من المركز إلى المستقيم أقل من نق، ويمسها إذا ساوت نق، ولا يلاقيها إذا زادت. المسافة من (س1، ص1) إلى المستقيم أس + ب ص + ج = 0 هي |أ س1 + ب ص1 + ج| ÷ جذر(أ² + ب²). المماس عمودي على نصف القطر عند نقطة التماس. مثال: المستقيم س = 3 يمس الدائرة س² + ص² = 9 لأن المسافة من الأصل 3. خطأ شائع: نسيان القيمة المطلقة. استراتيجية: احسب المسافة ثم قارنها بنق. تدريب: هل المستقيم ص = 5 يقطع الدائرة س² + ص² = 16؟",
+                      "points": [
+                        "المسافة من المركز إلى المستقيم تحدد الحالة.",
+                        "المماس عمودي على نصف القطر.",
+                        "المسافة بقانون القيمة المطلقة ÷ الجذر."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المماس",
+                          "d": "مستقيم يلاقي الدائرة في نقطة واحدة"
+                        },
+                        {
+                          "t": "نصف القطر",
+                          "d": "من المركز إلى المحيط"
+                        },
+                        {
+                          "t": "المسافة من نقطة إلى مستقيم",
+                          "d": "طول العمود المرسوم منها"
+                        }
+                      ],
+                      "examples": [
+                        "س = 3 يمس س² + ص² = 9 لأن المسافة من المركز 3 تساوي نق."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -59175,6 +59307,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-se-n4",
+                      "title": "Water Pollution, Treatment and Conservation",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Water pollution happens when harmful substances enter rivers, lakes and seas. Sources include sewage, factory waste, fertilisers and pesticides washed from farms, and oil spills. Pollution lowers dissolved oxygen, so fish and other organisms die, and extra nutrients cause algal blooms that use up oxygen. Drinking water is treated in stages: screening removes large objects, coagulation and sedimentation remove small particles, filtration removes fine solids, and chlorination kills germs. Conservation means using less water, fixing leaks, reusing treated water and keeping waste out of the Nile. A common mistake is thinking clear water is always safe, because dissolved chemicals and microbes cannot be seen. Strategy: link each pollution source to its effect and its remedy. Practice: list two ways to reduce water pollution at home.",
+                      "points": [
+                        "Sewage, fertilisers, factory waste and oil pollute water.",
+                        "Treatment: screening, sedimentation, filtration, chlorination.",
+                        "Conserve by saving, reusing and keeping waste out."
+                      ],
+                      "terms": [
+                        {
+                          "t": "pollution",
+                          "d": "harmful substances in the environment"
+                        },
+                        {
+                          "t": "chlorination",
+                          "d": "adding chlorine to kill germs"
+                        },
+                        {
+                          "t": "algal bloom",
+                          "d": "rapid algae growth from extra nutrients"
+                        }
+                      ],
+                      "examples": [
+                        "Fertiliser runoff causes an algal bloom that uses up oxygen and kills fish."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -59290,6 +59455,39 @@
                       ],
                       "examples": [
                         "A mountain climber at 5,000 meters feels short of breath because air pressure and oxygen decrease with altitude."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-se-m4",
+                      "title": "Air Pollution, the Greenhouse Effect and Ozone",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Air pollutants include carbon monoxide from burning fuel, sulphur dioxide and nitrogen oxides that cause acid rain, and particles from smoke and dust. The greenhouse effect is natural: gases such as carbon dioxide and methane trap some of the Earth's heat and keep the planet warm. Burning fossil fuels adds more of these gases, which strengthens the effect and raises global temperatures. The ozone layer in the stratosphere absorbs harmful ultraviolet radiation. Chemicals such as CFCs destroyed part of it, and many countries banned them. Ways to reduce pollution include using clean energy, planting trees and improving public transport. A common mistake is mixing the ozone hole with global warming; they are different problems. Strategy: pair each pollutant with its main effect. Practice: state one cause of acid rain.",
+                      "points": [
+                        "CO, SO2 and NOx and particles pollute the air.",
+                        "Greenhouse gases trap heat; more of them means warming.",
+                        "The ozone layer absorbs ultraviolet; CFCs damaged it."
+                      ],
+                      "terms": [
+                        {
+                          "t": "greenhouse effect",
+                          "d": "trapping of heat by gases in the air"
+                        },
+                        {
+                          "t": "ozone layer",
+                          "d": "stratosphere layer absorbing ultraviolet"
+                        },
+                        {
+                          "t": "acid rain",
+                          "d": "rain made acidic by sulphur and nitrogen oxides"
+                        }
+                      ],
+                      "examples": [
+                        "Burning fuel adds carbon dioxide, which strengthens the greenhouse effect."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -59424,6 +59622,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-sf-q4",
+                      "title": "La pollution de l'eau, son traitement et sa protection",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La pollution de l'eau apparait quand des substances nuisibles entrent dans les fleuves, les lacs et les mers. Les sources sont les eaux usees, les dechets des usines, les engrais et pesticides entraines par la pluie et les marees noires. La pollution diminue l'oxygene dissous, donc les poissons meurent, et l'exces d'engrais provoque la proliferation des algues qui consomment l'oxygene. L'eau potable est traitee en etapes: le degrillage retire les gros objets, la decantation les petites particules, la filtration les fines, et la chloration tue les microbes. Pour proteger l'eau, on economise, on repare les fuites et on evite de jeter des dechets dans le Nil. Erreur frequente: croire qu'une eau claire est toujours propre. Exercice: citer deux gestes pour reduire la pollution.",
+                      "points": [
+                        "Eaux usees, engrais, dechets et petrole polluent l'eau.",
+                        "Traitement: degrillage, decantation, filtration, chloration.",
+                        "On protege l'eau en economisant et en evitant les dechets."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la pollution",
+                          "d": "presence de substances nuisibles dans le milieu"
+                        },
+                        {
+                          "t": "la chloration",
+                          "d": "ajout de chlore pour tuer les microbes"
+                        },
+                        {
+                          "t": "l'eutrophisation",
+                          "d": "proliferation d'algues due aux nutriments"
+                        }
+                      ],
+                      "examples": [
+                        "Les engrais entrainent des algues qui consomment l'oxygene et font mourir les poissons."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -59539,6 +59770,39 @@
                       ],
                       "examples": [
                         "Un alpiniste a 5000 metres manque de souffle car la pression et l'oxygene diminuent avec l'altitude."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-sf-a4",
+                      "title": "La pollution de l'air, l'effet de serre et l'ozone",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Les polluants de l'air comprennent le monoxyde de carbone issu de la combustion, le dioxyde de soufre et les oxydes d'azote qui causent les pluies acides, et les particules des fumees et poussieres. L'effet de serre est naturel: des gaz comme le dioxyde de carbone et le methane retiennent une partie de la chaleur de la Terre. La combustion des energies fossiles ajoute ces gaz, renforce l'effet et reechauffe la planete. La couche d'ozone, dans la stratosphere, absorbe les rayons ultraviolets nocifs. Les CFC l'ont abimee et ils ont ete interdits. Pour reduire la pollution, on utilise des energies propres, on plante des arbres et on developpe les transports publics. Erreur frequente: confondre trou d'ozone et rechauffement. Exercice: donner une cause des pluies acides.",
+                      "points": [
+                        "CO, SO2, NOx et particules polluent l'air.",
+                        "Plus de gaz a effet de serre donne plus de rechauffement.",
+                        "L'ozone absorbe les ultraviolets; les CFC l'ont abimee."
+                      ],
+                      "terms": [
+                        {
+                          "t": "l'effet de serre",
+                          "d": "retention de chaleur par des gaz de l'air"
+                        },
+                        {
+                          "t": "la couche d'ozone",
+                          "d": "couche qui absorbe les ultraviolets"
+                        },
+                        {
+                          "t": "la pluie acide",
+                          "d": "pluie rendue acide par des oxydes de soufre et d'azote"
+                        }
+                      ],
+                      "examples": [
+                        "La combustion des carburants ajoute du dioxyde de carbone et renforce l'effet de serre."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

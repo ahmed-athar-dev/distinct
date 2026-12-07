@@ -366661,6 +366661,782 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g10-math2-c1-e465",
+      "lessonId": "eg-les-g10-math2-c1",
+      "topicId": "eg-top-g10-math2-u1",
+      "subjectId": "eg-subj-g10-math2",
+      "title": "اختبار: حل المثلث القائم وزوايا الارتفاع والانخفاض",
+      "questions": [
+        {
+          "id": "e465-g10-math2-c1q1",
+          "type": "mcq",
+          "body": "ظا هـ تساوي:",
+          "choices": [
+            "الوتر ÷ المقابل",
+            "المقابل ÷ المجاور",
+            "المجاور ÷ الوتر",
+            "المقابل ÷ الوتر"
+          ],
+          "answer": 1,
+          "explain": "تعريف الظل كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e465-g10-math2-c1q2",
+          "type": "mcq",
+          "body": "زاوية الارتفاع تقاس من:",
+          "choices": [
+            "الأفقي لأعلى",
+            "الأفقي لأسفل",
+            "الرأسي لأسفل",
+            "الرأسي لأعلى"
+          ],
+          "answer": 0,
+          "explain": "من خط أفقي كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e465-g10-math2-c1q3",
+          "type": "mcq",
+          "body": "برج 30 م والمشاهد على بعد 30 م، زاوية الارتفاع:",
+          "choices": [
+            "60°",
+            "30°",
+            "90°",
+            "45°"
+          ],
+          "answer": 3,
+          "explain": "ظا = 1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e465-g10-math2-c1q4",
+          "type": "mcq",
+          "body": "في مثلث قائم أحد حاديه 35° فالآخر:",
+          "choices": [
+            "65°",
+            "55°",
+            "45°",
+            "145°"
+          ],
+          "answer": 1,
+          "explain": "90 − 35 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e465-g10-math2-c1q5",
+          "type": "tf",
+          "body": "جا الزاوية = المقابل ÷ الوتر.",
+          "answer": true,
+          "explain": "تعريفها كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e465-g10-math2-c1q6",
+          "type": "tf",
+          "body": "زاوية الانخفاض تقاس من الرأسي.",
+          "answer": false,
+          "explain": "تقاس من الأفقي.",
+          "difficulty": 2
+        },
+        {
+          "id": "e465-g10-math2-c1q7",
+          "type": "written",
+          "body": "مثلث قائم وتره 10 وأحد أضلاعه 6، أوجد الضلع الآخر.",
+          "modelAnswer": "الضلع الآخر = جذر (100 − 36) = 8.",
+          "explain": "فيثاغورث كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e465-g10-math2-c1q8",
+          "type": "written",
+          "body": "لماذا نرسم المثلث قبل الحل؟",
+          "modelAnswer": "لنحدد المقابل والمجاور والوتر ونختار النسبة المناسبة.",
+          "explain": "الرسم يمنع الخطأ.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-math2-c2-e465",
+      "lessonId": "eg-les-g10-math2-c2",
+      "topicId": "eg-top-g10-math2-u2",
+      "subjectId": "eg-subj-g10-math2",
+      "title": "اختبار: التمثيل الإحصائي: المدرج التكراري والمنحنى والقيم الشاذة",
+      "questions": [
+        {
+          "id": "e465-g10-math2-c2q1",
+          "type": "mcq",
+          "body": "أعمدة المدرج التكراري:",
+          "choices": [
+            "مثلثة",
+            "دائرية",
+            "متباعدة",
+            "متلاصقة"
+          ],
+          "answer": 3,
+          "explain": "فئات متصلة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e465-g10-math2-c2q2",
+          "type": "mcq",
+          "body": "أي مقياس أقل تأثرا بالقيم الشاذة؟",
+          "choices": [
+            "الوسط",
+            "المجموع",
+            "المدى",
+            "الوسيط"
+          ],
+          "answer": 3,
+          "explain": "لا يتأثر بالقيم المتطرفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e465-g10-math2-c2q3",
+          "type": "mcq",
+          "body": "الوسيط يقدر من:",
+          "choices": [
+            "المدرج فقط",
+            "الجدول فقط",
+            "المنحنى المتجمع",
+            "الدائرة"
+          ],
+          "answer": 2,
+          "explain": "عند نصف المجموع.",
+          "difficulty": 2
+        },
+        {
+          "id": "e465-g10-math2-c2q4",
+          "type": "mcq",
+          "body": "القيمة الشاذة هي:",
+          "choices": [
+            "أكبر فئة",
+            "المنوال",
+            "أصغر تكرار",
+            "قيمة بعيدة عن باقي البيانات"
+          ],
+          "answer": 3,
+          "explain": "تعريفها كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e465-g10-math2-c2q5",
+          "type": "tf",
+          "body": "الوسط الحسابي يتأثر بالقيم الشاذة.",
+          "answer": true,
+          "explain": "لأنه يستخدم كل القيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "e465-g10-math2-c2q6",
+          "type": "tf",
+          "body": "نترك فراغات بين أعمدة المدرج التكراري.",
+          "answer": false,
+          "explain": "الأعمدة متلاصقة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e465-g10-math2-c2q7",
+          "type": "written",
+          "body": "متى نفضل الوسيط على الوسط؟",
+          "modelAnswer": "عندما توجد قيم شاذة تؤثر في الوسط.",
+          "explain": "الوسيط أقوى.",
+          "difficulty": 2
+        },
+        {
+          "id": "e465-g10-math2-c2q8",
+          "type": "written",
+          "body": "اشرح كيف نحسب طول الفئة.",
+          "modelAnswer": "نطرح الحد الأدنى من الحد الأعلى للفئة.",
+          "explain": "فرق الحدين كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-am-m4-e466",
+      "lessonId": "eg-les-g11-am-m4",
+      "topicId": "eg-top-g11-am-mech",
+      "subjectId": "eg-subj-g11-amath",
+      "title": "اختبار: عزم القوة وشروط الاتزان",
+      "questions": [
+        {
+          "id": "e466-g11-am-m4q1",
+          "type": "mcq",
+          "body": "عزم قوة 12 نيوتن على بعد 2 م:",
+          "choices": [
+            "24 نيوتن متر",
+            "14 نيوتن متر",
+            "10 نيوتن متر",
+            "6 نيوتن متر"
+          ],
+          "answer": 0,
+          "explain": "12 × 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e466-g11-am-m4q2",
+          "type": "mcq",
+          "body": "وحدة العزم:",
+          "choices": [
+            "جول لكل ثانية",
+            "نيوتن",
+            "متر",
+            "نيوتن متر"
+          ],
+          "answer": 3,
+          "explain": "قوة × مسافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e466-g11-am-m4q3",
+          "type": "mcq",
+          "body": "شرط الاتزان:",
+          "choices": [
+            "محصلة القوى صفر ومجموع العزوم صفر",
+            "العزوم فقط",
+            "القوة تساوي الوزن",
+            "القوى متساوية فقط"
+          ],
+          "answer": 0,
+          "explain": "الشرطان كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e466-g11-am-m4q4",
+          "type": "mcq",
+          "body": "البعد المستخدم في العزم:",
+          "choices": [
+            "الأفقي دائما",
+            "العمودي",
+            "الرأسي دائما",
+            "المائل"
+          ],
+          "answer": 1,
+          "explain": "عمودي على خط العمل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e466-g11-am-m4q5",
+          "type": "tf",
+          "body": "العزم يتوقف على مقدار القوة والبعد.",
+          "answer": true,
+          "explain": "حاصل ضربهما.",
+          "difficulty": 1
+        },
+        {
+          "id": "e466-g11-am-m4q6",
+          "type": "tf",
+          "body": "يتزن الجسم إذا كانت محصلة القوى صفرا فقط.",
+          "answer": false,
+          "explain": "يلزم أيضا مجموع العزوم صفرا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e466-g11-am-m4q7",
+          "type": "written",
+          "body": "لماذا نختار نقطة تقع عليها قوى مجهولة؟",
+          "modelAnswer": "لأن عزمها حول النقطة صفر فتختفي من المعادلة.",
+          "explain": "تبسيط كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e466-g11-am-m4q8",
+          "type": "written",
+          "body": "احسب العزم: قوة 8 نيوتن وبعد 0.25 م.",
+          "modelAnswer": "8 × 0.25 = 2 نيوتن متر.",
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-am-g4-e466",
+      "lessonId": "eg-les-g11-am-g4",
+      "topicId": "eg-top-g11-am-geo",
+      "subjectId": "eg-subj-g11-amath",
+      "title": "اختبار: مماس الدائرة والعلاقة بين مستقيم ودائرة",
+      "questions": [
+        {
+          "id": "e466-g11-am-g4q1",
+          "type": "mcq",
+          "body": "إذا كانت المسافة أقل من نق فالمستقيم:",
+          "choices": [
+            "ينطبق عليها",
+            "يقطع الدائرة",
+            "يمسها",
+            "لا يلاقيها"
+          ],
+          "answer": 1,
+          "explain": "في نقطتين كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e466-g11-am-g4q2",
+          "type": "mcq",
+          "body": "إذا كانت المسافة تساوي نق فالمستقيم:",
+          "choices": [
+            "قاطع",
+            "قطر",
+            "مماس",
+            "خارج"
+          ],
+          "answer": 2,
+          "explain": "نقطة واحدة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e466-g11-am-g4q3",
+          "type": "mcq",
+          "body": "المماس عند نقطة التماس عمودي على:",
+          "choices": [
+            "المحيط كله",
+            "نصف القطر",
+            "القطر الآخر",
+            "الأفق"
+          ],
+          "answer": 1,
+          "explain": "خاصية المماس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e466-g11-am-g4q4",
+          "type": "mcq",
+          "body": "هل ص = 5 يقطع س² + ص² = 16؟",
+          "choices": [
+            "ينطبق",
+            "يمسها",
+            "نعم",
+            "لا"
+          ],
+          "answer": 3,
+          "explain": "المسافة 5 أكبر من 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "e466-g11-am-g4q5",
+          "type": "tf",
+          "body": "المسافة تحسب بقيمة مطلقة في البسط.",
+          "answer": true,
+          "explain": "حتى لا تكون سالبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e466-g11-am-g4q6",
+          "type": "tf",
+          "body": "إذا زادت المسافة عن نق فالمستقيم يقطع الدائرة.",
+          "answer": false,
+          "explain": "لا يلاقيها كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e466-g11-am-g4q7",
+          "type": "written",
+          "body": "هل س = 3 مماس لـ س² + ص² = 9؟ فسر.",
+          "modelAnswer": "نعم لأن المسافة من الأصل إلى المستقيم 3 وتساوي نصف القطر.",
+          "explain": "مسافة تساوي نق.",
+          "difficulty": 2
+        },
+        {
+          "id": "e466-g11-am-g4q8",
+          "type": "written",
+          "body": "اكتب معادلة دائرة مركزها (1، 2) ونصف قطرها 3.",
+          "modelAnswer": "(س − 1)² + (ص − 2)² = 9.",
+          "explain": "قانون الدائرة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-se-n4-e467",
+      "lessonId": "eg-les-g10-se-n4",
+      "topicId": "eg-top-g10-se-aqua",
+      "subjectId": "eg-subj-g10-sci-en",
+      "title": "اختبار: Water Pollution, Treatment and Conservation",
+      "questions": [
+        {
+          "id": "e467-g10-se-n4q1",
+          "type": "mcq",
+          "body": "Which step kills germs in drinking water?",
+          "choices": [
+            "Sedimentation",
+            "Chlorination",
+            "Screening",
+            "Evaporation"
+          ],
+          "answer": 1,
+          "explain": "Chlorine disinfects.",
+          "difficulty": 1
+        },
+        {
+          "id": "e467-g10-se-n4q2",
+          "type": "mcq",
+          "body": "What can cause an algal bloom?",
+          "choices": [
+            "More oxygen",
+            "Extra nutrients from fertilisers",
+            "Cold weather only",
+            "Clear sand"
+          ],
+          "answer": 1,
+          "explain": "Nutrients feed algae.",
+          "difficulty": 1
+        },
+        {
+          "id": "e467-g10-se-n4q3",
+          "type": "mcq",
+          "body": "Why do fish die in polluted water?",
+          "choices": [
+            "Salt disappears",
+            "Water becomes colder",
+            "Light increases",
+            "Dissolved oxygen falls"
+          ],
+          "answer": 3,
+          "explain": "Oxygen is used up.",
+          "difficulty": 2
+        },
+        {
+          "id": "e467-g10-se-n4q4",
+          "type": "mcq",
+          "body": "Which is a way to conserve water?",
+          "choices": [
+            "Dumping waste in rivers",
+            "Fixing leaks",
+            "Leaving taps open",
+            "Using more fertiliser"
+          ],
+          "answer": 1,
+          "explain": "Saves water.",
+          "difficulty": 2
+        },
+        {
+          "id": "e467-g10-se-n4q5",
+          "type": "tf",
+          "body": "Clear water is always safe to drink.",
+          "answer": false,
+          "explain": "Invisible chemicals and microbes can remain.",
+          "difficulty": 1
+        },
+        {
+          "id": "e467-g10-se-n4q6",
+          "type": "tf",
+          "body": "Filtration removes fine solid particles.",
+          "answer": true,
+          "explain": "It is a treatment stage.",
+          "difficulty": 2
+        },
+        {
+          "id": "e467-g10-se-n4q7",
+          "type": "written",
+          "body": "Name two ways to reduce water pollution.",
+          "modelAnswer": "Keep waste and oil out of drains and use less fertiliser or pesticide.",
+          "explain": "Prevention at the source.",
+          "difficulty": 2
+        },
+        {
+          "id": "e467-g10-se-n4q8",
+          "type": "written",
+          "body": "Explain how fertiliser runoff harms fish.",
+          "modelAnswer": "It adds nutrients that cause algal blooms, and the algae use up oxygen, so fish suffocate.",
+          "explain": "A chain of effects.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-se-m4-e467",
+      "lessonId": "eg-les-g10-se-m4",
+      "topicId": "eg-top-g10-se-atmo",
+      "subjectId": "eg-subj-g10-sci-en",
+      "title": "اختبار: Air Pollution, the Greenhouse Effect and Ozone",
+      "questions": [
+        {
+          "id": "e467-g10-se-m4q1",
+          "type": "mcq",
+          "body": "Which gas mainly causes acid rain?",
+          "choices": [
+            "Nitrogen",
+            "Helium",
+            "Sulphur dioxide",
+            "Oxygen"
+          ],
+          "answer": 2,
+          "explain": "It forms acids.",
+          "difficulty": 1
+        },
+        {
+          "id": "e467-g10-se-m4q2",
+          "type": "mcq",
+          "body": "What does the ozone layer absorb?",
+          "choices": [
+            "Oxygen",
+            "Ultraviolet radiation",
+            "Rain",
+            "Sound"
+          ],
+          "answer": 1,
+          "explain": "It protects life.",
+          "difficulty": 1
+        },
+        {
+          "id": "e467-g10-se-m4q3",
+          "type": "mcq",
+          "body": "Which chemicals damaged the ozone layer?",
+          "choices": [
+            "CFCs",
+            "Argon",
+            "Nitrogen",
+            "Water vapour"
+          ],
+          "answer": 0,
+          "explain": "They were banned.",
+          "difficulty": 2
+        },
+        {
+          "id": "e467-g10-se-m4q4",
+          "type": "mcq",
+          "body": "Burning fossil fuels increases:",
+          "choices": [
+            "Ozone only",
+            "Helium",
+            "Carbon dioxide",
+            "Rain only"
+          ],
+          "answer": 2,
+          "explain": "It adds greenhouse gas.",
+          "difficulty": 2
+        },
+        {
+          "id": "e467-g10-se-m4q5",
+          "type": "tf",
+          "body": "The greenhouse effect is entirely harmful.",
+          "answer": false,
+          "explain": "A natural level keeps Earth warm.",
+          "difficulty": 1
+        },
+        {
+          "id": "e467-g10-se-m4q6",
+          "type": "tf",
+          "body": "The ozone hole and global warming are the same problem.",
+          "answer": false,
+          "explain": "They have different causes.",
+          "difficulty": 2
+        },
+        {
+          "id": "e467-g10-se-m4q7",
+          "type": "written",
+          "body": "State one cause of acid rain.",
+          "modelAnswer": "Sulphur dioxide and nitrogen oxides from burning fuel dissolve in rain.",
+          "explain": "Sulphur and nitrogen oxides.",
+          "difficulty": 2
+        },
+        {
+          "id": "e467-g10-se-m4q8",
+          "type": "written",
+          "body": "Explain how more carbon dioxide raises temperatures.",
+          "modelAnswer": "It traps more of the Earth's heat in the air, so the planet warms.",
+          "explain": "Stronger greenhouse effect.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-sf-q4-e468",
+      "lessonId": "eg-les-g10-sf-q4",
+      "topicId": "eg-top-g10-sf-aqua",
+      "subjectId": "eg-subj-g10-sci-fr",
+      "title": "اختبار: La pollution de l'eau, son traitement et sa protection",
+      "questions": [
+        {
+          "id": "e468-g10-sf-q4q1",
+          "type": "mcq",
+          "body": "Quelle etape tue les microbes?",
+          "choices": [
+            "Le degrillage",
+            "L'evaporation",
+            "La chloration",
+            "La decantation"
+          ],
+          "answer": 2,
+          "explain": "Le chlore desinfecte.",
+          "difficulty": 1
+        },
+        {
+          "id": "e468-g10-sf-q4q2",
+          "type": "mcq",
+          "body": "Qu'est-ce qui provoque la proliferation d'algues?",
+          "choices": [
+            "Le sable",
+            "Plus d'oxygene",
+            "Le froid",
+            "L'exces d'engrais"
+          ],
+          "answer": 3,
+          "explain": "Les nutriments.",
+          "difficulty": 1
+        },
+        {
+          "id": "e468-g10-sf-q4q3",
+          "type": "mcq",
+          "body": "Pourquoi les poissons meurent-ils?",
+          "choices": [
+            "La lumiere augmente",
+            "L'eau chauffe",
+            "Le sel disparait",
+            "L'oxygene dissous diminue"
+          ],
+          "answer": 3,
+          "explain": "Manque d'oxygene.",
+          "difficulty": 2
+        },
+        {
+          "id": "e468-g10-sf-q4q4",
+          "type": "mcq",
+          "body": "Quel geste protege l'eau?",
+          "choices": [
+            "Utiliser plus d'engrais",
+            "Laisser le robinet ouvert",
+            "Reparer les fuites",
+            "Jeter des dechets"
+          ],
+          "answer": 2,
+          "explain": "Economie كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e468-g10-sf-q4q5",
+          "type": "tf",
+          "body": "Une eau claire est toujours potable.",
+          "answer": false,
+          "explain": "Des produits et microbes invisibles peuvent rester.",
+          "difficulty": 1
+        },
+        {
+          "id": "e468-g10-sf-q4q6",
+          "type": "tf",
+          "body": "La filtration retire les fines particules.",
+          "answer": true,
+          "explain": "C'est une etape du traitement.",
+          "difficulty": 2
+        },
+        {
+          "id": "e468-g10-sf-q4q7",
+          "type": "written",
+          "body": "Citez deux gestes contre la pollution de l'eau.",
+          "modelAnswer": "Ne pas jeter de dechets ni d'huile dans les egouts et limiter engrais et pesticides.",
+          "explain": "Prevention كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e468-g10-sf-q4q8",
+          "type": "written",
+          "body": "Expliquez comment les engrais nuisent aux poissons.",
+          "modelAnswer": "Ils nourrissent les algues, qui consomment l'oxygene, donc les poissons etouffent.",
+          "explain": "Chaine d'effets.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g10-sf-a4-e468",
+      "lessonId": "eg-les-g10-sf-a4",
+      "topicId": "eg-top-g10-sf-atmo",
+      "subjectId": "eg-subj-g10-sci-fr",
+      "title": "اختبار: La pollution de l'air, l'effet de serre et l'ozone",
+      "questions": [
+        {
+          "id": "e468-g10-sf-a4q1",
+          "type": "mcq",
+          "body": "Quel gaz cause surtout les pluies acides?",
+          "choices": [
+            "L'oxygene",
+            "L'helium",
+            "Le dioxyde de soufre",
+            "L'azote pur"
+          ],
+          "answer": 2,
+          "explain": "Il forme des acides.",
+          "difficulty": 1
+        },
+        {
+          "id": "e468-g10-sf-a4q2",
+          "type": "mcq",
+          "body": "Que absorbe la couche d'ozone?",
+          "choices": [
+            "Le son",
+            "L'oxygene",
+            "Les ultraviolets",
+            "La pluie"
+          ],
+          "answer": 2,
+          "explain": "Elle protege la vie.",
+          "difficulty": 1
+        },
+        {
+          "id": "e468-g10-sf-a4q3",
+          "type": "mcq",
+          "body": "Quels produits ont abime l'ozone?",
+          "choices": [
+            "L'azote",
+            "L'argon",
+            "La vapeur d'eau",
+            "Les CFC"
+          ],
+          "answer": 3,
+          "explain": "Ils sont interdits.",
+          "difficulty": 2
+        },
+        {
+          "id": "e468-g10-sf-a4q4",
+          "type": "mcq",
+          "body": "La combustion des energies fossiles augmente:",
+          "choices": [
+            "Seulement l'ozone",
+            "L'helium",
+            "Le dioxyde de carbone",
+            "Seulement la pluie"
+          ],
+          "answer": 2,
+          "explain": "Gaz a effet de serre.",
+          "difficulty": 2
+        },
+        {
+          "id": "e468-g10-sf-a4q5",
+          "type": "tf",
+          "body": "L'effet de serre est entierement nuisible.",
+          "answer": false,
+          "explain": "Un niveau naturel garde la Terre chaude.",
+          "difficulty": 1
+        },
+        {
+          "id": "e468-g10-sf-a4q6",
+          "type": "tf",
+          "body": "Le trou d'ozone et le rechauffement sont le meme probleme.",
+          "answer": false,
+          "explain": "Ils ont des causes differentes.",
+          "difficulty": 2
+        },
+        {
+          "id": "e468-g10-sf-a4q7",
+          "type": "written",
+          "body": "Donnez une cause des pluies acides.",
+          "modelAnswer": "Les oxydes de soufre et d'azote de la combustion se dissolvent dans la pluie.",
+          "explain": "Oxydes de soufre et d'azote.",
+          "difficulty": 2
+        },
+        {
+          "id": "e468-g10-sf-a4q8",
+          "type": "written",
+          "body": "Expliquez pourquoi plus de CO2 rechauffe la planete.",
+          "modelAnswer": "Il retient plus de chaleur de la Terre dans l'air, donc la temperature monte.",
+          "explain": "Effet de serre renforce.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
