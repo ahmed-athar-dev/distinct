@@ -419064,6 +419064,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-dvox2-cult",
+      "lessonId": "les-dvox2-cult",
+      "topicId": "top-dvo-adv2",
+      "subjectId": "subj-cs-devops",
+      "title": "اختبار: ثقافة DevOps ودورة التسليم",
+      "questions": [
+        {
+          "id": "dvox2661-cult-1",
+          "type": "mcq",
+          "body": "5 × 4 =",
+          "choices": [
+            "20",
+            "9",
+            "54",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "نشرات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-cult-2",
+          "type": "mcq",
+          "body": "40 - 10 =",
+          "choices": [
+            "50",
+            "30",
+            "400",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "توفير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-cult-3",
+          "type": "mcq",
+          "body": "DevOps يجمع:",
+          "choices": [
+            "التسويق والمبيعات",
+            "الطباعة والتجليد",
+            "التطوير والتشغيل",
+            "لا أحد"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-cult-4",
+          "type": "mcq",
+          "body": "دورة DevOps:",
+          "choices": [
+            "خط مستقيم ينتهي",
+            "لا تتضمن اختبارًا",
+            "لا مراقبة",
+            "حلقة مستمرة"
+          ],
+          "answer": 3,
+          "explain": "مستمرة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-cult-5",
+          "type": "mcq",
+          "body": "الأتمتة تقلل:",
+          "choices": [
+            "الأخطاء اليدوية",
+            "الاختبار",
+            "التعاون",
+            "النشر"
+          ],
+          "answer": 0,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-cult-6",
+          "type": "tf",
+          "body": "DevOps يعتمد على التعاون بين التطوير والتشغيل.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-cult-7",
+          "type": "tf",
+          "body": "الأتمتة تزيد الأخطاء اليدوية.",
+          "answer": false,
+          "explain": "تقللها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-cult-8",
+          "type": "tf",
+          "body": "المراقبة جزء من الدورة.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-cult-9",
+          "type": "tf",
+          "body": "النشر في DevOps لا يتكرر.",
+          "answer": false,
+          "explain": "يتكرر بسرعة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-dvox2-ci",
+      "lessonId": "les-dvox2-ci",
+      "topicId": "top-dvo-adv2",
+      "subjectId": "subj-cs-devops",
+      "title": "اختبار: خط التكامل المستمر",
+      "questions": [
+        {
+          "id": "dvox2661-ci-1",
+          "type": "mcq",
+          "body": "6 × 3 =",
+          "choices": [
+            "9",
+            "18",
+            "63",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "دمجات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-ci-2",
+          "type": "mcq",
+          "body": "190 ÷ 200 =",
+          "choices": [
+            "1.9",
+            "0.19",
+            "0.95",
+            "9.5"
+          ],
+          "answer": 2,
+          "explain": "95%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-ci-3",
+          "type": "mcq",
+          "body": "عند فشل خطوة في الخط:",
+          "choices": [
+            "يتجاهل",
+            "يحذف المستودع",
+            "يغلق الشبكة",
+            "يتوقف ويبلغ الفريق"
+          ],
+          "answer": 3,
+          "explain": "سلوك. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-ci-4",
+          "type": "mcq",
+          "body": "CI يعني:",
+          "choices": [
+            "تكامل مستمر",
+            "تصميم مستمر",
+            "تشفير مستقل",
+            "تخزين مؤقت"
+          ],
+          "answer": 0,
+          "explain": "اختصار. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-ci-5",
+          "type": "mcq",
+          "body": "اختبار الوحدة يفحص:",
+          "choices": [
+            "النظام كله فقط",
+            "جزءًا صغيرًا",
+            "الشاشة",
+            "الكابل"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-ci-6",
+          "type": "tf",
+          "body": "CI يشغل اختبارات آليًا عند كل دمج.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-ci-7",
+          "type": "tf",
+          "body": "الدمج الكبير النادر أفضل للتكامل.",
+          "answer": false,
+          "explain": "الصغير المتكرر أفضل.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-ci-8",
+          "type": "tf",
+          "body": "الفشل المبكر أرخص من المتأخر.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-ci-9",
+          "type": "tf",
+          "body": "خط الأنابيب يدوي بالكامل.",
+          "answer": false,
+          "explain": "آلي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-dvox2-docker",
+      "lessonId": "les-dvox2-docker",
+      "topicId": "top-dvo-adv2",
+      "subjectId": "subj-cs-devops",
+      "title": "اختبار: الحاويات وصور التطبيق",
+      "questions": [
+        {
+          "id": "dvox2661-docker-1",
+          "type": "mcq",
+          "body": "4 × 100 =",
+          "choices": [
+            "104",
+            "40",
+            "400",
+            "1000"
+          ],
+          "answer": 2,
+          "explain": "ذاكرة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-docker-2",
+          "type": "mcq",
+          "body": "2 × 3 =",
+          "choices": [
+            "5",
+            "8",
+            "23",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "جيجابايت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-docker-3",
+          "type": "mcq",
+          "body": "الحاوية تشارك مع المضيف:",
+          "choices": [
+            "النواة",
+            "الشاشة",
+            "الاسم",
+            "الكلمة"
+          ],
+          "answer": 0,
+          "explain": "نواة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-docker-4",
+          "type": "mcq",
+          "body": "الصورة هي:",
+          "choices": [
+            "حاوية تعمل",
+            "قالب للقراءة فقط",
+            "شبكة",
+            "ملف نصي عشوائي"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-docker-5",
+          "type": "mcq",
+          "body": "الحاويات مقارنة بالآلات الافتراضية:",
+          "choices": [
+            "أثقل دائمًا",
+            "لا تعمل",
+            "أخف",
+            "أقل أمانًا بالضرورة"
+          ],
+          "answer": 2,
+          "explain": "خفيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-docker-6",
+          "type": "tf",
+          "body": "الحاوية تعمل من صورة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-docker-7",
+          "type": "tf",
+          "body": "كل حاوية تحتاج نظام تشغيل كاملًا خاصًا بها.",
+          "answer": false,
+          "explain": "تشارك النواة.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-docker-8",
+          "type": "tf",
+          "body": "يمكن تشغيل عدة حاويات من صورة واحدة.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-docker-9",
+          "type": "tf",
+          "body": "الصورة تعدل أثناء التشغيل.",
+          "answer": false,
+          "explain": "للقراءة فقط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-dvox2-deploy",
+      "lessonId": "les-dvox2-deploy",
+      "topicId": "top-dvo-adv2",
+      "subjectId": "subj-cs-devops",
+      "title": "اختبار: استراتيجيات النشر",
+      "questions": [
+        {
+          "id": "dvox2661-deploy-1",
+          "type": "mcq",
+          "body": "5% من 2000 =",
+          "choices": [
+            "10",
+            "500",
+            "50",
+            "100"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-deploy-2",
+          "type": "mcq",
+          "body": "10 ÷ 2 =",
+          "choices": [
+            "5",
+            "20",
+            "8",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "دفعات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-deploy-3",
+          "type": "mcq",
+          "body": "الكناري يرسل للنسخة الجديدة:",
+          "choices": [
+            "الجميع فورًا",
+            "نسبة صغيرة",
+            "لا أحد أبدًا",
+            "المطورين فقط دائمًا"
+          ],
+          "answer": 1,
+          "explain": "تدريجي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-deploy-4",
+          "type": "mcq",
+          "body": "الأزرق والأخضر يوفر:",
+          "choices": [
+            "لا شيء",
+            "حذف الخوادم",
+            "رجوعًا سريعًا",
+            "تخزينًا أكبر"
+          ],
+          "answer": 2,
+          "explain": "تبديل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-deploy-5",
+          "type": "mcq",
+          "body": "خطة الرجوع:",
+          "choices": [
+            "غير لازمة",
+            "ممنوعة",
+            "تستعمل مرة واحدة",
+            "ضرورية"
+          ],
+          "answer": 3,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-deploy-6",
+          "type": "tf",
+          "body": "الكناري يبدأ بنسبة صغيرة من المستخدمين.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-deploy-7",
+          "type": "tf",
+          "body": "النشر الجيد لا يحتاج خطة رجوع.",
+          "answer": false,
+          "explain": "يحتاجها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-deploy-8",
+          "type": "tf",
+          "body": "الأزرق والأخضر يستعمل نسختين.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-deploy-9",
+          "type": "tf",
+          "body": "النشر المتدحرج يحدث كل الخوادم معًا في لحظة واحدة.",
+          "answer": false,
+          "explain": "تدريجيًا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-dvox2-mon",
+      "lessonId": "les-dvox2-mon",
+      "topicId": "top-dvo-adv2",
+      "subjectId": "subj-cs-devops",
+      "title": "اختبار: المراقبة والتوافر",
+      "questions": [
+        {
+          "id": "dvox2661-mon-1",
+          "type": "mcq",
+          "body": "30 × 24 × 60 =",
+          "choices": [
+            "43200",
+            "4320",
+            "720",
+            "86400"
+          ],
+          "answer": 0,
+          "explain": "دقائق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-mon-2",
+          "type": "mcq",
+          "body": "0.1% من 43200 =",
+          "choices": [
+            "432",
+            "43.2",
+            "4.32",
+            "0.1"
+          ],
+          "answer": 1,
+          "explain": "توقف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-mon-3",
+          "type": "mcq",
+          "body": "التوافر هو:",
+          "choices": [
+            "سرعة المعالج",
+            "حجم القرص",
+            "نسبة زمن العمل",
+            "عدد المستخدمين"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-mon-4",
+          "type": "mcq",
+          "body": "التنبيهات الكثيرة جدًا:",
+          "choices": [
+            "مفيدة دائمًا",
+            "تحسن الأداء",
+            "تحمي الشبكة",
+            "تزعج الفريق"
+          ],
+          "answer": 3,
+          "explain": "ضجيج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-mon-5",
+          "type": "mcq",
+          "body": "المراجعة بعد الحادث:",
+          "choices": [
+            "بلا لوم للتعلم",
+            "لمعاقبة الأفراد",
+            "لا تكتب",
+            "سرية دائمًا"
+          ],
+          "answer": 0,
+          "explain": "ثقافة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-mon-6",
+          "type": "tf",
+          "body": "التوافر نسبة الزمن الذي تعمل فيه الخدمة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-mon-7",
+          "type": "tf",
+          "body": "99.9% توافر يعني عدم توقف إطلاقًا.",
+          "answer": false,
+          "explain": "يسمح بتوقف قليل.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-mon-8",
+          "type": "tf",
+          "body": "المراقبة تجمع مقاييس وسجلات.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "dvox2661-mon-9",
+          "type": "tf",
+          "body": "المراجعة بلا لوم تركز على معاقبة شخص.",
+          "answer": false,
+          "explain": "تركز على التعلم.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
