@@ -426945,6 +426945,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-embd2-mcu",
+      "lessonId": "les-embd2-mcu",
+      "topicId": "top-embd-adv2",
+      "subjectId": "subj-embedded-comp",
+      "title": "اختبار: المتحكم الدقيق والذاكرة",
+      "questions": [
+        {
+          "id": "embd2671-mcu-1",
+          "type": "mcq",
+          "body": "2 × 1024 =",
+          "choices": [
+            "2048",
+            "1024",
+            "200",
+            "2000"
+          ],
+          "answer": 0,
+          "explain": "بايتات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-mcu-2",
+          "type": "mcq",
+          "body": "1 ÷ 16 مليون بالميكروثانية =",
+          "choices": [
+            "16",
+            "0.0625",
+            "0.625",
+            "6.25"
+          ],
+          "answer": 1,
+          "explain": "دورة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-mcu-3",
+          "type": "mcq",
+          "body": "Flash تحفظ:",
+          "choices": [
+            "الصوت",
+            "الألوان",
+            "الشيفرة",
+            "الأسماء"
+          ],
+          "answer": 2,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-mcu-4",
+          "type": "mcq",
+          "body": "SRAM:",
+          "choices": [
+            "غير متطايرة",
+            "للقراءة فقط",
+            "ضوئية",
+            "متطايرة"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-mcu-5",
+          "type": "mcq",
+          "body": "EEPROM تبقى بعد:",
+          "choices": [
+            "الإطفاء",
+            "الاحتراق",
+            "الكسر",
+            "الحذف"
+          ],
+          "answer": 0,
+          "explain": "غير متطايرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-mcu-6",
+          "type": "tf",
+          "body": "SRAM ذاكرة متطايرة.",
+          "answer": true,
+          "explain": "تفقد عند الإطفاء.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-mcu-7",
+          "type": "tf",
+          "body": "Flash تفقد محتواها عند الإطفاء.",
+          "answer": false,
+          "explain": "تحفظها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-mcu-8",
+          "type": "tf",
+          "body": "المتحكم الدقيق يجمع معالجًا وذاكرة ومنافذ.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-mcu-9",
+          "type": "tf",
+          "body": "ذاكرة المتحكمات غير محدودة.",
+          "answer": false,
+          "explain": "صغيرة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-embd2-gpio",
+      "lessonId": "les-embd2-gpio",
+      "topicId": "top-embd-adv2",
+      "subjectId": "subj-embedded-comp",
+      "title": "اختبار: منافذ GPIO والمقاطعات",
+      "questions": [
+        {
+          "id": "embd2671-gpio-1",
+          "type": "mcq",
+          "body": "(5 - 2) ÷ 0.02 =",
+          "choices": [
+            "15",
+            "150",
+            "1.5",
+            "60"
+          ],
+          "answer": 1,
+          "explain": "أوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-gpio-2",
+          "type": "mcq",
+          "body": "هل 10 أكبر من 5؟",
+          "choices": [
+            "لا",
+            "يساوي",
+            "نعم",
+            "لا يعرف"
+          ],
+          "answer": 2,
+          "explain": "تجاوز. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-gpio-3",
+          "type": "mcq",
+          "body": "المقاطعة تعني:",
+          "choices": [
+            "تجاهل الحدث",
+            "إطفاء المتحكم",
+            "حذف الشيفرة",
+            "استجابة فورية لحدث"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-gpio-4",
+          "type": "mcq",
+          "body": "مقاومة الرفع تمنع:",
+          "choices": [
+            "تعويم القيمة",
+            "الاتصال",
+            "الضوء",
+            "الصوت"
+          ],
+          "answer": 0,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-gpio-5",
+          "type": "mcq",
+          "body": "روتين خدمة المقاطعة يكون:",
+          "choices": [
+            "طويلًا جدًا",
+            "قصيرًا",
+            "لا ينفذ",
+            "مخفيًا"
+          ],
+          "answer": 1,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-gpio-6",
+          "type": "tf",
+          "body": "المقاطعة أفضل من الاستعلام المتكرر لسرعة الاستجابة.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-gpio-7",
+          "type": "tf",
+          "body": "الزر لا يرتد أبدًا.",
+          "answer": false,
+          "explain": "يرتد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-gpio-8",
+          "type": "tf",
+          "body": "LED يحتاج مقاومة لتحديد التيار.",
+          "answer": true,
+          "explain": "حماية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-gpio-9",
+          "type": "tf",
+          "body": "روتين المقاطعة يجب أن يكون طويلًا.",
+          "answer": false,
+          "explain": "قصيرًا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-embd2-timer",
+      "lessonId": "les-embd2-timer",
+      "topicId": "top-embd-adv2",
+      "subjectId": "subj-embedded-comp",
+      "title": "اختبار: المؤقتات والعدادات",
+      "questions": [
+        {
+          "id": "embd2671-timer-1",
+          "type": "mcq",
+          "body": "16000000 ÷ 64 =",
+          "choices": [
+            "1024000",
+            "16000",
+            "250000",
+            "64000"
+          ],
+          "answer": 2,
+          "explain": "هرتز. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-timer-2",
+          "type": "mcq",
+          "body": "0.001 × 250000 =",
+          "choices": [
+            "25",
+            "2500",
+            "0.25",
+            "250"
+          ],
+          "answer": 3,
+          "explain": "نبضات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-timer-3",
+          "type": "mcq",
+          "body": "أقصى قيمة لعداد 16 بتًا:",
+          "choices": [
+            "65535",
+            "65536",
+            "255",
+            "1024"
+          ],
+          "answer": 0,
+          "explain": "2^16-1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-timer-4",
+          "type": "mcq",
+          "body": "المقسم المسبق:",
+          "choices": [
+            "يضاعفه",
+            "يقسم تردد الساعة",
+            "يحذفه",
+            "يغير اللون"
+          ],
+          "answer": 1,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-timer-5",
+          "type": "mcq",
+          "body": "الفيض يعني:",
+          "choices": [
+            "انقطاع",
+            "اتصال",
+            "تجاوز أقصى قيمة",
+            "تخزين"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-timer-6",
+          "type": "tf",
+          "body": "المقسم المسبق يخفض تردد العد.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-timer-7",
+          "type": "tf",
+          "body": "عداد 16 بتًا يصل إلى 255 فقط.",
+          "answer": false,
+          "explain": "65535. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-timer-8",
+          "type": "tf",
+          "body": "المؤقت يولد مقاطعات دورية.",
+          "answer": true,
+          "explain": "استعمال. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-timer-9",
+          "type": "tf",
+          "body": "الفيض لا يحدث أبدًا.",
+          "answer": false,
+          "explain": "يحدث. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-embd2-serial",
+      "lessonId": "les-embd2-serial",
+      "topicId": "top-embd-adv2",
+      "subjectId": "subj-embedded-comp",
+      "title": "اختبار: الاتصال التسلسلي UART وI2C وSPI",
+      "questions": [
+        {
+          "id": "embd2671-serial-1",
+          "type": "mcq",
+          "body": "9600 ÷ 10 =",
+          "choices": [
+            "96",
+            "9610",
+            "9590",
+            "960"
+          ],
+          "answer": 3,
+          "explain": "بايت/ث. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-serial-2",
+          "type": "mcq",
+          "body": "96 ÷ 960 =",
+          "choices": [
+            "0.1",
+            "10",
+            "1",
+            "0.96"
+          ],
+          "answer": 0,
+          "explain": "ثانية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-serial-3",
+          "type": "mcq",
+          "body": "إطار 8N1 فيه بتات:",
+          "choices": [
+            "8",
+            "10",
+            "9",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "بداية وبيانات ونهاية.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-serial-4",
+          "type": "mcq",
+          "body": "I2C يستعمل خطين هما:",
+          "choices": [
+            "TX وRX فقط",
+            "MOSI فقط",
+            "SDA وSCL",
+            "VCC فقط"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-serial-5",
+          "type": "mcq",
+          "body": "الأسرع غالبًا:",
+          "choices": [
+            "UART بطيء",
+            "I2C دائمًا",
+            "لا فرق",
+            "SPI"
+          ],
+          "answer": 3,
+          "explain": "مقارنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-serial-6",
+          "type": "tf",
+          "body": "UART يحتاج اتفاقًا على السرعة.",
+          "answer": true,
+          "explain": "baud. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-serial-7",
+          "type": "tf",
+          "body": "I2C لا يدعم عدة أجهزة.",
+          "answer": false,
+          "explain": "يدعمها بعناوين.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-serial-8",
+          "type": "tf",
+          "body": "SPI أسرع غالبًا من I2C.",
+          "answer": true,
+          "explain": "خطوط أكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-serial-9",
+          "type": "tf",
+          "body": "في 8N1 يحمل الإطار 8 بتات فقط كلها بيانات.",
+          "answer": false,
+          "explain": "10 بتات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-embd2-power",
+      "lessonId": "les-embd2-power",
+      "topicId": "top-embd-adv2",
+      "subjectId": "subj-embedded-comp",
+      "title": "اختبار: إدارة الطاقة والنظم الفورية",
+      "questions": [
+        {
+          "id": "embd2671-power-1",
+          "type": "mcq",
+          "body": "2000 ÷ 20 =",
+          "choices": [
+            "100",
+            "40",
+            "1000",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "ساعات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-power-2",
+          "type": "mcq",
+          "body": "2000 ÷ 0.5 =",
+          "choices": [
+            "1000",
+            "4000",
+            "400",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "ساعات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-power-3",
+          "type": "mcq",
+          "body": "وضع النوم يفيد في:",
+          "choices": [
+            "زيادة التيار",
+            "حذف الذاكرة",
+            "توفير الطاقة",
+            "الطباعة"
+          ],
+          "answer": 2,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-power-4",
+          "type": "mcq",
+          "body": "RTOS يضمن:",
+          "choices": [
+            "الجمال",
+            "اللون",
+            "الصوت",
+            "مهلة استجابة"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-power-5",
+          "type": "mcq",
+          "body": "الفوري الصارم يعني تجاوز المهلة:",
+          "choices": [
+            "فشل",
+            "لا شيء",
+            "نجاح",
+            "مكافأة"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-power-6",
+          "type": "tf",
+          "body": "أوضاع النوم تطيل عمر البطارية.",
+          "answer": true,
+          "explain": "توفير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-power-7",
+          "type": "tf",
+          "body": "عمر البطارية = التيار × السعة.",
+          "answer": false,
+          "explain": "السعة ÷ التيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-power-8",
+          "type": "tf",
+          "body": "RTOS يجدول بأولويات.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "embd2671-power-9",
+          "type": "tf",
+          "body": "المهام الطويلة جيدة داخل المقاطعة.",
+          "answer": false,
+          "explain": "تجنب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
