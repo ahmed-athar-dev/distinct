@@ -2,8 +2,8 @@
 const CACHE = 'distinct-v1723';
 // قشرة خفيفة فقط تُخزَّن مسبقًا، كل ملف على حدة؛ أي انقطاع لا يُفشل التثبيت. البيانات والصفحات الأخرى تُخزَّن عند أول استخدام.
 const PRECACHE = [
-  './', 'index.html', 'achievements.html', 'daily.html', 'subject-exam.html', 'changelog.html', 'exams.html', 'assets/css/app.css', 'assets/vendor/lucide.min.js',
-  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/progress.js', 'assets/js/journey.js', 'assets/js/nextlesson.js', 'assets/js/exams.js', 'assets/js/quizvariant.js', 'assets/js/ui.js', 'assets/js/achcore.js', 'assets/js/achbadge.js', 'assets/js/freecore.js', 'assets/js/tutor-free.js', 'assets/js/pwa.js', 'assets/js/weakness.js', 'assets/js/studyplan.js', 'assets/js/focus.js', 'assets/js/focusui.js', 'assets/js/oldcurr.js', 'assets/js/gsearch.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/lessonquiz.js', 'assets/js/dailycore.js', 'assets/js/subjexamcore.js', 'assets/js/listen.js', 'assets/js/rating.js', 'assets/js/search.js',
+  './', 'index.html', 'achievements.html', 'daily.html', 'subject-exam.html', 'offline-pack.html', 'changelog.html', 'exams.html', 'assets/css/app.css', 'assets/vendor/lucide.min.js',
+  'assets/js/config.js', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/progress.js', 'assets/js/journey.js', 'assets/js/nextlesson.js', 'assets/js/exams.js', 'assets/js/quizvariant.js', 'assets/js/ui.js', 'assets/js/achcore.js', 'assets/js/achbadge.js', 'assets/js/freecore.js', 'assets/js/tutor-free.js', 'assets/js/pwa.js', 'assets/js/weakness.js', 'assets/js/studyplan.js', 'assets/js/focus.js', 'assets/js/focusui.js', 'assets/js/oldcurr.js', 'assets/js/gsearch.js', 'assets/js/api.js', 'assets/js/feedback.js', 'assets/js/lessonquiz.js', 'assets/js/dailycore.js', 'assets/js/offpack.js', 'assets/js/subjexamcore.js', 'assets/js/listen.js', 'assets/js/rating.js', 'assets/js/search.js',
   'assets/img/logo.svg', 'data/curriculum.lite.json', 'data/quizzes.lite.json',
 ];
 
@@ -30,7 +30,7 @@ self.addEventListener('fetch', e => {
       const fresh = fetch(e.request, { cache: 'no-cache' }).then(r => {
         if (r.ok) { const clone = r.clone(); caches.open(CACHE).then(c => c.put(e.request, clone)); }
         return r;
-      }).catch(() => hit);
+      }).catch(() => hit || caches.match(e.request, { ignoreSearch: true })); // دون اتصال: صفحة مثل lesson.html?lesson=… تُخدم من حقيبة الطوارئ أو الكاش بدون مفتاح البحث
       return hit || fresh;
     }));
   }

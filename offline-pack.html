@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حقيبة الطوارئ — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:720px"></main>
+<script type="module">
+import { boot, refreshIcons, toast } from './assets/js/ui.js';
+import { getCurriculum, getCountry } from './assets/js/data.js';
+import { downloadPack, deletePack, estimateSize, readMeta, fmtBytes, storageInfo, supported } from './assets/js/offpack.js';
+
+boot('offline-pack.html');
+const app = document.getElementById('app');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const country = getCountry();
+const cur = await getCurriculum();
+const subjects = [];
+for (const st of cur.stages) for (const tr of st.tracks || []) for (const s of tr.subjects || [])
+  if (!s.sharedAlias && (s.topics || []).some(t => (t.lessons || []).length)) subjects.push({ s, st, tr });
+
+async function paint() {
+  const meta = readMeta(), mine = Object.values(meta.packs).filter(p => p.country === country);
+  const info = await storageInfo();
+  const groups = {};
+  for (const x of subjects) (groups[x.st.name + ' · ' + x.tr.name] ||= []).push(x.s);
+  app.innerHTML = `<h2><i data-lucide="download"></i> حقيبة الطوارئ</h2>
+    <p class="sub">نزّل مادة كاملة (دروسها وأسئلتها) إلى جهازك لتدرسها دون إنترنت. الفيديوهات والمدرس الذكي يحتاجان اتصالًا. لا يُرسل شيء لأي خادم، والملفات تبقى على جهازك وتستطيع حذفها متى شئت.</p>
+    ${supported() ? '' : '<div class="notice"><div>متصفحك لا يدعم التخزين دون اتصال.</div></div>'}
+    <div class="card" style="margin:12px 0"><label class="small">اختر المادة<select id="pick" style="width:100%;margin-top:6px"><option value="">اختر مادة…</option>${Object.entries(groups).map(([g, ss]) => `<optgroup label="${esc(g)}">${ss.map(s => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('')}</optgroup>`).join('')}</select></label>
+      <p class="muted small" id="est" style="margin:10px 0 0"></p>
+      <div class="row" style="gap:8px;margin-top:10px"><button class="btn" id="dl" type="button" disabled>حمّل للاستخدام دون اتصال</button></div>
+      <div id="prog" style="margin-top:10px"></div></div>
+    <div class="card"><h3 style="margin-bottom:8px">موادك المحمّلة</h3>${mine.length ? mine.map(p => `<div class="between" style="padding:8px 0;border-top:1px solid var(--border);gap:8px"><div><strong>${esc(p.name)}</strong><div class="muted small">${fmtBytes(p.bytes)} · ${esc(p.at)}</div></div><button class="btn sm ghost" data-del="${esc(p.sid)}" type="button">احذف</button></div>`).join('') : '<p class="muted small">لا مواد محمّلة بعد.</p>'}
+      ${info ? `<p class="muted small" style="margin:10px 0 0">مساحة التخزين المستخدمة في هذا المتصفح: ${fmtBytes(info.used)}${info.quota ? ' من ' + fmtBytes(info.quota) : ''}.</p>` : ''}</div>`;
+  const pick = document.getElementById('pick'), dl = document.getElementById('dl'), est = document.getElementById('est');
+  pick.onchange = async () => {
+    dl.disabled = true; est.textContent = '';
+    if (!pick.value) return;
+    est.textContent = 'يُحسب الحجم…';
+    const n = await estimateSize(country, pick.value);
+    est.textContent = n ? `الحجم التقريبي: ${fmtBytes(n)} للمادة، إضافةً إلى ملفات مشتركة صغيرة تُنزَّل مرة واحدة.` : 'تعذّر حساب الحجم، لكن يمكنك التنزيل.';
+    dl.disabled = !supported();
+  };
+  dl.onclick = async () => {
+    const x = subjects.find(y => y.s.id === pick.value); if (!x) return;
+    dl.disabled = true; const prog = document.getElementById('prog');
+    try {
+      await downloadPack({ country, sid: x.s.id, name: x.s.name }, (d, t) => { prog.innerHTML = `<div style="height:8px;border-radius:99px;background:var(--surface-2,#e5e7eb);overflow:hidden"><i style="display:block;height:100%;width:${Math.round(d * 100 / t)}%;background:linear-gradient(90deg,#4f46e5,#14b8a6)"></i></div><p class="muted small" style="margin:6px 0 0">${d} من ${t}</p>`; });
+      toast('تم التنزيل: ' + x.s.name + ' متاحة الآن دون اتصال');
+    } catch { toast('تعذّر التنزيل. تحقق من الاتصال والمساحة وحاول مجددًا'); }
+    paint();
+  };
+  app.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => { await deletePack(country, b.dataset.del); toast('حُذفت المادة من جهازك'); paint(); });
+  refreshIcons();
+}
+paint();
+</script>
+</body>
+</html>

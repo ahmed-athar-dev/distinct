@@ -11,6 +11,7 @@ const NAV = [
   { href: 'library.html',   icon: 'library',          label: 'المكتبة' },
   { href: 'exams.html',     icon: 'clock',       label: 'امتحانات سابقة' },
   { href: 'subject-exam.html', icon: 'clipboard-check', label: 'امتحان مادة' },
+  { href: 'offline-pack.html', icon: 'download', label: 'حقيبة الطوارئ' },
   { href: 'daily.html',     icon: 'flag',            label: 'تحدي اليوم' },
   { href: 'achievements.html', icon: 'trophy',        label: 'إنجازاتي' },
   { href: 'quiz.html',      icon: 'clipboard-check',  label: 'الاختبارات' },
