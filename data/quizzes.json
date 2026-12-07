@@ -471049,6 +471049,783 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-nurs-sampx-practice",
+      "lessonId": "les-smp9-err",
+      "topicId": "top-smp9-1",
+      "subjectId": "subj-nurs-sampx",
+      "title": "اختبار تدريبي شامل: العينات ونسبة الخطأ: حساب إحصائي (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1042x01",
+          "type": "mcq",
+          "body": "عينة 30 من 300:",
+          "choices": [
+            "100%",
+            "1%",
+            "10%",
+            "30%"
+          ],
+          "answer": 2,
+          "explain": "30 ÷ 300. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1042x02",
+          "type": "mcq",
+          "body": "20% من 400:",
+          "choices": [
+            "20",
+            "420",
+            "8000",
+            "80"
+          ],
+          "answer": 3,
+          "explain": "0.2 × 400 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1042x03",
+          "type": "mcq",
+          "body": "5 أخطاء في 200:",
+          "choices": [
+            "5%",
+            "2.5%",
+            "25%",
+            "40%"
+          ],
+          "answer": 1,
+          "explain": "5 ÷ 200 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1042x04",
+          "type": "mcq",
+          "body": "نسبة 2% على 500:",
+          "choices": [
+            "250",
+            "100",
+            "10",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "0.02 × 500 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1042x05",
+          "type": "tf",
+          "body": "التقدير يعمم نسبة العينة على المجتمع.",
+          "answer": true,
+          "explain": "تعريف كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1042x06",
+          "type": "written",
+          "body": "اشرح نسبة الخطأ.",
+          "modelAnswer": "أخطاء؛ عينة؛ قسمة؛ نسبة",
+          "explain": "نقسم الأخطاء على العينة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dent-supplyx-practice",
+      "lessonId": "les-sup9-days",
+      "topicId": "top-sup9-1",
+      "subjectId": "subj-dent-supplyx",
+      "title": "اختبار تدريبي شامل: استهلاك المستلزمات وأيام التغطية: حساب إداري (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1042x07",
+          "type": "mcq",
+          "body": "200 وحدة في 50 زيارة:",
+          "choices": [
+            "250",
+            "4",
+            "10000",
+            "150"
+          ],
+          "answer": 1,
+          "explain": "200 ÷ 50. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1042x08",
+          "type": "mcq",
+          "body": "4 لكل زيارة و30 زيارة:",
+          "choices": [
+            "26",
+            "7.5",
+            "120",
+            "34"
+          ],
+          "answer": 2,
+          "explain": "4 × 30 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1042x09",
+          "type": "mcq",
+          "body": "مخزون 300 واستهلاك 30:",
+          "choices": [
+            "9000",
+            "270",
+            "330",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "300 ÷ 30 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1042x10",
+          "type": "mcq",
+          "body": "لتغطية 20 يوماً باستهلاك 30 ومخزون 300، الطلب:",
+          "choices": [
+            "20",
+            "300",
+            "900",
+            "600"
+          ],
+          "answer": 1,
+          "explain": "600 − 300 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1042x11",
+          "type": "tf",
+          "body": "زيادة الاستهلاك تقلل أيام التغطية.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1042x12",
+          "type": "written",
+          "body": "اشرح أيام التغطية.",
+          "modelAnswer": "مخزون؛ استهلاك؛ قسمة؛ أيام",
+          "explain": "نقسم المخزون على الاستهلاك اليومي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-it-bandx-practice",
+      "lessonId": "les-bnd9-share",
+      "topicId": "top-bnd9-1",
+      "subjectId": "subj-it-bandx",
+      "title": "اختبار تدريبي شامل: زمن التحميل وتقاسم السرعة: حساب (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1042x13",
+          "type": "mcq",
+          "body": "ملف 200 وسرعة 10:",
+          "choices": [
+            "2000",
+            "210",
+            "20",
+            "190"
+          ],
+          "answer": 2,
+          "explain": "200 ÷ 10. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1042x14",
+          "type": "mcq",
+          "body": "24 ميغابت/ث بالميغابايت/ث:",
+          "choices": [
+            "192",
+            "8",
+            "24",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "24 ÷ 8 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1042x15",
+          "type": "mcq",
+          "body": "120 ميغابت و30 مستخدماً:",
+          "choices": [
+            "90",
+            "4",
+            "3600",
+            "150"
+          ],
+          "answer": 1,
+          "explain": "120 ÷ 30 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1042x16",
+          "type": "mcq",
+          "body": "80 ومتطلب 5 لكل مستخدم:",
+          "choices": [
+            "75",
+            "400",
+            "85",
+            "16"
+          ],
+          "answer": 3,
+          "explain": "80 ÷ 5 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1042x17",
+          "type": "tf",
+          "body": "السرعة الأكبر تقلل زمن التحميل.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1042x18",
+          "type": "written",
+          "body": "اشرح زمن التحميل.",
+          "modelAnswer": "حجم؛ سرعة؛ قسمة؛ وحدات",
+          "explain": "نقسم الحجم على السرعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-wst9-loss",
+      "lessonId": "les-wst9-loss",
+      "topicId": "top-wst9-1",
+      "subjectId": "subj-pharm-wastex",
+      "title": "اختبار: نسبة الفاقد من المخزون",
+      "questions": [
+        {
+          "id": "qb1043x11",
+          "type": "mcq",
+          "body": "نسبة الفاقد =:",
+          "choices": [
+            "الكلية ÷ الفاقد",
+            "الفاقد ÷ الكلية",
+            "الفاقد × الكلية",
+            "الفاقد فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1043x12",
+          "type": "mcq",
+          "body": "فاقد 20 من 400:",
+          "choices": [
+            "20%",
+            "2%",
+            "5%",
+            "50%"
+          ],
+          "answer": 2,
+          "explain": "20 ÷ 400 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1043x13",
+          "type": "mcq",
+          "body": "فاقد 20 من 400، الصالح:",
+          "choices": [
+            "420",
+            "20",
+            "400",
+            "380"
+          ],
+          "answer": 3,
+          "explain": "400 − 20 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1043x14",
+          "type": "tf",
+          "body": "زيادة الفاقد ترفع نسبته.",
+          "answer": true,
+          "explain": "البسط أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1043x15",
+          "type": "tf",
+          "body": "الصالح = الكلية + الفاقد.",
+          "answer": false,
+          "explain": "طرح كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1043x16",
+          "type": "mcq",
+          "body": "فاقد 8 من 80:",
+          "choices": [
+            "10%",
+            "8%",
+            "1%",
+            "100%"
+          ],
+          "answer": 0,
+          "explain": "8 ÷ 80 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1043x17",
+          "type": "written",
+          "body": "اشرح نسبة الفاقد.",
+          "modelAnswer": "فاقد؛ كلية؛ قسمة؛ نسبة؛ 5؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم الفاقد على الكمية الكلية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-wst9-cost",
+      "lessonId": "les-wst9-cost",
+      "topicId": "top-wst9-1",
+      "subjectId": "subj-pharm-wastex",
+      "title": "اختبار: تكلفة الفاقد",
+      "questions": [
+        {
+          "id": "qb1043x21",
+          "type": "mcq",
+          "body": "تكلفة الفاقد =:",
+          "choices": [
+            "الفاقد ÷ سعر الوحدة",
+            "الفاقد × سعر الوحدة",
+            "الفاقد + السعر",
+            "السعر فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1043x22",
+          "type": "mcq",
+          "body": "فاقد 20 وتكلفة 3:",
+          "choices": [
+            "23",
+            "17",
+            "60",
+            "6.7"
+          ],
+          "answer": 2,
+          "explain": "20 × 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1043x23",
+          "type": "mcq",
+          "body": "60 شهرياً في السنة:",
+          "choices": [
+            "72",
+            "5",
+            "600",
+            "720"
+          ],
+          "answer": 3,
+          "explain": "60 × 12 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1043x24",
+          "type": "tf",
+          "body": "تكلفة الفاقد ترتفع بارتفاع الكمية.",
+          "answer": true,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1043x25",
+          "type": "tf",
+          "body": "السنوي = الشهري ÷ 12.",
+          "answer": false,
+          "explain": "× 12 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1043x26",
+          "type": "mcq",
+          "body": "فاقد 5 وتكلفة 10:",
+          "choices": [
+            "50",
+            "15",
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "5 × 10 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1043x27",
+          "type": "written",
+          "body": "اشرح تكلفة الفاقد.",
+          "modelAnswer": "فاقد؛ سعر؛ ضرب؛ سنوي؛ 60؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب الكمية الفاقدة في تكلفة الوحدة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-fee9-hours",
+      "lessonId": "les-fee9-hours",
+      "topicId": "top-fee9-1",
+      "subjectId": "subj-law-feex",
+      "title": "اختبار: الأتعاب بالساعة وإجمالي الساعات",
+      "questions": [
+        {
+          "id": "qb1044x11",
+          "type": "mcq",
+          "body": "الأتعاب =:",
+          "choices": [
+            "الساعات ÷ السعر",
+            "الساعات × السعر",
+            "الساعات + السعر",
+            "السعر فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1044x12",
+          "type": "mcq",
+          "body": "5 ساعات بسعر 40:",
+          "choices": [
+            "45",
+            "8",
+            "200",
+            "35"
+          ],
+          "answer": 2,
+          "explain": "5 × 40 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1044x13",
+          "type": "mcq",
+          "body": "300 بسعر 50، الساعات:",
+          "choices": [
+            "15000",
+            "350",
+            "250",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "300 ÷ 50 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1044x14",
+          "type": "tf",
+          "body": "زيادة الساعات تزيد الأتعاب.",
+          "answer": true,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1044x15",
+          "type": "tf",
+          "body": "الساعات = الأتعاب × السعر.",
+          "answer": false,
+          "explain": "قسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1044x16",
+          "type": "mcq",
+          "body": "2.5 ساعة بسعر 20:",
+          "choices": [
+            "50",
+            "22.5",
+            "8",
+            "2.5"
+          ],
+          "answer": 0,
+          "explain": "2.5 × 20 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1044x17",
+          "type": "written",
+          "body": "اشرح حساب الأتعاب.",
+          "modelAnswer": "ساعات؛ سعر؛ ضرب؛ أتعاب؛ 200؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب الساعات في سعر الساعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-fee9-split",
+      "lessonId": "les-fee9-split",
+      "topicId": "top-fee9-1",
+      "subjectId": "subj-law-feex",
+      "title": "اختبار: تقسيم المبالغ بنسب",
+      "questions": [
+        {
+          "id": "qb1044x21",
+          "type": "mcq",
+          "body": "النصيب =:",
+          "choices": [
+            "المبلغ ÷ النسبة",
+            "المبلغ × النسبة",
+            "المبلغ + النسبة",
+            "النسبة فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1044x22",
+          "type": "mcq",
+          "body": "1000 ونسبة 30%:",
+          "choices": [
+            "30",
+            "3000",
+            "300",
+            "970"
+          ],
+          "answer": 2,
+          "explain": "1000 × 0.3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1044x23",
+          "type": "mcq",
+          "body": "1000 ونسبة 70%:",
+          "choices": [
+            "70",
+            "1070",
+            "300",
+            "700"
+          ],
+          "answer": 3,
+          "explain": "1000 × 0.7 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1044x24",
+          "type": "tf",
+          "body": "مجموع النسب في تقسيم كامل 100%.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1044x25",
+          "type": "tf",
+          "body": "نصيب 30% يساوي المبلغ ÷ 30.",
+          "answer": false,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1044x26",
+          "type": "mcq",
+          "body": "800 ونسبة 25%:",
+          "choices": [
+            "200",
+            "25",
+            "32",
+            "775"
+          ],
+          "answer": 0,
+          "explain": "800 × 0.25 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1044x27",
+          "type": "written",
+          "body": "اشرح تقسيم المبالغ بنسب.",
+          "modelAnswer": "مبلغ؛ نسبة؛ ضرب؛ نصيب؛ 300؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب المبلغ في نسبة كل طرف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mse9-abs",
+      "lessonId": "les-mse9-abs",
+      "topicId": "top-mse9-1",
+      "subjectId": "subj-ds-errorx",
+      "title": "اختبار: متوسط الخطأ المطلق",
+      "questions": [
+        {
+          "id": "qb1045x11",
+          "type": "mcq",
+          "body": "الخطأ المطلق =:",
+          "choices": [
+            "الحقيقية + المتوقعة",
+            "|الحقيقية − المتوقعة|",
+            "الحقيقية ÷ المتوقعة",
+            "المتوقعة فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1045x12",
+          "type": "mcq",
+          "body": "حقيقية 5 ومتوقعة 7:",
+          "choices": [
+            "12",
+            "−2",
+            "2",
+            "35"
+          ],
+          "answer": 2,
+          "explain": "|5 − 7| كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1045x13",
+          "type": "mcq",
+          "body": "أخطاء 2 و4 و6، المتوسط:",
+          "choices": [
+            "12",
+            "2",
+            "6",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "12 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1045x14",
+          "type": "tf",
+          "body": "الخطأ المطلق لا يكون سالباً.",
+          "answer": true,
+          "explain": "قيمة مطلقة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1045x15",
+          "type": "tf",
+          "body": "الخطأ المطلق قد يكون سالباً.",
+          "answer": false,
+          "explain": "لا يكون كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1045x16",
+          "type": "mcq",
+          "body": "أخطاء 1 و1:",
+          "choices": [
+            "1",
+            "2",
+            "0.5",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "2 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1045x17",
+          "type": "written",
+          "body": "اشرح متوسط الخطأ المطلق.",
+          "modelAnswer": "حقيقية؛ متوقعة؛ مطلق؛ متوسط؛ 4؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نأخذ الفروق المطلقة ونحسب متوسطها.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-mse9-sq",
+      "lessonId": "les-mse9-sq",
+      "topicId": "top-mse9-1",
+      "subjectId": "subj-ds-errorx",
+      "title": "اختبار: متوسط مربع الخطأ",
+      "questions": [
+        {
+          "id": "qb1045x21",
+          "type": "mcq",
+          "body": "MSE =:",
+          "choices": [
+            "مج خ ÷ ن",
+            "مج خ² ÷ ن",
+            "مج خ × ن",
+            "خ فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1045x22",
+          "type": "mcq",
+          "body": "أخطاء 2 و4:",
+          "choices": [
+            "3",
+            "20",
+            "10",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "(4+16) ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1045x23",
+          "type": "mcq",
+          "body": "أخطاء 3 و3:",
+          "choices": [
+            "3",
+            "6",
+            "18",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "(9+9) ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1045x24",
+          "type": "tf",
+          "body": "التربيع يعطي الأخطاء الكبيرة وزناً أكبر.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1045x25",
+          "type": "tf",
+          "body": "RMSE = MSE × 2.",
+          "answer": false,
+          "explain": "جذر تربيعي كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1045x26",
+          "type": "mcq",
+          "body": "RMSE لـ MSE=9:",
+          "choices": [
+            "3",
+            "81",
+            "4.5",
+            "18"
+          ],
+          "answer": 0,
+          "explain": "√9 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1045x27",
+          "type": "written",
+          "body": "اشرح MSE.",
+          "modelAnswer": "أخطاء؛ مربع؛ جمع؛ قسمة؛ 10؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نربع الأخطاء ونحسب متوسطها.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
