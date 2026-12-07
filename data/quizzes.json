@@ -475378,6 +475378,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-gisi3-scale",
+      "lessonId": "les-gisi3-scale",
+      "topicId": "top-gisi-adv2",
+      "subjectId": "subj-gis-intro",
+      "title": "اختبار: حساب المسافات من مقياس الرسم",
+      "questions": [
+        {
+          "id": "gisi3731-scale-1",
+          "type": "mcq",
+          "body": "5 سم عند 1:25000 تمثل:",
+          "choices": [
+            "1250 m",
+            "125 m",
+            "12.5 km",
+            "5000 m"
+          ],
+          "answer": 0,
+          "explain": "5×250. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-scale-2",
+          "type": "mcq",
+          "body": "4 سم عند 1:25000 تمثل:",
+          "choices": [
+            "100 m",
+            "1000 m",
+            "10 km",
+            "400 m"
+          ],
+          "answer": 1,
+          "explain": "4×250. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-scale-3",
+          "type": "mcq",
+          "body": "3000 م تقابل على الخريطة:",
+          "choices": [
+            "120 cm",
+            "1.2 cm",
+            "12 cm",
+            "30 cm"
+          ],
+          "answer": 2,
+          "explain": "300000÷25000.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-scale-4",
+          "type": "mcq",
+          "body": "1 سم عند 1:25000 يمثل:",
+          "choices": [
+            "25 m",
+            "2.5 km",
+            "25000 m",
+            "250 m"
+          ],
+          "answer": 3,
+          "explain": "25000 cm. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-scale-5",
+          "type": "mcq",
+          "body": "نوحد قبل الحساب:",
+          "choices": [
+            "الوحدات",
+            "الألوان",
+            "الأسماء",
+            "الورق"
+          ],
+          "answer": 0,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-scale-6",
+          "type": "tf",
+          "body": "الخريطة الأصغر مقامًا أكثر تفصيلًا.",
+          "answer": true,
+          "explain": "مقياس أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-scale-7",
+          "type": "tf",
+          "body": "1:25000 تعني 1 م لكل 25000 م.",
+          "answer": false,
+          "explain": "سم بسم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-scale-8",
+          "type": "tf",
+          "body": "نقسم لنجد المسافة على الخريطة.",
+          "answer": true,
+          "explain": "عكس. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-scale-9",
+          "type": "tf",
+          "body": "الوحدات لا تهم.",
+          "answer": false,
+          "explain": "مهمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gisi3-coord",
+      "lessonId": "les-gisi3-coord",
+      "topicId": "top-gisi-adv2",
+      "subjectId": "subj-gis-intro",
+      "title": "اختبار: الإحداثيات: من الدرجات إلى العشرية",
+      "questions": [
+        {
+          "id": "gisi3731-coord-1",
+          "type": "mcq",
+          "body": "31°54′00″ بالعشري:",
+          "choices": [
+            "31.54°",
+            "31.9°",
+            "32.4°",
+            "31.09°"
+          ],
+          "answer": 1,
+          "explain": "54÷60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-coord-2",
+          "type": "mcq",
+          "body": "35°12′36″:",
+          "choices": [
+            "35.1236°",
+            "35.36°",
+            "35.21°",
+            "35.72°"
+          ],
+          "answer": 2,
+          "explain": "0.2+0.01. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-coord-3",
+          "type": "mcq",
+          "body": "32°30′:",
+          "choices": [
+            "32.3°",
+            "32.30°",
+            "33°",
+            "32.5°"
+          ],
+          "answer": 3,
+          "explain": "30÷60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-coord-4",
+          "type": "mcq",
+          "body": "الدقيقة تساوي:",
+          "choices": [
+            "60 ثانية",
+            "100 ثانية",
+            "10 ثوان",
+            "30 ثانية"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-coord-5",
+          "type": "mcq",
+          "body": "الصيغة العشرية تفيد:",
+          "choices": [
+            "الطباعة فقط",
+            "الحساب في GIS",
+            "التلوين",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "استخدام. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-coord-6",
+          "type": "tf",
+          "body": "30 دقيقة نصف درجة.",
+          "answer": true,
+          "explain": "30÷60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-coord-7",
+          "type": "tf",
+          "body": "الدقيقة 100 ثانية.",
+          "answer": false,
+          "explain": "60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-coord-8",
+          "type": "tf",
+          "body": "نضيف S÷3600.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-coord-9",
+          "type": "tf",
+          "body": "العشري لا يصلح للحساب.",
+          "answer": false,
+          "explain": "يصلح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gisi3-bit",
+      "lessonId": "les-gisi3-bit",
+      "topicId": "top-gisi-adv2",
+      "subjectId": "subj-gis-intro",
+      "title": "اختبار: عمق اللون وحجم الصورة النقطية",
+      "questions": [
+        {
+          "id": "gisi3731-bit-1",
+          "type": "mcq",
+          "body": "1000×1000 بعمق 24 بت:",
+          "choices": [
+            "≈1 MB",
+            "≈24 MB",
+            "≈3 MB",
+            "≈125 KB"
+          ],
+          "answer": 2,
+          "explain": "3 بايت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-bit-2",
+          "type": "mcq",
+          "body": "1000×1000 بعمق 1 بت:",
+          "choices": [
+            "1000000 B",
+            "8000 B",
+            "3000000 B",
+            "125000 B"
+          ],
+          "answer": 3,
+          "explain": "÷8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-bit-3",
+          "type": "mcq",
+          "body": "2⁸ =",
+          "choices": [
+            "256",
+            "128",
+            "512",
+            "64"
+          ],
+          "answer": 0,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-bit-4",
+          "type": "mcq",
+          "body": "24 بت تساوي:",
+          "choices": [
+            "24 بايت",
+            "3 بايت",
+            "8 بايت",
+            "1 بايت"
+          ],
+          "answer": 1,
+          "explain": "÷8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-bit-5",
+          "type": "mcq",
+          "body": "عمق أكبر يعني حجمًا:",
+          "choices": [
+            "أصغر",
+            "ثابتًا",
+            "أكبر",
+            "صفرًا"
+          ],
+          "answer": 2,
+          "explain": "طردي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-bit-6",
+          "type": "tf",
+          "body": "عمق أكبر يزيد حجم الملف.",
+          "answer": true,
+          "explain": "بيانات أكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-bit-7",
+          "type": "tf",
+          "body": "البايت 10 بتات.",
+          "answer": false,
+          "explain": "8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-bit-8",
+          "type": "tf",
+          "body": "8 بت تعطي 256 قيمة.",
+          "answer": true,
+          "explain": "2⁸. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-bit-9",
+          "type": "tf",
+          "body": "الحجم لا يعتمد على عدد البكسلات.",
+          "answer": false,
+          "explain": "يعتمد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gisi3-cell",
+      "lessonId": "les-gisi3-cell",
+      "topicId": "top-gisi-adv2",
+      "subjectId": "subj-gis-intro",
+      "title": "اختبار: حجم الخلية وعدد الخلايا",
+      "questions": [
+        {
+          "id": "gisi3731-cell-1",
+          "type": "mcq",
+          "body": "1 كم² بخلية 10 م:",
+          "choices": [
+            "1000 خلية",
+            "100 خلية",
+            "100000 خلية",
+            "10000 خلية"
+          ],
+          "answer": 3,
+          "explain": "10⁶÷100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-cell-2",
+          "type": "mcq",
+          "body": "بخلية 20 م:",
+          "choices": [
+            "2500 خلية",
+            "5000 خلية",
+            "250 خلية",
+            "25000 خلية"
+          ],
+          "answer": 0,
+          "explain": "10⁶÷400. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-cell-3",
+          "type": "mcq",
+          "body": "عرض 1000 بكسل بخلية 10 م:",
+          "choices": [
+            "1 km",
+            "10 km",
+            "100 km",
+            "10 m"
+          ],
+          "answer": 1,
+          "explain": "1000×10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-cell-4",
+          "type": "mcq",
+          "body": "خلية أكبر تعني تفاصيل:",
+          "choices": [
+            "أكثر",
+            "نفسها",
+            "أقل",
+            "لا نهائية"
+          ],
+          "answer": 2,
+          "explain": "تبادل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-cell-5",
+          "type": "mcq",
+          "body": "عدد الخلايا =",
+          "choices": [
+            "المساحة×الخلية",
+            "الخلية÷المساحة",
+            "المساحة+الخلية",
+            "المساحة÷مساحة الخلية"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-cell-6",
+          "type": "tf",
+          "body": "تكبير الخلية يقلل عدد الخلايا.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-cell-7",
+          "type": "tf",
+          "body": "خلية أصغر تقلل حجم الملف.",
+          "answer": false,
+          "explain": "تزيده. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-cell-8",
+          "type": "tf",
+          "body": "عدد الخلايا مساحة ÷ مساحة الخلية.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-cell-9",
+          "type": "tf",
+          "body": "الخلية 10 م مساحتها 10 م².",
+          "answer": false,
+          "explain": "100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gisi3-den",
+      "lessonId": "les-gisi3-den",
+      "topicId": "top-gisi-adv2",
+      "subjectId": "subj-gis-intro",
+      "title": "اختبار: الكثافة وتحليل الطبقات",
+      "questions": [
+        {
+          "id": "gisi3731-den-1",
+          "type": "mcq",
+          "body": "45000 نسمة في 150 كم²:",
+          "choices": [
+            "300/km²",
+            "30/km²",
+            "3000/km²",
+            "6750000/km²"
+          ],
+          "answer": 0,
+          "explain": "45000÷150.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-den-2",
+          "type": "mcq",
+          "body": "12 مدرسة في 300 كم²:",
+          "choices": [
+            "25/km²",
+            "0.04/km²",
+            "3600/km²",
+            "0.4/km²"
+          ],
+          "answer": 1,
+          "explain": "12÷300. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-den-3",
+          "type": "mcq",
+          "body": "الكثافة =",
+          "choices": [
+            "مساحة÷عدد",
+            "عدد×مساحة",
+            "عدد÷مساحة",
+            "عدد+مساحة"
+          ],
+          "answer": 2,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-den-4",
+          "type": "mcq",
+          "body": "مدرسة لكل:",
+          "choices": [
+            "4 km²",
+            "300 km²",
+            "12 km²",
+            "25 km²"
+          ],
+          "answer": 3,
+          "explain": "300÷12. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-den-5",
+          "type": "mcq",
+          "body": "الخرائط الكثافية لا تغني عن:",
+          "choices": [
+            "البيانات الرسمية",
+            "الألوان",
+            "الأسماء",
+            "الورق"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-den-6",
+          "type": "tf",
+          "body": "مساحة أكبر بنفس العدد تقلل الكثافة.",
+          "answer": true,
+          "explain": "مقام. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-den-7",
+          "type": "tf",
+          "body": "الكثافة = المساحة ÷ العدد.",
+          "answer": false,
+          "explain": "العدد÷المساحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-den-8",
+          "type": "tf",
+          "body": "الطبقات تحلل معًا.",
+          "answer": true,
+          "explain": "تراكب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gisi3731-den-9",
+          "type": "tf",
+          "body": "خريطة الكثافة بديل للتعداد الرسمي.",
+          "answer": false,
+          "explain": "لا تغني. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
