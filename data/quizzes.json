@@ -467497,6 +467497,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-ecox2-fv",
+      "lessonId": "les-ecox2-fv",
+      "topicId": "top-eco-adv2",
+      "subjectId": "subj-eng-econ",
+      "title": "اختبار: القيمة المستقبلية",
+      "questions": [
+        {
+          "id": "ecox2721-fv-1",
+          "type": "mcq",
+          "body": "P=1000 وi=5% وn=3، FV ≈",
+          "choices": [
+            "1157.63",
+            "1150",
+            "1050",
+            "1500"
+          ],
+          "answer": 0,
+          "explain": "1.05³. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-fv-2",
+          "type": "mcq",
+          "body": "P=2000 وi=4% وn=2، FV =",
+          "choices": [
+            "2160",
+            "2163.20",
+            "2080",
+            "2400"
+          ],
+          "answer": 1,
+          "explain": "1.0816. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-fv-3",
+          "type": "mcq",
+          "body": "الفائدة المركبة تحسب على:",
+          "choices": [
+            "الأصل فقط",
+            "الفائدة فقط",
+            "الأصل والفائدة",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-fv-4",
+          "type": "mcq",
+          "body": "زيادة n تجعل FV:",
+          "choices": [
+            "أصغر",
+            "ثابتة",
+            "صفرًا",
+            "أكبر"
+          ],
+          "answer": 3,
+          "explain": "أس. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-fv-5",
+          "type": "mcq",
+          "body": "FV =",
+          "choices": [
+            "P(1+i)^n",
+            "P+i·n دائمًا",
+            "P÷i",
+            "P·n"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-fv-6",
+          "type": "tf",
+          "body": "المركبة أكبر من البسيطة لنفس المدة (n>1).",
+          "answer": true,
+          "explain": "فائدة على فائدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-fv-7",
+          "type": "tf",
+          "body": "تتساوى الفائدتان دائمًا.",
+          "answer": false,
+          "explain": "تختلفان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-fv-8",
+          "type": "tf",
+          "body": "المعدل والفترة يجب أن يتطابقا.",
+          "answer": true,
+          "explain": "سنوي مع سنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-fv-9",
+          "type": "tf",
+          "body": "الأرقام هنا معدلات حقيقية.",
+          "answer": false,
+          "explain": "افتراضية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ecox2-pv",
+      "lessonId": "les-ecox2-pv",
+      "topicId": "top-eco-adv2",
+      "subjectId": "subj-eng-econ",
+      "title": "اختبار: القيمة الحالية",
+      "questions": [
+        {
+          "id": "ecox2721-pv-1",
+          "type": "mcq",
+          "body": "F=1000 وi=8% وn=2، PV ≈",
+          "choices": [
+            "920",
+            "857.34",
+            "1166",
+            "800"
+          ],
+          "answer": 1,
+          "explain": "÷1.1664. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pv-2",
+          "type": "mcq",
+          "body": "F=5000 وi=10% وn=3، PV ≈",
+          "choices": [
+            "3500",
+            "4545",
+            "3756.57",
+            "1500"
+          ],
+          "answer": 2,
+          "explain": "÷1.331. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pv-3",
+          "type": "mcq",
+          "body": "زيادة معدل الخصم تجعل PV:",
+          "choices": [
+            "أكبر",
+            "ثابتة",
+            "سالبة",
+            "أقل"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pv-4",
+          "type": "mcq",
+          "body": "PV =",
+          "choices": [
+            "F÷(1+i)^n",
+            "F×(1+i)^n",
+            "F−i",
+            "F+n"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pv-5",
+          "type": "mcq",
+          "body": "الخصم لأن المال اليوم:",
+          "choices": [
+            "لا قيمة له",
+            "يمكن استثماره",
+            "يتلف",
+            "يتضاعف دائمًا"
+          ],
+          "answer": 1,
+          "explain": "قيمة زمنية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pv-6",
+          "type": "tf",
+          "body": "PV أقل من F عند i موجب.",
+          "answer": true,
+          "explain": "خصم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pv-7",
+          "type": "tf",
+          "body": "PV تزيد مع زيادة n.",
+          "answer": false,
+          "explain": "تنقص. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pv-8",
+          "type": "tf",
+          "body": "PV وFV علاقتهما عكسية.",
+          "answer": true,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pv-9",
+          "type": "tf",
+          "body": "معدل الخصم لا يؤثر في PV.",
+          "answer": false,
+          "explain": "يؤثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ecox2-npv",
+      "lessonId": "les-ecox2-npv",
+      "topicId": "top-eco-adv2",
+      "subjectId": "subj-eng-econ",
+      "title": "اختبار: صافي القيمة الحالية",
+      "questions": [
+        {
+          "id": "ecox2721-npv-1",
+          "type": "mcq",
+          "body": "تدفق 4000 لثلاث سنوات (i=10%) قيمته الحالية ≈",
+          "choices": [
+            "12000",
+            "10000",
+            "9947.4",
+            "8000"
+          ],
+          "answer": 2,
+          "explain": "4000×2.48685.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-npv-2",
+          "type": "mcq",
+          "body": "NPV للمثال الأول ≈",
+          "choices": [
+            "52.6",
+            "2000",
+            "0",
+            "−52.6"
+          ],
+          "answer": 3,
+          "explain": "9947.4−10000.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-npv-3",
+          "type": "mcq",
+          "body": "NPV للتدفق 5000 ≈",
+          "choices": [
+            "2434.3",
+            "−2434.3",
+            "5000",
+            "12434.3"
+          ],
+          "answer": 0,
+          "explain": "12434.3−10000.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-npv-4",
+          "type": "mcq",
+          "body": "NPV الموجب يعني:",
+          "choices": [
+            "غير مجدٍ",
+            "مجدٍ بهذه الفرضيات",
+            "مجانًا",
+            "خطأ"
+          ],
+          "answer": 1,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-npv-5",
+          "type": "mcq",
+          "body": "رفع معدل الخصم يجعل NPV:",
+          "choices": [
+            "أكبر",
+            "ثابتًا",
+            "أقل",
+            "لا نهائيًا"
+          ],
+          "answer": 2,
+          "explain": "خصم أكبر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-npv-6",
+          "type": "tf",
+          "body": "NPV الموجب مؤشر جدوى.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-npv-7",
+          "type": "tf",
+          "body": "NPV لا يتأثر بمعدل الخصم.",
+          "answer": false,
+          "explain": "يتأثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-npv-8",
+          "type": "tf",
+          "body": "نخصم كل تدفق إلى الحاضر.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-npv-9",
+          "type": "tf",
+          "body": "الدرس نصيحة استثمارية.",
+          "answer": false,
+          "explain": "تعليمي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ecox2-pay",
+      "lessonId": "les-ecox2-pay",
+      "topicId": "top-eco-adv2",
+      "subjectId": "subj-eng-econ",
+      "title": "اختبار: فترة الاسترداد",
+      "questions": [
+        {
+          "id": "ecox2721-pay-1",
+          "type": "mcq",
+          "body": "10000÷4000 =",
+          "choices": [
+            "4 سنوات",
+            "0.4 سنة",
+            "25 سنة",
+            "2.5 سنة"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pay-2",
+          "type": "mcq",
+          "body": "12000÷3000 =",
+          "choices": [
+            "4 سنوات",
+            "0.25",
+            "36 سنة",
+            "9 سنوات"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pay-3",
+          "type": "mcq",
+          "body": "الاسترداد البسيط لا يراعي:",
+          "choices": [
+            "الاستثمار",
+            "القيمة الزمنية للمال",
+            "التدفق",
+            "السنة"
+          ],
+          "answer": 1,
+          "explain": "عيب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pay-4",
+          "type": "mcq",
+          "body": "لتقييم أفضل نضيف:",
+          "choices": [
+            "الاسم",
+            "اللون",
+            "NPV",
+            "الحجم"
+          ],
+          "answer": 2,
+          "explain": "مكمل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pay-5",
+          "type": "mcq",
+          "body": "تدفق أكبر يجعل الاسترداد:",
+          "choices": [
+            "أطول",
+            "ثابتًا",
+            "لانهائيًا",
+            "أقصر"
+          ],
+          "answer": 3,
+          "explain": "مقام. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pay-6",
+          "type": "tf",
+          "body": "الاسترداد القصير ليس دليل جدوى وحده.",
+          "answer": true,
+          "explain": "لا يراعي الزمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pay-7",
+          "type": "tf",
+          "body": "الاسترداد يراعي ما بعد الاسترداد.",
+          "answer": false,
+          "explain": "لا يراعيه.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pay-8",
+          "type": "tf",
+          "body": "NPV يكمل الاسترداد.",
+          "answer": true,
+          "explain": "قيمة زمنية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-pay-9",
+          "type": "tf",
+          "body": "تدفق أصغر يقصر الاسترداد.",
+          "answer": false,
+          "explain": "يطيله. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ecox2-dep",
+      "lessonId": "les-ecox2-dep",
+      "topicId": "top-eco-adv2",
+      "subjectId": "subj-eng-econ",
+      "title": "اختبار: الإهلاك بالقسط الثابت",
+      "questions": [
+        {
+          "id": "ecox2721-dep-1",
+          "type": "mcq",
+          "body": "الإهلاك لـ 12000 وS=2000 وn=5:",
+          "choices": [
+            "2000",
+            "2400",
+            "2500",
+            "10000"
+          ],
+          "answer": 0,
+          "explain": "10000÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-dep-2",
+          "type": "mcq",
+          "body": "القيمة الدفترية بعد 3 سنوات:",
+          "choices": [
+            "4000",
+            "6000",
+            "10000",
+            "2000"
+          ],
+          "answer": 1,
+          "explain": "12000−6000.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-dep-3",
+          "type": "mcq",
+          "body": "9000÷6 =",
+          "choices": [
+            "54000",
+            "150",
+            "1500",
+            "15000"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-dep-4",
+          "type": "mcq",
+          "body": "القيمة بعد 4 سنوات لهذا الأصل:",
+          "choices": [
+            "6000",
+            "1500",
+            "4500",
+            "3000"
+          ],
+          "answer": 3,
+          "explain": "9000−6000.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-dep-5",
+          "type": "mcq",
+          "body": "الإهلاك ثابت في هذه الطريقة:",
+          "choices": [
+            "كل سنة",
+            "أول سنة فقط",
+            "متزايد",
+            "عشوائي"
+          ],
+          "answer": 0,
+          "explain": "قسط ثابت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-dep-6",
+          "type": "tf",
+          "body": "الإهلاك يوزع التكلفة على العمر.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-dep-7",
+          "type": "tf",
+          "body": "القيمة الدفترية تزيد مع الزمن.",
+          "answer": false,
+          "explain": "تنقص. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-dep-8",
+          "type": "tf",
+          "body": "نطرح القيمة المتبقية قبل القسمة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecox2721-dep-9",
+          "type": "tf",
+          "body": "الدرس مرجع ضريبي.",
+          "answer": false,
+          "explain": "تعليمي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
