@@ -422061,6 +422061,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-lanx2-copper",
+      "lessonId": "les-lanx2-copper",
+      "topicId": "top-lan-adv2",
+      "subjectId": "subj-net-lan",
+      "title": "اختبار: الكابلات النحاسية وفئاتها",
+      "questions": [
+        {
+          "id": "lanx2665-copper-1",
+          "type": "mcq",
+          "body": "8 ÷ 2 =",
+          "choices": [
+            "4",
+            "16",
+            "6",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "أزواج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-copper-2",
+          "type": "mcq",
+          "body": "60 + 50 - 100 =",
+          "choices": [
+            "110",
+            "10",
+            "0",
+            "50"
+          ],
+          "answer": 1,
+          "explain": "التجاوز. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-copper-3",
+          "type": "mcq",
+          "body": "أقصى طول نحاسي:",
+          "choices": [
+            "10 كيلومترات",
+            "1 متر",
+            "نحو 100 متر",
+            "1000 متر"
+          ],
+          "answer": 2,
+          "explain": "معيار. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-copper-4",
+          "type": "mcq",
+          "body": "الكابل الذي يدعم 1 جيجابت:",
+          "choices": [
+            "كابل هاتف قديم",
+            "Cat1",
+            "لا شيء",
+            "Cat5e"
+          ],
+          "answer": 3,
+          "explain": "فئة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-copper-5",
+          "type": "mcq",
+          "body": "التواء الأزواج يقلل:",
+          "choices": [
+            "التداخل",
+            "السرعة",
+            "الطول",
+            "الأسلاك"
+          ],
+          "answer": 0,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-copper-6",
+          "type": "tf",
+          "body": "الموصل RJ45 فيه 4 أزواج.",
+          "answer": true,
+          "explain": "8 أسلاك. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-copper-7",
+          "type": "tf",
+          "body": "الوصلة النحاسية يمكن أن تتجاوز 100 متر بلا مشكلات.",
+          "answer": false,
+          "explain": "حد التوهين.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-copper-8",
+          "type": "tf",
+          "body": "Cat6 أداؤه أعلى من Cat5e عادة.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-copper-9",
+          "type": "tf",
+          "body": "الالتواء يزيد التداخل.",
+          "answer": false,
+          "explain": "يقلله. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-lanx2-fiber",
+      "lessonId": "les-lanx2-fiber",
+      "topicId": "top-lan-adv2",
+      "subjectId": "subj-net-lan",
+      "title": "اختبار: الألياف الضوئية",
+      "questions": [
+        {
+          "id": "lanx2665-fiber-1",
+          "type": "mcq",
+          "body": "0.4 × 20 =",
+          "choices": [
+            "4",
+            "8",
+            "80",
+            "0.8"
+          ],
+          "answer": 1,
+          "explain": "ديسيبل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-fiber-2",
+          "type": "mcq",
+          "body": "50 - 9 =",
+          "choices": [
+            "59",
+            "450",
+            "41",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "فرق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-fiber-3",
+          "type": "mcq",
+          "body": "الليف للمسافات الطويلة:",
+          "choices": [
+            "متعدد الأنماط",
+            "النحاس",
+            "الهوائي",
+            "أحادي النمط"
+          ],
+          "answer": 3,
+          "explain": "مدى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-fiber-4",
+          "type": "mcq",
+          "body": "الألياف محصنة من:",
+          "choices": [
+            "التداخل الكهرومغناطيسي",
+            "الكسر",
+            "الانحناء الشديد",
+            "الغبار فقط"
+          ],
+          "answer": 0,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-fiber-5",
+          "type": "mcq",
+          "body": "تنقل الألياف:",
+          "choices": [
+            "تيارًا كهربائيًا",
+            "نبضات ضوء",
+            "موجات صوت",
+            "حبرًا"
+          ],
+          "answer": 1,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-fiber-6",
+          "type": "tf",
+          "body": "الألياف الضوئية تنقل البيانات بالضوء.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-fiber-7",
+          "type": "tf",
+          "body": "الليف أحادي النمط للمسافات القصيرة فقط.",
+          "answer": false,
+          "explain": "للطويلة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-fiber-8",
+          "type": "tf",
+          "body": "الألياف لا تتأثر بالتداخل الكهرومغناطيسي.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-fiber-9",
+          "type": "tf",
+          "body": "لا يحدث توهين في الألياف.",
+          "answer": false,
+          "explain": "يحدث. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-lanx2-eth",
+      "lessonId": "les-lanx2-eth",
+      "topicId": "top-lan-adv2",
+      "subjectId": "subj-net-lan",
+      "title": "اختبار: الإيثرنت وCSMA/CD وعناوين MAC",
+      "questions": [
+        {
+          "id": "lanx2665-eth-1",
+          "type": "mcq",
+          "body": "48 ÷ 8 =",
+          "choices": [
+            "8",
+            "4",
+            "6",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "بايتات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-eth-2",
+          "type": "mcq",
+          "body": "1500 × 8 =",
+          "choices": [
+            "1508",
+            "1200",
+            "15000",
+            "12000"
+          ],
+          "answer": 3,
+          "explain": "بت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-eth-3",
+          "type": "mcq",
+          "body": "عنوان MAC بطول:",
+          "choices": [
+            "48 بتًا",
+            "32 بتًا",
+            "128 بتًا",
+            "8 بتات"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-eth-4",
+          "type": "mcq",
+          "body": "CSMA/CD يكشف:",
+          "choices": [
+            "الفيروس",
+            "التصادم",
+            "الحرارة",
+            "الطباعة"
+          ],
+          "answer": 1,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-eth-5",
+          "type": "mcq",
+          "body": "الازدواج الكامل يزيل:",
+          "choices": [
+            "الحاسوب",
+            "الكابل",
+            "التصادم",
+            "الصوت"
+          ],
+          "answer": 2,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-eth-6",
+          "type": "tf",
+          "body": "MAC يعرف بطاقة الشبكة في الشبكة المحلية.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-eth-7",
+          "type": "tf",
+          "body": "CSMA/CD مستعمل في كل الشبكات الحديثة المبدلة.",
+          "answer": false,
+          "explain": "قديم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-eth-8",
+          "type": "tf",
+          "body": "إطار الإيثرنت يحمل عناوين وبيانات.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-eth-9",
+          "type": "tf",
+          "body": "عنوان MAC بطول 4 بتات.",
+          "answer": false,
+          "explain": "48. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-lanx2-sw",
+      "lessonId": "les-lanx2-sw",
+      "topicId": "top-lan-adv2",
+      "subjectId": "subj-net-lan",
+      "title": "اختبار: المبدلات والشبكات الافتراضية VLAN",
+      "questions": [
+        {
+          "id": "lanx2665-sw-1",
+          "type": "mcq",
+          "body": "24 ÷ 3 =",
+          "choices": [
+            "72",
+            "21",
+            "27",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "منافذ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-sw-2",
+          "type": "mcq",
+          "body": "8 - 1 =",
+          "choices": [
+            "7",
+            "9",
+            "8",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "منافذ أخرى.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-sw-3",
+          "type": "mcq",
+          "body": "المبدل يرسل الإطار إلى:",
+          "choices": [
+            "كل المنافذ",
+            "المنفذ المناسب",
+            "لا أحد",
+            "الخادم دائمًا"
+          ],
+          "answer": 1,
+          "explain": "جدول MAC. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-sw-4",
+          "type": "mcq",
+          "body": "VLAN تفيد في:",
+          "choices": [
+            "زيادة التصادم",
+            "قطع الكهرباء",
+            "العزل وتقليل البث",
+            "الطباعة"
+          ],
+          "answer": 2,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-sw-5",
+          "type": "mcq",
+          "body": "التواصل بين شبكتي VLAN يحتاج:",
+          "choices": [
+            "محورًا فقط",
+            "كابلًا نحاسيًا فقط",
+            "لا شيء",
+            "موجهًا"
+          ],
+          "answer": 3,
+          "explain": "طبقة 3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-sw-6",
+          "type": "tf",
+          "body": "المحور يكرر الإطار إلى كل المنافذ.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-sw-7",
+          "type": "tf",
+          "body": "المبدل لا يتعلم عناوين MAC.",
+          "answer": false,
+          "explain": "يتعلمها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-sw-8",
+          "type": "tf",
+          "body": "VLAN تعزل مجموعات منطقيًا.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-sw-9",
+          "type": "tf",
+          "body": "شبكتا VLAN مختلفتان تتواصلان بلا موجه.",
+          "answer": false,
+          "explain": "تحتاج موجهًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-lanx2-time",
+      "lessonId": "les-lanx2-time",
+      "topicId": "top-lan-adv2",
+      "subjectId": "subj-net-lan",
+      "title": "اختبار: الإنتاجية وزمن نقل الملفات",
+      "questions": [
+        {
+          "id": "lanx2665-time-1",
+          "type": "mcq",
+          "body": "500 × 8 =",
+          "choices": [
+            "4000",
+            "508",
+            "62.5",
+            "500"
+          ],
+          "answer": 0,
+          "explain": "ميجابت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-time-2",
+          "type": "mcq",
+          "body": "4000 ÷ 100 =",
+          "choices": [
+            "400",
+            "40",
+            "4",
+            "0.4"
+          ],
+          "answer": 1,
+          "explain": "ثوان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-time-3",
+          "type": "mcq",
+          "body": "4000 ÷ 1000 =",
+          "choices": [
+            "40",
+            "0.4",
+            "4",
+            "400"
+          ],
+          "answer": 2,
+          "explain": "ثوان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-time-4",
+          "type": "mcq",
+          "body": "100 ÷ 200000 بالثواني =",
+          "choices": [
+            "0.005",
+            "5",
+            "0.05",
+            "0.0005"
+          ],
+          "answer": 3,
+          "explain": "انتشار. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-time-5",
+          "type": "mcq",
+          "body": "البايت يساوي:",
+          "choices": [
+            "8 بتات",
+            "4 بتات",
+            "16 بتًا",
+            "10 بتات"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-time-6",
+          "type": "tf",
+          "body": "الإنتاجية الفعلية غالبًا أقل من السعة.",
+          "answer": true,
+          "explain": "رؤوس وازدحام.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-time-7",
+          "type": "tf",
+          "body": "زمن النقل = حجم الملف × المعدل.",
+          "answer": false,
+          "explain": "÷ المعدل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-time-8",
+          "type": "tf",
+          "body": "البايت 8 بتات.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lanx2665-time-9",
+          "type": "tf",
+          "body": "زيادة السرعة 10 أضعاف تزيد زمن النقل.",
+          "answer": false,
+          "explain": "تنقصه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
