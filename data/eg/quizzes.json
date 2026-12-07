@@ -340180,6 +340180,491 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-se-ga1-e396",
+      "lessonId": "eg-les-g12-se-ga1",
+      "topicId": "eg-top-g12-se-u1",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Correlation and regression: measuring the relationship between two variables and predicting",
+      "questions": [
+        {
+          "id": "e396-ga1q1",
+          "type": "mcq",
+          "body": "A correlation coefficient of -0.9 indicates a relationship that is:",
+          "choices": [
+            "positive and strong",
+            "weak",
+            "negative and strong",
+            "absent"
+          ],
+          "answer": 2,
+          "explain": "strength كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga1q2",
+          "type": "mcq",
+          "body": "The regression line y = a + bx always passes through the point:",
+          "choices": [
+            "(1, 1)",
+            "(mean of x, 0)",
+            "(mean of x, mean of y)",
+            "(0, 0)"
+          ],
+          "answer": 2,
+          "explain": "property كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga1q3",
+          "type": "mcq",
+          "body": "Predicting beyond the available data range is:",
+          "choices": [
+            "mathematically impossible",
+            "generally unreliable",
+            "always equal to the mean",
+            "more accurate"
+          ],
+          "answer": 1,
+          "explain": "prediction كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga1q4",
+          "type": "mcq",
+          "body": "The first practical step before computing the coefficient:",
+          "choices": [
+            "drawing the scatter plot",
+            "computing the mean",
+            "sorting the data ascending",
+            "computing the variance"
+          ],
+          "answer": 0,
+          "explain": "method كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga1q5",
+          "type": "tf",
+          "body": "A value of r close to zero rules out a linear relationship between the variables.",
+          "answer": true,
+          "explain": "interpretation.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga1q6",
+          "type": "tf",
+          "body": "A strong correlation between two variables proves that one causes the other.",
+          "answer": false,
+          "explain": "A hidden third variable may act on both; correlation does not mean causation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga1q7",
+          "type": "written",
+          "body": "Interpret r = -0.8 between temperature and heating fuel consumption.",
+          "modelAnswer": "A strong negative relationship: as temperature rises, fuel consumption falls regularly; the closeness to -1 means the relationship is strong and can be trusted for prediction inside the data range.",
+          "explain": "interpretation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga1q8",
+          "type": "written",
+          "body": "Explain why the regression line passes through the point of means and how that helps.",
+          "modelAnswer": "Because a is computed from: mean of y equals a plus b times mean of x, so the equation holds automatically at the point of means; we use this to compute a quickly and to verify the calculations.",
+          "explain": "property كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-se-ga2-e396",
+      "lessonId": "eg-les-g12-se-ga2",
+      "topicId": "eg-top-g12-se-u2",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Variance, standard deviation, and coefficient of variation: measuring dispersion and comparing fairly",
+      "questions": [
+        {
+          "id": "e396-ga2q1",
+          "type": "mcq",
+          "body": "The standard deviation is:",
+          "choices": [
+            "the square of the variance",
+            "the mean of the values",
+            "the positive square root of the variance",
+            "the difference between the largest and smallest values"
+          ],
+          "answer": 2,
+          "explain": "definition كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga2q2",
+          "type": "mcq",
+          "body": "The advantage of the standard deviation over the variance:",
+          "choices": [
+            "it is in the same unit as the original data",
+            "it is easier to write",
+            "it is always larger than the mean",
+            "it is unaffected by outliers"
+          ],
+          "answer": 0,
+          "explain": "advantage كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga2q3",
+          "type": "mcq",
+          "body": "To compare the dispersion of two groups with different units we use:",
+          "choices": [
+            "the coefficient of variation",
+            "the median",
+            "the range only",
+            "the arithmetic mean"
+          ],
+          "answer": 0,
+          "explain": "comparison كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga2q4",
+          "type": "mcq",
+          "body": "If we add 10 to every value in a data set, the standard deviation:",
+          "choices": [
+            "doubles",
+            "does not change",
+            "increases by 10",
+            "decreases by 10"
+          ],
+          "answer": 1,
+          "explain": "property كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga2q5",
+          "type": "tf",
+          "body": "A smaller coefficient of variation means a more homogeneous group.",
+          "answer": true,
+          "explain": "homogeneity.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga2q6",
+          "type": "tf",
+          "body": "The range is better than the standard deviation because it uses every value.",
+          "answer": false,
+          "explain": "The range uses only two values; the standard deviation is the one that uses every value.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga2q7",
+          "type": "written",
+          "body": "Compute the variance and standard deviation of the values: 2, 4, 6.",
+          "modelAnswer": "Mean = 4; deviations: -2, 0, 2; squares: 4, 0, 4; variance = 8/3, about 2.67; standard deviation = root of 2.67, about 1.63.",
+          "explain": "computation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga2q8",
+          "type": "written",
+          "body": "When do we use the coefficient of variation instead of the standard deviation? Give an example.",
+          "modelAnswer": "When comparing two groups differing in unit or in mean size, like comparing the dispersion of players' weights (in kilograms) with the dispersion of their heights (in centimeters); the percentage removes the units so the comparison is fair, and the smaller one is the more homogeneous.",
+          "explain": "comparison كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-se-ga3-e396",
+      "lessonId": "eg-les-g12-se-ga3",
+      "topicId": "eg-top-g12-se-u3",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Probability fundamentals: sample space, events, and the addition and multiplication rules",
+      "questions": [
+        {
+          "id": "e396-ga3q1",
+          "type": "mcq",
+          "body": "The probability of the complement of an event with probability 0.3 is:",
+          "choices": [
+            "1.3",
+            "0",
+            "0.7",
+            "0.3"
+          ],
+          "answer": 2,
+          "explain": "complement كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga3q2",
+          "type": "mcq",
+          "body": "Two mutually exclusive events are those that:",
+          "choices": [
+            "cannot happen together in the same experiment",
+            "have zero probabilities",
+            "always happen together",
+            "are always independent"
+          ],
+          "answer": 0,
+          "explain": "exclusivity.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga3q3",
+          "type": "mcq",
+          "body": "The probability of getting an even number when tossing a fair die once:",
+          "choices": [
+            "2/6",
+            "3/6 = 1/2",
+            "4/6",
+            "1/6"
+          ],
+          "answer": 1,
+          "explain": "computation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga3q4",
+          "type": "mcq",
+          "body": "When drawing without replacement, the events are:",
+          "choices": [
+            "impossible",
+            "not independent",
+            "independent",
+            "always mutually exclusive"
+          ],
+          "answer": 1,
+          "explain": "drawing كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga3q5",
+          "type": "tf",
+          "body": "The probability of any event always lies between zero and one inclusive.",
+          "answer": true,
+          "explain": "range كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga3q6",
+          "type": "tf",
+          "body": "P(A or B) = P(A) + P(B) for any two events whatsoever.",
+          "answer": false,
+          "explain": "This formula is for mutually exclusive events only; for non-exclusive events we subtract the intersection.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga3q7",
+          "type": "written",
+          "body": "A fair coin is tossed twice: compute the probability of getting heads both times.",
+          "modelAnswer": "The two tosses are independent; P = 1/2 × 1/2 = 1/4.",
+          "explain": "independence.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga3q8",
+          "type": "written",
+          "body": "From 4 red and 6 blue balls, compute the probability of red then blue without replacement.",
+          "modelAnswer": "The first: 4/10; after drawing a red, 9 balls remain of which 6 are blue: 6/9; the probability = 4/10 × 6/9 = 24/90 = 4/15.",
+          "explain": "conditional.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-se-ga4-e396",
+      "lessonId": "eg-les-g12-se-ga4",
+      "topicId": "eg-top-g12-se-u4",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Discrete random variables: probability distribution, expectation, variance, and the binomial distribution",
+      "questions": [
+        {
+          "id": "e396-ga4q1",
+          "type": "mcq",
+          "body": "The sum of the probabilities of a probability distribution always equals:",
+          "choices": [
+            "the expectation",
+            "the number of values",
+            "0",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "distribution.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga4q2",
+          "type": "mcq",
+          "body": "The mathematical expectation of X is:",
+          "choices": [
+            "the largest value of X",
+            "the sum of the xi only",
+            "the sum of the products xi pi",
+            "the sum of the pi only"
+          ],
+          "answer": 2,
+          "explain": "expectation.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga4q3",
+          "type": "mcq",
+          "body": "The shortcut formula of the variance is:",
+          "choices": [
+            "(E(X)) squared - E(X squared)",
+            "E(X) - E(X squared)",
+            "E(X squared) + (E(X)) squared",
+            "E(X squared) - (E(X)) squared"
+          ],
+          "answer": 3,
+          "explain": "variance كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga4q4",
+          "type": "mcq",
+          "body": "The expectation of a binomial with parameters n and p equals:",
+          "choices": [
+            "np(1-p)",
+            "np",
+            "n/p",
+            "p/n"
+          ],
+          "answer": 1,
+          "explain": "binomial كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga4q5",
+          "type": "tf",
+          "body": "The expectation of a random variable is not necessarily a possible value of the variable.",
+          "answer": true,
+          "explain": "expectation.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga4q6",
+          "type": "tf",
+          "body": "The binomial distribution applies even when the trials are not independent.",
+          "answer": false,
+          "explain": "Independence is an essential condition: drawing without replacement from a small batch breaks the binomial model.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga4q7",
+          "type": "written",
+          "body": "Establish the distribution of the number of heads when tossing two coins and compute its expectation.",
+          "modelAnswer": "Values 0, 1, 2 with probabilities 1/4, 1/2, 1/4; the sum is 1; expectation = 0×1/4 + 1×1/2 + 2×1/4 = 1; on average one head per double toss.",
+          "explain": "distribution.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga4q8",
+          "type": "written",
+          "body": "A test has 4 binary-choice questions answered randomly: compute the probability of exactly 3 correct answers.",
+          "modelAnswer": "Binomial with n=4 and p=1/2; P(X=3) = C(4,3) (1/2)³ (1/2)¹ = 4 × 1/16 = 1/4.",
+          "explain": "binomial كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-se-ga5-e396",
+      "lessonId": "eg-les-g12-se-ga5",
+      "topicId": "eg-top-g12-se-u5",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Normal distribution: the bell curve, the empirical rule, standardization Z, and estimation",
+      "questions": [
+        {
+          "id": "e396-ga5q1",
+          "type": "mcq",
+          "body": "In the normal distribution, at the peak coincide:",
+          "choices": [
+            "median and variance",
+            "mode and interquartile range",
+            "mean and range",
+            "mean, median, and mode"
+          ],
+          "answer": 3,
+          "explain": "properties كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga5q2",
+          "type": "mcq",
+          "body": "The approximate proportion of values within two standard deviations of the mean:",
+          "choices": [
+            "68%",
+            "50%",
+            "95%",
+            "99.7%"
+          ],
+          "answer": 2,
+          "explain": "rule كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga5q3",
+          "type": "mcq",
+          "body": "The Z value of the grade 80 in a distribution with mean 60 and standard deviation 10:",
+          "choices": [
+            "1",
+            "-2",
+            "8",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "standardization.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga5q4",
+          "type": "mcq",
+          "body": "Increasing the standard deviation with a fixed mean makes the curve:",
+          "choices": [
+            "unchanged",
+            "narrower and taller",
+            "symmetric about zero",
+            "wider and lower"
+          ],
+          "answer": 3,
+          "explain": "shape كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga5q5",
+          "type": "tf",
+          "body": "The two tails of the normal curve approach the axis without ever touching it.",
+          "answer": true,
+          "explain": "tails كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e396-ga5q6",
+          "type": "tf",
+          "body": "Z = -1 means the value is above the mean by one standard deviation.",
+          "answer": false,
+          "explain": "The negative sign means the value is below the mean by one standard deviation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga5q7",
+          "type": "written",
+          "body": "Grades normal with mean 50 and standard deviation 5: compute the proportion of grades between 45 and 55.",
+          "modelAnswer": "45 and 55 are μ-σ and μ+σ; by the empirical rule about 68% of the grades lie between them.",
+          "explain": "rule كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e396-ga5q8",
+          "type": "written",
+          "body": "Two students: the first 80 in an exam with μ=70 and σ=5, the second 85 in an exam with μ=75 and σ=10. Who is better relatively and why?",
+          "modelAnswer": "Z of the first = (80-70)/5 = 2, of the second = (85-75)/10 = 1; the first exceeds his exam's mean by two full standard deviations versus one for the second, so his relative performance is better despite the lower raw score.",
+          "explain": "comparison كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
