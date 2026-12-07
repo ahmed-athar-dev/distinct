@@ -390907,6 +390907,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-frx2-leverage",
+      "lessonId": "les-frx2-leverage",
+      "topicId": "top-frx-adv2",
+      "subjectId": "subj-fin-ratios",
+      "title": "اختبار: نسب المديونية والملاءة",
+      "questions": [
+        {
+          "id": "frx2625-leverage-1",
+          "type": "mcq",
+          "body": "400 ÷ 1000 =",
+          "choices": [
+            "40%",
+            "25%",
+            "2.5%",
+            "60%"
+          ],
+          "answer": 0,
+          "explain": "ديون على أصول.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-leverage-2",
+          "type": "mcq",
+          "body": "300 ÷ 60 =",
+          "choices": [
+            "18",
+            "5",
+            "0.2",
+            "360"
+          ],
+          "answer": 1,
+          "explain": "تغطية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-leverage-3",
+          "type": "mcq",
+          "body": "ارتفاع الدين يزيد:",
+          "choices": [
+            "السيولة دائمًا",
+            "الأرباح دائمًا",
+            "المخاطر",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "التزام. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-leverage-4",
+          "type": "mcq",
+          "body": "حقوق الملكية هي:",
+          "choices": [
+            "الديون",
+            "الأصول المتداولة",
+            "المصروفات",
+            "أموال أصحاب المنشأة"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-leverage-5",
+          "type": "mcq",
+          "body": "المستوى المقبول للدين:",
+          "choices": [
+            "يختلف بين القطاعات",
+            "واحد للجميع",
+            "صفر دائمًا",
+            "100% دائمًا"
+          ],
+          "answer": 0,
+          "explain": "قطاعات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-leverage-6",
+          "type": "tf",
+          "body": "نسبة الدين إلى الأصول تقيس المديونية.",
+          "answer": true,
+          "explain": "نعم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-leverage-7",
+          "type": "tf",
+          "body": "تغطية الفوائد = الفوائد ÷ الربح.",
+          "answer": false,
+          "explain": "العكس. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-leverage-8",
+          "type": "tf",
+          "body": "زيادة الدين تزيد المخاطر.",
+          "answer": true,
+          "explain": "التزام ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-leverage-9",
+          "type": "tf",
+          "body": "الدين مقبول بالمستوى نفسه في كل قطاع.",
+          "answer": false,
+          "explain": "يختلف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-frx2-activity",
+      "lessonId": "les-frx2-activity",
+      "topicId": "top-frx-adv2",
+      "subjectId": "subj-fin-ratios",
+      "title": "اختبار: نسب النشاط والكفاءة",
+      "questions": [
+        {
+          "id": "frx2625-activity-1",
+          "type": "mcq",
+          "body": "600 ÷ 100 =",
+          "choices": [
+            "500",
+            "6",
+            "700",
+            "60"
+          ],
+          "answer": 1,
+          "explain": "دوران. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-activity-2",
+          "type": "mcq",
+          "body": "2000 ÷ 1000 =",
+          "choices": [
+            "1000",
+            "3000",
+            "2",
+            "0.5"
+          ],
+          "answer": 2,
+          "explain": "دوران أصول.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-activity-3",
+          "type": "mcq",
+          "body": "مدة المخزون = 365 ÷ المعدل: 365÷5 =",
+          "choices": [
+            "5",
+            "1825",
+            "360",
+            "73"
+          ],
+          "answer": 3,
+          "explain": "73 يومًا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-activity-4",
+          "type": "mcq",
+          "body": "ارتفاع الدوران غالبًا:",
+          "choices": [
+            "جيد",
+            "سيئ دائمًا",
+            "بلا معنى",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "كفاءة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-activity-5",
+          "type": "mcq",
+          "body": "نقارن بـ:",
+          "choices": [
+            "اللون",
+            "المنافسين والسنوات",
+            "الاسم",
+            "الحظ"
+          ],
+          "answer": 1,
+          "explain": "تفسير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-activity-6",
+          "type": "tf",
+          "body": "دوران المخزون = تكلفة المبيعات ÷ متوسط المخزون.",
+          "answer": true,
+          "explain": "معادلة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-activity-7",
+          "type": "tf",
+          "body": "مدة التحصيل = المعدل ÷ 365.",
+          "answer": false,
+          "explain": "365 ÷ المعدل.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-activity-8",
+          "type": "tf",
+          "body": "المقارنة مع المنافسين مفيدة.",
+          "answer": true,
+          "explain": "سياق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-activity-9",
+          "type": "tf",
+          "body": "الدوران المرتفع جدًا بلا مخاطرة دائمًا.",
+          "answer": false,
+          "explain": "قد يعني نقص مخزون.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-frx2-dupont",
+      "lessonId": "les-frx2-dupont",
+      "topicId": "top-frx-adv2",
+      "subjectId": "subj-fin-ratios",
+      "title": "اختبار: تحليل دوبونت للعائد على حقوق الملكية",
+      "questions": [
+        {
+          "id": "frx2625-dupont-1",
+          "type": "mcq",
+          "body": "0.10 × 2 × 1.5 =",
+          "choices": [
+            "3.6",
+            "0.2",
+            "0.30",
+            "1.5"
+          ],
+          "answer": 2,
+          "explain": "30%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-dupont-2",
+          "type": "mcq",
+          "body": "200 ÷ 600 ≈",
+          "choices": [
+            "3%",
+            "60%",
+            "12%",
+            "33%"
+          ],
+          "answer": 3,
+          "explain": "ROE. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-dupont-3",
+          "type": "mcq",
+          "body": "يتضمن دوبونت:",
+          "choices": [
+            "الهامش والدوران والمضاعف",
+            "السعر فقط",
+            "الزمن فقط",
+            "اللون"
+          ],
+          "answer": 0,
+          "explain": "عوامل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-dupont-4",
+          "type": "mcq",
+          "body": "ارتفاع المضاعف المالي يعني:",
+          "choices": [
+            "سيولة أكبر",
+            "رفعًا ماليًا أكبر",
+            "ربحًا أكبر دائمًا",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "ديون أكثر.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-dupont-5",
+          "type": "mcq",
+          "body": "يفيد دوبونت في:",
+          "choices": [
+            "الإعلان",
+            "الحظ",
+            "معرفة مصدر العائد",
+            "الزينة"
+          ],
+          "answer": 2,
+          "explain": "تحليل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-dupont-6",
+          "type": "tf",
+          "body": "ROE يتفكك إلى ثلاثة عوامل.",
+          "answer": true,
+          "explain": "دوبونت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-dupont-7",
+          "type": "tf",
+          "body": "المضاعف المالي = الملكية ÷ الأصول.",
+          "answer": false,
+          "explain": "الأصول ÷ الملكية.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-dupont-8",
+          "type": "tf",
+          "body": "الرفع المالي يزيد المخاطر.",
+          "answer": true,
+          "explain": "ديون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-dupont-9",
+          "type": "tf",
+          "body": "دوبونت لا يقارن بين المنشآت.",
+          "answer": false,
+          "explain": "يقارن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-frx2-market",
+      "lessonId": "les-frx2-market",
+      "topicId": "top-frx-adv2",
+      "subjectId": "subj-fin-ratios",
+      "title": "اختبار: النسب السوقية وتقييم الأسهم",
+      "questions": [
+        {
+          "id": "frx2625-market-1",
+          "type": "mcq",
+          "body": "500 ÷ 100 =",
+          "choices": [
+            "600",
+            "50",
+            "0.2",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "ربحية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-market-2",
+          "type": "mcq",
+          "body": "50 ÷ 5 =",
+          "choices": [
+            "10",
+            "55",
+            "250",
+            "0.1"
+          ],
+          "answer": 0,
+          "explain": "P/E. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-market-3",
+          "type": "mcq",
+          "body": "عائد التوزيعات = التوزيع ÷:",
+          "choices": [
+            "عدد الأسهم",
+            "سعر السهم",
+            "الدين",
+            "الأصول"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-market-4",
+          "type": "mcq",
+          "body": "P/E مرتفع قد يعني:",
+          "choices": [
+            "خسارة مؤكدة",
+            "إفلاسًا",
+            "توقع نمو أو مغالاة",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "تفسير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-market-5",
+          "type": "mcq",
+          "body": "هل نكتفي بنسبة واحدة؟",
+          "choices": [
+            "نعم",
+            "دائمًا",
+            "أبدًا يجب",
+            "لا"
+          ],
+          "answer": 3,
+          "explain": "نقص. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-market-6",
+          "type": "tf",
+          "body": "ربحية السهم = الربح ÷ الأسهم.",
+          "answer": true,
+          "explain": "معادلة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-market-7",
+          "type": "tf",
+          "body": "P/E = الربحية ÷ السعر.",
+          "answer": false,
+          "explain": "العكس. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-market-8",
+          "type": "tf",
+          "body": "نسبة واحدة لا تكفي للقرار.",
+          "answer": true,
+          "explain": "تحليل شامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-market-9",
+          "type": "tf",
+          "body": "الدرس نصيحة استثمارية.",
+          "answer": false,
+          "explain": "تعليمي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-frx2-limits",
+      "lessonId": "les-frx2-limits",
+      "topicId": "top-frx-adv2",
+      "subjectId": "subj-fin-ratios",
+      "title": "اختبار: حدود التحليل بالنسب وإعداد التقرير",
+      "questions": [
+        {
+          "id": "frx2625-limits-1",
+          "type": "mcq",
+          "body": "1.5 - 1.2 =",
+          "choices": [
+            "0.3",
+            "2.7",
+            "1.8",
+            "0.12"
+          ],
+          "answer": 0,
+          "explain": "فرق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-limits-2",
+          "type": "mcq",
+          "body": "من حدود النسب:",
+          "choices": [
+            "دقتها المطلقة",
+            "اعتمادها على بيانات تاريخية",
+            "عدم تأثرها",
+            "سرعتها"
+          ],
+          "answer": 1,
+          "explain": "قيد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-limits-3",
+          "type": "mcq",
+          "body": "نقارن النسب مع:",
+          "choices": [
+            "اللون",
+            "الاسم",
+            "السنوات السابقة والقطاع",
+            "الحظ"
+          ],
+          "answer": 2,
+          "explain": "سياق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-limits-4",
+          "type": "mcq",
+          "body": "يتضمن التقرير:",
+          "choices": [
+            "الدعاية",
+            "القصص",
+            "الرسوم فقط",
+            "الغرض والتفسير والقيود"
+          ],
+          "answer": 3,
+          "explain": "هيكل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-limits-5",
+          "type": "mcq",
+          "body": "نتجنب:",
+          "choices": [
+            "الاستنتاج المبالغ فيه",
+            "الوضوح",
+            "المقارنة",
+            "الدقة"
+          ],
+          "answer": 0,
+          "explain": "مصداقية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-limits-6",
+          "type": "tf",
+          "body": "النسب تعتمد على بيانات تاريخية.",
+          "answer": true,
+          "explain": "قيد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-limits-7",
+          "type": "tf",
+          "body": "السياسات المحاسبية متطابقة دائمًا.",
+          "answer": false,
+          "explain": "تختلف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-limits-8",
+          "type": "tf",
+          "body": "نذكر القيود في التقرير.",
+          "answer": true,
+          "explain": "شفافية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "frx2625-limits-9",
+          "type": "tf",
+          "body": "تكفي نسبة واحدة للحكم.",
+          "answer": false,
+          "explain": "لا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
