@@ -423948,6 +423948,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-osxx2-page",
+      "lessonId": "les-osxx2-page",
+      "topicId": "top-osx-adv2",
+      "subjectId": "subj-os-comp",
+      "title": "اختبار: التجزئة إلى صفحات والعناوين",
+      "questions": [
+        {
+          "id": "osxx2667-page-1",
+          "type": "mcq",
+          "body": "20000 ÷ 4096 (صحيح) =",
+          "choices": [
+            "4",
+            "5",
+            "3",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "رقم الصفحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-page-2",
+          "type": "mcq",
+          "body": "20000 - 4×4096 =",
+          "choices": [
+            "4096",
+            "3616",
+            "616",
+            "16384"
+          ],
+          "answer": 1,
+          "explain": "إزاحة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-page-3",
+          "type": "mcq",
+          "body": "2^32 ÷ 2^12 =",
+          "choices": [
+            "2^44",
+            "2^3",
+            "2^20",
+            "2^16"
+          ],
+          "answer": 2,
+          "explain": "صفحات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-page-4",
+          "type": "mcq",
+          "body": "جدول الصفحات يربط:",
+          "choices": [
+            "الملفات بالأسماء",
+            "الأسلاك",
+            "الألوان",
+            "الصفحات بالإطارات"
+          ],
+          "answer": 3,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-page-5",
+          "type": "mcq",
+          "body": "التصفح يلغي:",
+          "choices": [
+            "التجزؤ الخارجي",
+            "كل الأخطاء",
+            "الذاكرة",
+            "المعالج"
+          ],
+          "answer": 0,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-page-6",
+          "type": "tf",
+          "body": "الصفحة والإطار بالحجم نفسه.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-page-7",
+          "type": "tf",
+          "body": "التصفح يلغي التجزؤ الداخلي تمامًا.",
+          "answer": false,
+          "explain": "قد يبقى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-page-8",
+          "type": "tf",
+          "body": "العنوان المنطقي يتألف من رقم صفحة وإزاحة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-page-9",
+          "type": "tf",
+          "body": "جدول الصفحات يخزن الأسماء الشخصية.",
+          "answer": false,
+          "explain": "يربط صفحات بإطارات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-osxx2-vm",
+      "lessonId": "les-osxx2-vm",
+      "topicId": "top-osx-adv2",
+      "subjectId": "subj-os-comp",
+      "title": "اختبار: الذاكرة الافتراضية وأخطاء الصفحات",
+      "questions": [
+        {
+          "id": "osxx2667-vm-1",
+          "type": "mcq",
+          "body": "0.999×100 + 0.001×8000000 =",
+          "choices": [
+            "8100000",
+            "8099.9",
+            "100",
+            "8000"
+          ],
+          "answer": 1,
+          "explain": "EAT. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-vm-2",
+          "type": "mcq",
+          "body": "8099.9 ÷ 100 ≈",
+          "choices": [
+            "8",
+            "810",
+            "81",
+            "0.8"
+          ],
+          "answer": 2,
+          "explain": "مرة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-vm-3",
+          "type": "mcq",
+          "body": "خطأ الصفحة يحدث عند:",
+          "choices": [
+            "امتلاء القرص فقط",
+            "قطع الكهرباء",
+            "تغيير الكلمة",
+            "غياب الصفحة من الذاكرة"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-vm-4",
+          "type": "mcq",
+          "body": "الخطأ يجلب الصفحة من:",
+          "choices": [
+            "القرص",
+            "المعالج",
+            "لوحة المفاتيح",
+            "الشاشة"
+          ],
+          "answer": 0,
+          "explain": "مصدر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-vm-5",
+          "type": "mcq",
+          "body": "الذاكرة الافتراضية تتيح:",
+          "choices": [
+            "سرعة أكبر دائمًا",
+            "عملية أكبر من الذاكرة الفيزيائية",
+            "حذف القرص",
+            "تعطيل النظام"
+          ],
+          "answer": 1,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-vm-6",
+          "type": "tf",
+          "body": "أخطاء الصفحات النادرة قد تبطئ كثيرًا.",
+          "answer": true,
+          "explain": "زمن القرص كبير.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-vm-7",
+          "type": "tf",
+          "body": "الذاكرة الافتراضية تمنع أي خطأ صفحة.",
+          "answer": false,
+          "explain": "تتسبب بها أحيانًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-vm-8",
+          "type": "tf",
+          "body": "التحميل بالطلب يجلب الصفحة عند الحاجة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-vm-9",
+          "type": "tf",
+          "body": "القرص أسرع من الذاكرة الرئيسية.",
+          "answer": false,
+          "explain": "أبطأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-osxx2-repl",
+      "lessonId": "les-osxx2-repl",
+      "topicId": "top-osx-adv2",
+      "subjectId": "subj-os-comp",
+      "title": "اختبار: استبدال الصفحات FIFO وLRU",
+      "questions": [
+        {
+          "id": "osxx2667-repl-1",
+          "type": "mcq",
+          "body": "عدد أخطاء FIFO في المثال:",
+          "choices": [
+            "5",
+            "3",
+            "7",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "عد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-repl-2",
+          "type": "mcq",
+          "body": "7 ÷ 8 =",
+          "choices": [
+            "0.78",
+            "8.7",
+            "0.5",
+            "0.875"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-repl-3",
+          "type": "mcq",
+          "body": "FIFO تزيل:",
+          "choices": [
+            "الأقدم دخولًا",
+            "الأحدث",
+            "العشوائية دائمًا",
+            "الأكبر"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-repl-4",
+          "type": "mcq",
+          "body": "LRU تزيل:",
+          "choices": [
+            "الأحدث دخولًا",
+            "الأقل استعمالًا حديثًا",
+            "الأصغر",
+            "كل شيء"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-repl-5",
+          "type": "mcq",
+          "body": "الخوارزمية المثالية:",
+          "choices": [
+            "سهلة التنفيذ",
+            "أبطأ دائمًا",
+            "نظرية للمقارنة",
+            "غير موجودة في الكتب"
+          ],
+          "answer": 2,
+          "explain": "مرجع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-repl-6",
+          "type": "tf",
+          "body": "FIFO تزيل أقدم صفحة دخلت.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-repl-7",
+          "type": "tf",
+          "body": "زيادة الإطارات تقلل أخطاء FIFO دائمًا.",
+          "answer": false,
+          "explain": "شذوذ بيلادي.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-repl-8",
+          "type": "tf",
+          "body": "LRU تعتمد على آخر استعمال.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-repl-9",
+          "type": "tf",
+          "body": "الخوارزمية المثالية تنفذ عمليًا دائمًا.",
+          "answer": false,
+          "explain": "تتطلب معرفة المستقبل.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-osxx2-dead",
+      "lessonId": "les-osxx2-dead",
+      "topicId": "top-osx-adv2",
+      "subjectId": "subj-os-comp",
+      "title": "اختبار: الجمود Deadlock",
+      "questions": [
+        {
+          "id": "osxx2667-dead-1",
+          "type": "mcq",
+          "body": "عدد شروط الجمود:",
+          "choices": [
+            "2",
+            "3",
+            "5",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "أربعة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-dead-2",
+          "type": "mcq",
+          "body": "2 عملية + 2 مورد حواف الدورة:",
+          "choices": [
+            "4",
+            "2",
+            "6",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "حواف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-dead-3",
+          "type": "mcq",
+          "body": "ترتيب الطلب يمنع:",
+          "choices": [
+            "الاستبعاد المتبادل دائمًا",
+            "الانتظار الدائري",
+            "الذاكرة",
+            "الطباعة"
+          ],
+          "answer": 1,
+          "explain": "منع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-dead-4",
+          "type": "mcq",
+          "body": "إذا زال شرط واحد:",
+          "choices": [
+            "يحدث جمود",
+            "يتوقف النظام",
+            "لا جمود",
+            "تحذف العمليات"
+          ],
+          "answer": 2,
+          "explain": "منطق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-dead-5",
+          "type": "mcq",
+          "body": "الجمود يعني:",
+          "choices": [
+            "سرعة عالية",
+            "انقطاع الكهرباء",
+            "حذف ملف",
+            "انتظار دائري بلا نهاية"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-dead-6",
+          "type": "tf",
+          "body": "الجمود يحتاج الشروط الأربعة معًا.",
+          "answer": true,
+          "explain": "شروط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-dead-7",
+          "type": "tf",
+          "body": "شرط واحد يكفي لحدوثه.",
+          "answer": false,
+          "explain": "الأربعة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-dead-8",
+          "type": "tf",
+          "body": "ترتيب الموارد يمنع الانتظار الدائري.",
+          "answer": true,
+          "explain": "منع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-dead-9",
+          "type": "tf",
+          "body": "الجمود نفسه الانتظار القصير.",
+          "answer": false,
+          "explain": "بلا نهاية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-osxx2-disk",
+      "lessonId": "les-osxx2-disk",
+      "topicId": "top-osx-adv2",
+      "subjectId": "subj-os-comp",
+      "title": "اختبار: جدولة القرص",
+      "questions": [
+        {
+          "id": "osxx2667-disk-1",
+          "type": "mcq",
+          "body": "32 + 88 + 127 + 97 =",
+          "choices": [
+            "344",
+            "304",
+            "334",
+            "350"
+          ],
+          "answer": 0,
+          "explain": "حركة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-disk-2",
+          "type": "mcq",
+          "body": "344 - 244 =",
+          "choices": [
+            "90",
+            "100",
+            "588",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "توفير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-disk-3",
+          "type": "mcq",
+          "body": "SSTF يخدم:",
+          "choices": [
+            "الأقدم أولًا",
+            "الأبعد أولًا",
+            "الأقرب أولًا",
+            "عشوائيًا"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-disk-4",
+          "type": "mcq",
+          "body": "SCAN يشبه:",
+          "choices": [
+            "الشلال",
+            "الدائرة المغلقة",
+            "الطابعة",
+            "المصعد"
+          ],
+          "answer": 3,
+          "explain": "تشبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-disk-5",
+          "type": "mcq",
+          "body": "جدولة الرأس لا تهم:",
+          "choices": [
+            "الأقراص الصلبة SSD",
+            "الأقراص الدوارة",
+            "الأشرطة",
+            "الأقراص المرنة"
+          ],
+          "answer": 0,
+          "explain": "لا رأس متحرك.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-disk-6",
+          "type": "tf",
+          "body": "FCFS يخدم بترتيب الوصول.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-disk-7",
+          "type": "tf",
+          "body": "SSTF لا يسبب جوعًا أبدًا.",
+          "answer": false,
+          "explain": "قد يسبب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-disk-8",
+          "type": "tf",
+          "body": "SCAN يتحرك باتجاه واحد ثم يعكس.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osxx2667-disk-9",
+          "type": "tf",
+          "body": "SSD فيها رأس يتحرك.",
+          "answer": false,
+          "explain": "لا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
