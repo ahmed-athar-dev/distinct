@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>امتحان المادة — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.sx .ch{display:block;width:100%;text-align:start;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);font-family:inherit;cursor:pointer;margin-top:8px;font-size:15px}
+.sx .ch.sel{border-color:var(--indigo-500,#4f46e5);background:rgba(79,70,229,.12);font-weight:700}
+.sx .ch.ok{border-color:var(--success);background:rgba(34,197,94,.14)} .sx .ch.bad{border-color:var(--danger,#ef4444);background:rgba(239,68,68,.12)}
+.sdots{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.sdots button{width:34px;height:34px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-family:inherit;cursor:pointer}
+.sdots button.done{background:rgba(79,70,229,.14);border-color:var(--indigo-500,#4f46e5)}.sdots button.cur{outline:2px solid var(--teal,#14b8a6)}
+.lvbar{height:10px;border-radius:99px;background:var(--surface-2,#e5e7eb);overflow:hidden}.lvbar i{display:block;height:100%;background:linear-gradient(90deg,#4f46e5,#14b8a6)}
+</style>
+</head>
+<body>
+<main class="container section" id="app" style="max-width:720px"></main>
+<script type="module">
+import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { getCurriculum, getSubjectQuizzes } from './assets/js/data.js';
+import { store } from './assets/js/store.js';
+import { buildExam, grade, isCorrect, addHistory, EXAM_SIZE, EXAM_MINUTES, LEVELS } from './assets/js/subjexamcore.js';
+
+boot('subject-exam.html');
+const app = document.getElementById('app');
+const HK = 'nabiq.subjexams';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const readHist = () => { try { return JSON.parse(localStorage.getItem(HK)) || []; } catch { return []; } };
+const cur = await getCurriculum();
+const subjects = [];
+for (const st of cur.stages) for (const tr of st.tracks || []) for (const s of tr.subjects || [])
+  if (!s.sharedAlias && (s.topics || []).some(t => (t.lessons || []).length)) subjects.push({ s, st, tr });
+const sid = new URLSearchParams(location.search).get('subject') || '';
+let timer = null;
+
+function chooser() {
+  const groups = {};
+  for (const x of subjects) (groups[x.st.name + ' · ' + x.tr.name] ||= []).push(x.s);
+  const hist = readHist().slice(0, 5);
+  app.innerHTML = `<h2>امتحان المادة</h2>
+    <p class="sub">اختر مادة لتؤدي امتحانًا من ${EXAM_SIZE} سؤالًا بمستويات صعوبة (سهل ومتوسط وصعب)، خلال ${EXAM_MINUTES} دقيقة. النتائج تُحفظ على جهازك فقط.</p>
+    <div class="card"><label class="small">المادة<select id="pick" style="width:100%;margin-top:6px"><option value="">اختر مادة…</option>${Object.entries(groups).map(([g, ss]) => `<optgroup label="${esc(g)}">${ss.map(s => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('')}</optgroup>`).join('')}</select></label></div>
+    ${hist.length ? `<div class="card" style="margin-top:12px"><h3 style="margin-bottom:8px">آخر امتحاناتك</h3>${hist.map(h => `<div class="between small" style="padding:6px 0;border-top:1px solid var(--border)"><span>${esc(h.name)}</span><span><strong>${h.score}/${h.total}</strong> · ${esc(h.date)}</span></div>`).join('')}</div>` : ''}`;
+  document.getElementById('pick').onchange = e => { if (e.target.value) location.href = 'subject-exam.html?subject=' + encodeURIComponent(e.target.value); };
+}
+
+async function intro() {
+  const x = subjects.find(y => y.s.id === sid);
+  if (!x) { chooser(); return; }
+  app.innerHTML = `<h2>امتحان ${esc(x.s.name)}</h2>
+    <div class="card" style="margin-top:12px"><ul class="clean" style="line-height:2"><li>${EXAM_SIZE} سؤالًا: 5 سهلة، و5 متوسطة، و5 صعبة (يُعاد التوزيع إن نقص مستوى).</li><li>الزمن ${EXAM_MINUTES} دقيقة، وينتهي الامتحان تلقائيًا عند انتهائه.</li><li>لا تظهر الإجابات الصحيحة إلا بعد التسليم.</li><li>أسئلة جديدة عشوائية في كل مرة. يُحفظ تقدمك على جهازك فقط.</li></ul>
+    <div class="row" style="gap:8px;margin-top:10px"><button class="btn" id="go">ابدأ الامتحان</button><a class="btn ghost" href="subject.html?subject=${esc(sid)}">رجوع للمادة</a></div><p class="muted small" id="msg" style="margin-top:8px"></p></div>`;
+  document.getElementById('go').onclick = async () => {
+    const msg = document.getElementById('msg'); msg.textContent = 'يُجهَّز الامتحان…';
+    let data; try { data = (await getSubjectQuizzes(sid)).quizzes; } catch { data = null; }
+    const qs = [], seen = new Set();
+    for (const qz of data || []) for (const q of qz.questions || []) { const k = qz.id + '|' + q.id; if (seen.has(k)) continue; seen.add(k); qs.push({ ...q, quizId: qz.id }); }
+    const exam = buildExam(qs);
+    if (exam.length < 5) { msg.textContent = 'لا توجد أسئلة موضوعية كافية لهذه المادة بعد، أو تعذّر التحميل. جرّب مادة أخرى أو حاول لاحقًا.'; return; }
+    run(x.s, exam);
+  };
+}
+
+function run(subj, exam) {
+  const answers = new Array(exam.length).fill(null);
+  const endAt = Date.now() + EXAM_MINUTES * 60000;
+  let i = 0, finished = false;
+  const render = () => {
+    const q = exam[i];
+    const opts = q.type === 'tf' ? [['true', 'صح'], ['false', 'خطأ']] : (q.choices || []).map((c, k) => [String(k), c]);
+    app.innerHTML = `<div class="between"><h3>${esc(subj.name)}</h3><span class="chip warn" id="tm" aria-live="off">--:--</span></div>
+      <div class="sdots" role="group" aria-label="أسئلة الامتحان">${exam.map((_, k) => `<button type="button" data-g="${k}" class="${answers[k] != null ? 'done' : ''} ${k === i ? 'cur' : ''}" aria-label="السؤال ${k + 1}">${k + 1}</button>`).join('')}</div>
+      <div class="card sx"><div class="between"><span class="chip">${LEVELS[q._lvl]}</span><span class="muted small">السؤال ${i + 1} من ${exam.length}</span></div>
+        <div style="font-weight:700;font-size:17px;margin:10px 0 4px">${md(String(q.body))}</div>
+        ${opts.map(([k, c]) => `<button class="ch ${answers[i] === k ? 'sel' : ''}" data-k="${k}">${md(String(c))}</button>`).join('')}
+        <div class="row" style="gap:8px;margin-top:14px"><button class="btn sm ghost" id="pv" ${i === 0 ? 'disabled' : ''}>السابق</button>${i < exam.length - 1 ? '<button class="btn sm" id="nx">التالي</button>' : ''}<button class="btn sm teal" id="sub" style="margin-inline-start:auto">تسليم الامتحان</button></div></div>`;
+    app.querySelector('.sx').onclick = e => {
+      const ch = e.target.closest('.ch');
+      if (ch) { answers[i] = ch.dataset.k; render(); return; }
+      if (e.target.closest('#pv')) { i--; render(); } else if (e.target.closest('#nx')) { i++; render(); }
+      else if (e.target.closest('#sub')) {
+        const left = answers.filter(a => a == null).length;
+        if (!left || confirm(`بقي ${left} سؤالًا بلا إجابة. هل تريد التسليم؟`)) finish();
+      }
+    };
+    app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { i = +b.dataset.g; render(); });
+    tick(); refreshIcons();
+  };
+  const tick = () => { const el = document.getElementById('tm'); if (!el) return; const s = Math.max(0, Math.round((endAt - Date.now()) / 1000)); el.textContent = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+  const finish = () => {
+    if (finished) return; finished = true; clearInterval(timer);
+    const g = grade(exam, answers);
+    exam.forEach((q, k) => { if (answers[k] != null) { try { store.recordAttempt(q.quizId, q.id, isCorrect(q, answers[k]), answers[k]); } catch {} } });
+    try { localStorage.setItem(HK, JSON.stringify(addHistory(readHist(), { sid: subj.id, name: subj.name, score: g.score, total: g.total, date: new Date().toISOString().slice(0, 10) }))); } catch {}
+    const wrong = exam.map((q, k) => ({ q, k })).filter(({ q, k }) => !(answers[k] != null && isCorrect(q, answers[k])));
+    const ansText = q => q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : (q.choices || [])[q.answer];
+    const pickText = (q, a) => a == null ? 'لم تجب' : q.type === 'tf' ? (a === 'true' ? 'صح' : 'خطأ') : (q.choices || [])[Number(a)];
+    app.innerHTML = `<h2>نتيجة امتحان ${esc(subj.name)}</h2>
+      <div class="card" style="text-align:center;margin:12px 0"><div dir="ltr" style="font-size:42px;font-weight:800">${g.score} / ${g.total}</div><div class="muted">${g.pct}% ${g.pct >= 85 ? '· ممتاز' : g.pct >= 65 ? '· جيد' : '· تحتاج مراجعة'}</div></div>
+      <div class="card"><h3 style="margin-bottom:10px">حسب مستوى الصعوبة</h3>${[1, 2, 3].map(l => { const b = g.byLevel[l]; return b.n ? `<div style="margin-bottom:10px"><div class="between small"><span>${LEVELS[l]}</span><span>${b.ok} من ${b.n}</span></div><div class="lvbar"><i style="width:${b.ok * 100 / b.n}%"></i></div></div>` : ''; }).join('')}</div>
+      ${wrong.length ? `<h3 style="margin:16px 0 8px">الأسئلة التي أخطأت فيها أو تركتها (${wrong.length})</h3>${wrong.map(({ q, k }) => `<div class="card" style="margin-bottom:10px"><span class="chip small">${LEVELS[q._lvl]}</span><div style="font-weight:700;margin:6px 0">${md(String(q.body))}</div><p class="small" style="margin:0"><span class="chip warn">إجابتك</span> ${md(String(pickText(q, answers[k]) ?? ''))}</p><p class="small" style="margin:4px 0 0"><span class="chip ok">الصحيحة</span> ${md(String(ansText(q) ?? ''))}</p>${q.explain ? `<div class="explain" style="margin-top:8px">${md(String(q.explain))}</div>` : ''}</div>`).join('')}` : '<div class="card muted" style="text-align:center">أجبت عن كل الأسئلة بشكل صحيح. أحسنت!</div>'}
+      <div class="row" style="gap:8px;margin:16px 0;flex-wrap:wrap"><a class="btn" href="subject-exam.html?subject=${esc(subj.id)}">امتحان جديد في المادة</a><a class="btn ghost" href="review.html?tab=mistakes">سجل الأخطاء</a><a class="btn ghost" href="subject.html?subject=${esc(subj.id)}">رجوع للمادة</a></div>`;
+    refreshIcons(); window.scrollTo(0, 0);
+  };
+  timer = setInterval(() => { if (Date.now() >= endAt) finish(); else tick(); }, 1000);
+  render();
+}
+await intro();
+refreshIcons();
+</script>
+</body>
+</html>
