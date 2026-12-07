@@ -397678,6 +397678,783 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-medlab-qcx-practice",
+      "lessonId": "les-mlx-cv",
+      "topicId": "top-mlqcx-1",
+      "subjectId": "subj-medlab-qcx",
+      "title": "اختبار تدريبي شامل: ضبط الجودة: إحصاءات أساسية (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb930x01",
+          "type": "mcq",
+          "body": "متوسط 12 و18 و24:",
+          "choices": [
+            "12",
+            "54",
+            "18",
+            "24"
+          ],
+          "answer": 2,
+          "explain": "54 ÷ 3. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb930x02",
+          "type": "mcq",
+          "body": "مدى 30 و12 و25:",
+          "choices": [
+            "67",
+            "13",
+            "30",
+            "18"
+          ],
+          "answer": 3,
+          "explain": "30 − 12 كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb930x03",
+          "type": "mcq",
+          "body": "انحراف 3 ومتوسط 60:",
+          "choices": [
+            "20%",
+            "5%",
+            "1.8%",
+            "0.05%"
+          ],
+          "answer": 1,
+          "explain": "3 ÷ 60 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb930x04",
+          "type": "mcq",
+          "body": "مرفوض 4 من 80:",
+          "choices": [
+            "2%",
+            "20%",
+            "5%",
+            "4%"
+          ],
+          "answer": 2,
+          "explain": "4 ÷ 80 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb930x05",
+          "type": "tf",
+          "body": "CV يقارن التشتت النسبي.",
+          "answer": true,
+          "explain": "نسبة إلى المتوسط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb930x06",
+          "type": "written",
+          "body": "اشرح المتوسط والمدى.",
+          "modelAnswer": "مجموع؛ عدد؛ أكبر؛ أصغر",
+          "explain": "قسمة وطرح كما ورد في الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-physio-gaitx-practice",
+      "lessonId": "les-pgx2-pct",
+      "topicId": "top-pgx2-1",
+      "subjectId": "subj-physio-gaitx",
+      "title": "اختبار تدريبي شامل: المشي والتحسن: حساب (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb930x07",
+          "type": "mcq",
+          "body": "18 م في 12 ث:",
+          "choices": [
+            "0.67",
+            "1.5",
+            "216",
+            "30"
+          ],
+          "answer": 1,
+          "explain": "18 ÷ 12. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb930x08",
+          "type": "mcq",
+          "body": "24 خطوة لـ 12 م، طول الخطوة:",
+          "choices": [
+            "288",
+            "36",
+            "0.5",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "12 ÷ 24 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb930x09",
+          "type": "mcq",
+          "body": "من 50 إلى 60:",
+          "choices": [
+            "10%",
+            "120%",
+            "16.7%",
+            "20%"
+          ],
+          "answer": 3,
+          "explain": "10 ÷ 50 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb930x10",
+          "type": "mcq",
+          "body": "من 40 إلى 30:",
+          "choices": [
+            "75%",
+            "−25%",
+            "−10%",
+            "25%"
+          ],
+          "answer": 1,
+          "explain": "−10 ÷ 40 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb930x11",
+          "type": "tf",
+          "body": "النسبة وحدها لا تثبت فعالية تدخل.",
+          "answer": true,
+          "explain": "تحتاج سياقاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb930x12",
+          "type": "written",
+          "body": "اشرح نسبة التحسن.",
+          "modelAnswer": "فرق؛ قبل؛ مئة",
+          "explain": "الفرق على القيمة الأولى.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-bus-pricex-practice",
+      "lessonId": "les-prcx-disc",
+      "topicId": "top-prcx-1",
+      "subjectId": "subj-bus-pricex",
+      "title": "اختبار تدريبي شامل: التسعير: إضافة وهامش وخصم (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb930x13",
+          "type": "mcq",
+          "body": "تكلفة 40 وسعر 50 الإضافة:",
+          "choices": [
+            "20%",
+            "10%",
+            "25%",
+            "80%"
+          ],
+          "answer": 2,
+          "explain": "10 ÷ 40. أرقام افتراضية توضيحية.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb930x14",
+          "type": "mcq",
+          "body": "تكلفة 200 وإضافة 20%:",
+          "choices": [
+            "220",
+            "204",
+            "40",
+            "240"
+          ],
+          "answer": 3,
+          "explain": "200 × 1.2 كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb930x15",
+          "type": "mcq",
+          "body": "300 بخصم 20%:",
+          "choices": [
+            "320",
+            "240",
+            "60",
+            "280"
+          ],
+          "answer": 1,
+          "explain": "300 × 0.8 كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb930x16",
+          "type": "mcq",
+          "body": "خصمان 20% و10% على 100:",
+          "choices": [
+            "80",
+            "70",
+            "75",
+            "72"
+          ],
+          "answer": 3,
+          "explain": "0.8 × 0.9 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb930x17",
+          "type": "tf",
+          "body": "الهامش أساسه السعر والإضافة أساسها التكلفة.",
+          "answer": true,
+          "explain": "أساسان مختلفان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb930x18",
+          "type": "written",
+          "body": "اشرح الخصم المتتالي.",
+          "modelAnswer": "معامل؛ ضرب؛ نسبة",
+          "explain": "نضرب المعاملين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cpx-count",
+      "lessonId": "les-cpx-count",
+      "topicId": "top-cpx-1",
+      "subjectId": "subj-it-compx",
+      "title": "اختبار: عد الخطوات وتعقيد الخوارزميات",
+      "questions": [
+        {
+          "id": "qb931x11",
+          "type": "mcq",
+          "body": "حلقة على n عنصراً تنفذ نحو:",
+          "choices": [
+            "n²",
+            "n",
+            "1",
+            "log n"
+          ],
+          "answer": 1,
+          "explain": "عملية لكل عنصر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb931x12",
+          "type": "mcq",
+          "body": "حلقتان متداخلتان لـ n = 50:",
+          "choices": [
+            "100",
+            "50",
+            "2500",
+            "25"
+          ],
+          "answer": 2,
+          "explain": "50 × 50 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb931x13",
+          "type": "mcq",
+          "body": "n = 10 وحلقة واحدة بثلاث عمليات داخلها:",
+          "choices": [
+            "13",
+            "10",
+            "3",
+            "30"
+          ],
+          "answer": 3,
+          "explain": "10 × 3 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb931x14",
+          "type": "tf",
+          "body": "نقارن الخوارزميات بنمو العمليات.",
+          "answer": true,
+          "explain": "لا بجهاز معين كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb931x15",
+          "type": "tf",
+          "body": "n² تنمو أبطأ من n دائماً.",
+          "answer": false,
+          "explain": "تنمو أسرع كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb931x16",
+          "type": "mcq",
+          "body": "n = 20 حلقتان متداخلتان:",
+          "choices": [
+            "400",
+            "40",
+            "20",
+            "200"
+          ],
+          "answer": 0,
+          "explain": "20 × 20 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb931x17",
+          "type": "written",
+          "body": "اشرح التعقيد.",
+          "modelAnswer": "عمليات؛ n؛ حلقة؛ تداخل؛ نمو؛ 10000؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "عدد العمليات بدلالة n.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cpx-bin",
+      "lessonId": "les-cpx-bin",
+      "topicId": "top-cpx-1",
+      "subjectId": "subj-it-compx",
+      "title": "اختبار: البحث الثنائي مقابل الخطي",
+      "questions": [
+        {
+          "id": "qb931x21",
+          "type": "mcq",
+          "body": "البحث الثنائي يشترط:",
+          "choices": [
+            "بيانات كبيرة",
+            "بيانات مرتبة",
+            "ذاكرة",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "ترتيب كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb931x22",
+          "type": "mcq",
+          "body": "خطوات مجال 8:",
+          "choices": [
+            "8",
+            "4",
+            "3",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "2³ = 8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb931x23",
+          "type": "mcq",
+          "body": "خطوات مجال 32:",
+          "choices": [
+            "32",
+            "16",
+            "6",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "2⁵ = 32 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb931x24",
+          "type": "tf",
+          "body": "الثنائي يقسم المجال لنصفين.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb931x25",
+          "type": "tf",
+          "body": "الثنائي يصلح للبيانات غير المرتبة.",
+          "answer": false,
+          "explain": "يشترط الترتيب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb931x26",
+          "type": "mcq",
+          "body": "خطوات مجال 64:",
+          "choices": [
+            "6",
+            "64",
+            "32",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "2⁶ = 64 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb931x27",
+          "type": "written",
+          "body": "قارن الثنائي والخطي.",
+          "modelAnswer": "ترتيب؛ تنصيف؛ خطوات؛ لوغاريتم؛ فحص؛ 10؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "الثنائي أقل خطوات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prbx-basic",
+      "lessonId": "les-prbx-basic",
+      "topicId": "top-prbx-1",
+      "subjectId": "subj-ds-probx",
+      "title": "اختبار: الاحتمال الأساسي",
+      "questions": [
+        {
+          "id": "qb932x11",
+          "type": "mcq",
+          "body": "الاحتمال يقع بين:",
+          "choices": [
+            "1 و10",
+            "0 و1",
+            "−1 و0",
+            "5 و50"
+          ],
+          "answer": 1,
+          "explain": "حد كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb932x12",
+          "type": "mcq",
+          "body": "كيس 2 حمراء من 8:",
+          "choices": [
+            "0.75",
+            "2",
+            "0.25",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "2 ÷ 8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb932x13",
+          "type": "mcq",
+          "body": "احتمال المتمم لـ 0.4:",
+          "choices": [
+            "0.4",
+            "1.4",
+            "0",
+            "0.6"
+          ],
+          "answer": 3,
+          "explain": "1 − 0.4 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb932x14",
+          "type": "tf",
+          "body": "المتمم احتمال عدم الحدث.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb932x15",
+          "type": "tf",
+          "body": "احتمال حدث قد يساوي 1.5.",
+          "answer": false,
+          "explain": "لا يتجاوز 1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb932x16",
+          "type": "mcq",
+          "body": "نرد: احتمال عدد زوجي:",
+          "choices": [
+            "0.5",
+            "0.33",
+            "0.17",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "3 ÷ 6 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb932x17",
+          "type": "written",
+          "body": "اشرح الاحتمال الأساسي.",
+          "modelAnswer": "مناسب؛ ممكن؛ قسمة؛ متمم؛ واحد؛ 0.3؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "المناسب على الممكن.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prbx-ind",
+      "lessonId": "les-prbx-ind",
+      "topicId": "top-prbx-1",
+      "subjectId": "subj-ds-probx",
+      "title": "اختبار: الأحداث المستقلة والتوقع",
+      "questions": [
+        {
+          "id": "qb932x21",
+          "type": "mcq",
+          "body": "احتمال مستقلين معاً:",
+          "choices": [
+            "المجموع",
+            "حاصل الضرب",
+            "الفرق",
+            "القسمة"
+          ],
+          "answer": 1,
+          "explain": "قاعدة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb932x22",
+          "type": "mcq",
+          "body": "0.4 و0.5 مستقلين:",
+          "choices": [
+            "0.9",
+            "0.1",
+            "0.2",
+            "0.45"
+          ],
+          "answer": 2,
+          "explain": "0.4 × 0.5 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb932x23",
+          "type": "mcq",
+          "body": "توقع 6 باحتمال 0.5 و2 باحتمال 0.5:",
+          "choices": [
+            "8",
+            "12",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "3 + 1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb932x24",
+          "type": "tf",
+          "body": "القيمة المتوقعة متوسط موزون.",
+          "answer": true,
+          "explain": "بالاحتمالات كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb932x25",
+          "type": "tf",
+          "body": "التوقع يضمن نتيجة المرة الواحدة.",
+          "answer": false,
+          "explain": "لا يضمنها كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb932x26",
+          "type": "mcq",
+          "body": "0.1 و0.3 مستقلين:",
+          "choices": [
+            "0.03",
+            "0.4",
+            "0.13",
+            "0.2"
+          ],
+          "answer": 0,
+          "explain": "0.1 × 0.3 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb932x27",
+          "type": "written",
+          "body": "اشرح المستقلين والتوقع.",
+          "modelAnswer": "ضرب؛ احتمال؛ توقع؛ موزون؛ مستقل؛ 17؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "ضرب احتماليهما.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prx-prop",
+      "lessonId": "les-prx-prop",
+      "topicId": "top-prx-1",
+      "subjectId": "subj-pharm-ratiox",
+      "title": "اختبار: النسبة والتناسب",
+      "questions": [
+        {
+          "id": "qb933x11",
+          "type": "mcq",
+          "body": "التناسب هو:",
+          "choices": [
+            "جمع كميتين",
+            "مساواة نسبتين",
+            "طرح",
+            "ضرب فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb933x12",
+          "type": "mcq",
+          "body": "2 : 5 كما 4 : د:",
+          "choices": [
+            "8",
+            "2.5",
+            "10",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "5 × 4 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb933x13",
+          "type": "mcq",
+          "body": "1 : 4 لكمية 6، الثانية:",
+          "choices": [
+            "10",
+            "1.5",
+            "6",
+            "24"
+          ],
+          "answer": 3,
+          "explain": "4 × 6 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb933x14",
+          "type": "tf",
+          "body": "نستعمل التناسب لتغيير الكميات بنسبة ثابتة.",
+          "answer": true,
+          "explain": "تكبير وتصغير كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb933x15",
+          "type": "tf",
+          "body": "هذا الدرس يحدد جرعات.",
+          "answer": false,
+          "explain": "حساب عام كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb933x16",
+          "type": "mcq",
+          "body": "3 : 8 كما 9 : د:",
+          "choices": [
+            "24",
+            "27",
+            "3",
+            "72"
+          ],
+          "answer": 0,
+          "explain": "8 × 9 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb933x17",
+          "type": "written",
+          "body": "اشرح حل التناسب.",
+          "modelAnswer": "نسبة؛ تناسب؛ ضرب؛ قسمة؛ مجهول؛ 15؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "نضرب الطرفين ونقسم.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prx-pct",
+      "lessonId": "les-prx-pct",
+      "topicId": "top-prx-1",
+      "subjectId": "subj-pharm-ratiox",
+      "title": "اختبار: النسبة المئوية والتغير",
+      "questions": [
+        {
+          "id": "qb933x21",
+          "type": "mcq",
+          "body": "18 من 24:",
+          "choices": [
+            "18%",
+            "75%",
+            "133%",
+            "25%"
+          ],
+          "answer": 1,
+          "explain": "18 ÷ 24 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb933x22",
+          "type": "mcq",
+          "body": "من 50 إلى 60:",
+          "choices": [
+            "10%",
+            "16.7%",
+            "20%",
+            "120%"
+          ],
+          "answer": 2,
+          "explain": "10 ÷ 50 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb933x23",
+          "type": "mcq",
+          "body": "100 بعد زيادة 10%:",
+          "choices": [
+            "10",
+            "90",
+            "101",
+            "110"
+          ],
+          "answer": 3,
+          "explain": "100 × 1.1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb933x24",
+          "type": "tf",
+          "body": "النسبة المئوية = الجزء ÷ الكل × 100.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb933x25",
+          "type": "tf",
+          "body": "زيادة 20% ثم نقص 20% تعيد القيمة الأصلية.",
+          "answer": false,
+          "explain": "تعطي 96 من 100 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb933x26",
+          "type": "mcq",
+          "body": "من 200 إلى 150:",
+          "choices": [
+            "−25%",
+            "25%",
+            "−33%",
+            "75%"
+          ],
+          "answer": 0,
+          "explain": "−50 ÷ 200 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb933x27",
+          "type": "written",
+          "body": "اشرح التغير المئوي.",
+          "modelAnswer": "جديد؛ قديم؛ فرق؛ مئة؛ أساس؛ 96؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "الفرق على القديم.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
