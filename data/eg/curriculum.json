@@ -64387,6 +64387,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-mn-mf1",
+                      "title": "Functions of a real variable: definition, domain, range and transformations of curves",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "A function of a real variable is a correspondence that assigns to each real number x of a starting set at most one real number y: we write y = f(x); the uniqueness requirement is the criterion of the vertical line test on a graph: a curve represents a function only if no vertical line cuts it more than once. The domain of definition is the set of values of x for which f(x) exists; to find it we exclude whatever makes the computation impossible: values that zero a denominator, values that make the content of a square root negative, values that make the argument of a logarithm zero or negative; the range, or set of values, is the set of y actually reached, often read from the graph or obtained by analysing the expression. The standard functions form the basic repertoire: the linear function f(x) = ax + b, a straight line of slope a; the quadratic function f(x) = ax^2 + bx + c, a parabola opening upward if a is positive, downward otherwise, whose vertex has x-coordinate -b/(2a); the absolute value function |x| in a V shape; the reciprocal function 1/x, a hyperbola asymptotic to the axes; the square root, defined only for x positive or zero; cubic functions x^3 and polynomial functions. Transformations of curves allow fast sketching from a parent function: f(x) + k translates the curve by k upward; f(x + h) translates it by h to the left, watch the sign; a f(x) stretches it vertically if a > 1, compresses it if 0 < a < 1, and reflects it in the x-axis if a is negative; f(-x) reflects it in the y-axis. Parity simplifies the study: a function is even if f(-x) = f(x), its curve symmetric about the y-axis, like x^2; it is odd if f(-x) = -f(x), its curve symmetric about the origin, like x^3; checking parity before sketching halves the work. Monotonicity describes the sense of variation: a function is increasing on an interval if y grows when x grows, decreasing if y falls; on the graph we read the intervals of increase and decrease and the local extrema; the sign of the slope corresponds. Graphical reading is an exam skill: finding f(a) on the curve, solving f(x) = k graphically by reading the x-coordinates of the intersections with the horizontal line y = k, and determining the sign of f(x) according to the intervals where the curve is above or below the x-axis. Typical errors: forgetting the forbidden values of the domain; confusing f(x + h) with a translation to the right; announcing parity without checking it; reading images for pre-images. Method: determine the domain, test parity, draw the table of variations, mark the remarkable points, then sketch. Practice: study f(x) = x^2 - 4x + 3: domain, vertex, intersections with the axes, variations, then deduce the translations linking it to x^2.",
+                      "points": [
+                        "Function: to each x at most one y; vertical line test; domain found by excluding zero denominators and negative radicands.",
+                        "Transformations: f(x) + k vertical, f(x + h) horizontal to the left, a f(x) stretch and reflection, f(-x) y-symmetry.",
+                        "Parity: even if f(-x) = f(x), odd if f(-x) = -f(x); monotonicity read from the table of variations and the slope."
+                      ],
+                      "terms": [
+                        {
+                          "t": "domain of definition",
+                          "d": "the set of values of x for which f(x) exists"
+                        },
+                        {
+                          "t": "even function",
+                          "d": "a function with f(-x) = f(x), symmetric about the y-axis"
+                        },
+                        {
+                          "t": "monotonicity",
+                          "d": "the sense of variation of a function: increasing or decreasing on an interval"
+                        }
+                      ],
+                      "examples": [
+                        "For f(x) = 1/(x - 2), the domain is all real numbers except 2, the value that zeros the denominator."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -64464,6 +64497,39 @@
                       ],
                       "examples": [
                         "log base 10 of 1000 is 3, so a sound of 30 decibels above a reference is 1000 times the reference intensity."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-mn-mf2",
+                      "title": "Exponents and logarithms: laws, equations and applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The laws of exponents organize every power calculation: a^m x a^n = a^(m+n) ; a^m / a^n = a^(m-n) ; (a^m)^n = a^(mn) ; (ab)^n = a^n b^n ; a^0 = 1 for nonzero a ; a^(-n) = 1/a^n ; and fractional exponents link powers and roots: a^(1/n) is the n-th root of a, and a^(m/n) is the n-th root of a^m ; these laws require positive bases for real exponents. The logarithm is the inverse exponent: log_a(b) = c means a^c = b; the base-10 logarithm is written log, the natural logarithm, of base e about 2.718, is written ln; immediate consequences: log(1) = 0 because a^0 = 1, log_a(a) = 1 because a^1 = a, and the logarithm exists only for strictly positive numbers. The laws of logarithms transform operations: log(xy) = log(x) + log(y), the product becomes a sum; log(x/y) = log(x) - log(y), the quotient becomes a difference; log(x^n) = n log(x), the power comes down as a factor; it is this last law that solves exponential equations: for 3^x = 20, take the logarithm of both sides: x log(3) = log(20), so x = log(20)/log(3); the change of base formula log_a(b) = log(b)/log(a) connects all bases. Logarithmic equations require checking the solutions: the argument of a logarithm must stay strictly positive, so a solution that zeros or negates an argument is rejected; equations with sums of logarithms are reduced to a single logarithm by the laws, then to the exponential to free the argument. Applications are everywhere: exponential growth models what increases in constant proportion: populations, compound interest with the formula A = P(1 + r)^n, the spread of information; exponential decay models radioactive disintegration, cooling, depreciation; doubling time and half-life are computed by logarithms: to find when a quantity doubles, solve (1 + r)^n = 2, so n = log(2)/log(1 + r); logarithmic scales, pH in chemistry, Richter for earthquakes, decibels for sound, compress enormous ratios into manageable numbers. Typical errors: writing log(x + y) = log(x) + log(y), which is false; forgetting the positivity condition; believing a^0 = 0; mixing the laws of exponents and of logarithms. Method: check the base and the domain, apply the laws one by one, switch to the exponential or the logarithm to change worlds, verify the solutions. Practice: solve 2^x = 10 and log_2(x) + log_2(x - 2) = 3 while checking the domain.",
+                      "points": [
+                        "Laws of exponents: product -> sum of exponents, quotient -> difference, power of power -> product; a^0 = 1.",
+                        "log_a(b) = c <=> a^c = b ; log(xy) = log x + log y ; log(x^n) = n log x ; change of base log(b)/log(a).",
+                        "Exponential equations by logarithms; applications: compound interest, half-life, doubling time n = log 2 / log(1+r)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "logarithm",
+                          "d": "the exponent to which the base must be raised to obtain the number"
+                        },
+                        {
+                          "t": "exponential growth",
+                          "d": "evolution in constant proportion, modeled by a^x"
+                        },
+                        {
+                          "t": "half-life",
+                          "d": "the time for a decaying quantity to be reduced by half"
+                        }
+                      ],
+                      "examples": [
+                        "2^x = 10 gives x = log(10)/log(2) about 3.32; the logarithm turns the unknown exponent into ordinary arithmetic."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -64551,6 +64617,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-mn-mf3",
+                      "title": "Limits: concept, computation, indeterminate forms and continuity",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The limit describes the behaviour of a function as the variable approaches a value, without requiring the function to be defined there: we say f(x) tends to L as x tends to a if the values of f(x) come as close as we want to L whenever x is close enough to a; the intuitive idea precedes the computation: follow the curve toward the point and read where it arrives, even if the point itself is missing. The algebraic rules of computation pass through the operations: the limit of a sum is the sum of the limits, that of a product the product of the limits, that of a quotient the quotient of the limits if the limit of the denominator is not zero; for polynomials and the usual continuous functions, the limit at a is simply f(a), direct substitution, which settles most cases at once. Indeterminate forms require preparatory work: 0/0, infinity/infinity, 0 x infinity, infinity - infinity; facing 0/0 we conclude nothing directly: we factor and cancel the common vanishing factor, like (x^2 - 1)/(x - 1) = x + 1 for x different from 1, whose limit at 1 is 2; for quotients with roots we multiply by the conjugate; the rule is always: lift the indetermination before substituting. Limits at infinity are read from the dominant terms: for a polynomial, the limit is that of its highest-degree term; for a rational fraction, the ratio of the dominant terms decides: if the degrees are equal, the limit is the ratio of the leading coefficients; if the numerator dominates, the limit is infinite; if the denominator dominates, the limit is zero; infinite limits and limits at infinity combine in reading the asymptotes. Asymptotes translate limits into geometry: a vertical asymptote x = a appears when the function blows up near a, often a root of the denominator; a horizontal asymptote y = L appears when f(x) tends to L at infinity; the oblique asymptote extends the idea for degrees differing by one. Continuity assembles the notion: a function is continuous at a if f(a) exists, if the limit at a exists, and if the two are equal; graphically the curve is drawn without lifting the pencil; a function undefined at a, or whose limit differs from f(a), presents a discontinuity; the usual functions, polynomials, exponentials, sine and cosine, are continuous on their domains. Typical errors: substituting into 0/0 and concluding; confusing the value of the function with the limit; forgetting the dominant term at infinity; announcing a horizontal asymptote without computing the limit. Method: try direct substitution; if indeterminate, factor or conjugate then substitute; at infinity, keep the dominant terms; conclude on the asymptotes. Practice: compute the limits of (x^2 - 9)/(x - 3) at 3, of (3x^2 + x)/(x^2 - 5) at infinity, and determine the asymptotes of (2x + 1)/(x - 1).",
+                      "points": [
+                        "Limit: the value approached by f(x) as x approaches a, even if f(a) does not exist; direct substitution for continuous functions.",
+                        "Indeterminate forms 0/0 and infinity/infinity: factor, cancel or conjugate before substituting.",
+                        "At infinity, the dominant terms rule; vertical and horizontal asymptotes; continuity = limit equal to the value."
+                      ],
+                      "terms": [
+                        {
+                          "t": "limit",
+                          "d": "the value f(x) comes arbitrarily close to as x tends to a"
+                        },
+                        {
+                          "t": "indeterminate form",
+                          "d": "an expression like 0/0 requiring transformation before computing the limit"
+                        },
+                        {
+                          "t": "continuity",
+                          "d": "the property of a function whose limit at a exists and equals f(a)"
+                        }
+                      ],
+                      "examples": [
+                        "(x^2 - 9)/(x - 3) simplifies to x + 3 for x different from 3, so the limit at 3 is 6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -64628,6 +64727,39 @@
                       ],
                       "examples": [
                         "Triangle with b = 3, c = 4 and A = 60 degrees: a^2 = 9 + 16 - 24 times 0.5 = 13, so a is the square root of 13."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-mn-mf4",
+                      "title": "The sine rule and the cosine rule: solving general triangles",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Right-triangle trigonometry is no longer enough for general triangles; two rules take over and solve any triangle as soon as three elements are known, including at least one side; we denote a, b, c the sides opposite the angles A, B, C respectively. The cosine rule generalizes Pythagoras: a^2 = b^2 + c^2 - 2bc cos(A); when A is right, cos(A) = 0 and we recover a^2 = b^2 + c^2; it is used in two situations: knowing the three sides and seeking an angle, by isolating the cosine: cos(A) = (b^2 + c^2 - a^2)/(2bc); or knowing two sides and the included angle and seeking the opposite side; the sign of the cosine reveals the nature of the angle: negative beyond 90 degrees, the triangle is obtuse. The sine rule puts sides and angles in proportion: a/sin(A) = b/sin(B) = c/sin(C) = 2R, where R is the radius of the circumscribed circle; it is used when we know one side and two angles, or two sides and a non-included angle; in this last case the ambiguous case appears: two angles can have the same sine, an acute and a supplementary obtuse, so two triangles can sometimes answer the data; compatibility with the angle sum, 180 degrees, must be checked before concluding. The solving strategy is summarized as follows: three sides given, cosine rule for the largest angle then sine rule; two sides and the included angle, cosine rule for the third side then sine rule; one side and two angles, the third angle from the 180-degree sum then the sine rule everywhere; two sides and a non-included angle, sine rule with vigilance on the ambiguous case. The area of the triangle is also computed trigonometrically: Area = (1/2) bc sin(A), half the product of two sides by the sine of the included angle, a precious formula when the height is not accessible; it directly links the two rules to the geometry of the terrain. Practical applications are classic and concrete: measuring the height of an inaccessible building or tower from two angles of elevation taken at two known points; computing the distance between two points separated by an obstacle by sighting from a third point; navigation and surveying rest entirely on this triangulation. Typical errors: mixing sides and angles not opposite; forgetting the ambiguous case; using Pythagoras outside the right triangle; confusing degrees and radians on the calculator; rounding sines too early. Method: note the data, choose the rule according to the configuration, compute, verify the angle sum and the order of sides facing angles. Practice: a triangle has b = 8, c = 5, A = 60 degrees; find a by the cosine rule, then the other angles, and the area.",
+                      "points": [
+                        "Cosine rule: a^2 = b^2 + c^2 - 2bc cos(A); generalizes Pythagoras; for three sides or two sides and the included angle.",
+                        "Sine rule: a/sin(A) = b/sin(B) = c/sin(C) = 2R; for one side and two angles; watch the ambiguous case.",
+                        "Area = (1/2) bc sin(A); applications: inaccessible heights, distances across an obstacle, triangulation."
+                      ],
+                      "terms": [
+                        {
+                          "t": "cosine rule",
+                          "d": "the relation a^2 = b^2 + c^2 - 2bc cos(A) valid in every triangle"
+                        },
+                        {
+                          "t": "sine rule",
+                          "d": "the proportion a/sin(A) = b/sin(B) = c/sin(C) = 2R in every triangle"
+                        },
+                        {
+                          "t": "ambiguous case",
+                          "d": "the possibility of two triangles for two sides and a non-included angle"
+                        }
+                      ],
+                      "examples": [
+                        "With b = 8, c = 5, A = 60 degrees: a^2 = 64 + 25 - 80 x 0.5 = 49, so a = 7."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

@@ -344545,6 +344545,394 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-mn-mf1-e407",
+      "lessonId": "eg-les-g11-mn-mf1",
+      "topicId": "eg-top-g11-mn-u1",
+      "subjectId": "eg-subj-g11-pmath-en",
+      "title": "اختبار: Functions of a real variable: definition, domain, range and transformations of curves",
+      "questions": [
+        {
+          "id": "e407-mf1q1",
+          "type": "mcq",
+          "body": "The domain of f(x) = sqrt(x - 3) is :",
+          "choices": [
+            "x <= 3",
+            "all real numbers",
+            "x > 0",
+            "x >= 3"
+          ],
+          "answer": 3,
+          "explain": "domain كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf1q2",
+          "type": "mcq",
+          "body": "f(x + 2) translates the curve of f :",
+          "choices": [
+            "2 units to the left",
+            "2 upward",
+            "2 downward",
+            "2 to the right"
+          ],
+          "answer": 0,
+          "explain": "translations.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf1q3",
+          "type": "mcq",
+          "body": "An even function has a curve symmetric about :",
+          "choices": [
+            "the y-axis",
+            "the origin",
+            "the x-axis",
+            "the line y = x"
+          ],
+          "answer": 0,
+          "explain": "parity كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf1q4",
+          "type": "mcq",
+          "body": "The vertex of the parabola ax^2 + bx + c has x-coordinate :",
+          "choices": [
+            "a/2",
+            "b/(2a)",
+            "-b/(2a)",
+            "-c/b"
+          ],
+          "answer": 2,
+          "explain": "quadratic كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf1q5",
+          "type": "tf",
+          "body": "An odd function satisfies f(-x) = -f(x).",
+          "answer": true,
+          "explain": "parity كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf1q6",
+          "type": "tf",
+          "body": "Every curve in the plane represents a function.",
+          "answer": false,
+          "explain": "Only curves passing the vertical line test represent functions.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf1q7",
+          "type": "written",
+          "body": "Determine the domain of f(x) = sqrt(x + 1)/(x - 4).",
+          "modelAnswer": "We need x + 1 >= 0, so x >= -1, and x - 4 different from 0, so x different from 4; the domain is [-1, 4) union (4, infinity).",
+          "explain": "domain calculation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf1q8",
+          "type": "written",
+          "body": "Explain how to obtain the curve of g(x) = (x - 3)^2 + 2 from that of x^2.",
+          "modelAnswer": "Translate the parent parabola 3 units to the right, because the argument is x - 3, then 2 units upward; the vertex moves from (0, 0) to (3, 2).",
+          "explain": "transformations.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mn-mf2-e407",
+      "lessonId": "eg-les-g11-mn-mf2",
+      "topicId": "eg-top-g11-mn-u2",
+      "subjectId": "eg-subj-g11-pmath-en",
+      "title": "اختبار: Exponents and logarithms: laws, equations and applications",
+      "questions": [
+        {
+          "id": "e407-mf2q1",
+          "type": "mcq",
+          "body": "a^m x a^n equals :",
+          "choices": [
+            "a^(mn)",
+            "a^(m+n)",
+            "a^(m-n)",
+            "2a^(mn)"
+          ],
+          "answer": 1,
+          "explain": "laws of exponents.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf2q2",
+          "type": "mcq",
+          "body": "log(1) equals :",
+          "choices": [
+            "10",
+            "undefined",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "logarithms كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf2q3",
+          "type": "mcq",
+          "body": "log(x^n) equals :",
+          "choices": [
+            "n + log x",
+            "(log x)^n",
+            "n log(x)",
+            "log(nx)"
+          ],
+          "answer": 2,
+          "explain": "power law كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf2q4",
+          "type": "mcq",
+          "body": "To solve 5^x = 12 we use :",
+          "choices": [
+            "logarithms: x = log(12)/log(5)",
+            "the square root",
+            "factoring",
+            "simple division"
+          ],
+          "answer": 0,
+          "explain": "exponential equations.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf2q5",
+          "type": "tf",
+          "body": "The logarithm of a negative number does not exist in the reals.",
+          "answer": true,
+          "explain": "domain كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf2q6",
+          "type": "tf",
+          "body": "log(x + y) = log(x) + log(y) for all positive values.",
+          "answer": false,
+          "explain": "The law concerns the product: log(xy) = log(x) + log(y), not the sum.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf2q7",
+          "type": "written",
+          "body": "Solve 3^x = 20 detailing the steps.",
+          "modelAnswer": "Take the logarithm of both sides: x log(3) = log(20); so x = log(20)/log(3) about 2.73; check: 3^2.73 is about 20.",
+          "explain": "solving كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf2q8",
+          "type": "written",
+          "body": "A capital doubles according to (1.05)^n: find the doubling time.",
+          "modelAnswer": "Solve (1.05)^n = 2: n = log(2)/log(1.05) about 14.2 years; compound interest at 5% doubles the capital in a little over 14 years.",
+          "explain": "application.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mn-mf3-e407",
+      "lessonId": "eg-les-g11-mn-mf3",
+      "topicId": "eg-top-g11-mn-u3",
+      "subjectId": "eg-subj-g11-pmath-en",
+      "title": "اختبار: Limits: concept, computation, indeterminate forms and continuity",
+      "questions": [
+        {
+          "id": "e407-mf3q1",
+          "type": "mcq",
+          "body": "For a polynomial, the limit at a is obtained by :",
+          "choices": [
+            "the conjugate",
+            "the derivative",
+            "always factoring",
+            "direct substitution"
+          ],
+          "answer": 3,
+          "explain": "substitution.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf3q2",
+          "type": "mcq",
+          "body": "Facing the form 0/0 we must :",
+          "choices": [
+            "conclude 0",
+            "factor and cancel first",
+            "conclude 1",
+            "conclude infinity"
+          ],
+          "answer": 1,
+          "explain": "indetermination.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf3q3",
+          "type": "mcq",
+          "body": "The limit at infinity of a rational fraction depends on :",
+          "choices": [
+            "the sign of x",
+            "the constant term",
+            "the dominant terms",
+            "the roots"
+          ],
+          "answer": 2,
+          "explain": "dominant terms.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf3q4",
+          "type": "mcq",
+          "body": "A function is continuous at a if :",
+          "choices": [
+            "the limit at a exists and equals f(a)",
+            "f is positive",
+            "the curve is straight",
+            "f(a) exists only"
+          ],
+          "answer": 0,
+          "explain": "continuity كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf3q5",
+          "type": "tf",
+          "body": "A horizontal asymptote y = L means f(x) tends to L at infinity.",
+          "answer": true,
+          "explain": "asymptotes كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf3q6",
+          "type": "tf",
+          "body": "If f(2) does not exist, the limit of f at 2 does not exist either.",
+          "answer": false,
+          "explain": "The limit concerns the approach, not the value: a function can have a limit where it is not defined.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf3q7",
+          "type": "written",
+          "body": "Compute the limit of (x^2 - 9)/(x - 3) as x tends to 3.",
+          "modelAnswer": "Direct substitution: 0/0 indeterminate; factor: (x - 3)(x + 3)/(x - 3) = x + 3 for x different from 3; the limit is therefore 6.",
+          "explain": "computation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf3q8",
+          "type": "written",
+          "body": "Determine the limit of (3x^2 + x)/(x^2 - 5) as x tends to infinity.",
+          "modelAnswer": "Keep the dominant terms: 3x^2/x^2 = 3; equal degrees, the limit is the ratio of the leading coefficients, 3; the line y = 3 is a horizontal asymptote.",
+          "explain": "limit at infinity.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mn-mf4-e407",
+      "lessonId": "eg-les-g11-mn-mf4",
+      "topicId": "eg-top-g11-mn-u4",
+      "subjectId": "eg-subj-g11-pmath-en",
+      "title": "اختبار: The sine rule and the cosine rule: solving general triangles",
+      "questions": [
+        {
+          "id": "e407-mf4q1",
+          "type": "mcq",
+          "body": "The cosine rule reads :",
+          "choices": [
+            "a^2 = b^2 - c^2",
+            "a^2 = b^2 + c^2 - 2bc cos(A)",
+            "a = b cos(C)",
+            "a^2 = b^2 + c^2"
+          ],
+          "answer": 1,
+          "explain": "cosine rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf4q2",
+          "type": "mcq",
+          "body": "To find an angle from the three sides we use :",
+          "choices": [
+            "the sine rule",
+            "the cosine rule",
+            "Thales",
+            "Pythagoras"
+          ],
+          "answer": 1,
+          "explain": "choosing the rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf4q3",
+          "type": "mcq",
+          "body": "The ambiguous case appears with :",
+          "choices": [
+            "a right angle",
+            "three angles",
+            "three sides",
+            "two sides and a non-included angle"
+          ],
+          "answer": 3,
+          "explain": "ambiguous case.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf4q4",
+          "type": "mcq",
+          "body": "The area of a triangle from two sides and the included angle is :",
+          "choices": [
+            "abc",
+            "bc sin(A)",
+            "(1/2) bc cos(A)",
+            "(1/2) bc sin(A)"
+          ],
+          "answer": 3,
+          "explain": "area كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf4q5",
+          "type": "tf",
+          "body": "If A = 90 degrees, the cosine rule gives back Pythagoras' theorem.",
+          "answer": true,
+          "explain": "particular case.",
+          "difficulty": 1
+        },
+        {
+          "id": "e407-mf4q6",
+          "type": "tf",
+          "body": "Pythagoras can always be applied in any triangle.",
+          "answer": false,
+          "explain": "Pythagoras requires a right angle; general triangles need the cosine or sine rule.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf4q7",
+          "type": "written",
+          "body": "A triangle has b = 8, c = 5, A = 60 degrees: compute a.",
+          "modelAnswer": "a^2 = b^2 + c^2 - 2bc cos(A) = 64 + 25 - 2 x 8 x 5 x 0.5 = 49; so a = 7.",
+          "explain": "computation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e407-mf4q8",
+          "type": "written",
+          "body": "Explain why two sides and a non-included angle can give two triangles.",
+          "modelAnswer": "One sine corresponds to two supplementary angles, one acute and one obtuse; the sine rule can therefore provide two possible values for the sought angle, and if both are compatible with the angle sum, two distinct triangles answer the data.",
+          "explain": "ambiguous case.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
