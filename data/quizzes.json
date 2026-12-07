@@ -418509,6 +418509,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-gfxx2-res",
+      "lessonId": "les-gfxx2-res",
+      "topicId": "top-gfx-adv2",
+      "subjectId": "subj-cs-graphics",
+      "title": "اختبار: الدقة وحجم الصورة غير المضغوطة",
+      "questions": [
+        {
+          "id": "gfxx2660-res-1",
+          "type": "mcq",
+          "body": "800 × 600 =",
+          "choices": [
+            "480000",
+            "140000",
+            "48000",
+            "1400000"
+          ],
+          "answer": 0,
+          "explain": "بيكسلات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-res-2",
+          "type": "mcq",
+          "body": "480000 × 3 =",
+          "choices": [
+            "1440",
+            "1440000",
+            "480003",
+            "160000"
+          ],
+          "answer": 1,
+          "explain": "بايتات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-res-3",
+          "type": "mcq",
+          "body": "2^8 =",
+          "choices": [
+            "16",
+            "64",
+            "256",
+            "128"
+          ],
+          "answer": 2,
+          "explain": "مستويات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-res-4",
+          "type": "mcq",
+          "body": "عمق 24 بت يعني بايتات للبيكسل:",
+          "choices": [
+            "1",
+            "2",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "24÷8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-res-5",
+          "type": "mcq",
+          "body": "الصورة النقطية تتكون من:",
+          "choices": [
+            "بيكسلات",
+            "معادلات فقط",
+            "أصوات",
+            "نصوص"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-res-6",
+          "type": "tf",
+          "body": "عدد البيكسلات = العرض × الارتفاع.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-res-7",
+          "type": "tf",
+          "body": "الصورة المتجهة تتكون من بيكسلات فقط.",
+          "answer": false,
+          "explain": "تتكون من أشكال رياضية.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-res-8",
+          "type": "tf",
+          "body": "عمق اللون 24 بت يساوي 3 بايتات.",
+          "answer": true,
+          "explain": "24÷8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-res-9",
+          "type": "tf",
+          "body": "الضغط يزيد الحجم دائمًا.",
+          "answer": false,
+          "explain": "يقلله. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gfxx2-color",
+      "lessonId": "les-gfxx2-color",
+      "topicId": "top-gfx-adv2",
+      "subjectId": "subj-cs-graphics",
+      "title": "اختبار: نماذج الألوان RGB وCMYK وHSV",
+      "questions": [
+        {
+          "id": "gfxx2660-color-1",
+          "type": "mcq",
+          "body": "FF بالعشري =",
+          "choices": [
+            "256",
+            "255",
+            "15",
+            "240"
+          ],
+          "answer": 1,
+          "explain": "15×16+15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-color-2",
+          "type": "mcq",
+          "body": "(100+150+200)/3 =",
+          "choices": [
+            "450",
+            "100",
+            "150",
+            "200"
+          ],
+          "answer": 2,
+          "explain": "متوسط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-color-3",
+          "type": "mcq",
+          "body": "الشاشات تستعمل:",
+          "choices": [
+            "CMYK فقط",
+            "طباعة بالحبر",
+            "لا شيء",
+            "RGB"
+          ],
+          "answer": 3,
+          "explain": "ضوء. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-color-4",
+          "type": "mcq",
+          "body": "الأبيض في RGB:",
+          "choices": [
+            "255,255,255",
+            "0,0,0",
+            "255,0,0",
+            "0,255,0"
+          ],
+          "answer": 0,
+          "explain": "كل القنوات.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-color-5",
+          "type": "mcq",
+          "body": "الطباعة تستعمل:",
+          "choices": [
+            "RGB فقط",
+            "CMYK",
+            "HSV فقط",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "حبر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-color-6",
+          "type": "tf",
+          "body": "RGB نموذج إضافي يعتمد على الضوء.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-color-7",
+          "type": "tf",
+          "body": "الأسود في RGB هو 255,255,255.",
+          "answer": false,
+          "explain": "0,0,0. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-color-8",
+          "type": "tf",
+          "body": "CMYK مستعمل في الطباعة.",
+          "answer": true,
+          "explain": "حبر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-color-9",
+          "type": "tf",
+          "body": "HSV يعني حجم الصورة.",
+          "answer": false,
+          "explain": "صبغة وإشباع وقيمة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gfxx2-raster",
+      "lessonId": "les-gfxx2-raster",
+      "topicId": "top-gfx-adv2",
+      "subjectId": "subj-cs-graphics",
+      "title": "اختبار: خط أنابيب الرسومات والتحويل إلى بيكسلات",
+      "questions": [
+        {
+          "id": "gfxx2660-raster-1",
+          "type": "mcq",
+          "body": "60 × 10 =",
+          "choices": [
+            "70",
+            "6",
+            "600",
+            "160"
+          ],
+          "answer": 2,
+          "explain": "إطارات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-raster-2",
+          "type": "mcq",
+          "body": "12 × 3 =",
+          "choices": [
+            "15",
+            "9",
+            "24",
+            "36"
+          ],
+          "answer": 3,
+          "explain": "رؤوس. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-raster-3",
+          "type": "mcq",
+          "body": "اختبار العمق يخفي:",
+          "choices": [
+            "الأجسام الخلفية",
+            "الألوان",
+            "الصوت",
+            "النص"
+          ],
+          "answer": 0,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-raster-4",
+          "type": "mcq",
+          "body": "المضلع الأساسي في الرسومات:",
+          "choices": [
+            "الدائرة فقط",
+            "المثلث",
+            "الخط فقط",
+            "النجمة"
+          ],
+          "answer": 1,
+          "explain": "بسيط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-raster-5",
+          "type": "mcq",
+          "body": "المظلل (shader) هو:",
+          "choices": [
+            "شاشة",
+            "كابل",
+            "برنامج يلون",
+            "قرص"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-raster-6",
+          "type": "tf",
+          "body": "rasterization تحول الأشكال إلى بيكسلات.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-raster-7",
+          "type": "tf",
+          "body": "المثلث معقد ولا يستعمل.",
+          "answer": false,
+          "explain": "هو الأبسط.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-raster-8",
+          "type": "tf",
+          "body": "اختبار العمق يحدد ما يظهر أمام غيره.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-raster-9",
+          "type": "tf",
+          "body": "60 إطارًا في الثانية يعني إطارًا واحدًا كل ثانية.",
+          "answer": false,
+          "explain": "60 كل ثانية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gfxx2-light",
+      "lessonId": "les-gfxx2-light",
+      "topicId": "top-gfx-adv2",
+      "subjectId": "subj-cs-graphics",
+      "title": "اختبار: الإضاءة والتظليل",
+      "questions": [
+        {
+          "id": "gfxx2660-light-1",
+          "type": "mcq",
+          "body": "200 × cos60° =",
+          "choices": [
+            "200",
+            "0",
+            "173",
+            "100"
+          ],
+          "answer": 3,
+          "explain": "0.5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-light-2",
+          "type": "mcq",
+          "body": "cos90° =",
+          "choices": [
+            "0",
+            "1",
+            "0.5",
+            "-1"
+          ],
+          "answer": 0,
+          "explain": "صفر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-light-3",
+          "type": "mcq",
+          "body": "cos0° =",
+          "choices": [
+            "0",
+            "1",
+            "0.5",
+            "90"
+          ],
+          "answer": 1,
+          "explain": "واحد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-light-4",
+          "type": "mcq",
+          "body": "الضوء العمودي يعطي انتشارًا:",
+          "choices": [
+            "أضعف",
+            "صفرًا",
+            "أقوى",
+            "عشوائيًا"
+          ],
+          "answer": 2,
+          "explain": "cos=1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-light-5",
+          "type": "mcq",
+          "body": "البقعة المضيئة تأتي من:",
+          "choices": [
+            "المحيطي",
+            "المنتشر فقط",
+            "الظل",
+            "اللامع"
+          ],
+          "answer": 3,
+          "explain": "مكون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-light-6",
+          "type": "tf",
+          "body": "الضوء المحيطي ثابت وعام.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-light-7",
+          "type": "tf",
+          "body": "الانتشار لا يتأثر بالزاوية.",
+          "answer": false,
+          "explain": "يتأثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-light-8",
+          "type": "tf",
+          "body": "زاوية 90 درجة تعطي انتشارًا صفرًا.",
+          "answer": true,
+          "explain": "cos=0. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-light-9",
+          "type": "tf",
+          "body": "اللامع هو الظل.",
+          "answer": false,
+          "explain": "بقعة مضيئة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gfxx2-proj",
+      "lessonId": "les-gfxx2-proj",
+      "topicId": "top-gfx-adv2",
+      "subjectId": "subj-cs-graphics",
+      "title": "اختبار: المصفوفات والإسقاط من ثلاثي الأبعاد إلى الشاشة",
+      "questions": [
+        {
+          "id": "gfxx2660-proj-1",
+          "type": "mcq",
+          "body": "تكبير (2,3) بمعامل 2:",
+          "choices": [
+            "(4,6)",
+            "(2,3)",
+            "(1,1.5)",
+            "(5,6)"
+          ],
+          "answer": 0,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-proj-2",
+          "type": "mcq",
+          "body": "4 ÷ 2 =",
+          "choices": [
+            "8",
+            "2",
+            "6",
+            "0.5"
+          ],
+          "answer": 1,
+          "explain": "x. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-proj-3",
+          "type": "mcq",
+          "body": "2 ÷ 2 =",
+          "choices": [
+            "4",
+            "0",
+            "1",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "y. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-proj-4",
+          "type": "mcq",
+          "body": "في الإسقاط المنظوري الأجسام البعيدة:",
+          "choices": [
+            "أكبر",
+            "مختفية",
+            "ملونة",
+            "أصغر"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-proj-5",
+          "type": "mcq",
+          "body": "نمثل التحويلات بـ:",
+          "choices": [
+            "مصفوفات",
+            "أصوات",
+            "أسماء",
+            "ألوان"
+          ],
+          "answer": 0,
+          "explain": "رياضيات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-proj-6",
+          "type": "tf",
+          "body": "المصفوفات تمثل التحويلات الهندسية.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-proj-7",
+          "type": "tf",
+          "body": "الإسقاط المنظوري يجعل البعيد أكبر.",
+          "answer": false,
+          "explain": "أصغر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-proj-8",
+          "type": "tf",
+          "body": "نقسم على العمق في الإسقاط المنظوري.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gfxx2660-proj-9",
+          "type": "tf",
+          "body": "لا يمكن جمع تحويلات في مصفوفة واحدة.",
+          "answer": false,
+          "explain": "يمكن بالضرب.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
