@@ -414994,6 +414994,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-ccpx2-parse",
+      "lessonId": "les-ccpx2-parse",
+      "topicId": "top-ccp-adv2",
+      "subjectId": "subj-cs-compiler",
+      "title": "اختبار: التحليل النحوي وشجرة الإعراب",
+      "questions": [
+        {
+          "id": "ccpx2656-parse-1",
+          "type": "mcq",
+          "body": "2 + 3 × 4 =",
+          "choices": [
+            "14",
+            "20",
+            "24",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "الضرب أولًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-parse-2",
+          "type": "mcq",
+          "body": "(2 + 3) × 4 =",
+          "choices": [
+            "14",
+            "20",
+            "24",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "الأقواس أولًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-parse-3",
+          "type": "mcq",
+          "body": "المحلل النحوي ينتج:",
+          "choices": [
+            "صورة",
+            "صوتًا",
+            "شجرة",
+            "ملفًا مضغوطًا"
+          ],
+          "answer": 2,
+          "explain": "هرمية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-parse-4",
+          "type": "mcq",
+          "body": "قوس ناقص خطأ:",
+          "choices": [
+            "حسابي",
+            "فيزيائي",
+            "لوني",
+            "نحوي"
+          ],
+          "answer": 3,
+          "explain": "بنية الجملة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-parse-5",
+          "type": "mcq",
+          "body": "القاعدة الغامضة تنتج:",
+          "choices": [
+            "أكثر من شجرة",
+            "لا شيء",
+            "شجرة واحدة فقط",
+            "خطأ دائمًا"
+          ],
+          "answer": 0,
+          "explain": "غموض. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-parse-6",
+          "type": "tf",
+          "body": "المحلل النحوي يتحقق من بنية الشيفرة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-parse-7",
+          "type": "tf",
+          "body": "2 + 3 * 4 تساوي 20.",
+          "answer": false,
+          "explain": "تساوي 14. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-parse-8",
+          "type": "tf",
+          "body": "الأقواس ترفع أولوية التقييم.",
+          "answer": true,
+          "explain": "تغير الترتيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-parse-9",
+          "type": "tf",
+          "body": "القاعدة الغامضة مرغوبة.",
+          "answer": false,
+          "explain": "نتجنبها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ccpx2-sem",
+      "lessonId": "les-ccpx2-sem",
+      "topicId": "top-ccp-adv2",
+      "subjectId": "subj-cs-compiler",
+      "title": "اختبار: التحليل الدلالي وجدول الرموز",
+      "questions": [
+        {
+          "id": "ccpx2656-sem-1",
+          "type": "mcq",
+          "body": "4 - 3 =",
+          "choices": [
+            "7",
+            "1",
+            "12",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "غير المعرف.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-sem-2",
+          "type": "mcq",
+          "body": "3 + 1 =",
+          "choices": [
+            "2",
+            "31",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "بعد الإضافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-sem-3",
+          "type": "mcq",
+          "body": "جدول الرموز يخزن:",
+          "choices": [
+            "صورًا",
+            "أصواتًا",
+            "ألوانًا",
+            "أسماء وأنواعًا ونطاقًا"
+          ],
+          "answer": 3,
+          "explain": "معلومات الأسماء.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-sem-4",
+          "type": "mcq",
+          "body": "استعمال متغير غير معرف خطأ:",
+          "choices": [
+            "دلالي",
+            "نحوي فقط",
+            "لوني",
+            "فيزيائي"
+          ],
+          "answer": 0,
+          "explain": "معنى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-sem-5",
+          "type": "mcq",
+          "body": "قوس ناقص خطأ:",
+          "choices": [
+            "دلالي",
+            "نحوي",
+            "لوني",
+            "حسابي"
+          ],
+          "answer": 1,
+          "explain": "بنية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-sem-6",
+          "type": "tf",
+          "body": "جدول الرموز يسجل الأسماء وأنواعها.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-sem-7",
+          "type": "tf",
+          "body": "كل الأخطاء نحوية.",
+          "answer": false,
+          "explain": "منها دلالية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-sem-8",
+          "type": "tf",
+          "body": "متغير غير معرف خطأ دلالي.",
+          "answer": true,
+          "explain": "معنى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-sem-9",
+          "type": "tf",
+          "body": "النطاق غير مهم للمترجم.",
+          "answer": false,
+          "explain": "يحدد الصلاحية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ccpx2-ir",
+      "lessonId": "les-ccpx2-ir",
+      "topicId": "top-ccp-adv2",
+      "subjectId": "subj-cs-compiler",
+      "title": "اختبار: الشيفرة الوسيطة ثلاثية العناوين",
+      "questions": [
+        {
+          "id": "ccpx2656-ir-1",
+          "type": "mcq",
+          "body": "t1 = 3 × 4 =",
+          "choices": [
+            "7",
+            "34",
+            "12",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "نتيجة جزئية.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-ir-2",
+          "type": "mcq",
+          "body": "t2 = 2 + 12 =",
+          "choices": [
+            "10",
+            "24",
+            "212",
+            "14"
+          ],
+          "answer": 3,
+          "explain": "النتيجة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-ir-3",
+          "type": "mcq",
+          "body": "عدد تعليمات 2+3*4:",
+          "choices": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "عمليتان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-ir-4",
+          "type": "mcq",
+          "body": "الشيفرة الوسيطة:",
+          "choices": [
+            "خاصة بجهاز واحد دائمًا",
+            "مستقلة عن الجهاز",
+            "نص للمستخدم",
+            "صورة"
+          ],
+          "answer": 1,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-ir-5",
+          "type": "mcq",
+          "body": "المتغير المؤقت يخزن:",
+          "choices": [
+            "اسم المستخدم",
+            "لونًا",
+            "نتيجة جزئية",
+            "صوتًا"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-ir-6",
+          "type": "tf",
+          "body": "كل تعليمة ثلاثية العناوين تنفذ عملية واحدة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-ir-7",
+          "type": "tf",
+          "body": "الشيفرة الوسيطة خاصة بجهاز واحد دائمًا.",
+          "answer": false,
+          "explain": "مستقلة غالبًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-ir-8",
+          "type": "tf",
+          "body": "المتغيرات المؤقتة تحمل نتائج جزئية.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-ir-9",
+          "type": "tf",
+          "body": "2+3*4 تحتاج 5 تعليمات.",
+          "answer": false,
+          "explain": "تحتاج 2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ccpx2-opt",
+      "lessonId": "les-ccpx2-opt",
+      "topicId": "top-ccp-adv2",
+      "subjectId": "subj-cs-compiler",
+      "title": "اختبار: تحسين الشيفرة",
+      "questions": [
+        {
+          "id": "ccpx2656-opt-1",
+          "type": "mcq",
+          "body": "3 × 4 =",
+          "choices": [
+            "7",
+            "34",
+            "1",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "طي الثوابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-opt-2",
+          "type": "mcq",
+          "body": "1000 - 1 =",
+          "choices": [
+            "999",
+            "1001",
+            "1",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "تنفيذات موفرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-opt-3",
+          "type": "mcq",
+          "body": "الشيفرة الميتة:",
+          "choices": [
+            "تنفذ دائمًا",
+            "لا تنفذ أبدًا",
+            "تغير النتيجة",
+            "تسرع البرنامج دائمًا"
+          ],
+          "answer": 1,
+          "explain": "تحذف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-opt-4",
+          "type": "mcq",
+          "body": "التحسين يجب أن:",
+          "choices": [
+            "يغير النتيجة",
+            "يحذف الدوال",
+            "يحفظ المعنى",
+            "يخفي الأخطاء"
+          ],
+          "answer": 2,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-opt-5",
+          "type": "mcq",
+          "body": "طي الثوابت يحدث:",
+          "choices": [
+            "وقت التشغيل فقط",
+            "عند الإغلاق",
+            "لا يحدث",
+            "وقت الترجمة"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-opt-6",
+          "type": "tf",
+          "body": "التحسين قد يغير نتيجة البرنامج.",
+          "answer": false,
+          "explain": "يجب أن يحفظها.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-opt-7",
+          "type": "tf",
+          "body": "طي الثوابت يحسب القيم وقت الترجمة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-opt-8",
+          "type": "tf",
+          "body": "الشيفرة الميتة تنفذ في كل مرة.",
+          "answer": false,
+          "explain": "لا تنفذ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-opt-9",
+          "type": "tf",
+          "body": "نقل الثابت خارج الحلقة يوفر تنفيذات.",
+          "answer": true,
+          "explain": "كفاءة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ccpx2-gen",
+      "lessonId": "les-ccpx2-gen",
+      "topicId": "top-ccp-adv2",
+      "subjectId": "subj-cs-compiler",
+      "title": "اختبار: توليد الشيفرة والأخطاء الشائعة في المترجم",
+      "questions": [
+        {
+          "id": "ccpx2656-gen-1",
+          "type": "mcq",
+          "body": "وحدات 5 تربط في ملفات تنفيذية:",
+          "choices": [
+            "1",
+            "5",
+            "0",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "ملف واحد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-gen-2",
+          "type": "mcq",
+          "body": "10 ÷ 0:",
+          "choices": [
+            "10",
+            "غير معرفة",
+            "0",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "خطأ تشغيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-gen-3",
+          "type": "mcq",
+          "body": "الرابط يفعل:",
+          "choices": [
+            "يرسم",
+            "يشغل الصوت",
+            "يجمع الوحدات",
+            "يحذف"
+          ],
+          "answer": 2,
+          "explain": "ربط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-gen-4",
+          "type": "mcq",
+          "body": "المحمل يضع البرنامج في:",
+          "choices": [
+            "القرص فقط",
+            "الشاشة",
+            "الشبكة",
+            "الذاكرة"
+          ],
+          "answer": 3,
+          "explain": "للتنفيذ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-gen-5",
+          "type": "mcq",
+          "body": "خطأ يظهر أثناء التنفيذ:",
+          "choices": [
+            "وقت التشغيل",
+            "ترجمة",
+            "نحوي",
+            "معجمي"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-gen-6",
+          "type": "tf",
+          "body": "الرابط يجمع الوحدات المنفصلة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-gen-7",
+          "type": "tf",
+          "body": "كل الأخطاء تكتشف أثناء الترجمة.",
+          "answer": false,
+          "explain": "منها وقت التشغيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-gen-8",
+          "type": "tf",
+          "body": "المحمل يضع البرنامج في الذاكرة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ccpx2656-gen-9",
+          "type": "tf",
+          "body": "القسمة على صفر مسموحة دائمًا.",
+          "answer": false,
+          "explain": "خطأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
