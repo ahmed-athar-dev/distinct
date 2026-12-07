@@ -462613,6 +462613,783 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-nurs-stafratx-practice",
+      "lessonId": "les-stf9-hours",
+      "topicId": "top-stf9-1",
+      "subjectId": "subj-nurs-stafratx",
+      "title": "اختبار تدريبي شامل: نسبة الكادر وساعات العمل: حساب إداري (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1030x01",
+          "type": "mcq",
+          "body": "36 مريضاً و9 كوادر:",
+          "choices": [
+            "45",
+            "324",
+            "4",
+            "27"
+          ],
+          "answer": 2,
+          "explain": "36 ÷ 9. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1030x02",
+          "type": "mcq",
+          "body": "40 مريضاً ونسبة 5، الكوادر:",
+          "choices": [
+            "200",
+            "45",
+            "35",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "40 ÷ 5 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1030x03",
+          "type": "mcq",
+          "body": "4 كوادر ووردية 6 ساعات:",
+          "choices": [
+            "10",
+            "24",
+            "2",
+            "0.67"
+          ],
+          "answer": 1,
+          "explain": "4 × 6 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1030x04",
+          "type": "mcq",
+          "body": "24 ساعة يومياً لمدة 5 أيام:",
+          "choices": [
+            "4.8",
+            "19",
+            "120",
+            "29"
+          ],
+          "answer": 2,
+          "explain": "24 × 5 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1030x05",
+          "type": "tf",
+          "body": "زيادة الكوادر تخفض النسبة.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1030x06",
+          "type": "written",
+          "body": "اشرح نسبة الكادر.",
+          "modelAnswer": "عدد؛ كوادر؛ قسمة؛ نسبة",
+          "explain": "نقسم العدد على الكوادر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-pharm-orderx-practice",
+      "lessonId": "les-ord9-qty",
+      "topicId": "top-ord9-1",
+      "subjectId": "subj-pharm-orderx",
+      "title": "اختبار تدريبي شامل: إعادة الطلب وعدد الدورات: حساب مخزون إداري (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1030x07",
+          "type": "mcq",
+          "body": "10 يومياً ومدة 6 أيام:",
+          "choices": [
+            "1.7",
+            "60",
+            "16",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "10 × 6. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1030x08",
+          "type": "mcq",
+          "body": "60 مع أمان 20:",
+          "choices": [
+            "1200",
+            "60",
+            "80",
+            "40"
+          ],
+          "answer": 2,
+          "explain": "60 + 20 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1030x09",
+          "type": "mcq",
+          "body": "طلب سنوي 800 وكمية 100:",
+          "choices": [
+            "80000",
+            "700",
+            "900",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "800 ÷ 100 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1030x10",
+          "type": "mcq",
+          "body": "متوسط المخزون لكمية 300:",
+          "choices": [
+            "30",
+            "150",
+            "300",
+            "600"
+          ],
+          "answer": 1,
+          "explain": "300 ÷ 2 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1030x11",
+          "type": "tf",
+          "body": "زيادة مدة التوريد ترفع نقطة الطلب.",
+          "answer": true,
+          "explain": "ضرب كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1030x12",
+          "type": "written",
+          "body": "اشرح نقطة إعادة الطلب.",
+          "modelAnswer": "استهلاك؛ مدة؛ ضرب؛ أمان",
+          "explain": "نضرب الاستهلاك في مدة التوريد ونضيف الأمان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-it-storagex-practice",
+      "lessonId": "les-sto9-cap",
+      "topicId": "top-sto9-1",
+      "subjectId": "subj-it-storagex",
+      "title": "اختبار تدريبي شامل: وحدات التخزين والسعة: حساب (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1030x13",
+          "type": "mcq",
+          "body": "4 ميغابايت بالكيلوبايت:",
+          "choices": [
+            "4",
+            "1024",
+            "4096",
+            "512"
+          ],
+          "answer": 2,
+          "explain": "4 × 1024. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1030x14",
+          "type": "mcq",
+          "body": "5 بايت بالبت:",
+          "choices": [
+            "13",
+            "8",
+            "5",
+            "40"
+          ],
+          "answer": 3,
+          "explain": "5 × 8 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1030x15",
+          "type": "mcq",
+          "body": "50 من 250:",
+          "choices": [
+            "50%",
+            "20%",
+            "5%",
+            "200%"
+          ],
+          "answer": 1,
+          "explain": "50 ÷ 250 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1030x16",
+          "type": "mcq",
+          "body": "سعة 250 ومستعمل 50، المتاح:",
+          "choices": [
+            "12500",
+            "300",
+            "50",
+            "200"
+          ],
+          "answer": 3,
+          "explain": "250 − 50 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1030x17",
+          "type": "tf",
+          "body": "البايت يساوي 8 بت.",
+          "answer": true,
+          "explain": "تعريف كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1030x18",
+          "type": "written",
+          "body": "اشرح نسبة الامتلاء.",
+          "modelAnswer": "مستعمل؛ سعة؛ قسمة؛ نسبة",
+          "explain": "نقسم المستعمل على السعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dil9-factor",
+      "lessonId": "les-dil9-factor",
+      "topicId": "top-dil9-1",
+      "subjectId": "subj-medlab-dilutx",
+      "title": "اختبار: عامل التخفيف",
+      "questions": [
+        {
+          "id": "qb1031x11",
+          "type": "mcq",
+          "body": "عامل التخفيف =:",
+          "choices": [
+            "المأخوذ ÷ النهائي",
+            "النهائي ÷ المأخوذ",
+            "النهائي × المأخوذ",
+            "المأخوذ فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1031x12",
+          "type": "mcq",
+          "body": "1 في 10:",
+          "choices": [
+            "0.1",
+            "11",
+            "10",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "10 ÷ 1 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1031x13",
+          "type": "mcq",
+          "body": "2 في 10:",
+          "choices": [
+            "20",
+            "8",
+            "12",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "10 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1031x14",
+          "type": "tf",
+          "body": "التخفيف الأكبر يعطي تركيزاً أقل.",
+          "answer": true,
+          "explain": "يقسم على عامل أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1031x15",
+          "type": "tf",
+          "body": "التركيز الجديد = الأصلي × العامل.",
+          "answer": false,
+          "explain": "قسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1031x16",
+          "type": "mcq",
+          "body": "تركيز 100 وعامل 4:",
+          "choices": [
+            "25",
+            "400",
+            "96",
+            "104"
+          ],
+          "answer": 0,
+          "explain": "100 ÷ 4 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1031x17",
+          "type": "written",
+          "body": "اشرح عامل التخفيف.",
+          "modelAnswer": "نهائي؛ مأخوذ؛ قسمة؛ تركيز؛ 10؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم الحجم النهائي على المأخوذ.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dil9-c1v1",
+      "lessonId": "les-dil9-c1v1",
+      "topicId": "top-dil9-1",
+      "subjectId": "subj-medlab-dilutx",
+      "title": "اختبار: علاقة C1V1 = C2V2",
+      "questions": [
+        {
+          "id": "qb1031x21",
+          "type": "mcq",
+          "body": "العلاقة:",
+          "choices": [
+            "C1+V1 = C2+V2",
+            "C1×V1 = C2×V2",
+            "C1÷V1 = C2×V2",
+            "C1 = V1"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1031x22",
+          "type": "mcq",
+          "body": "C1=10 وC2=2 وV2=50، V1:",
+          "choices": [
+            "250",
+            "2",
+            "10",
+            "100"
+          ],
+          "answer": 2,
+          "explain": "100 ÷ 10 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1031x23",
+          "type": "mcq",
+          "body": "C1=8 وV1=5 وV2=10، C2:",
+          "choices": [
+            "16",
+            "2",
+            "80",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "40 ÷ 10 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1031x24",
+          "type": "tf",
+          "body": "حاصل التركيز في الحجم يبقى ثابتاً عند التخفيف.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1031x25",
+          "type": "tf",
+          "body": "C1×V1 لا يساوي C2×V2.",
+          "answer": false,
+          "explain": "يتساويان كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1031x26",
+          "type": "mcq",
+          "body": "C1=50 وC2=10 وV2=100، V1:",
+          "choices": [
+            "20",
+            "5",
+            "500",
+            "40"
+          ],
+          "answer": 0,
+          "explain": "1000 ÷ 50 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1031x27",
+          "type": "written",
+          "body": "اشرح العلاقة.",
+          "modelAnswer": "تركيز؛ حجم؛ ضرب؛ قسمة؛ V1؛ 10؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "حاصل التركيز في الحجم قبل التخفيف وبعده متساوٍ.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cen9-mean",
+      "lessonId": "les-cen9-mean",
+      "topicId": "top-cen9-1",
+      "subjectId": "subj-ds-centralx",
+      "title": "اختبار: المتوسط والوسيط",
+      "questions": [
+        {
+          "id": "qb1032x11",
+          "type": "mcq",
+          "body": "الوسيط:",
+          "choices": [
+            "المجموع",
+            "القيمة الوسطى بعد الترتيب",
+            "الأكبر",
+            "الأكثر تكراراً"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1032x12",
+          "type": "mcq",
+          "body": "3 و5 و10، المتوسط:",
+          "choices": [
+            "18",
+            "5",
+            "6",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "18 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1032x13",
+          "type": "mcq",
+          "body": "2 و4 و6 و8، الوسيط:",
+          "choices": [
+            "4",
+            "6",
+            "20",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "(4+6) ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1032x14",
+          "type": "tf",
+          "body": "القيمة الشاذة تؤثر في المتوسط أكثر من الوسيط.",
+          "answer": true,
+          "explain": "الوسيط أقل تأثراً.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1032x15",
+          "type": "tf",
+          "body": "الوسيط يساوي المجموع ÷ العدد.",
+          "answer": false,
+          "explain": "هذا المتوسط كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1032x16",
+          "type": "mcq",
+          "body": "1 و2 و3 و4 و100، الوسيط:",
+          "choices": [
+            "3",
+            "22",
+            "100",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "القيمة الوسطى كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1032x17",
+          "type": "written",
+          "body": "اشرح المتوسط والوسيط.",
+          "modelAnswer": "مجموع؛ عدد؛ ترتيب؛ وسطى؛ 6؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "المتوسط مجموع على عدد، والوسيط وسط المرتب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cen9-mode",
+      "lessonId": "les-cen9-mode",
+      "topicId": "top-cen9-1",
+      "subjectId": "subj-ds-centralx",
+      "title": "اختبار: المنوال والمدى",
+      "questions": [
+        {
+          "id": "qb1032x21",
+          "type": "mcq",
+          "body": "المنوال:",
+          "choices": [
+            "الأكبر",
+            "الأكثر تكراراً",
+            "المتوسط",
+            "المجموع"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1032x22",
+          "type": "mcq",
+          "body": "2 و3 و3 و5، المنوال:",
+          "choices": [
+            "2",
+            "5",
+            "3",
+            "13"
+          ],
+          "answer": 2,
+          "explain": "تكرر مرتين كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1032x23",
+          "type": "mcq",
+          "body": "4 و9، المدى:",
+          "choices": [
+            "13",
+            "36",
+            "2",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "9 − 4 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1032x24",
+          "type": "tf",
+          "body": "قد يكون للبيانات منوالان.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1032x25",
+          "type": "tf",
+          "body": "المدى = الأكبر + الأصغر.",
+          "answer": false,
+          "explain": "طرح كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1032x26",
+          "type": "mcq",
+          "body": "10 و10 و10، المدى:",
+          "choices": [
+            "0",
+            "10",
+            "30",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "10 − 10 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1032x27",
+          "type": "written",
+          "body": "اشرح المنوال والمدى.",
+          "modelAnswer": "أكثر؛ تكرار؛ أكبر؛ أصغر؛ طرح؛ 3؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "المنوال الأكثر تكراراً والمدى أكبر ناقص أصغر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-csz9-area",
+      "lessonId": "les-csz9-area",
+      "topicId": "top-csz9-1",
+      "subjectId": "subj-edu-spacex",
+      "title": "اختبار: مساحة الصف ونصيب الطالب",
+      "questions": [
+        {
+          "id": "qb1033x11",
+          "type": "mcq",
+          "body": "نصيب الطالب =:",
+          "choices": [
+            "الطلاب ÷ المساحة",
+            "المساحة ÷ الطلاب",
+            "المساحة × الطلاب",
+            "المساحة فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1033x12",
+          "type": "mcq",
+          "body": "صف 8 × 6:",
+          "choices": [
+            "14",
+            "2",
+            "48",
+            "86"
+          ],
+          "answer": 2,
+          "explain": "8 × 6 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1033x13",
+          "type": "mcq",
+          "body": "48 م² و24 طالباً:",
+          "choices": [
+            "72",
+            "24",
+            "1152",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "48 ÷ 24 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1033x14",
+          "type": "tf",
+          "body": "زيادة الطلاب تقلل نصيب الطالب.",
+          "answer": true,
+          "explain": "المقام أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1033x15",
+          "type": "tf",
+          "body": "المساحة = الطول + العرض.",
+          "answer": false,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1033x16",
+          "type": "mcq",
+          "body": "36 م² و12 طالباً:",
+          "choices": [
+            "3",
+            "48",
+            "24",
+            "432"
+          ],
+          "answer": 0,
+          "explain": "36 ÷ 12 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1033x17",
+          "type": "written",
+          "body": "اشرح نصيب الطالب.",
+          "modelAnswer": "مساحة؛ طلاب؛ قسمة؛ نصيب؛ 2؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم مساحة الصف على عدد الطلاب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-csz9-groups",
+      "lessonId": "les-csz9-groups",
+      "topicId": "top-csz9-1",
+      "subjectId": "subj-edu-spacex",
+      "title": "اختبار: تقسيم الطلاب إلى مجموعات",
+      "questions": [
+        {
+          "id": "qb1033x21",
+          "type": "mcq",
+          "body": "عدد المجموعات =:",
+          "choices": [
+            "الحجم ÷ الطلاب",
+            "الطلاب ÷ الحجم",
+            "الطلاب × الحجم",
+            "الحجم فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1033x22",
+          "type": "mcq",
+          "body": "24 طالباً ومجموعات من 4:",
+          "choices": [
+            "28",
+            "20",
+            "6",
+            "96"
+          ],
+          "answer": 2,
+          "explain": "24 ÷ 4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1033x23",
+          "type": "mcq",
+          "body": "26 طالباً ومجموعات من 4، الباقي:",
+          "choices": [
+            "6",
+            "4",
+            "22",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "26 − 24 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1033x24",
+          "type": "tf",
+          "body": "القسمة على حجم أكبر تعطي مجموعات أقل.",
+          "answer": true,
+          "explain": "المقام أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1033x25",
+          "type": "tf",
+          "body": "الباقي يساوي دائماً حجم المجموعة.",
+          "answer": false,
+          "explain": "أقل منه كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1033x26",
+          "type": "mcq",
+          "body": "17 طالباً ومجموعات من 5، الكاملة:",
+          "choices": [
+            "3",
+            "12",
+            "85",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "17 ÷ 5 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1033x27",
+          "type": "written",
+          "body": "اشرح التقسيم إلى مجموعات.",
+          "modelAnswer": "طلاب؛ حجم؛ قسمة؛ باقٍ؛ 6؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم الطلاب على حجم المجموعة وننظر في الباقي.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
