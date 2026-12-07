@@ -126767,6 +126767,39 @@
                       "refs": [
                         "eg-res-self-mdn-html"
                       ]
+                    },
+                    {
+                      "id": "eg-les-sw-htmlrv",
+                      "title": "مراجعة: جداول HTML ونماذجها وبنية الصفحة الدلالية",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "صفحة HTML الجيدة لها بنية واضحة: وسم header للرأس وnav للتنقل وmain للمحتوى وfooter للتذييل. تساعد هذه الوسوم المتصفحات وقارئات الشاشة على فهم الصفحة. لعرض بيانات في صفوف وأعمدة نستخدم الجدول: table يحيط بالجدول وtr للصف وth لخلية العنوان وtd لخلية البيانات. ولجمع بيانات من الزائر نستخدم نموذجا form فيه حقول input وزر button. كل حقل يحتاج label مرتبطا به لتسهيل الاستخدام. خطأ شائع: استخدام الجداول لتخطيط الصفحة كلها بدل عرض البيانات. تدريب: اكتب جدولا من صفين وعمودين.",
+                      "points": [
+                        "header وnav وmain وfooter تنظم الصفحة دلاليا.",
+                        "table وtr وth وtd لعرض البيانات.",
+                        "form وinput وlabel لجمع بيانات من الزائر."
+                      ],
+                      "terms": [
+                        {
+                          "t": "وسم دلالي",
+                          "d": "وسم يصف معنى الجزء من الصفحة"
+                        },
+                        {
+                          "t": "tr",
+                          "d": "صف في الجدول"
+                        },
+                        {
+                          "t": "label",
+                          "d": "نص يصف حقل الإدخال"
+                        }
+                      ],
+                      "examples": [
+                        "جدول بسيط: صف عناوين من وسمي th وصف بيانات من وسمي td."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -126840,6 +126873,39 @@
                       ],
                       "examples": [
                         "h1 { color: blue; } يجعل كل العناوين الرئيسية زرقاء."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-sw-cssrv",
+                      "title": "مراجعة: صندوق العناصر والهوامش في CSS",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "كل عنصر في الصفحة يعامله CSS كصندوق له أربع طبقات من الداخل للخارج: المحتوى ثم الحشو padding ثم الحد border ثم الهامش margin. الحشو مسافة بين المحتوى والحد، والهامش مسافة بين الحد وباقي العناصر. نكتب مثلا: padding: 10px و margin: 20px و border: 1px solid black. الخاصية width تحدد العرض. باستخدام box-sizing: border-box يدخل الحشو والحد في العرض المحدد فيسهل الحساب. خطأ شائع: الخلط بين الحشو والهامش. تدريب: أضف حشوا قدره 8px لعنصر p.",
+                      "points": [
+                        "الصندوق: محتوى ثم حشو ثم حد ثم هامش.",
+                        "padding داخل الحد وmargin خارجه.",
+                        "box-sizing: border-box يسهل حساب العرض."
+                      ],
+                      "terms": [
+                        {
+                          "t": "padding",
+                          "d": "مسافة داخل الحد حول المحتوى"
+                        },
+                        {
+                          "t": "margin",
+                          "d": "مسافة خارج الحد بين العناصر"
+                        },
+                        {
+                          "t": "border",
+                          "d": "خط يحيط بالعنصر"
+                        }
+                      ],
+                      "examples": [
+                        "قاعدة: p { padding: 8px; margin: 12px; border: 1px solid gray; }"
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -127053,6 +127119,39 @@
                       "source": "https://www.bbc.co.uk/learningenglish/english/course/lower-intermediate",
                       "refs": [
                         "eg-res-self-bbc-lower"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-se-presentrv",
+                      "title": "مراجعة: المضارع البسيط للعادات والحقائق",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نستخدم المضارع البسيط لنتحدث عن العادات والحقائق. مع I وyou وwe وthey نستخدم الفعل كما هو: I play football. ومع he وshe وit نضيف s: She plays tennis. إذا انتهى الفعل بـ ch أو sh أو s أو x نضيف es مثل watches. للنفي نستخدم do not أو does not مع الفعل الأصلي: He does not play. للسؤال نبدأ بـ Do أو Does: Does she play? نستخدم كلمات التكرار مثل always وusually وnever. خطأ شائع: He play بدون s. تدريب: اكتب جملة عن عادتك اليومية.",
+                      "points": [
+                        "مع he وshe وit نضيف s أو es.",
+                        "النفي بـ do not أو does not والسؤال بـ Do أو Does.",
+                        "كلمات التكرار: always وusually وnever."
+                      ],
+                      "terms": [
+                        {
+                          "t": "habit",
+                          "d": "عادة نكررها"
+                        },
+                        {
+                          "t": "fact",
+                          "d": "حقيقة ثابتة"
+                        },
+                        {
+                          "t": "always",
+                          "d": "دائما"
+                        }
+                      ],
+                      "examples": [
+                        "She plays tennis. He does not play. Does she play?"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
                       ]
                     }
                   ]

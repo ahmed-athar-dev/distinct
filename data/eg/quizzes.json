@@ -365400,6 +365400,297 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-sw-htmlrv-e456",
+      "lessonId": "eg-les-sw-htmlrv",
+      "topicId": "eg-top-self-web-html",
+      "subjectId": "eg-subj-self-web",
+      "title": "اختبار: مراجعة: جداول HTML ونماذجها وبنية الصفحة الدلالية",
+      "questions": [
+        {
+          "id": "e456-sw-htmlrvq1",
+          "type": "mcq",
+          "body": "أي وسم يمثل صف الجدول؟",
+          "choices": [
+            "td",
+            "form",
+            "th",
+            "tr"
+          ],
+          "answer": 3,
+          "explain": "tr يعني صف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e456-sw-htmlrvq2",
+          "type": "mcq",
+          "body": "أي وسم يحيط بمحتوى الصفحة الرئيسي؟",
+          "choices": [
+            "footer",
+            "main",
+            "table",
+            "nav"
+          ],
+          "answer": 1,
+          "explain": "main للمحتوى.",
+          "difficulty": 1
+        },
+        {
+          "id": "e456-sw-htmlrvq3",
+          "type": "mcq",
+          "body": "لأي غرض نستخدم label؟",
+          "choices": [
+            "لوصف حقل الإدخال",
+            "لتلوين الصفحة",
+            "لعمل رابط",
+            "لرسم صورة"
+          ],
+          "answer": 0,
+          "explain": "يسهل الاستخدام.",
+          "difficulty": 2
+        },
+        {
+          "id": "e456-sw-htmlrvq4",
+          "type": "mcq",
+          "body": "خلية العنوان في الجدول وسمها:",
+          "choices": [
+            "td",
+            "li",
+            "th",
+            "tr"
+          ],
+          "answer": 2,
+          "explain": "th للعناوين.",
+          "difficulty": 2
+        },
+        {
+          "id": "e456-sw-htmlrvq5",
+          "type": "tf",
+          "body": "وسم footer يستخدم للتذييل في أسفل الصفحة.",
+          "answer": true,
+          "explain": "هذا دوره كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e456-sw-htmlrvq6",
+          "type": "tf",
+          "body": "الجداول هي أفضل طريقة لتخطيط الصفحة كلها.",
+          "answer": false,
+          "explain": "تستخدم لعرض البيانات.",
+          "difficulty": 2
+        },
+        {
+          "id": "e456-sw-htmlrvq7",
+          "type": "written",
+          "body": "اكتب جدولا من صف واحد وخليتين.",
+          "modelAnswer": "<table><tr><td>أ</td><td>ب</td></tr></table>",
+          "explain": "الوسوم المتداخلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e456-sw-htmlrvq8",
+          "type": "written",
+          "body": "لماذا نستخدم الوسوم الدلالية؟",
+          "modelAnswer": "لأنها توضح معنى كل جزء للمتصفح وقارئات الشاشة وتجعل الصفحة منظمة.",
+          "explain": "وضوح وسهولة وصول.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-sw-cssrv-e456",
+      "lessonId": "eg-les-sw-cssrv",
+      "topicId": "eg-top-self-web-css",
+      "subjectId": "eg-subj-self-web",
+      "title": "اختبار: مراجعة: صندوق العناصر والهوامش في CSS",
+      "questions": [
+        {
+          "id": "e456-sw-cssrvq1",
+          "type": "mcq",
+          "body": "أي خاصية تضيف مسافة خارج حد العنصر؟",
+          "choices": [
+            "color",
+            "width",
+            "margin",
+            "padding"
+          ],
+          "answer": 2,
+          "explain": "الهامش خارجي.",
+          "difficulty": 1
+        },
+        {
+          "id": "e456-sw-cssrvq2",
+          "type": "mcq",
+          "body": "أي خاصية تضيف مسافة بين المحتوى والحد؟",
+          "choices": [
+            "padding",
+            "font",
+            "margin",
+            "display"
+          ],
+          "answer": 0,
+          "explain": "الحشو داخلي.",
+          "difficulty": 1
+        },
+        {
+          "id": "e456-sw-cssrvq3",
+          "type": "mcq",
+          "body": "ترتيب الصندوق من الداخل:",
+          "choices": [
+            "هامش ثم حد ثم حشو ثم محتوى",
+            "حد ثم محتوى ثم هامش",
+            "محتوى ثم هامش ثم حد",
+            "محتوى ثم حشو ثم حد ثم هامش"
+          ],
+          "answer": 3,
+          "explain": "الداخل للخارج.",
+          "difficulty": 2
+        },
+        {
+          "id": "e456-sw-cssrvq4",
+          "type": "mcq",
+          "body": "ماذا يفعل box-sizing: border-box؟",
+          "choices": [
+            "يكبر الخط",
+            "يلون العنصر",
+            "يدخل الحشو والحد في العرض",
+            "يخفي العنصر"
+          ],
+          "answer": 2,
+          "explain": "يسهل الحساب.",
+          "difficulty": 2
+        },
+        {
+          "id": "e456-sw-cssrvq5",
+          "type": "tf",
+          "body": "الحد border يقع بين الحشو والهامش.",
+          "answer": true,
+          "explain": "ترتيب الطبقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "e456-sw-cssrvq6",
+          "type": "tf",
+          "body": "الحشو padding مسافة خارج العنصر.",
+          "answer": false,
+          "explain": "هو داخله كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e456-sw-cssrvq7",
+          "type": "written",
+          "body": "اكتب قاعدة تضيف حشوا 8px لعنصر p.",
+          "modelAnswer": "p { padding: 8px; }",
+          "explain": "محدد ثم خاصية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e456-sw-cssrvq8",
+          "type": "written",
+          "body": "اشرح الفرق بين padding وmargin.",
+          "modelAnswer": "الحشو بين المحتوى والحد، أما الهامش فبين العنصر والعناصر الأخرى.",
+          "explain": "داخلي وخارجي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-se-presentrv-e457",
+      "lessonId": "eg-les-se-presentrv",
+      "topicId": "eg-top-self-en-tenses",
+      "subjectId": "eg-subj-self-english",
+      "title": "اختبار: مراجعة: المضارع البسيط للعادات والحقائق",
+      "questions": [
+        {
+          "id": "e457-se-presentrvq1",
+          "type": "mcq",
+          "body": "اختر: She ___ tennis.",
+          "choices": [
+            "play",
+            "played",
+            "plays",
+            "playing"
+          ],
+          "answer": 2,
+          "explain": "مع she نضيف s.",
+          "difficulty": 1
+        },
+        {
+          "id": "e457-se-presentrvq2",
+          "type": "mcq",
+          "body": "اختر: I ___ football.",
+          "choices": [
+            "plays",
+            "playing",
+            "play",
+            "played"
+          ],
+          "answer": 2,
+          "explain": "مع I نستخدم الأصل.",
+          "difficulty": 1
+        },
+        {
+          "id": "e457-se-presentrvq3",
+          "type": "mcq",
+          "body": "النفي الصحيح:",
+          "choices": [
+            "He do not play.",
+            "He does not play.",
+            "He does not plays.",
+            "He not plays."
+          ],
+          "answer": 1,
+          "explain": "does not مع الأصل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e457-se-presentrvq4",
+          "type": "mcq",
+          "body": "السؤال الصحيح:",
+          "choices": [
+            "Do she play?",
+            "Does she play?",
+            "She does play?",
+            "Does she plays?"
+          ],
+          "answer": 1,
+          "explain": "Does مع الأصل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e457-se-presentrvq5",
+          "type": "tf",
+          "body": "Watches هي الشكل الصحيح مع he.",
+          "answer": true,
+          "explain": "نضيف es بعد ch.",
+          "difficulty": 1
+        },
+        {
+          "id": "e457-se-presentrvq6",
+          "type": "tf",
+          "body": "He play football جملة صحيحة.",
+          "answer": false,
+          "explain": "يجب أن تكون plays.",
+          "difficulty": 2
+        },
+        {
+          "id": "e457-se-presentrvq7",
+          "type": "written",
+          "body": "اكتب جملة عن عادتك اليومية.",
+          "modelAnswer": "I usually drink milk in the morning.",
+          "explain": "استخدم كلمة تكرار.",
+          "difficulty": 2
+        },
+        {
+          "id": "e457-se-presentrvq8",
+          "type": "written",
+          "body": "اشرح متى نضيف s إلى الفعل.",
+          "modelAnswer": "نضيف s مع he وshe وit في المضارع البسيط.",
+          "explain": "فاعل مفرد غائب.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
