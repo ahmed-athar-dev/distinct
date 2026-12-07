@@ -440857,6 +440857,783 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-dent-billx-practice",
+      "lessonId": "les-bil9-share",
+      "topicId": "top-bil9-1",
+      "subjectId": "subj-dent-billx",
+      "title": "اختبار تدريبي شامل: الفواتير والتغطية: حساب إداري (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb998x01",
+          "type": "mcq",
+          "body": "6 بنود بسعر 30:",
+          "choices": [
+            "24",
+            "36",
+            "180",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "6 × 30. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x02",
+          "type": "mcq",
+          "body": "بندان 100 و60:",
+          "choices": [
+            "40",
+            "6000",
+            "100",
+            "160"
+          ],
+          "answer": 3,
+          "explain": "100 + 60 كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x03",
+          "type": "mcq",
+          "body": "300 بتغطية 60%:",
+          "choices": [
+            "120",
+            "180",
+            "500",
+            "360"
+          ],
+          "answer": 1,
+          "explain": "300 × 0.6 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb998x04",
+          "type": "mcq",
+          "body": "مجموع 250 ومغطى 150، يدفع المراجع:",
+          "choices": [
+            "250",
+            "150",
+            "100",
+            "400"
+          ],
+          "answer": 2,
+          "explain": "250 − 150 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb998x05",
+          "type": "tf",
+          "body": "ما يدفعه المراجع = المجموع − المغطى.",
+          "answer": true,
+          "explain": "تعريف كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x06",
+          "type": "written",
+          "body": "اشرح حساب مجموع الفاتورة.",
+          "modelAnswer": "كمية؛ سعر؛ ضرب؛ جمع",
+          "explain": "نضرب الكمية في السعر ثم نجمع البنود.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-edu-lessonx-practice",
+      "lessonId": "les-lsn9-share",
+      "topicId": "top-lsn9-1",
+      "subjectId": "subj-edu-lessonx",
+      "title": "اختبار تدريبي شامل: تخطيط زمن الحصة: حساب (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb998x07",
+          "type": "mcq",
+          "body": "15 + 10 + 20:",
+          "choices": [
+            "30",
+            "45",
+            "35",
+            "25"
+          ],
+          "answer": 1,
+          "explain": "جمع. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x08",
+          "type": "mcq",
+          "body": "حصة 40 ومستعمل 35:",
+          "choices": [
+            "35",
+            "40",
+            "5",
+            "75"
+          ],
+          "answer": 2,
+          "explain": "40 − 35 كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x09",
+          "type": "mcq",
+          "body": "6 دقائق من 30:",
+          "choices": [
+            "6%",
+            "500%",
+            "5%",
+            "20%"
+          ],
+          "answer": 3,
+          "explain": "6 ÷ 30 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb998x10",
+          "type": "mcq",
+          "body": "30 دقيقة وخمس مجموعات:",
+          "choices": [
+            "35",
+            "6",
+            "25",
+            "150"
+          ],
+          "answer": 1,
+          "explain": "30 ÷ 5 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb998x11",
+          "type": "tf",
+          "body": "زيادة عدد المجموعات تقلل زمن كل مجموعة.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x12",
+          "type": "written",
+          "body": "اشرح توزيع زمن الحصة.",
+          "modelAnswer": "مراحل؛ جمع؛ حصة؛ متبقٍ",
+          "explain": "نجمع أزمنة المراحل ونطرحها من زمن الحصة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-it-latencyx-practice",
+      "lessonId": "les-lat9-loss",
+      "topicId": "top-lat9-1",
+      "subjectId": "subj-it-latencyx",
+      "title": "اختبار تدريبي شامل: زمن الاستجابة وفقد الحزم: حساب (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb998x13",
+          "type": "mcq",
+          "body": "متوسط 10 و20 و30:",
+          "choices": [
+            "60",
+            "10",
+            "20",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "60 ÷ 3. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x14",
+          "type": "mcq",
+          "body": "مسار 3 + 6 + 5:",
+          "choices": [
+            "11",
+            "8",
+            "90",
+            "14"
+          ],
+          "answer": 3,
+          "explain": "جمع كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x15",
+          "type": "mcq",
+          "body": "4 مفقودة من 80:",
+          "choices": [
+            "0.5%",
+            "5%",
+            "4%",
+            "20%"
+          ],
+          "answer": 1,
+          "explain": "4 ÷ 80 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb998x16",
+          "type": "mcq",
+          "body": "مرسلة 200 ومفقودة 10، المستلمة:",
+          "choices": [
+            "10",
+            "210",
+            "200",
+            "190"
+          ],
+          "answer": 3,
+          "explain": "200 − 10 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb998x17",
+          "type": "tf",
+          "body": "زيادة المفقودة ترفع نسبة الفقد.",
+          "answer": true,
+          "explain": "البسط أكبر كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb998x18",
+          "type": "written",
+          "body": "اشرح نسبة فقد الحزم.",
+          "modelAnswer": "مفقودة؛ مرسلة؛ قسمة؛ نسبة",
+          "explain": "نقسم المفقودة على المرسلة ونضرب في 100.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-rnd9-time",
+      "lessonId": "les-rnd9-time",
+      "topicId": "top-rnd9-1",
+      "subjectId": "subj-nurs-roundx",
+      "title": "اختبار: زمن الجولات وعددها",
+      "questions": [
+        {
+          "id": "qb999x11",
+          "type": "mcq",
+          "body": "زمن الجولة =:",
+          "choices": [
+            "المرضى + الدقائق",
+            "المرضى × الدقائق",
+            "المرضى ÷ الدقائق",
+            "الدقائق فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb999x12",
+          "type": "mcq",
+          "body": "12 مريضاً بأربع دقائق:",
+          "choices": [
+            "16",
+            "3",
+            "48",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "12 × 4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb999x13",
+          "type": "mcq",
+          "body": "وردية 480 وجولة 60:",
+          "choices": [
+            "28800",
+            "420",
+            "540",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "480 ÷ 60 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb999x14",
+          "type": "tf",
+          "body": "زيادة زمن الجولة تقلل عدد الجولات.",
+          "answer": true,
+          "explain": "المقام أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb999x15",
+          "type": "tf",
+          "body": "عدد الجولات = الوردية × زمن الجولة.",
+          "answer": false,
+          "explain": "قسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb999x16",
+          "type": "mcq",
+          "body": "8 مرضى بخمس دقائق:",
+          "choices": [
+            "40",
+            "13",
+            "1.6",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "8 × 5 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb999x17",
+          "type": "written",
+          "body": "اشرح حساب عدد الجولات.",
+          "modelAnswer": "وردية؛ جولة؛ قسمة؛ عدد؛ 8؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم دقائق الوردية على زمن الجولة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-rnd9-doc",
+      "lessonId": "les-rnd9-doc",
+      "topicId": "top-rnd9-1",
+      "subjectId": "subj-nurs-roundx",
+      "title": "اختبار: توزيع زمن الوردية",
+      "questions": [
+        {
+          "id": "qb999x21",
+          "type": "mcq",
+          "body": "الزمن المباشر =:",
+          "choices": [
+            "الوردية + التوثيق",
+            "الوردية − التوثيق − الاستراحة",
+            "الوردية × التوثيق",
+            "التوثيق فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb999x22",
+          "type": "mcq",
+          "body": "120 من 480:",
+          "choices": [
+            "120%",
+            "4%",
+            "25%",
+            "75%"
+          ],
+          "answer": 2,
+          "explain": "120 ÷ 480 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb999x23",
+          "type": "mcq",
+          "body": "300 دقيقة و10 مرضى:",
+          "choices": [
+            "3000",
+            "290",
+            "310",
+            "30"
+          ],
+          "answer": 3,
+          "explain": "300 ÷ 10 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb999x24",
+          "type": "tf",
+          "body": "زيادة التوثيق تقلل الزمن المباشر.",
+          "answer": true,
+          "explain": "طرح أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb999x25",
+          "type": "tf",
+          "body": "الزمن لكل مريض = المباشر × المرضى.",
+          "answer": false,
+          "explain": "قسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb999x26",
+          "type": "mcq",
+          "body": "48 من 240:",
+          "choices": [
+            "20%",
+            "48%",
+            "5%",
+            "500%"
+          ],
+          "answer": 0,
+          "explain": "48 ÷ 240 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb999x27",
+          "type": "written",
+          "body": "اشرح حساب الزمن المباشر.",
+          "modelAnswer": "وردية؛ توثيق؛ استراحة؛ طرح؛ 300؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نطرح التوثيق والاستراحة من زمن الوردية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cal9-slope",
+      "lessonId": "les-cal9-slope",
+      "topicId": "top-cal9-1",
+      "subjectId": "subj-medlab-calibx",
+      "title": "اختبار: الميل ومعايرة القياس",
+      "questions": [
+        {
+          "id": "qb1000x11",
+          "type": "mcq",
+          "body": "الميل =:",
+          "choices": [
+            "Δx ÷ Δy",
+            "Δy ÷ Δx",
+            "Δy × Δx",
+            "Δy + Δx"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1000x12",
+          "type": "mcq",
+          "body": "(2،10) و(6،30):",
+          "choices": [
+            "20",
+            "4",
+            "5",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "20 ÷ 4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1000x13",
+          "type": "mcq",
+          "body": "ميل 2 عند x = 7:",
+          "choices": [
+            "9",
+            "3.5",
+            "5",
+            "14"
+          ],
+          "answer": 3,
+          "explain": "2 × 7 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1000x14",
+          "type": "tf",
+          "body": "الميل الأكبر يعني تغيراً أسرع في y.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1000x15",
+          "type": "tf",
+          "body": "الميل يحسب بجمع الفروق.",
+          "answer": false,
+          "explain": "بالقسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1000x16",
+          "type": "mcq",
+          "body": "(0،0) و(5،15):",
+          "choices": [
+            "3",
+            "20",
+            "75",
+            "0.33"
+          ],
+          "answer": 0,
+          "explain": "15 ÷ 5 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1000x17",
+          "type": "written",
+          "body": "اشرح حساب الميل.",
+          "modelAnswer": "فرق؛ y؛ x؛ قسمة؛ 2؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم فرق y على فرق x.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cal9-err",
+      "lessonId": "les-cal9-err",
+      "topicId": "top-cal9-1",
+      "subjectId": "subj-medlab-calibx",
+      "title": "اختبار: الخطأ ونسبته",
+      "questions": [
+        {
+          "id": "qb1000x21",
+          "type": "mcq",
+          "body": "الخطأ =:",
+          "choices": [
+            "المقيس + المتوقع",
+            "المقيس − المتوقع",
+            "المقيس ÷ المتوقع",
+            "المتوقع فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1000x22",
+          "type": "mcq",
+          "body": "52 مقيسة و50 متوقعة، النسبة:",
+          "choices": [
+            "2%",
+            "104%",
+            "4%",
+            "50%"
+          ],
+          "answer": 2,
+          "explain": "2 ÷ 50 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1000x23",
+          "type": "mcq",
+          "body": "متوسط أخطاء 1 و3 و2:",
+          "choices": [
+            "6",
+            "1",
+            "3",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "6 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1000x24",
+          "type": "tf",
+          "body": "القيمة المطلقة تهمل الإشارة.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1000x25",
+          "type": "tf",
+          "body": "الخطأ يحسب بجمع المقيس والمتوقع.",
+          "answer": false,
+          "explain": "بالطرح كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1000x26",
+          "type": "mcq",
+          "body": "98 مقيسة من 100 متوقعة:",
+          "choices": [
+            "98%",
+            "2%",
+            "102%",
+            "9800%"
+          ],
+          "answer": 0,
+          "explain": "98 ÷ 100 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1000x27",
+          "type": "written",
+          "body": "اشرح نسبة الخطأ.",
+          "modelAnswer": "مقيس؛ متوقع؛ طرح؛ قسمة؛ 4؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم القيمة المطلقة للخطأ على المتوقع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-lon9-si",
+      "lessonId": "les-lon9-si",
+      "topicId": "top-lon9-1",
+      "subjectId": "subj-bus-loanx",
+      "title": "اختبار: الفائدة البسيطة",
+      "questions": [
+        {
+          "id": "qb1001x11",
+          "type": "mcq",
+          "body": "الفائدة البسيطة =:",
+          "choices": [
+            "المبلغ + النسبة",
+            "المبلغ × النسبة × السنوات",
+            "المبلغ ÷ النسبة",
+            "المبلغ فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1001x12",
+          "type": "mcq",
+          "body": "2000 بنسبة 4% لثلاث سنوات:",
+          "choices": [
+            "80",
+            "2240",
+            "240",
+            "24"
+          ],
+          "answer": 2,
+          "explain": "2000 × 0.04 × 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1001x13",
+          "type": "mcq",
+          "body": "500 بنسبة 10% لسنة:",
+          "choices": [
+            "510",
+            "5",
+            "550",
+            "50"
+          ],
+          "answer": 3,
+          "explain": "500 × 0.1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1001x14",
+          "type": "tf",
+          "body": "زيادة السنوات تزيد الفائدة البسيطة.",
+          "answer": true,
+          "explain": "حاصل ضرب أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1001x15",
+          "type": "tf",
+          "body": "المجموع = المبلغ − الفائدة.",
+          "answer": false,
+          "explain": "جمع كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1001x16",
+          "type": "mcq",
+          "body": "1000 بنسبة 5% لسنتين، المجموع:",
+          "choices": [
+            "1100",
+            "100",
+            "1050",
+            "1200"
+          ],
+          "answer": 0,
+          "explain": "1000 + 100 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1001x17",
+          "type": "written",
+          "body": "اشرح حساب الفائدة البسيطة.",
+          "modelAnswer": "مبلغ؛ نسبة؛ سنوات؛ ضرب؛ 100؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب المبلغ في النسبة وفي عدد السنوات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-lon9-inst",
+      "lessonId": "les-lon9-inst",
+      "topicId": "top-lon9-1",
+      "subjectId": "subj-bus-loanx",
+      "title": "اختبار: القسط والرصيد المتبقي",
+      "questions": [
+        {
+          "id": "qb1001x21",
+          "type": "mcq",
+          "body": "القسط الشهري =:",
+          "choices": [
+            "المجموع × الأشهر",
+            "المجموع ÷ الأشهر",
+            "الأشهر ÷ المجموع",
+            "المجموع فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1001x22",
+          "type": "mcq",
+          "body": "900 وقسط 150:",
+          "choices": [
+            "135000 شهر",
+            "750 شهراً",
+            "6 أشهر",
+            "1050 شهراً"
+          ],
+          "answer": 2,
+          "explain": "900 ÷ 150 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1001x23",
+          "type": "mcq",
+          "body": "1800 على 9 أشهر:",
+          "choices": [
+            "16200",
+            "1791",
+            "1809",
+            "200"
+          ],
+          "answer": 3,
+          "explain": "1800 ÷ 9 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1001x24",
+          "type": "tf",
+          "body": "زيادة عدد الأشهر تقلل القسط.",
+          "answer": true,
+          "explain": "المقام أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1001x25",
+          "type": "tf",
+          "body": "المتبقي = المجموع + المسدد.",
+          "answer": false,
+          "explain": "طرح كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1001x26",
+          "type": "mcq",
+          "body": "1200 ومسدد 500:",
+          "choices": [
+            "700",
+            "1700",
+            "500",
+            "1200"
+          ],
+          "answer": 0,
+          "explain": "1200 − 500 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1001x27",
+          "type": "written",
+          "body": "اشرح حساب القسط.",
+          "modelAnswer": "مجموع؛ أشهر؛ قسمة؛ قسط؛ 100؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم المجموع على عدد الأشهر.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
