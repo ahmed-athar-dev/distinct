@@ -194497,6 +194497,144 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "id": "jo-top-m6-dig-tools",
+                  "name": "Grade 6 Digital Skills: Screenshots, tables and quizzes",
+                  "lessons": [
+                    {
+                      "id": "jo-les-m6-dig-shot",
+                      "title": "Capturing screenshots (PrtScn, Alt+PrtScn, Snipping Tool)",
+                      "minutes": 40,
+                      "requires": [
+                        "jo-les-m6-dig-train"
+                      ],
+                      "summary": "Capture the screen with keyboard shortcuts and the Snipping Tool, then paste and save.",
+                      "points": [
+                        "A screenshot is a picture of what is on your screen. It is useful for a report, for example capturing a simulation.",
+                        "Method 1, the Print Screen key (PrtScn, Prt Scr or Print Screen Key): press it to capture the whole screen. The picture is copied to the clipboard.",
+                        "Alt + PrtScn captures only the active window.",
+                        "Paste the picture with Ctrl + V into Paint, Word or Google Docs. You can edit it or write notes.",
+                        "Method 2, the Snipping Tool: press Win + Shift + S. A toolbar appears at the top of the screen with four modes: Rectangle (drag to choose a part), Freeform (draw any shape), Window (one window only) and Full screen.",
+                        "After capture, a notification appears at the bottom. Click it to open the editing tools.",
+                        "Saving: PNG keeps high quality but a bigger file. JPG gives a smaller file with a small loss of quality.",
+                        "Worked example: you want only one simulation window. Use Alt + PrtScn, or Win + Shift + S and choose Window."
+                      ],
+                      "terms": [
+                        {
+                          "t": "screenshot",
+                          "d": "لقطة شاشة"
+                        },
+                        {
+                          "t": "clipboard",
+                          "d": "الحافظة"
+                        },
+                        {
+                          "t": "Snipping Tool",
+                          "d": "أداة القصاصة"
+                        }
+                      ],
+                      "examples": [
+                        "Win + Shift + S opens the Snipping Tool.",
+                        "Ctrl + V pastes."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        {
+                          "resourceId": "res-nccd-g6-dig-f1",
+                          "note": "Unit 3 task, pp53-56"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "jo-les-m6-dig-table",
+                      "title": "Docs tables, images and sharing",
+                      "minutes": 40,
+                      "requires": [
+                        "jo-les-m6-dig-shot"
+                      ],
+                      "summary": "Insert a table and image in Google Docs, save and share the file with classmates and teacher.",
+                      "points": [
+                        "To record results, insert a table: open your Google Docs file, click Insert, then Table, and choose the number of columns and rows. Example: 7 columns by 4 rows.",
+                        "To add a picture into a cell: click inside the cell, choose Insert, then Image, then Upload from computer (or Google Drive). Resize it so it is clear.",
+                        "Files are saved automatically in Google Drive.",
+                        "To share: click the Share button at the top, choose Anyone with the link, and set permission (Viewer, Commenter or Editor) according to the need.",
+                        "Worked example: for a group report, give classmates Editor access and the teacher Viewer or Commenter access.",
+                        "Safety: share only with the right people and do not share your password."
+                      ],
+                      "terms": [
+                        {
+                          "t": "table",
+                          "d": "جدول"
+                        },
+                        {
+                          "t": "Insert",
+                          "d": "إدراج"
+                        },
+                        {
+                          "t": "Share",
+                          "d": "مشاركة"
+                        },
+                        {
+                          "t": "Google Drive",
+                          "d": "تخزين جوجل"
+                        }
+                      ],
+                      "examples": [
+                        "Insert, Table, 7 x 4."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        {
+                          "resourceId": "res-nccd-g6-dig-f1",
+                          "note": "Unit 3 task, pp55-56"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "jo-les-m6-dig-kahoot",
+                      "title": "Making a quiz with Kahoot",
+                      "minutes": 40,
+                      "requires": [
+                        "jo-les-m6-dig-table"
+                      ],
+                      "summary": "Create a Kahoot quiz: account, theme, question types, time limit, points and answers.",
+                      "points": [
+                        "Kahoot is a website for creating quiz games. Open kahoot.com, then create an account with your email or log in if you already have one.",
+                        "Click Create, then choose Create a Kahoot. Choose the Theme you like from the list on the right.",
+                        "Question type: Quiz (multiple choice) or True/False.",
+                        "Time limit: the time allowed per question, for example 20 seconds. A shorter time makes it more challenging.",
+                        "Points: Standard points reward correct and fast answers. Answer options: single select (one answer) or multiple select.",
+                        "Type the question in \"Start typing your question\". You can add an image or video with \"Find and insert media\" or \"Upload file\".",
+                        "Enter the answer choices, up to 4. Mark the correct one by tapping the circle beside it, so the system can calculate points.",
+                        "Worked example: question \"Which tool captures a part of the screen?\" Answers: Snipping Tool (correct), Paint, Calculator, Clock."
+                      ],
+                      "terms": [
+                        {
+                          "t": "Kahoot",
+                          "d": "منصة كاهوت"
+                        },
+                        {
+                          "t": "time limit",
+                          "d": "الحد الزمني"
+                        },
+                        {
+                          "t": "theme",
+                          "d": "السمة"
+                        }
+                      ],
+                      "examples": [
+                        "20 seconds, standard points, single select."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        {
+                          "resourceId": "res-nccd-g6-dig-f1",
+                          "note": "Unit 4 task, pp103-106"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
