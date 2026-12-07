@@ -319131,6 +319131,297 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-pf-pf1b-e343",
+      "lessonId": "eg-les-g11-pf-pf1b",
+      "topicId": "eg-top-g11-pf-u1",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: Grandeurs scalaires et vectorielles et analyse dimensionnelle",
+      "questions": [
+        {
+          "id": "e343-pf1bq1",
+          "type": "mcq",
+          "body": "Laquelle est une grandeur vectorielle?",
+          "choices": [
+            "La masse",
+            "La temperature",
+            "Le temps",
+            "La force et le deplacement"
+          ],
+          "answer": 3,
+          "explain": "types كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e343-pf1bq2",
+          "type": "mcq",
+          "body": "La resultante de forces perpendiculaires de 6 N et 8 N vaut:",
+          "choices": [
+            "2 N",
+            "14 N",
+            "10 N",
+            "48 N"
+          ],
+          "answer": 2,
+          "explain": "calcul كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e343-pf1bq3",
+          "type": "mcq",
+          "body": "Les dimensions de la vitesse sont:",
+          "choices": [
+            "T⁻¹ seulement",
+            "LT",
+            "LT⁻¹",
+            "ML"
+          ],
+          "answer": 2,
+          "explain": "dimensions كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e343-pf1bq4",
+          "type": "mcq",
+          "body": "L utilite principale de l analyse dimensionnelle est:",
+          "choices": [
+            "changer les unites",
+            "verifier la validite des equations",
+            "grossir les nombres",
+            "eviter la mesure"
+          ],
+          "answer": 1,
+          "explain": "utilites كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e343-pf1bq5",
+          "type": "tf",
+          "body": "La masse est une grandeur scalaire determinee par sa seule valeur.",
+          "answer": true,
+          "explain": "types كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e343-pf1bq6",
+          "type": "tf",
+          "body": "Les deux membres d une equation correcte peuvent differer en dimensions.",
+          "answer": false,
+          "explain": "Ils doivent avoir les memes dimensions.",
+          "difficulty": 2
+        },
+        {
+          "id": "e343-pf1bq7",
+          "type": "written",
+          "body": "Classez: temperature, vitesse, masse, acceleration, energie, deplacement.",
+          "modelAnswer": "Scalaires: temperature, masse, energie; vectorielles: vitesse, acceleration, deplacement.",
+          "explain": "classification.",
+          "difficulty": 2
+        },
+        {
+          "id": "e343-pf1bq8",
+          "type": "written",
+          "body": "Verifiez dimensionnellement l equation x = ½at².",
+          "modelAnswer": "x a la dimension L; at² a les dimensions (LT⁻²)(T²) = L; l equation est donc homogene.",
+          "explain": "analyse كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pf-pf4b-e343",
+      "lessonId": "eg-les-g11-pf-pf4b",
+      "topicId": "eg-top-g11-pf-u4",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: Chaleur massique et echange thermique",
+      "questions": [
+        {
+          "id": "e343-pf4bq1",
+          "type": "mcq",
+          "body": "Le transfert de chaleur dans le vide se fait par:",
+          "choices": [
+            "le rayonnement",
+            "la convection",
+            "la conduction",
+            "le contact"
+          ],
+          "answer": 0,
+          "explain": "modes كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e343-pf4bq2",
+          "type": "mcq",
+          "body": "La convection se produit dans:",
+          "choices": [
+            "les liquides et les gaz",
+            "le verre",
+            "le vide",
+            "les solides seulement"
+          ],
+          "answer": 0,
+          "explain": "modes كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e343-pf4bq3",
+          "type": "mcq",
+          "body": "La quantite de chaleur Q vaut:",
+          "choices": [
+            "m + c + T",
+            "m × c × ΔT",
+            "m ÷ c",
+            "c × T seulement"
+          ],
+          "answer": 1,
+          "explain": "formule كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e343-pf4bq4",
+          "type": "mcq",
+          "body": "La grande chaleur massique de l eau sert a:",
+          "choices": [
+            "rien",
+            "adoucir le climat des cotes",
+            "geler les mers",
+            "bouillir plus vite seulement"
+          ],
+          "answer": 1,
+          "explain": "applications.",
+          "difficulty": 2
+        },
+        {
+          "id": "e343-pf4bq5",
+          "type": "tf",
+          "body": "Dans un recipient isole, la chaleur perdue par le corps chaud egale celle gagnee par le froid.",
+          "answer": true,
+          "explain": "principe كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e343-pf4bq6",
+          "type": "tf",
+          "body": "Les surfaces blanches absorbent plus de rayonnement que les noires.",
+          "answer": false,
+          "explain": "Le noir absorbe davantage.",
+          "difficulty": 2
+        },
+        {
+          "id": "e343-pf4bq7",
+          "type": "written",
+          "body": "Calculez la chaleur pour elever 1 kg d eau de 20°C a 60°C (c = 4186).",
+          "modelAnswer": "ΔT = 40; Q = 1 × 4186 × 40 = 167440 J.",
+          "explain": "application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e343-pf4bq8",
+          "type": "written",
+          "body": "Nous avons melange des masses egales d eau a 80°C et 20°C: quelle est la temperature d equilibre et pourquoi?",
+          "modelAnswer": "50°C, car la chaleur perdue par l eau chaude egale celle gagnee par l eau froide et les masses sont egales.",
+          "explain": "comprehension.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-sb-sb9b-e344",
+      "lessonId": "eg-les-g11-sb-sb9b",
+      "topicId": "eg-top-g11-sb-u9",
+      "subjectId": "eg-subj-g11-spanish",
+      "title": "اختبار: Mi barrio: lugares, direcciones y descripcion de la ciudad",
+      "questions": [
+        {
+          "id": "e344-sb9bq1",
+          "type": "mcq",
+          "body": "La farmacia esta ___ del banco.",
+          "choices": [
+            "dentro del pasado",
+            "nunca",
+            "al lado",
+            "ayer"
+          ],
+          "answer": 2,
+          "explain": "preposiciones.",
+          "difficulty": 1
+        },
+        {
+          "id": "e344-sb9bq2",
+          "type": "mcq",
+          "body": "Para describir como era el barrio antes usamos:",
+          "choices": [
+            "hay / es",
+            "habia / era",
+            "haya",
+            "habra / sera"
+          ],
+          "answer": 1,
+          "explain": "tiempos كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e344-sb9bq3",
+          "type": "mcq",
+          "body": "¿Donde esta la biblioteca? Esta ___ del parque.",
+          "choices": [
+            "manana",
+            "ayer",
+            "siempre",
+            "enfrente"
+          ],
+          "answer": 3,
+          "explain": "preposiciones.",
+          "difficulty": 2
+        },
+        {
+          "id": "e344-sb9bq4",
+          "type": "mcq",
+          "body": "Una ventaja del campo es que:",
+          "choices": [
+            "hay mas trafico",
+            "hay mas contaminacion",
+            "el aire es mas limpio",
+            "hay mas ruido"
+          ],
+          "answer": 2,
+          "explain": "comparacion.",
+          "difficulty": 2
+        },
+        {
+          "id": "e344-sb9bq5",
+          "type": "tf",
+          "body": "Siga todo recto y gire a la derecha en el semaforo.",
+          "answer": true,
+          "explain": "indicaciones.",
+          "difficulty": 1
+        },
+        {
+          "id": "e344-sb9bq6",
+          "type": "tf",
+          "body": "Antes habia mas coches en el barrio tranquilo del texto.",
+          "answer": false,
+          "explain": "Antes habia menos coches.",
+          "difficulty": 2
+        },
+        {
+          "id": "e344-sb9bq7",
+          "type": "written",
+          "body": "Escribe tres indicaciones para llegar de tu casa a la escuela.",
+          "modelAnswer": "Siga todo recto, cruce la calle y tome la segunda calle a la izquierda; la escuela esta al lado del parque.",
+          "explain": "produccion كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e344-sb9bq8",
+          "type": "written",
+          "body": "Compara tu barrio actual con el barrio de antes en dos frases.",
+          "modelAnswer": "Ahora hay mas tiendas y mas coches; antes habia menos edificios y las calles eran mas tranquilas.",
+          "explain": "produccion كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
