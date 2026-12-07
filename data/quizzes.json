@@ -469939,6 +469939,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-ecomp3-rc",
+      "lessonId": "les-ecomp3-rc",
+      "topicId": "top-ecomp-adv2",
+      "subjectId": "subj-elec-comp",
+      "title": "اختبار: شحن المكثف والثابت الزمني",
+      "questions": [
+        {
+          "id": "ecomp3724-rc-1",
+          "type": "mcq",
+          "body": "R=10k وC=100µF، τ =",
+          "choices": [
+            "1 s",
+            "10 s",
+            "0.1 s",
+            "1 ms"
+          ],
+          "answer": 0,
+          "explain": "10000×0.0001.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rc-2",
+          "type": "mcq",
+          "body": "الجهد عند t=τ مع 5 V:",
+          "choices": [
+            "5 V",
+            "3.16 V",
+            "2.5 V",
+            "1.84 V"
+          ],
+          "answer": 1,
+          "explain": "0.632×5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rc-3",
+          "type": "mcq",
+          "body": "R=47k وC=10µF، τ =",
+          "choices": [
+            "4.7 s",
+            "47 s",
+            "0.47 s",
+            "0.047 s"
+          ],
+          "answer": 2,
+          "explain": "قيم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rc-4",
+          "type": "mcq",
+          "body": "τ =",
+          "choices": [
+            "R÷C",
+            "R+C",
+            "C÷R",
+            "RC"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rc-5",
+          "type": "mcq",
+          "body": "R أكبر تجعل الشحن:",
+          "choices": [
+            "أبطأ",
+            "أسرع",
+            "ثابتًا",
+            "فوريًا"
+          ],
+          "answer": 0,
+          "explain": "τ أكبر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rc-6",
+          "type": "tf",
+          "body": "بعد τ يبلغ المكثف نحو 63%.",
+          "answer": true,
+          "explain": "خاصية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rc-7",
+          "type": "tf",
+          "body": "يشحن المكثف فورًا.",
+          "answer": false,
+          "explain": "تدريجيًا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rc-8",
+          "type": "tf",
+          "body": "C أكبر يعني شحنًا أبطأ.",
+          "answer": true,
+          "explain": "τ أكبر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rc-9",
+          "type": "tf",
+          "body": "τ=R÷C.",
+          "answer": false,
+          "explain": "RC. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ecomp3-q",
+      "lessonId": "les-ecomp3-q",
+      "topicId": "top-ecomp-adv2",
+      "subjectId": "subj-elec-comp",
+      "title": "اختبار: الشحنة والطاقة المخزنة",
+      "questions": [
+        {
+          "id": "ecomp3724-q-1",
+          "type": "mcq",
+          "body": "C=100µF وV=12، Q =",
+          "choices": [
+            "12 mC",
+            "1.2 mC",
+            "0.12 mC",
+            "100 mC"
+          ],
+          "answer": 1,
+          "explain": "CV. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-q-2",
+          "type": "mcq",
+          "body": "E لنفس المكثف:",
+          "choices": [
+            "14.4 mJ",
+            "1.2 mJ",
+            "7.2 mJ",
+            "72 mJ"
+          ],
+          "answer": 2,
+          "explain": "½CV². وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-q-3",
+          "type": "mcq",
+          "body": "C=470µF وV=5، Q =",
+          "choices": [
+            "23.5 mC",
+            "0.47 mC",
+            "5 mC",
+            "2.35 mC"
+          ],
+          "answer": 3,
+          "explain": "CV. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-q-4",
+          "type": "mcq",
+          "body": "E لهذا المكثف:",
+          "choices": [
+            "5.875 mJ",
+            "11.75 mJ",
+            "2.35 mJ",
+            "0.5 mJ"
+          ],
+          "answer": 0,
+          "explain": "½CV². وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-q-5",
+          "type": "mcq",
+          "body": "مضاعفة V تضاعف E:",
+          "choices": [
+            "مرتين",
+            "4 مرات",
+            "لا تغير",
+            "8 مرات"
+          ],
+          "answer": 1,
+          "explain": "V². وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-q-6",
+          "type": "tf",
+          "body": "E تتناسب مع مربع الجهد.",
+          "answer": true,
+          "explain": "V². وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-q-7",
+          "type": "tf",
+          "body": "المكثف لا يخزن شحنة بعد الفصل.",
+          "answer": false,
+          "explain": "قد يخزنها.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-q-8",
+          "type": "tf",
+          "body": "Q=CV.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-q-9",
+          "type": "tf",
+          "body": "تفرغ المكثفات بلمسها.",
+          "answer": false,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ecomp3-comb",
+      "lessonId": "les-ecomp3-comb",
+      "topicId": "top-ecomp-adv2",
+      "subjectId": "subj-elec-comp",
+      "title": "اختبار: توصيل المكثفات",
+      "questions": [
+        {
+          "id": "ecomp3724-comb-1",
+          "type": "mcq",
+          "body": "10µF و22µF توازٍ:",
+          "choices": [
+            "6.9 µF",
+            "220 µF",
+            "32 µF",
+            "12 µF"
+          ],
+          "answer": 2,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-comb-2",
+          "type": "mcq",
+          "body": "10µF و10µF توالٍ:",
+          "choices": [
+            "20 µF",
+            "10 µF",
+            "100 µF",
+            "5 µF"
+          ],
+          "answer": 3,
+          "explain": "الناتج 5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-comb-3",
+          "type": "mcq",
+          "body": "10µF و40µF توالٍ:",
+          "choices": [
+            "8 µF",
+            "50 µF",
+            "400 µF",
+            "30 µF"
+          ],
+          "answer": 0,
+          "explain": "400÷50. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-comb-4",
+          "type": "mcq",
+          "body": "التوالي يعطي سعة:",
+          "choices": [
+            "أكبر من الأكبر",
+            "أصغر من الأصغر",
+            "مجموعًا",
+            "ثابتة"
+          ],
+          "answer": 1,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-comb-5",
+          "type": "mcq",
+          "body": "الجهد المقنن:",
+          "choices": [
+            "يتجاوز بأمان",
+            "لا أهمية",
+            "لا يتجاوز",
+            "يضاعف"
+          ],
+          "answer": 2,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-comb-6",
+          "type": "tf",
+          "body": "التوازي يزيد السعة.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-comb-7",
+          "type": "tf",
+          "body": "التوالي يزيد السعة.",
+          "answer": false,
+          "explain": "يقللها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-comb-8",
+          "type": "tf",
+          "body": "لا نتجاوز الجهد المقنن.",
+          "answer": true,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-comb-9",
+          "type": "tf",
+          "body": "10 و10 توالٍ تعطي 20.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ecomp3-rect",
+      "lessonId": "les-ecomp3-rect",
+      "topicId": "top-ecomp-adv2",
+      "subjectId": "subj-elec-comp",
+      "title": "اختبار: التقويم بالثنائي",
+      "questions": [
+        {
+          "id": "ecomp3724-rect-1",
+          "type": "mcq",
+          "body": "Vrms=12، Vpeak ≈",
+          "choices": [
+            "12 V",
+            "24 V",
+            "8.5 V",
+            "16.97 V"
+          ],
+          "answer": 3,
+          "explain": "×√2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rect-2",
+          "type": "mcq",
+          "body": "القمة الخارجة:",
+          "choices": [
+            "16.27 V",
+            "16.97 V",
+            "12 V",
+            "11.3 V"
+          ],
+          "answer": 0,
+          "explain": "−0.7. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rect-3",
+          "type": "mcq",
+          "body": "Vrms=9، الخارج ≈",
+          "choices": [
+            "9 V",
+            "12.03 V",
+            "12.73 V",
+            "8.3 V"
+          ],
+          "answer": 1,
+          "explain": "12.73−0.7.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rect-4",
+          "type": "mcq",
+          "body": "الثنائي يمرر التيار:",
+          "choices": [
+            "في الاتجاهين",
+            "لا يمرر",
+            "في اتجاه واحد",
+            "للمتناوب فقط"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rect-5",
+          "type": "mcq",
+          "body": "مكثف التنعيم يقلل:",
+          "choices": [
+            "الجهد المتوسط فقط",
+            "التيار كله",
+            "التردد",
+            "التموج"
+          ],
+          "answer": 3,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rect-6",
+          "type": "tf",
+          "body": "الثنائي يقوم التيار المتناوب.",
+          "answer": true,
+          "explain": "اتجاه واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rect-7",
+          "type": "tf",
+          "body": "الخرج يساوي Vpeak بلا هبوط.",
+          "answer": false,
+          "explain": "0.7 V. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rect-8",
+          "type": "tf",
+          "body": "المكثف ينعم الخرج.",
+          "answer": true,
+          "explain": "تخزين. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-rect-9",
+          "type": "tf",
+          "body": "Vpeak=Vrms÷√2.",
+          "answer": false,
+          "explain": "×√2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ecomp3-led",
+      "lessonId": "les-ecomp3-led",
+      "topicId": "top-ecomp-adv2",
+      "subjectId": "subj-elec-comp",
+      "title": "اختبار: مقاومة الحماية للـ LED وقدرتها",
+      "questions": [
+        {
+          "id": "ecomp3724-led-1",
+          "type": "mcq",
+          "body": "R للمثال الأول ≈",
+          "choices": [
+            "466.7 Ω",
+            "4667 Ω",
+            "46.7 Ω",
+            "7 Ω"
+          ],
+          "answer": 0,
+          "explain": "7÷0.015. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-led-2",
+          "type": "mcq",
+          "body": "التيار بمقاومة 470:",
+          "choices": [
+            "15 mA",
+            "14.89 mA",
+            "19 mA",
+            "1.5 mA"
+          ],
+          "answer": 1,
+          "explain": "7÷470. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-led-3",
+          "type": "mcq",
+          "body": "قدرة المقاومة ≈",
+          "choices": [
+            "1 W",
+            "0.01 W",
+            "0.104 W",
+            "5 W"
+          ],
+          "answer": 2,
+          "explain": "I²R. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-led-4",
+          "type": "mcq",
+          "body": "Vs=5 وI=10 mA، R =",
+          "choices": [
+            "500 Ω",
+            "50 Ω",
+            "3 Ω",
+            "300 Ω"
+          ],
+          "answer": 3,
+          "explain": "3÷0.01. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-led-5",
+          "type": "mcq",
+          "body": "LED بلا مقاومة:",
+          "choices": [
+            "قد يتلف",
+            "آمن",
+            "أسطع بأمان",
+            "لا يعمل أبدًا"
+          ],
+          "answer": 0,
+          "explain": "تيار كبير.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-led-6",
+          "type": "tf",
+          "body": "نختار أقرب قيمة قياسية.",
+          "answer": true,
+          "explain": "عمليًا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-led-7",
+          "type": "tf",
+          "body": "نحذف المقاومة لزيادة السطوع.",
+          "answer": false,
+          "explain": "يتلف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-led-8",
+          "type": "tf",
+          "body": "نفصل التغذية قبل التعديل.",
+          "answer": true,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ecomp3724-led-9",
+          "type": "tf",
+          "body": "R=(Vs+VLED)÷I.",
+          "answer": false,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
