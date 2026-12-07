@@ -465055,6 +465055,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-thmx2-first",
+      "lessonId": "les-thmx2-first",
+      "topicId": "top-thm-adv2",
+      "subjectId": "subj-eng-thermo",
+      "title": "اختبار: القانون الأول: حفظ الطاقة",
+      "questions": [
+        {
+          "id": "thmx2718-first-1",
+          "type": "mcq",
+          "body": "Q=500 وW=200، ΔU =",
+          "choices": [
+            "300 J",
+            "700 J",
+            "100 J",
+            "250 J"
+          ],
+          "answer": 0,
+          "explain": "500−200. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-first-2",
+          "type": "mcq",
+          "body": "Q=−100 وW=−50، ΔU =",
+          "choices": [
+            "−150 J",
+            "−50 J",
+            "150 J",
+            "50 J"
+          ],
+          "answer": 1,
+          "explain": "−100+50. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-first-3",
+          "type": "mcq",
+          "body": "ΔU =",
+          "choices": [
+            "Q+W",
+            "Q×W",
+            "Q−W",
+            "W−Q"
+          ],
+          "answer": 2,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-first-4",
+          "type": "mcq",
+          "body": "الطاقة:",
+          "choices": [
+            "تفنى",
+            "تستحدث",
+            "تنعدم",
+            "تحفظ"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-first-5",
+          "type": "mcq",
+          "body": "W موجب يعني:",
+          "choices": [
+            "شغل يبذله النظام",
+            "شغل عليه",
+            "حرارة",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "اصطلاح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-first-6",
+          "type": "tf",
+          "body": "الحرارة الداخلة تزيد الطاقة الداخلية إذا لم يبذل شغل.",
+          "answer": true,
+          "explain": "ΔU=Q. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-first-7",
+          "type": "tf",
+          "body": "الطاقة يمكن أن تستحدث.",
+          "answer": false,
+          "explain": "محفوظة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-first-8",
+          "type": "tf",
+          "body": "يوجد اصطلاح لإشارات Q وW.",
+          "answer": true,
+          "explain": "يجب الالتزام.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-first-9",
+          "type": "tf",
+          "body": "ΔU=Q+W دائمًا بهذا الاصطلاح.",
+          "answer": false,
+          "explain": "Q−W. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-thmx2-eng",
+      "lessonId": "les-thmx2-eng",
+      "topicId": "top-thm-adv2",
+      "subjectId": "subj-eng-thermo",
+      "title": "اختبار: الآلة الحرارية والكفاءة",
+      "questions": [
+        {
+          "id": "thmx2718-eng-1",
+          "type": "mcq",
+          "body": "Qh=1000 وQc=600، W =",
+          "choices": [
+            "1600 J",
+            "400 J",
+            "600 J",
+            "40 J"
+          ],
+          "answer": 1,
+          "explain": "الفرق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-eng-2",
+          "type": "mcq",
+          "body": "الكفاءة لمثالنا:",
+          "choices": [
+            "60%",
+            "400%",
+            "40%",
+            "25%"
+          ],
+          "answer": 2,
+          "explain": "400÷1000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-eng-3",
+          "type": "mcq",
+          "body": "W=250 وη=0.25، Qh =",
+          "choices": [
+            "62.5 J",
+            "250 J",
+            "500 J",
+            "1000 J"
+          ],
+          "answer": 3,
+          "explain": "250÷0.25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-eng-4",
+          "type": "mcq",
+          "body": "Qc في المثال السابق:",
+          "choices": [
+            "750 J",
+            "250 J",
+            "1000 J",
+            "0 J"
+          ],
+          "answer": 0,
+          "explain": "1000−250. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-eng-5",
+          "type": "mcq",
+          "body": "أقصى كفاءة ممكنة:",
+          "choices": [
+            "100%",
+            "أقل من 100%",
+            "أكثر من 100%",
+            "200%"
+          ],
+          "answer": 1,
+          "explain": "قانون ثانٍ.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-eng-6",
+          "type": "tf",
+          "body": "جزء من الحرارة يطرد دائمًا.",
+          "answer": true,
+          "explain": "قانون ثانٍ.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-eng-7",
+          "type": "tf",
+          "body": "توجد آلة كفاءتها 100%.",
+          "answer": false,
+          "explain": "لا توجد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-eng-8",
+          "type": "tf",
+          "body": "η=W÷Qh.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-eng-9",
+          "type": "tf",
+          "body": "W=Qh+Qc.",
+          "answer": false,
+          "explain": "Qh−Qc. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-thmx2-carnot",
+      "lessonId": "les-thmx2-carnot",
+      "topicId": "top-thm-adv2",
+      "subjectId": "subj-eng-thermo",
+      "title": "اختبار: كفاءة كارنو",
+      "questions": [
+        {
+          "id": "thmx2718-carnot-1",
+          "type": "mcq",
+          "body": "Th=600 وTc=300، η =",
+          "choices": [
+            "200%",
+            "30%",
+            "50%",
+            "100%"
+          ],
+          "answer": 2,
+          "explain": "1−0.5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-carnot-2",
+          "type": "mcq",
+          "body": "Th=500 وTc=300، η =",
+          "choices": [
+            "60%",
+            "167%",
+            "20%",
+            "40%"
+          ],
+          "answer": 3,
+          "explain": "1−0.6. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-carnot-3",
+          "type": "mcq",
+          "body": "127°م بالكلفن:",
+          "choices": [
+            "400",
+            "127",
+            "300",
+            "−146"
+          ],
+          "answer": 0,
+          "explain": "+273. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-carnot-4",
+          "type": "mcq",
+          "body": "27°م وTh=400، η =",
+          "choices": [
+            "75%",
+            "25%",
+            "50%",
+            "10%"
+          ],
+          "answer": 1,
+          "explain": "1−0.75. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-carnot-5",
+          "type": "mcq",
+          "body": "الآلة الحقيقية مقارنة بكارنو:",
+          "choices": [
+            "أعلى",
+            "مساوية دائمًا",
+            "أقل كفاءة",
+            "لا مقارنة"
+          ],
+          "answer": 2,
+          "explain": "حد أعلى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-carnot-6",
+          "type": "tf",
+          "body": "الدرجات تحول إلى كلفن قبل الحساب.",
+          "answer": true,
+          "explain": "ضروري. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-carnot-7",
+          "type": "tf",
+          "body": "تستخدم الدرجة المئوية مباشرة في كارنو.",
+          "answer": false,
+          "explain": "كلفن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-carnot-8",
+          "type": "tf",
+          "body": "زيادة Th ترفع كفاءة كارنو.",
+          "answer": true,
+          "explain": "Tc÷Th أقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-carnot-9",
+          "type": "tf",
+          "body": "آلات حقيقية تتجاوز كارنو.",
+          "answer": false,
+          "explain": "لا تتجاوز.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-thmx2-cop",
+      "lessonId": "les-thmx2-cop",
+      "topicId": "top-thm-adv2",
+      "subjectId": "subj-eng-thermo",
+      "title": "اختبار: الثلاجة والمضخة الحرارية",
+      "questions": [
+        {
+          "id": "thmx2718-cop-1",
+          "type": "mcq",
+          "body": "Qc=900 وW=300، COP =",
+          "choices": [
+            "1/3",
+            "1200",
+            "600",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "900÷300. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-cop-2",
+          "type": "mcq",
+          "body": "Qh لنفس الحالة:",
+          "choices": [
+            "1200 J",
+            "600 J",
+            "900 J",
+            "300 J"
+          ],
+          "answer": 0,
+          "explain": "900+300. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-cop-3",
+          "type": "mcq",
+          "body": "COPh =",
+          "choices": [
+            "3",
+            "4",
+            "0.25",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "1200÷300. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-cop-4",
+          "type": "mcq",
+          "body": "W=200 وCOP=4، Qc =",
+          "choices": [
+            "50 J",
+            "200 J",
+            "800 J",
+            "1000 J"
+          ],
+          "answer": 2,
+          "explain": "200×4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-cop-5",
+          "type": "mcq",
+          "body": "COP أكبر من 1 لأن الجهاز:",
+          "choices": [
+            "يولد طاقة",
+            "يخزنها",
+            "يفقدها كلها",
+            "ينقل الحرارة"
+          ],
+          "answer": 3,
+          "explain": "نقل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-cop-6",
+          "type": "tf",
+          "body": "المبرد ينقل الحرارة ولا يولدها.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-cop-7",
+          "type": "tf",
+          "body": "COP لا يتجاوز 1 أبدًا.",
+          "answer": false,
+          "explain": "قد يتجاوز.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-cop-8",
+          "type": "tf",
+          "body": "Qh=Qc+W.",
+          "answer": true,
+          "explain": "حفظ الطاقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-cop-9",
+          "type": "tf",
+          "body": "الشغل غير لازم لتشغيل المبرد.",
+          "answer": false,
+          "explain": "لازم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-thmx2-fuel",
+      "lessonId": "les-thmx2-fuel",
+      "topicId": "top-thm-adv2",
+      "subjectId": "subj-eng-thermo",
+      "title": "اختبار: القدرة والوقود وكفاءة المحرك",
+      "questions": [
+        {
+          "id": "thmx2718-fuel-1",
+          "type": "mcq",
+          "body": "Pout=20 وη=0.3، Pin ≈",
+          "choices": [
+            "66.7 kW",
+            "6 kW",
+            "20 kW",
+            "600 kW"
+          ],
+          "answer": 0,
+          "explain": "20÷0.3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-fuel-2",
+          "type": "mcq",
+          "body": "الطاقة في ساعة ≈",
+          "choices": [
+            "24 MJ",
+            "240 MJ",
+            "2400 MJ",
+            "66.7 MJ"
+          ],
+          "answer": 1,
+          "explain": "66.7×3600 kJ.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-fuel-3",
+          "type": "mcq",
+          "body": "الوقود بقيمة 40 MJ/kg:",
+          "choices": [
+            "60 kg/h",
+            "0.6 kg/h",
+            "6 kg/h",
+            "240 kg/h"
+          ],
+          "answer": 2,
+          "explain": "240÷40. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-fuel-4",
+          "type": "mcq",
+          "body": "Pout=10 وη=0.25، Pin =",
+          "choices": [
+            "2.5 kW",
+            "10 kW",
+            "4 kW",
+            "40 kW"
+          ],
+          "answer": 3,
+          "explain": "10÷0.25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-fuel-5",
+          "type": "mcq",
+          "body": "لا نلمس:",
+          "choices": [
+            "الأجزاء الساخنة",
+            "الأجزاء الباردة",
+            "الورق",
+            "الماء"
+          ],
+          "answer": 0,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-fuel-6",
+          "type": "tf",
+          "body": "كفاءة أعلى تقلل استهلاك الوقود لنفس الخرج.",
+          "answer": true,
+          "explain": "Pin أقل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-fuel-7",
+          "type": "tf",
+          "body": "الدخل يساوي الخرج في المحركات الحقيقية.",
+          "answer": false,
+          "explain": "الدخل أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-fuel-8",
+          "type": "tf",
+          "body": "العادم ساخن وقد يحرق.",
+          "answer": true,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "thmx2718-fuel-9",
+          "type": "tf",
+          "body": "نحسب الدخل بضرب الخرج في الكفاءة.",
+          "answer": false,
+          "explain": "بالقسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
