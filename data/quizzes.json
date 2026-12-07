@@ -383338,6 +383338,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-mlb2-samples",
+      "lessonId": "les-mlb2-samples",
+      "topicId": "top-mlb-adv2",
+      "subjectId": "subj-medlab-basics",
+      "title": "اختبار: جمع العينات وسلامة المختبر",
+      "questions": [
+        {
+          "id": "mlb2616-samples-1",
+          "type": "mcq",
+          "body": "20 × 2 =",
+          "choices": [
+            "40",
+            "22",
+            "10",
+            "200"
+          ],
+          "answer": 0,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-samples-2",
+          "type": "mcq",
+          "body": "نعرف المريض بـ:",
+          "choices": [
+            "اللون",
+            "الاسم والبيانات",
+            "الطول",
+            "المزاج"
+          ],
+          "answer": 1,
+          "explain": "منع الخطأ.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-samples-3",
+          "type": "mcq",
+          "body": "الإبر ترمى في:",
+          "choices": [
+            "سلة عادية",
+            "الحوض",
+            "حاوية حادة",
+            "الشارع"
+          ],
+          "answer": 2,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-samples-4",
+          "type": "mcq",
+          "body": "نتعامل مع كل عينة كأنها:",
+          "choices": [
+            "نظيفة دائمًا",
+            "لا قيمة لها",
+            "غذاء",
+            "قد تكون معدية"
+          ],
+          "answer": 3,
+          "explain": "احتياط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-samples-5",
+          "type": "mcq",
+          "body": "نختار الأنبوب:",
+          "choices": [
+            "المناسب للتحليل",
+            "أي أنبوب",
+            "بلا تسمية",
+            "المكسور"
+          ],
+          "answer": 0,
+          "explain": "جودة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-samples-6",
+          "type": "tf",
+          "body": "خطأ التعريف يسبب نتائج خاطئة.",
+          "answer": true,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-samples-7",
+          "type": "tf",
+          "body": "نكتب بيانات الأنبوب بعد التحليل.",
+          "answer": false,
+          "explain": "قبل أو أثناء السحب.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-samples-8",
+          "type": "tf",
+          "body": "نرتدي القفازات عند التعامل مع العينات.",
+          "answer": true,
+          "explain": "وقاية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-samples-9",
+          "type": "tf",
+          "body": "نتخلص من الإبر في سلة عادية.",
+          "answer": false,
+          "explain": "حاوية حادة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mlb2-cbc",
+      "lessonId": "les-mlb2-cbc",
+      "topicId": "top-mlb-adv2",
+      "subjectId": "subj-medlab-basics",
+      "title": "اختبار: تحليل صورة الدم الكاملة: مفاهيم وحساب",
+      "questions": [
+        {
+          "id": "mlb2616-cbc-1",
+          "type": "mcq",
+          "body": "(45×10)÷5 =",
+          "choices": [
+            "9",
+            "90",
+            "225",
+            "50"
+          ],
+          "answer": 1,
+          "explain": "450÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-cbc-2",
+          "type": "mcq",
+          "body": "(40×10)÷5 =",
+          "choices": [
+            "8",
+            "200",
+            "80",
+            "45"
+          ],
+          "answer": 2,
+          "explain": "400÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-cbc-3",
+          "type": "mcq",
+          "body": "الهيموغلوبين ينقل:",
+          "choices": [
+            "السكر",
+            "الدهون",
+            "الماء",
+            "الأكسجين"
+          ],
+          "answer": 3,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-cbc-4",
+          "type": "mcq",
+          "body": "القيم المرجعية تختلف بـ:",
+          "choices": [
+            "العمر والجنس والمختبر",
+            "اللون",
+            "الاسم",
+            "الطقس"
+          ],
+          "answer": 0,
+          "explain": "مدى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-cbc-5",
+          "type": "mcq",
+          "body": "يشخص المرض:",
+          "choices": [
+            "المختبر وحده بلا طبيب",
+            "الطبيب",
+            "الصدفة",
+            "الجار"
+          ],
+          "answer": 1,
+          "explain": "نتيجة تفسر طبيًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-cbc-6",
+          "type": "tf",
+          "body": "الهيماتوكريت نسبة مئوية لحجم الكريات.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-cbc-7",
+          "type": "tf",
+          "body": "القيم المرجعية واحدة للجميع.",
+          "answer": false,
+          "explain": "تختلف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-cbc-8",
+          "type": "tf",
+          "body": "MCV يحسب من الهيماتوكريت وعدد الكريات.",
+          "answer": true,
+          "explain": "معادلة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-cbc-9",
+          "type": "tf",
+          "body": "المختبر وحده يشخص دائمًا.",
+          "answer": false,
+          "explain": "الطبيب يشخص.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mlb2-glucose",
+      "lessonId": "les-mlb2-glucose",
+      "topicId": "top-mlb-adv2",
+      "subjectId": "subj-medlab-basics",
+      "title": "اختبار: تحليل السكر في الدم: مفاهيم وتحويل الوحدات",
+      "questions": [
+        {
+          "id": "mlb2616-glucose-1",
+          "type": "mcq",
+          "body": "90 ÷ 18 =",
+          "choices": [
+            "72",
+            "108",
+            "5",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-glucose-2",
+          "type": "mcq",
+          "body": "126 ÷ 18 =",
+          "choices": [
+            "108",
+            "144",
+            "6",
+            "7"
+          ],
+          "answer": 3,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-glucose-3",
+          "type": "mcq",
+          "body": "تأخير فصل الدم:",
+          "choices": [
+            "يخفض الجلوكوز",
+            "يرفعه دائمًا",
+            "لا أثر",
+            "يلغي الفحص"
+          ],
+          "answer": 0,
+          "explain": "الخلايا تستهلكه.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-glucose-4",
+          "type": "mcq",
+          "body": "الصيام يؤثر في:",
+          "choices": [
+            "الاسم",
+            "النتيجة",
+            "الحجم",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "مهم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-glucose-5",
+          "type": "mcq",
+          "body": "نفسر النتيجة مع:",
+          "choices": [
+            "الجار",
+            "أي شخص",
+            "الطبيب",
+            "لا أحد"
+          ],
+          "answer": 2,
+          "explain": "مسؤولية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-glucose-6",
+          "type": "tf",
+          "body": "وحدة ملمول/ل تعادل ملغ/دل ÷ 18 تقريبًا.",
+          "answer": true,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-glucose-7",
+          "type": "tf",
+          "body": "تأخير الفصل لا يؤثر في الجلوكوز.",
+          "answer": false,
+          "explain": "يخفضه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-glucose-8",
+          "type": "tf",
+          "body": "الصيام عامل مهم.",
+          "answer": true,
+          "explain": "تأثير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-glucose-9",
+          "type": "tf",
+          "body": "نفسر النتيجة دون الرجوع لأحد.",
+          "answer": false,
+          "explain": "نرجع للمختص.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mlb2-microscope",
+      "lessonId": "les-mlb2-microscope",
+      "topicId": "top-mlb-adv2",
+      "subjectId": "subj-medlab-basics",
+      "title": "اختبار: المجهر الضوئي واستعماله",
+      "questions": [
+        {
+          "id": "mlb2616-microscope-1",
+          "type": "mcq",
+          "body": "10 × 40 =",
+          "choices": [
+            "50",
+            "4000",
+            "140",
+            "400"
+          ],
+          "answer": 3,
+          "explain": "تكبير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-microscope-2",
+          "type": "mcq",
+          "body": "10 × 100 =",
+          "choices": [
+            "1000",
+            "110",
+            "100",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "تكبير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-microscope-3",
+          "type": "mcq",
+          "body": "نبدأ بعدسة:",
+          "choices": [
+            "الكبرى فورًا",
+            "الصغرى",
+            "الزيت",
+            "لا نبدأ"
+          ],
+          "answer": 1,
+          "explain": "سلامة الشريحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-microscope-4",
+          "type": "mcq",
+          "body": "ننظف العدسات بـ:",
+          "choices": [
+            "قماش خشن",
+            "الأصابع",
+            "ورق خاص",
+            "الماء"
+          ],
+          "answer": 2,
+          "explain": "لا خدش. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-microscope-5",
+          "type": "mcq",
+          "body": "عدسة الزيت مع:",
+          "choices": [
+            "ماء",
+            "لا شيء",
+            "دم",
+            "زيت خاص"
+          ],
+          "answer": 3,
+          "explain": "وضوح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-microscope-6",
+          "type": "tf",
+          "body": "التكبير الكلي حاصل ضرب العدستين.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-microscope-7",
+          "type": "tf",
+          "body": "نبدأ بأعلى تكبير.",
+          "answer": false,
+          "explain": "بالأصغر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-microscope-8",
+          "type": "tf",
+          "body": "ننظف العدسات بورق خاص.",
+          "answer": true,
+          "explain": "حماية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-microscope-9",
+          "type": "tf",
+          "body": "نترك المجهر مكشوفًا.",
+          "answer": false,
+          "explain": "نغطيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mlb2-reportsafety",
+      "lessonId": "les-mlb2-reportsafety",
+      "topicId": "top-mlb-adv2",
+      "subjectId": "subj-medlab-basics",
+      "title": "اختبار: تدوين النتائج وأخلاقيات المختبر",
+      "questions": [
+        {
+          "id": "mlb2616-reportsafety-1",
+          "type": "mcq",
+          "body": "انحراف 104 عن 100:",
+          "choices": [
+            "4%",
+            "10%",
+            "104%",
+            "0.4%"
+          ],
+          "answer": 0,
+          "explain": "(104-100)/100.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-reportsafety-2",
+          "type": "mcq",
+          "body": "النتيجة الحرجة:",
+          "choices": [
+            "نؤخرها",
+            "نبلغ بها فورًا",
+            "نخفيها",
+            "نغيرها"
+          ],
+          "answer": 1,
+          "explain": "سلامة المريض.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-reportsafety-3",
+          "type": "mcq",
+          "body": "بيانات المريض:",
+          "choices": [
+            "عامة",
+            "للإعلان",
+            "سرية",
+            "للجيران"
+          ],
+          "answer": 2,
+          "explain": "أخلاقيات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-reportsafety-4",
+          "type": "mcq",
+          "body": "عند الخطأ:",
+          "choices": [
+            "نخفيه",
+            "نحذف السجل",
+            "نلوم غيرنا",
+            "نصححه ونوثق"
+          ],
+          "answer": 3,
+          "explain": "نزاهة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-reportsafety-5",
+          "type": "mcq",
+          "body": "نكتب النتيجة مع:",
+          "choices": [
+            "الوحدة",
+            "لا شيء",
+            "اللون",
+            "الرمز فقط"
+          ],
+          "answer": 0,
+          "explain": "وضوح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-reportsafety-6",
+          "type": "tf",
+          "body": "نغير النتيجة لتبدو طبيعية.",
+          "answer": false,
+          "explain": "ممنوع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-reportsafety-7",
+          "type": "tf",
+          "body": "ضبط الجودة يكشف الانحراف.",
+          "answer": true,
+          "explain": "هدفه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-reportsafety-8",
+          "type": "tf",
+          "body": "سرية المريض واجب.",
+          "answer": true,
+          "explain": "أخلاقيات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mlb2616-reportsafety-9",
+          "type": "tf",
+          "body": "لا نوثق التصحيحات.",
+          "answer": false,
+          "explain": "نوثقها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
