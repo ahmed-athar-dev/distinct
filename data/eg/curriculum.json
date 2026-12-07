@@ -26697,15 +26697,9 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
-                    }
-                  ]
-                },
-                {
-                  "id": "eg-top-g11-physics-md",
-                  "name": "الفيزياء الحديثة",
-                  "lessons": [
+                    },
                     {
-                      "id": "eg-les-g11-physics-phmb",
+                      "id": "eg-les-g11-phy3-phmb",
                       "title": "الإشعاع والنشاط الإشعاعي وتطبيقاته",
                       "minutes": 40,
                       "requires": [],
@@ -54754,6 +54748,39 @@
                       ],
                       "examples": [
                         "Iodine-131 for the thyroid and cobalt-60 for tumor radiotherapy."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-pemd2",
+                      "title": "Nuclear Energy and Modern Technologies",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "We continue modern physics with nuclear energy and its technologies. Nuclear energy comes from changes inside the nucleus: in fission a heavy nucleus such as uranium-235 splits into two lighter nuclei releasing a huge amount of energy; in fusion two light nuclei such as hydrogen isotopes join into a heavier nucleus and release even more energy, and fusion is the source of the Sun's energy. Fission power stations convert nuclear energy into heat that boils water, and the steam turns turbines connected to electric generators, so the chain is nuclear energy to thermal energy to kinetic energy to electrical energy. Safety in nuclear plants relies on several barriers: fuel cladding, a thick reactor vessel, a containment building, and control rods that absorb neutrons to slow or stop the reaction. Managing radioactive waste means isolating it in secure storage for long periods because some waste stays radioactive for thousands of years. Beyond power, nuclear technology serves in desalination projects, medical isotope production, and scientific research. Comparing fission and fusion: fission is the current commercial technology but leaves long-lived waste; fusion promises cleaner, almost limitless energy but needs extremely high temperatures and is still experimental. Balanced judgment: nuclear energy is a powerful low-carbon source whose benefits grow when strict safety standards are applied. Practice: order the energy-conversion chain and compare fission with fusion in three aspects.",
+                      "points": [
+                        "Fission splits heavy nuclei; fusion joins light nuclei and powers the Sun.",
+                        "Power chain: nuclear to thermal to kinetic to electrical energy.",
+                        "Safety: fuel cladding, reactor vessel, containment, control rods; waste isolated long-term."
+                      ],
+                      "terms": [
+                        {
+                          "t": "fission",
+                          "d": "splitting a heavy nucleus into lighter ones with energy release"
+                        },
+                        {
+                          "t": "fusion",
+                          "d": "joining light nuclei into a heavier one with energy release"
+                        },
+                        {
+                          "t": "control rods",
+                          "d": "rods that absorb neutrons to slow or stop the reaction"
+                        }
+                      ],
+                      "examples": [
+                        "In a fission station, heat boils water and steam turns turbines connected to generators."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
