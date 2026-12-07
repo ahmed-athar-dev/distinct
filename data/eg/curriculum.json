@@ -19864,6 +19864,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-me-me1b",
+                      "title": "Moment of a Force and Equilibrium of a Rigid Body",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "After the basic definition, we compute and apply moments. The moment of a force about a point measures its turning effect: M = F x d, where d is the perpendicular distance from the point to the line of action of the force. The SI unit is the newton metre (N.m). Sign convention: anticlockwise moments are positive and clockwise negative (or by agreement). Example: a force of 10 N with a perpendicular arm of 0.5 m gives M = 5 N.m. Conditions for a rigid body to be in equilibrium: the resultant of all forces is zero, and the sum of moments about any point is zero. Application: a uniform rod balanced at its midpoint has a weight of 20 N at 0.3 m to the right of the centre; to keep balance we place a weight on the left at 0.5 m: F = 20 x 0.3 / 0.5 = 12 N. Daily applications: opening a door is easier at the handle far from the hinge because the arm is larger; a longer spanner loosens a tight nut with less effort. The longer the arm, the smaller the force needed for the same moment. Practice: compute moments for three tools at home and find the missing force that keeps a rod balanced.",
+                      "points": [
+                        "Moment M = F x d, in N.m; anticlockwise positive.",
+                        "Equilibrium: sum of forces = 0 and sum of moments = 0.",
+                        "Longer arm means smaller force for the same moment."
+                      ],
+                      "terms": [
+                        {
+                          "t": "moment",
+                          "d": "turning effect of a force: F x d"
+                        },
+                        {
+                          "t": "lever arm",
+                          "d": "perpendicular distance to the line of action"
+                        },
+                        {
+                          "t": "equilibrium",
+                          "d": "resultant force and moment are both zero"
+                        }
+                      ],
+                      "examples": [
+                        "A 20 N weight at 0.3 m is balanced by 12 N at 0.5 m on the other side."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -19990,6 +20023,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-me-me3b",
+                      "title": "Couples: Moment and Applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "A couple is two equal parallel forces acting in opposite directions but not in the same line of action. Its effect is pure rotation without translation: the resultant force is zero, but the turning effect remains. The moment of a couple equals the magnitude of one force multiplied by the perpendicular distance between the two lines of action: C = F x d, and it is constant about any point in its plane. Example: two forces of 10 N each, 0.3 m apart, give a couple of moment 3 N.m. Applications: the two hands of a driver on a steering wheel form a couple that rotates the wheel; opening a bottle cap with two fingers; a wrench turning a bolt. Equilibrium under a couple: a body acted on by a couple can only be balanced by another couple of equal moment and opposite sense, because no single force can cancel a pure rotation while keeping zero resultant. Difference between a couple and two balancing forces: two equal opposite forces on the same line cancel completely, while a couple keeps its rotational effect. Practice: identify couples in everyday tools and compute the moment of each.",
+                      "points": [
+                        "A couple: two equal, opposite, parallel forces not in one line.",
+                        "Its moment C = F x d is constant about any point.",
+                        "A couple is balanced only by an equal opposite couple."
+                      ],
+                      "terms": [
+                        {
+                          "t": "couple",
+                          "d": "two equal opposite forces not in one line"
+                        },
+                        {
+                          "t": "moment of a couple",
+                          "d": "F x perpendicular distance between the forces"
+                        },
+                        {
+                          "t": "pure rotation",
+                          "d": "the effect of a couple with no translation"
+                        }
+                      ],
+                      "examples": [
+                        "Two hands on a steering wheel form a couple: rotation without translation."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -20029,6 +20095,39 @@
                       ],
                       "examples": [
                         "If x = t cubed, then v = 3t squared and a = 6t."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-me-me4b",
+                      "title": "Motion with Uniform Acceleration and Free Fall",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "We study rectilinear motion with uniform acceleration. Acceleration is the rate of change of velocity with time, measured in m/s2. The equations of motion: v = u + a t; s = u t + (1/2) a t2; v2 = u2 + 2 a s, where u is the initial velocity and v the final velocity. Worked example: a body starts from rest with acceleration 2 m/s2 for 5 s: v = 0 + 2 x 5 = 10 m/s; s = 0 + 0.5 x 2 x 25 = 25 m. Free fall is a special case: all bodies fall with the gravitational acceleration g = 9.8 m/s2 whatever their masses (neglecting air resistance); a stone falling for 3 s reaches v = 9.8 x 3 = 29.4 m/s and covers s = 0.5 x 9.8 x 9 = 44.1 m. Vertical projection upwards: the velocity decreases by g until it becomes zero at the highest point, then the body returns falling. Solving steps: list the given and required quantities, choose the suitable equation, watch the signs (taking up as positive makes g negative during ascent), and check the units. Practice with problems on free fall and vertical projection.",
+                      "points": [
+                        "v = u + a t; s = u t + 0.5 a t2; v2 = u2 + 2 a s.",
+                        "Free fall: g = 9.8 m/s2 for all masses (no air resistance).",
+                        "Projection upwards: velocity falls to zero at the top, then the body returns."
+                      ],
+                      "terms": [
+                        {
+                          "t": "acceleration",
+                          "d": "rate of change of velocity with time"
+                        },
+                        {
+                          "t": "free fall",
+                          "d": "motion under gravity alone"
+                        },
+                        {
+                          "t": "initial velocity",
+                          "d": "the velocity u at the start of motion"
+                        }
+                      ],
+                      "examples": [
+                        "A body falling 3 s reaches 29.4 m/s and covers 44.1 m."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -20289,6 +20388,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-mf1b",
+                      "title": "Moment d'une force et equilibre d'un corps solide",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Apres la definition de base, nous calculons et appliquons les moments. Le moment d'une force par rapport a un point mesure son effet de rotation : M = F x d, ou d est la distance perpendiculaire du point a la ligne d'action de la force. L'unite SI est le newton metre (N.m). Convention de signe : le sens inverse des aiguilles d'une montre est positif, le sens direct est negatif (ou selon l'accord). Exemple : une force de 10 N avec un bras de 0,5 m donne M = 5 N.m. Conditions d'equilibre d'un corps solide : la resultante des forces est nulle, et la somme des moments par rapport a tout point est nulle. Application : une tige homogene equilibree en son milieu porte un poids de 20 N a 0,3 m a droite du centre ; pour garder l'equilibre on place a gauche, a 0,5 m, un poids F = 20 x 0,3 / 0,5 = 12 N. Applications quotidiennes : ouvrir une porte est plus facile a la poignee, loin des gonds, car le bras est plus grand ; une cle plus longue desserre un ecrou avec moins d'effort. Plus le bras est long, plus la force necessaire est petite pour le meme moment. Entrainement : calcule les moments de trois outils chez toi et trouve la force qui garde une tige en equilibre.",
+                      "points": [
+                        "Moment M = F x d, en N.m ; sens inverse des aiguilles positif.",
+                        "Equilibre : somme des forces nulle et somme des moments nulle.",
+                        "Bras plus long : force plus petite pour le meme moment."
+                      ],
+                      "terms": [
+                        {
+                          "t": "moment",
+                          "d": "effet de rotation d'une force : F x d"
+                        },
+                        {
+                          "t": "bras de levier",
+                          "d": "distance perpendiculaire a la ligne d'action"
+                        },
+                        {
+                          "t": "equilibre",
+                          "d": "resultante et moment resultant nuls"
+                        }
+                      ],
+                      "examples": [
+                        "Un poids de 20 N a 0,3 m est equilibre par 12 N a 0,5 m de l'autre cote."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -20415,6 +20547,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-mf3b",
+                      "title": "Les couples : moment et applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Un couple est forme de deux forces egales, paralleles, de sens opposes, mais non situees sur la meme ligne d'action. Son effet est une rotation pure sans translation : la resultante des forces est nulle, mais l'effet de rotation subsiste. Le moment d'un couple est egal a la valeur de l'une des forces multipliee par la distance perpendiculaire entre les deux lignes d'action : C = F x d ; il est constant par rapport a tout point de son plan. Exemple : deux forces de 10 N chacune, distantes de 0,3 m, donnent un couple de moment 3 N.m. Applications : les deux mains du conducteur sur le volant forment un couple qui fait tourner le volant ; ouvrir un bouchon avec deux doigts ; une cle qui tourne un boulon. Equilibre sous un couple : un corps soumis a un couple ne peut etre equilibre que par un autre couple de moment egal et de sens oppose, car aucune force unique ne peut annuler une rotation pure tout en gardant une resultante nulle. Difference entre un couple et deux forces qui s'equilibrent : deux forces egales et opposees sur la meme ligne s'annulent completement, tandis qu'un couple garde son effet de rotation. Entrainement : repere des couples dans les outils quotidiens et calcule le moment de chacun.",
+                      "points": [
+                        "Un couple : deux forces egales, opposees, paralleles, non alignees.",
+                        "Son moment C = F x d est constant par rapport a tout point.",
+                        "Un couple ne s'equilibre que par un couple oppose egal."
+                      ],
+                      "terms": [
+                        {
+                          "t": "couple",
+                          "d": "deux forces egales opposees non alignees"
+                        },
+                        {
+                          "t": "moment d'un couple",
+                          "d": "F x distance perpendiculaire entre les forces"
+                        },
+                        {
+                          "t": "rotation pure",
+                          "d": "effet d'un couple sans translation"
+                        }
+                      ],
+                      "examples": [
+                        "Deux mains sur le volant forment un couple : rotation sans translation."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -20454,6 +20619,39 @@
                       ],
                       "examples": [
                         "Si x = t au cube, alors v = 3t au carré et a = 6t."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-mf4b",
+                      "title": "Mouvement uniformement accelere et chute libre",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Nous etudions le mouvement rectiligne avec acceleration uniforme. L'acceleration est le taux de variation de la vitesse par rapport au temps, mesuree en m/s2. Les equations du mouvement : v = u + a t ; s = u t + (1/2) a t2 ; v2 = u2 + 2 a s, ou u est la vitesse initiale et v la vitesse finale. Exemple resolu : un corps part du repos avec une acceleration de 2 m/s2 pendant 5 s : v = 0 + 2 x 5 = 10 m/s ; s = 0 + 0,5 x 2 x 25 = 25 m. La chute libre est un cas particulier : tous les corps tombent avec l'acceleration de la pesanteur g = 9,8 m/s2 quelles que soient leurs masses (en negligeant la resistance de l'air) ; une pierre qui tombe pendant 3 s atteint v = 9,8 x 3 = 29,4 m/s et parcourt s = 0,5 x 9,8 x 9 = 44,1 m. Projection verticale vers le haut : la vitesse diminue de g jusqu'a devenir nulle au point le plus haut, puis le corps retombe. Etapes de resolution : liste les donnees et les inconnues, choisis l'equation convenable, fais attention aux signes (vers le haut positif rend g negatif pendant la montee), et verifie les unites. Entrainement : problemes de chute libre et de projection verticale.",
+                      "points": [
+                        "v = u + a t ; s = u t + 0,5 a t2 ; v2 = u2 + 2 a s.",
+                        "Chute libre : g = 9,8 m/s2 pour toutes les masses (sans resistance de l'air).",
+                        "Projection vers le haut : la vitesse tombe a zero au sommet puis le corps retombe."
+                      ],
+                      "terms": [
+                        {
+                          "t": "acceleration",
+                          "d": "taux de variation de la vitesse par rapport au temps"
+                        },
+                        {
+                          "t": "chute libre",
+                          "d": "mouvement sous la pesanteur seule"
+                        },
+                        {
+                          "t": "vitesse initiale",
+                          "d": "la vitesse u au debut du mouvement"
+                        }
+                      ],
+                      "examples": [
+                        "Un corps qui tombe 3 s atteint 29,4 m/s et parcourt 44,1 m."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

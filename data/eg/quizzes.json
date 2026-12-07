@@ -317191,6 +317191,588 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-me-me1b-e334",
+      "lessonId": "eg-les-g12-me-me1b",
+      "topicId": "eg-top-g12-me-u1",
+      "subjectId": "eg-subj-g12-amech-en",
+      "title": "اختبار: Moment of a Force and Equilibrium of a Rigid Body",
+      "questions": [
+        {
+          "id": "e334-me1bq1",
+          "type": "mcq",
+          "body": "The moment of a force equals:",
+          "choices": [
+            "mass x acceleration",
+            "force x perpendicular distance",
+            "force x speed",
+            "force / distance"
+          ],
+          "answer": 1,
+          "explain": "formula كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me1bq2",
+          "type": "mcq",
+          "body": "The SI unit of moment is:",
+          "choices": [
+            "N",
+            "N.m",
+            "J/m",
+            "N/m"
+          ],
+          "answer": 1,
+          "explain": "units كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me1bq3",
+          "type": "mcq",
+          "body": "A body is in equilibrium when:",
+          "choices": [
+            "speed is constant",
+            "resultant force and resultant moment are zero",
+            "moments are positive",
+            "forces are large"
+          ],
+          "answer": 1,
+          "explain": "equilibrium.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me1bq4",
+          "type": "mcq",
+          "body": "A door opens more easily at the handle because:",
+          "choices": [
+            "hinges are strong",
+            "the door is light",
+            "the arm is larger so less force is needed",
+            "the handle is smooth"
+          ],
+          "answer": 2,
+          "explain": "applications.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me1bq5",
+          "type": "tf",
+          "body": "A balance beam is balanced when moments on both sides are equal.",
+          "answer": true,
+          "explain": "equilibrium.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me1bq6",
+          "type": "tf",
+          "body": "Increasing the arm increases the force needed for the same moment.",
+          "answer": false,
+          "explain": "It decreases the needed force.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me1bq7",
+          "type": "written",
+          "body": "A force of 15 N has an arm of 0.4 m. Find its moment.",
+          "modelAnswer": "M = 15 x 0.4 = 6 N.m.",
+          "explain": "application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me1bq8",
+          "type": "written",
+          "body": "A rod balanced at its centre carries 30 N at 0.2 m right. Where do we place 12 N on the left?",
+          "modelAnswer": "12 x d = 30 x 0.2 gives d = 0.5 m.",
+          "explain": "application.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-me-me3b-e334",
+      "lessonId": "eg-les-g12-me-me3b",
+      "topicId": "eg-top-g12-me-u3",
+      "subjectId": "eg-subj-g12-amech-en",
+      "title": "اختبار: Couples: Moment and Applications",
+      "questions": [
+        {
+          "id": "e334-me3bq1",
+          "type": "mcq",
+          "body": "A couple consists of two forces that are:",
+          "choices": [
+            "equal, opposite, and not in the same line",
+            "completely balanced on one line",
+            "equal and in the same line",
+            "in the same direction"
+          ],
+          "answer": 0,
+          "explain": "definition كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me3bq2",
+          "type": "mcq",
+          "body": "The moment of a couple equals:",
+          "choices": [
+            "the sum of the forces",
+            "always zero",
+            "one force x the perpendicular distance between them",
+            "force x time"
+          ],
+          "answer": 2,
+          "explain": "formula كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me3bq3",
+          "type": "mcq",
+          "body": "The effect of a couple on a body is:",
+          "choices": [
+            "deformation only",
+            "rotation without translation",
+            "translation without rotation",
+            "no effect"
+          ],
+          "answer": 1,
+          "explain": "effect كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me3bq4",
+          "type": "mcq",
+          "body": "To balance a couple we add:",
+          "choices": [
+            "friction only",
+            "a small weight",
+            "one large force",
+            "an equal opposite couple"
+          ],
+          "answer": 3,
+          "explain": "equilibrium.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me3bq5",
+          "type": "tf",
+          "body": "The resultant of the two forces of a couple is zero.",
+          "answer": true,
+          "explain": "properties كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me3bq6",
+          "type": "tf",
+          "body": "The moment of a couple changes with the reference point.",
+          "answer": false,
+          "explain": "It is constant about any point in its plane.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me3bq7",
+          "type": "written",
+          "body": "Two 8 N forces form a couple 0.5 m apart. Find the moment.",
+          "modelAnswer": "C = 8 x 0.5 = 4 N.m.",
+          "explain": "application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me3bq8",
+          "type": "written",
+          "body": "Distinguish a couple from two balancing forces.",
+          "modelAnswer": "Balancing forces share one line of action and cancel fully; a couple has separate lines so a turning effect remains despite zero resultant.",
+          "explain": "comparison كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-me-me4b-e334",
+      "lessonId": "eg-les-g12-me-me4b",
+      "topicId": "eg-top-g12-me-u4",
+      "subjectId": "eg-subj-g12-amech-en",
+      "title": "اختبار: Motion with Uniform Acceleration and Free Fall",
+      "questions": [
+        {
+          "id": "e334-me4bq1",
+          "type": "mcq",
+          "body": "The unit of acceleration is:",
+          "choices": [
+            "m/s",
+            "s",
+            "m/s2",
+            "m"
+          ],
+          "answer": 2,
+          "explain": "units كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me4bq2",
+          "type": "mcq",
+          "body": "A body starts from rest with a = 2 m/s2; its velocity after 4 s is:",
+          "choices": [
+            "2 m/s",
+            "16 m/s",
+            "8 m/s",
+            "4 m/s"
+          ],
+          "answer": 2,
+          "explain": "application.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me4bq3",
+          "type": "mcq",
+          "body": "Neglecting air resistance, falling bodies have:",
+          "choices": [
+            "equal accelerations whatever their masses",
+            "zero a",
+            "smaller a for heavier",
+            "greater a for heavier"
+          ],
+          "answer": 0,
+          "explain": "free fall كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me4bq4",
+          "type": "mcq",
+          "body": "At the highest point of vertical projection the velocity is:",
+          "choices": [
+            "constant",
+            "equal to u",
+            "maximum",
+            "zero"
+          ],
+          "answer": 3,
+          "explain": "projection كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me4bq5",
+          "type": "tf",
+          "body": "v2 = u2 + 2 a s is a valid equation of uniformly accelerated motion.",
+          "answer": true,
+          "explain": "equations كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e334-me4bq6",
+          "type": "tf",
+          "body": "Gravitational acceleration is about 9.8 m/s2.",
+          "answer": true,
+          "explain": "constants كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me4bq7",
+          "type": "written",
+          "body": "A car starts from rest at 3 m/s2 for 6 s. Find v and s.",
+          "modelAnswer": "v = 3 x 6 = 18 m/s; s = 0.5 x 3 x 36 = 54 m.",
+          "explain": "application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e334-me4bq8",
+          "type": "written",
+          "body": "A stone falls 44.1 m (g = 9.8). Find the time.",
+          "modelAnswer": "s = 0.5 g t2 gives 44.1 = 4.9 t2, so t2 = 9 and t = 3 s.",
+          "explain": "application.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-mf-mf1b-e335",
+      "lessonId": "eg-les-g12-mf-mf1b",
+      "topicId": "eg-top-g12-mf-u1",
+      "subjectId": "eg-subj-g12-amech-fr",
+      "title": "اختبار: Moment d'une force et equilibre d'un corps solide",
+      "questions": [
+        {
+          "id": "e335-mf1bq1",
+          "type": "mcq",
+          "body": "Le moment d'une force est egal a :",
+          "choices": [
+            "force x vitesse",
+            "masse x acceleration",
+            "force x distance perpendiculaire",
+            "force / distance"
+          ],
+          "answer": 2,
+          "explain": "formule كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf1bq2",
+          "type": "mcq",
+          "body": "L'unite SI du moment est :",
+          "choices": [
+            "J/m",
+            "N.m",
+            "N/m",
+            "N"
+          ],
+          "answer": 1,
+          "explain": "unites كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf1bq3",
+          "type": "mcq",
+          "body": "Un corps est en equilibre quand :",
+          "choices": [
+            "la vitesse est constante",
+            "les forces sont grandes",
+            "la resultante et le moment resultant sont nuls",
+            "les moments sont positifs"
+          ],
+          "answer": 2,
+          "explain": "equilibre كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf1bq4",
+          "type": "mcq",
+          "body": "On ouvre la porte plus facilement a la poignee parce que :",
+          "choices": [
+            "les gonds sont forts",
+            "le bras est plus grand donc la force est moindre",
+            "la poignee est lisse",
+            "la porte est legere"
+          ],
+          "answer": 1,
+          "explain": "applications.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf1bq5",
+          "type": "tf",
+          "body": "Une balance est equilibree quand les moments des deux cotes sont egaux.",
+          "answer": true,
+          "explain": "equilibre كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf1bq6",
+          "type": "tf",
+          "body": "Augmenter le bras augmente la force necessaire pour le meme moment.",
+          "answer": false,
+          "explain": "Elle diminue la force necessaire.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf1bq7",
+          "type": "written",
+          "body": "Une force de 15 N a un bras de 0,4 m. Calcule le moment.",
+          "modelAnswer": "M = 15 x 0,4 = 6 N.m.",
+          "explain": "application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf1bq8",
+          "type": "written",
+          "body": "Une tige equilibree au centre porte 30 N a 0,2 m a droite. Ou placer 12 N a gauche ?",
+          "modelAnswer": "12 x d = 30 x 0,2 donne d = 0,5 m.",
+          "explain": "application.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-mf-mf3b-e335",
+      "lessonId": "eg-les-g12-mf-mf3b",
+      "topicId": "eg-top-g12-mf-u3",
+      "subjectId": "eg-subj-g12-amech-fr",
+      "title": "اختبار: Les couples : moment et applications",
+      "questions": [
+        {
+          "id": "e335-mf3bq1",
+          "type": "mcq",
+          "body": "Un couple est forme de deux forces :",
+          "choices": [
+            "egales, opposees et non alignees",
+            "egales et alignees",
+            "en equilibre sur une ligne",
+            "de meme sens"
+          ],
+          "answer": 0,
+          "explain": "definition كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf3bq2",
+          "type": "mcq",
+          "body": "Le moment d'un couple est egal a :",
+          "choices": [
+            "la somme des forces",
+            "toujours zero",
+            "une force x la distance perpendiculaire entre elles",
+            "force x temps"
+          ],
+          "answer": 2,
+          "explain": "formule كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf3bq3",
+          "type": "mcq",
+          "body": "L'effet d'un couple sur un corps est :",
+          "choices": [
+            "une rotation sans translation",
+            "une deformation seule",
+            "une translation sans rotation",
+            "aucun effet"
+          ],
+          "answer": 0,
+          "explain": "effet كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf3bq4",
+          "type": "mcq",
+          "body": "Pour equilibrer un couple on ajoute :",
+          "choices": [
+            "un couple oppose egal",
+            "un petit poids",
+            "une grande force unique",
+            "le frottement seul"
+          ],
+          "answer": 0,
+          "explain": "equilibre كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf3bq5",
+          "type": "tf",
+          "body": "La resultante des deux forces d'un couple est nulle.",
+          "answer": true,
+          "explain": "proprietes كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf3bq6",
+          "type": "tf",
+          "body": "Le moment d'un couple change avec le point de reference.",
+          "answer": false,
+          "explain": "Il est constant par rapport a tout point de son plan.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf3bq7",
+          "type": "written",
+          "body": "Deux forces de 8 N forment un couple a 0,5 m de distance. Calcule le moment.",
+          "modelAnswer": "C = 8 x 0,5 = 4 N.m.",
+          "explain": "application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf3bq8",
+          "type": "written",
+          "body": "Distingue un couple de deux forces qui s'equilibrent.",
+          "modelAnswer": "Les forces equilibrees partagent une ligne d'action et s'annulent ; le couple a des lignes separees donc l'effet de rotation reste malgre la resultante nulle.",
+          "explain": "comparaison.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-mf-mf4b-e335",
+      "lessonId": "eg-les-g12-mf-mf4b",
+      "topicId": "eg-top-g12-mf-u4",
+      "subjectId": "eg-subj-g12-amech-fr",
+      "title": "اختبار: Mouvement uniformement accelere et chute libre",
+      "questions": [
+        {
+          "id": "e335-mf4bq1",
+          "type": "mcq",
+          "body": "L'unite de l'acceleration est :",
+          "choices": [
+            "m/s2",
+            "m",
+            "s",
+            "m/s"
+          ],
+          "answer": 0,
+          "explain": "unites كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf4bq2",
+          "type": "mcq",
+          "body": "Un corps part du repos avec a = 2 m/s2 ; sa vitesse apres 4 s est :",
+          "choices": [
+            "8 m/s",
+            "4 m/s",
+            "16 m/s",
+            "2 m/s"
+          ],
+          "answer": 0,
+          "explain": "application.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf4bq3",
+          "type": "mcq",
+          "body": "En negligeant la resistance de l'air, les corps qui tombent ont :",
+          "choices": [
+            "a nul",
+            "la meme acceleration quelles que soient leurs masses",
+            "a plus grand pour les lourds",
+            "a plus petit pour les lourds"
+          ],
+          "answer": 1,
+          "explain": "chute libre.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf4bq4",
+          "type": "mcq",
+          "body": "Au point le plus haut de la projection verticale, la vitesse est :",
+          "choices": [
+            "nulle",
+            "constante",
+            "egale a u",
+            "maximale"
+          ],
+          "answer": 0,
+          "explain": "projection كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf4bq5",
+          "type": "tf",
+          "body": "v2 = u2 + 2 a s est une equation valable du mouvement uniformement accelere.",
+          "answer": true,
+          "explain": "equations كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e335-mf4bq6",
+          "type": "tf",
+          "body": "L'acceleration de la pesanteur vaut environ 9,8 m/s2.",
+          "answer": true,
+          "explain": "constantes كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf4bq7",
+          "type": "written",
+          "body": "Une voiture part du repos a 3 m/s2 pendant 6 s. Calcule v et s.",
+          "modelAnswer": "v = 3 x 6 = 18 m/s ; s = 0,5 x 3 x 36 = 54 m.",
+          "explain": "application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e335-mf4bq8",
+          "type": "written",
+          "body": "Une pierre tombe de 44,1 m (g = 9,8). Calcule le temps.",
+          "modelAnswer": "s = 0,5 g t2 donne 44,1 = 4,9 t2, donc t2 = 9 et t = 3 s.",
+          "explain": "application.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
