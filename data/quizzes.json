@@ -477820,6 +477820,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-wshx3-risk",
+      "lessonId": "les-wshx3-risk",
+      "topicId": "top-wshx-adv2",
+      "subjectId": "subj-eng-wshop",
+      "title": "اختبار: مصفوفة المخاطر: الاحتمال والشدة",
+      "questions": [
+        {
+          "id": "wshx3734-risk-1",
+          "type": "mcq",
+          "body": "احتمال 3 وشدة 4:",
+          "choices": [
+            "12",
+            "7",
+            "1",
+            "81"
+          ],
+          "answer": 0,
+          "explain": "3×4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-risk-2",
+          "type": "mcq",
+          "body": "احتمال 2 وشدة 5:",
+          "choices": [
+            "7",
+            "10",
+            "3",
+            "25"
+          ],
+          "answer": 1,
+          "explain": "2×5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-risk-3",
+          "type": "mcq",
+          "body": "احتمال 4 وشدة 2:",
+          "choices": [
+            "6",
+            "2",
+            "8",
+            "16"
+          ],
+          "answer": 2,
+          "explain": "4×2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-risk-4",
+          "type": "mcq",
+          "body": "نعالج أولًا:",
+          "choices": [
+            "الأقل",
+            "العشوائية",
+            "الأقدم دائمًا",
+            "الدرجات الأعلى"
+          ],
+          "answer": 3,
+          "explain": "أولوية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-risk-5",
+          "type": "mcq",
+          "body": "الشدة العالية جدًا:",
+          "choices": [
+            "تستحق إجراءً حتى مع احتمال منخفض",
+            "تهمل",
+            "لا قيمة",
+            "تلغى"
+          ],
+          "answer": 0,
+          "explain": "تقدير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-risk-6",
+          "type": "tf",
+          "body": "درجة الخطر = الاحتمال × الشدة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-risk-7",
+          "type": "tf",
+          "body": "نهمل الخطر منخفض الاحتمال عالي الشدة دائمًا.",
+          "answer": false,
+          "explain": "يحتاج إجراءً.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-risk-8",
+          "type": "tf",
+          "body": "المقياس توضيحي والإجراءات المعتمدة تحكم.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-risk-9",
+          "type": "tf",
+          "body": "درجة الخطر = الاحتمال + الشدة.",
+          "answer": false,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-wshx3-noise",
+      "lessonId": "les-wshx3-noise",
+      "topicId": "top-wshx-adv2",
+      "subjectId": "subj-eng-wshop",
+      "title": "اختبار: الضوضاء وسلم الديسيبل",
+      "questions": [
+        {
+          "id": "wshx3734-noise-1",
+          "type": "mcq",
+          "body": "+10 ديسيبل تعني:",
+          "choices": [
+            "ضعف الشدة",
+            "10 أضعاف الشدة",
+            "نصف الشدة",
+            "لا تغير"
+          ],
+          "answer": 1,
+          "explain": "لوغاريتمي.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-noise-2",
+          "type": "mcq",
+          "body": "+3 ديسيبل تعني تقريبًا:",
+          "choices": [
+            "10 أضعاف",
+            "ثلاثة أضعاف",
+            "ضعف الشدة",
+            "نصف"
+          ],
+          "answer": 2,
+          "explain": "10^0.3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-noise-3",
+          "type": "mcq",
+          "body": "من 80 إلى 90 dB تزداد الشدة:",
+          "choices": [
+            "مرتين",
+            "10 dB فقط",
+            "100 مرة",
+            "10 مرات"
+          ],
+          "answer": 3,
+          "explain": "10^1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-noise-4",
+          "type": "mcq",
+          "body": "لحماية السمع:",
+          "choices": [
+            "واقيات وتقليل التعرض",
+            "تجاهل الصوت",
+            "رفع الصوت",
+            "إزالة الواقي"
+          ],
+          "answer": 0,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-noise-5",
+          "type": "mcq",
+          "body": "الحدود الرسمية تؤخذ من:",
+          "choices": [
+            "التخمين",
+            "الجهات المعتمدة",
+            "الجيران",
+            "الإنترنت العشوائي"
+          ],
+          "answer": 1,
+          "explain": "مرجع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-noise-6",
+          "type": "tf",
+          "body": "الديسيبل مقياس لوغاريتمي.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-noise-7",
+          "type": "tf",
+          "body": "+3 dB تعني ثلاثة أضعاف الشدة.",
+          "answer": false,
+          "explain": "ضعفها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-noise-8",
+          "type": "tf",
+          "body": "الضوضاء تتلف السمع تدريجيًا.",
+          "answer": true,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-noise-9",
+          "type": "tf",
+          "body": "الواقي غير ضروري عند الضوضاء العالية.",
+          "answer": false,
+          "explain": "ضروري. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-wshx3-lift",
+      "lessonId": "les-wshx3-lift",
+      "topicId": "top-wshx-adv2",
+      "subjectId": "subj-eng-wshop",
+      "title": "اختبار: الرفع والسلالم",
+      "questions": [
+        {
+          "id": "wshx3734-lift-1",
+          "type": "mcq",
+          "body": "وزن 20 كغ:",
+          "choices": [
+            "20 N",
+            "2 N",
+            "196 N",
+            "1960 N"
+          ],
+          "answer": 2,
+          "explain": "20×9.8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-lift-2",
+          "type": "mcq",
+          "body": "وزن 25 كغ:",
+          "choices": [
+            "25 N",
+            "24.5 N",
+            "2450 N",
+            "245 N"
+          ],
+          "answer": 3,
+          "explain": "25×9.8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-lift-3",
+          "type": "mcq",
+          "body": "ارتفاع 6 م، بعد القاعدة بقاعدة 1:4:",
+          "choices": [
+            "1.5 m",
+            "4 m",
+            "6 m",
+            "24 m"
+          ],
+          "answer": 0,
+          "explain": "6÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-lift-4",
+          "type": "mcq",
+          "body": "عند رفع حمل ثقيل:",
+          "choices": [
+            "نثني الظهر فقط",
+            "نثني الركبتين ونستعين بزميل",
+            "نرفع بسرعة",
+            "نتجاهل الوزن"
+          ],
+          "answer": 1,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-lift-5",
+          "type": "mcq",
+          "body": "نفحص السلم:",
+          "choices": [
+            "بعد السقوط فقط",
+            "أبدًا",
+            "قبل الاستخدام",
+            "سنويًا فقط"
+          ],
+          "answer": 2,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-lift-6",
+          "type": "tf",
+          "body": "نبقي الحمل قريبًا من الجسم.",
+          "answer": true,
+          "explain": "تقليل العزم.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-lift-7",
+          "type": "tf",
+          "body": "نرفع بظهر منحنٍ.",
+          "answer": false,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-lift-8",
+          "type": "tf",
+          "body": "نفحص السلم قبل استخدامه.",
+          "answer": true,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-lift-9",
+          "type": "tf",
+          "body": "W=m÷g.",
+          "answer": false,
+          "explain": "m×g. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-wshx3-air",
+      "lessonId": "les-wshx3-air",
+      "topicId": "top-wshx-adv2",
+      "subjectId": "subj-eng-wshop",
+      "title": "اختبار: التهوية: عدد تغيرات الهواء",
+      "questions": [
+        {
+          "id": "wshx3734-air-1",
+          "type": "mcq",
+          "body": "حجم 10×6×3:",
+          "choices": [
+            "19 m³",
+            "60 m³",
+            "1800 m³",
+            "180 m³"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-air-2",
+          "type": "mcq",
+          "body": "ACH لتدفق 600 وحجم 180:",
+          "choices": [
+            "3.33",
+            "0.3",
+            "108000",
+            "4.2"
+          ],
+          "answer": 0,
+          "explain": "600÷180. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-air-3",
+          "type": "mcq",
+          "body": "غرفة 8×5×3 وتدفق 900، ACH =",
+          "choices": [
+            "0.13",
+            "7.5",
+            "120",
+            "27"
+          ],
+          "answer": 1,
+          "explain": "900÷120. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-air-4",
+          "type": "mcq",
+          "body": "زيادة التدفق تجعل ACH:",
+          "choices": [
+            "أصغر",
+            "ثابتًا",
+            "أكبر",
+            "صفرًا"
+          ],
+          "answer": 2,
+          "explain": "بسط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-air-5",
+          "type": "mcq",
+          "body": "تحتاج تهوية أكثر عند:",
+          "choices": [
+            "القراءة",
+            "الكتابة",
+            "الجلوس",
+            "اللحام والدهان"
+          ],
+          "answer": 3,
+          "explain": "أبخرة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-air-6",
+          "type": "tf",
+          "body": "ACH يقسم التدفق على الحجم.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-air-7",
+          "type": "tf",
+          "body": "حجم أكبر مع نفس التدفق يعطي ACH أكبر.",
+          "answer": false,
+          "explain": "أصغر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-air-8",
+          "type": "tf",
+          "body": "اللحام يحتاج تهوية.",
+          "answer": true,
+          "explain": "أبخرة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-air-9",
+          "type": "tf",
+          "body": "الحدود الرسمية تخمن.",
+          "answer": false,
+          "explain": "تؤخذ من الجهات المعتمدة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-wshx3-rate",
+      "lessonId": "les-wshx3-rate",
+      "topicId": "top-wshx-adv2",
+      "subjectId": "subj-eng-wshop",
+      "title": "اختبار: معدل الحوادث والتعلم منها",
+      "questions": [
+        {
+          "id": "wshx3734-rate-1",
+          "type": "mcq",
+          "body": "3 إصابات في 100000 ساعة:",
+          "choices": [
+            "6",
+            "3",
+            "0.6",
+            "60"
+          ],
+          "answer": 0,
+          "explain": "600000÷100000.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-rate-2",
+          "type": "mcq",
+          "body": "2 إصابة في 80000 ساعة:",
+          "choices": [
+            "2",
+            "5",
+            "0.5",
+            "50"
+          ],
+          "answer": 1,
+          "explain": "400000÷80000.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-rate-3",
+          "type": "mcq",
+          "body": "الإبلاغ عن الحوادث الوشيكة:",
+          "choices": [
+            "لا قيمة",
+            "يضر العمل",
+            "يمنع حوادث لاحقة",
+            "ممنوع"
+          ],
+          "answer": 2,
+          "explain": "تعلم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-rate-4",
+          "type": "mcq",
+          "body": "التحقيق يبحث عن:",
+          "choices": [
+            "المتهم فقط",
+            "الحظ",
+            "اللون",
+            "السبب الجذري"
+          ],
+          "answer": 3,
+          "explain": "تحسين. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-rate-5",
+          "type": "mcq",
+          "body": "ساعات عمل أكبر بنفس الإصابات تعطي معدلًا:",
+          "choices": [
+            "أقل",
+            "أكبر",
+            "ثابتًا",
+            "سالبًا"
+          ],
+          "answer": 0,
+          "explain": "مقام. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-rate-6",
+          "type": "tf",
+          "body": "الإبلاغ المبكر يحسن السلامة.",
+          "answer": true,
+          "explain": "تعلم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-rate-7",
+          "type": "tf",
+          "body": "الهدف من التحقيق اللوم فقط.",
+          "answer": false,
+          "explain": "الإصلاح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-rate-8",
+          "type": "tf",
+          "body": "المعدل يقارن بين فترات.",
+          "answer": true,
+          "explain": "استخدام. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "wshx3734-rate-9",
+          "type": "tf",
+          "body": "الحوادث الوشيكة لا تهم.",
+          "answer": false,
+          "explain": "إنذار. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
