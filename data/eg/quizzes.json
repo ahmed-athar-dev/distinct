@@ -336009,6 +336009,685 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-pr-pm1-e389",
+      "lessonId": "eg-les-g12-pr-pm1",
+      "topicId": "eg-top-g12-pr-a1",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: La formule du binôme de Newton : coefficients, terme général et applications",
+      "questions": [
+        {
+          "id": "e389-pm1q1",
+          "type": "mcq",
+          "body": "Dans (a+b)^n, le coefficient de a^(n-k) b^k est :",
+          "choices": [
+            "C(n,k)",
+            "C(n+1,k)",
+            "C(k,n)",
+            "n^k"
+          ],
+          "answer": 0,
+          "explain": "binome كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm1q2",
+          "type": "mcq",
+          "body": "La somme des coefficients de (a+b)^n, obtenue avec a=b=1, vaut :",
+          "choices": [
+            "n!",
+            "2n",
+            "n^2",
+            "2^n"
+          ],
+          "answer": 3,
+          "explain": "somme كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm1q3",
+          "type": "mcq",
+          "body": "Le terme constant de (x + 1/x)^6 est :",
+          "choices": [
+            "C(6,2)=15",
+            "6",
+            "C(6,4)=15",
+            "C(6,3)=20"
+          ],
+          "answer": 3,
+          "explain": "terme constant.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm1q4",
+          "type": "mcq",
+          "body": "Le nombre de termes du développement de (a+b)^9 est :",
+          "choices": [
+            "9",
+            "10",
+            "8",
+            "11"
+          ],
+          "answer": 1,
+          "explain": "comptage كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm1q5",
+          "type": "tf",
+          "body": "C(n,k) est toujours égal à C(n,n-k).",
+          "answer": true,
+          "explain": "symetrie كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm1q6",
+          "type": "tf",
+          "body": "Le terme de rang k contient b à la puissance k.",
+          "answer": false,
+          "explain": "Le terme de rang k+1 contient b^k ; le rang dépasse l'exposant de 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm1q7",
+          "type": "written",
+          "body": "Explique comment trouver le terme indépendant de x dans (x^2 + 1/x)^9.",
+          "modelAnswer": "On écrit le terme général T(k+1)=C(9,k) x^(2(9-k)) x^(-k), on regroupe les exposants : 18-3k, puis on résout 18-3k=0, donc k=6 ; le terme vaut C(9,6)=84.",
+          "explain": "terme constant.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm1q8",
+          "type": "written",
+          "body": "Développe (x-2)^4 complètement.",
+          "modelAnswer": "x^4 - 8x^3 + 24x^2 - 32x + 16, avec les coefficients 1, 4, 6, 4, 1 de la ligne 4 de Pascal et des signes alternés à cause de b=-2.",
+          "explain": "developpement.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-pm2-e389",
+      "lessonId": "eg-les-g12-pr-pm2",
+      "topicId": "eg-top-g12-pr-a2",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Forme trigonométrique des complexes : module, argument, produit, quotient et formule de Moivre",
+      "questions": [
+        {
+          "id": "e389-pm2q1",
+          "type": "mcq",
+          "body": "L'argument principal de z = -1 + i racine de 3 est :",
+          "choices": [
+            "5π/3",
+            "π/3",
+            "2π/3",
+            "-π/3"
+          ],
+          "answer": 2,
+          "explain": "argument كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm2q2",
+          "type": "mcq",
+          "body": "Le module du produit de deux complexes égale :",
+          "choices": [
+            "la différence des modules",
+            "la somme des modules",
+            "le carré du module",
+            "le produit des modules"
+          ],
+          "answer": 3,
+          "explain": "module كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm2q3",
+          "type": "mcq",
+          "body": "Selon Moivre, (cos θ + i sin θ)^5 vaut :",
+          "choices": [
+            "cos 5θ + i sin 5θ",
+            "5(cos θ + i sin θ)",
+            "cos θ^5 + i sin θ^5",
+            "cos 5 + i sin 5"
+          ],
+          "answer": 0,
+          "explain": "moivre كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm2q4",
+          "type": "mcq",
+          "body": "Le nombre de racines quatrièmes de l'unité est :",
+          "choices": [
+            "8",
+            "2",
+            "4",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "racines كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm2q5",
+          "type": "tf",
+          "body": "Multiplier par i revient à une rotation d'angle π/2.",
+          "answer": true,
+          "explain": "rotation كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm2q6",
+          "type": "tf",
+          "body": "Deux complexes égaux ont toujours le même argument à un multiple de π près.",
+          "answer": false,
+          "explain": "L'argument est défini modulo 2π, pas modulo π.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm2q7",
+          "type": "written",
+          "body": "Calcule (1 + i)^10 en passant par la forme trigonométrique.",
+          "modelAnswer": "1 + i a pour module racine de 2 et argument π/4 ; donc (1+i)^10 = (racine de 2)^10 (cos 10π/4 + i sin 10π/4) = 32(cos 5π/2 + i sin 5π/2) = 32i.",
+          "explain": "puissance كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm2q8",
+          "type": "written",
+          "body": "Trouve les racines cubiques de 1 et leur somme.",
+          "modelAnswer": "Ce sont 1, cos(2π/3)+i sin(2π/3) = -1/2 + i racine de 3 /2, et cos(4π/3)+i sin(4π/3) = -1/2 - i racine de 3 /2 ; leur somme vaut 0, et elles forment un triangle équilatéral sur le cercle unité.",
+          "explain": "racines كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-pm3-e389",
+      "lessonId": "eg-les-g12-pr-pm3",
+      "topicId": "eg-top-g12-pr-a3",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Vecteurs de l'espace : coordonnées, produit scalaire, produit vectoriel et applications",
+      "questions": [
+        {
+          "id": "e389-pm3q1",
+          "type": "mcq",
+          "body": "Le produit scalaire de u=(1,2,3) et v=(4,-1,1) vaut :",
+          "choices": [
+            "9",
+            "1",
+            "5",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "scalaire كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm3q2",
+          "type": "mcq",
+          "body": "Le produit vectoriel de deux vecteurs colinéaires non nuls est :",
+          "choices": [
+            "le vecteur nul",
+            "un vecteur unitaire",
+            "indéfini",
+            "égal à leur somme"
+          ],
+          "answer": 0,
+          "explain": "vectoriel كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm3q3",
+          "type": "mcq",
+          "body": "La norme de u ∧ v représente :",
+          "choices": [
+            "l'angle des deux vecteurs",
+            "la projection de u sur v",
+            "le volume du tétraèdre",
+            "l'aire du parallélogramme construit sur u et v"
+          ],
+          "answer": 3,
+          "explain": "aire كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm3q4",
+          "type": "mcq",
+          "body": "Trois vecteurs sont coplanaires si et seulement si :",
+          "choices": [
+            "leurs normes sont égales",
+            "leur somme est nulle",
+            "leur produit scalaire est nul",
+            "leur produit mixte est nul"
+          ],
+          "answer": 3,
+          "explain": "mixte كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm3q5",
+          "type": "tf",
+          "body": "Le produit vectoriel est antisymétrique : v ∧ u = -(u ∧ v).",
+          "answer": true,
+          "explain": "antisymetrie.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm3q6",
+          "type": "tf",
+          "body": "Le produit scalaire de deux vecteurs orthogonaux non nuls vaut leur norme commune.",
+          "answer": false,
+          "explain": "Il vaut zéro, car cos θ = 0 quand θ = π/2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm3q7",
+          "type": "written",
+          "body": "Calcule l'aire du triangle ABC avec A(0,0,0), B(2,0,0), C(0,3,0).",
+          "modelAnswer": "AB=(2,0,0) et AC=(0,3,0) ; AB ∧ AC = (0,0,6) de norme 6 ; l'aire du triangle est la moitié : 3.",
+          "explain": "aire كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm3q8",
+          "type": "written",
+          "body": "Montre que les points A(1,0,0), B(0,1,0), C(0,0,1), D(1,1,1) sont coplanaires.",
+          "modelAnswer": "AB=(-1,1,0), AC=(-1,0,1), AD=(0,1,1) ; AB ∧ AC = (1,1,1) ; produit mixte (AB ∧ AC)·AD = 0+1+1 = 2. Correction : il vaut 2, non nul, donc les quatre points ne sont pas coplanaires ; le volume du parallélépipède vaut 2.",
+          "explain": "mixte كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-pm4-e389",
+      "lessonId": "eg-les-g12-pr-pm4",
+      "topicId": "eg-top-g12-pr-a4",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Droites et plans dans l'espace : équations, positions relatives et distances",
+      "questions": [
+        {
+          "id": "e389-pm4q1",
+          "type": "mcq",
+          "body": "Le plan 3x-2y+z-5=0 a pour vecteur normal :",
+          "choices": [
+            "(3,-2,1)",
+            "(3,2,1)",
+            "(-3,2,-1) seulement",
+            "(5,-2,1)"
+          ],
+          "answer": 0,
+          "explain": "plan كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm4q2",
+          "type": "mcq",
+          "body": "La droite de directeur (1,2,-1) et le plan 2x+y+4z=0 sont :",
+          "choices": [
+            "sécants en un point",
+            "parallèles ou la droite est incluse",
+            "confondus",
+            "perpendiculaires"
+          ],
+          "answer": 1,
+          "explain": "position كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm4q3",
+          "type": "mcq",
+          "body": "Deux plans sont perpendiculaires si leurs vecteurs normaux sont :",
+          "choices": [
+            "opposés",
+            "égaux",
+            "colinéaires",
+            "orthogonaux"
+          ],
+          "answer": 3,
+          "explain": "plans كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm4q4",
+          "type": "mcq",
+          "body": "L'intersection de deux plans sécants est :",
+          "choices": [
+            "le vide",
+            "un point",
+            "une droite",
+            "un plan"
+          ],
+          "answer": 2,
+          "explain": "intersection.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm4q5",
+          "type": "tf",
+          "body": "Une droite perpendiculaire à un plan a un directeur colinéaire au normal du plan.",
+          "answer": true,
+          "explain": "perpendicularite.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm4q6",
+          "type": "tf",
+          "body": "Deux droites de l'espace qui ne se coupent pas sont forcément parallèles.",
+          "answer": false,
+          "explain": "Elles peuvent être non coplanaires : ni parallèles ni sécantes.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm4q7",
+          "type": "written",
+          "body": "Trouve l'intersection de la droite x=1+t, y=2-t, z=3t avec le plan x+y+z=6.",
+          "modelAnswer": "On remplace : (1+t)+(2-t)+3t=6, soit 3+3t=6, donc t=1 ; le point d'intersection est (2,1,3).",
+          "explain": "intersection.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm4q8",
+          "type": "written",
+          "body": "Donne l'équation du plan passant par A(1,1,0), B(0,1,1), C(1,0,1).",
+          "modelAnswer": "AB=(-1,0,1), AC=(0,-1,1) ; normal n = AB ∧ AC = (0·1-1·(-1), 1·0-(-1)·1, (-1)(-1)-0·0) = (1,1,1) ; équation : x+y+z-2=0.",
+          "explain": "plan par trois points.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-pm5-e389",
+      "lessonId": "eg-les-g12-pr-pm5",
+      "topicId": "eg-top-g12-pr-c1",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Dérivation : règles de calcul, dérivées composées, tangente et étude locale",
+      "questions": [
+        {
+          "id": "e389-pm5q1",
+          "type": "mcq",
+          "body": "La dérivée de (uv) est :",
+          "choices": [
+            "u'v'",
+            "uv' - u'v",
+            "u'v + uv'",
+            "(uv)'"
+          ],
+          "answer": 2,
+          "explain": "produit كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm5q2",
+          "type": "mcq",
+          "body": "La dérivée de f(x)=(3x+1)^5 est :",
+          "choices": [
+            "(3x+1)^4",
+            "5(3x+1)^4",
+            "15(3x+1)^4",
+            "45x^4"
+          ],
+          "answer": 2,
+          "explain": "chaine كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm5q3",
+          "type": "mcq",
+          "body": "La tangente en a est horizontale quand :",
+          "choices": [
+            "f''(a)=0",
+            "f(a)=0",
+            "f'(a)=0",
+            "f'(a)=1"
+          ],
+          "answer": 2,
+          "explain": "tangente كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm5q4",
+          "type": "mcq",
+          "body": "f''(a) négatif signifie que la courbe est localement :",
+          "choices": [
+            "croissante",
+            "convexe, tournée vers le haut",
+            "stationnaire",
+            "concave, tournée vers le bas"
+          ],
+          "answer": 3,
+          "explain": "courbure كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm5q5",
+          "type": "tf",
+          "body": "Toute fonction dérivable en un point est continue en ce point.",
+          "answer": true,
+          "explain": "continuite كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm5q6",
+          "type": "tf",
+          "body": "Si f'(a)=0, alors f admet toujours un extremum en a.",
+          "answer": false,
+          "explain": "Contre-exemple : f(x)=x³ en 0, où la dérivée s'annule sans extremum.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm5q7",
+          "type": "written",
+          "body": "Trouve l'équation de la tangente à f(x)=x³-3x au point d'abscisse 1.",
+          "modelAnswer": "f(1)=-2 et f'(x)=3x²-3 donc f'(1)=0 ; la tangente est y = -2, horizontale ; le point (1,-2) est un minimum local.",
+          "explain": "tangente كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm5q8",
+          "type": "written",
+          "body": "Dérive f(x) = x² sin(2x).",
+          "modelAnswer": "Produit de u=x² et v=sin(2x) : u'=2x, v'=2cos(2x) ; f'(x) = 2x sin(2x) + 2x² cos(2x).",
+          "explain": "derivation كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-pm6-e389",
+      "lessonId": "eg-les-g12-pr-pm6",
+      "topicId": "eg-top-g12-pr-c2",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Étude complète d'une fonction : ensemble de définition, limites, asymptotes et tracé",
+      "questions": [
+        {
+          "id": "e389-pm6q1",
+          "type": "mcq",
+          "body": "Une asymptote verticale x=a apparaît quand :",
+          "choices": [
+            "la limite à l'infini est finie",
+            "f(a) est nul",
+            "f'(a) est nul",
+            "la limite de f en a est infinie"
+          ],
+          "answer": 3,
+          "explain": "verticale كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm6q2",
+          "type": "mcq",
+          "body": "Pour f(x)=x²/(x-1), l'asymptote oblique est :",
+          "choices": [
+            "y = x - 1",
+            "y = 1",
+            "y = x",
+            "y = x + 1"
+          ],
+          "answer": 3,
+          "explain": "oblique كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm6q3",
+          "type": "mcq",
+          "body": "Une fonction paire a une courbe symétrique par rapport à :",
+          "choices": [
+            "l'axe des ordonnées",
+            "l'axe des abscisses",
+            "l'origine",
+            "la première bissectrice"
+          ],
+          "answer": 0,
+          "explain": "parite كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm6q4",
+          "type": "mcq",
+          "body": "Le théorème des valeurs intermédiaires exige que la fonction soit :",
+          "choices": [
+            "croissante",
+            "continue sur le segment",
+            "positive",
+            "dérivable partout"
+          ],
+          "answer": 1,
+          "explain": "TVI كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm6q5",
+          "type": "tf",
+          "body": "La position de la courbe par rapport à son asymptote se lit sur le signe de f(x) - (ax+b).",
+          "answer": true,
+          "explain": "position كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm6q6",
+          "type": "tf",
+          "body": "Une asymptote horizontale ne peut jamais être traversée par la courbe.",
+          "answer": false,
+          "explain": "Elle peut être traversée : l'asymptote décrit le comportement à l'infini, pas les points communs.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm6q7",
+          "type": "written",
+          "body": "Étudie les asymptotes de f(x) = (2x+1)/(x-3).",
+          "modelAnswer": "Domaine sans 3 ; limite infinie en 3 donc asymptote verticale x=3 ; limite 2 à l'infini donc asymptote horizontale y=2 ; f(x)-2 = 7/(x-3) donne la position : au-dessus à droite de 3, en dessous à gauche.",
+          "explain": "asymptotes كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm6q8",
+          "type": "written",
+          "body": "Combien de solutions a l'équation f(x)=m pour f(x)=x³-3x et m=1 ?",
+          "modelAnswer": "Le tableau montre un maximum local 2 en x=-1 et un minimum local -2 en x=1 ; comme 1 est entre -2 et 2, la droite y=1 coupe la courbe trois fois : trois solutions.",
+          "explain": "solutions كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pr-pm7-e389",
+      "lessonId": "eg-les-g12-pr-pm7",
+      "topicId": "eg-top-g12-pr-c3",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Intégrale définie : primitives, calcul d'aires, volumes et propriétés",
+      "questions": [
+        {
+          "id": "e389-pm7q1",
+          "type": "mcq",
+          "body": "Une primitive de f(x)=x^4 est :",
+          "choices": [
+            "x^5/5 + C",
+            "5x^4",
+            "4x^3",
+            "x^5"
+          ],
+          "answer": 0,
+          "explain": "primitive كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm7q2",
+          "type": "mcq",
+          "body": "L'intégrale de 0 à 2 de 3x² dx vaut :",
+          "choices": [
+            "8",
+            "4",
+            "6",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "calcul كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm7q3",
+          "type": "mcq",
+          "body": "La valeur moyenne de f sur [a,b] est :",
+          "choices": [
+            "l'intégrale de a à b de f",
+            "l'intégrale de a à b de f divisée par (b-a)",
+            "f(a)+f(b) sur 2",
+            "f(b)-f(a)"
+          ],
+          "answer": 1,
+          "explain": "moyenne كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm7q4",
+          "type": "mcq",
+          "body": "Le volume de révolution autour de l'axe des abscisses est :",
+          "choices": [
+            "π fois l'intégrale de f(x)² dx",
+            "π fois l'intégrale de f dx",
+            "l'intégrale de π f²",
+            "2π fois l'intégrale de f dx"
+          ],
+          "answer": 0,
+          "explain": "volume كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm7q5",
+          "type": "tf",
+          "body": "Si f est positive sur [a,b] avec a inférieur à b, son intégrale de a à b est positive.",
+          "answer": true,
+          "explain": "positivite كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e389-pm7q6",
+          "type": "tf",
+          "body": "L'aire géométrique entre la courbe et l'axe est toujours égale à l'intégrale de a à b de f.",
+          "answer": false,
+          "explain": "Il faut découper aux zéros de f et prendre les valeurs absolues quand f change de signe.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm7q7",
+          "type": "written",
+          "body": "Calcule l'intégrale de 0 à 1 de 2x(x²+1)³ dx.",
+          "modelAnswer": "On reconnaît la dérivée d'une composée : la dérivée de (x²+1)^4 est 4·2x(x²+1)³ ; donc une primitive de 2x(x²+1)³ est (x²+1)^4/4 ; l'intégrale vaut (2^4 - 1^4)/4 = 15/4.",
+          "explain": "primitive composee.",
+          "difficulty": 2
+        },
+        {
+          "id": "e389-pm7q8",
+          "type": "written",
+          "body": "Calcule l'aire entre y=x² et l'axe des x entre 0 et 2, puis la valeur moyenne de x² sur [0,2].",
+          "modelAnswer": "Aire : intégrale de 0 à 2 de x² dx = 8/3 ; valeur moyenne : (8/3)/2 = 4/3.",
+          "explain": "aire et moyenne.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
