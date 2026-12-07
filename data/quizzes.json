@@ -462058,6 +462058,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-gearx2-ratio",
+      "lessonId": "les-gearx2-ratio",
+      "topicId": "top-gear-adv2",
+      "subjectId": "subj-eng-gears",
+      "title": "اختبار: نسبة التروس والسرعة",
+      "questions": [
+        {
+          "id": "gearx2714-ratio-1",
+          "type": "mcq",
+          "body": "دافع 20 ومدفوع 60، النسبة =",
+          "choices": [
+            "3",
+            "1/3",
+            "40",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "60÷20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-ratio-2",
+          "type": "mcq",
+          "body": "الخرج لدخل 1200 والنسبة 3:",
+          "choices": [
+            "3600 rpm",
+            "400 rpm",
+            "1200 rpm",
+            "40 rpm"
+          ],
+          "answer": 1,
+          "explain": "1200÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-ratio-3",
+          "type": "mcq",
+          "body": "دافع 10 ومدفوع 40 ودخل 300:",
+          "choices": [
+            "1200 rpm",
+            "30 rpm",
+            "75 rpm",
+            "750 rpm"
+          ],
+          "answer": 2,
+          "explain": "300÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-ratio-4",
+          "type": "mcq",
+          "body": "المدفوع الأكبر يدور:",
+          "choices": [
+            "أسرع",
+            "بنفس السرعة",
+            "لا يدور",
+            "أبطأ"
+          ],
+          "answer": 3,
+          "explain": "نسبة أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-ratio-5",
+          "type": "mcq",
+          "body": "النسبة =",
+          "choices": [
+            "مدفوع÷دافع",
+            "دافع÷مدفوع",
+            "مدفوع+دافع",
+            "مدفوع×دافع"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-ratio-6",
+          "type": "tf",
+          "body": "الترس الأكبر المدفوع يخفض السرعة.",
+          "answer": true,
+          "explain": "نسبة أكبر من 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-ratio-7",
+          "type": "tf",
+          "body": "نسبة التروس تقاس بالكتلة.",
+          "answer": false,
+          "explain": "بالأسنان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-ratio-8",
+          "type": "tf",
+          "body": "عدد الأسنان هو الأساس.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-ratio-9",
+          "type": "tf",
+          "body": "الخرج يساوي الدخل ضرب النسبة.",
+          "answer": false,
+          "explain": "يقسم عليها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gearx2-torque",
+      "lessonId": "les-gearx2-torque",
+      "topicId": "top-gear-adv2",
+      "subjectId": "subj-eng-gears",
+      "title": "اختبار: العزم في التروس",
+      "questions": [
+        {
+          "id": "gearx2714-torque-1",
+          "type": "mcq",
+          "body": "Tin=5 وr=3 مثالي:",
+          "choices": [
+            "1.7 N·m",
+            "15 N·m",
+            "8 N·m",
+            "45 N·m"
+          ],
+          "answer": 1,
+          "explain": "5×3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-torque-2",
+          "type": "mcq",
+          "body": "وبكفاءة 90%:",
+          "choices": [
+            "15 N·m",
+            "4.5 N·m",
+            "13.5 N·m",
+            "12 N·m"
+          ],
+          "answer": 2,
+          "explain": "15×0.9. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-torque-3",
+          "type": "mcq",
+          "body": "Tin=2 وr=4 وη=0.95:",
+          "choices": [
+            "8 N·m",
+            "0.5 N·m",
+            "6 N·m",
+            "7.6 N·m"
+          ],
+          "answer": 3,
+          "explain": "2×4×0.95. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-torque-4",
+          "type": "mcq",
+          "body": "زيادة العزم بالتروس تعني:",
+          "choices": [
+            "نقصان السرعة",
+            "زيادة السرعة",
+            "زيادة الكتلة",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "حفظ القدرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-torque-5",
+          "type": "mcq",
+          "body": "الكفاءة الحقيقية:",
+          "choices": [
+            "أكثر من 100%",
+            "أقل من 100%",
+            "صفر",
+            "لا نهائية"
+          ],
+          "answer": 1,
+          "explain": "فقد احتكاك.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-torque-6",
+          "type": "tf",
+          "body": "التخفيض يزيد العزم ويقلل السرعة.",
+          "answer": true,
+          "explain": "حفظ القدرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-torque-7",
+          "type": "tf",
+          "body": "الكفاءة قد تتجاوز 100%.",
+          "answer": false,
+          "explain": "مستحيل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-torque-8",
+          "type": "tf",
+          "body": "الاحتكاك يقلل العزم الخارج.",
+          "answer": true,
+          "explain": "فقد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-torque-9",
+          "type": "tf",
+          "body": "التروس تولد طاقة.",
+          "answer": false,
+          "explain": "لا تولدها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gearx2-comp",
+      "lessonId": "les-gearx2-comp",
+      "topicId": "top-gear-adv2",
+      "subjectId": "subj-eng-gears",
+      "title": "اختبار: أنظمة التروس المركبة",
+      "questions": [
+        {
+          "id": "gearx2714-comp-1",
+          "type": "mcq",
+          "body": "النسبة الكلية لمرحلتين 3 و3:",
+          "choices": [
+            "6",
+            "1",
+            "9",
+            "27"
+          ],
+          "answer": 2,
+          "explain": "3×3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-comp-2",
+          "type": "mcq",
+          "body": "خرج الدخل 1800 والنسبة 9:",
+          "choices": [
+            "16200 rpm",
+            "1809 rpm",
+            "20 rpm",
+            "200 rpm"
+          ],
+          "answer": 3,
+          "explain": "1800÷9. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-comp-3",
+          "type": "mcq",
+          "body": "النسب في المركب:",
+          "choices": [
+            "تضرب",
+            "تجمع",
+            "تطرح",
+            "تهمل"
+          ],
+          "answer": 0,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-comp-4",
+          "type": "mcq",
+          "body": "كل مرحلة تضيف:",
+          "choices": [
+            "طاقة",
+            "فقدًا",
+            "سرعة",
+            "كفاءة"
+          ],
+          "answer": 1,
+          "explain": "احتكاك. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-comp-5",
+          "type": "mcq",
+          "body": "نسبتان 2 و5:",
+          "choices": [
+            "7",
+            "3",
+            "10",
+            "2.5"
+          ],
+          "answer": 2,
+          "explain": "2×5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-comp-6",
+          "type": "tf",
+          "body": "النسبة الكلية حاصل ضرب نسب المراحل.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-comp-7",
+          "type": "tf",
+          "body": "النسب تجمع في المراحل.",
+          "answer": false,
+          "explain": "تضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-comp-8",
+          "type": "tf",
+          "body": "زيادة المراحل تقلل الكفاءة عمومًا.",
+          "answer": true,
+          "explain": "فقد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-comp-9",
+          "type": "tf",
+          "body": "المراحل المتعددة لا تفقد شيئًا.",
+          "answer": false,
+          "explain": "تفقد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gearx2-belt",
+      "lessonId": "les-gearx2-belt",
+      "topicId": "top-gear-adv2",
+      "subjectId": "subj-eng-gears",
+      "title": "اختبار: البكرات والسيور",
+      "questions": [
+        {
+          "id": "gearx2714-belt-1",
+          "type": "mcq",
+          "body": "D1=100 وN1=1500 وD2=250:",
+          "choices": [
+            "3750 rpm",
+            "1500 rpm",
+            "60 rpm",
+            "600 rpm"
+          ],
+          "answer": 3,
+          "explain": "150000÷250.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-belt-2",
+          "type": "mcq",
+          "body": "D1=80 وN1=900 وD2=240:",
+          "choices": [
+            "300 rpm",
+            "2700 rpm",
+            "900 rpm",
+            "30 rpm"
+          ],
+          "answer": 0,
+          "explain": "72000÷240.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-belt-3",
+          "type": "mcq",
+          "body": "البكرة الأكبر تدور:",
+          "choices": [
+            "أسرع",
+            "أبطأ",
+            "بنفس السرعة",
+            "لا تدور"
+          ],
+          "answer": 1,
+          "explain": "عكسي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-belt-4",
+          "type": "mcq",
+          "body": "الانزلاق يسبب:",
+          "choices": [
+            "زيادة الطاقة",
+            "لا أثر",
+            "نقص السرعة الفعلية",
+            "زيادة الكفاءة"
+          ],
+          "answer": 2,
+          "explain": "فقد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-belt-5",
+          "type": "mcq",
+          "body": "N2 =",
+          "choices": [
+            "N1D2÷D1",
+            "N1+D1",
+            "D1÷N1",
+            "N1D1÷D2"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-belt-6",
+          "type": "tf",
+          "body": "قطر أكبر يعني سرعة أقل.",
+          "answer": true,
+          "explain": "عكسي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-belt-7",
+          "type": "tf",
+          "body": "السرعة تتناسب طرديًا مع القطر.",
+          "answer": false,
+          "explain": "عكسيًا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-belt-8",
+          "type": "tf",
+          "body": "الانزلاق يحدث في السيور فعلًا.",
+          "answer": true,
+          "explain": "احتكاك. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-belt-9",
+          "type": "tf",
+          "body": "تختلف الوحدات بلا مشكلة.",
+          "answer": false,
+          "explain": "يجب توحيدها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gearx2-pow",
+      "lessonId": "les-gearx2-pow",
+      "topicId": "top-gear-adv2",
+      "subjectId": "subj-eng-gears",
+      "title": "اختبار: القدرة ونقلها",
+      "questions": [
+        {
+          "id": "gearx2714-pow-1",
+          "type": "mcq",
+          "body": "T=15 وN=400، P ≈",
+          "choices": [
+            "628 W",
+            "6280 W",
+            "62.8 W",
+            "15 W"
+          ],
+          "answer": 0,
+          "explain": "15×41.9. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-pow-2",
+          "type": "mcq",
+          "body": "T=10 وN=600، P ≈",
+          "choices": [
+            "60 W",
+            "628 W",
+            "6000 W",
+            "1000 W"
+          ],
+          "answer": 1,
+          "explain": "10×62.8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-pow-3",
+          "type": "mcq",
+          "body": "ω =",
+          "choices": [
+            "N÷60",
+            "2N",
+            "2πN÷60",
+            "πN"
+          ],
+          "answer": 2,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-pow-4",
+          "type": "mcq",
+          "body": "قبل صيانة الأجزاء الدوارة:",
+          "choices": [
+            "نعمل والآلة تدور",
+            "نلمس التروس",
+            "نتجاهل",
+            "نفصل الطاقة"
+          ],
+          "answer": 3,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-pow-5",
+          "type": "mcq",
+          "body": "الواقيات:",
+          "choices": [
+            "تحمي من الأجزاء الدوارة",
+            "تزيد السرعة",
+            "تلغي العزم",
+            "لا فائدة"
+          ],
+          "answer": 0,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-pow-6",
+          "type": "tf",
+          "body": "القدرة تساوي العزم ضرب السرعة الزاوية.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-pow-7",
+          "type": "tf",
+          "body": "نلمس الأجزاء الدوارة لفحصها.",
+          "answer": false,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-pow-8",
+          "type": "tf",
+          "body": "تخفيض السرعة يزيد العزم ويبقي القدرة تقريبًا.",
+          "answer": true,
+          "explain": "حفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gearx2714-pow-9",
+          "type": "tf",
+          "body": "الواقيات غير ضرورية.",
+          "answer": false,
+          "explain": "ضرورية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
