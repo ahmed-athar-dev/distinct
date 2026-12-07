@@ -37329,6 +37329,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-math2-m2a",
+                      "title": "النسب المثلثية في المثلث القائم وتطبيقاتها",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "في المثلث القائم الزاوية نعرف ثلاث نسب مثلثية أساسية لزاوية حادة θ: الجا (جيب الزاوية) = المقابل على الوتر؛ والجتا (جيب التمام) = المجاور على الوتر؛ والظا (ظل الزاوية) = المقابل على المجاور. مثال: مثلث قائم أطوال أضلاعه 3 و4 و5، فللزاوية المحصورة بين الوتر والضلع الذي طوله 4: جا θ = 3/5 = 0.6، جتا θ = 4/5 = 0.8، ظا θ = 3/4 = 0.75. ومن القيم المشهورة: جا 30 = 1/2، جتا 60 = 1/2، جا 45 = جتا 45 = 1/√2، ظا 45 = 1. علاقة أساسية: جا²θ + جتا²θ = 1. تطبيقات عملية: إيجاد ارتفاع عمود من طول ظله وزاوية ارتفاع الشمس؛ فإذا كان ظل عمود 10 أمتار وزاوية الارتفاع 45 فالارتفاع = 10 × ظا 45 = 10 أمتار. وإيجاد بُعد سفينة عن شاطئ بزاوية الميل. الخطوات: نحدد الزاوية والأضلاع، نختار النسبة المناسبة، نكتب المعادلة ونحل.",
+                      "points": [
+                        "جا θ = مقابل/وتر، جتا θ = مجاور/وتر، ظا θ = مقابل/مجاور.",
+                        "جا²θ + جتا²θ = 1؛ ظا 45 = 1، جا 30 = 1/2.",
+                        "تطبيقات: ارتفاعات ومسافات بزوايا الارتفاع والميل."
+                      ],
+                      "terms": [
+                        {
+                          "t": "جيب الزاوية",
+                          "d": "المقابل على الوتر"
+                        },
+                        {
+                          "t": "ظل الزاوية",
+                          "d": "المقابل على المجاور"
+                        },
+                        {
+                          "t": "زاوية الارتفاع",
+                          "d": "الزاوية بين الأفق وخط النظر للأعلى"
+                        }
+                      ],
+                      "examples": [
+                        "عمود ظله 10 أمتار وزاوية ارتفاع الشمس 45: الارتفاع = 10 × ظا 45 = 10 أمتار."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -37368,6 +37401,39 @@
                       ],
                       "examples": [
                         "درجات 2 و3 و3 و5 و7: الوسط 4 والمنوال 3 والمدى 5."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-math2-m2b",
+                      "title": "مقاييس النزعة المركزية والتشتت",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "في الإحصاء نلخص البيانات بمقاييس النزعة المركزية: الوسط الحسابي وهو مجموع القيم مقسوما على عددها، فلبيانات 2 و4 و6 و8: الوسط = 20/4 = 5؛ والوسيط وهو القيمة الوسطى بعد الترتيب تصاعديا، فإن كان العدد زوجيا نأخذ متوسط القيمتين الوسطيين؛ والمنوال وهو القيمة الأكثر تكرارا. ومقاييس التشتت تقيس بعد البيانات عن بعضها: المدى وهو الفرق بين أكبر قيمة وأصغر قيمة؛ والانحراف المعياري الذي يقيس متوسط ابتعاد القيم عن الوسط: نحسب مربعات الفروق عن الوسط، ثم متوسطها (التباين)، ثم الجذر التربيعي. مثال: البيانات 2 و4 و6 و8 وسطها 5؛ الفروق: -3,-1,1,3؛ مربعاتها 9,1,1,9؛ التباين = 20/4 = 5؛ الانحراف المعياري = √5 ≈ 2.24. كلما صغر الانحراف المعياري كانت البيانات أكثر تقاربا وثباتا. يستخدم الوسط والانحراف المعياري في المقارنة بين مجموعتين: فريقان لهما نفس المتوسط لكن انحراف أحدهما أصغر فهو الأكثر ثباتا في الأداء.",
+                      "points": [
+                        "الوسط = المجموع/العدد؛ الوسيط = القيمة الوسطى بعد الترتيب؛ المنوال = الأكثر تكرارا.",
+                        "المدى = أكبر قيمة ناقص أصغر قيمة.",
+                        "الانحراف المعياري: جذر متوسط مربعات الفروق عن الوسط؛ صغره يعني ثباتا."
+                      ],
+                      "terms": [
+                        {
+                          "t": "وسط حسابي",
+                          "d": "مجموع القيم على عددها"
+                        },
+                        {
+                          "t": "وسيط",
+                          "d": "القيمة الوسطى بعد الترتيب"
+                        },
+                        {
+                          "t": "انحراف معياري",
+                          "d": "مقياس تباعد القيم عن الوسط"
+                        }
+                      ],
+                      "examples": [
+                        "لبيانات 2,4,6,8: الوسط 5، الوسيط 5، المدى 6، الانحراف المعياري √5."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -50538,6 +50604,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-it-it1b",
+                      "title": "I numeri, i giorni e i mesi",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Continuiamo con i numeri da 1 a 20: uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci, undici, dodici, tredici, quattordici, quindici, sedici, diciassette, diciotto, diciannove, venti. I giorni della settimana: lunedi, martedi, mercoledi, giovedi, venerdi, sabato, domenica; in italiano non si scrivono con la maiuscola. I mesi: gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre. Espressioni utili: Che giorno e oggi? Oggi e lunedi. Quando e il tuo compleanno? Il mio compleanno e a dicembre. Quanti anni hai? Ho quindici anni. Attenzione: per l'eta si usa il verbo avere (ho, hai, ha, abbiamo, avete, hanno), non essere: Ho sedici anni, non Sono sedici anni. Pratica contando da uno a venti, dicendo i giorni della settimana in ordine e chiedendo l'eta a un compagno.",
+                      "points": [
+                        "Numeri 1-20: uno... venti.",
+                        "Giorni e mesi senza maiuscola; lunedi e il primo giorno.",
+                        "Eta con avere: Ho quindici anni."
+                      ],
+                      "terms": [
+                        {
+                          "t": "numero",
+                          "d": "parola per contare: uno, due, tre"
+                        },
+                        {
+                          "t": "giorno",
+                          "d": "lunedi, martedi... domenica"
+                        },
+                        {
+                          "t": "avere",
+                          "d": "verbo per l'eta: ho sedici anni"
+                        }
+                      ],
+                      "examples": [
+                        "Che giorno e oggi? Oggi e mercoledi. Quanti anni hai? Ho sedici anni."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -50577,6 +50676,39 @@
                       ],
                       "examples": [
                         "Ciao, io sono Gianna, sono italiana e ho sedici anni e una presentazione completa."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-it-it2b",
+                      "title": "Gli articoli, il plurale e le nazionalita",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Gli articoli determinativi maschili: il libro, lo studente (davanti a s+consonante o z), l'amico (davanti a vocale); plurali: i libri, gli studenti, gli amici. Femminili: la ragazza, l'amica; plurali: le ragazze, le amiche. Il plurale dei nomi: -o -> -i (libro/libri), -a -> -e (casa/case), -e -> -i (studente/studenti). Le nazionalita: egiziano, italiano, francese, spagnolo, tedesco, inglese, americano, palestinese; femminile: egiziana, italiana, francese, spagnola. Domande: Di che nazionalita sei? Sono egiziano. E lei? Lei e spagnola. I verbi del primo gruppo -are: parlare: parlo, parli, parla, parliamo, parlate, parlano; abitare: abito, abiti, abita, abitiamo, abitate, abitano. Frasi modello: Parlo arabo e un po' di italiano; abito a Nablus; i miei amici parlano inglese. Pratica presentando te stesso e un amico con nazionalita, lingua e citta.",
+                      "points": [
+                        "Articoli: il/lo/l', la/l'; plurali i/gli, le.",
+                        "Plurale: -o->-i, -a->-e, -e->-i.",
+                        "Verbi -are: parlo, parli, parla, parliamo, parlate, parlano."
+                      ],
+                      "terms": [
+                        {
+                          "t": "articolo",
+                          "d": "il, lo, la davanti al nome"
+                        },
+                        {
+                          "t": "plurale",
+                          "d": "libro -> libri, casa -> case"
+                        },
+                        {
+                          "t": "nazionalita",
+                          "d": "egiziano, italiano, francese"
+                        }
+                      ],
+                      "examples": [
+                        "Sono egiziano; parlo arabo e studio italiano a scuola."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -50626,6 +50758,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-it-it3b",
+                      "title": "I verbi regolari -ere e -ire e gli oggetti della scuola",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "I verbi regolari in -ere: leggere: leggo, leggi, legge, leggiamo, leggete, leggono; scrivere: scrivo, scrivi, scrive, scriviamo, scrivete, scrivono. In -ire: aprire: apro, apri, apre, apriamo, aprite, aprono; dormire: dormo, dormi, dorme, dormiamo, dormite, dormono. Gli oggetti della scuola: il libro, il quaderno, la penna, la matita, lo zaino, la lavagna, il banco, la gomma, il righello. Le materie: la matematica, l'arabo, l'italiano, l'inglese, le scienze, la storia, la geografia, l'educazione fisica. Frasi utili: A scuola leggiamo i libri e scriviamo sui quaderni; apriamo il libro a pagina dieci; la professoressa scrive alla lavagna. Domande: Che materia ti piace? Mi piace la matematica. Che cosa fai a scuola? Leggo, scrivo e ascolto. Pratica descrivendo la tua giornata a scuola con tre verbi: uno -are, uno -ere, uno -ire.",
+                      "points": [
+                        "Verbi -ere: leggo, leggi, legge, leggiamo, leggete, leggono.",
+                        "Verbi -ire: apro, apri, apre, apriamo, aprite, aprono.",
+                        "Oggetti e materie: il quaderno, la lavagna, la matematica, le scienze."
+                      ],
+                      "terms": [
+                        {
+                          "t": "materia",
+                          "d": "materia scolastica: la matematica"
+                        },
+                        {
+                          "t": "leggere",
+                          "d": "verbo -ere: io leggo un libro"
+                        },
+                        {
+                          "t": "aprire",
+                          "d": "verbo -ire: apro la porta"
+                        }
+                      ],
+                      "examples": [
+                        "A scuola leggiamo, scriviamo e ascoltiamo la professoressa."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -50665,6 +50830,39 @@
                       ],
                       "examples": [
                         "All'insegnante si dice: \"E Lei, come si chiama?\", mentre all'amico si dice: \"Come ti chiami?\"."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-it-it4b",
+                      "title": "I verbi in -isc, gli aggettivi e la descrizione",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Alcuni verbi in -ire aggiungono -isc: capire: capisco, capisci, capisce, capiamo, capite, capiscono; finire: finisco, finisci, finisce, finiamo, finite, finiscono; preferire: preferisco, preferisci, preferisce. Attenzione: -isc solo a io, tu, lui/lei, loro; noi e voi restano regolari. Per descrivere le persone usiamo gli aggettivi che concordano: alto/alta, basso/bassa, simpatico/simpatica, gentile, bravo, timido, allegro; plurale: alti/alte, simpatici/simpatiche. Domande: Di dove sei? Sono di Nablus. Come sei? Sono alto e simpatico. Com'e il tuo amico? E bravo e allegro. Capire le domande: Capisci la domanda? Si, capisco / No, non capisco. Frasi modello: Preferisco l'italiano; la lezione finisce alle due; i miei amici sono simpatici e gentili. Pratica descrivendo te stesso e la tua famiglia con quattro aggettivi.",
+                      "points": [
+                        "Verbi in -isc: capisco, capisci, capisce, capiscono; ma capiamo, capite.",
+                        "Aggettivi concordano: alto/alta/alti/alte.",
+                        "Di dove sei? Sono di Nablus; Come sei? Sono alto."
+                      ],
+                      "terms": [
+                        {
+                          "t": "capire",
+                          "d": "verbo in -isc: io capisco la domanda"
+                        },
+                        {
+                          "t": "aggettivo",
+                          "d": "parola che descrive: alto, simpatico"
+                        },
+                        {
+                          "t": "preferire",
+                          "d": "verbo in -isc: preferisco l'italiano"
+                        }
+                      ],
+                      "examples": [
+                        "Capisco l'italiano; la mia amica e alta e simpatica."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -50714,6 +50912,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g10-it-it5b",
+                      "title": "Andare, fare, venire: inviti e attivita",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Tre verbi irregolari importantissimi: andare: vado, vai, va, andiamo, andate, vanno; fare: faccio, fai, fa, facciamo, fate, fanno; venire: vengo, vieni, viene, veniamo, venite, vengono. Le attivita del tempo libero: andare al cinema, fare sport, fare una passeggiata, giocare a calcio, ascoltare la musica, leggere un libro, uscire con gli amici. Gli inviti: Vuoi venire al cinema con me? Si, volentieri! / No, purtroppo non posso. Andiamo al parco? Buona idea! Per rifiutare gentilmente: Mi dispiace, devo studiare. Espressioni di frequenza: sempre, spesso, qualche volta, mai. Frasi modello: Nel tempo libero faccio sport e ascolto la musica; il sabato andiamo al mare; vieni con noi? Pratica invitando un amico a due attivita e rispondendo a un invito con una scusa gentile.",
+                      "points": [
+                        "Andare: vado, vai, va, andiamo, andate, vanno.",
+                        "Fare: faccio, fai, fa, facciamo, fate, fanno.",
+                        "Inviti: Vuoi venire...? Si, volentieri / Mi dispiace, devo studiare."
+                      ],
+                      "terms": [
+                        {
+                          "t": "andare",
+                          "d": "verbo irregolare: io vado al cinema"
+                        },
+                        {
+                          "t": "fare",
+                          "d": "verbo irregolare: faccio sport"
+                        },
+                        {
+                          "t": "invito",
+                          "d": "proposta: vuoi venire con me?"
+                        }
+                      ],
+                      "examples": [
+                        "Vuoi venire al cinema? Si, volentieri! Il sabato faccio una passeggiata."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -50753,6 +50984,39 @@
                       ],
                       "examples": [
                         "Devo studiare domani, ma posso venire da te alle cinque: abito al secondo piano."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g10-it-it6b",
+                      "title": "I verbi modali, l'ora e gli appuntamenti",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "I verbi modali: potere (posso, puoi, puo, possiamo, potete, possono), volere (voglio, vuoi, vuole, vogliamo, volete, vogliono), dovere (devo, devi, deve, dobbiamo, dovete, devono); sempre con l'infinito: Posso uscire stasera? Voglio giocare a calcio. Devo studiare per l'esame. L'ora: Che ore sono? Sono le due; e l'una; sono le tre e mezza; sono le cinque meno un quarto. A che ora? Alle otto. Gli appuntamenti: Ci vediamo alle quattro davanti alla scuola; a casa mia alle sei; a domani! La casa: la cucina, il salotto, la camera da letto, il bagno, il balcone. Inviti a casa: Perche non venite a casa mia domani? Possiamo guardare un film e mangiare la pizza. Frasi modello: Devo fare i compiti prima; posso venire alle cinque; ci vediamo davanti alla porta. Pratica fissando un appuntamento con un amico: giorno, ora e posto.",
+                      "points": [
+                        "Modali + infinito: posso uscire, voglio giocare, devo studiare.",
+                        "Ora: Sono le due, e l'una, le tre e mezza, meno un quarto.",
+                        "Appuntamenti: ci vediamo alle quattro davanti alla scuola."
+                      ],
+                      "terms": [
+                        {
+                          "t": "potere",
+                          "d": "modale di possibilita: posso uscire"
+                        },
+                        {
+                          "t": "dovere",
+                          "d": "modale di obbligo: devo studiare"
+                        },
+                        {
+                          "t": "che ore sono",
+                          "d": "domanda per l'ora"
+                        }
+                      ],
+                      "examples": [
+                        "Domani devo studiare, ma posso venire a casa tua alle cinque."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
