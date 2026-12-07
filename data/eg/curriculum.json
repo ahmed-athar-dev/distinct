@@ -28902,6 +28902,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-math-mt3b",
+                      "title": "حساب النهايات عند التعويض المباشر وحالات عدم التعيين",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نتدرب على حساب النهايات عمليا. القاعدة الأولى: التعويض المباشر؛ إذا أعطى قيمة محددة فهي النهاية: نها (س² + 3س) عندما س تؤول إلى 2 = 4 + 6 = 10. حالات عدم التعيين الشائعة: صفر/صفر ومالا نهاية/مالا نهاية؛ نعالجها بالتحليل أو القسمة. بالتحليل: نها (س² - 9)/(س - 3) عندما س تؤول إلى 3: نحلل البسط (س-3)(س+3) ونختصر مع المقام فتصبح نها (س+3) = 6. بالقسمة على أعلى قوة عندما س تؤول إلى ما لا نهاية: نها (3س² + 1)/(س² + 2س) = نها (3 + 1/س²)/(1 + 2/س) = 3/1 = 3 لأن الحدود التي مقامها س تؤول إلى صفر. قاعدة سريعة لنهايات كثيرات الحدود عند اللانهاية: النهاية تساوي نسبة معاملي أعلى قوتين إذا تساوت الدرجتان، وصفرا إذا كانت درجة البسط أقل، ولا توجد نهاية محددة (مالا نهاية) إذا كانت درجة البسط أعلى. نهايات مهمة: نها جا س/س عندما س تؤول إلى صفر = 1 (بالراديان). خطوات الحل: عوض مباشرة أولا؛ إن ظهرت حالة عدم تعيين فحلل أو اقسم؛ ثم عوض مرة أخرى. تدرب على ثماني نهايات متنوعة.",
+                      "points": [
+                        "التعويض المباشر أولا؛ عدم التعيين صفر/صفر يعالج بالتحليل.",
+                        "عند اللانهاية: اقسم على أعلى قوة؛ النهاية نسبة معاملي أعلى قوتين عند تساوي الدرجتين.",
+                        "نها جا س/س = 1 عندما س تؤول إلى صفر."
+                      ],
+                      "terms": [
+                        {
+                          "t": "نهاية",
+                          "d": "القيمة التي يقترب منها التابع عند اقتراب المتغير من قيمة"
+                        },
+                        {
+                          "t": "حالة عدم تعيين",
+                          "d": "صورة مثل صفر/صفر تحتاج معالجة"
+                        },
+                        {
+                          "t": "تحليل",
+                          "d": "تفكيك كثير الحدود إلى عوامل للاختصار"
+                        }
+                      ],
+                      "examples": [
+                        "نها (س² - 9)/(س - 3) عند 3 = 6 بالتحليل والاختصار."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -28942,6 +28975,39 @@
                       ],
                       "examples": [
                         "ب = 5 وجـ = 6 وA = 60°: أ² = 25 + 36 − 2 × 5 × 6 × 0.5 = 31."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-math-mt4b",
+                      "title": "النسب المثلثية للزوايا المركبة وتطبيقاتها",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نتعمق في حساب المثلثات: نسب الزوايا المركبة. جا (أ + ب) = جا أ جتا ب + جتا أ جا ب؛ وجا (أ - ب) = جا أ جتا ب - جتا أ جا ب؛ وجتا (أ + ب) = جتا أ جتا ب - جا أ جا ب. مثال: جا 75 = جا (45 + 30) = جا45 جتا30 + جتا45 جا30 = (1/√2)(√3/2) + (1/√2)(1/2) = (√3 + 1)/(2√2). زاوية الضعف: جا 2أ = 2 جا أ جتا أ؛ وجتا 2أ = جتا²أ - جا²أ = 1 - 2 جا²أ = 2 جتا²أ - 1. مثال: إذا كان جا أ = 3/5 والزاوية حادة فجتا أ = 4/5، وجا 2أ = 2 × (3/5) × (4/5) = 24/25. تطبيقات: إيجاد نسب زوايا غير مشهورة بدلالة المشهورة مثل 15 = 45 - 30 و 75 = 45 + 30؛ وحل مسائل هندسية. التحقق من المتطابقات: نبسط أحد الطرفين حتى نصل إلى الآخر معتمدين على جا²أ + جتا²أ = 1. خطوات الحل: حدد الزوايا المكونة، اختر الصيغة المناسبة، عوض بالقيم المشهورة، بسط الناتج. تدرب بإيجاد جتا 75 وجا 15 وظا 2أ لزاوية معلومة النسب.",
+                      "points": [
+                        "جا (أ ± ب) = جا أ جتا ب ± جتا أ جا ب.",
+                        "جتا (أ + ب) = جتا أ جتا ب - جا أ جا ب.",
+                        "جا 2أ = 2 جا أ جتا أ؛ جتا 2أ = جتا²أ - جا²أ."
+                      ],
+                      "terms": [
+                        {
+                          "t": "زاوية مركبة",
+                          "d": "مجموع أو فرق زاويتين مثل 75 = 45+30"
+                        },
+                        {
+                          "t": "زاوية الضعف",
+                          "d": "صيغ جا 2أ وجتا 2أ"
+                        },
+                        {
+                          "t": "متطابقة",
+                          "d": "مساواة صحيحة لكل قيم المتغير"
+                        }
+                      ],
+                      "examples": [
+                        "جا 75 = جا (45+30) = (√3 + 1)/(2√2)."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -29275,6 +29341,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-mat3-mgmb",
+                      "title": "الدائرة ومعادلتها والمسافة بين نقطتين",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نجمع بين الهندسة والجبر في المستوى الإحداثي. المسافة بين نقطتين (س₁، ص₁) و(س₂، ص₂) = الجذر التربيعي لـ ((س₂ - س₁)² + (ص₂ - ص₁)²)؛ فالمسافة بين (1، 2) و(4، 6) = √(9 + 16) = 5. إحداثيا منتصف القطعة المستقيمة: ((س₁ + س₂)/2، (ص₁ + ص₂)/2). معادلة الدائرة التي مركزها نقطة الأصل ونصف قطرها نق: س² + ص² = نق²؛ فالدائرة س² + ص² = 25 نصف قطرها 5. والدائرة التي مركزها (أ، ب): (س - أ)² + (ص - ب)² = نق²؛ مثال: (س - 3)² + (ص + 1)² = 16 مركزها (3، -1) ونصف قطرها 4. التحقق من انتماء نقطة للدائرة: نعوض بإحداثييها في المعادلة؛ فالنقطة (3، 4) تحقق س² + ص² = 25 لأن 9 + 16 = 25 فهي على الدائرة. الميل: ميل المستقيم المار بنقطتين = فرق الصادات على فرق السينات؛ وميل المتوازيين متساو، وحاصل ضرب ميلي المتعامدين = -1. تطبيقات: إثبات أن ثلاث نقاط رؤوس مثلث قائم بإثبات أن ميلي ضلعين حاصل ضربهما -1، أو بأطوال الأضلاع وفيثاغورس. تدرب بحساب مسافات ومنتصفات وكتابة معادلات دوائر من مراكزها وأنصاف أقطارها.",
+                      "points": [
+                        "المسافة بين نقطتين بفيثاغورس على فرق الإحداثيات.",
+                        "المنتصف: متوسط السينات ومتوسط الصادات.",
+                        "الدائرة: (س - أ)² + (ص - ب)² = نق²؛ والتحقق بالتعويض."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المسافة بين نقطتين",
+                          "d": "جذر مجموع مربعي فرق السينات والصادات"
+                        },
+                        {
+                          "t": "معادلة الدائرة",
+                          "d": "(س - أ)² + (ص - ب)² = نق²"
+                        },
+                        {
+                          "t": "ميل المستقيم",
+                          "d": "فرق الصادات على فرق السينات"
+                        }
+                      ],
+                      "examples": [
+                        "الدائرة (س - 3)² + (ص + 1)² = 16 مركزها (3، -1) ونصف قطرها 4."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 }
@@ -29492,6 +29591,39 @@
                       ],
                       "examples": [
                         "تدل معركة عين جالوت على أهمية توحد القيادة والجيش."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-arabic-ar3b",
+                      "title": "تحليل نص وا إسلاماه: الموضوع والأفكار والأساليب",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "ندرس نصا من أدب الدعوة والنهضة يخاطب الأمة في لحظة ضعف. فكرة النص العامة: نداء وعي للأمة أن تستيقظ وتعود إلى مصادر عزتها: العلم والعمل والتمسك بقيمها، بعد أن تناول الشاعر مظاهر التخلف والفرقة. الأفكار الرئيسة التي نستخرجها: وصف حال الأمة بين أمجاد ماضيها وحاضرها المتأخر؛ وإبراز أن سبب النهضة هو العلم والوحدة والجد؛ ودعوة الشباب إلى تحمل المسؤولية؛ والتفاؤل بأن العودة ممكنة إذا صح العزم. الأساليب البلاغية: النداء المتكرر الذي يخلق نبرة الاستنهاض، والطباق بين الماضي والحاضر، والتشبيهات التي تصور الأمة وقد عفت على معالم قوتها، والأسلوب الإنشائي الطلبي الغالب على النبرة. القيم: حب الوطن والأمة، وقدوة الأجداد، وأهمية العلم. عند التحليل: اقرأ النص كاملا، حدد الفكرة العامة ثم الأفكار الجزئية، واستخرج صورة بيانية واحدة على الأقل مع بيان أثرها، واختم بالقيمة التي يدعو إليها. نكتفي في الدراسة بوصف المعاني والأساليب دون ترديد نصوص دينية؛ ونشير إلى أن النص يستلهم روح التراث في دعوته للنهضة.",
+                      "points": [
+                        "فكرة عامة: استنهاض الأمة للعودة لعزها بالعلم والوحدة.",
+                        "أساليب: نداء، طباق، تشبيه، أسلوب طلبي.",
+                        "قيم: حب الأمة، العلم، قدوة الأجداد."
+                      ],
+                      "terms": [
+                        {
+                          "t": "أدب الاستنهاض",
+                          "d": "نصوص تدعو الأمة للنهوض"
+                        },
+                        {
+                          "t": "طباق",
+                          "d": "الجمع بين الشيء وضده"
+                        },
+                        {
+                          "t": "أسلوب إنشائي طلبي",
+                          "d": "نداء وأمر وتمن ورجاء"
+                        }
+                      ],
+                      "examples": [
+                        "نداء متكرر في النص يخلق نبرة الاستنهاض والحث على العمل."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -30419,6 +30551,39 @@
                       ],
                       "examples": [
                         "الزراعة نشاط أولي، وتصنيع القطن ملابس نشاط ثانوي، وبيعها نشاط ثالثي."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-geo-gg1b",
+                      "title": "مفهوم التنمية وأبعادها ودور الجغرافيا في دراستها",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نبني الأساس النظري لوحدة جغرافية التنمية. مفهوم التنمية: عملية شاملة مستمرة تهدف إلى تحسين حياة الإنسان ماديا ومعنويا، وهي أوسع من مجرد النمو الاقتصادي؛ فالنمو زيادة في الدخل والإنتاج، أما التنمية فتشمل التعليم والصحة والعدالة والبيئة إلى جانب الاقتصاد. أبعاد التنمية: البعد الاقتصادي (رفع الإنتاج والدخل وتنويع الاقتصاد)، والبعد الاجتماعي (التعليم والصحة والمساواة وتمكين المرأة)، والبعد البيئي (استغلال الموارد دون الإضرار بحق الأجيال القادمة، وهو جوهر التنمية المستدامة)، والبعد السياسي (المشاركة والحكم الرشيد). دور الجغرافيا: تدرس التنمية في إطارها المكاني؛ فتحلل توزيع الموارد والسكان والأنشطة، وتكشف الفوارق المكانية بين الأقاليم والدول، وتقترح التوزيع الأمثل للمشروعات. مؤشرات قياس التنمية: متوسط دخل الفرد، ونسبة المتعلمين، ومتوسط العمر المتوقع، ودليل التنمية البشرية الذي يجمع الدخل والتعليم والصحة في رقم واحد. الفوارق بين الدول: دول متقدمة حققت مستويات مرتفعة في المؤشرات، ودول نامية تسعى للحاق بها، وتتفاوت الدول النامية ذاتها تفاوتا كبيرا. تدرب: قارن بين دولتين في مؤشرات التنمية واستنتج البعد الأكثر تأخرا في كل منهما.",
+                      "points": [
+                        "التنمية أشمل من النمو: اقتصاد وتعليم وصحة وبيئة.",
+                        "أبعادها: اقتصادي واجتماعي وبيئي وسياسي.",
+                        "الجغرافيا تدرس التنمية مكانيا: توزيع الموارد والفوارق بين الأقاليم."
+                      ],
+                      "terms": [
+                        {
+                          "t": "التنمية",
+                          "d": "عملية شاملة لتحسين حياة الإنسان في كل المجالات"
+                        },
+                        {
+                          "t": "التنمية المستدامة",
+                          "d": "تنمية تلبي حاجات الحاضر دون الإضرار بقدرة الأجيال القادمة"
+                        },
+                        {
+                          "t": "دليل التنمية البشرية",
+                          "d": "مؤشر مركب من الدخل والتعليم والصحة"
+                        }
+                      ],
+                      "examples": [
+                        "دليل التنمية البشرية يجمع الدخل والتعليم والصحة في مؤشر واحد."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -31942,6 +32107,39 @@
                       ],
                       "examples": [
                         "سؤال: كيف نتأكد أن ما نعرفه صحيح؟ سؤال في مبحث المعرفة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-philo-ph1b",
+                      "title": "طبيعة الفلسفة والتفلسف وأهمية الفلسفة في حياتنا",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نؤسس لفهم الفلسفة بعمق. طبيعة الفلسفة: تأمل عقلي كلي ناقد لا يكتفي بسطح الظواهر بل يسأل عن جوهرها وعللها الأولى؛ أسئلتها كبرى: ما الوجود؟ ما المعرفة؟ ما القيم؟ والتفلسف: نشاط ذهني عملي يقوم على التساؤل المستمر والشك المنهجي وإعمال العقل، وليس مجرد معرفة أقوال الفلاسفة. خصائص التفلسف: الكلية (يتناول القضايا العامة لا الجزئيات)، والشمول (يربط المعارف بعضها ببعض)، والنقد (فحص المسلمات وعدم قبولها بلا برهان)، والتراكم (يبني اللاحق على السابق). أهمية الفلسفة: تدرب على التفكير المنظم والمنطقي؛ وتحرر من التقليد الأعمى والخرافة؛ وتساعد على بناء رؤية للعالم واتخاذ موقف من القضايا؛ وتنمي قدرات الحوار وتقبل الرأي الآخر. الفرق بين الفلسفة والعلم: العلم يدرس ظاهرة محددة بمنهج تجريبي، والفلسفة تتأمل الكلي والمطلق وتسائل أسس العلم ذاتها، وكان العلم قديما جزءا من الفلسفة ثم استقل بمناهجه. تدرب: صغ ثلاثة أسئلة فلسفية عن الحياة اليومية وبيّن خاصية التفلسف في كل منها.",
+                      "points": [
+                        "الفلسفة تأمل عقلي كلي ناقد؛ والتفلسف نشاط تساؤل مستمر.",
+                        "خصائص: الكلية، الشمول، النقد، التراكم.",
+                        "تنمي التفكير وتحرر من التقليد وتبني رؤية للعالم."
+                      ],
+                      "terms": [
+                        {
+                          "t": "التفلسف",
+                          "d": "نشاط التساؤل وإعمال العقل"
+                        },
+                        {
+                          "t": "الكلية",
+                          "d": "تناول القضايا العامة المجردة"
+                        },
+                        {
+                          "t": "الشك المنهجي",
+                          "d": "شك مؤقت منظم للوصول لليقين"
+                        }
+                      ],
+                      "examples": [
+                        "العلم تجريبي جزئي والفلسفة كلية تأملية تسائل أسس العلم."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -53555,6 +53753,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-pe1b",
+                      "title": "Scalar and Vector Quantities and Dimensional Analysis",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Building on physical quantities and units, we distinguish two kinds of quantities: scalars, fully described by magnitude alone, such as a mass of 5 kg, a time of 3 s, energy and temperature; and vectors, which need magnitude and direction together, such as a displacement of 20 m east, velocity, force and acceleration. Adding vectors: in the same direction we add magnitudes; in opposite directions we subtract and take the direction of the larger; when perpendicular we use the Pythagorean theorem: the resultant is the square root of the sum of their squares, so perpendicular forces of 3 N and 4 N give a resultant of 5 N. Dimensional analysis: every derived quantity is expressed in the base dimensions length L, mass M and time T; velocity has dimensions L/T or LT⁻¹, acceleration L/T², and force MLT⁻². Uses of dimensional analysis: checking equations, since both sides must agree dimensionally; and deriving units of derived quantities. Example: the equation x = v₀t + ½at² has left side with dimension L, while v₀t has dimension L and so does at², so the equation is dimensionally consistent. Accurate measurement: zero correction, avoiding parallax error, and rounding to the nearest unit. Practice by classifying five quantities around you and checking two equations dimensionally.",
+                      "points": [
+                        "Scalars need magnitude only (mass, time, energy); vectors need magnitude and direction (displacement, velocity, force).",
+                        "Perpendicular vectors: resultant by Pythagoras; 3 and 4 give 5.",
+                        "Dimensions: velocity LT⁻¹, acceleration LT⁻², force MLT⁻²; used to check equations."
+                      ],
+                      "terms": [
+                        {
+                          "t": "vector",
+                          "d": "a quantity needing magnitude and direction, like force"
+                        },
+                        {
+                          "t": "dimensional analysis",
+                          "d": "expressing a quantity in the base dimensions L, M and T"
+                        },
+                        {
+                          "t": "resultant",
+                          "d": "the single vector equivalent to several vectors"
+                        }
+                      ],
+                      "examples": [
+                        "Perpendicular forces of 3 N and 4 N give a resultant of 5 N by Pythagoras."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -53758,6 +53989,78 @@
                       ],
                       "examples": [
                         "A gas at 2 litres and 1 atmosphere compressed to 1 litre at the same temperature reaches 2 atmospheres by Boyle's law."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-pn-pe4b",
+                      "title": "Specific Heat and Heat Exchange",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "We go deeper into heat transfer and quantity of heat. Heat flows from the hotter body to the colder one by three methods: conduction through solids by particle contact, like the metal spoon in hot tea; convection in liquids and gases by moving currents, like water in a kettle; and radiation with no material medium, as the Sun's heat reaches us across empty space. The heat gained or lost is Q = m × c × ΔT, where m is mass, c is specific heat capacity, and ΔT is the temperature change. Water has a large specific heat of 4186 J/kg·°C, so it needs much energy to warm up and keeps its heat for long; this is why the sea moderates coastal climates. Worked example: heating 2 kg of water from 20°C to 70°C: ΔT = 50; Q = 2 × 4186 × 50 = 418600 J. The principle of heat exchange in an insulated container: heat lost by the hot body equals heat gained by the cold body. Mixing: equal masses of water at 80°C and 20°C reach an equilibrium temperature of 50°C. Applications: woolen clothes reduce conduction, metal pots conduct well, and black surfaces absorb more radiation. Practice with problems on Q = m c ΔT and mixing liquids.",
+                      "points": [
+                        "Transfer: conduction in solids, convection in fluids, radiation with no medium.",
+                        "Q = m × c × ΔT; specific heat of water is 4186 J/kg·°C.",
+                        "Exchange: heat lost by the hot equals heat gained by the cold."
+                      ],
+                      "terms": [
+                        {
+                          "t": "specific heat",
+                          "d": "heat needed to raise 1 kg of a substance by one degree"
+                        },
+                        {
+                          "t": "conduction",
+                          "d": "transfer by particle contact in solids"
+                        },
+                        {
+                          "t": "radiation",
+                          "d": "transfer with no material medium, like the Sun's heat"
+                        }
+                      ],
+                      "examples": [
+                        "Heating 2 kg of water by 50°C needs 418600 J."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "eg-top-g11-pn-md",
+                  "name": "Modern Physics",
+                  "lessons": [
+                    {
+                      "id": "eg-les-g11-pn-pemb",
+                      "title": "Radiation, Radioactivity and Its Applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "We review modern physics through applications of radioactivity. An unstable nucleus decays spontaneously, emitting radiations: alpha (heavy positive particles with little penetration, stopped by a sheet of paper), beta (faster electrons with more penetration, stopped by an aluminum sheet), and gamma (high-energy electromagnetic waves that penetrate deeply and need thick lead or concrete). Half-life: the time needed for half the nuclei in a sample to decay; a sample with a half-life of 5 days has a quarter left after 10 days and an eighth after 15 days. Peaceful applications: in medicine, iodine-131 is used to diagnose and treat the thyroid gland and cobalt-60 to treat tumors with radiation, and radiation sterilizes medical instruments; in agriculture it improves crop varieties and preserves food; in archaeology, carbon-14 dating estimates the age of organic remains; in industry it measures thicknesses and detects flaws. Radiation protection: reduce exposure time, increase distance, since intensity falls with the square of the distance, shield with suitable barriers, and monitor doses with measuring devices. Understanding radiation correctly lets us benefit from its applications while avoiding its dangers.",
+                      "points": [
+                        "Radiations: alpha penetrates least, beta more, gamma most.",
+                        "Half-life: time for half the sample to decay; a quarter remains after two half-lives.",
+                        "Applications: medicine (iodine-131, cobalt-60), carbon-14 dating; protection by time, distance and shielding."
+                      ],
+                      "terms": [
+                        {
+                          "t": "half-life",
+                          "d": "time for half the nuclei in a sample to decay"
+                        },
+                        {
+                          "t": "gamma radiation",
+                          "d": "high-energy, deeply penetrating waves"
+                        },
+                        {
+                          "t": "carbon-14 dating",
+                          "d": "estimating the age of organic remains"
+                        }
+                      ],
+                      "examples": [
+                        "Iodine-131 for the thyroid and cobalt-60 for tumor radiotherapy."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
