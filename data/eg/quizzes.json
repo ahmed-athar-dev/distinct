@@ -345321,6 +345321,394 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-gn-gf1-e409",
+      "lessonId": "eg-les-g11-gn-gf1",
+      "topicId": "eg-top-g11-gn-u1",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Real functions: domain, range and reading graphs",
+      "questions": [
+        {
+          "id": "e409-gf1q1",
+          "type": "mcq",
+          "body": "The vertical line test checks whether :",
+          "choices": [
+            "a line is straight",
+            "a graph is coloured",
+            "a curve is a function",
+            "an axis is long"
+          ],
+          "answer": 2,
+          "explain": "function test.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf1q2",
+          "type": "mcq",
+          "body": "The domain of f(x) = 1/(x - 5) excludes :",
+          "choices": [
+            "x = 5",
+            "x = 0",
+            "no value",
+            "x = 1"
+          ],
+          "answer": 0,
+          "explain": "domain كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf1q3",
+          "type": "mcq",
+          "body": "The vertex of f(x) = x^2 - 4x + 3 is at x = :",
+          "choices": [
+            "2",
+            "-2",
+            "4",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "vertex كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf1q4",
+          "type": "mcq",
+          "body": "Adding 3 to a function, f(x) + 3, moves its graph :",
+          "choices": [
+            "3 units down",
+            "3 units right",
+            "3 units up",
+            "3 units left"
+          ],
+          "answer": 2,
+          "explain": "shifts كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf1q5",
+          "type": "tf",
+          "body": "A function gives exactly one output for each input.",
+          "answer": true,
+          "explain": "definition كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf1q6",
+          "type": "tf",
+          "body": "A parabola always opens upward.",
+          "answer": false,
+          "explain": "A parabola opens upward when the coefficient of x^2 is positive, downward when it is negative.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf1q7",
+          "type": "written",
+          "body": "For f(x) = x^2 - 4x + 3, find the y-intercept and the x-intercepts.",
+          "modelAnswer": "The y-intercept is f(0) = 3; solving x^2 - 4x + 3 = 0 gives (x - 1)(x - 3) = 0, so the x-intercepts are 1 and 3.",
+          "explain": "intercepts كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf1q8",
+          "type": "written",
+          "body": "Explain in words what the slope of a taxi fare function represents.",
+          "modelAnswer": "The slope is the price per kilometer: it tells how much the fare rises for each additional kilometer traveled, while the intercept is the fixed starting charge paid before moving.",
+          "explain": "interpretation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-gf2-e409",
+      "lessonId": "eg-les-g11-gn-gf2",
+      "topicId": "eg-top-g11-gn-u2",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Exponents and logarithms: laws, growth and everyday applications",
+      "questions": [
+        {
+          "id": "e409-gf2q1",
+          "type": "mcq",
+          "body": "2^7 / 2^3 equals :",
+          "choices": [
+            "2^21",
+            "2^4",
+            "4^4",
+            "2^10"
+          ],
+          "answer": 1,
+          "explain": "exponent laws.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf2q2",
+          "type": "mcq",
+          "body": "log_3(81) equals :",
+          "choices": [
+            "3",
+            "9",
+            "4",
+            "27"
+          ],
+          "answer": 2,
+          "explain": "logarithms كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf2q3",
+          "type": "mcq",
+          "body": "a^0 equals :",
+          "choices": [
+            "0",
+            "a",
+            "undefined",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "zero exponent.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf2q4",
+          "type": "mcq",
+          "body": "Compound interest means :",
+          "choices": [
+            "fixed interest",
+            "interest on principal and on previous interest",
+            "interest on principal only",
+            "no interest"
+          ],
+          "answer": 1,
+          "explain": "compound interest.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf2q5",
+          "type": "tf",
+          "body": "The logarithm brings an unknown exponent down so the equation can be solved.",
+          "answer": true,
+          "explain": "solving exponentials.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf2q6",
+          "type": "tf",
+          "body": "log(x + y) equals log(x) + log(y).",
+          "answer": false,
+          "explain": "The sum law is for products: log(xy) = log(x) + log(y); the log of a sum does not split.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf2q7",
+          "type": "written",
+          "body": "Solve 5^x = 100 with steps.",
+          "modelAnswer": "Take the log of both sides: x log(5) = log(100); so x = log(100)/log(5) = 2/0.699, about 2.86.",
+          "explain": "solving كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf2q8",
+          "type": "written",
+          "body": "Why does compound interest grow faster and faster over time?",
+          "modelAnswer": "Because each period the interest is added to the balance, so the next period earns interest on a larger amount; the growth factor multiplies the whole new balance, which makes the increases themselves increase.",
+          "explain": "concept كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-gf3-e409",
+      "lessonId": "eg-les-g11-gn-gf3",
+      "topicId": "eg-top-g11-gn-u3",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Limits: the idea of approaching, simple computation and why they matter",
+      "questions": [
+        {
+          "id": "e409-gf3q1",
+          "type": "mcq",
+          "body": "The first method to try for a limit is :",
+          "choices": [
+            "direct substitution",
+            "the conjugate",
+            "graphing",
+            "factoring"
+          ],
+          "answer": 0,
+          "explain": "method order.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf3q2",
+          "type": "mcq",
+          "body": "The form 0/0 means :",
+          "choices": [
+            "no limit exists",
+            "simplify before substituting",
+            "the limit is 1",
+            "the limit is 0"
+          ],
+          "answer": 1,
+          "explain": "indeterminate forms.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf3q3",
+          "type": "mcq",
+          "body": "The limit of (x^2 - 9)/(x - 3) at 3 is :",
+          "choices": [
+            "0",
+            "3",
+            "undefined",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "computation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf3q4",
+          "type": "mcq",
+          "body": "At infinity, a rational function behaves like :",
+          "choices": [
+            "the ratio of the highest-degree terms",
+            "the smallest terms",
+            "the constant terms",
+            "zero always"
+          ],
+          "answer": 0,
+          "explain": "dominant terms.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf3q5",
+          "type": "tf",
+          "body": "A function can have a limit at a point where it is not defined.",
+          "answer": true,
+          "explain": "concept كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf3q6",
+          "type": "tf",
+          "body": "0/0 as a limit answer always equals 1.",
+          "answer": false,
+          "explain": "0/0 is indeterminate: after simplification the limit can be any number, like 6 in the standard example.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf3q7",
+          "type": "written",
+          "body": "Compute the limit of (x^2 - 16)/(x - 4) at 4 with steps.",
+          "modelAnswer": "Substitution gives 0/0; factor the top: (x - 4)(x + 4)/(x - 4) = x + 4 for x different from 4; the limit is 4 + 4 = 8.",
+          "explain": "computation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf3q8",
+          "type": "written",
+          "body": "Compute the limit of (2x^2 + 1)/(x^2 + x) at infinity.",
+          "modelAnswer": "Keep the dominant terms: 2x^2/x^2 = 2; the small terms fade as x grows, so the limit is 2.",
+          "explain": "limit at infinity.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-gf4-e409",
+      "lessonId": "eg-les-g11-gn-gf4",
+      "topicId": "eg-top-g11-gn-u4",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Trigonometry: right triangles, the unit circle and solving any triangle",
+      "questions": [
+        {
+          "id": "e409-gf4q1",
+          "type": "mcq",
+          "body": "The sine of an angle in a right triangle is :",
+          "choices": [
+            "opposite over hypotenuse",
+            "opposite over adjacent",
+            "hypotenuse over opposite",
+            "adjacent over hypotenuse"
+          ],
+          "answer": 0,
+          "explain": "ratios كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf4q2",
+          "type": "mcq",
+          "body": "sin^2(x) + cos^2(x) equals :",
+          "choices": [
+            "1",
+            "0",
+            "x",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "identity كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf4q3",
+          "type": "mcq",
+          "body": "180 degrees equals in radians :",
+          "choices": [
+            "pi/2",
+            "pi",
+            "2 pi",
+            "360"
+          ],
+          "answer": 1,
+          "explain": "radians كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf4q4",
+          "type": "mcq",
+          "body": "To solve a triangle given three sides we use :",
+          "choices": [
+            "the cosine rule",
+            "the sine rule",
+            "the tangent",
+            "SOH CAH TOA"
+          ],
+          "answer": 0,
+          "explain": "choosing rules.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf4q5",
+          "type": "tf",
+          "body": "On the unit circle, the coordinates of the point at angle x are (cos x, sin x).",
+          "answer": true,
+          "explain": "unit circle.",
+          "difficulty": 1
+        },
+        {
+          "id": "e409-gf4q6",
+          "type": "tf",
+          "body": "The tangent of 45 degrees equals 2.",
+          "answer": false,
+          "explain": "tan(45) = 1, because opposite and adjacent are equal in a 45-45-90 triangle.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf4q7",
+          "type": "written",
+          "body": "In a right triangle with hypotenuse 10 and angle 30 degrees, find the two legs.",
+          "modelAnswer": "Opposite to 30 degrees: 10 x sin(30) = 10 x 0.5 = 5; adjacent: 10 x cos(30) = 10 x 0.866 = 8.66 about.",
+          "explain": "computation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e409-gf4q8",
+          "type": "written",
+          "body": "A triangle has b = 8, c = 5, A = 60 degrees: find a and the area.",
+          "modelAnswer": "a^2 = 64 + 25 - 2 x 8 x 5 x 0.5 = 49, so a = 7; area = (1/2) x 8 x 5 x sin(60) = 20 x 0.866 = 17.32 square units about.",
+          "explain": "cosine rule and area.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
