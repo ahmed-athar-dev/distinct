@@ -22764,6 +22764,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-ha1",
+                      "title": "Le moment d'une force : définition, principe des moments et applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le moment mesure l'effet de rotation d'une force : une force appliquée à un corps pouvant tourner autour d'un point produit une rotation d'autant plus efficace que la force est grande et que son support passe loin du point ; le moment d'une force F par rapport à un point O est le produit de l'intensité de la force par la distance perpendiculaire de O au support de la force : M = F × d, où d est le bras de levier, la plus courte distance entre le point et la ligne d'action ; l'unité du moment est le newton-mètre, et le moment est une grandeur algébrique : on choisit un sens positif, souvent le sens inverse des aiguilles d'une montre, et on affecte le signe moins aux moments qui tournent dans l'autre sens. Le bras de levier est la clé de tout le chapitre : ce n'est pas la distance du point au point d'application de la force, mais la distance perpendiculaire au support ; si le support de la force passe par le point, le bras est nul et le moment est nul quelle que soit l'intensité : pousser une porte au niveau des gonds ne la fait pas tourner ; et pour une même force, le moment est maximal quand la force est perpendiculaire au segment reliant le point au point d'application, car la distance perpendiculaire est alors la plus grande. Le principe des moments énonce l'équilibre de rotation : si un corps rigide est en équilibre sous l'action de forces coplanaires, alors la somme algébrique des moments de ces forces par rapport à n'importe quel point du plan est nulle ; cette liberté du choix du point est un outil puissant : on choisit le point par lequel passent les supports des forces inconnues pour les éliminer de l'équation et résoudre plus vite ; le principe complète la condition de translation : la somme vectorielle des forces est nulle, et ensemble ils caractérisent l'équilibre complet. Les applications quotidiennes sont partout : la clé à molette dont on allonge le manche pour desserrer un écrou résistant, la brouette qui multiplie la force des bras par un grand bras de levier, la balance à fléau dont l'équilibre traduit l'égalité des moments, les freins et les pédales ; et dans les problèmes de poutres : une barre homogène posée sur un appui, chargée de poids à diverses positions, trouve son équilibre quand la somme des moments est nulle, ce qui détermine la réaction de l'appui ou la position du point de suspension. Le poids d'un corps homogène agit en son centre de gravité : pour une barre uniforme c'est le milieu, et on remplace le poids réparti par une force unique au centre dans les calculs de moments ; attention aux corps non uniformes où le centre de gravité se déplace vers la partie la plus lourde. Erreurs typiques : prendre la distance au point d'application au lieu de la distance perpendiculaire au support ; oublier les signes des moments ; choisir un point de référence qui complique au lieu de simplifier ; négliger le poids propre de la barre homogène. Méthode : dessiner le schéma avec toutes les forces, choisir un sens positif, choisir le point qui annule le plus d'inconnues, écrire la somme des moments égale à zéro, résoudre. Entraînement : une barre homogène de 4 m et 20 N porte une charge de 60 N à 1 m d'une extrémité ; trouver la position de l'appui pour l'équilibre, puis vérifier par un second point de référence.",
+                      "points": [
+                        "Moment : M = F × d, d distance perpendiculaire du point au support ; newton-mètre ; nul si le support passe par le point.",
+                        "Bras de levier : distance perpendiculaire au support, pas au point d'application ; moment maximal quand la force est perpendiculaire.",
+                        "Principe des moments : à l'équilibre, la somme algébrique des moments par rapport à tout point est nulle ; choisir le point qui élimine les inconnues."
+                      ],
+                      "terms": [
+                        {
+                          "t": "moment d'une force",
+                          "d": "produit de l'intensité de la force par la distance perpendiculaire du point au support"
+                        },
+                        {
+                          "t": "bras de levier",
+                          "d": "plus courte distance entre le point et la ligne d'action de la force"
+                        },
+                        {
+                          "t": "principe des moments",
+                          "d": "à l'équilibre, la somme algébrique des moments par rapport à tout point est nulle"
+                        }
+                      ],
+                      "examples": [
+                        "Une clé de 30 cm appliquant 40 N perpendiculairement produit un moment de 12 N·m, doublé en doublant la longueur du manche."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -22846,6 +22879,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-ha2",
+                      "title": "Forces parallèles coplanaires : résultante, centre des forces parallèles et équilibre",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Les forces parallèles coplanaires forment un système fréquent : poids multiples suspendus à une barre, charges sur une poutre, réactions d'appuis ; toutes ont des supports parallèles dans un même plan, et l'étude cherche deux choses : la résultante qui les remplace, et les conditions d'équilibre quand elles se neutralisent. La résultante de forces parallèles de même sens est la force unique qui produit le même effet : son intensité est la somme des intensités, R = F1 + F2 + ... + Fn, son sens est le leur, et sa position se détermine par le principe des moments : le moment de la résultante par rapport à un point égale la somme des moments des composantes par rapport au même point ; de cette égalité on tire la distance du support de la résultante au point choisi : x = somme des Fi xi divisée par R, où xi sont les distances des supports au point ; la résultante passe donc par un point moyen pondéré par les intensités. Pour des forces parallèles de sens opposés, la résultante a pour intensité la différence des sommes dans les deux sens, avec le sens du groupe le plus fort ; si les intensités totales s'égalisent sans coïncidence des supports, le système se réduit à un couple, cas étudié dans l'unité suivante ; la position se trouve toujours par le principe des moments avec les signes. Le centre des forces parallèles généralise l'idée : pour des forces parallèles de points d'application fixes et de rapport constant, la résultante passe par un point fixe appelé centre des forces parallèles, quelle que soit la direction commune des forces ; le centre de gravité en est le cas particulier le plus célèbre : les poids des particules d'un corps sont des forces parallèles dont la résultante, le poids total, passe toujours par le centre de gravité, quelle que soit l'orientation du corps ; c'est pourquoi tout le poids d'une barre homogène se concentre en son milieu pour les calculs. L'équilibre d'un corps sous forces parallèles exige deux conditions : la somme algébrique des intensités est nulle (pas de translation), et la somme algébrique des moments par rapport à un point quelconque est nulle (pas de rotation) ; les problèmes types : une poutre sur deux appuis avec des charges : deux inconnues, les deux réactions, et deux équations, la somme des forces et la somme des moments ; on écrit les moments par rapport à un appui pour trouver la réaction de l'autre, puis la somme des forces pour la première. La stabilité relie l'équilibre à la position du centre de gravité : un corps posé est d'autant plus stable que son centre de gravité est bas et que sa projection tombe au milieu de la base ; le corps bascule quand la verticale du centre de gravité sort de la base d'appui ; c'est le principe des véhicules larges et bas et des lampes à pied lourd. Erreurs typiques : additionner des intensités de sens opposés sans signes ; chercher la position de la résultante sans le principe des moments ; oublier une des deux conditions d'équilibre ; confondre centre de gravité et centre géométrique pour les corps non homogènes. Méthode : fixer un sens positif vertical, écrire la somme des forces, choisir un appui pour les moments, résoudre, vérifier par le second appui. Entraînement : une poutre de 5 m sur deux appuis porte 200 N à 1 m et 300 N à 4 m du premier appui ; calculer les deux réactions et vérifier.",
+                      "points": [
+                        "Résultante de forces parallèles : intensité = somme (même sens) ; position par le principe des moments : x = ΣFi xi / R.",
+                        "Centre des forces parallèles : point fixe par où passe la résultante ; le centre de gravité est son cas particulier pour les poids.",
+                        "Équilibre : somme des forces nulle et somme des moments nulle ; deux appuis, deux équations, deux réactions."
+                      ],
+                      "terms": [
+                        {
+                          "t": "résultante",
+                          "d": "force unique produisant le même effet que tout le système de forces"
+                        },
+                        {
+                          "t": "centre de gravité",
+                          "d": "point fixe par où passe toujours la résultante des poids du corps"
+                        },
+                        {
+                          "t": "réaction d'appui",
+                          "d": "force exercée par l'appui sur le corps pour maintenir l'équilibre"
+                        }
+                      ],
+                      "examples": [
+                        "Poutre sur deux appuis : la réaction éloignée d'une charge se trouve par les moments à l'autre appui, puis la somme des forces complète."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -22923,6 +22989,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-ha3",
+                      "title": "Les couples : définition, moment, équivalence et équilibre sous couples",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le couple est le système de forces le plus pur qui soit : deux forces parallèles, égales en intensité, opposées en sens, et de supports distincts ; sa somme vectorielle est nulle, donc il ne produit aucune translation, mais ses moments ne s'annulent pas, donc il produit une rotation pure ; tourner un volant à deux mains, visser avec un tournevis, ouvrir un robinet : ce sont des couples en action quotidienne. Le moment d'un couple possède une propriété remarquable : il est le même par rapport à n'importe quel point du plan ; il vaut M = F × d où F est l'intensité commune des deux forces et d la distance perpendiculaire entre leurs supports, appelée le bras du couple ; cette constance distingue le couple de la force unique dont le moment dépend du point choisi ; démonstration rapide : la somme des moments des deux forces par rapport à un point quelconque se simplifie en F fois la distance entre les supports, le terme contenant le point disparaît. Le moment du couple est une grandeur algébrique : positif ou négatif selon le sens de rotation choisi ; deux couples sont équivalents s'ils ont le même moment, même si leurs forces et leurs bras diffèrent : un couple de 10 N à 20 cm équivaut à un couple de 5 N à 40 cm, tous deux de moment 2 N·m ; on peut donc remplacer un couple par un autre plus commode dans les calculs, tant que le moment est conservé. La composition des couples suit la même logique : plusieurs couples coplanaires se remplacent par un couple unique dont le moment est la somme algébrique de leurs moments ; c'est l'addition des effets de rotation ; et l'équilibre d'un corps soumis à des couples exige que la somme algébrique de leurs moments soit nulle ; en particulier, un couple ne peut être équilibré que par un autre couple de moment opposé, jamais par une force unique, car une force créerait une translation que le couple ne peut annuler. Le couple associé à une force translatée : quand on déplace une force parallèlement à son support vers un nouveau point d'application, on doit ajouter un couple compensateur dont le moment égale le moment de la force par rapport au nouveau point ; cette opération, fondamentale en mécanique, explique pourquoi serrer un boulon avec une clé coudée revient à une force plus un couple ; elle permet de ramener tout système de forces coplanaires à une force unique passant par un point choisi plus un couple, la réduction canonique du système. Applications et exemples : le couple moteur d'un moteur électrique qui fait tourner l'arbre, le couple de freinage qui s'y oppose, les essuie-glaces, la direction assistée ; dans les problèmes, une barre soumise à deux forces égales et opposées à ses extrémités est en rotation pure, et pour l'immobiliser il faut appliquer un couple antagoniste de même moment. Erreurs typiques : croire que la somme nulle des forces suffit à l'équilibre ; dépendre du point pour calculer le moment d'un couple ; équilibrer un couple par une force unique ; oublier le couple compensateur lors de la translation d'une force. Méthode : repérer les couples, calculer chaque moment avec son signe, sommer algébriquement, et conclure équilibre ou rotation. Entraînement : trois couples agissent sur un disque : 6 N·m, -4 N·m et un inconnu ; trouver l'inconnu pour l'équilibre, puis proposer un couple de forces concrètes qui le réalise.",
+                      "points": [
+                        "Couple : deux forces parallèles égales et opposées de supports distincts ; translation nulle, rotation pure.",
+                        "Moment du couple M = F × d, constant pour tout point du plan ; couples équivalents si moments égaux.",
+                        "Un couple ne s'équilibre que par un couple opposé ; translater une force ajoute un couple compensateur."
+                      ],
+                      "terms": [
+                        {
+                          "t": "couple",
+                          "d": "système de deux forces parallèles égales et opposées de supports distincts"
+                        },
+                        {
+                          "t": "bras du couple",
+                          "d": "distance perpendiculaire entre les supports des deux forces"
+                        },
+                        {
+                          "t": "couples équivalents",
+                          "d": "couples de même moment malgré des forces et des bras différents"
+                        }
+                      ],
+                      "examples": [
+                        "Un volant tourné par deux forces de 20 N distantes de 40 cm subit un couple de moment 8 N·m, identique quel que soit le point de référence."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -22995,6 +23094,39 @@
                       ],
                       "examples": [
                         "Un corps qui tombe 3 s atteint 29,4 m/s et parcourt 44,1 m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-ha4",
+                      "title": "Mouvement rectiligne : vitesse, accélération, équations du mouvement uniformément varié",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La dynamique explique le mouvement par ses causes, mais il faut d'abord le décrire : le mouvement rectiligne est le plus simple, celui d'un mobile sur une droite ; sa description repose sur trois grandeurs liées : la position x repérée depuis une origine, la vitesse v qui mesure la variation de la position par unité de temps, et l'accélération a qui mesure la variation de la vitesse par unité de temps ; vitesse et accélération sont algébriques : le signe indique le sens, une vitesse négative signifie un déplacement vers l'origine, et une accélération de signe opposé à la vitesse signifie un ralentissement, non nécessairement une accélération négative permanente. La vitesse moyenne sur un intervalle est le déplacement divisé par la durée ; la vitesse instantanée est sa limite pour un intervalle infiniment petit, la dérivée de la position ; de même l'accélération instantanée est la dérivée de la vitesse ; ces liens de dérivation forment l'ossature : position dérivée donne vitesse, vitesse dérivée donne accélération, et en sens inverse l'intégration remonte de l'accélération à la position ; la distance parcourue diffère du déplacement quand le mobile change de sens : la distance est toujours positive et cumule tout le chemin, le déplacement est algébrique et peut s'annuler. Le mouvement rectiligne uniformément varié est le cas roi : accélération constante ; ses trois équations fondamentales relient les cinq grandeurs : vitesse initiale v0, vitesse finale v, accélération a, temps t, déplacement x ; première : v = v0 + at, la vitesse croît linéairement avec le temps ; deuxième : x = v0 t + (1/2) a t², le déplacement croît quadratiquement ; troisième : v² = v0² + 2 a x, qui relie vitesses et déplacement sans le temps, précieuse quand t est inconnu ; chaque problème consiste à identifier les trois grandeurs connues, choisir l'équation qui contient l'inconnue, et résoudre. La chute libre est l'application universelle : tous les corps, sans résistance de l'air, tombent avec la même accélération g ≈ 9.8 m/s² dirigée vers le bas, indépendamment de leurs masses ; le corps lancé verticalement vers le haut monte en ralentissant sous g jusqu'à une hauteur maximale où sa vitesse s'annule, puis redescend en accélérant ; la montée et la descente sont symétriques : même durée, même vitesse au même niveau en sens opposé ; à la hauteur maximale, v = 0 et non a = 0, l'accélération g agit toujours, confusion classique d'examen. Les graphiques éclairent tout : le graphique vitesse-temps d'un mouvement uniformément varié est une droite dont la pente est l'accélération et l'aire sous laquelle est le déplacement ; le graphique position-temps est une parabole dont la courbure traduit l'accélération ; lire un graphique c'est traduire pente et aire en grandeurs physiques. Erreurs typiques : confondre distance et déplacement ; croire que vitesse nulle implique accélération nulle ; mal gérer les signes en choisissant le sens positif après coup ; utiliser v² = v0² + 2ax en oubliant que a et x doivent être signés. Méthode : fixer le sens positif dès le départ, lister les données avec leurs signes, choisir l'équation sans la grandeur inconnue secondaire, vérifier l'ordre de grandeur du résultat. Entraînement : un corps lancé vers le haut à 20 m/s : temps de montée, hauteur maximale, vitesse de retour au point de lancement, puis le même exercice avec les graphiques.",
+                      "points": [
+                        "Trois grandeurs : position, vitesse = dérivée de la position, accélération = dérivée de la vitesse ; signes = sens.",
+                        "Mouvement uniformément varié : v = v0 + at ; x = v0 t + ½ a t² ; v² = v0² + 2 a x ; trois connues suffisent.",
+                        "Chute libre : g constante pour tous les corps ; à la hauteur maximale v = 0 mais a = g ; montée et descente symétriques."
+                      ],
+                      "terms": [
+                        {
+                          "t": "accélération",
+                          "d": "variation de la vitesse par unité de temps, en m/s²"
+                        },
+                        {
+                          "t": "mouvement uniformément varié",
+                          "d": "mouvement rectiligne à accélération constante"
+                        },
+                        {
+                          "t": "chute libre",
+                          "d": "mouvement sous la seule pesanteur avec l'accélération g pour tous les corps"
+                        }
+                      ],
+                      "examples": [
+                        "Lancé vertical à 20 m/s : temps de montée = 20/9.8 ≈ 2.04 s, hauteur maximale = 400/19.6 ≈ 20.4 m."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -23197,6 +23329,39 @@
                       ],
                       "examples": [
                         "Une voiture de résistance 500 N à 20 m par s exige une puissance moteur de 10 kW."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-mf-ha6",
+                      "title": "Travail, énergie et puissance : le théorème de l'énergie cinétique et la conservation",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le travail relie la force au déplacement : le travail d'une force constante F dont le point d'application se déplace de d dans une direction faisant l'angle θ avec la force est W = F × d × cos θ ; le travail est une grandeur algébrique mesurée en joules : moteur quand la force aide le déplacement (angle aigu, cos positif), résistant quand elle s'y oppose (angle obtus, cos négatif), et nul quand la force est perpendiculaire au déplacement ou sans déplacement : porter une valise à l'horizontale en marchant à vitesse constante ne travaille pas contre son poids, et pousser un mur immobile ne produit aucun travail mécanique malgré la fatigue. L'énergie est la capacité de produire un travail : l'énergie cinétique Ec = (1/2) m v² mesure l'énergie du mouvement ; elle dépend du carré de la vitesse, donc doubler la vitesse quadruple l'énergie, ce qui explique la violence croissante des chocs avec la vitesse ; l'énergie potentielle de pesanteur Ep = m g h mesure l'énergie de position dans le champ de pesanteur, stockée en montant et restituée en descendant ; l'énergie mécanique est leur somme, le capital total du mobile. Le théorème de l'énergie cinétique est l'outil central de la dynamique énergétique : la variation de l'énergie cinétique d'un corps entre deux positions égale la somme des travaux de toutes les forces appliquées : ΔEc = ΣW ; il remplace avantageusement les équations du mouvement quand on ne s'intéresse qu'aux vitesses et aux déplacements sans le temps ; un freinage : le travail résistant de la force de freinage égale l'énergie cinétique perdue, d'où la distance d'arrêt proportionnelle au carré de la vitesse : à 100 km/h l'arrêt exige environ quatre fois la distance nécessaire à 50 km/h. La conservation de l'énergie mécanique gouverne les mouvements sans frottements : quand seul le poids travaille (ou des forces dont le travail est nul), l'énergie mécanique se conserve : Ec + Ep = constante ; ce qui se perd en hauteur se gagne en vitesse et réciproquement ; le pendule échange énergie potentielle et cinétique à chaque oscillation, la chute d'une bille transforme mgh en (1/2)mv² d'où v = racine de 2gh ; la présence de frottements rompt la conservation : l'énergie mécanique perdue égale le travail résistant des frottements, transformée en chaleur, ce qui n'est pas une disparition mais une transformation hors du bilan mécanique. La puissance mesure le rythme du travail : P = W / t, le travail fourni par unité de temps, en watts ; pour une force constante dans la direction du mouvement à vitesse v, P = F × v, formule clé des machines : à puissance constante, la force motrice diminue quand la vitesse augmente, c'est pourquoi les voitures montent les côtes en vitesse réduite, maximisant la force disponible ; le kilowattheure des factures est une énergie : une puissance multipliée par une durée. Erreurs typiques : croire que toute force fatigante travaille ; oublier le cos θ ; appliquer la conservation de l'énergie mécanique malgré des frottements ; confondre puissance et énergie dans les unités. Méthode : dresser le bilan des forces et leurs travaux, choisir entre le théorème de l'énergie cinétique (cas général) et la conservation (sans frottements), puis calculer. Entraînement : une voiture de 1000 kg passe de 0 à 20 m/s : énergie cinétique gagnée, travail moteur minimal, puis distance d'arrêt sous une force de freinage de 5000 N.",
+                      "points": [
+                        "Travail : W = F × d × cos θ ; moteur, résistant ou nul (force perpendiculaire ou sans déplacement) ; en joules.",
+                        "Énergie cinétique ½mv², potentielle mgh ; théorème : ΔEc = somme des travaux ; distance d'arrêt ∝ v².",
+                        "Conservation de l'énergie mécanique sans frottements ; puissance P = W/t = F×v ; à puissance constante force et vitesse varient en sens inverse."
+                      ],
+                      "terms": [
+                        {
+                          "t": "travail d'une force",
+                          "d": "F × d × cos θ : énergie transférée par la force sur le déplacement"
+                        },
+                        {
+                          "t": "théorème de l'énergie cinétique",
+                          "d": "la variation de l'énergie cinétique égale la somme des travaux des forces"
+                        },
+                        {
+                          "t": "puissance",
+                          "d": "travail par unité de temps, en watts ; P = F × v pour force et vitesse alignées"
+                        }
+                      ],
+                      "examples": [
+                        "Distance d'arrêt proportionnelle à v² : passer de 50 à 100 km/h multiplie la distance de freinage par quatre environ."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
