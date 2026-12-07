@@ -443299,6 +443299,783 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-nurs-roundx-practice",
+      "lessonId": "les-rnd9-doc",
+      "topicId": "top-rnd9-1",
+      "subjectId": "subj-nurs-roundx",
+      "title": "اختبار تدريبي شامل: الجولات وتوزيع الوردية: حساب تنظيمي (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1002x01",
+          "type": "mcq",
+          "body": "10 مرضى بست دقائق:",
+          "choices": [
+            "4",
+            "16",
+            "60",
+            "1.67"
+          ],
+          "answer": 2,
+          "explain": "10 × 6. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1002x02",
+          "type": "mcq",
+          "body": "وردية 360 وجولة 60:",
+          "choices": [
+            "21600",
+            "300",
+            "420",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "360 ÷ 60 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1002x03",
+          "type": "mcq",
+          "body": "150 من 600:",
+          "choices": [
+            "150%",
+            "25%",
+            "75%",
+            "4%"
+          ],
+          "answer": 1,
+          "explain": "150 ÷ 600 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1002x04",
+          "type": "mcq",
+          "body": "480 − 100 − 40:",
+          "choices": [
+            "440",
+            "380",
+            "340",
+            "620"
+          ],
+          "answer": 2,
+          "explain": "طرح كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1002x05",
+          "type": "tf",
+          "body": "زيادة زمن الجولة تقلل عدد الجولات.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1002x06",
+          "type": "written",
+          "body": "اشرح حساب الزمن المباشر.",
+          "modelAnswer": "وردية؛ توثيق؛ استراحة؛ طرح",
+          "explain": "نطرح التوثيق والاستراحة من زمن الوردية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medlab-calibx-practice",
+      "lessonId": "les-cal9-err",
+      "topicId": "top-cal9-1",
+      "subjectId": "subj-medlab-calibx",
+      "title": "اختبار تدريبي شامل: الميل والخطأ: حساب رياضي عام (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1002x07",
+          "type": "mcq",
+          "body": "الميل بين (1،2) و(5،10):",
+          "choices": [
+            "4",
+            "2",
+            "8",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "8 ÷ 4. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1002x08",
+          "type": "mcq",
+          "body": "ميل 4 عند x = 5:",
+          "choices": [
+            "1.25",
+            "1",
+            "20",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "4 × 5 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1002x09",
+          "type": "mcq",
+          "body": "مقيس 105 ومتوقع 100، الخطأ:",
+          "choices": [
+            "205",
+            "−5",
+            "105",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "105 − 100 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1002x10",
+          "type": "mcq",
+          "body": "خطأ 6 من متوقع 120:",
+          "choices": [
+            "0.5%",
+            "5%",
+            "20%",
+            "6%"
+          ],
+          "answer": 1,
+          "explain": "6 ÷ 120 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1002x11",
+          "type": "tf",
+          "body": "القيمة المطلقة تهمل الإشارة.",
+          "answer": true,
+          "explain": "تعريف كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1002x12",
+          "type": "written",
+          "body": "اشرح حساب الميل.",
+          "modelAnswer": "فرق؛ y؛ x؛ قسمة",
+          "explain": "نقسم فرق y على فرق x.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-bus-loanx-practice",
+      "lessonId": "les-lon9-inst",
+      "topicId": "top-lon9-1",
+      "subjectId": "subj-bus-loanx",
+      "title": "اختبار تدريبي شامل: الفائدة البسيطة والأقساط: حساب (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1002x13",
+          "type": "mcq",
+          "body": "3000 بنسبة 5% لسنتين:",
+          "choices": [
+            "150",
+            "3300",
+            "300",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "3000 × 0.05 × 2. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1002x14",
+          "type": "mcq",
+          "body": "400 بنسبة 10% لسنتين:",
+          "choices": [
+            "40",
+            "4",
+            "480",
+            "80"
+          ],
+          "answer": 3,
+          "explain": "400 × 0.1 × 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1002x15",
+          "type": "mcq",
+          "body": "1500 على 10 أشهر:",
+          "choices": [
+            "1510",
+            "150",
+            "15000",
+            "1490"
+          ],
+          "answer": 1,
+          "explain": "1500 ÷ 10 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1002x16",
+          "type": "mcq",
+          "body": "1500 ومسدد 600:",
+          "choices": [
+            "1500",
+            "2100",
+            "600",
+            "900"
+          ],
+          "answer": 3,
+          "explain": "1500 − 600 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1002x17",
+          "type": "tf",
+          "body": "زيادة السنوات تزيد الفائدة البسيطة.",
+          "answer": true,
+          "explain": "حاصل ضرب أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1002x18",
+          "type": "written",
+          "body": "اشرح حساب القسط.",
+          "modelAnswer": "مجموع؛ أشهر؛ قسمة؛ قسط",
+          "explain": "نقسم المجموع على عدد الأشهر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prs9-hyd",
+      "lessonId": "les-prs9-hyd",
+      "topicId": "top-prs9-1",
+      "subjectId": "subj-eng-pressx",
+      "title": "اختبار: ضغط السائل بالعمق",
+      "questions": [
+        {
+          "id": "qb1003x11",
+          "type": "mcq",
+          "body": "ضغط السائل بالعمق =:",
+          "choices": [
+            "ρ + g + h",
+            "ρ g h",
+            "ρ ÷ h",
+            "h فقط"
+          ],
+          "answer": 1,
+          "explain": "قانون كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1003x12",
+          "type": "mcq",
+          "body": "عمق 3 م:",
+          "choices": [
+            "3000",
+            "300",
+            "30000",
+            "13"
+          ],
+          "answer": 2,
+          "explain": "10000 × 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1003x13",
+          "type": "mcq",
+          "body": "عمق 12 م:",
+          "choices": [
+            "12000",
+            "1200",
+            "22",
+            "120000"
+          ],
+          "answer": 3,
+          "explain": "10000 × 12 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1003x14",
+          "type": "tf",
+          "body": "مضاعفة العمق تضاعف الضغط.",
+          "answer": true,
+          "explain": "تناسب طردي كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1003x15",
+          "type": "tf",
+          "body": "الضغط لا يعتمد على العمق.",
+          "answer": false,
+          "explain": "يعتمد عليه كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1003x16",
+          "type": "mcq",
+          "body": "عمق 0.5 م:",
+          "choices": [
+            "5000",
+            "500",
+            "50",
+            "10.5"
+          ],
+          "answer": 0,
+          "explain": "10000 × 0.5 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1003x17",
+          "type": "written",
+          "body": "اشرح حساب ضغط السائل.",
+          "modelAnswer": "كثافة؛ جاذبية؛ عمق؛ ضرب؛ 50000؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب الكثافة في g وفي العمق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-prs9-force",
+      "lessonId": "les-prs9-force",
+      "topicId": "top-prs9-1",
+      "subjectId": "subj-eng-pressx",
+      "title": "اختبار: الضغط والقوة والمساحة",
+      "questions": [
+        {
+          "id": "qb1003x21",
+          "type": "mcq",
+          "body": "القوة =:",
+          "choices": [
+            "الضغط ÷ المساحة",
+            "الضغط × المساحة",
+            "الضغط + المساحة",
+            "المساحة فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1003x22",
+          "type": "mcq",
+          "body": "قوة 2000 ومساحة 0.5:",
+          "choices": [
+            "1000",
+            "2000.5",
+            "4000",
+            "1999.5"
+          ],
+          "answer": 2,
+          "explain": "2000 ÷ 0.5 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1003x23",
+          "type": "mcq",
+          "body": "قوة 600 وضغط 3000، المساحة:",
+          "choices": [
+            "5",
+            "1800000",
+            "2400",
+            "0.2"
+          ],
+          "answer": 3,
+          "explain": "600 ÷ 3000 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1003x24",
+          "type": "tf",
+          "body": "زيادة المساحة مع ثبات القوة تقلل الضغط.",
+          "answer": true,
+          "explain": "المقام أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1003x25",
+          "type": "tf",
+          "body": "القوة = الضغط ÷ المساحة.",
+          "answer": false,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1003x26",
+          "type": "mcq",
+          "body": "ضغط 40000 ومساحة 0.05:",
+          "choices": [
+            "2000",
+            "800000",
+            "40000.05",
+            "0.00000125"
+          ],
+          "answer": 0,
+          "explain": "40000 × 0.05 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1003x27",
+          "type": "written",
+          "body": "اشرح العلاقة بين الضغط والقوة.",
+          "modelAnswer": "ضغط؛ قوة؛ مساحة؛ قسمة؛ ضرب؛ 1000؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "الضغط = القوة ÷ المساحة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-knn9-dist",
+      "lessonId": "les-knn9-dist",
+      "topicId": "top-knn9-1",
+      "subjectId": "subj-ds-knnx",
+      "title": "اختبار: مسافة مانهاتن والأقرب",
+      "questions": [
+        {
+          "id": "qb1004x11",
+          "type": "mcq",
+          "body": "مسافة مانهاتن =:",
+          "choices": [
+            "جذر(Δx² + Δy²)",
+            "|Δx| + |Δy|",
+            "Δx × Δy",
+            "Δx − Δy"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1004x12",
+          "type": "mcq",
+          "body": "بين (1،1) و(4،5):",
+          "choices": [
+            "5",
+            "12",
+            "7",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "3 + 4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1004x13",
+          "type": "mcq",
+          "body": "بين (0،0) و(3،3):",
+          "choices": [
+            "3",
+            "9",
+            "18",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "3 + 3 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1004x14",
+          "type": "tf",
+          "body": "الأقرب هو صاحب أصغر مسافة.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1004x15",
+          "type": "tf",
+          "body": "الأقرب هو صاحب أكبر مسافة.",
+          "answer": false,
+          "explain": "أصغر كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1004x16",
+          "type": "mcq",
+          "body": "بين (1،2) و(4،4):",
+          "choices": [
+            "5",
+            "3",
+            "8",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "3 + 2 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1004x17",
+          "type": "written",
+          "body": "اشرح مسافة مانهاتن.",
+          "modelAnswer": "فرق؛ مطلق؛ جمع؛ مسافة؛ 7؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نجمع القيم المطلقة لفروق الإحداثيات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-knn9-vote",
+      "lessonId": "les-knn9-vote",
+      "topicId": "top-knn9-1",
+      "subjectId": "subj-ds-knnx",
+      "title": "اختبار: التصويت بين الجيران",
+      "questions": [
+        {
+          "id": "qb1004x21",
+          "type": "mcq",
+          "body": "الفئة المختارة هي:",
+          "choices": [
+            "الأقل تكراراً",
+            "الأكثر تكراراً",
+            "الأولى فقط",
+            "الأبعد"
+          ],
+          "answer": 1,
+          "explain": "قاعدة التصويت كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1004x22",
+          "type": "mcq",
+          "body": "k = 5 وثلاثة أصوات:",
+          "choices": [
+            "30%",
+            "53%",
+            "60%",
+            "80%"
+          ],
+          "answer": 2,
+          "explain": "3 ÷ 5 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1004x23",
+          "type": "mcq",
+          "body": "k = 5 وأربعة أصوات:",
+          "choices": [
+            "40%",
+            "20%",
+            "125%",
+            "80%"
+          ],
+          "answer": 3,
+          "explain": "4 ÷ 5 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1004x24",
+          "type": "tf",
+          "body": "k الفردي يمنع التعادل بين فئتين.",
+          "answer": true,
+          "explain": "لا يمكن التقسيم بالتساوي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1004x25",
+          "type": "tf",
+          "body": "k الزوجي يمنع التعادل دائماً.",
+          "answer": false,
+          "explain": "قد يحدث تعادل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1004x26",
+          "type": "mcq",
+          "body": "k = 3 وصوتان لفئة:",
+          "choices": [
+            "67%",
+            "33%",
+            "200%",
+            "50%"
+          ],
+          "answer": 0,
+          "explain": "2 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1004x27",
+          "type": "written",
+          "body": "اشرح التصويت بين الجيران.",
+          "modelAnswer": "k؛ جيران؛ فئة؛ الأكثر؛ تصويت؛ 60؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نأخذ الفئة الأكثر تكراراً بين k جار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-tut9-grp",
+      "lessonId": "les-tut9-grp",
+      "topicId": "top-tut9-1",
+      "subjectId": "subj-edu-tutorx",
+      "title": "اختبار: مجموعات التقوية وزمنها",
+      "questions": [
+        {
+          "id": "qb1005x11",
+          "type": "mcq",
+          "body": "عدد المجموعات =:",
+          "choices": [
+            "الطلاب × الحجم",
+            "الطلاب ÷ الحجم",
+            "الحجم ÷ الطلاب",
+            "الطلاب فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1005x12",
+          "type": "mcq",
+          "body": "24 طالباً ومجموعة من 8:",
+          "choices": [
+            "192",
+            "16",
+            "3",
+            "32"
+          ],
+          "answer": 2,
+          "explain": "24 ÷ 8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1005x13",
+          "type": "mcq",
+          "body": "5 مجموعات بمدة 45 دقيقة:",
+          "choices": [
+            "50",
+            "9",
+            "40",
+            "225"
+          ],
+          "answer": 3,
+          "explain": "5 × 45 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1005x14",
+          "type": "tf",
+          "body": "زيادة حجم المجموعة تقلل عدد المجموعات.",
+          "answer": true,
+          "explain": "المقام أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1005x15",
+          "type": "tf",
+          "body": "الزمن الكلي = المجموعات ÷ المدة.",
+          "answer": false,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1005x16",
+          "type": "mcq",
+          "body": "30 طالباً ومجموعة من 6:",
+          "choices": [
+            "5",
+            "180",
+            "24",
+            "36"
+          ],
+          "answer": 0,
+          "explain": "30 ÷ 6 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1005x17",
+          "type": "written",
+          "body": "اشرح حساب عدد المجموعات.",
+          "modelAnswer": "طلاب؛ حجم؛ قسمة؛ مجموعات؛ 5؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم عدد الطلاب على حجم المجموعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-tut9-gain",
+      "lessonId": "les-tut9-gain",
+      "topicId": "top-tut9-1",
+      "subjectId": "subj-edu-tutorx",
+      "title": "اختبار: المكسب بعد التقوية",
+      "questions": [
+        {
+          "id": "qb1005x21",
+          "type": "mcq",
+          "body": "المكسب =:",
+          "choices": [
+            "بعد + قبل",
+            "بعد − قبل",
+            "بعد ÷ قبل",
+            "قبل فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1005x22",
+          "type": "mcq",
+          "body": "من 60 إلى 75، النسبة:",
+          "choices": [
+            "15%",
+            "75%",
+            "25%",
+            "125%"
+          ],
+          "answer": 2,
+          "explain": "15 ÷ 60 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1005x23",
+          "type": "mcq",
+          "body": "متوسط 5 و10 و15:",
+          "choices": [
+            "30",
+            "5",
+            "15",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "30 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1005x24",
+          "type": "tf",
+          "body": "المكسب السالب يعني انخفاض الدرجة.",
+          "answer": true,
+          "explain": "الفرق سالب كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1005x25",
+          "type": "tf",
+          "body": "المكسب = قبل − بعد.",
+          "answer": false,
+          "explain": "بعد − قبل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1005x26",
+          "type": "mcq",
+          "body": "من 80 إلى 88:",
+          "choices": [
+            "10%",
+            "8%",
+            "110%",
+            "88%"
+          ],
+          "answer": 0,
+          "explain": "8 ÷ 80 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1005x27",
+          "type": "written",
+          "body": "اشرح حساب نسبة المكسب.",
+          "modelAnswer": "بعد؛ قبل؛ طرح؛ قسمة؛ 25؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم المكسب على الدرجة قبل ونضرب في 100.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
