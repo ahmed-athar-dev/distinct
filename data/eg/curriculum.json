@@ -64724,6 +64724,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-mr-mf1",
+                      "title": "Fonctions reelles : definition, domaine, image et transformations des courbes",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Une fonction reelle est une correspondance qui associe a chaque nombre reel x d'un ensemble de depart au plus un nombre reel y : on ecrit y = f(x) ; l'exigence d'unicite est le critere du test de la droite verticale sur un graphique : une courbe ne represente une fonction que si aucune verticale ne la coupe plus d'une fois. Le domaine de definition est l'ensemble des valeurs de x pour lesquelles f(x) existe ; pour le trouver on exclut ce qui rend le calcul impossible : les valeurs qui annulent un denominateur, celles qui rendent negatif le contenu d'une racine carree, celles qui rendent nul ou negatif l'argument d'un logarithme ; l'image, ou ensemble des valeurs, est l'ensemble des y effectivement atteints, souvent lu sur le graphique ou obtenu par l'analyse de l'expression. Les fonctions usuelles forment le repertoire de base : la fonction lineaire f(x) = ax + b, droite de pente a ; la fonction quadratique f(x) = ax^2 + bx + c, parabole tournee vers le haut si a est positif, vers le bas sinon, dont le sommet a pour abscisse -b/(2a) ; la fonction valeur absolue |x| en V ; la fonction inverse 1/x, hyperbole asymptote aux axes ; la racine carree, definie seulement pour x positif ou nul ; les fonctions cubiques x^3 et les fonctions polynomiales. Les transformations des courbes permettent de dessiner vite a partir d'une fonction mere : f(x) + k translate la courbe de k vers le haut ; f(x + h) la translate de h vers la gauche, attention au signe ; a f(x) l'etire verticalement si a > 1, la comprime si 0 < a < 1, et la reflechit par rapport a l'axe des x si a est negatif ; f(-x) la reflechit par rapport a l'axe des y. La parite simplifie l'etude : une fonction est paire si f(-x) = f(x), sa courbe est symetrique par rapport a l'axe des y, comme x^2 ; elle est impaire si f(-x) = -f(x), sa courbe est symetrique par rapport a l'origine, comme x^3 ; verifier la parite avant de tracer divise le travail par deux. La monotonie decrit le sens de variation : une fonction est croissante sur un intervalle si y augmente quand x augmente, decroissante si y diminue ; sur le graphique on lit les intervalles de croissance et de decroissance et les extremums locaux ; le signe de la pente y correspond. La lecture graphique est une competence d'examen : trouver f(a) sur la courbe, resoudre graphiquement f(x) = k en lisant les abscisses des intersections avec l'horizontale y = k, et determiner le signe de f(x) selon les intervalles ou la courbe est au-dessus ou en dessous de l'axe des x. Erreurs typiques : oublier les valeurs interdites du domaine ; confondre f(x + h) avec une translation vers la droite ; annoncer la parite sans la verifier ; lire les images pour les antecedents. Methode : determiner le domaine, tester la parite, dresser le tableau de variations, marquer les points remarquables, puis tracer. Entrainement : etudier f(x) = x^2 - 4x + 3 : domaine, sommet, intersections avec les axes, variations, puis deduire les translations qui la relient a x^2.",
+                      "points": [
+                        "Fonction : a chaque x au plus un y ; test de la droite verticale ; domaine obtenu en excluant denominateurs nuls et radicandes negatifs.",
+                        "Transformations : f(x) + k vertical, f(x + h) horizontal vers la gauche, a f(x) etirement et reflexion, f(-x) symetrie y.",
+                        "Parite : paire si f(-x) = f(x), impaire si f(-x) = -f(x) ; monotonie lue sur le tableau de variations et la pente."
+                      ],
+                      "terms": [
+                        {
+                          "t": "domaine de definition",
+                          "d": "ensemble des valeurs de x pour lesquelles f(x) existe"
+                        },
+                        {
+                          "t": "fonction paire",
+                          "d": "fonction verifiant f(-x) = f(x), symetrique par rapport a l'axe des y"
+                        },
+                        {
+                          "t": "monotonie",
+                          "d": "sens de variation d'une fonction : croissante ou decroissante sur un intervalle"
+                        }
+                      ],
+                      "examples": [
+                        "Pour f(x) = 1/(x - 2), le domaine est R prive de 2, la valeur qui annule le denominateur."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -64801,6 +64834,39 @@
                       ],
                       "examples": [
                         "log base 10 de 1000 vaut 3, donc un son de 30 decibels au-dessus d'une reference est 1000 fois l'intensite de reference."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-mr-mf2",
+                      "title": "Exposants et logarithmes : lois, equations et applications",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Les lois des exposants organisent tout calcul de puissances : a^m x a^n = a^(m+n) ; a^m / a^n = a^(m-n) ; (a^m)^n = a^(mn) ; (ab)^n = a^n b^n ; a^0 = 1 pour a non nul ; a^(-n) = 1/a^n ; et les exposants fractionnaires relient puissances et racines : a^(1/n) est la racine n-ieme de a, et a^(m/n) est la racine n-ieme de a^m ; ces lois exigent des bases positives pour les exposants reels. Le logarithme est l'exposant inverse : log_a(b) = c signifie a^c = b ; le logarithme de base 10 s'ecrit log, le logarithme neperien, de base e environ 2.718, s'ecrit ln ; consequences immediates : log(1) = 0 car a^0 = 1, log_a(a) = 1 car a^1 = a, et le logarithme n'existe que pour les nombres strictement positifs. Les lois des logarithmes transforment les operations : log(xy) = log(x) + log(y), le produit devient somme ; log(x/y) = log(x) - log(y), le quotient devient difference ; log(x^n) = n log(x), la puissance descend en facteur ; c'est cette derniere loi qui permet de resoudre les equations exponentielles : pour 3^x = 20, on prend le logarithme des deux membres : x log(3) = log(20), donc x = log(20)/log(3) ; la formule de changement de base log_a(b) = log(b)/log(a) relie toutes les bases. Les equations logarithmiques exigent de verifier les solutions : l'argument d'un logarithme doit rester strictement positif, donc une solution qui annule ou rend negatif un argument est rejetee ; les equations avec sommes de logarithmes se ramenent a un seul logarithme par les lois, puis a l'exponentielle pour liberer l'argument. Les applications sont partout : la croissance exponentielle modelise ce qui augmente en proportion constante : les populations, les interets composes avec la formule A = P(1 + r)^n, la propagation d'une information ; la decroissance exponentielle modelise la desintegration radioactive, le refroidissement, l'amortissement ; le temps de doublement et la demi-vie se calculent par logarithmes : pour trouver quand une quantite double, on resout (1 + r)^n = 2, donc n = log(2)/log(1 + r) ; les echelles logarithmiques, pH en chimie, Richter pour les seismes, decibels pour le son, compriment des rapports enormes en nombres maniables. Erreurs typiques : ecrire log(x + y) = log(x) + log(y), ce qui est faux ; oublier la condition de positivite ; croire que a^0 = 0 ; melanger les lois des exposants et des logarithmes. Methode : verifier la base et le domaine, appliquer les lois une par une, passer a l'exponentielle ou au logarithme pour changer de monde, verifier les solutions. Entrainement : resoudre 2^x = 10 et log_2(x) + log_2(x - 2) = 3 en verifiant le domaine.",
+                      "points": [
+                        "Lois des exposants : produit -> somme des exposants, quotient -> difference, puissance de puissance -> produit ; a^0 = 1.",
+                        "log_a(b) = c <=> a^c = b ; log(xy) = log x + log y ; log(x^n) = n log x ; changement de base log(b)/log(a).",
+                        "Equations exponentielles par les logarithmes ; applications : interets composes, demi-vie, temps de doublement n = log 2 / log(1+r)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "logarithme",
+                          "d": "exposant auquel il faut elever la base pour obtenir le nombre"
+                        },
+                        {
+                          "t": "croissance exponentielle",
+                          "d": "evolution en proportion constante, modelisee par a^x"
+                        },
+                        {
+                          "t": "demi-vie",
+                          "d": "temps necessaire pour qu'une quantite en decroissance soit reduite de moitie"
+                        }
+                      ],
+                      "examples": [
+                        "2^x = 10 donne x = log(10)/log(2) environ 3.32 ; le logarithme transforme l'inconnue exposant en calcul ordinaire."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -64888,6 +64954,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-mr-mf3",
+                      "title": "Les limites : notion, calcul, indeterminations et continuite",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La limite decrit le comportement d'une fonction quand la variable s'approche d'une valeur, sans exiger que la fonction y soit definie : on ecrit que f(x) tend vers L quand x tend vers a si les valeurs de f(x) se rapprochent autant qu'on veut de L des que x est assez proche de a ; l'idee intuitive precede le calcul : suivre la courbe vers le point et lire ou elle arrive, meme si le point lui-meme manque. Les regles de calcul algebrique passent par les operations : la limite d'une somme est la somme des limites, celle d'un produit le produit des limites, celle d'un quotient le quotient des limites si la limite du denominateur n'est pas nulle ; pour les polynomes et les fonctions usuelles continues, la limite en a est simplement f(a), la substitution directe, ce qui regle immediatement la plupart des cas. Les formes indeterminees exigent un travail prealable : 0/0, infini/infini, 0 x infini, infini - infini ; devant un 0/0 on ne conclut rien directement : on factorise et on simplifie le facteur commun qui s'annule, comme (x^2 - 1)/(x - 1) = x + 1 pour x different de 1, dont la limite en 1 est 2 ; pour les quotients avec des racines on multiplie par le conjugue ; la regle est toujours : lever l'indetermination avant de substituer. Les limites a l'infini se lisent sur les termes dominants : pour un polynome, la limite est celle de son terme de plus haut degre ; pour une fraction rationnelle, c'est le rapport des termes dominants qui decide : si les degres sont egaux, la limite est le rapport des coefficients dominants ; si le numerateur domine, la limite est infinie ; si le denominateur domine, la limite est nulle ; les limites infinies et les limites a l'infini se combinent dans la lecture des asymptotes. Les asymptotes traduisent les limites en geometrie : une asymptote verticale x = a apparait quand la fonction explose a l'approche de a, souvent une racine du denominateur ; une asymptote horizontale y = L apparait quand f(x) tend vers L a l'infini ; l'asymptote oblique prolonge l'idee pour les degres qui different de un. La continuite assemble la notion : une fonction est continue en a si f(a) existe, si la limite en a existe, et si les deux sont egales ; graphiquement la courbe se trace sans lever le crayon ; une fonction non definie en a, ou dont la limite differe de f(a), presente une discontinuite ; les fonctions usuelles, polynomes, exponentielles, sinus et cosinus, sont continues sur leur domaine. Erreurs typiques : substituer dans un 0/0 et conclure ; confondre la valeur de la fonction et la limite ; oublier le facteur dominant a l'infini ; annoncer une asymptote horizontale sans calculer la limite. Methode : tenter la substitution directe ; si forme indeterminee, factoriser ou conjuguer puis substituer ; a l'infini, garder les termes dominants ; conclure sur les asymptotes. Entrainement : calculer les limites de (x^2 - 9)/(x - 3) en 3, de (3x^2 + x)/(x^2 - 5) a l'infini, et determiner les asymptotes de (2x + 1)/(x - 1).",
+                      "points": [
+                        "Limite : valeur approchee par f(x) quand x approche a, meme si f(a) n'existe pas ; substitution directe pour les fonctions continues.",
+                        "Formes indeterminees 0/0 et infini/infini : factoriser, simplifier ou conjuguer avant de substituer.",
+                        "A l'infini, regle des termes dominants ; asymptotes verticales et horizontales ; continuite = limite egale a la valeur."
+                      ],
+                      "terms": [
+                        {
+                          "t": "limite",
+                          "d": "valeur dont f(x) se rapproche autant qu'on veut quand x tend vers a"
+                        },
+                        {
+                          "t": "forme indeterminee",
+                          "d": "expression comme 0/0 qui exige une transformation avant le calcul de limite"
+                        },
+                        {
+                          "t": "continuite",
+                          "d": "propriete d'une fonction dont la limite en a existe et egale f(a)"
+                        }
+                      ],
+                      "examples": [
+                        "(x^2 - 9)/(x - 3) se simplifie en x + 3 pour x different de 3, donc la limite en 3 vaut 6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -64965,6 +65064,39 @@
                       ],
                       "examples": [
                         "Triangle avec b = 3, c = 4 et A = 60 degres: a^2 = 9 + 16 - 24 fois 0,5 = 13, donc a est la racine de 13."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-mr-mf4",
+                      "title": "La loi des sinus et la loi des cosinus : resoudre les triangles quelconques",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La trigonometrie du triangle rectangle ne suffit plus pour les triangles quelconques ; deux lois prennent le relais et permettent de resoudre tout triangle des qu'on connait trois elements dont au moins un cote ; on note a, b, c les cotes opposes aux angles A, B, C respectivement. La loi des cosinus generalise Pythagore : a^2 = b^2 + c^2 - 2bc cos(A) ; quand A est droit, cos(A) = 0 et on retrouve a^2 = b^2 + c^2 ; elle s'emploie dans deux situations : connaitre les trois cotes et chercher un angle, en isolant le cosinus : cos(A) = (b^2 + c^2 - a^2)/(2bc) ; ou connaitre deux cotes et l'angle compris et chercher le cote oppose ; le signe du cosinus revele la nature de l'angle : negatif au-dela de 90 degres, le triangle est obtus. La loi des sinus met en proportion cotes et angles : a/sin(A) = b/sin(B) = c/sin(C) = 2R, ou R est le rayon du cercle circonscrit ; elle s'emploie quand on connait un cote et deux angles, ou deux cotes et un angle non compris ; dans ce dernier cas apparait le cas ambigu : deux angles peuvent avoir le meme sinus, un aigu et un obtus supplementaire, donc deux triangles peuvent parfois repondre aux donnees ; il faut verifier la compatibilite avec la somme des angles, 180 degres, avant de conclure. La strategie de resolution se resume ainsi : trois cotes donnes, loi des cosinus pour le plus grand angle puis loi des sinus ; deux cotes et l'angle compris, loi des cosinus pour le troisieme cote puis loi des sinus ; un cote et deux angles, le troisieme angle par la somme a 180 degres puis la loi des sinus partout ; deux cotes et un angle non compris, loi des sinus avec vigilance sur le cas ambigu. L'aire du triangle se calcule aussi trigonometriquement : Aire = (1/2) bc sin(A), la moitie du produit de deux cotes par le sinus de l'angle compris, formule precieuse quand la hauteur n'est pas accessible ; elle relie directement les deux lois a la geometrie du terrain. Les applications pratiques sont classiques et concretes : mesurer la hauteur d'un batiment ou d'un minaret inaccessible par deux angles d'elevation depuis deux points connus ; calculer la distance entre deux points separes par un obstacle en visant depuis un troisieme point ; la navigation et la topographie reposent entierement sur cette triangulation. Erreurs typiques : melanger cotes et angles non opposes ; oublier le cas ambigu ; utiliser Pythagore hors du triangle rectangle ; confondre degres et radians a la calculatrice ; arrondir les sinus trop tot. Methode : noter les donnees, choisir la loi selon la configuration, calculer, verifier la somme des angles et l'ordre des cotes face aux angles. Entrainement : un triangle a b = 8, c = 5, A = 60 degres ; trouver a par la loi des cosinus, puis les autres angles, et l'aire.",
+                      "points": [
+                        "Loi des cosinus : a^2 = b^2 + c^2 - 2bc cos(A) ; generalise Pythagore ; pour trois cotes ou deux cotes et l'angle compris.",
+                        "Loi des sinus : a/sin(A) = b/sin(B) = c/sin(C) = 2R ; pour un cote et deux angles ; attention au cas ambigu.",
+                        "Aire = (1/2) bc sin(A) ; applications : hauteurs inaccessibles, distances a travers un obstacle, triangulation."
+                      ],
+                      "terms": [
+                        {
+                          "t": "loi des cosinus",
+                          "d": "relation a^2 = b^2 + c^2 - 2bc cos(A) valable dans tout triangle"
+                        },
+                        {
+                          "t": "loi des sinus",
+                          "d": "proportion a/sin(A) = b/sin(B) = c/sin(C) = 2R dans tout triangle"
+                        },
+                        {
+                          "t": "cas ambigu",
+                          "d": "possibilite de deux triangles pour deux cotes et un angle non compris"
+                        }
+                      ],
+                      "examples": [
+                        "Avec b = 8, c = 5, A = 60 degres : a^2 = 64 + 25 - 80 x 0.5 = 49, donc a = 7."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

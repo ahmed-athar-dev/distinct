@@ -344157,6 +344157,394 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-mr-mf1-e406",
+      "lessonId": "eg-les-g11-mr-mf1",
+      "topicId": "eg-top-g11-mr-u1",
+      "subjectId": "eg-subj-g11-pmath-fr",
+      "title": "اختبار: Fonctions reelles : definition, domaine, image et transformations des courbes",
+      "questions": [
+        {
+          "id": "e406-mf1q1",
+          "type": "mcq",
+          "body": "Le domaine de f(x) = racine de (x - 3) est :",
+          "choices": [
+            "x > 0",
+            "tout reel",
+            "x >= 3",
+            "x <= 3"
+          ],
+          "answer": 2,
+          "explain": "domaine كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf1q2",
+          "type": "mcq",
+          "body": "f(x + 2) translate la courbe de f :",
+          "choices": [
+            "de 2 vers le haut",
+            "de 2 vers la gauche",
+            "de 2 vers le bas",
+            "de 2 vers la droite"
+          ],
+          "answer": 1,
+          "explain": "translations.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf1q3",
+          "type": "mcq",
+          "body": "Une fonction paire a une courbe symetrique par rapport a :",
+          "choices": [
+            "l'origine",
+            "la bissectrice",
+            "l'axe des y",
+            "l'axe des x"
+          ],
+          "answer": 2,
+          "explain": "parite كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf1q4",
+          "type": "mcq",
+          "body": "Le sommet de la parabole ax^2 + bx + c a pour abscisse :",
+          "choices": [
+            "a/2",
+            "-b/(2a)",
+            "-c/b",
+            "b/(2a)"
+          ],
+          "answer": 1,
+          "explain": "quadratique.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf1q5",
+          "type": "tf",
+          "body": "Une fonction impaire verifie f(-x) = -f(x).",
+          "answer": true,
+          "explain": "parite كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf1q6",
+          "type": "tf",
+          "body": "Toute courbe du plan represente une fonction.",
+          "answer": false,
+          "explain": "Seules les courbes qui passent le test de la droite verticale representent des fonctions.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf1q7",
+          "type": "written",
+          "body": "Determine le domaine de f(x) = racine de (x + 1) / (x - 4).",
+          "modelAnswer": "Il faut x + 1 >= 0, donc x >= -1, et x - 4 different de 0, donc x different de 4 ; le domaine est [-1, 4[ union ]4, +infini[.",
+          "explain": "calcul de domaine.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf1q8",
+          "type": "written",
+          "body": "Explique comment obtenir la courbe de g(x) = (x - 3)^2 + 2 a partir de celle de x^2.",
+          "modelAnswer": "On translate la parabole mere de 3 unites vers la droite, car l'argument est x - 3, puis de 2 unites vers le haut ; le sommet passe de (0, 0) a (3, 2).",
+          "explain": "transformations.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mr-mf2-e406",
+      "lessonId": "eg-les-g11-mr-mf2",
+      "topicId": "eg-top-g11-mr-u2",
+      "subjectId": "eg-subj-g11-pmath-fr",
+      "title": "اختبار: Exposants et logarithmes : lois, equations et applications",
+      "questions": [
+        {
+          "id": "e406-mf2q1",
+          "type": "mcq",
+          "body": "a^(m) x a^(n) egale :",
+          "choices": [
+            "a^(mn)",
+            "a^(m+n)",
+            "2a^(mn)",
+            "a^(m-n)"
+          ],
+          "answer": 1,
+          "explain": "lois des exposants.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf2q2",
+          "type": "mcq",
+          "body": "log(1) vaut :",
+          "choices": [
+            "1",
+            "indefini",
+            "0",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "logarithmes.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf2q3",
+          "type": "mcq",
+          "body": "log(x^n) egale :",
+          "choices": [
+            "n log(x)",
+            "log(nx)",
+            "n + log x",
+            "(log x)^n"
+          ],
+          "answer": 0,
+          "explain": "loi de la puissance.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf2q4",
+          "type": "mcq",
+          "body": "Pour resoudre 5^x = 12 on utilise :",
+          "choices": [
+            "la division simple",
+            "la racine carree",
+            "les logarithmes : x = log(12)/log(5)",
+            "la factorisation"
+          ],
+          "answer": 2,
+          "explain": "equations exponentielles.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf2q5",
+          "type": "tf",
+          "body": "Le logarithme d'un nombre negatif n'existe pas dans les reels.",
+          "answer": true,
+          "explain": "domaine كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf2q6",
+          "type": "tf",
+          "body": "log(x + y) = log(x) + log(y) pour tous les positifs.",
+          "answer": false,
+          "explain": "La loi concerne le produit : log(xy) = log(x) + log(y), pas la somme.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf2q7",
+          "type": "written",
+          "body": "Resous l'equation 3^x = 20 en detaillant les etapes.",
+          "modelAnswer": "On prend le logarithme des deux membres : x log(3) = log(20) ; donc x = log(20)/log(3) environ 2.73 ; verification : 3^2.73 environ 20.",
+          "explain": "resolution كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf2q8",
+          "type": "written",
+          "body": "Un capital double selon (1.05)^n : trouve le temps de doublement.",
+          "modelAnswer": "On resout (1.05)^n = 2 : n = log(2)/log(1.05) environ 14.2 annees ; les interets composes a 5% doublent le capital en un peu plus de 14 ans.",
+          "explain": "application.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mr-mf3-e406",
+      "lessonId": "eg-les-g11-mr-mf3",
+      "topicId": "eg-top-g11-mr-u3",
+      "subjectId": "eg-subj-g11-pmath-fr",
+      "title": "اختبار: Les limites : notion, calcul, indeterminations et continuite",
+      "questions": [
+        {
+          "id": "e406-mf3q1",
+          "type": "mcq",
+          "body": "Pour un polynome, la limite en a s'obtient par :",
+          "choices": [
+            "derivee",
+            "factorisation toujours",
+            "conjugue",
+            "substitution directe"
+          ],
+          "answer": 3,
+          "explain": "substitution.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf3q2",
+          "type": "mcq",
+          "body": "Devant la forme 0/0 il faut :",
+          "choices": [
+            "conclure l'infini",
+            "conclure 0",
+            "conclure 1",
+            "factoriser et simplifier d'abord"
+          ],
+          "answer": 3,
+          "explain": "indetermination.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf3q3",
+          "type": "mcq",
+          "body": "La limite a l'infini d'une fraction rationnelle depend :",
+          "choices": [
+            "du signe de x",
+            "du terme constant",
+            "des termes dominants",
+            "des racines"
+          ],
+          "answer": 2,
+          "explain": "dominants كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf3q4",
+          "type": "mcq",
+          "body": "Une fonction est continue en a si :",
+          "choices": [
+            "la courbe est droite",
+            "la limite en a existe et egale f(a)",
+            "f est positive",
+            "f(a) existe seulement"
+          ],
+          "answer": 1,
+          "explain": "continuite كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf3q5",
+          "type": "tf",
+          "body": "Une asymptote horizontale y = L signifie que f(x) tend vers L a l'infini.",
+          "answer": true,
+          "explain": "asymptotes كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf3q6",
+          "type": "tf",
+          "body": "Si f(2) n'existe pas, la limite de f en 2 n'existe pas non plus.",
+          "answer": false,
+          "explain": "La limite concerne l'approche, pas la valeur : une fonction peut avoir une limite en un point ou elle n'est pas definie.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf3q7",
+          "type": "written",
+          "body": "Calcule la limite de (x^2 - 9)/(x - 3) quand x tend vers 3.",
+          "modelAnswer": "Substitution directe : 0/0 indetermine ; on factorise : (x - 3)(x + 3)/(x - 3) = x + 3 pour x different de 3 ; la limite vaut donc 6.",
+          "explain": "calcul كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf3q8",
+          "type": "written",
+          "body": "Determine la limite de (3x^2 + x)/(x^2 - 5) quand x tend vers l'infini.",
+          "modelAnswer": "On garde les termes dominants : 3x^2/x^2 = 3 ; degres egaux, la limite est le rapport des coefficients dominants, 3 ; la droite y = 3 est asymptote horizontale.",
+          "explain": "calcul a l'infini.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mr-mf4-e406",
+      "lessonId": "eg-les-g11-mr-mf4",
+      "topicId": "eg-top-g11-mr-u4",
+      "subjectId": "eg-subj-g11-pmath-fr",
+      "title": "اختبار: La loi des sinus et la loi des cosinus : resoudre les triangles quelconques",
+      "questions": [
+        {
+          "id": "e406-mf4q1",
+          "type": "mcq",
+          "body": "La loi des cosinus s'ecrit :",
+          "choices": [
+            "a^2 = b^2 - c^2",
+            "a = b cos(C)",
+            "a^2 = b^2 + c^2 - 2bc cos(A)",
+            "a^2 = b^2 + c^2"
+          ],
+          "answer": 2,
+          "explain": "loi des cosinus.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf4q2",
+          "type": "mcq",
+          "body": "Pour connaitre un angle avec les trois cotes on utilise :",
+          "choices": [
+            "la loi des cosinus",
+            "Thales",
+            "la loi des sinus",
+            "Pythagore"
+          ],
+          "answer": 0,
+          "explain": "choix de la loi.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf4q3",
+          "type": "mcq",
+          "body": "Le cas ambigu apparait avec :",
+          "choices": [
+            "deux cotes et un angle non compris",
+            "trois angles",
+            "trois cotes",
+            "un angle droit"
+          ],
+          "answer": 0,
+          "explain": "cas ambigu كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf4q4",
+          "type": "mcq",
+          "body": "L'aire d'un triangle avec deux cotes et l'angle compris vaut :",
+          "choices": [
+            "abc",
+            "(1/2) bc sin(A)",
+            "bc sin(A)",
+            "(1/2) bc cos(A)"
+          ],
+          "answer": 1,
+          "explain": "aire كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf4q5",
+          "type": "tf",
+          "body": "Si A = 90 degres, la loi des cosinus redonne le theoreme de Pythagore.",
+          "answer": true,
+          "explain": "cas particulier.",
+          "difficulty": 1
+        },
+        {
+          "id": "e406-mf4q6",
+          "type": "tf",
+          "body": "Dans un triangle quelconque on peut toujours appliquer Pythagore.",
+          "answer": false,
+          "explain": "Pythagore exige un angle droit ; les triangles quelconques demandent la loi des cosinus ou des sinus.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf4q7",
+          "type": "written",
+          "body": "Un triangle a b = 8, c = 5, A = 60 degres : calcule a.",
+          "modelAnswer": "a^2 = b^2 + c^2 - 2bc cos(A) = 64 + 25 - 2 x 8 x 5 x 0.5 = 49 ; donc a = 7.",
+          "explain": "calcul كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e406-mf4q8",
+          "type": "written",
+          "body": "Explique pourquoi deux cotes et un angle non compris peuvent donner deux triangles.",
+          "modelAnswer": "Un sinus correspond a deux angles supplementaires, l'un aigu et l'autre obtus ; la loi des sinus peut donc fournir deux valeurs possibles pour l'angle cherche, et si les deux sont compatibles avec la somme des angles, deux triangles distincts repondent aux donnees.",
+          "explain": "cas ambigu كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
