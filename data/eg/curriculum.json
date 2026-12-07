@@ -63883,6 +63883,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-cn-k7",
+                      "title": "The mole, molar volume and concentration calculations",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "This lesson deepens the fundamental chemical calculations. The mole is the unit of amount of substance: one mole contains Avogadro number of particles, 6.02 x 10^23 atoms, molecules or ions; the molar mass M is the mass of one mole of a substance in grams per mole, calculated by adding the atomic masses of the atoms in the formula: for water H2O, M = 2 x 1 + 16 = 18 g/mol. The key relation: n = m / M, where n is the number of moles, m the mass in grams and M the molar mass; example: how many moles in 36 g of water? n = 36 / 18 = 2 moles. The molar volume of gases: at standard temperature and pressure (zero degrees and one atmosphere), one mole of any gas occupies 22.4 litres; the relation: n = V / 22.4; example: 11.2 litres of oxygen gas contain 0.5 mole. The molar concentration C is the number of moles of solute dissolved in one litre of solution: C = n / V, with n in moles and V in litres; dilution keeps the amount of solute constant: C1 x V1 = C2 x V2; example: diluting 100 mL of a 2 M solution to 400 mL gives a new concentration of 0.5 M. Percentage concentration by mass and by volume express how much solute is present per hundred units of solution. The yield of a reaction: the actual amount of product is often less than the theoretical amount calculated from the balanced equation; percentage yield = (actual mass / theoretical mass) x 100. Common mistakes: forgetting to convert millilitres to litres in C = n / V; confusing molar mass with atomic mass; using 22.4 L outside standard conditions. Solving strategy: write the balanced equation, convert the given data into moles, apply the mole ratios from the equation, then convert the answer into the required unit. Exercise: calculate the mass of NaCl needed to prepare 500 mL of a 0.1 M solution (M = 58.5 g/mol): n = 0.05 mole, m = 2.925 g.",
+                      "points": [
+                        "The mole: 6.02 x 10^23 particles; M in g/mol = sum of atomic masses; n = m / M.",
+                        "Molar volume: 22.4 L per mole of gas at standard conditions; n = V / 22.4.",
+                        "Concentration: C = n / V in litres; dilution: C1 x V1 = C2 x V2; yield = actual / theoretical x 100."
+                      ],
+                      "terms": [
+                        {
+                          "t": "the mole",
+                          "d": "the unit of amount of substance containing 6.02 x 10^23 particles"
+                        },
+                        {
+                          "t": "molar mass",
+                          "d": "the mass of one mole of a substance in grams per mole"
+                        },
+                        {
+                          "t": "molar concentration",
+                          "d": "the number of moles of solute per litre of solution"
+                        }
+                      ],
+                      "examples": [
+                        "To prepare one litre of 1 M NaCl solution (M = 58.5), weigh 58.5 g of salt and complete with water to one litre."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -63965,6 +63998,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-cn-k8",
+                      "title": "Subatomic particles, isotopes and electron configuration",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "This lesson deepens atomic structure. The fundamental particles: the proton, positively charged, found in the nucleus; its number is the atomic number Z which identifies the element; the neutron, with no charge, also in the nucleus, adds to the mass; the electron, negatively charged, moves around the nucleus in energy levels; the mass number A is the sum of protons and neutrons: A = Z + N, so the number of neutrons N = A - Z; in a neutral atom, the number of electrons equals the number of protons. Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons: hydrogen has three isotopes: protium (one proton), deuterium (one proton and one neutron), tritium (one proton and two neutrons); carbon-12 and carbon-14 are isotopes of carbon; isotopes have identical chemical properties because these depend on the electrons, but different masses. Energy levels: electrons are arranged in shells K, L, M, N; each shell holds at most 2n^2 electrons where n is the shell number: K holds 2, L holds 8, M holds 18; the filling rule: fill the lower shell before the higher one, and the outermost shell never exceeds 8 electrons; examples: sodium Na (Z = 11): 2, 8, 1; chlorine Cl (Z = 17): 2, 8, 7. The electrons in the outer shell, called valence electrons, control chemical behaviour: atoms tend to complete their outer shell to eight electrons (the octet rule) by losing, gaining or sharing electrons; sodium loses one electron and becomes the ion Na+, chlorine gains one electron and becomes the ion Cl-. Common mistakes: confusing Z with A; believing isotopes are different elements, when they are the same element with different masses; miscounting valence electrons. Strategy: for electron configuration, fill 2, 8, 8 according to Z and read the electrons of the last shell. Exercise: write the electron configuration of magnesium (Z = 12) and oxygen (Z = 8) and state their valence electrons.",
+                      "points": [
+                        "Particles: proton (+, nucleus, defines Z), neutron (0, nucleus), electron (-, shells); A = Z + N; neutral atom: electrons = protons.",
+                        "Isotopes: same Z, different neutrons; hydrogen (protium, deuterium, tritium), carbon-12 and 14; same chemical properties.",
+                        "Configuration: shells K, L, M hold 2n^2; Na: 2,8,1; Cl: 2,8,7; valence electrons and the octet rule; ions Na+ and Cl-."
+                      ],
+                      "terms": [
+                        {
+                          "t": "atomic number Z",
+                          "d": "the number of protons in the nucleus; it identifies the element"
+                        },
+                        {
+                          "t": "isotopes",
+                          "d": "atoms of the same element with different numbers of neutrons"
+                        },
+                        {
+                          "t": "octet rule",
+                          "d": "atoms tend to have eight electrons in their outer shell"
+                        }
+                      ],
+                      "examples": [
+                        "Sodium Na (Z = 11) has the configuration 2, 8, 1; it loses its valence electron and becomes Na+ to complete its outer shell."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -64042,6 +64108,39 @@
                       ],
                       "examples": [
                         "Lithium, sodium and potassium react more violently with water down the group as ionization energy falls."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-cn-k9",
+                      "title": "Modern periodic classification and periodic properties",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "This lesson deepens the periodic table. Modern classification arranges the elements by increasing atomic number Z, unlike Mendeleev who used atomic mass; this arrangement reveals periodicity: properties repeat regularly because the outer electron configurations repeat. The structure of the table: periods are the seven horizontal rows; the period number equals the number of occupied electron shells; groups are the vertical columns; elements of the same group have the same number of valence electrons and therefore similar chemical properties: group 1 contains the alkali metals (lithium, sodium, potassium), very reactive metals that lose one electron; group 2 contains the alkaline earth metals (magnesium, calcium); group 7 contains the halogens (fluorine, chlorine, bromine, iodine), reactive nonmetals that gain one electron; group 8 contains the noble gases (helium, neon, argon), stable and inert because their outer shell is complete. Periodic trends: across a period from left to right, the metallic character decreases and the nonmetallic character increases; down a group, the metallic character increases because the outer electron is farther from the nucleus and is lost more easily; atomic size decreases across a period and increases down a group. The transition elements form the central block; they are metals like iron, copper and zinc with special properties: they act as catalysts, form coloured ions and show several oxidation states. Applications: predicting reactivity (potassium is more reactive than sodium in group 1), predicting compound formulas (a group 1 metal with a group 7 halogen gives NaCl), understanding element families. Common mistakes: confusing period and group; believing atomic mass is the basis of modern classification, when it is the atomic number. Strategy: to place an element, write its electron configuration: the number of shells gives the period, the valence electrons give the group. Exercise: place calcium (Z = 20) in the table and predict the formula of its oxide.",
+                      "points": [
+                        "Modern classification: by increasing atomic number; periodicity of properties follows the outer electron configuration.",
+                        "Periods = number of shells; groups = valence electrons; key groups: alkali metals (1), halogens (7), noble gases (8).",
+                        "Trends: metallic character decreases across a period and increases down a group; formula prediction: NaCl."
+                      ],
+                      "terms": [
+                        {
+                          "t": "period",
+                          "d": "a horizontal row of the table; its number gives the number of electron shells"
+                        },
+                        {
+                          "t": "group",
+                          "d": "a vertical column; its elements share the same number of valence electrons"
+                        },
+                        {
+                          "t": "noble gases",
+                          "d": "the elements of group 8, stable and inert with complete outer shells"
+                        }
+                      ],
+                      "examples": [
+                        "Sodium and chlorine form NaCl: sodium (group 1) loses one electron and chlorine (group 7) gains it; both reach the octet."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -64138,6 +64237,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-cf-k7",
+                      "title": "La mole, le volume molaire et les calculs de concentration",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Ce cours approfondit les calculs chimiques fondamentaux. La mole est l unite de quantite de matiere: une mole contient le nombre d Avogadro de particules, soit 6,02 x 10^23 atomes, molecules ou ions; la masse molaire M est la masse d une mole d une substance, exprimee en grammes par mole, et se calcule en additionnant les masses atomiques des atomes de la formule: pour l eau H2O, M = 2 x 1 + 16 = 18 g/mol. La relation fondamentale: n = m / M, ou n est le nombre de moles, m la masse en grammes et M la masse molaire; exemple: combien de moles dans 36 g d eau? n = 36 / 18 = 2 moles. Le volume molaire des gaz: dans les conditions normales de temperature et de pression (zero degre et une atmosphere), une mole de n importe quel gaz occupe 22,4 litres; la relation: n = V / 22,4; exemple: 11,2 litres de gaz oxygene contiennent 0,5 mole. La concentration molaire C est le nombre de moles de solute dissous dans un litre de solution: C = n / V, avec n en moles et V en litres; la concentration massique: masse de solute par litre; la dilution conserve la quantite de solute: C1 x V1 = C2 x V2; exemple: on dilue 100 mL d une solution 2 M a 400 mL, la nouvelle concentration est 0,5 M. Le rendement d une reaction: la quantite reelle obtenue est souvent inferieure a la quantite theorique calculee a partir de l equation equilibree; le rendement en pourcentage = (masse reelle / masse theorique) x 100. Erreurs frequentes: oublier de convertir les millilitres en litres dans C = n / V; confondre masse molaire et masse atomique; utiliser 22,4 L hors des conditions normales. Strategie de resolution: ecris l equation equilibree, transforme les donnees en moles, applique les rapports stoechiometriques, puis convertis le resultat dans l unite demandee. Exercice: calcule la masse de NaCl necessaire pour preparer 500 mL d une solution 0,1 M (M = 58,5 g/mol): n = 0,05 mole, m = 2,925 g.",
+                      "points": [
+                        "La mole: 6,02 x 10^23 particules; M en g/mol = somme des masses atomiques; n = m / M.",
+                        "Volume molaire: 22,4 L par mole de gaz dans les conditions normales; n = V / 22,4.",
+                        "Concentration: C = n / V (litres); dilution: C1 x V1 = C2 x V2; rendement = masse reelle / masse theorique x 100."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la mole",
+                          "d": "l unite de quantite de matiere contenant 6,02 x 10^23 particules"
+                        },
+                        {
+                          "t": "la masse molaire",
+                          "d": "la masse d une mole de substance en grammes par mole"
+                        },
+                        {
+                          "t": "la concentration molaire",
+                          "d": "le nombre de moles de solute par litre de solution"
+                        }
+                      ],
+                      "examples": [
+                        "Pour preparer un litre de solution 1 M de NaCl (M = 58,5), on pese 58,5 g de sel et on complete avec de l eau jusqu a un litre."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -64220,6 +64352,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-cf-k8",
+                      "title": "Les particules subatomiques, les isotopes et la configuration electronique",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Ce cours approfondit la structure de l atome. Les particules fondamentales: le proton, charge positive, situe dans le noyau, son nombre definit le numero atomique Z et identifie l element; le neutron, sans charge, situe dans le noyau, il contribue a la masse; l electron, charge negative, tourne autour du noyau dans des niveaux d energie; le nombre de masse A est la somme des protons et des neutrons: A = Z + N, donc le nombre de neutrons N = A - Z; dans l atome neutre, le nombre d electrons est egal au nombre de protons. Les isotopes sont des atomes du meme element qui ont le meme nombre de protons mais des nombres de neutrons differents: l hydrogene a trois isotopes: le protium (un proton), le deuterium (un proton et un neutron), le tritium (un proton et deux neutrons); le carbone 12 et le carbone 14 sont des isotopes du carbone; les isotopes ont les memes proprietes chimiques car elles dependent des electrons, mais des masses differentes. Les niveaux d energie: les electrons se repartissent dans les couches K, L, M, N; chaque couche contient au maximum 2n^2 electrons, n etant le numero de la couche: K contient 2, L contient 8, M contient 18; la regle de remplissage: on remplit la couche inferieure avant la superieure, et la derniere couche ne depasse pas 8 electrons; exemple: le sodium Na (Z = 11): 2, 8, 1; le chlore Cl (Z = 17): 2, 8, 7. Les electrons de la couche externe, appeles electrons de valence, determinant le comportement chimique: les atomes cherchent a completer leur couche externe a huit electrons (regle de l octet) en perdant, gagnant ou partageant des electrons; le sodium perd un electron et devient l ion Na+, le chlore gagne un electron et devient l ion Cl-. Erreurs frequentes: confondre Z et A; croire que les isotopes sont des elements differents, or c est le meme element avec des masses differentes; mal compter les electrons de valence. Strategie: pour la configuration electronique, remplis 2, 8, 8 en respectant Z, et lis les electrons de la derniere couche. Exercice: ecris la configuration electronique du magnesium (Z = 12) et de l oxygene (Z = 8) et precise leurs electrons de valence.",
+                      "points": [
+                        "Particules: proton (+, noyau, definit Z), neutron (0, noyau), electron (-, niveaux); A = Z + N; atome neutre: electrons = protons.",
+                        "Isotopes: meme Z, neutrons differents; exemples: hydrogene (protium, deuterium, tritium), carbone 12 et 14; memes proprietes chimiques.",
+                        "Configuration: couches K, L, M avec 2n^2; Na: 2,8,1; Cl: 2,8,7; electrons de valence et regle de l octet; ions Na+ et Cl-."
+                      ],
+                      "terms": [
+                        {
+                          "t": "le numero atomique Z",
+                          "d": "le nombre de protons dans le noyau, il identifie l element"
+                        },
+                        {
+                          "t": "les isotopes",
+                          "d": "des atomes du meme element avec des nombres de neutrons differents"
+                        },
+                        {
+                          "t": "la regle de l octet",
+                          "d": "les atomes cherchent a avoir huit electrons dans leur couche externe"
+                        }
+                      ],
+                      "examples": [
+                        "Le sodium Na (Z = 11) a la configuration 2, 8, 1; il perd son electron de valence et devient l ion Na+ pour saturer sa couche externe."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -64297,6 +64462,39 @@
                       ],
                       "examples": [
                         "Lithium, sodium et potassium reagissent de plus en plus violemment avec l'eau en descendant le groupe."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-cf-k9",
+                      "title": "La classification periodique moderne et les proprietes periodiques",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Ce cours approfondit le tableau periodique. La classification moderne range les elements par numero atomique Z croissant, contrairement a la classification de Mendeleiev qui utilisait la masse atomique; cette disposition fait apparaitre la periodicite: les proprietes se repetent regulierement parce que les configurations electroniques externes se repetent. La structure du tableau: les periodes sont les sept lignes horizontales; le numero de la periode indique le nombre de couches electroniques occupees; les groupes sont les colonnes verticales; les elements d un meme groupe ont le meme nombre d electrons de valence et donc des proprietes chimiques semblables: le groupe 1 contient les metaux alcalins (lithium, sodium, potassium), tres reactifs, qui perdent un electron; le groupe 2 contient les alcalino-terreux (magnesium, calcium); le groupe 7 contient les halogenes (fluor, chlore, brome, iode), non-metaux reactifs qui gagnent un electron; le groupe 8 contient les gaz nobles (helium, neon, argon), stables et inertes car leur couche externe est complete. Les proprietes periodiques: dans une periode, de gauche a droite, le caractere metallique diminue et le caractere non-metallique augmente; dans un groupe, de haut en bas, le caractere metallique augmente car l electron externe est plus loin du noyau et se perd plus facilement; la taille des atomes diminue dans une periode vers la droite et augmente dans un groupe vers le bas. Les blocs: les elements de transition forment le bloc central, ce sont des metaux comme le fer, le cuivre et le zinc, avec des proprietes particulieres: catalyseurs, ions colores, plusieurs etats d oxidation. Applications: prevoir la reactivite (le potassium est plus reactif que le sodium dans le groupe 1), prevoir la formule des composes (un metal du groupe 1 avec un halogene du groupe 7 donne NaCl), comprendre les familles. Erreurs frequentes: confondre periode et groupe; croire que la masse atomique est le critere de la classification moderne, or c est le numero atomique. Strategie: pour situer un element, ecris sa configuration electronique: le nombre de couches donne la periode, les electrons de valence donnent le groupe. Exercice: situe le calcium (Z = 20) dans le tableau et prevois la formule de son oxyde.",
+                      "points": [
+                        "Classification moderne: par numero atomique croissant; periodicite des proprietes liee a la configuration externe.",
+                        "Periodes = nombre de couches; groupes = electrons de valence; groupes clefs: alcalins (1), halogenes (7), gaz nobles (8).",
+                        "Tendances: dans une periode le caractere metallique diminue vers la droite; dans un groupe il augmente vers le bas; prevision des formules: NaCl."
+                      ],
+                      "terms": [
+                        {
+                          "t": "la periode",
+                          "d": "une ligne horizontale du tableau; son numero donne le nombre de couches electroniques"
+                        },
+                        {
+                          "t": "le groupe",
+                          "d": "une colonne verticale; ses elements ont le meme nombre d electrons de valence"
+                        },
+                        {
+                          "t": "les gaz nobles",
+                          "d": "les elements du groupe 8, stables et inertes, a couche externe complete"
+                        }
+                      ],
+                      "examples": [
+                        "Le sodium et le chlore forment NaCl: le sodium (groupe 1) perd un electron et le chlore (groupe 7) le gagne; les deux atteignent l octet."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

@@ -349298,6 +349298,588 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-cf-k7-e421",
+      "lessonId": "eg-les-g11-cf-k7",
+      "topicId": "eg-top-g11-cf-c1",
+      "subjectId": "eg-subj-g11-chem-fr",
+      "title": "اختبار: La mole, le volume molaire et les calculs de concentration",
+      "questions": [
+        {
+          "id": "e421-k7q1",
+          "type": "mcq",
+          "body": "Une mole contient :",
+          "choices": [
+            "6,02 x 10^23 particules",
+            "10^23 atomes seulement",
+            "22,4 particules",
+            "6,02 x 10^22 particules"
+          ],
+          "answer": 0,
+          "explain": "Le nombre d Avogadro.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k7q2",
+          "type": "mcq",
+          "body": "Le nombre de moles dans 36 g d eau (M = 18) est :",
+          "choices": [
+            "2 moles",
+            "0,5 mole",
+            "1 mole",
+            "18 moles"
+          ],
+          "answer": 0,
+          "explain": "n = m / M كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k7q3",
+          "type": "mcq",
+          "body": "Une mole de gaz occupe dans les conditions normales :",
+          "choices": [
+            "24,2 litres",
+            "224 litres",
+            "2,24 litres",
+            "22,4 litres"
+          ],
+          "answer": 3,
+          "explain": "Le volume molaire.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k7q4",
+          "type": "mcq",
+          "body": "Dans la dilution, la relation conservee est :",
+          "choices": [
+            "C1 + V1 = C2 + V2",
+            "C1 / V1 = C2 / V2",
+            "C1 x C2 = V1 x V2",
+            "C1 x V1 = C2 x V2"
+          ],
+          "answer": 3,
+          "explain": "La dilution.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k7q5",
+          "type": "tf",
+          "body": "Dans C = n / V, le volume V s exprime en millilitres.",
+          "answer": false,
+          "explain": "Le volume doit etre en litres; on convertit les millilitres en litres.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k7q6",
+          "type": "tf",
+          "body": "La masse molaire de H2O est 18 g/mol.",
+          "answer": true,
+          "explain": "M = 2 x 1 + 16 = 18 g/mol.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k7q7",
+          "type": "written",
+          "body": "Calcule le nombre de moles dans 8 g de methane CH4 (M = 16 g/mol).",
+          "modelAnswer": "n = m / M = 8 / 16 = 0,5 mole.",
+          "explain": "Application de n = m / M.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k7q8",
+          "type": "written",
+          "body": "Explique la relation de dilution avec un exemple.",
+          "modelAnswer": "La dilution conserve la quantite de solute: C1 x V1 = C2 x V2; si on dilue 100 mL d une solution 2 M a 400 mL, la concentration finale est 2 x 100 / 400 = 0,5 M.",
+          "explain": "La dilution.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-cf-k8-e421",
+      "lessonId": "eg-les-g11-cf-k8",
+      "topicId": "eg-top-g11-cf-c2",
+      "subjectId": "eg-subj-g11-chem-fr",
+      "title": "اختبار: Les particules subatomiques, les isotopes et la configuration electronique",
+      "questions": [
+        {
+          "id": "e421-k8q1",
+          "type": "mcq",
+          "body": "Le numero atomique Z est le nombre de :",
+          "choices": [
+            "particules du noyau",
+            "nucleons",
+            "neutrons",
+            "protons"
+          ],
+          "answer": 3,
+          "explain": "Le numero atomique.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k8q2",
+          "type": "mcq",
+          "body": "Les isotopes ont le meme nombre de protons mais des nombres differents de :",
+          "choices": [
+            "charges",
+            "neutrons",
+            "niveaux d energie",
+            "electrons"
+          ],
+          "answer": 1,
+          "explain": "Les isotopes.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k8q3",
+          "type": "mcq",
+          "body": "La configuration electronique du chlore (Z = 17) est :",
+          "choices": [
+            "8, 8, 1",
+            "2, 7, 8",
+            "2, 8, 8",
+            "2, 8, 7"
+          ],
+          "answer": 3,
+          "explain": "La configuration electronique.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k8q4",
+          "type": "mcq",
+          "body": "Le sodium forme l ion Na+ en :",
+          "choices": [
+            "perdant un proton",
+            "gagnant un electron",
+            "gagnant un neutron",
+            "perdant un electron"
+          ],
+          "answer": 3,
+          "explain": "La formation des ions.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k8q5",
+          "type": "tf",
+          "body": "Les isotopes d un element ont des proprietes chimiques differentes.",
+          "answer": false,
+          "explain": "Les isotopes ont les memes proprietes chimiques car elles dependent des electrons.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k8q6",
+          "type": "tf",
+          "body": "Le nombre de masse A est la somme des protons et des neutrons.",
+          "answer": true,
+          "explain": "A = Z + N, donc N = A - Z.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k8q7",
+          "type": "written",
+          "body": "Calcule le nombre de neutrons du carbone 14 (Z = 6).",
+          "modelAnswer": "N = A - Z = 14 - 6 = 8 neutrons.",
+          "explain": "Calcul des neutrons.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k8q8",
+          "type": "written",
+          "body": "Ecris la configuration electronique du magnesium (Z = 12) et explique son comportement.",
+          "modelAnswer": "La configuration est 2, 8, 2; le magnesium a deux electrons de valence qu il perd pour former l ion Mg2+ et satisfaire la regle de l octet.",
+          "explain": "Configuration et octet.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-cf-k9-e421",
+      "lessonId": "eg-les-g11-cf-k9",
+      "topicId": "eg-top-g11-cf-c3",
+      "subjectId": "eg-subj-g11-chem-fr",
+      "title": "اختبار: La classification periodique moderne et les proprietes periodiques",
+      "questions": [
+        {
+          "id": "e421-k9q1",
+          "type": "mcq",
+          "body": "La classification moderne range les elements par :",
+          "choices": [
+            "abondance dans la nature",
+            "date de decouverte",
+            "numero atomique croissant",
+            "masse atomique croissante"
+          ],
+          "answer": 2,
+          "explain": "Le critere moderne.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k9q2",
+          "type": "mcq",
+          "body": "Les elements d un meme groupe ont le meme nombre :",
+          "choices": [
+            "de protons",
+            "d electrons de valence",
+            "de neutrons",
+            "de couches"
+          ],
+          "answer": 1,
+          "explain": "Les groupes.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k9q3",
+          "type": "mcq",
+          "body": "Les gaz nobles sont stables parce que :",
+          "choices": [
+            "ils sont rares",
+            "ils sont metalliques",
+            "leur couche externe est complete",
+            "ils sont legers"
+          ],
+          "answer": 2,
+          "explain": "Les gaz nobles.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k9q4",
+          "type": "mcq",
+          "body": "Dans une periode, de gauche a droite, le caractere metallique :",
+          "choices": [
+            "augmente",
+            "diminue",
+            "disparait",
+            "ne change pas"
+          ],
+          "answer": 1,
+          "explain": "Les tendances periodiques.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k9q5",
+          "type": "tf",
+          "body": "Dans un groupe, le caractere metallique augmente de haut en bas.",
+          "answer": true,
+          "explain": "L electron externe est plus loin du noyau et se perd plus facilement.",
+          "difficulty": 1
+        },
+        {
+          "id": "e421-k9q6",
+          "type": "tf",
+          "body": "Mendeleiev classait les elements par numero atomique croissant.",
+          "answer": false,
+          "explain": "Il utilisait la masse atomique; la classification moderne utilise le numero atomique.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k9q7",
+          "type": "written",
+          "body": "Situe l element de configuration 2, 8, 6 dans le tableau.",
+          "modelAnswer": "Il a trois couches, donc il est dans la periode 3, et six electrons de valence, donc il est dans le groupe 6; c est le soufre.",
+          "explain": "Situer un element.",
+          "difficulty": 2
+        },
+        {
+          "id": "e421-k9q8",
+          "type": "written",
+          "body": "Pourquoi le potassium est-il plus reactif que le sodium?",
+          "modelAnswer": "Parce qu ils sont dans le groupe 1 et que le potassium est plus bas dans le groupe; son electron externe est plus loin du noyau et se perd plus facilement.",
+          "explain": "La reactivite dans un groupe.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-cn-k7-e422",
+      "lessonId": "eg-les-g11-cn-k7",
+      "topicId": "eg-top-g11-cn-c1",
+      "subjectId": "eg-subj-g11-chem-en",
+      "title": "اختبار: The mole, molar volume and concentration calculations",
+      "questions": [
+        {
+          "id": "e422-k7q1",
+          "type": "mcq",
+          "body": "One mole contains :",
+          "choices": [
+            "10^23 atoms only",
+            "22.4 particles",
+            "6.02 x 10^23 particles",
+            "6.02 x 10^22 particles"
+          ],
+          "answer": 2,
+          "explain": "Avogadro number.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k7q2",
+          "type": "mcq",
+          "body": "The number of moles in 36 g of water (M = 18) is :",
+          "choices": [
+            "2 moles",
+            "1 mole",
+            "0.5 mole",
+            "18 moles"
+          ],
+          "answer": 0,
+          "explain": "n = m / M كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k7q3",
+          "type": "mcq",
+          "body": "One mole of gas occupies at standard conditions :",
+          "choices": [
+            "224 litres",
+            "24.2 litres",
+            "22.4 litres",
+            "2.24 litres"
+          ],
+          "answer": 2,
+          "explain": "Molar volume.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k7q4",
+          "type": "mcq",
+          "body": "In dilution, the conserved relation is :",
+          "choices": [
+            "C1 x C2 = V1 x V2",
+            "C1 x V1 = C2 x V2",
+            "C1 / V1 = C2 / V2",
+            "C1 + V1 = C2 + V2"
+          ],
+          "answer": 1,
+          "explain": "Dilution كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k7q5",
+          "type": "tf",
+          "body": "In C = n / V, the volume V is measured in millilitres.",
+          "answer": false,
+          "explain": "The volume must be in litres; convert millilitres to litres first.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k7q6",
+          "type": "tf",
+          "body": "The molar mass of H2O is 18 g/mol.",
+          "answer": true,
+          "explain": "M = 2 x 1 + 16 = 18 g/mol.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k7q7",
+          "type": "written",
+          "body": "Calculate the moles in 8 g of methane CH4 (M = 16 g/mol).",
+          "modelAnswer": "n = m / M = 8 / 16 = 0.5 mole.",
+          "explain": "Applying n = m / M.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k7q8",
+          "type": "written",
+          "body": "Explain the dilution relation with an example.",
+          "modelAnswer": "Dilution keeps the solute amount constant: C1 x V1 = C2 x V2; diluting 100 mL of a 2 M solution to 400 mL gives 2 x 100 / 400 = 0.5 M.",
+          "explain": "Dilution explained.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-cn-k8-e422",
+      "lessonId": "eg-les-g11-cn-k8",
+      "topicId": "eg-top-g11-cn-c2",
+      "subjectId": "eg-subj-g11-chem-en",
+      "title": "اختبار: Subatomic particles, isotopes and electron configuration",
+      "questions": [
+        {
+          "id": "e422-k8q1",
+          "type": "mcq",
+          "body": "The atomic number Z is the number of :",
+          "choices": [
+            "protons",
+            "neutrons",
+            "nuclear particles",
+            "nucleons"
+          ],
+          "answer": 0,
+          "explain": "The atomic number.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k8q2",
+          "type": "mcq",
+          "body": "Isotopes have the same number of protons but different numbers of :",
+          "choices": [
+            "energy levels",
+            "neutrons",
+            "electrons",
+            "charges"
+          ],
+          "answer": 1,
+          "explain": "Isotopes كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k8q3",
+          "type": "mcq",
+          "body": "The electron configuration of chlorine (Z = 17) is :",
+          "choices": [
+            "2, 7, 8",
+            "2, 8, 8",
+            "8, 8, 1",
+            "2, 8, 7"
+          ],
+          "answer": 3,
+          "explain": "Electron configuration.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k8q4",
+          "type": "mcq",
+          "body": "Sodium forms the Na+ ion by :",
+          "choices": [
+            "losing one proton",
+            "losing one electron",
+            "gaining one electron",
+            "gaining one neutron"
+          ],
+          "answer": 1,
+          "explain": "Ion formation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k8q5",
+          "type": "tf",
+          "body": "Isotopes of an element have different chemical properties.",
+          "answer": false,
+          "explain": "Isotopes share chemical properties because these depend on electrons.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k8q6",
+          "type": "tf",
+          "body": "The mass number A equals protons plus neutrons.",
+          "answer": true,
+          "explain": "A = Z + N, so N = A - Z.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k8q7",
+          "type": "written",
+          "body": "Calculate the neutrons in carbon-14 (Z = 6).",
+          "modelAnswer": "N = A - Z = 14 - 6 = 8 neutrons.",
+          "explain": "Counting neutrons.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k8q8",
+          "type": "written",
+          "body": "Write the configuration of magnesium (Z = 12) and explain its behaviour.",
+          "modelAnswer": "The configuration is 2, 8, 2; magnesium loses its two valence electrons to form Mg2+ and satisfy the octet rule.",
+          "explain": "Configuration and octet.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-cn-k9-e422",
+      "lessonId": "eg-les-g11-cn-k9",
+      "topicId": "eg-top-g11-cn-c3",
+      "subjectId": "eg-subj-g11-chem-en",
+      "title": "اختبار: Modern periodic classification and periodic properties",
+      "questions": [
+        {
+          "id": "e422-k9q1",
+          "type": "mcq",
+          "body": "Modern classification arranges elements by :",
+          "choices": [
+            "increasing atomic number",
+            "natural abundance",
+            "date of discovery",
+            "increasing atomic mass"
+          ],
+          "answer": 0,
+          "explain": "The modern basis.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k9q2",
+          "type": "mcq",
+          "body": "Elements of the same group share the same number of :",
+          "choices": [
+            "neutrons",
+            "protons",
+            "shells",
+            "valence electrons"
+          ],
+          "answer": 3,
+          "explain": "Groups كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k9q3",
+          "type": "mcq",
+          "body": "Noble gases are stable because :",
+          "choices": [
+            "they are light",
+            "they are metals",
+            "their outer shell is complete",
+            "they are rare"
+          ],
+          "answer": 2,
+          "explain": "Noble gases.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k9q4",
+          "type": "mcq",
+          "body": "Across a period from left to right, metallic character :",
+          "choices": [
+            "stays the same",
+            "disappears",
+            "increases",
+            "decreases"
+          ],
+          "answer": 3,
+          "explain": "Periodic trends.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k9q5",
+          "type": "tf",
+          "body": "Down a group, metallic character increases.",
+          "answer": true,
+          "explain": "The outer electron is farther from the nucleus and is lost more easily.",
+          "difficulty": 1
+        },
+        {
+          "id": "e422-k9q6",
+          "type": "tf",
+          "body": "Mendeleev classified elements by increasing atomic number.",
+          "answer": false,
+          "explain": "He used atomic mass; modern classification uses atomic number.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k9q7",
+          "type": "written",
+          "body": "Place the element with configuration 2, 8, 6 in the table.",
+          "modelAnswer": "It has three shells, so it is in period 3, and six valence electrons, so it is in group 6; it is sulfur.",
+          "explain": "Placing an element.",
+          "difficulty": 2
+        },
+        {
+          "id": "e422-k9q8",
+          "type": "written",
+          "body": "Why is potassium more reactive than sodium?",
+          "modelAnswer": "Both are in group 1 and potassium is lower in the group; its outer electron is farther from the nucleus and is lost more easily.",
+          "explain": "Reactivity in a group.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
