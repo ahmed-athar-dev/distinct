@@ -410110,6 +410110,1338 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-pharm-stockx-practice",
+      "lessonId": "les-stk-cov",
+      "topicId": "top-stk9-1",
+      "subjectId": "subj-pharm-stockx",
+      "title": "اختبار تدريبي شامل: المخزون وأيام التغطية: حساب إداري (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb954x01",
+          "type": "mcq",
+          "body": "رصيد 150 ووارد 20 ومنصرف 50:",
+          "choices": [
+            "170",
+            "220",
+            "120",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "150 + 20 − 50 = 120. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb954x02",
+          "type": "mcq",
+          "body": "رصيد 90 واستعمال 6 يومياً:",
+          "choices": [
+            "540",
+            "84",
+            "96",
+            "15"
+          ],
+          "answer": 3,
+          "explain": "90 ÷ 6 = 15 يوماً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb954x03",
+          "type": "mcq",
+          "body": "5 منتهية من 250:",
+          "choices": [
+            "5%",
+            "2%",
+            "0.5%",
+            "20%"
+          ],
+          "answer": 1,
+          "explain": "5 ÷ 250 = 0.02.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb954x04",
+          "type": "mcq",
+          "body": "رصيد 40 واستعمال 8:",
+          "choices": [
+            "48",
+            "32",
+            "5",
+            "320"
+          ],
+          "answer": 2,
+          "explain": "40 ÷ 8 = 5 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb954x05",
+          "type": "tf",
+          "body": "الوارد يزيد الرصيد والمنصرف ينقصه.",
+          "answer": true,
+          "explain": "قاعدة الجرد.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb954x06",
+          "type": "written",
+          "body": "اشرح أيام التغطية.",
+          "modelAnswer": "رصيد؛ قسمة؛ استعمال؛ يومي",
+          "explain": "نقسم الرصيد على الاستعمال اليومي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-dent-schx-practice",
+      "lessonId": "les-sch-slot",
+      "topicId": "top-sch9-1",
+      "subjectId": "subj-dent-schx",
+      "title": "اختبار تدريبي شامل: جدولة العيادة وإشغالها: حساب إداري (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb954x07",
+          "type": "mcq",
+          "body": "3 ساعات محجوزة من 4:",
+          "choices": [
+            "133%",
+            "75%",
+            "25%",
+            "34%"
+          ],
+          "answer": 1,
+          "explain": "3 ÷ 4 = 0.75. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb954x08",
+          "type": "mcq",
+          "body": "2 فائتان من 20:",
+          "choices": [
+            "20%",
+            "40%",
+            "10%",
+            "2%"
+          ],
+          "answer": 2,
+          "explain": "2 ÷ 20 = 0.1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb954x09",
+          "type": "mcq",
+          "body": "360 دقيقة ومدة 30:",
+          "choices": [
+            "330",
+            "6",
+            "390",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "360 ÷ 30 = 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb954x10",
+          "type": "mcq",
+          "body": "5 ساعات ومدة 20 دقيقة:",
+          "choices": [
+            "5",
+            "15",
+            "25",
+            "100"
+          ],
+          "answer": 1,
+          "explain": "300 ÷ 20 = 15.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb954x11",
+          "type": "tf",
+          "body": "زيادة مدة الموعد تقلل عدد المواعيد.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb954x12",
+          "type": "written",
+          "body": "اشرح نسبة الإشغال.",
+          "modelAnswer": "محجوز؛ متاح؛ قسمة؛ نسبة",
+          "explain": "نقسم المحجوز على المتاح ونضرب في 100.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-medlab-turnx-practice",
+      "lessonId": "les-trn-load",
+      "topicId": "top-trn9-1",
+      "subjectId": "subj-medlab-turnx",
+      "title": "اختبار تدريبي شامل: زمن الإنجاز وحجم العمل: حساب إداري (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb954x13",
+          "type": "mcq",
+          "body": "استلام 10:00 ونتيجة 10:50:",
+          "choices": [
+            "60 دقيقة",
+            "40 دقيقة",
+            "50 دقيقة",
+            "110 دقيقة"
+          ],
+          "answer": 2,
+          "explain": "من 10:00 إلى 10:50. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb954x14",
+          "type": "mcq",
+          "body": "متوسط 20 و40 و60:",
+          "choices": [
+            "120",
+            "60",
+            "20",
+            "40"
+          ],
+          "answer": 3,
+          "explain": "120 ÷ 3 = 40.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb954x15",
+          "type": "mcq",
+          "body": "60 عينة وثلاثة فنيين:",
+          "choices": [
+            "63",
+            "20",
+            "180",
+            "57"
+          ],
+          "answer": 1,
+          "explain": "60 ÷ 3 = 20.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb954x16",
+          "type": "mcq",
+          "body": "18 من 20 ضمن الزمن:",
+          "choices": [
+            "98%",
+            "18%",
+            "10%",
+            "90%"
+          ],
+          "answer": 3,
+          "explain": "18 ÷ 20 = 0.9.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb954x17",
+          "type": "tf",
+          "body": "زيادة عدد الفنيين تقلل حجم العمل لكل فني.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb954x18",
+          "type": "written",
+          "body": "اشرح زمن الإنجاز.",
+          "modelAnswer": "استلام؛ إصدار؛ طرح؛ دقائق",
+          "explain": "نطرح وقت الاستلام من وقت الإصدار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-edt-fps",
+      "lessonId": "les-edt-fps",
+      "topicId": "top-edt9-1",
+      "subjectId": "subj-media-editx",
+      "title": "اختبار: الإطارات في الثانية ومدة الفيديو",
+      "questions": [
+        {
+          "id": "qb955x11",
+          "type": "mcq",
+          "body": "عدد الإطارات =:",
+          "choices": [
+            "المعدل + الثواني",
+            "المعدل × الثواني",
+            "المعدل ÷ الثواني",
+            "الثواني فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb955x12",
+          "type": "mcq",
+          "body": "24 إطاراً في الثانية لمدة 5 ثوان:",
+          "choices": [
+            "29",
+            "4.8",
+            "120",
+            "19"
+          ],
+          "answer": 2,
+          "explain": "24 × 5 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb955x13",
+          "type": "mcq",
+          "body": "900 إطار بمعدل 30:",
+          "choices": [
+            "27000 ثانية",
+            "870 ثانية",
+            "3 ثوان",
+            "30 ثانية"
+          ],
+          "answer": 3,
+          "explain": "900 ÷ 30 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb955x14",
+          "type": "tf",
+          "body": "زيادة المعدل مع ثبات المدة تزيد عدد الإطارات.",
+          "answer": true,
+          "explain": "حاصل ضرب أكبر كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb955x15",
+          "type": "tf",
+          "body": "المدة تحسب بضرب الإطارات في المعدل.",
+          "answer": false,
+          "explain": "تحسب بالقسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb955x16",
+          "type": "mcq",
+          "body": "600 إطار بمعدل 24:",
+          "choices": [
+            "25 ثانية",
+            "14400 ثانية",
+            "576 ثانية",
+            "624 ثانية"
+          ],
+          "answer": 0,
+          "explain": "600 ÷ 24 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb955x17",
+          "type": "written",
+          "body": "اشرح حساب عدد الإطارات.",
+          "modelAnswer": "معدل؛ ثواني؛ ضرب؛ إطارات؛ 1500؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب المعدل في عدد الثواني.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-edt-clip",
+      "lessonId": "les-edt-clip",
+      "topicId": "top-edt9-1",
+      "subjectId": "subj-media-editx",
+      "title": "اختبار: مدة المقاطع وحجم الملف",
+      "questions": [
+        {
+          "id": "qb955x21",
+          "type": "mcq",
+          "body": "المدة الكلية =:",
+          "choices": [
+            "المجموع + التداخل",
+            "المجموع − التداخل",
+            "التداخل فقط",
+            "المجموع × التداخل"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb955x22",
+          "type": "mcq",
+          "body": "مقاطع 10 و15 و20 وانتقالان بثانية:",
+          "choices": [
+            "45",
+            "47",
+            "43",
+            "35"
+          ],
+          "answer": 2,
+          "explain": "45 − 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb955x23",
+          "type": "mcq",
+          "body": "16 ميغابت في الثانية لمدة 60 ثانية:",
+          "choices": [
+            "960",
+            "16",
+            "7.5",
+            "120"
+          ],
+          "answer": 3,
+          "explain": "16 × 60 ÷ 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb955x24",
+          "type": "tf",
+          "body": "القسمة على 8 تحول البت إلى بايت.",
+          "answer": true,
+          "explain": "ثمانية بتات لكل بايت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb955x25",
+          "type": "tf",
+          "body": "الانتقال يزيد المدة الكلية دائماً.",
+          "answer": false,
+          "explain": "يقللها عند التداخل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb955x26",
+          "type": "mcq",
+          "body": "4 ميغابت في الثانية لمدة 30 ثانية:",
+          "choices": [
+            "15",
+            "120",
+            "34",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "4 × 30 ÷ 8 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb955x27",
+          "type": "written",
+          "body": "اشرح تقدير حجم الملف.",
+          "modelAnswer": "معدل؛ ثواني؛ ضرب؛ 8؛ بايت؛ 10؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب المعدل في الثواني ونقسم على 8.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gbk-wavg",
+      "lessonId": "les-gbk-wavg",
+      "topicId": "top-gbk9-1",
+      "subjectId": "subj-edu-gbookx",
+      "title": "اختبار: المتوسط الموزون للدرجات",
+      "questions": [
+        {
+          "id": "qb956x11",
+          "type": "mcq",
+          "body": "المتوسط الموزون =:",
+          "choices": [
+            "مجموع الدرجات فقط",
+            "مجموع الدرجة × الوزن",
+            "مجموع الأوزان",
+            "الفرق بين الدرجات"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb956x12",
+          "type": "mcq",
+          "body": "70 و90 بوزنين 50%:",
+          "choices": [
+            "160",
+            "20",
+            "80",
+            "70"
+          ],
+          "answer": 2,
+          "explain": "35 + 45 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb956x13",
+          "type": "mcq",
+          "body": "60 بوزن 30% و100 بوزن 70%:",
+          "choices": [
+            "80",
+            "160",
+            "82",
+            "88"
+          ],
+          "answer": 3,
+          "explain": "18 + 70 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb956x14",
+          "type": "tf",
+          "body": "يجب أن يكون مجموع الأوزان 100%.",
+          "answer": true,
+          "explain": "ليكون المتوسط صحيحاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb956x15",
+          "type": "tf",
+          "body": "الدرجة ذات الوزن الأكبر تؤثر أقل.",
+          "answer": false,
+          "explain": "تؤثر أكثر كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb956x16",
+          "type": "mcq",
+          "body": "60 بوزن 50% و80 بوزن 25% و100 بوزن 25%:",
+          "choices": [
+            "75",
+            "80",
+            "240",
+            "70"
+          ],
+          "answer": 0,
+          "explain": "30 + 20 + 25 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb956x17",
+          "type": "written",
+          "body": "اشرح المتوسط الموزون.",
+          "modelAnswer": "وزن؛ ضرب؛ جمع؛ 100؛ 86؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب كل درجة في وزنها ثم نجمع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gbk-curve",
+      "lessonId": "les-gbk-curve",
+      "topicId": "top-gbk9-1",
+      "subjectId": "subj-edu-gbookx",
+      "title": "اختبار: المدى والمتوسط والوسيط",
+      "questions": [
+        {
+          "id": "qb956x21",
+          "type": "mcq",
+          "body": "المدى =:",
+          "choices": [
+            "الأكبر + الأصغر",
+            "الأكبر − الأصغر",
+            "المجموع ÷ العدد",
+            "القيمة الوسطى"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb956x22",
+          "type": "mcq",
+          "body": "متوسط 60 و70 و80 و90:",
+          "choices": [
+            "300",
+            "70",
+            "75",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "300 ÷ 4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb956x23",
+          "type": "mcq",
+          "body": "وسيط 5 و9 و7:",
+          "choices": [
+            "9",
+            "5",
+            "21",
+            "7"
+          ],
+          "answer": 3,
+          "explain": "بعد الترتيب 5 و7 و9.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb956x24",
+          "type": "tf",
+          "body": "الوسيط يؤخذ بعد ترتيب القيم.",
+          "answer": true,
+          "explain": "شرط حسابه كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb956x25",
+          "type": "tf",
+          "body": "وسيط 2 و4 و6 و8 يساوي 4.",
+          "answer": false,
+          "explain": "يساوي 5 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb956x26",
+          "type": "mcq",
+          "body": "متوسط 10 و20 و30:",
+          "choices": [
+            "20",
+            "60",
+            "10",
+            "30"
+          ],
+          "answer": 0,
+          "explain": "60 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb956x27",
+          "type": "written",
+          "body": "اشرح الفرق بين المتوسط والوسيط.",
+          "modelAnswer": "مجموع؛ عدد؛ ترتيب؛ وسطى؛ متوسط؛ وسيط؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "المتوسط مجموع على عدد والوسيط قيمة وسطى بعد الترتيب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gr-ratio",
+      "lessonId": "les-gr-ratio",
+      "topicId": "top-gr9-1",
+      "subjectId": "subj-eng-gearx",
+      "title": "اختبار: نسبة التروس والسرعة",
+      "questions": [
+        {
+          "id": "qb957x11",
+          "type": "mcq",
+          "body": "نسبة التروس =:",
+          "choices": [
+            "الدافع ÷ المدفوع",
+            "المدفوع ÷ الدافع",
+            "المدفوع + الدافع",
+            "المدفوع − الدافع"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb957x12",
+          "type": "mcq",
+          "body": "30 مدفوعاً و15 دافعاً:",
+          "choices": [
+            "45",
+            "0.5",
+            "2",
+            "15"
+          ],
+          "answer": 2,
+          "explain": "30 ÷ 15 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb957x13",
+          "type": "mcq",
+          "body": "سرعة دخل 1200 ونسبة 4:",
+          "choices": [
+            "4800",
+            "1196",
+            "1204",
+            "300"
+          ],
+          "answer": 3,
+          "explain": "1200 ÷ 4 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb957x14",
+          "type": "tf",
+          "body": "النسبة الأكبر من 1 تقلل السرعة وتزيد العزم مثالياً.",
+          "answer": true,
+          "explain": "مبدأ الحفظ كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb957x15",
+          "type": "tf",
+          "body": "النسبة الأكبر من 1 تزيد السرعة.",
+          "answer": false,
+          "explain": "تقللها كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb957x16",
+          "type": "mcq",
+          "body": "60 مدفوعاً و20 دافعاً:",
+          "choices": [
+            "3",
+            "80",
+            "40",
+            "0.33"
+          ],
+          "answer": 0,
+          "explain": "60 ÷ 20 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb957x17",
+          "type": "written",
+          "body": "اشرح نسبة التروس.",
+          "modelAnswer": "مدفوع؛ دافع؛ قسمة؛ سرعة؛ عزم؛ 4؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم أسنان المدفوع على الدافع ثم نقسم السرعة على النسبة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gr-train",
+      "lessonId": "les-gr-train",
+      "topicId": "top-gr9-1",
+      "subjectId": "subj-eng-gearx",
+      "title": "اختبار: قطار التروس والكفاءة",
+      "questions": [
+        {
+          "id": "qb957x21",
+          "type": "mcq",
+          "body": "نسبة القطار المركب =:",
+          "choices": [
+            "مجموع النسب",
+            "حاصل ضرب النسب",
+            "فرق النسب",
+            "أكبر نسبة"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb957x22",
+          "type": "mcq",
+          "body": "نسبتان 4 و2.5:",
+          "choices": [
+            "6.5",
+            "1.6",
+            "10",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "4 × 2.5 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb957x23",
+          "type": "mcq",
+          "body": "سرعة 1800 ونسبة 6:",
+          "choices": [
+            "10800",
+            "1794",
+            "3",
+            "300"
+          ],
+          "answer": 3,
+          "explain": "1800 ÷ 6 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb957x24",
+          "type": "tf",
+          "body": "الكفاءة تقلل العزم الفعلي عن المثالي.",
+          "answer": true,
+          "explain": "فاقد الاحتكاك كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb957x25",
+          "type": "tf",
+          "body": "تجمع نسب المراحل لإيجاد النسبة الكلية.",
+          "answer": false,
+          "explain": "تضرب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb957x26",
+          "type": "mcq",
+          "body": "نسب 2 و2 و3:",
+          "choices": [
+            "12",
+            "7",
+            "4",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "2 × 2 × 3 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb957x27",
+          "type": "written",
+          "body": "اشرح حساب قطار التروس.",
+          "modelAnswer": "ضرب؛ نسب؛ مراحل؛ كفاءة؛ عزم؛ 6؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب نسب المراحل ثم نطبق الكفاءة على العزم المثالي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-lmxx2-eff",
+      "lessonId": "les-lmxx2-eff",
+      "topicId": "top-lmnx-adv2",
+      "subjectId": "subj-lightcalc-bint",
+      "title": "اختبار: الكفاءة الضوئية للمصابيح",
+      "questions": [
+        {
+          "id": "lmxx2650-eff-1",
+          "type": "mcq",
+          "body": "800 ÷ 10 =",
+          "choices": [
+            "80",
+            "8000",
+            "810",
+            "0.0125"
+          ],
+          "answer": 0,
+          "explain": "الكفاءة الأولى.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-eff-2",
+          "type": "mcq",
+          "body": "1600 ÷ 16 =",
+          "choices": [
+            "1616",
+            "100",
+            "25600",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "الكفاءة الثانية.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-eff-3",
+          "type": "mcq",
+          "body": "المصباح الأكفأ هو:",
+          "choices": [
+            "الأقل واطًا فقط",
+            "الأكبر حجمًا",
+            "ذو اللومن/واط الأعلى",
+            "الأقدم"
+          ],
+          "answer": 2,
+          "explain": "ضوء أكثر بطاقة أقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-eff-4",
+          "type": "mcq",
+          "body": "نقرأ بيانات المصباح من:",
+          "choices": [
+            "الإعلان فقط",
+            "اللون",
+            "الاسم",
+            "العبوة"
+          ],
+          "answer": 3,
+          "explain": "معلومات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-eff-5",
+          "type": "mcq",
+          "body": "الكفاءة تساوي:",
+          "choices": [
+            "لومن ÷ واط",
+            "واط ÷ لومن",
+            "لومن × واط",
+            "واط - لومن"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-eff-6",
+          "type": "tf",
+          "body": "المصباح الأقل واطًا هو الأضعف دائمًا.",
+          "answer": false,
+          "explain": "الكفاءة تختلف.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-eff-7",
+          "type": "tf",
+          "body": "كفاءة أعلى تعني ضوءًا أكثر لكل واط.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-eff-8",
+          "type": "tf",
+          "body": "نقارن المصابيح بلومن/واط.",
+          "answer": true,
+          "explain": "مقياس عادل.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-eff-9",
+          "type": "tf",
+          "body": "الكفاءة = الواط ÷ اللومن.",
+          "answer": false,
+          "explain": "العكس. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-lmxx2-energy",
+      "lessonId": "les-lmxx2-energy",
+      "topicId": "top-lmnx-adv2",
+      "subjectId": "subj-lightcalc-bint",
+      "title": "اختبار: الطاقة المستهلكة وتوفيرها",
+      "questions": [
+        {
+          "id": "lmxx2650-energy-1",
+          "type": "mcq",
+          "body": "10 × 10 × 5 =",
+          "choices": [
+            "150",
+            "500",
+            "100",
+            "50"
+          ],
+          "answer": 1,
+          "explain": "واط ساعة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-energy-2",
+          "type": "mcq",
+          "body": "500 ÷ 1000 =",
+          "choices": [
+            "5",
+            "500",
+            "0.5",
+            "0.05"
+          ],
+          "answer": 2,
+          "explain": "كيلوواط ساعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-energy-3",
+          "type": "mcq",
+          "body": "0.5 × 30 =",
+          "choices": [
+            "30.5",
+            "1.5",
+            "150",
+            "15"
+          ],
+          "answer": 3,
+          "explain": "شهريًا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-energy-4",
+          "type": "mcq",
+          "body": "15 ÷ 2 =",
+          "choices": [
+            "7.5",
+            "17",
+            "30",
+            "1.5"
+          ],
+          "answer": 0,
+          "explain": "النصف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-energy-5",
+          "type": "mcq",
+          "body": "نوفر الطاقة بـ:",
+          "choices": [
+            "تشغيل الكل دائمًا",
+            "إطفاء غير اللازم",
+            "مصابيح أضعف كفاءة",
+            "تغطية النوافذ"
+          ],
+          "answer": 1,
+          "explain": "ترشيد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-energy-6",
+          "type": "tf",
+          "body": "الكيلوواط ساعة = 1000 واط ساعة.",
+          "answer": true,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-energy-7",
+          "type": "tf",
+          "body": "الطاقة = القدرة ÷ الزمن.",
+          "answer": false,
+          "explain": "القدرة × الزمن.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-energy-8",
+          "type": "tf",
+          "body": "ضوء النهار يقلل الحاجة للإضاءة.",
+          "answer": true,
+          "explain": "توفير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-energy-9",
+          "type": "tf",
+          "body": "نترك الأضواء مشتعلة دائمًا.",
+          "answer": false,
+          "explain": "هدر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-lmxx2-mf",
+      "lessonId": "les-lmxx2-mf",
+      "topicId": "top-lmnx-adv2",
+      "subjectId": "subj-lightcalc-bint",
+      "title": "اختبار: معامل الصيانة والإضاءة المحافظة",
+      "questions": [
+        {
+          "id": "lmxx2650-mf-1",
+          "type": "mcq",
+          "body": "300 × 0.8 =",
+          "choices": [
+            "300.8",
+            "375",
+            "240",
+            "24"
+          ],
+          "answer": 2,
+          "explain": "المحافظة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-mf-2",
+          "type": "mcq",
+          "body": "300 ÷ 0.8 =",
+          "choices": [
+            "240",
+            "240.8",
+            "3",
+            "375"
+          ],
+          "answer": 3,
+          "explain": "الابتدائية المطلوبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-mf-3",
+          "type": "mcq",
+          "body": "MF يكون:",
+          "choices": [
+            "أقل من 1",
+            "أكثر من 1",
+            "صفرًا",
+            "سالبًا"
+          ],
+          "answer": 0,
+          "explain": "نقص. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-mf-4",
+          "type": "mcq",
+          "body": "تراكم الأتربة:",
+          "choices": [
+            "يزيدها",
+            "يقلل الإضاءة",
+            "لا أثر",
+            "يلغي الصيانة"
+          ],
+          "answer": 1,
+          "explain": "نقص. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-mf-5",
+          "type": "mcq",
+          "body": "نحافظ على الإضاءة بـ:",
+          "choices": [
+            "الإهمال",
+            "تغطية الضوء",
+            "التنظيف والتبديل",
+            "الإطفاء"
+          ],
+          "answer": 2,
+          "explain": "صيانة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-mf-6",
+          "type": "tf",
+          "body": "الإضاءة تبقى ثابتة مدى الحياة.",
+          "answer": false,
+          "explain": "تقل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-mf-7",
+          "type": "tf",
+          "body": "المحافظة = الابتدائية × MF.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-mf-8",
+          "type": "tf",
+          "body": "نصمم ابتدائية أعلى من المطلوبة.",
+          "answer": true,
+          "explain": "تعويض النقص.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-mf-9",
+          "type": "tf",
+          "body": "MF يساوي 1.5.",
+          "answer": false,
+          "explain": "أقل من 1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-lmxx2-space",
+      "lessonId": "les-lmxx2-space",
+      "topicId": "top-lmnx-adv2",
+      "subjectId": "subj-lightcalc-bint",
+      "title": "اختبار: توزيع الوحدات والتجانس",
+      "questions": [
+        {
+          "id": "lmxx2650-space-1",
+          "type": "mcq",
+          "body": "6 ÷ 2 =",
+          "choices": [
+            "8",
+            "12",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "في الطول. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-space-2",
+          "type": "mcq",
+          "body": "4 ÷ 2 =",
+          "choices": [
+            "2",
+            "6",
+            "8",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "في العرض. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-space-3",
+          "type": "mcq",
+          "body": "3 × 2 =",
+          "choices": [
+            "5",
+            "6",
+            "32",
+            "1.5"
+          ],
+          "answer": 1,
+          "explain": "العدد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-space-4",
+          "type": "mcq",
+          "body": "التجانس يقلل:",
+          "choices": [
+            "الضوء كله",
+            "عدد الأبواب",
+            "الظلال القاسية",
+            "الارتفاع"
+          ],
+          "answer": 2,
+          "explain": "توزيع أفضل.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-space-5",
+          "type": "mcq",
+          "body": "نسبة المسافة تحددها:",
+          "choices": [
+            "الصدفة",
+            "اللون",
+            "الزبون فقط",
+            "بيانات المصنع"
+          ],
+          "answer": 3,
+          "explain": "مرجع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-space-6",
+          "type": "tf",
+          "body": "نركب كل الوحدات في زاوية واحدة.",
+          "answer": false,
+          "explain": "غير متجانس.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-space-7",
+          "type": "tf",
+          "body": "الصفوف المنتظمة تعطي تجانسًا.",
+          "answer": true,
+          "explain": "توزيع جيد.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-space-8",
+          "type": "tf",
+          "body": "عدد الوحدات = (ط÷م) × (ع÷م).",
+          "answer": true,
+          "explain": "ترتيب شبكي.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-space-9",
+          "type": "tf",
+          "body": "المسافة لا تؤثر في الإضاءة.",
+          "answer": false,
+          "explain": "تؤثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-lmxx2-cct",
+      "lessonId": "les-lmxx2-cct",
+      "topicId": "top-lmnx-adv2",
+      "subjectId": "subj-lightcalc-bint",
+      "title": "اختبار: درجة اللون والتوهج ومستوى الإضاءة",
+      "questions": [
+        {
+          "id": "lmxx2650-cct-1",
+          "type": "mcq",
+          "body": "500 ÷ 100 =",
+          "choices": [
+            "5",
+            "50",
+            "600",
+            "0.2"
+          ],
+          "answer": 0,
+          "explain": "النسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-cct-2",
+          "type": "mcq",
+          "body": "4 × 5 =",
+          "choices": [
+            "9",
+            "20",
+            "54",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "الوحدات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-cct-3",
+          "type": "mcq",
+          "body": "2700 كلفن ضوء:",
+          "choices": [
+            "بارد",
+            "محايد",
+            "دافئ",
+            "أزرق"
+          ],
+          "answer": 2,
+          "explain": "قيم صغيرة دافئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-cct-4",
+          "type": "mcq",
+          "body": "CRI أعلى يعني:",
+          "choices": [
+            "ألوانًا أسوأ",
+            "ضوءًا أضعف",
+            "توهجًا أكثر",
+            "ألوانًا أصدق"
+          ],
+          "answer": 3,
+          "explain": "تجسيد جيد.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-cct-5",
+          "type": "mcq",
+          "body": "نخفف التوهج بـ:",
+          "choices": [
+            "تغطية المصدر وتوجيهه",
+            "كشف المصدر",
+            "زيادة السطوع",
+            "تقليل النوافذ"
+          ],
+          "answer": 0,
+          "explain": "راحة العين.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-cct-6",
+          "type": "tf",
+          "body": "المكتب يحتاج إضاءة مثل الممر.",
+          "answer": false,
+          "explain": "مستويات مختلفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-cct-7",
+          "type": "tf",
+          "body": "CRI يقيس صدق الألوان.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-cct-8",
+          "type": "tf",
+          "body": "الكلفن الأقل أدفأ عمومًا.",
+          "answer": true,
+          "explain": "2700 دافئ.",
+          "difficulty": 1
+        },
+        {
+          "id": "lmxx2650-cct-9",
+          "type": "tf",
+          "body": "المستويات هنا من معيار رسمي.",
+          "answer": false,
+          "explain": "تدريبية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
