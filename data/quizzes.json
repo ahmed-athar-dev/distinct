@@ -416703,6 +416703,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-gitx2-stage",
+      "lessonId": "les-gitx2-stage",
+      "topicId": "top-git-adv2",
+      "subjectId": "subj-git-basics",
+      "title": "اختبار: منطقة التجهيز والإيداعات",
+      "questions": [
+        {
+          "id": "gitx2658-stage-1",
+          "type": "mcq",
+          "body": "5 - 3 =",
+          "choices": [
+            "2",
+            "8",
+            "15",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "غير مجهزة.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-stage-2",
+          "type": "mcq",
+          "body": "4 × 5 =",
+          "choices": [
+            "9",
+            "20",
+            "25",
+            "45"
+          ],
+          "answer": 1,
+          "explain": "إيداعات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-stage-3",
+          "type": "mcq",
+          "body": "الأمر الذي يجهز الملفات:",
+          "choices": [
+            "git log",
+            "git status",
+            "git add",
+            "git push"
+          ],
+          "answer": 2,
+          "explain": "تجهيز. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-stage-4",
+          "type": "mcq",
+          "body": "الأمر الذي يحفظ الإيداع:",
+          "choices": [
+            "git add",
+            "git diff",
+            "git clone",
+            "git commit"
+          ],
+          "answer": 3,
+          "explain": "حفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-stage-5",
+          "type": "mcq",
+          "body": "لعرض التاريخ:",
+          "choices": [
+            "git log",
+            "git add",
+            "git init",
+            "git rm"
+          ],
+          "answer": 0,
+          "explain": "سجل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-stage-6",
+          "type": "tf",
+          "body": "git add يجهز الملفات للإيداع.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-stage-7",
+          "type": "tf",
+          "body": "الإيداع يحفظ كل الملفات المعدلة تلقائيًا دون تجهيز.",
+          "answer": false,
+          "explain": "تجهز أولًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-stage-8",
+          "type": "tf",
+          "body": "رسالة الإيداع الواضحة مفيدة.",
+          "answer": true,
+          "explain": "مراجعة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-stage-9",
+          "type": "tf",
+          "body": "git status يحذف الملفات.",
+          "answer": false,
+          "explain": "يعرض الحالة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gitx2-branch",
+      "lessonId": "les-gitx2-branch",
+      "topicId": "top-git-adv2",
+      "subjectId": "subj-git-basics",
+      "title": "اختبار: الفروع وتشعب العمل",
+      "questions": [
+        {
+          "id": "gitx2658-branch-1",
+          "type": "mcq",
+          "body": "1 + 3 =",
+          "choices": [
+            "3",
+            "4",
+            "13",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "فروع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-branch-2",
+          "type": "mcq",
+          "body": "3 × 2 =",
+          "choices": [
+            "5",
+            "9",
+            "6",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "فروع ميزات.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-branch-3",
+          "type": "mcq",
+          "body": "الفرع الجديد يسمح بـ:",
+          "choices": [
+            "حذف المشروع",
+            "إغلاق الشبكة",
+            "مسح التاريخ",
+            "تجربة دون المساس بالرئيسي"
+          ],
+          "answer": 3,
+          "explain": "عزل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-branch-4",
+          "type": "mcq",
+          "body": "للانتقال بين الفروع:",
+          "choices": [
+            "git switch",
+            "git add",
+            "git log",
+            "git init"
+          ],
+          "answer": 0,
+          "explain": "أمر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-branch-5",
+          "type": "mcq",
+          "body": "الفرع في Git:",
+          "choices": [
+            "نسخة ثقيلة دائمًا",
+            "مؤشر خفيف",
+            "برنامج",
+            "قاعدة بيانات"
+          ],
+          "answer": 1,
+          "explain": "سريع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-branch-6",
+          "type": "tf",
+          "body": "الفروع تتيح العمل على ميزات متوازية.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-branch-7",
+          "type": "tf",
+          "body": "إنشاء فرع ينسخ المشروع كله ببطء.",
+          "answer": false,
+          "explain": "مؤشر خفيف.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-branch-8",
+          "type": "tf",
+          "body": "يستحسن فرع لكل ميزة.",
+          "answer": true,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-branch-9",
+          "type": "tf",
+          "body": "لا يمكن الانتقال بين الفروع.",
+          "answer": false,
+          "explain": "switch. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gitx2-merge",
+      "lessonId": "les-gitx2-merge",
+      "topicId": "top-git-adv2",
+      "subjectId": "subj-git-basics",
+      "title": "اختبار: الدمج وإعادة التأسيس",
+      "questions": [
+        {
+          "id": "gitx2658-merge-1",
+          "type": "mcq",
+          "body": "6 + 1 =",
+          "choices": [
+            "5",
+            "61",
+            "7",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "إيداعات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-merge-2",
+          "type": "mcq",
+          "body": "2 ÷ 12 ≈",
+          "choices": [
+            "2%",
+            "50%",
+            "83%",
+            "17%"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-merge-3",
+          "type": "mcq",
+          "body": "إعادة التأسيس تجعل التاريخ:",
+          "choices": [
+            "خطيًا",
+            "محذوفًا",
+            "مشفرًا",
+            "فارغًا"
+          ],
+          "answer": 0,
+          "explain": "ميزتها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-merge-4",
+          "type": "mcq",
+          "body": "عند تعديل نفس السطر في فرعين يحدث:",
+          "choices": [
+            "اتصال",
+            "تعارض",
+            "تحميل",
+            "طباعة"
+          ],
+          "answer": 1,
+          "explain": "مشكلة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-merge-5",
+          "type": "mcq",
+          "body": "لا نعيد تأسيس:",
+          "choices": [
+            "فرعنا المحلي",
+            "الملفات",
+            "إيداعات نشرها الآخرون",
+            "الصور"
+          ],
+          "answer": 2,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-merge-6",
+          "type": "tf",
+          "body": "الدمج يجمع عمل فرعين.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-merge-7",
+          "type": "tf",
+          "body": "يحل Git كل التعارضات دون تدخل.",
+          "answer": false,
+          "explain": "يحلها المطور.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-merge-8",
+          "type": "tf",
+          "body": "إعادة التأسيس تعيد كتابة التاريخ.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-merge-9",
+          "type": "tf",
+          "body": "الأفضل إعادة تأسيس إيداعات منشورة للجميع.",
+          "answer": false,
+          "explain": "يسبب مشكلات.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gitx2-remote",
+      "lessonId": "les-gitx2-remote",
+      "topicId": "top-git-adv2",
+      "subjectId": "subj-git-basics",
+      "title": "اختبار: المستودعات البعيدة: clone وpush وpull",
+      "questions": [
+        {
+          "id": "gitx2658-remote-1",
+          "type": "mcq",
+          "body": "20 - 17 =",
+          "choices": [
+            "37",
+            "1",
+            "17",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "فرق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-remote-2",
+          "type": "mcq",
+          "body": "5 × 3 =",
+          "choices": [
+            "15",
+            "8",
+            "53",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "مجموع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-remote-3",
+          "type": "mcq",
+          "body": "لنسخ مستودع بعيد:",
+          "choices": [
+            "git add",
+            "git clone",
+            "git status",
+            "git diff"
+          ],
+          "answer": 1,
+          "explain": "نسخ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-remote-4",
+          "type": "mcq",
+          "body": "لرفع الإيداعات:",
+          "choices": [
+            "git pull",
+            "git init",
+            "git push",
+            "git log"
+          ],
+          "answer": 2,
+          "explain": "رفع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-remote-5",
+          "type": "mcq",
+          "body": "اسم البعيد الافتراضي:",
+          "choices": [
+            "local",
+            "master-key",
+            "root",
+            "origin"
+          ],
+          "answer": 3,
+          "explain": "تسمية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-remote-6",
+          "type": "tf",
+          "body": "git clone ينسخ المستودع مع تاريخه.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-remote-7",
+          "type": "tf",
+          "body": "git push يجلب التغييرات.",
+          "answer": false,
+          "explain": "يرفعها؛ pull يجلب.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-remote-8",
+          "type": "tf",
+          "body": "طلب الدمج يتيح مراجعة الفريق.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-remote-9",
+          "type": "tf",
+          "body": "GitHub هو نفسه Git.",
+          "answer": false,
+          "explain": "Git أداة وGitHub خدمة استضافة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-gitx2-undo",
+      "lessonId": "les-gitx2-undo",
+      "topicId": "top-git-adv2",
+      "subjectId": "subj-git-basics",
+      "title": "اختبار: التراجع عن التغييرات",
+      "questions": [
+        {
+          "id": "gitx2658-undo-1",
+          "type": "mcq",
+          "body": "10 - 3 =",
+          "choices": [
+            "7",
+            "13",
+            "3",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "بعد reset.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-undo-2",
+          "type": "mcq",
+          "body": "10 + 1 =",
+          "choices": [
+            "9",
+            "11",
+            "10",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "بعد revert.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-undo-3",
+          "type": "mcq",
+          "body": "أمان للمشاركة:",
+          "choices": [
+            "git reset القوي",
+            "حذف المجلد",
+            "git revert",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "لا يغير التاريخ.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-undo-4",
+          "type": "mcq",
+          "body": "لاسترجاع إيداع ضاع:",
+          "choices": [
+            "git add",
+            "git push",
+            "git init",
+            "git reflog"
+          ],
+          "answer": 3,
+          "explain": "سجل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-undo-5",
+          "type": "mcq",
+          "body": "للتراجع عن تعديل غير مجهز:",
+          "choices": [
+            "git restore",
+            "git commit",
+            "git clone",
+            "git remote"
+          ],
+          "answer": 0,
+          "explain": "ملف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-undo-6",
+          "type": "tf",
+          "body": "git revert ينشئ إيداعًا جديدًا يعكس سابقه.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-undo-7",
+          "type": "tf",
+          "body": "git reset القوي آمن دائمًا على إيداعات منشورة.",
+          "answer": false,
+          "explain": "قد يسبب مشكلات.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-undo-8",
+          "type": "tf",
+          "body": "reflog يساعد على استرجاع ما ضاع.",
+          "answer": true,
+          "explain": "سجل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "gitx2658-undo-9",
+          "type": "tf",
+          "body": "لا تراجع في Git إطلاقًا.",
+          "answer": false,
+          "explain": "توجد أدوات.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
