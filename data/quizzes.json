@@ -466942,6 +466942,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-ctlx2-err",
+      "lessonId": "les-ctlx2-err",
+      "topicId": "top-ctl-adv2",
+      "subjectId": "subj-eng-control",
+      "title": "اختبار: الخطأ والتحكم التناسبي",
+      "questions": [
+        {
+          "id": "ctlx2720-err-1",
+          "type": "mcq",
+          "body": "r=100 وy=92، e =",
+          "choices": [
+            "8",
+            "192",
+            "−8",
+            "9.2"
+          ],
+          "answer": 0,
+          "explain": "100−92. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-err-2",
+          "type": "mcq",
+          "body": "Kp=2.5 وe=8، u =",
+          "choices": [
+            "3.2",
+            "20",
+            "10.5",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "2.5×8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-err-3",
+          "type": "mcq",
+          "body": "r=50 وy=55، e =",
+          "choices": [
+            "5",
+            "105",
+            "−5",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "50−55. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-err-4",
+          "type": "mcq",
+          "body": "u لـ e=−5 وKp=2.5:",
+          "choices": [
+            "12.5",
+            "−2",
+            "2",
+            "−12.5"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-err-5",
+          "type": "mcq",
+          "body": "Kp كبيرًا جدًا قد يسبب:",
+          "choices": [
+            "اهتزازًا",
+            "هدوءًا دائمًا",
+            "صفر خطأ",
+            "إيقاف النظام"
+          ],
+          "answer": 0,
+          "explain": "عدم استقرار.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-err-6",
+          "type": "tf",
+          "body": "الخطأ = المطلوب − المقاس.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-err-7",
+          "type": "tf",
+          "body": "الإشارة السالبة تزيد الخرج.",
+          "answer": false,
+          "explain": "تعاكس. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-err-8",
+          "type": "tf",
+          "body": "الحلقة المغلقة تستخدم القياس.",
+          "answer": true,
+          "explain": "تغذية راجعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-err-9",
+          "type": "tf",
+          "body": "Kp لا يؤثر في الاستجابة.",
+          "answer": false,
+          "explain": "يؤثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ctlx2-cl",
+      "lessonId": "les-ctlx2-cl",
+      "topicId": "top-ctl-adv2",
+      "subjectId": "subj-eng-control",
+      "title": "اختبار: كسب الحلقة المغلقة والخطأ المستقر",
+      "questions": [
+        {
+          "id": "ctlx2720-cl-1",
+          "type": "mcq",
+          "body": "KG=15، الكسب المغلق =",
+          "choices": [
+            "15",
+            "0.9375",
+            "1.0625",
+            "0.0625"
+          ],
+          "answer": 1,
+          "explain": "15÷16. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-cl-2",
+          "type": "mcq",
+          "body": "الخطأ المستقر للـ KG=15:",
+          "choices": [
+            "93.75%",
+            "15%",
+            "6.25%",
+            "1%"
+          ],
+          "answer": 2,
+          "explain": "1÷16. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-cl-3",
+          "type": "mcq",
+          "body": "K=19 وG=5، الكسب ≈",
+          "choices": [
+            "0.95",
+            "1.05",
+            "0.5",
+            "0.9896"
+          ],
+          "answer": 3,
+          "explain": "95÷96. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-cl-4",
+          "type": "mcq",
+          "body": "رفع K يجعل الخطأ:",
+          "choices": [
+            "أقل",
+            "أكبر",
+            "ثابتًا",
+            "لانهائيًا"
+          ],
+          "answer": 0,
+          "explain": "1÷(1+KG). وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-cl-5",
+          "type": "mcq",
+          "body": "الكسب الكبير قد يضر:",
+          "choices": [
+            "القياس",
+            "الاستقرار",
+            "الوزن",
+            "اللون"
+          ],
+          "answer": 1,
+          "explain": "اهتزاز. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-cl-6",
+          "type": "tf",
+          "body": "KG أكبر يعني خطأ مستقرًا أقل.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-cl-7",
+          "type": "tf",
+          "body": "الكسب المغلق قد يتجاوز 1 دائمًا.",
+          "answer": false,
+          "explain": "هنا أقل من 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-cl-8",
+          "type": "tf",
+          "body": "الخطأ المستقر يقاس بعد الانتقال.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-cl-9",
+          "type": "tf",
+          "body": "الاستقرار لا يتأثر بالكسب.",
+          "answer": false,
+          "explain": "يتأثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ctlx2-step",
+      "lessonId": "les-ctlx2-step",
+      "topicId": "top-ctl-adv2",
+      "subjectId": "subj-eng-control",
+      "title": "اختبار: استجابة الخطوة من الدرجة الأولى",
+      "questions": [
+        {
+          "id": "ctlx2720-step-1",
+          "type": "mcq",
+          "body": "t=2 وτ=2 وYf=10:",
+          "choices": [
+            "10",
+            "2",
+            "6.32",
+            "3.7"
+          ],
+          "answer": 2,
+          "explain": "63%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-step-2",
+          "type": "mcq",
+          "body": "t=4:",
+          "choices": [
+            "7",
+            "10",
+            "4",
+            "8.65"
+          ],
+          "answer": 3,
+          "explain": "1−e⁻². وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-step-3",
+          "type": "mcq",
+          "body": "t=6:",
+          "choices": [
+            "9.50",
+            "6",
+            "10",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "1−e⁻³. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-step-4",
+          "type": "mcq",
+          "body": "بعد τ يبلغ نحو:",
+          "choices": [
+            "37%",
+            "63%",
+            "100%",
+            "50%"
+          ],
+          "answer": 1,
+          "explain": "خاصية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-step-5",
+          "type": "mcq",
+          "body": "الاستجابة من الدرجة الأولى:",
+          "choices": [
+            "مع تجاوز كبير",
+            "تهتز",
+            "بلا تجاوز",
+            "لا تتغير"
+          ],
+          "answer": 2,
+          "explain": "أسية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-step-6",
+          "type": "tf",
+          "body": "τ أصغر يعني استجابة أسرع.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-step-7",
+          "type": "tf",
+          "body": "تصل Yf فورًا.",
+          "answer": false,
+          "explain": "تدريجيًا. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-step-8",
+          "type": "tf",
+          "body": "بعد 3τ نحو 95%.",
+          "answer": true,
+          "explain": "9.50÷10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-step-9",
+          "type": "tf",
+          "body": "y يقترب من Yf سالبًا.",
+          "answer": false,
+          "explain": "يقترب موجبًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ctlx2-int",
+      "lessonId": "les-ctlx2-int",
+      "topicId": "top-ctl-adv2",
+      "subjectId": "subj-eng-control",
+      "title": "اختبار: الحد التكاملي وإزالة الخطأ",
+      "questions": [
+        {
+          "id": "ctlx2720-int-1",
+          "type": "mcq",
+          "body": "e=2 وKi=0.5 لمدة 4 ثوان:",
+          "choices": [
+            "1",
+            "8",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-int-2",
+          "type": "mcq",
+          "body": "e=1.5 وKi=2 لمدة 3 ثوان:",
+          "choices": [
+            "9",
+            "3",
+            "4.5",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "2×1.5×3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-int-3",
+          "type": "mcq",
+          "body": "التكامل يزيل:",
+          "choices": [
+            "الضوضاء فقط",
+            "الخطأ المستقر",
+            "المرجع",
+            "النظام"
+          ],
+          "answer": 1,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-int-4",
+          "type": "mcq",
+          "body": "استمرار الخطأ يجعل uI:",
+          "choices": [
+            "يقل",
+            "ثابتًا",
+            "يزداد",
+            "صفرًا"
+          ],
+          "answer": 2,
+          "explain": "يتراكم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-int-5",
+          "type": "mcq",
+          "body": "تراكم زائد قد يسبب:",
+          "choices": [
+            "هدوءًا",
+            "نقصًا",
+            "إيقافًا",
+            "تجاوزًا"
+          ],
+          "answer": 3,
+          "explain": "تحذير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-int-6",
+          "type": "tf",
+          "body": "الحد التكاملي يزيل الخطأ المستقر.",
+          "answer": true,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-int-7",
+          "type": "tf",
+          "body": "Ki لا يؤثر على الاستجابة.",
+          "answer": false,
+          "explain": "يؤثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-int-8",
+          "type": "tf",
+          "body": "التراكم قد يسبب تجاوزًا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-int-9",
+          "type": "tf",
+          "body": "التكامل يتجاهل الزمن.",
+          "answer": false,
+          "explain": "يعتمد عليه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ctlx2-set",
+      "lessonId": "les-ctlx2-set",
+      "topicId": "top-ctl-adv2",
+      "subjectId": "subj-eng-control",
+      "title": "اختبار: زمن الاستقرار والسلامة",
+      "questions": [
+        {
+          "id": "ctlx2720-set-1",
+          "type": "mcq",
+          "body": "τ=2، زمن الاستقرار =",
+          "choices": [
+            "8 s",
+            "2 s",
+            "4.4 s",
+            "0.5 s"
+          ],
+          "answer": 0,
+          "explain": "4τ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-set-2",
+          "type": "mcq",
+          "body": "τ=2، زمن الصعود =",
+          "choices": [
+            "8 s",
+            "4.4 s",
+            "2 s",
+            "0.9 s"
+          ],
+          "answer": 1,
+          "explain": "2.2τ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-set-3",
+          "type": "mcq",
+          "body": "τ=0.5، الاستقرار =",
+          "choices": [
+            "0.5 s",
+            "8 s",
+            "2 s",
+            "1.1 s"
+          ],
+          "answer": 2,
+          "explain": "4×0.5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-set-4",
+          "type": "mcq",
+          "body": "الأنظمة الحساسة تحتاج:",
+          "choices": [
+            "لا شيء",
+            "تخمينًا",
+            "إلغاء الحماية",
+            "حماية مستقلة ومراجعة"
+          ],
+          "answer": 3,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-set-5",
+          "type": "mcq",
+          "body": "Ts تقريبًا =",
+          "choices": [
+            "4τ",
+            "τ÷4",
+            "2τ",
+            "τ²"
+          ],
+          "answer": 0,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-set-6",
+          "type": "tf",
+          "body": "τ أصغر يعني استقرارًا أسرع.",
+          "answer": true,
+          "explain": "Ts∝τ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-set-7",
+          "type": "tf",
+          "body": "الحماية يمكن إلغاؤها لتسريع التحكم.",
+          "answer": false,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-set-8",
+          "type": "tf",
+          "body": "زمن الصعود نحو 2.2τ.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctlx2720-set-9",
+          "type": "tf",
+          "body": "الأرقام نهائية للتصميم الصناعي.",
+          "answer": false,
+          "explain": "توضيحية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
