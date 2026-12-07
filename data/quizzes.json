@@ -392239,6 +392239,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-cldx2-virtual",
+      "lessonId": "les-cldx2-virtual",
+      "topicId": "top-cld-adv2",
+      "subjectId": "subj-cs-cloud",
+      "title": "اختبار: المحاكاة الافتراضية والحاويات",
+      "questions": [
+        {
+          "id": "cldx2626-virtual-1",
+          "type": "mcq",
+          "body": "الحاويات تشارك:",
+          "choices": [
+            "نواة النظام",
+            "الأجهزة فقط",
+            "كل شيء",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-virtual-2",
+          "type": "mcq",
+          "body": "المشرف يدير:",
+          "choices": [
+            "الحاويات فقط",
+            "الآلات الافتراضية",
+            "الطابعات",
+            "الشبكة الخارجية"
+          ],
+          "answer": 1,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-virtual-3",
+          "type": "mcq",
+          "body": "العزل الأقوى في:",
+          "choices": [
+            "الحاويات دائمًا",
+            "لا فرق",
+            "الآلات الافتراضية",
+            "لا يوجد"
+          ],
+          "answer": 2,
+          "explain": "نظام تشغيل مستقل.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-virtual-4",
+          "type": "mcq",
+          "body": "الأخف بدءًا:",
+          "choices": [
+            "الآلات الافتراضية",
+            "الخوادم",
+            "الأقراص",
+            "الحاويات"
+          ],
+          "answer": 3,
+          "explain": "كفاءة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-virtual-5",
+          "type": "mcq",
+          "body": "خادم يشغل 4 آلات بذاكرة 8 غيغا لكل منها:",
+          "choices": [
+            "32 غيغا",
+            "12 غيغا",
+            "2 غيغا",
+            "48 غيغا"
+          ],
+          "answer": 0,
+          "explain": "4×8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-virtual-6",
+          "type": "tf",
+          "body": "الحاويات أخف من الآلات الافتراضية.",
+          "answer": true,
+          "explain": "نعم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-virtual-7",
+          "type": "tf",
+          "body": "الحاويات لها نواة نظام مستقلة لكل حاوية.",
+          "answer": false,
+          "explain": "تشارك النواة.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-virtual-8",
+          "type": "tf",
+          "body": "المشرف ينشئ الآلات الافتراضية.",
+          "answer": true,
+          "explain": "وظيفته. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-virtual-9",
+          "type": "tf",
+          "body": "لا فرق بينهما.",
+          "answer": false,
+          "explain": "مختلفان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cldx2-storage",
+      "lessonId": "les-cldx2-storage",
+      "topicId": "top-cld-adv2",
+      "subjectId": "subj-cs-cloud",
+      "title": "اختبار: التخزين السحابي وأنواعه",
+      "questions": [
+        {
+          "id": "cldx2626-storage-1",
+          "type": "mcq",
+          "body": "500 × 0.02 =",
+          "choices": [
+            "520",
+            "10",
+            "25",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "تكلفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-storage-2",
+          "type": "mcq",
+          "body": "الأنسب للنسخ الاحتياطي الضخم:",
+          "choices": [
+            "الكتل فقط",
+            "لا أحد",
+            "الكائنات",
+            "الشاشة"
+          ],
+          "answer": 2,
+          "explain": "اقتصادي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-storage-3",
+          "type": "mcq",
+          "body": "البيانات الباردة:",
+          "choices": [
+            "كثيرة الوصول",
+            "محذوفة",
+            "مفتوحة",
+            "نادرة الوصول"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-storage-4",
+          "type": "mcq",
+          "body": "نحمي البيانات بـ:",
+          "choices": [
+            "التشفير والصلاحيات",
+            "اللون",
+            "الصدفة",
+            "النسيان"
+          ],
+          "answer": 0,
+          "explain": "أمن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-storage-5",
+          "type": "mcq",
+          "body": "التكرار يوفر:",
+          "choices": [
+            "الضعف",
+            "الحماية والتوافر",
+            "البطء",
+            "الفوضى"
+          ],
+          "answer": 1,
+          "explain": "نسخ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-storage-6",
+          "type": "tf",
+          "body": "تخزين الكائنات يناسب البيانات الضخمة.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-storage-7",
+          "type": "tf",
+          "body": "البيانات الباردة تحتاج أغلى تخزين.",
+          "answer": false,
+          "explain": "أرخص. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-storage-8",
+          "type": "tf",
+          "body": "التشفير جزء من الأمن.",
+          "answer": true,
+          "explain": "نعم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-storage-9",
+          "type": "tf",
+          "body": "لا حاجة للصلاحيات.",
+          "answer": false,
+          "explain": "مهمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cldx2-security",
+      "lessonId": "les-cldx2-security",
+      "topicId": "top-cld-adv2",
+      "subjectId": "subj-cs-cloud",
+      "title": "اختبار: أمن السحابة والمسؤولية المشتركة",
+      "questions": [
+        {
+          "id": "cldx2626-security-1",
+          "type": "mcq",
+          "body": "أقل صلاحية تعني:",
+          "choices": [
+            "أعلى صلاحية",
+            "لا صلاحية",
+            "الحد الأدنى للوصول",
+            "صلاحية للجميع"
+          ],
+          "answer": 2,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-security-2",
+          "type": "mcq",
+          "body": "يحمي العميل في السحابة:",
+          "choices": [
+            "الأجهزة المادية للمزود",
+            "المبنى",
+            "الكهرباء",
+            "بياناته وإعداداته"
+          ],
+          "answer": 3,
+          "explain": "مسؤولية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-security-3",
+          "type": "mcq",
+          "body": "التحقق الثنائي يضيف:",
+          "choices": [
+            "خطوة إثبات",
+            "كلمة أبسط",
+            "فتحًا",
+            "حذفًا"
+          ],
+          "answer": 0,
+          "explain": "أمن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-security-4",
+          "type": "mcq",
+          "body": "سبب شائع للتسريب:",
+          "choices": [
+            "الحظ",
+            "خطأ إعداد",
+            "الطقس",
+            "اللون"
+          ],
+          "answer": 1,
+          "explain": "إهمال. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-security-5",
+          "type": "mcq",
+          "body": "نراقب:",
+          "choices": [
+            "الأحلام",
+            "الألوان",
+            "السجلات",
+            "الزمن فقط"
+          ],
+          "answer": 2,
+          "explain": "اكتشاف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-security-6",
+          "type": "tf",
+          "body": "المسؤولية في السحابة مشتركة.",
+          "answer": true,
+          "explain": "نعم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-security-7",
+          "type": "tf",
+          "body": "المزود يحمي كل بيانات العميل وحده.",
+          "answer": false,
+          "explain": "مشتركة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-security-8",
+          "type": "tf",
+          "body": "أقل صلاحية تقلل المخاطر.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-security-9",
+          "type": "tf",
+          "body": "التخزين المفتوح آمن دائمًا.",
+          "answer": false,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cldx2-cost",
+      "lessonId": "les-cldx2-cost",
+      "topicId": "top-cld-adv2",
+      "subjectId": "subj-cs-cloud",
+      "title": "اختبار: تكلفة السحابة وإدارة الموارد",
+      "questions": [
+        {
+          "id": "cldx2626-cost-1",
+          "type": "mcq",
+          "body": "0.10 × 100 =",
+          "choices": [
+            "100.1",
+            "1",
+            "0.1",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "تكلفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-cost-2",
+          "type": "mcq",
+          "body": "0.10 × 50 =",
+          "choices": [
+            "5",
+            "50",
+            "10",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "توفير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-cost-3",
+          "type": "mcq",
+          "body": "نخفض التكلفة بـ:",
+          "choices": [
+            "تركه يعمل",
+            "إيقاف غير المستعمل",
+            "زيادة الحجم دائمًا",
+            "لا مراقبة"
+          ],
+          "answer": 1,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-cost-4",
+          "type": "mcq",
+          "body": "الحجز طويل الأجل يعطي:",
+          "choices": [
+            "غرامة دائمًا",
+            "لا أثر",
+            "خصمًا",
+            "إلغاء"
+          ],
+          "answer": 2,
+          "explain": "اتفاق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-cost-5",
+          "type": "mcq",
+          "body": "نراقب الفواتير بـ:",
+          "choices": [
+            "تخمين",
+            "الصدفة",
+            "لا شيء",
+            "تنبيهات وميزانيات"
+          ],
+          "answer": 3,
+          "explain": "تحكم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-cost-6",
+          "type": "tf",
+          "body": "التسعير غالبًا بحسب الاستعمال.",
+          "answer": true,
+          "explain": "نعم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-cost-7",
+          "type": "tf",
+          "body": "الموارد المتوقفة تكلف مثل العاملة دائمًا.",
+          "answer": false,
+          "explain": "قد تتوقف التكلفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-cost-8",
+          "type": "tf",
+          "body": "الميزانيات تساعد على ضبط الإنفاق.",
+          "answer": true,
+          "explain": "نعم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-cost-9",
+          "type": "tf",
+          "body": "السحابة أرخص دائمًا من المحلي.",
+          "answer": false,
+          "explain": "يختلف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cldx2-migration",
+      "lessonId": "les-cldx2-migration",
+      "topicId": "top-cld-adv2",
+      "subjectId": "subj-cs-cloud",
+      "title": "اختبار: الانتقال إلى السحابة وإدارة المخاطر",
+      "questions": [
+        {
+          "id": "cldx2626-migration-1",
+          "type": "mcq",
+          "body": "1 من 10 =",
+          "choices": [
+            "10%",
+            "1%",
+            "100%",
+            "0.1%"
+          ],
+          "answer": 0,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-migration-2",
+          "type": "mcq",
+          "body": "نبدأ الانتقال بـ:",
+          "choices": [
+            "نقل كل شيء",
+            "تقييم وتجربة صغيرة",
+            "الإغلاق",
+            "حذف القديم"
+          ],
+          "answer": 1,
+          "explain": "حذر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-migration-3",
+          "type": "mcq",
+          "body": "خطة التراجع تفيد عند:",
+          "choices": [
+            "النجاح فقط",
+            "لا فائدة",
+            "الفشل",
+            "التوثيق"
+          ],
+          "answer": 2,
+          "explain": "أمان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-migration-4",
+          "type": "mcq",
+          "body": "نراعي:",
+          "choices": [
+            "اللون",
+            "الاسم",
+            "الحظ",
+            "سيادة البيانات والقوانين"
+          ],
+          "answer": 3,
+          "explain": "امتثال. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-migration-5",
+          "type": "mcq",
+          "body": "ندرب:",
+          "choices": [
+            "الفريق",
+            "الجدار",
+            "الباب",
+            "لا أحد"
+          ],
+          "answer": 0,
+          "explain": "جاهزية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-migration-6",
+          "type": "tf",
+          "body": "نجرب الانتقال على جزء صغير أولًا.",
+          "answer": true,
+          "explain": "نعم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-migration-7",
+          "type": "tf",
+          "body": "ننتقل دفعة واحدة بلا اختبار.",
+          "answer": false,
+          "explain": "مخاطرة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-migration-8",
+          "type": "tf",
+          "body": "خطة التراجع مهمة.",
+          "answer": true,
+          "explain": "أمان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cldx2626-migration-9",
+          "type": "tf",
+          "body": "لا نراعي القوانين.",
+          "answer": false,
+          "explain": "نراعيها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
