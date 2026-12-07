@@ -463390,6 +463390,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-trfx2-v",
+      "lessonId": "les-trfx2-v",
+      "topicId": "top-trf-adv2",
+      "subjectId": "subj-eng-transformer",
+      "title": "اختبار: نسبة الجهد وعدد اللفات",
+      "questions": [
+        {
+          "id": "trfx2715-v-1",
+          "type": "mcq",
+          "body": "V1=220 وN1=1100 وN2=110، V2 =",
+          "choices": [
+            "22 V",
+            "2200 V",
+            "110 V",
+            "1100 V"
+          ],
+          "answer": 0,
+          "explain": "220×0.1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-v-2",
+          "type": "mcq",
+          "body": "V1=240 وN1=1200 وN2=300، V2 =",
+          "choices": [
+            "960 V",
+            "60 V",
+            "300 V",
+            "24 V"
+          ],
+          "answer": 1,
+          "explain": "240×0.25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-v-3",
+          "type": "mcq",
+          "body": "المحول الخافض ثانويه لفاته:",
+          "choices": [
+            "أكثر",
+            "متساوية",
+            "أقل",
+            "صفر"
+          ],
+          "answer": 2,
+          "explain": "N2<N1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-v-4",
+          "type": "mcq",
+          "body": "يعمل المحول بالتيار:",
+          "choices": [
+            "المستمر فقط",
+            "لا يعمل",
+            "الساكن",
+            "المتناوب"
+          ],
+          "answer": 3,
+          "explain": "تغير الفيض.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-v-5",
+          "type": "mcq",
+          "body": "V2÷V1 =",
+          "choices": [
+            "N2÷N1",
+            "N1÷N2",
+            "N1×N2",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-v-6",
+          "type": "tf",
+          "body": "زيادة لفات الثانوي تزيد جهد الخرج.",
+          "answer": true,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-v-7",
+          "type": "tf",
+          "body": "المحول يرفع جهد البطارية المستمر.",
+          "answer": false,
+          "explain": "يحتاج متناوبًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-v-8",
+          "type": "tf",
+          "body": "الخافض لفاته أقل في الثانوي.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-v-9",
+          "type": "tf",
+          "body": "الجهد لا يرتبط بعدد اللفات.",
+          "answer": false,
+          "explain": "يرتبط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-trfx2-i",
+      "lessonId": "les-trfx2-i",
+      "topicId": "top-trf-adv2",
+      "subjectId": "subj-eng-transformer",
+      "title": "اختبار: نسبة التيار وحفظ القدرة",
+      "questions": [
+        {
+          "id": "trfx2715-i-1",
+          "type": "mcq",
+          "body": "V1=220 وI1=0.5 وV2=22، I2 =",
+          "choices": [
+            "0.05 A",
+            "5 A",
+            "50 A",
+            "0.5 A"
+          ],
+          "answer": 1,
+          "explain": "110÷22. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-i-2",
+          "type": "mcq",
+          "body": "V1=240 وI1=2 وV2=60، I2 =",
+          "choices": [
+            "0.5 A",
+            "2 A",
+            "8 A",
+            "32 A"
+          ],
+          "answer": 2,
+          "explain": "480÷60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-i-3",
+          "type": "mcq",
+          "body": "الخافض يعطي تيارًا:",
+          "choices": [
+            "أقل",
+            "مساويًا",
+            "صفرًا",
+            "أكبر"
+          ],
+          "answer": 3,
+          "explain": "حفظ القدرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-i-4",
+          "type": "mcq",
+          "body": "قدرة الدخل المثالية:",
+          "choices": [
+            "تساوي الخرج",
+            "أكبر",
+            "أصغر",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "مثالي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-i-5",
+          "type": "mcq",
+          "body": "I2 =",
+          "choices": [
+            "V2I1÷V1",
+            "V1I1÷V2",
+            "V1+I1",
+            "I1÷V1"
+          ],
+          "answer": 1,
+          "explain": "من الحفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-i-6",
+          "type": "tf",
+          "body": "جهد أقل في الثانوي يعني تيارًا أكبر.",
+          "answer": true,
+          "explain": "حفظ القدرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-i-7",
+          "type": "tf",
+          "body": "المحول يضخم القدرة.",
+          "answer": false,
+          "explain": "لا يضخمها.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-i-8",
+          "type": "tf",
+          "body": "V1I1=V2I2 للمثالي.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-i-9",
+          "type": "tf",
+          "body": "التيار لا يتأثر بالجهد.",
+          "answer": false,
+          "explain": "يتأثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-trfx2-eff",
+      "lessonId": "les-trfx2-eff",
+      "topicId": "top-trf-adv2",
+      "subjectId": "subj-eng-transformer",
+      "title": "اختبار: الكفاءة والفقد",
+      "questions": [
+        {
+          "id": "trfx2715-eff-1",
+          "type": "mcq",
+          "body": "Pin=1000 وPout=950:",
+          "choices": [
+            "5%",
+            "105%",
+            "95%",
+            "50%"
+          ],
+          "answer": 2,
+          "explain": "950÷1000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-eff-2",
+          "type": "mcq",
+          "body": "الفقد في المثال السابق:",
+          "choices": [
+            "950 W",
+            "1000 W",
+            "5 W",
+            "50 W"
+          ],
+          "answer": 3,
+          "explain": "1000−950. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-eff-3",
+          "type": "mcq",
+          "body": "Pout=400 وη=0.8، Pin =",
+          "choices": [
+            "500 W",
+            "320 W",
+            "400 W",
+            "800 W"
+          ],
+          "answer": 0,
+          "explain": "400÷0.8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-eff-4",
+          "type": "mcq",
+          "body": "يتحول الفقد إلى:",
+          "choices": [
+            "ضوء فقط",
+            "حرارة",
+            "كتلة",
+            "جهد"
+          ],
+          "answer": 1,
+          "explain": "تسخين. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-eff-5",
+          "type": "mcq",
+          "body": "كفاءة المحول الحقيقي:",
+          "choices": [
+            "100%",
+            "أكثر من 100%",
+            "أقل من 100%",
+            "صفر"
+          ],
+          "answer": 2,
+          "explain": "فقد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-eff-6",
+          "type": "tf",
+          "body": "الكفاءة = الخرج ÷ الدخل.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-eff-7",
+          "type": "tf",
+          "body": "الكفاءة قد تتجاوز 100%.",
+          "answer": false,
+          "explain": "مستحيل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-eff-8",
+          "type": "tf",
+          "body": "الفقد يسخن المحول.",
+          "answer": true,
+          "explain": "حرارة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-eff-9",
+          "type": "tf",
+          "body": "الدخل أقل من الخرج.",
+          "answer": false,
+          "explain": "أكبر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-trfx2-loss",
+      "lessonId": "les-trfx2-loss",
+      "topicId": "top-trf-adv2",
+      "subjectId": "subj-eng-transformer",
+      "title": "اختبار: فقد النحاس وفقد الحديد",
+      "questions": [
+        {
+          "id": "trfx2715-loss-1",
+          "type": "mcq",
+          "body": "I=5 وR=0.2، فقد النحاس =",
+          "choices": [
+            "25 W",
+            "1 W",
+            "10 W",
+            "5 W"
+          ],
+          "answer": 3,
+          "explain": "I² R = 25×0.2 = 5 واط.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-loss-2",
+          "type": "mcq",
+          "body": "الفقد الكلي لـ 5 W نحاس و30 W حديد:",
+          "choices": [
+            "35 W",
+            "150 W",
+            "25 W",
+            "5 W"
+          ],
+          "answer": 0,
+          "explain": "5+30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-loss-3",
+          "type": "mcq",
+          "body": "I=10 وR=0.2، فقد النحاس =",
+          "choices": [
+            "2 W",
+            "20 W",
+            "200 W",
+            "0.2 W"
+          ],
+          "answer": 1,
+          "explain": "100×0.2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-loss-4",
+          "type": "mcq",
+          "body": "فقد الحديد:",
+          "choices": [
+            "يتبع I²",
+            "صفر",
+            "ثابت تقريبًا",
+            "يزداد بالحمل"
+          ],
+          "answer": 2,
+          "explain": "خاصية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-loss-5",
+          "type": "mcq",
+          "body": "فقد النحاس يتناسب مع:",
+          "choices": [
+            "الجهد فقط",
+            "الكتلة",
+            "اللون",
+            "مربع التيار"
+          ],
+          "answer": 3,
+          "explain": "I². وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-loss-6",
+          "type": "tf",
+          "body": "مضاعفة التيار تضاعف فقد النحاس أربع مرات.",
+          "answer": true,
+          "explain": "I². وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-loss-7",
+          "type": "tf",
+          "body": "فقد الحديد يتبع الحمل تمامًا.",
+          "answer": false,
+          "explain": "ثابت. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-loss-8",
+          "type": "tf",
+          "body": "الفقد الكلي مجموع الفقدين.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-loss-9",
+          "type": "tf",
+          "body": "الفقد يزيد الكفاءة.",
+          "answer": false,
+          "explain": "يقللها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-trfx2-rate",
+      "lessonId": "les-trfx2-rate",
+      "topicId": "top-trf-adv2",
+      "subjectId": "subj-eng-transformer",
+      "title": "اختبار: قدرة المحول kVA والسلامة",
+      "questions": [
+        {
+          "id": "trfx2715-rate-1",
+          "type": "mcq",
+          "body": "5 kVA عند 230 V:",
+          "choices": [
+            "21.7 A",
+            "1150 A",
+            "46 A",
+            "2.17 A"
+          ],
+          "answer": 0,
+          "explain": "5000÷230. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-rate-2",
+          "type": "mcq",
+          "body": "2 kVA عند 100 V:",
+          "choices": [
+            "200 A",
+            "20 A",
+            "0.02 A",
+            "2 A"
+          ],
+          "answer": 1,
+          "explain": "2000÷100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-rate-3",
+          "type": "mcq",
+          "body": "الحمل الزائد:",
+          "choices": [
+            "يحسن الكفاءة",
+            "لا أثر",
+            "يسخن المحول",
+            "يبرده"
+          ],
+          "answer": 2,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-rate-4",
+          "type": "mcq",
+          "body": "فتح المحول وهو موصول:",
+          "choices": [
+            "مسموح",
+            "مفيد",
+            "آمن",
+            "ممنوع وخطر"
+          ],
+          "answer": 3,
+          "explain": "سلامة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-rate-5",
+          "type": "mcq",
+          "body": "I =",
+          "choices": [
+            "S÷V",
+            "S×V",
+            "V÷S",
+            "S+V"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-rate-6",
+          "type": "tf",
+          "body": "لا يحمل المحول أكثر من قدرته.",
+          "answer": true,
+          "explain": "حماية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-rate-7",
+          "type": "tf",
+          "body": "الأعمال على المحولات للطلاب دون إشراف.",
+          "answer": false,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-rate-8",
+          "type": "tf",
+          "body": "kVA وحدة قدرة ظاهرية.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "trfx2715-rate-9",
+          "type": "tf",
+          "body": "نفتح المحول لفحصه وهو موصول.",
+          "answer": false,
+          "explain": "خطر الصعق.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
