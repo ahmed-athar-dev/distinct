@@ -355118,6 +355118,588 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-math7-alg9-e443",
+      "lessonId": "eg-les-math7-alg9",
+      "topicId": "eg-top-math7-t1-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: مراجعة الجبر: التعبيرات والمعادلات الخطية",
+      "questions": [
+        {
+          "id": "e443-math7-alg9q1",
+          "type": "mcq",
+          "body": "ما حل المعادلة س + 7 = 15؟",
+          "choices": [
+            "س = 8",
+            "س = 7",
+            "س = 15",
+            "س = 22"
+          ],
+          "answer": 0,
+          "explain": "نطرح 7 من الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math7-alg9q2",
+          "type": "mcq",
+          "body": "ما حل 2س + 5 = 13؟",
+          "choices": [
+            "س = 8",
+            "س = 3",
+            "س = 4",
+            "س = 9"
+          ],
+          "answer": 2,
+          "explain": "2س = 8 ثم س = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math7-alg9q3",
+          "type": "mcq",
+          "body": "بسط: 4س + 3س",
+          "choices": [
+            "12س",
+            "س",
+            "7س²",
+            "7س"
+          ],
+          "answer": 3,
+          "explain": "نجمع المعاملين.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math7-alg9q4",
+          "type": "mcq",
+          "body": "أي تعبير ناتج توزيع 2(س + 5)؟",
+          "choices": [
+            "2س + 7",
+            "2س + 10",
+            "س + 10",
+            "2س + 5"
+          ],
+          "answer": 1,
+          "explain": "نضرب 2 في كل حد.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math7-alg9q5",
+          "type": "tf",
+          "body": "يمكن جمع 2س و3 ليصبح 5س.",
+          "answer": false,
+          "explain": "ليسا حدين متشابهين.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math7-alg9q6",
+          "type": "tf",
+          "body": "للتحقق من حل معادلة نعوض بالقيمة في المعادلة الأصلية.",
+          "answer": true,
+          "explain": "هذه طريقة التحقق.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math7-alg9q7",
+          "type": "written",
+          "body": "حل المعادلة 4س - 6 = 14 مع خطوات الحل.",
+          "modelAnswer": "4س = 20 ومنه س = 5.",
+          "explain": "نضيف 6 ثم نقسم على 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math7-alg9q8",
+          "type": "written",
+          "body": "اكتب معادلة للمسألة: عدد ضعفه زائد 3 يساوي 11.",
+          "modelAnswer": "2س + 3 = 11 ومنه س = 4.",
+          "explain": "ترجمة المسألة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math7-prob9-e443",
+      "lessonId": "eg-les-math7-prob9",
+      "topicId": "eg-top-math7-t2-prob",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: مراجعة الاحتمالات: فضاء العينة والاحتمال النظري والتجريبي",
+      "questions": [
+        {
+          "id": "e443-math7-prob9q1",
+          "type": "mcq",
+          "body": "ما احتمال ظهور عدد زوجي في رمي حجر نرد؟",
+          "choices": [
+            "1/2",
+            "2/3",
+            "1/6",
+            "1/3"
+          ],
+          "answer": 0,
+          "explain": "3 نتائج من 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math7-prob9q2",
+          "type": "mcq",
+          "body": "الاحتمال لا يمكن أن يزيد على:",
+          "choices": [
+            "0",
+            "10",
+            "1",
+            "½"
+          ],
+          "answer": 2,
+          "explain": "أكبر قيمة 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math7-prob9q3",
+          "type": "mcq",
+          "body": "احتمال الحدث المستحيل:",
+          "choices": [
+            "1",
+            "غير معروف",
+            "صفر",
+            "½"
+          ],
+          "answer": 2,
+          "explain": "لا يقع أبدا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math7-prob9q4",
+          "type": "mcq",
+          "body": "احتمال سحب كرة حمراء من 3 حمراء و5 زرقاء:",
+          "choices": [
+            "5/8",
+            "1/3",
+            "3/8",
+            "3/5"
+          ],
+          "answer": 2,
+          "explain": "3 من 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math7-prob9q5",
+          "type": "tf",
+          "body": "نتائج الرميات السابقة تغير احتمال الرمية التالية للعملة العادلة.",
+          "answer": false,
+          "explain": "الرميات مستقلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math7-prob9q6",
+          "type": "tf",
+          "body": "كلما زادت المحاولات اقترب الاحتمال التجريبي من النظري.",
+          "answer": true,
+          "explain": "قانون الأعداد الكبيرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math7-prob9q7",
+          "type": "written",
+          "body": "اكتب فضاء العينة لرمي قطعة نقود مرتين.",
+          "modelAnswer": "{كتابة كتابة، كتابة صورة، صورة كتابة، صورة صورة}.",
+          "explain": "أربع نتائج كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math7-prob9q8",
+          "type": "written",
+          "body": "ارمِ حجر نرد 60 مرة فظهر الرقم 6 عشر مرات، ما الاحتمال التجريبي؟",
+          "modelAnswer": "10 ÷ 60 = 1/6.",
+          "explain": "عدد المرات ÷ المحاولات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-stat9-e443",
+      "lessonId": "eg-les-math8-stat9",
+      "topicId": "eg-top-math8-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: مراجعة الإحصاء: التكرار المتجمع ومقاييس النزعة المركزية",
+      "questions": [
+        {
+          "id": "e443-math8-stat9q1",
+          "type": "mcq",
+          "body": "مركز الفئة 10-20:",
+          "choices": [
+            "30",
+            "15",
+            "20",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "(10+20)÷2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math8-stat9q2",
+          "type": "mcq",
+          "body": "آخر قيمة في التكرار المتجمع الصاعد تساوي:",
+          "choices": [
+            "أكبر تكرار",
+            "المدى",
+            "الوسط",
+            "مجموع التكرارات"
+          ],
+          "answer": 3,
+          "explain": "تجمع كل التكرارات.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math8-stat9q3",
+          "type": "mcq",
+          "body": "وسط الجدول: 0-10 (2)، 10-20 (5)، 20-30 (3):",
+          "choices": [
+            "16",
+            "15",
+            "20",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "160 ÷ 10 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math8-stat9q4",
+          "type": "mcq",
+          "body": "الفئة المنوالية في الجدول السابق:",
+          "choices": [
+            "20-30",
+            "لا توجد",
+            "10-20",
+            "0-10"
+          ],
+          "answer": 2,
+          "explain": "أكبر تكرار 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math8-stat9q5",
+          "type": "tf",
+          "body": "نستخدم الحد الأدنى للفئة في حساب الوسط بدلا من المركز.",
+          "answer": false,
+          "explain": "نستخدم مركز الفئة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math8-stat9q6",
+          "type": "tf",
+          "body": "يمثل المنحنى المتجمع الصاعد بنقاط الحد الأعلى والتكرار المتجمع.",
+          "answer": true,
+          "explain": "هكذا يرسم كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math8-stat9q7",
+          "type": "written",
+          "body": "اشرح خطوات حساب الوسط للجدول التكراري.",
+          "modelAnswer": "أوجد مركز كل فئة، اضربه في التكرار، اجمع النواتج، ثم اقسم على مجموع التكرارات.",
+          "explain": "حساب الوسط كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math8-stat9q8",
+          "type": "written",
+          "body": "كيف نكون التكرار المتجمع الصاعد؟",
+          "modelAnswer": "نجمع تكرار كل فئة إلى تكرارات الفئات السابقة لها.",
+          "explain": "جمع تراكمي كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math8-samp9-e443",
+      "lessonId": "eg-les-math8-samp9",
+      "topicId": "eg-top-math8-t2-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: مراجعة العينات والاحتمال: أنواع العينات ومبادئ الاحتمال",
+      "questions": [
+        {
+          "id": "e443-math8-samp9q1",
+          "type": "mcq",
+          "body": "أي عينة تعطي كل فرد فرصة متساوية؟",
+          "choices": [
+            "العشوائية",
+            "المقصودة",
+            "المتحيزة",
+            "الخاصة"
+          ],
+          "answer": 0,
+          "explain": "هذا تعريفها.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math8-samp9q2",
+          "type": "mcq",
+          "body": "سؤال محبي الكرة عن الرياضة المفضلة يمثل عينة:",
+          "choices": [
+            "منتظمة",
+            "عشوائية",
+            "متحيزة",
+            "طبقية"
+          ],
+          "answer": 2,
+          "explain": "لا تمثل المجتمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math8-samp9q3",
+          "type": "mcq",
+          "body": "إذا كان احتمال المطر 0.3 فاحتمال عدمه:",
+          "choices": [
+            "1.3",
+            "0.7",
+            "0.03",
+            "0.3"
+          ],
+          "answer": 1,
+          "explain": "1 - 0.3 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math8-samp9q4",
+          "type": "mcq",
+          "body": "احتمال ظهور 5 في رمي حجر نرد:",
+          "choices": [
+            "1/5",
+            "5/6",
+            "1/2",
+            "1/6"
+          ],
+          "answer": 3,
+          "explain": "نتيجة واحدة من 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math8-samp9q5",
+          "type": "tf",
+          "body": "زيادة حجم العينة تقلل الخطأ عادة.",
+          "answer": true,
+          "explain": "العينة الأكبر أدق.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math8-samp9q6",
+          "type": "tf",
+          "body": "الحدثان المتنافيان يمكن أن يقعا معا.",
+          "answer": false,
+          "explain": "لا يقعان معا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math8-samp9q7",
+          "type": "written",
+          "body": "اشرح كيف تختار عينة عشوائية من 6 طلاب من فصل 30.",
+          "modelAnswer": "أكتب أسماء الطلاب على أوراق متساوية، أخلطها وأسحب ستة أوراق، فتكون لكل طالب فرصة متساوية.",
+          "explain": "السحب العشوائي.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math8-samp9q8",
+          "type": "written",
+          "body": "ما الفرق بين المجتمع والعينة؟",
+          "modelAnswer": "المجتمع كل العناصر المدروسة، والعينة جزء منه يختار للدراسة.",
+          "explain": "الجزء مقابل الكل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-stat9-e443",
+      "lessonId": "eg-les-math9-stat9",
+      "topicId": "eg-top-math9-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: مراجعة الإحصاء: جمع البيانات والمدى والانحراف المعياري",
+      "questions": [
+        {
+          "id": "e443-math9-stat9q1",
+          "type": "mcq",
+          "body": "مدى القيم 2 و4 و9:",
+          "choices": [
+            "7",
+            "2",
+            "9",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "9 - 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math9-stat9q2",
+          "type": "mcq",
+          "body": "وسط القيم 2 و4 و6:",
+          "choices": [
+            "4",
+            "12",
+            "3",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "12 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math9-stat9q3",
+          "type": "mcq",
+          "body": "آخر خطوة في حساب الانحراف المعياري:",
+          "choices": [
+            "الضرب في 2",
+            "القسمة على 10",
+            "الجذر التربيعي",
+            "الجمع"
+          ],
+          "answer": 2,
+          "explain": "نأخذ جذر التباين.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math9-stat9q4",
+          "type": "mcq",
+          "body": "عدد الطلاب نوع من البيانات:",
+          "choices": [
+            "كمية متقطعة",
+            "وصفية",
+            "غير ممكنة",
+            "كمية متصلة"
+          ],
+          "answer": 0,
+          "explain": "عد صحيح كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math9-stat9q5",
+          "type": "tf",
+          "body": "المدى يتأثر بالقيم الشاذة.",
+          "answer": true,
+          "explain": "يعتمد على الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math9-stat9q6",
+          "type": "tf",
+          "body": "انحراف معياري صغير يدل على بيانات متباعدة جدا.",
+          "answer": false,
+          "explain": "يدل على تقارب.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math9-stat9q7",
+          "type": "written",
+          "body": "احسب المدى والوسط للقيم 1 و3 و5 و7.",
+          "modelAnswer": "المدى 6 والوسط (1+3+5+7)÷4 = 4.",
+          "explain": "حساب مباشر كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math9-stat9q8",
+          "type": "written",
+          "body": "اذكر ثلاث طرق لجمع البيانات.",
+          "modelAnswer": "الاستبيان والمقابلة والملاحظة، ومنها أيضا التجربة.",
+          "explain": "طرق ميدانية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-math9-trig9-e443",
+      "lessonId": "eg-les-math9-trig9",
+      "topicId": "eg-top-math9-t1-trig",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: مراجعة حساب المثلثات: النسب الأساسية والزوايا الخاصة",
+      "questions": [
+        {
+          "id": "e443-math9-trig9q1",
+          "type": "mcq",
+          "body": "ما ظا 45؟",
+          "choices": [
+            "0",
+            "1",
+            "√3",
+            "½"
+          ],
+          "answer": 1,
+          "explain": "المقابل = المجاور.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math9-trig9q2",
+          "type": "mcq",
+          "body": "جا 30 تساوي:",
+          "choices": [
+            "½",
+            "√2/2",
+            "√3/2",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "قيمة خاصة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math9-trig9q3",
+          "type": "mcq",
+          "body": "في مثلث 3-4-5 جتا الزاوية المقابلة لـ 3:",
+          "choices": [
+            "3/5",
+            "4/5",
+            "3/4",
+            "5/4"
+          ],
+          "answer": 1,
+          "explain": "المجاور 4 والوتر 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math9-trig9q4",
+          "type": "mcq",
+          "body": "الوتر 12 وزاوية 30 درجة: المقابل =",
+          "choices": [
+            "24",
+            "12",
+            "6",
+            "√3"
+          ],
+          "answer": 2,
+          "explain": "12 × ½ كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math9-trig9q5",
+          "type": "tf",
+          "body": "جا 60 = ½.",
+          "answer": false,
+          "explain": "جا 60 = √3/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e443-math9-trig9q6",
+          "type": "tf",
+          "body": "جتا θ = المجاور ÷ الوتر.",
+          "answer": true,
+          "explain": "التعريف كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math9-trig9q7",
+          "type": "written",
+          "body": "سلم 5 م بزاوية 60 درجة، أوجد الارتفاع.",
+          "modelAnswer": "الارتفاع = 5 × جا 60 = 5 × √3/2 ≈ 4.33 م.",
+          "explain": "نستخدم الجيب.",
+          "difficulty": 2
+        },
+        {
+          "id": "e443-math9-trig9q8",
+          "type": "written",
+          "body": "اكتب تعريف الظل.",
+          "modelAnswer": "ظا θ = طول المقابل ÷ طول المجاور.",
+          "explain": "تعريف أساسي.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
