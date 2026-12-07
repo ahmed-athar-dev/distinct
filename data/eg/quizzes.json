@@ -341150,6 +341150,491 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-me-ha1-e398",
+      "lessonId": "eg-les-g12-me-ha1",
+      "topicId": "eg-top-g12-me-u1",
+      "subjectId": "eg-subj-g12-amech-en",
+      "title": "اختبار: The moment of a force: definition, principle of moments and applications",
+      "questions": [
+        {
+          "id": "e398-ha1q1",
+          "type": "mcq",
+          "body": "The moment of a force about a point equals :",
+          "choices": [
+            "F / distance",
+            "F x perpendicular distance to the line of action",
+            "F + distance",
+            "F x distance to the point of application"
+          ],
+          "answer": 1,
+          "explain": "definition of the moment of a force.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha1q2",
+          "type": "mcq",
+          "body": "The moment is zero when :",
+          "choices": [
+            "the body is heavy",
+            "the force is maximal",
+            "the force is vertical",
+            "the line of action of the force passes through the point"
+          ],
+          "answer": 3,
+          "explain": "zero case كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha1q3",
+          "type": "mcq",
+          "body": "The unit of moment is :",
+          "choices": [
+            "the newton",
+            "the joule per second",
+            "the pascal",
+            "the newton-meter"
+          ],
+          "answer": 3,
+          "explain": "unit of moment.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha1q4",
+          "type": "mcq",
+          "body": "To eliminate an unknown force from the moment equation we choose the point :",
+          "choices": [
+            "as far as possible",
+            "at the center of the body",
+            "on the line of action of that force",
+            "at random"
+          ],
+          "answer": 2,
+          "explain": "method of elimination.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha1q5",
+          "type": "tf",
+          "body": "In equilibrium, the algebraic sum of moments is zero for any point of the plane.",
+          "answer": true,
+          "explain": "principle of moments.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha1q6",
+          "type": "tf",
+          "body": "The lever arm is the distance between the point and the point of application of the force.",
+          "answer": false,
+          "explain": "It is the perpendicular distance from the point to the line of action of the force, not the distance to the point of application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha1q7",
+          "type": "written",
+          "body": "Explain why we lengthen the handle of a wrench to loosen a resisting nut.",
+          "modelAnswer": "The moment equals the force times the lever arm; with the same arm force, lengthening the handle increases the perpendicular distance and therefore the turning moment, which overcomes the resistance of the nut without increasing the muscular effort.",
+          "explain": "application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha1q8",
+          "type": "written",
+          "body": "A uniform bar 6 m long weighs 30 N; compute its moment about one end.",
+          "modelAnswer": "The weight acts at the center of gravity, the midpoint of the bar at 3 m from the end; M = 30 x 3 = 90 N.m.",
+          "explain": "calculation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-me-ha2-e398",
+      "lessonId": "eg-les-g12-me-ha2",
+      "topicId": "eg-top-g12-me-u2",
+      "subjectId": "eg-subj-g12-amech-en",
+      "title": "اختبار: Parallel coplanar forces: resultant, center of parallel forces and equilibrium",
+      "questions": [
+        {
+          "id": "e398-ha2q1",
+          "type": "mcq",
+          "body": "The resultant of parallel forces in the same sense has magnitude :",
+          "choices": [
+            "the product of the magnitudes",
+            "the difference of the magnitudes",
+            "the sum of the magnitudes",
+            "the average of the magnitudes"
+          ],
+          "answer": 2,
+          "explain": "resultant magnitude.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha2q2",
+          "type": "mcq",
+          "body": "The position of the line of action of the resultant is determined by :",
+          "choices": [
+            "the greatest force",
+            "chance",
+            "symmetry alone",
+            "the principle of moments"
+          ],
+          "answer": 3,
+          "explain": "position of resultant.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha2q3",
+          "type": "mcq",
+          "body": "The center of gravity is the center of parallel forces for :",
+          "choices": [
+            "friction forces",
+            "the weights of the particles of the body",
+            "velocities",
+            "reactions"
+          ],
+          "answer": 1,
+          "explain": "center of gravity.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha2q4",
+          "type": "mcq",
+          "body": "Equilibrium under parallel forces requires :",
+          "choices": [
+            "sum of forces zero only",
+            "sum of forces zero and sum of moments zero",
+            "sum of moments zero only",
+            "forces equal in pairs"
+          ],
+          "answer": 1,
+          "explain": "equilibrium conditions.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha2q5",
+          "type": "tf",
+          "body": "A body is more stable the lower its center of gravity and the wider its base.",
+          "answer": true,
+          "explain": "stability كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha2q6",
+          "type": "tf",
+          "body": "The resultant of parallel forces in opposite senses always has magnitude equal to the sum of the magnitudes.",
+          "answer": false,
+          "explain": "For opposite senses, the magnitude of the resultant is the difference of the sums, with the sense of the stronger group.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha2q7",
+          "type": "written",
+          "body": "A beam on two supports A and B carries a load P closer to A: which reaction is greater and why ?",
+          "modelAnswer": "The reaction at A is greater: moments about B show that the reaction at A equals P times the distance from the load to B divided by AB; the closer the load is to A, the greater this distance, so the nearer support carries more.",
+          "explain": "equilibrium.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha2q8",
+          "type": "written",
+          "body": "Compute the position of the resultant of two parallel forces 40 N and 60 N, 2 m apart.",
+          "modelAnswer": "R = 100 N; taking moments at the line of action of the first: x = (60 x 2) / 100 = 1.2 m from the line of action of the 40 N force.",
+          "explain": "calculation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-me-ha3-e398",
+      "lessonId": "eg-les-g12-me-ha3",
+      "topicId": "eg-top-g12-me-u3",
+      "subjectId": "eg-subj-g12-amech-en",
+      "title": "اختبار: Couples: definition, moment, equivalence and equilibrium under couples",
+      "questions": [
+        {
+          "id": "e398-ha3q1",
+          "type": "mcq",
+          "body": "A couple is composed of :",
+          "choices": [
+            "two equal forces on the same line",
+            "two perpendicular forces",
+            "two parallel forces equal, opposite, with distinct lines of action",
+            "any two forces"
+          ],
+          "answer": 2,
+          "explain": "definition of a couple.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha3q2",
+          "type": "mcq",
+          "body": "The moment of a couple about any point of the plane is :",
+          "choices": [
+            "zero",
+            "variable with the point",
+            "constant, equal to F x d",
+            "equal to the force"
+          ],
+          "answer": 2,
+          "explain": "moment of a couple.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha3q3",
+          "type": "mcq",
+          "body": "Two couples are equivalent when :",
+          "choices": [
+            "their arms are equal",
+            "their forces are equal",
+            "their moments are equal",
+            "their points coincide"
+          ],
+          "answer": 2,
+          "explain": "equivalence.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha3q4",
+          "type": "mcq",
+          "body": "A couple can be balanced only by :",
+          "choices": [
+            "a greater force",
+            "another couple of opposite moment",
+            "a weight",
+            "a single force"
+          ],
+          "answer": 1,
+          "explain": "equilibrium of couples.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha3q5",
+          "type": "tf",
+          "body": "The vector sum of the two forces of a couple is zero.",
+          "answer": true,
+          "explain": "no translation.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha3q6",
+          "type": "tf",
+          "body": "A single force can balance a couple.",
+          "answer": false,
+          "explain": "A single force creates a translation the couple cannot cancel; only an opposite couple balances a couple.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha3q7",
+          "type": "written",
+          "body": "Explain why translating a force to a new point of application requires adding a couple.",
+          "modelAnswer": "Moving a force parallel to its line of action changes its moment about the other points of the body; to keep the same mechanical effect we add a compensating couple whose moment equals the moment of the force about the new point, so translation plus couple reproduces the original action.",
+          "explain": "reduction كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha3q8",
+          "type": "written",
+          "body": "Compute the moment of a couple of two 15 N forces whose lines of action are 0.5 m apart.",
+          "modelAnswer": "M = F x d = 15 x 0.5 = 7.5 N.m, the same about every point of the plane, with the sign of the rotation sense.",
+          "explain": "calculation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-me-ha4-e398",
+      "lessonId": "eg-les-g12-me-ha4",
+      "topicId": "eg-top-g12-me-u4",
+      "subjectId": "eg-subj-g12-amech-en",
+      "title": "اختبار: Rectilinear motion: displacement, velocity, acceleration and the equations of motion",
+      "questions": [
+        {
+          "id": "e398-ha4q1",
+          "type": "mcq",
+          "body": "The instantaneous velocity is :",
+          "choices": [
+            "the derivative of position with respect to time",
+            "the maximum displacement",
+            "the derivative of acceleration",
+            "the distance divided by time"
+          ],
+          "answer": 0,
+          "explain": "definition of velocity.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha4q2",
+          "type": "mcq",
+          "body": "A body slows down when :",
+          "choices": [
+            "acceleration is zero",
+            "velocity and acceleration have opposite signs",
+            "acceleration is negative",
+            "velocity is positive"
+          ],
+          "answer": 1,
+          "explain": "slowing condition.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha4q3",
+          "type": "mcq",
+          "body": "In uniformly accelerated motion, the relation free of time is :",
+          "choices": [
+            "v^2 = v0^2 + 2 a (x - x0)",
+            "x = v t",
+            "a = v x",
+            "v = v0 + a t"
+          ],
+          "answer": 0,
+          "explain": "time-free relation.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha4q4",
+          "type": "mcq",
+          "body": "Near the Earth, the acceleration of free fall :",
+          "choices": [
+            "is zero",
+            "is the same for all bodies, about 9.8 m/s^2",
+            "depends on the mass",
+            "doubles with mass"
+          ],
+          "answer": 1,
+          "explain": "free fall كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha4q5",
+          "type": "tf",
+          "body": "On a velocity-time graph, the area under the curve equals the displacement.",
+          "answer": true,
+          "explain": "graphical reading.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha4q6",
+          "type": "tf",
+          "body": "A negative acceleration always means the body is slowing down.",
+          "answer": false,
+          "explain": "It slows only when velocity and acceleration have opposite signs; with the same sign the body speeds up in the negative sense.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha4q7",
+          "type": "written",
+          "body": "Explain why a body thrown upward returns to its starting point with the same speed it was launched with.",
+          "modelAnswer": "The acceleration is constant and equal to -g on the way up and down; applying v^2 = v0^2 + 2 a (x - x0) between launch and return to the same level, the displacement is zero so v^2 = v0^2, hence the same speed in the opposite sense.",
+          "explain": "symmetry of vertical motion.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha4q8",
+          "type": "written",
+          "body": "A car passes from 10 m/s to 30 m/s over 100 m with constant acceleration: find a and t.",
+          "modelAnswer": "From v^2 = v0^2 + 2 a s : a = (900 - 100) / 200 = 4 m/s^2 ; from v = v0 + a t : t = 20 / 4 = 5 s.",
+          "explain": "calculation.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-me-ha6-e398",
+      "lessonId": "eg-les-g12-me-ha6",
+      "topicId": "eg-top-g12-me-u6",
+      "subjectId": "eg-subj-g12-amech-en",
+      "title": "اختبار: Work, energy and power: the kinetic energy theorem and conservation of mechanical energy",
+      "questions": [
+        {
+          "id": "e398-ha6q1",
+          "type": "mcq",
+          "body": "The work of a constant force is :",
+          "choices": [
+            "F / d",
+            "F d cos(theta)",
+            "F d always",
+            "m g v"
+          ],
+          "answer": 1,
+          "explain": "definition of work.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha6q2",
+          "type": "mcq",
+          "body": "The kinetic energy of a body of mass m and speed v is :",
+          "choices": [
+            "(1/2) m v^2",
+            "m v",
+            "m v^2",
+            "(1/2) m v"
+          ],
+          "answer": 0,
+          "explain": "kinetic energy.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha6q3",
+          "type": "mcq",
+          "body": "Mechanical energy is conserved when :",
+          "choices": [
+            "the speed is constant",
+            "any force acts",
+            "friction acts",
+            "only conservative forces do work"
+          ],
+          "answer": 3,
+          "explain": "conservation condition.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha6q4",
+          "type": "mcq",
+          "body": "The watt is :",
+          "choices": [
+            "one newton per meter",
+            "one joule per second",
+            "one kilowatt-hour",
+            "one joule"
+          ],
+          "answer": 1,
+          "explain": "unit of power.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha6q5",
+          "type": "tf",
+          "body": "Doubling the speed multiplies the braking distance by four.",
+          "answer": true,
+          "explain": "because Ec grows like v^2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e398-ha6q6",
+          "type": "tf",
+          "body": "The normal reaction on a horizontal support does work during the motion.",
+          "answer": false,
+          "explain": "It is perpendicular to the displacement, so cos(theta) = 0 and its work is zero.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha6q7",
+          "type": "written",
+          "body": "State and apply the kinetic energy theorem to find the braking distance of a car.",
+          "modelAnswer": "The variation of kinetic energy equals the sum of the works: 0 - (1/2) m v^2 = -f d for a friction force f over d, so d = m v^2 / (2 f); the distance grows like the square of the speed and inversely with the braking force.",
+          "explain": "theorem كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e398-ha6q8",
+          "type": "written",
+          "body": "A 2 kg mass falls 5 m: compute the work of its weight and its speed at arrival if it started from rest without friction.",
+          "modelAnswer": "W = m g h = 2 x 9.8 x 5 = 98 J; (1/2) m v^2 = 98 so v^2 = 98 and v about 9.9 m/s, equivalently v = sqrt(2 g h).",
+          "explain": "calculation.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
