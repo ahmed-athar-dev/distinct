@@ -474046,6 +474046,783 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-pharm-wastex-practice",
+      "lessonId": "les-wst9-cost",
+      "topicId": "top-wst9-1",
+      "subjectId": "subj-pharm-wastex",
+      "title": "اختبار تدريبي شامل: نسبة الفاقد وتكلفته: حساب مخزون إداري (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1046x01",
+          "type": "mcq",
+          "body": "فاقد 10 من 200:",
+          "choices": [
+            "20%",
+            "10%",
+            "5%",
+            "2%"
+          ],
+          "answer": 2,
+          "explain": "10 ÷ 200. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1046x02",
+          "type": "mcq",
+          "body": "فاقد 10 من 200، الصالح:",
+          "choices": [
+            "210",
+            "10",
+            "200",
+            "190"
+          ],
+          "answer": 3,
+          "explain": "200 − 10 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1046x03",
+          "type": "mcq",
+          "body": "فاقد 12 وتكلفة 5:",
+          "choices": [
+            "17",
+            "60",
+            "2.4",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "12 × 5 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1046x04",
+          "type": "mcq",
+          "body": "40 شهرياً في السنة:",
+          "choices": [
+            "400",
+            "3.3",
+            "480",
+            "52"
+          ],
+          "answer": 2,
+          "explain": "40 × 12 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1046x05",
+          "type": "tf",
+          "body": "زيادة الفاقد ترفع نسبته.",
+          "answer": true,
+          "explain": "البسط أكبر كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1046x06",
+          "type": "written",
+          "body": "اشرح تكلفة الفاقد.",
+          "modelAnswer": "فاقد؛ سعر؛ ضرب؛ تكلفة",
+          "explain": "نضرب الفاقد في تكلفة الوحدة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-law-feex-practice",
+      "lessonId": "les-fee9-split",
+      "topicId": "top-fee9-1",
+      "subjectId": "subj-law-feex",
+      "title": "اختبار تدريبي شامل: الأتعاب وتقسيم المبالغ: حساب عام (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1046x07",
+          "type": "mcq",
+          "body": "4 ساعات بسعر 30:",
+          "choices": [
+            "7.5",
+            "120",
+            "34",
+            "26"
+          ],
+          "answer": 1,
+          "explain": "4 × 30. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1046x08",
+          "type": "mcq",
+          "body": "240 بسعر 40، الساعات:",
+          "choices": [
+            "280",
+            "200",
+            "6",
+            "9600"
+          ],
+          "answer": 2,
+          "explain": "240 ÷ 40 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1046x09",
+          "type": "mcq",
+          "body": "مبلغ 600 ونسبة 50%:",
+          "choices": [
+            "50",
+            "550",
+            "1200",
+            "300"
+          ],
+          "answer": 3,
+          "explain": "600 × 0.5 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1046x10",
+          "type": "mcq",
+          "body": "مبلغ 400 ونسبة 15%:",
+          "choices": [
+            "26.7",
+            "60",
+            "415",
+            "15"
+          ],
+          "answer": 1,
+          "explain": "400 × 0.15 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1046x11",
+          "type": "tf",
+          "body": "مجموع النسب في تقسيم كامل 100%.",
+          "answer": true,
+          "explain": "تعريف كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1046x12",
+          "type": "written",
+          "body": "اشرح الأتعاب.",
+          "modelAnswer": "ساعات؛ سعر؛ ضرب؛ أتعاب",
+          "explain": "نضرب الساعات في سعر الساعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-ds-errorx-practice",
+      "lessonId": "les-mse9-sq",
+      "topicId": "top-mse9-1",
+      "subjectId": "subj-ds-errorx",
+      "title": "اختبار تدريبي شامل: مقاييس الخطأ MAE وMSE: حساب (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1046x13",
+          "type": "mcq",
+          "body": "حقيقية 9 ومتوقعة 6:",
+          "choices": [
+            "15",
+            "−3",
+            "3",
+            "54"
+          ],
+          "answer": 2,
+          "explain": "|9 − 6|. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1046x14",
+          "type": "mcq",
+          "body": "أخطاء 1 و3 و5، MAE:",
+          "choices": [
+            "9",
+            "5",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "9 ÷ 3 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1046x15",
+          "type": "mcq",
+          "body": "أخطاء 1 و3، MSE:",
+          "choices": [
+            "10",
+            "5",
+            "2",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "(1+9) ÷ 2 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1046x16",
+          "type": "mcq",
+          "body": "RMSE لـ MSE=16:",
+          "choices": [
+            "32",
+            "256",
+            "8",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "√16 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1046x17",
+          "type": "tf",
+          "body": "الخطأ المطلق لا يكون سالباً.",
+          "answer": true,
+          "explain": "قيمة مطلقة كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1046x18",
+          "type": "written",
+          "body": "اشرح MSE.",
+          "modelAnswer": "أخطاء؛ مربع؛ جمع؛ متوسط",
+          "explain": "نربع الأخطاء ونحسب متوسطها.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gpa9-gpa",
+      "lessonId": "les-gpa9-gpa",
+      "topicId": "top-gpa9-1",
+      "subjectId": "subj-edu-semx",
+      "title": "اختبار: المعدل الفصلي بالساعات المعتمدة",
+      "questions": [
+        {
+          "id": "qb1047x11",
+          "type": "mcq",
+          "body": "المعدل =:",
+          "choices": [
+            "مج ن ÷ مج س",
+            "مج(ن×س) ÷ مج س",
+            "مج س ÷ مج ن",
+            "مج ن فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1047x12",
+          "type": "mcq",
+          "body": "3 ساعات بنقاط 4 وساعتان بنقاط 3:",
+          "choices": [
+            "3.5",
+            "7",
+            "3.6",
+            "18"
+          ],
+          "answer": 2,
+          "explain": "18 ÷ 5 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1047x13",
+          "type": "mcq",
+          "body": "3 ساعات بنقاط 2 و3 ساعات بنقاط 4:",
+          "choices": [
+            "6",
+            "2",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "18 ÷ 6 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1047x14",
+          "type": "tf",
+          "body": "الساعات الأكثر ترفع وزن مادتها في المعدل.",
+          "answer": true,
+          "explain": "موزون كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1047x15",
+          "type": "tf",
+          "body": "المعدل لا يعتمد على الساعات.",
+          "answer": false,
+          "explain": "يعتمد كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1047x16",
+          "type": "mcq",
+          "body": "4 ساعات بنقاط 3 وساعة بنقاط 4:",
+          "choices": [
+            "3.2",
+            "3.5",
+            "7",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "16 ÷ 5 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1047x17",
+          "type": "written",
+          "body": "اشرح حساب المعدل الفصلي.",
+          "modelAnswer": "نقاط؛ ساعات؛ ضرب؛ جمع؛ قسمة؛ 3.6؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب نقاط كل مادة بساعاتها ونقسم على مجموع الساعات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-gpa9-needed",
+      "lessonId": "les-gpa9-needed",
+      "topicId": "top-gpa9-1",
+      "subjectId": "subj-edu-semx",
+      "title": "اختبار: النقاط اللازمة لبلوغ معدل",
+      "questions": [
+        {
+          "id": "qb1047x21",
+          "type": "mcq",
+          "body": "اللازم =:",
+          "choices": [
+            "المطلوب + المحقق",
+            "المطلوب × المجموع − المحقق",
+            "المطلوب ÷ المجموع",
+            "المحقق فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1047x22",
+          "type": "mcq",
+          "body": "مطلوب 3 ومجموع 10 ومحقق 20:",
+          "choices": [
+            "30",
+            "50",
+            "10",
+            "23"
+          ],
+          "answer": 2,
+          "explain": "30 − 20 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1047x23",
+          "type": "mcq",
+          "body": "مطلوب 3.5 ومجموع 4 ومحقق 8:",
+          "choices": [
+            "14",
+            "22",
+            "4",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "14 − 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1047x24",
+          "type": "tf",
+          "body": "زيادة المعدل المطلوب تزيد النقاط اللازمة.",
+          "answer": true,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1047x25",
+          "type": "tf",
+          "body": "اللازم = المحقق − المطلوب.",
+          "answer": false,
+          "explain": "عكس كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1047x26",
+          "type": "mcq",
+          "body": "مطلوب 4 ومجموع 5 ومحقق 16:",
+          "choices": [
+            "4",
+            "20",
+            "36",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "20 − 16 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1047x27",
+          "type": "written",
+          "body": "اشرح النقاط اللازمة.",
+          "modelAnswer": "مطلوب؛ مجموع؛ محقق؛ طرح؛ 10؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب المعدل المطلوب في مجموع الساعات ونطرح المحقق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-clp9-dur",
+      "lessonId": "les-clp9-dur",
+      "topicId": "top-clp9-1",
+      "subjectId": "subj-media-clipx",
+      "title": "اختبار: مدة المقطع وعدد الإطارات",
+      "questions": [
+        {
+          "id": "qb1048x11",
+          "type": "mcq",
+          "body": "عدد الإطارات =:",
+          "choices": [
+            "الثواني ÷ المعدل",
+            "الثواني × المعدل",
+            "الثواني + المعدل",
+            "المعدل فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1048x12",
+          "type": "mcq",
+          "body": "10 ثوان و24 إطاراً:",
+          "choices": [
+            "34",
+            "0.42",
+            "240",
+            "14"
+          ],
+          "answer": 2,
+          "explain": "10 × 24 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1048x13",
+          "type": "mcq",
+          "body": "300 إطار ومعدل 30:",
+          "choices": [
+            "9000",
+            "330",
+            "270",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "300 ÷ 30 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1048x14",
+          "type": "tf",
+          "body": "زيادة المعدل تزيد الإطارات.",
+          "answer": true,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1048x15",
+          "type": "tf",
+          "body": "الدقيقة 100 ثانية.",
+          "answer": false,
+          "explain": "60 ثانية كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1048x16",
+          "type": "mcq",
+          "body": "2 دقيقة بالثواني:",
+          "choices": [
+            "120",
+            "2",
+            "60",
+            "200"
+          ],
+          "answer": 0,
+          "explain": "2 × 60 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1048x17",
+          "type": "written",
+          "body": "اشرح عدد الإطارات.",
+          "modelAnswer": "ثواني؛ معدل؛ ضرب؛ إطارات؛ 240؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب المدة في معدل الإطارات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-clp9-size",
+      "lessonId": "les-clp9-size",
+      "topicId": "top-clp9-1",
+      "subjectId": "subj-media-clipx",
+      "title": "اختبار: حجم الملف والمعدل البتي",
+      "questions": [
+        {
+          "id": "qb1048x21",
+          "type": "mcq",
+          "body": "الحجم بالميغابايت =:",
+          "choices": [
+            "المعدل × المدة × 8",
+            "المعدل × المدة ÷ 8",
+            "المعدل ÷ المدة",
+            "المدة فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1048x22",
+          "type": "mcq",
+          "body": "8 ميغابت/ث لمدة 10:",
+          "choices": [
+            "80",
+            "1",
+            "10",
+            "18"
+          ],
+          "answer": 2,
+          "explain": "80 ÷ 8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1048x23",
+          "type": "mcq",
+          "body": "16 ميغابت/ث لمدة 5:",
+          "choices": [
+            "80",
+            "21",
+            "3.2",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "80 ÷ 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1048x24",
+          "type": "tf",
+          "body": "زيادة المدة تزيد حجم الملف.",
+          "answer": true,
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1048x25",
+          "type": "tf",
+          "body": "الحجم بالبايت = البتات × 8.",
+          "answer": false,
+          "explain": "÷ 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1048x26",
+          "type": "mcq",
+          "body": "24 ميغابت/ث لمدة 4:",
+          "choices": [
+            "12",
+            "96",
+            "28",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "96 ÷ 8 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1048x27",
+          "type": "written",
+          "body": "اشرح حساب حجم الملف.",
+          "modelAnswer": "معدل؛ مدة؛ ضرب؛ بايت؛ 8؛ 10؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضرب المعدل في المدة ونقسم على ثمانية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-res9-ser",
+      "lessonId": "les-res9-ser",
+      "topicId": "top-res9-1",
+      "subjectId": "subj-eng-resistx",
+      "title": "اختبار: المقاومات على التوالي والتوازي",
+      "questions": [
+        {
+          "id": "qb1049x11",
+          "type": "mcq",
+          "body": "على التوالي:",
+          "choices": [
+            "R = R1 × R2",
+            "R = R1 + R2",
+            "R = R1 − R2",
+            "R = R1"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1049x12",
+          "type": "mcq",
+          "body": "10 و20 على التوالي:",
+          "choices": [
+            "200",
+            "10",
+            "30",
+            "15"
+          ],
+          "answer": 2,
+          "explain": "جمع كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1049x13",
+          "type": "mcq",
+          "body": "6 و6 على التوازي:",
+          "choices": [
+            "12",
+            "36",
+            "6",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "6 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1049x14",
+          "type": "tf",
+          "body": "التوازي المتساوي يعطي نصف المقاومة الواحدة لمقاومتين.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1049x15",
+          "type": "tf",
+          "body": "التوالي يعطي أقل من أصغر مقاومة.",
+          "answer": false,
+          "explain": "أكبر كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1049x16",
+          "type": "mcq",
+          "body": "12 و12 على التوازي:",
+          "choices": [
+            "6",
+            "24",
+            "144",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "12 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1049x17",
+          "type": "written",
+          "body": "اشرح التوالي والتوازي.",
+          "modelAnswer": "توالي؛ توازي؛ جمع؛ مقلوب؛ 30؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "التوالي جمع والتوازي جمع مقلوبات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-res9-ohm",
+      "lessonId": "les-res9-ohm",
+      "topicId": "top-res9-1",
+      "subjectId": "subj-eng-resistx",
+      "title": "اختبار: قانون أوم والتيار",
+      "questions": [
+        {
+          "id": "qb1049x21",
+          "type": "mcq",
+          "body": "قانون أوم:",
+          "choices": [
+            "V = I + R",
+            "V = I × R",
+            "V = I ÷ R",
+            "V = R"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1049x22",
+          "type": "mcq",
+          "body": "12 فولت و4 أوم:",
+          "choices": [
+            "48",
+            "8",
+            "3",
+            "16"
+          ],
+          "answer": 2,
+          "explain": "12 ÷ 4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1049x23",
+          "type": "mcq",
+          "body": "2 أمبير و5 أوم، الجهد:",
+          "choices": [
+            "2.5",
+            "7",
+            "3",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "2 × 5 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1049x24",
+          "type": "tf",
+          "body": "زيادة المقاومة بجهد ثابت تقلل التيار.",
+          "answer": true,
+          "explain": "قسمة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1049x25",
+          "type": "tf",
+          "body": "I = V × R.",
+          "answer": false,
+          "explain": "V ÷ R كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1049x26",
+          "type": "mcq",
+          "body": "20 فولت و4 أمبير، المقاومة:",
+          "choices": [
+            "5",
+            "80",
+            "24",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "20 ÷ 4 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1049x27",
+          "type": "written",
+          "body": "اشرح قانون أوم.",
+          "modelAnswer": "جهد؛ تيار؛ مقاومة؛ ضرب؛ قسمة؛ 3؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "الجهد تيار في مقاومة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
