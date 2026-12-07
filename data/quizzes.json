@@ -422616,6 +422616,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-nsex2-cia",
+      "lessonId": "les-nsex2-cia",
+      "topicId": "top-ns-adv2",
+      "subjectId": "subj-net-security",
+      "title": "اختبار: مثلث السرية والسلامة والتوافر",
+      "questions": [
+        {
+          "id": "nsex2666-cia-1",
+          "type": "mcq",
+          "body": "0.2 × 50 =",
+          "choices": [
+            "10",
+            "50",
+            "25",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-cia-2",
+          "type": "mcq",
+          "body": "1% من 100 يوم =",
+          "choices": [
+            "10",
+            "1",
+            "0.1",
+            "99"
+          ],
+          "answer": 1,
+          "explain": "توقف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-cia-3",
+          "type": "mcq",
+          "body": "التشفير يخدم:",
+          "choices": [
+            "التوافر فقط",
+            "الطباعة",
+            "السرية",
+            "اللون"
+          ],
+          "answer": 2,
+          "explain": "هدف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-cia-4",
+          "type": "mcq",
+          "body": "النسخ الاحتياطي يخدم:",
+          "choices": [
+            "السرية فقط",
+            "الشاشة",
+            "الصوت",
+            "التوافر"
+          ],
+          "answer": 3,
+          "explain": "استعادة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-cia-5",
+          "type": "mcq",
+          "body": "الدفاع المتعدد الطبقات يعني:",
+          "choices": [
+            "عدة إجراءات",
+            "إجراء واحد",
+            "لا إجراء",
+            "نسخ الملفات"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-cia-6",
+          "type": "tf",
+          "body": "أهداف الأمن: السرية والسلامة والتوافر.",
+          "answer": true,
+          "explain": "ثلاثة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-cia-7",
+          "type": "tf",
+          "body": "التوافر لا يهم الأمن.",
+          "answer": false,
+          "explain": "جزء أساسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-cia-8",
+          "type": "tf",
+          "body": "الاعتماد على إجراء واحد كاف.",
+          "answer": false,
+          "explain": "نحتاج طبقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-cia-9",
+          "type": "tf",
+          "body": "التواقيع والتجزئة تخدم السلامة.",
+          "answer": true,
+          "explain": "صحيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-nsex2-crypto",
+      "lessonId": "les-nsex2-crypto",
+      "topicId": "top-ns-adv2",
+      "subjectId": "subj-net-security",
+      "title": "اختبار: التشفير المتماثل وغير المتماثل",
+      "questions": [
+        {
+          "id": "nsex2666-crypto-1",
+          "type": "mcq",
+          "body": "2^10 =",
+          "choices": [
+            "100",
+            "1024",
+            "20",
+            "512"
+          ],
+          "answer": 1,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-crypto-2",
+          "type": "mcq",
+          "body": "5 × 4 ÷ 2 =",
+          "choices": [
+            "20",
+            "9",
+            "10",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "مفاتيح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-crypto-3",
+          "type": "mcq",
+          "body": "AES نوع:",
+          "choices": [
+            "غير متماثل",
+            "تجزئة فقط",
+            "لا شيء",
+            "متماثل"
+          ],
+          "answer": 3,
+          "explain": "تصنيف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-crypto-4",
+          "type": "mcq",
+          "body": "يفك المشفر بالمفتاح العام:",
+          "choices": [
+            "المفتاح الخاص",
+            "العام نفسه",
+            "أي شخص",
+            "لا أحد"
+          ],
+          "answer": 0,
+          "explain": "زوج مفاتيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-crypto-5",
+          "type": "mcq",
+          "body": "TLS يستعمل في:",
+          "choices": [
+            "تغيير اللون",
+            "حماية الاتصال",
+            "الطباعة",
+            "التخزين فقط"
+          ],
+          "answer": 1,
+          "explain": "بروتوكول. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-crypto-6",
+          "type": "tf",
+          "body": "التشفير المتماثل يستعمل مفتاحًا واحدًا.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-crypto-7",
+          "type": "tf",
+          "body": "المفتاح الخاص يشارك مع الجميع.",
+          "answer": false,
+          "explain": "العام يشارك.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-crypto-8",
+          "type": "tf",
+          "body": "التجزئة دالة أحادية الاتجاه.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-crypto-9",
+          "type": "tf",
+          "body": "TLS يستعمل التشفير غير المتماثل فقط للبيانات كلها.",
+          "answer": false,
+          "explain": "يجمع النوعين.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-nsex2-auth",
+      "lessonId": "les-nsex2-auth",
+      "topicId": "top-ns-adv2",
+      "subjectId": "subj-net-security",
+      "title": "اختبار: المصادقة وكلمات المرور والعوامل المتعددة",
+      "questions": [
+        {
+          "id": "nsex2666-auth-1",
+          "type": "mcq",
+          "body": "10^6 =",
+          "choices": [
+            "60",
+            "100000",
+            "1000000",
+            "10000000"
+          ],
+          "answer": 2,
+          "explain": "احتمالات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-auth-2",
+          "type": "mcq",
+          "body": "26^9 ÷ 26^8 =",
+          "choices": [
+            "9",
+            "1",
+            "234",
+            "26"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-auth-3",
+          "type": "mcq",
+          "body": "MFA يجمع:",
+          "choices": [
+            "أكثر من عامل",
+            "كلمتين فقط",
+            "لا شيء",
+            "كابلين"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-auth-4",
+          "type": "mcq",
+          "body": "الأفضل لكلمة المرور:",
+          "choices": [
+            "قصيرة",
+            "طويلة وفريدة",
+            "مكررة",
+            "اسم المستخدم"
+          ],
+          "answer": 1,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-auth-5",
+          "type": "mcq",
+          "body": "الخادم يخزن:",
+          "choices": [
+            "الكلمة نصًا",
+            "الصورة",
+            "تجزئة مملحة",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-auth-6",
+          "type": "tf",
+          "body": "MFA تحمي حتى لو سرقت كلمة المرور.",
+          "answer": true,
+          "explain": "عامل إضافي.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-auth-7",
+          "type": "tf",
+          "body": "إعادة استعمال كلمة المرور آمنة.",
+          "answer": false,
+          "explain": "خطرة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-auth-8",
+          "type": "tf",
+          "body": "الملح يضاف قبل التجزئة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-auth-9",
+          "type": "tf",
+          "body": "كلمة من 6 أرقام قوية جدًا.",
+          "answer": false,
+          "explain": "مليون احتمال فقط.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-nsex2-threat",
+      "lessonId": "les-nsex2-threat",
+      "topicId": "top-ns-adv2",
+      "subjectId": "subj-net-security",
+      "title": "اختبار: هجمات الشبكات ودفاعاتها",
+      "questions": [
+        {
+          "id": "nsex2666-threat-1",
+          "type": "mcq",
+          "body": "10000 - 500 =",
+          "choices": [
+            "10500",
+            "500",
+            "5000",
+            "9500"
+          ],
+          "answer": 3,
+          "explain": "فائض. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-threat-2",
+          "type": "mcq",
+          "body": "3 ÷ 100 =",
+          "choices": [
+            "0.03",
+            "0.3",
+            "3",
+            "0.003"
+          ],
+          "answer": 0,
+          "explain": "3%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-threat-3",
+          "type": "mcq",
+          "body": "التصيد يعتمد على:",
+          "choices": [
+            "كسر الكابل",
+            "خداع المستخدم",
+            "تغيير اللون",
+            "الحرارة"
+          ],
+          "answer": 1,
+          "explain": "هندسة اجتماعية.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-threat-4",
+          "type": "mcq",
+          "body": "TLS يحمي من:",
+          "choices": [
+            "انقطاع الكهرباء",
+            "الغبار",
+            "التنصت",
+            "الضوء"
+          ],
+          "answer": 2,
+          "explain": "تشفير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-threat-5",
+          "type": "mcq",
+          "body": "حد معدل الطلبات يخفف:",
+          "choices": [
+            "التصيد فقط",
+            "الأخطاء الإملائية",
+            "الصوت",
+            "حجب الخدمة"
+          ],
+          "answer": 3,
+          "explain": "دفاع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-threat-6",
+          "type": "tf",
+          "body": "التصيد يخدع المستخدم.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-threat-7",
+          "type": "tf",
+          "body": "التحديثات لا تفيد في الأمن.",
+          "answer": false,
+          "explain": "تسد الثغرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-threat-8",
+          "type": "tf",
+          "body": "TLS يخفف خطر التنصت.",
+          "answer": true,
+          "explain": "تشفير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-threat-9",
+          "type": "tf",
+          "body": "حجب الخدمة يسرق كلمات المرور بالضرورة.",
+          "answer": false,
+          "explain": "يعطل الخدمة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-nsex2-ir",
+      "lessonId": "les-nsex2-ir",
+      "topicId": "top-ns-adv2",
+      "subjectId": "subj-net-security",
+      "title": "اختبار: التحصين والسجلات والاستجابة للحوادث",
+      "questions": [
+        {
+          "id": "nsex2666-ir-1",
+          "type": "mcq",
+          "body": "20 - 8 =",
+          "choices": [
+            "12",
+            "28",
+            "8",
+            "160"
+          ],
+          "answer": 0,
+          "explain": "خدمات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-ir-2",
+          "type": "mcq",
+          "body": "10 - 2 =",
+          "choices": [
+            "12",
+            "8",
+            "5",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "ساعات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-ir-3",
+          "type": "mcq",
+          "body": "أقل الصلاحيات يعني:",
+          "choices": [
+            "كل الصلاحيات",
+            "لا صلاحيات لأحد",
+            "الحد الأدنى اللازم",
+            "نسخ المستخدم"
+          ],
+          "answer": 2,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-ir-4",
+          "type": "mcq",
+          "body": "الاحتواء يهدف إلى:",
+          "choices": [
+            "حذف السجلات",
+            "إخفاء الحادث",
+            "الطباعة",
+            "منع الانتشار"
+          ],
+          "answer": 3,
+          "explain": "خطوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-ir-5",
+          "type": "mcq",
+          "body": "السجلات تفيد في:",
+          "choices": [
+            "كشف السلوك المريب",
+            "تجميل الواجهة",
+            "تسريع الشاشة",
+            "الصوت"
+          ],
+          "answer": 0,
+          "explain": "مراقبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-ir-6",
+          "type": "tf",
+          "body": "تعطيل الخدمات غير اللازمة يقلل سطح الهجوم.",
+          "answer": true,
+          "explain": "تحصين. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-ir-7",
+          "type": "tf",
+          "body": "نعطي كل المستخدمين صلاحيات المدير.",
+          "answer": false,
+          "explain": "خطر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-ir-8",
+          "type": "tf",
+          "body": "نراجع الدروس بعد الحادث.",
+          "answer": true,
+          "explain": "خطوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "nsex2666-ir-9",
+          "type": "tf",
+          "body": "حذف السجلات يحسن الأمن.",
+          "answer": false,
+          "explain": "يضعف الكشف.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
