@@ -387133,6 +387133,783 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-os-schedx-practice",
+      "lessonId": "les-oschx-sjf",
+      "topicId": "top-oschx-1",
+      "subjectId": "subj-os-schedx",
+      "title": "اختبار تدريبي شامل: جدولة العمليات: حساب الأزمنة (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb910x01",
+          "type": "mcq",
+          "body": "بدء 9 ووصول 4:",
+          "choices": [
+            "4",
+            "13",
+            "5",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "9 − 4. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x02",
+          "type": "mcq",
+          "body": "انتظار 0 و3 و9:",
+          "choices": [
+            "12",
+            "9",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "12 ÷ 3 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb910x03",
+          "type": "mcq",
+          "body": "SJF تقدم العملية:",
+          "choices": [
+            "الأطول",
+            "الأقصر",
+            "العشوائية",
+            "الأقدم"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x04",
+          "type": "mcq",
+          "body": "وصول 2 وانتهاء 11، الدوران:",
+          "choices": [
+            "2",
+            "11",
+            "9",
+            "13"
+          ],
+          "answer": 2,
+          "explain": "11 − 2 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb910x05",
+          "type": "tf",
+          "body": "SJF قد تجوع العمليات الطويلة.",
+          "answer": true,
+          "explain": "إذا توالت القصيرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x06",
+          "type": "written",
+          "body": "قارن FCFS وSJF.",
+          "modelAnswer": "وصول؛ أقصر؛ انتظار",
+          "explain": "SJF أقل انتظاراً عادة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-se-metx-practice",
+      "lessonId": "les-sex-vel",
+      "topicId": "top-sex-1",
+      "subjectId": "subj-se-metx",
+      "title": "اختبار تدريبي شامل: مقاييس هندسة البرمجيات والتقدير (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb910x07",
+          "type": "mcq",
+          "body": "24 عيباً في 12,000 سطر:",
+          "choices": [
+            "24",
+            "2",
+            "0.002",
+            "288"
+          ],
+          "answer": 1,
+          "explain": "24 ÷ 12. أرقام افتراضية توضيحية.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb910x08",
+          "type": "mcq",
+          "body": "اكتشاف 27 من 30:",
+          "choices": [
+            "10%",
+            "30%",
+            "90%",
+            "27%"
+          ],
+          "answer": 2,
+          "explain": "27 ÷ 30 كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x09",
+          "type": "mcq",
+          "body": "سرعات 12 و18 و30:",
+          "choices": [
+            "60",
+            "30",
+            "12",
+            "20"
+          ],
+          "answer": 3,
+          "explain": "60 ÷ 3 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb910x10",
+          "type": "mcq",
+          "body": "متبقي 80 وسرعة 20:",
+          "choices": [
+            "20",
+            "4",
+            "60",
+            "100"
+          ],
+          "answer": 1,
+          "explain": "80 ÷ 20 كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x11",
+          "type": "tf",
+          "body": "تقدير السبرنتات تقريبي.",
+          "answer": true,
+          "explain": "يتغير مع الفريق.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x12",
+          "type": "written",
+          "body": "ما كثافة العيوب؟",
+          "modelAnswer": "عيوب؛ ألف سطر؛ قسمة",
+          "explain": "عدد العيوب لكل ألف سطر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-res-svyx-practice",
+      "lessonId": "les-rsx-ref",
+      "topicId": "top-rsx-1",
+      "subjectId": "subj-res-svyx",
+      "title": "اختبار تدريبي شامل: أساسيات البحث: الاستبيان والإحالة (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb910x13",
+          "type": "mcq",
+          "body": "48 من 120:",
+          "choices": [
+            "48%",
+            "2.5%",
+            "40%",
+            "72%"
+          ],
+          "answer": 2,
+          "explain": "48 ÷ 120. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x14",
+          "type": "mcq",
+          "body": "نسب 50% و30% والباقي:",
+          "choices": [
+            "80%",
+            "100%",
+            "10%",
+            "20%"
+          ],
+          "answer": 3,
+          "explain": "100 − 80 كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x15",
+          "type": "mcq",
+          "body": "18 إحالة من 24:",
+          "choices": [
+            "6%",
+            "75%",
+            "18%",
+            "133%"
+          ],
+          "answer": 1,
+          "explain": "18 ÷ 24 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb910x16",
+          "type": "mcq",
+          "body": "السؤال الموجه:",
+          "choices": [
+            "قصير",
+            "محايد",
+            "واضح",
+            "يدفع لجواب"
+          ],
+          "answer": 3,
+          "explain": "يضعف الاستبيان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x17",
+          "type": "tf",
+          "body": "التلخيص يحتاج إحالة أيضاً.",
+          "answer": true,
+          "explain": "الفكرة لغيرك.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb910x18",
+          "type": "written",
+          "body": "كيف نتجنب الانتحال؟",
+          "modelAnswer": "إحالة؛ اقتباس؛ مرجع",
+          "explain": "نذكر المصدر دائماً.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-amx-reach",
+      "lessonId": "les-amx-reach",
+      "topicId": "top-amx-1",
+      "subjectId": "subj-media-audmx",
+      "title": "اختبار: الوصول والتكرار وعدد مرات الظهور",
+      "questions": [
+        {
+          "id": "qb911x11",
+          "type": "mcq",
+          "body": "الظهور الكلي يساوي:",
+          "choices": [
+            "الوصول + التكرار",
+            "الوصول × التكرار",
+            "الوصول ÷ التكرار",
+            "التكرار فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb911x12",
+          "type": "mcq",
+          "body": "وصول 20,000 وتكرار 3:",
+          "choices": [
+            "6,667",
+            "20,003",
+            "60,000",
+            "23,000"
+          ],
+          "answer": 2,
+          "explain": "20,000 × 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb911x13",
+          "type": "mcq",
+          "body": "وصول 30,000 من جمهور 120,000:",
+          "choices": [
+            "30%",
+            "4%",
+            "75%",
+            "25%"
+          ],
+          "answer": 3,
+          "explain": "30,000 ÷ 120,000.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb911x14",
+          "type": "tf",
+          "body": "الوصول يعد الأشخاص المختلفين.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb911x15",
+          "type": "tf",
+          "body": "زيادة التكرار تزيد الوصول بالضرورة.",
+          "answer": false,
+          "explain": "تزيد التعرض لا الأشخاص.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb911x16",
+          "type": "mcq",
+          "body": "ظهور 90,000 وتكرار 3، الوصول:",
+          "choices": [
+            "30,000",
+            "270,000",
+            "90,003",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "90,000 ÷ 3 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb911x17",
+          "type": "written",
+          "body": "اشرح الوصول والتكرار.",
+          "modelAnswer": "أشخاص؛ مرات؛ ظهور؛ ضرب؛ جمهور؛ 200000؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "وصول في تكرار.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-amx-cpm",
+      "lessonId": "les-amx-cpm",
+      "topicId": "top-amx-1",
+      "subjectId": "subj-media-audmx",
+      "title": "اختبار: التكلفة لكل ألف ظهور",
+      "questions": [
+        {
+          "id": "qb911x21",
+          "type": "mcq",
+          "body": "CPM يقاس لكل:",
+          "choices": [
+            "ظهور",
+            "ألف ظهور",
+            "نقرة",
+            "شخص"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb911x22",
+          "type": "mcq",
+          "body": "إنفاق 600 و200,000 ظهور:",
+          "choices": [
+            "0.003",
+            "120",
+            "3",
+            "333"
+          ],
+          "answer": 2,
+          "explain": "600 ÷ 200 = 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb911x23",
+          "type": "mcq",
+          "body": "إنفاق 1,000 ووصول 25,000:",
+          "choices": [
+            "25",
+            "0.4",
+            "40",
+            "0.04"
+          ],
+          "answer": 3,
+          "explain": "1000 ÷ 25000 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb911x24",
+          "type": "tf",
+          "body": "CPM يقارن بين وسائل مختلفة الحجم.",
+          "answer": true,
+          "explain": "يوحد الأساس كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb911x25",
+          "type": "tf",
+          "body": "CPM الأقل أفضل دائماً بغض النظر عن الجمهور.",
+          "answer": false,
+          "explain": "الجودة تهم كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb911x26",
+          "type": "mcq",
+          "body": "إنفاق 900 و300,000 ظهور:",
+          "choices": [
+            "3",
+            "0.3",
+            "30",
+            "900"
+          ],
+          "answer": 0,
+          "explain": "900 ÷ 300 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb911x27",
+          "type": "written",
+          "body": "اشرح CPM.",
+          "modelAnswer": "إنفاق؛ ظهور؛ ألف؛ قسمة؛ جمهور؛ 5؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "التكلفة لكل ألف.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-stk-turn",
+      "lessonId": "les-stk-turn",
+      "topicId": "top-stk-1",
+      "subjectId": "subj-bus-stkx",
+      "title": "اختبار: دوران المخزون ومتوسط التخزين",
+      "questions": [
+        {
+          "id": "qb912x11",
+          "type": "mcq",
+          "body": "متوسط المخزون:",
+          "choices": [
+            "أول فقط",
+            "(أول + آخر) ÷ 2",
+            "آخر فقط",
+            "أول × آخر"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb912x12",
+          "type": "mcq",
+          "body": "مبيعات 200,000 ومتوسط 50,000:",
+          "choices": [
+            "10,000",
+            "0.25",
+            "4",
+            "150,000"
+          ],
+          "answer": 2,
+          "explain": "200000 ÷ 50000 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb912x13",
+          "type": "mcq",
+          "body": "دوران 5، الأيام:",
+          "choices": [
+            "5",
+            "1825",
+            "360",
+            "73"
+          ],
+          "answer": 3,
+          "explain": "365 ÷ 5 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb912x14",
+          "type": "tf",
+          "body": "الدوران الأعلى يعني بيعاً أسرع عادة.",
+          "answer": true,
+          "explain": "تفسير عام كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb912x15",
+          "type": "tf",
+          "body": "الدوران الأعلى أفضل في كل نشاط دون استثناء.",
+          "answer": false,
+          "explain": "يختلف بالنشاط كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb912x16",
+          "type": "mcq",
+          "body": "مخزون 30 و50 ومتوسط:",
+          "choices": [
+            "40",
+            "80",
+            "20",
+            "1500"
+          ],
+          "answer": 0,
+          "explain": "80 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb912x17",
+          "type": "written",
+          "body": "اشرح دوران المخزون.",
+          "modelAnswer": "تكلفة؛ متوسط؛ قسمة؛ أيام؛ 365؛ 6؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "تكلفة المبيعات على المتوسط.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-stk-eoq",
+      "lessonId": "les-stk-eoq",
+      "topicId": "top-stk-1",
+      "subjectId": "subj-bus-stkx",
+      "title": "اختبار: كمية الطلب الاقتصادية",
+      "questions": [
+        {
+          "id": "qb912x21",
+          "type": "mcq",
+          "body": "EOQ تقلل مجموع:",
+          "choices": [
+            "الإيراد",
+            "تكلفتي الطلب والاحتفاظ",
+            "الضرائب",
+            "العمالة"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb912x22",
+          "type": "mcq",
+          "body": "D = 800 وS = 25 وH = 1، EOQ:",
+          "choices": [
+            "40,000",
+            "20",
+            "200",
+            "800"
+          ],
+          "answer": 2,
+          "explain": "√40,000 = 200 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb912x23",
+          "type": "mcq",
+          "body": "2 × D × S ÷ H لـ 100 و10 و5:",
+          "choices": [
+            "10,000",
+            "50",
+            "200",
+            "400"
+          ],
+          "answer": 3,
+          "explain": "2000 ÷ 5 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb912x24",
+          "type": "tf",
+          "body": "EOQ نموذج مبسط.",
+          "answer": true,
+          "explain": "افتراضات كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb912x25",
+          "type": "tf",
+          "body": "EOQ قرار شراء جاهز.",
+          "answer": false,
+          "explain": "نموذج تعليمي كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb912x26",
+          "type": "mcq",
+          "body": "√100:",
+          "choices": [
+            "10",
+            "50",
+            "100",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "جذر كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb912x27",
+          "type": "written",
+          "body": "اشرح EOQ.",
+          "modelAnswer": "طلب؛ احتفاظ؛ جذر؛ مقايضة؛ نموذج؛ 200؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "جذر نسبة التكلفتين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-bkx-size",
+      "lessonId": "les-bkx-size",
+      "topicId": "top-bkpstx-1",
+      "subjectId": "subj-it-stgx",
+      "title": "اختبار: أحجام التخزين وتحويل الوحدات",
+      "questions": [
+        {
+          "id": "qb913x11",
+          "type": "mcq",
+          "body": "1 كيلوبايت (مبسط):",
+          "choices": [
+            "1000 بت",
+            "1024 بايت",
+            "100 بايت",
+            "10 بايت"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb913x12",
+          "type": "mcq",
+          "body": "صورة 100 × 100 ببايت لكل بكسل:",
+          "choices": [
+            "100",
+            "200",
+            "10,000",
+            "1,000,000"
+          ],
+          "answer": 2,
+          "explain": "100 × 100 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb913x13",
+          "type": "mcq",
+          "body": "2048 بايت بالكيلوبايت:",
+          "choices": [
+            "20",
+            "0.5",
+            "2048",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "÷ 1024 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb913x14",
+          "type": "tf",
+          "body": "1 ميغابايت = 1024 كيلوبايت (مبسط).",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb913x15",
+          "type": "tf",
+          "body": "حجم الصورة يحسب بجمع البعدين.",
+          "answer": false,
+          "explain": "بالضرب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb913x16",
+          "type": "mcq",
+          "body": "200 × 100 × 2 بايت:",
+          "choices": [
+            "40,000",
+            "400",
+            "20,000",
+            "2,000"
+          ],
+          "answer": 0,
+          "explain": "20000 × 2 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb913x17",
+          "type": "written",
+          "body": "اشرح حساب حجم الصورة.",
+          "modelAnswer": "عرض؛ ارتفاع؛ بايت؛ ضرب؛ ميغابايت؛ 1.43؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "ضرب الأبعاد في البايتات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-bkx-backup",
+      "lessonId": "les-bkx-backup",
+      "topicId": "top-bkpstx-1",
+      "subjectId": "subj-it-stgx",
+      "title": "اختبار: النسخ الاحتياطي والتكرار",
+      "questions": [
+        {
+          "id": "qb913x21",
+          "type": "mcq",
+          "body": "قاعدة 3-2-1 تعني ثلاث نسخ على:",
+          "choices": [
+            "وسط واحد",
+            "وسطين مع نسخة خارج الموقع",
+            "لا شيء",
+            "ثلاثة مواقع فقط"
+          ],
+          "answer": 1,
+          "explain": "تفصيل القاعدة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb913x22",
+          "type": "mcq",
+          "body": "100 غ بنسختين:",
+          "choices": [
+            "100",
+            "50",
+            "200",
+            "102"
+          ],
+          "answer": 2,
+          "explain": "100 × 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb913x23",
+          "type": "mcq",
+          "body": "نمو 5 غ شهرياً لـ 12 شهراً:",
+          "choices": [
+            "17",
+            "5",
+            "12",
+            "60"
+          ],
+          "answer": 3,
+          "explain": "5 × 12 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb913x24",
+          "type": "tf",
+          "body": "اختبار الاسترجاع ضروري.",
+          "answer": true,
+          "explain": "نسخة غير مجربة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb913x25",
+          "type": "tf",
+          "body": "نسخة واحدة على الجهاز نفسه كافية.",
+          "answer": false,
+          "explain": "نخسرها معه كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb913x26",
+          "type": "mcq",
+          "body": "150 غ بثلاث نسخ:",
+          "choices": [
+            "450",
+            "50",
+            "153",
+            "300"
+          ],
+          "answer": 0,
+          "explain": "150 × 3 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb913x27",
+          "type": "written",
+          "body": "اشرح النسخ الاحتياطي.",
+          "modelAnswer": "نسخة؛ وسطان؛ خارج الموقع؛ اختبار؛ حجم؛ 600؛ أرقام افتراضية؛ محاذير؛ والقاعدة.",
+          "explain": "قاعدة 3-2-1 واختبار.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
