@@ -394500,6 +394500,1267 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pm4-x1-e524",
+      "lessonId": "eg-les-pm4-x1",
+      "topicId": "eg-top-pri4-math-t1-placevalue",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: التقريب لأقرب مئة وأقرب ألف",
+      "questions": [
+        {
+          "id": "e524-pm4-x1q1",
+          "type": "mcq",
+          "body": "4376 مقربا لأقرب مئة:",
+          "choices": [
+            "4500",
+            "4300",
+            "4000",
+            "4400"
+          ],
+          "answer": 3,
+          "explain": "رقم العشرات 7 فنرفع المئات.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x1q2",
+          "type": "mcq",
+          "body": "4376 مقربا لأقرب ألف:",
+          "choices": [
+            "4300",
+            "4000",
+            "4400",
+            "5000"
+          ],
+          "answer": 1,
+          "explain": "رقم المئات 3 أقل من 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x1q3",
+          "type": "mcq",
+          "body": "5250 مقربا لأقرب مئة:",
+          "choices": [
+            "5200",
+            "5300",
+            "5000",
+            "5250"
+          ],
+          "answer": 1,
+          "explain": "رقم العشرات 5 فنرفع.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x1q4",
+          "type": "mcq",
+          "body": "7849 مقربا لأقرب مئة:",
+          "choices": [
+            "7850",
+            "7800",
+            "7900",
+            "7000"
+          ],
+          "answer": 1,
+          "explain": "رقم العشرات 4 فنبقي المئات.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x1q5",
+          "type": "tf",
+          "body": "العدد 3649 يقرب لأقرب ألف إلى 4000.",
+          "answer": true,
+          "explain": "رقم المئات 6 فنرفع الآلاف.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x1q6",
+          "type": "tf",
+          "body": "إذا كان رقم القرار 3 نزيد الرقم واحدا.",
+          "answer": false,
+          "explain": "نبقي الرقم كما هو لأن 3 أقل من 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x1q7",
+          "type": "written",
+          "body": "قرب العدد 6280 لأقرب مئة مع الشرح.",
+          "modelAnswer": "رقم العشرات 8 أكبر من 5 فنرفع المئات فيصير العدد 6300.",
+          "explain": "تقريب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x1q8",
+          "type": "written",
+          "body": "لماذا نقرب الأعداد في حياتنا؟",
+          "modelAnswer": "لتسهيل التقدير والتواصل عندما لا نحتاج القيمة الدقيقة مثل عدد زوار مكان.",
+          "explain": "فائدة التقريب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x2-e524",
+      "lessonId": "eg-les-pm4-x2",
+      "topicId": "eg-top-pri4-math-t1-addsub",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الجمع والطرح بالخوارزمية مع التحقق",
+      "questions": [
+        {
+          "id": "e524-pm4-x2q1",
+          "type": "mcq",
+          "body": "ناتج 2845 + 1367:",
+          "choices": [
+            "4312",
+            "4112",
+            "3212",
+            "4212"
+          ],
+          "answer": 3,
+          "explain": "نجمع المنازل مع إعادة التجميع.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x2q2",
+          "type": "mcq",
+          "body": "ناتج 4500 - 1278:",
+          "choices": [
+            "3232",
+            "3278",
+            "3222",
+            "3322"
+          ],
+          "answer": 2,
+          "explain": "نستخدم إعادة التجميع.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x2q3",
+          "type": "mcq",
+          "body": "نتحقق من نتيجة جمع باستخدام:",
+          "choices": [
+            "الطرح",
+            "التقريب",
+            "القسمة",
+            "الضرب"
+          ],
+          "answer": 0,
+          "explain": "الطرح عكس الجمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x2q4",
+          "type": "mcq",
+          "body": "إذا كان 3222 + 1278 = 4500 فإن 4500 - 3222 =",
+          "choices": [
+            "1278",
+            "7722",
+            "1222",
+            "2278"
+          ],
+          "answer": 0,
+          "explain": "العلاقة بين الجمع والطرح.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x2q5",
+          "type": "tf",
+          "body": "نبدأ الجمع من منزلة الآحاد.",
+          "answer": true,
+          "explain": "نجمع من اليمين لنعيد التجميع بسهولة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x2q6",
+          "type": "tf",
+          "body": "لا يمكن التحقق من ناتج الطرح.",
+          "answer": false,
+          "explain": "نتحقق بجمع الناتج والعدد المطروح.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x2q7",
+          "type": "written",
+          "body": "احسب 1500 + 2750 واذكر طريقة التحقق.",
+          "modelAnswer": "الناتج 4250 ونتحقق بطرح 1500 من 4250 فنحصل على 2750.",
+          "explain": "جمع وتحقق كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x2q8",
+          "type": "written",
+          "body": "لماذا نرتب الأعداد حسب المنازل؟",
+          "modelAnswer": "حتى نجمع الآحاد مع الآحاد والعشرات مع العشرات فلا يحدث خطأ في القيمة.",
+          "explain": "ترتيب كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x3-e524",
+      "lessonId": "eg-les-pm4-x3",
+      "topicId": "eg-top-pri4-math-t1-measure",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: تحويل وحدات القياس المترية",
+      "questions": [
+        {
+          "id": "e524-pm4-x3q1",
+          "type": "mcq",
+          "body": "1 كم يساوي:",
+          "choices": [
+            "100 م",
+            "1000 م",
+            "10000 م",
+            "10 م"
+          ],
+          "answer": 1,
+          "explain": "الكيلومتر ألف متر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x3q2",
+          "type": "mcq",
+          "body": "2 كجم و500 جم تساوي:",
+          "choices": [
+            "25000 جم",
+            "2050 جم",
+            "250 جم",
+            "2500 جم"
+          ],
+          "answer": 3,
+          "explain": "2 × 1000 + 500.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x3q3",
+          "type": "mcq",
+          "body": "4000 مللتر تساوي:",
+          "choices": [
+            "40 لتر",
+            "400 لتر",
+            "0.4 لتر",
+            "4 لتر"
+          ],
+          "answer": 3,
+          "explain": "نقسم على 1000.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x3q4",
+          "type": "mcq",
+          "body": "3 كم و250 م تساوي:",
+          "choices": [
+            "325 م",
+            "3025 م",
+            "32500 م",
+            "3250 م"
+          ],
+          "answer": 3,
+          "explain": "3 × 1000 + 250.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x3q5",
+          "type": "tf",
+          "body": "للتحويل إلى وحدة أصغر نضرب.",
+          "answer": true,
+          "explain": "عدد الوحدات الأصغر أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x3q6",
+          "type": "tf",
+          "body": "1 م يساوي 10 سم.",
+          "answer": false,
+          "explain": "1 م يساوي 100 سم.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x3q7",
+          "type": "written",
+          "body": "حول 5 كم و400 م إلى متر.",
+          "modelAnswer": "5 × 1000 + 400 = 5400 م.",
+          "explain": "تحويل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x3q8",
+          "type": "written",
+          "body": "لماذا نضرب عند التحويل إلى وحدة أصغر؟",
+          "modelAnswer": "لأن الوحدة الأصغر تحتاج عددا أكبر منها لتساوي الكمية نفسها.",
+          "explain": "تعليل كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x4-e524",
+      "lessonId": "eg-les-pm4-x4",
+      "topicId": "eg-top-pri4-math-t1-area",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: إيجاد بعد مجهول من المساحة أو المحيط",
+      "questions": [
+        {
+          "id": "e524-pm4-x4q1",
+          "type": "mcq",
+          "body": "محيط مستطيل طوله 8 سم وعرضه 5 سم:",
+          "choices": [
+            "18 سم",
+            "40 سم",
+            "13 سم",
+            "26 سم"
+          ],
+          "answer": 3,
+          "explain": "2 × (8 + 5) = 26.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x4q2",
+          "type": "mcq",
+          "body": "مساحة المستطيل نفسه:",
+          "choices": [
+            "40 سم²",
+            "13 سم²",
+            "26 سم²",
+            "45 سم²"
+          ],
+          "answer": 0,
+          "explain": "8 × 5 = 40 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x4q3",
+          "type": "mcq",
+          "body": "مساحة مربع ضلعه 6 سم:",
+          "choices": [
+            "24 سم²",
+            "12 سم²",
+            "36 سم²",
+            "42 سم²"
+          ],
+          "answer": 2,
+          "explain": "6 × 6 = 36 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x4q4",
+          "type": "mcq",
+          "body": "طول مستطيل مساحته 48 سم² وعرضه 6 سم:",
+          "choices": [
+            "288 سم",
+            "8 سم",
+            "42 سم",
+            "9 سم"
+          ],
+          "answer": 1,
+          "explain": "48 ÷ 6 = 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x4q5",
+          "type": "tf",
+          "body": "محيط مربع ضلعه 6 سم يساوي 24 سم.",
+          "answer": true,
+          "explain": "4 × 6 = 24 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x4q6",
+          "type": "tf",
+          "body": "نقيس المساحة بالسنتيمتر فقط.",
+          "answer": false,
+          "explain": "نقيسها بوحدات مربعة مثل سم².",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x4q7",
+          "type": "written",
+          "body": "مستطيل مساحته 54 سم² وطوله 9 سم، أوجد عرضه.",
+          "modelAnswer": "العرض = 54 ÷ 9 = 6 سم.",
+          "explain": "قسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x4q8",
+          "type": "written",
+          "body": "اذكر الفرق بين المحيط والمساحة.",
+          "modelAnswer": "المحيط طول حدود الشكل، والمساحة المساحة الداخلية بوحدات مربعة.",
+          "explain": "فرق كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x5-e524",
+      "lessonId": "eg-les-pm4-x5",
+      "topicId": "eg-top-pri4-math-t1-mult",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الضرب في 10 و100 و1000 وخاصية التوزيع",
+      "questions": [
+        {
+          "id": "e524-pm4-x5q1",
+          "type": "mcq",
+          "body": "34 × 10 =",
+          "choices": [
+            "340",
+            "3040",
+            "304",
+            "3400"
+          ],
+          "answer": 0,
+          "explain": "نضيف صفرا كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x5q2",
+          "type": "mcq",
+          "body": "34 × 100 =",
+          "choices": [
+            "34000",
+            "340",
+            "3400",
+            "3040"
+          ],
+          "answer": 2,
+          "explain": "نضيف صفرين كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x5q3",
+          "type": "mcq",
+          "body": "7 × 13 =",
+          "choices": [
+            "101",
+            "81",
+            "71",
+            "91"
+          ],
+          "answer": 3,
+          "explain": "70 + 21 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x5q4",
+          "type": "mcq",
+          "body": "6 × 12 بالتوزيع تساوي:",
+          "choices": [
+            "72",
+            "66",
+            "62",
+            "82"
+          ],
+          "answer": 0,
+          "explain": "6 × 10 + 6 × 2 = 72.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x5q5",
+          "type": "tf",
+          "body": "خاصية التوزيع تفيد في تسهيل الضرب.",
+          "answer": true,
+          "explain": "نجزئ العدد الأكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x5q6",
+          "type": "tf",
+          "body": "8 × 10 تساوي 800.",
+          "answer": false,
+          "explain": "8 × 10 = 80.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x5q7",
+          "type": "written",
+          "body": "احسب 9 × 14 بالتوزيع.",
+          "modelAnswer": "9 × 10 + 9 × 4 = 90 + 36 = 126.",
+          "explain": "توزيع كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x5q8",
+          "type": "written",
+          "body": "لماذا يزيد الناتج صفرا عند الضرب في 10؟",
+          "modelAnswer": "لأن كل رقم ينتقل إلى منزلة أعلى بعشرة أمثال قيمته.",
+          "explain": "القيمة المكانية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x6-e524",
+      "lessonId": "eg-les-pm4-x6",
+      "topicId": "eg-top-pri4-math-t1-factors",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الأعداد الأولية والأعداد المركبة",
+      "questions": [
+        {
+          "id": "e524-pm4-x6q1",
+          "type": "mcq",
+          "body": "عدد أولي:",
+          "choices": [
+            "15",
+            "9",
+            "12",
+            "13"
+          ],
+          "answer": 3,
+          "explain": "عاملاه 1 و13 فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x6q2",
+          "type": "mcq",
+          "body": "عدد مركب:",
+          "choices": [
+            "7",
+            "11",
+            "15",
+            "13"
+          ],
+          "answer": 2,
+          "explain": "عوامله 1 و3 و5 و15.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x6q3",
+          "type": "mcq",
+          "body": "عدد عوامل العدد 12:",
+          "choices": [
+            "6",
+            "8",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "1 و2 و3 و4 و6 و12.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x6q4",
+          "type": "mcq",
+          "body": "العدد الأولي الزوجي الوحيد:",
+          "choices": [
+            "8",
+            "4",
+            "2",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "كل زوجي آخر يقبل القسمة على 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x6q5",
+          "type": "tf",
+          "body": "العدد 1 ليس أوليا.",
+          "answer": true,
+          "explain": "له عامل واحد فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x6q6",
+          "type": "tf",
+          "body": "العدد 9 أولي.",
+          "answer": false,
+          "explain": "له العامل 3 أيضا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x6q7",
+          "type": "written",
+          "body": "اكتب عوامل العدد 18.",
+          "modelAnswer": "عوامل 18 هي 1 و2 و3 و6 و9 و18.",
+          "explain": "عوامل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x6q8",
+          "type": "written",
+          "body": "لماذا العدد 15 مركب؟",
+          "modelAnswer": "لأن له أكثر من عاملين هي 1 و3 و5 و15.",
+          "explain": "تعليل كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x7-e524",
+      "lessonId": "eg-les-pm4-x7",
+      "topicId": "eg-top-pri4-math-t1-multdiv",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: القسمة مع الباقي",
+      "questions": [
+        {
+          "id": "e524-pm4-x7q1",
+          "type": "mcq",
+          "body": "47 ÷ 5 يعطي باقيا:",
+          "choices": [
+            "2",
+            "5",
+            "3",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "45 ثم 47 - 45 = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x7q2",
+          "type": "mcq",
+          "body": "100 ÷ 8 يعطي خارج قسمة:",
+          "choices": [
+            "13",
+            "12",
+            "14",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "8 × 12 = 96.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x7q3",
+          "type": "mcq",
+          "body": "باقي 100 ÷ 8:",
+          "choices": [
+            "6",
+            "2",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "100 - 96 = 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x7q4",
+          "type": "mcq",
+          "body": "يمكن أن يكون الباقي في القسمة على 5:",
+          "choices": [
+            "7",
+            "3",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "الباقي أقل من 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x7q5",
+          "type": "tf",
+          "body": "نتحقق من القسمة بالضرب ثم الجمع.",
+          "answer": true,
+          "explain": "المقسوم عليه × الخارج + الباقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x7q6",
+          "type": "tf",
+          "body": "الباقي قد يساوي المقسوم عليه.",
+          "answer": false,
+          "explain": "الباقي دائما أصغر منه.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x7q7",
+          "type": "written",
+          "body": "اقسم 59 على 7 مع الباقي.",
+          "modelAnswer": "7 × 8 = 56 فالخارج 8 والباقي 3.",
+          "explain": "قسمة بباقي كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x7q8",
+          "type": "written",
+          "body": "وزع 25 كرة على 4 أطفال بالتساوي، كم يبقى؟",
+          "modelAnswer": "لكل طفل 6 كرات ويبقى كرة واحدة لأن 4 × 6 = 24.",
+          "explain": "مسألة كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x8-e524",
+      "lessonId": "eg-les-pm4-x8",
+      "topicId": "eg-top-pri4-math-t1-order",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الأقواس وترتيب العمليات",
+      "questions": [
+        {
+          "id": "e524-pm4-x8q1",
+          "type": "mcq",
+          "body": "6 + 4 × 3 =",
+          "choices": [
+            "24",
+            "30",
+            "13",
+            "18"
+          ],
+          "answer": 3,
+          "explain": "نضرب أولا 12 ثم نجمع 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x8q2",
+          "type": "mcq",
+          "body": "(6 + 4) × 3 =",
+          "choices": [
+            "30",
+            "24",
+            "13",
+            "18"
+          ],
+          "answer": 0,
+          "explain": "نجمع داخل القوسين أولا.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x8q3",
+          "type": "mcq",
+          "body": "20 - 12 ÷ 4 =",
+          "choices": [
+            "23",
+            "8",
+            "17",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "12 ÷ 4 = 3 ثم 20 - 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x8q4",
+          "type": "mcq",
+          "body": "18 ÷ 3 + 2 × 4 =",
+          "choices": [
+            "32",
+            "14",
+            "6",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "6 + 8 = 14 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x8q5",
+          "type": "tf",
+          "body": "نبدأ بالعملية داخل الأقواس.",
+          "answer": true,
+          "explain": "الأقواس لها الأولوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x8q6",
+          "type": "tf",
+          "body": "نجمع دائما قبل أن نضرب.",
+          "answer": false,
+          "explain": "الضرب قبل الجمع إلا إذا كان الجمع بين أقواس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x8q7",
+          "type": "written",
+          "body": "احسب 5 + 3 × 6 واذكر الخطوات.",
+          "modelAnswer": "نضرب 3 × 6 = 18 ثم نجمع 5 فيكون الناتج 23.",
+          "explain": "خطوتان كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x8q8",
+          "type": "written",
+          "body": "لماذا وضعت الأقواس في (6 + 4) × 3؟",
+          "modelAnswer": "لتأمر بالجمع أولا فيتغير الناتج عن 6 + 4 × 3.",
+          "explain": "أثر الأقواس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x9-e524",
+      "lessonId": "eg-les-pm4-x9",
+      "topicId": "eg-top-pri4-math-t2-fractions",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الكسور المتكافئة والتبسيط",
+      "questions": [
+        {
+          "id": "e524-pm4-x9q1",
+          "type": "mcq",
+          "body": "كسر يكافئ 1/2:",
+          "choices": [
+            "2/4",
+            "2/3",
+            "1/3",
+            "3/4"
+          ],
+          "answer": 0,
+          "explain": "ضربنا في 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x9q2",
+          "type": "mcq",
+          "body": "كسر يكافئ 2/3:",
+          "choices": [
+            "3/6",
+            "2/6",
+            "4/6",
+            "4/9"
+          ],
+          "answer": 2,
+          "explain": "ضربنا في 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x9q3",
+          "type": "mcq",
+          "body": "تبسيط 6/8:",
+          "choices": [
+            "1/2",
+            "2/3",
+            "6/4",
+            "3/4"
+          ],
+          "answer": 3,
+          "explain": "نقسم على 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x9q4",
+          "type": "mcq",
+          "body": "تبسيط 4/12:",
+          "choices": [
+            "1/3",
+            "2/6",
+            "4/3",
+            "1/4"
+          ],
+          "answer": 0,
+          "explain": "نقسم على 4 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x9q5",
+          "type": "tf",
+          "body": "1/2 و3/6 كسران متكافئان.",
+          "answer": true,
+          "explain": "3 ÷ 6 = 1/2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x9q6",
+          "type": "tf",
+          "body": "عند ضرب البسط وحده نحصل على كسر مكافئ.",
+          "answer": false,
+          "explain": "يجب ضرب البسط والمقام معا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x9q7",
+          "type": "written",
+          "body": "اكتب كسرين يكافئان 1/3.",
+          "modelAnswer": "2/6 و3/9 كسران يكافئان 1/3.",
+          "explain": "ضرب في 2 و3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x9q8",
+          "type": "written",
+          "body": "لماذا نضرب البسط والمقام في العدد نفسه؟",
+          "modelAnswer": "لأننا نضرب الكسر في 1 فتبقى قيمته كما هي.",
+          "explain": "تعليل كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x10-e524",
+      "lessonId": "eg-les-pm4-x10",
+      "topicId": "eg-top-pri4-math-t2-decimals",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: جمع الكسور العشرية وطرحها",
+      "questions": [
+        {
+          "id": "e524-pm4-x10q1",
+          "type": "mcq",
+          "body": "2.5 + 1.75 =",
+          "choices": [
+            "3.75",
+            "4.75",
+            "4.25",
+            "3.25"
+          ],
+          "answer": 2,
+          "explain": "2.50 + 1.75.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x10q2",
+          "type": "mcq",
+          "body": "5.0 - 2.3 =",
+          "choices": [
+            "3.3",
+            "3.7",
+            "2.3",
+            "2.7"
+          ],
+          "answer": 3,
+          "explain": "5.0 - 2.3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x10q3",
+          "type": "mcq",
+          "body": "0.6 + 0.7 =",
+          "choices": [
+            "0.13",
+            "13",
+            "1.13",
+            "1.3"
+          ],
+          "answer": 3,
+          "explain": "6 أعشار و7 أعشار 13 عشرا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x10q4",
+          "type": "mcq",
+          "body": "3.4 - 1.9 =",
+          "choices": [
+            "2.5",
+            "1.5",
+            "1.3",
+            "2.3"
+          ],
+          "answer": 1,
+          "explain": "34 - 19 = 15 عشرا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x10q5",
+          "type": "tf",
+          "body": "2.5 تساوي 2.50.",
+          "answer": true,
+          "explain": "الصفر بعد الجزء العشري لا يغير القيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x10q6",
+          "type": "tf",
+          "body": "نرتب الأعداد العشرية حسب آخر رقم فقط.",
+          "answer": false,
+          "explain": "نرتب حسب الفاصلة العشرية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x10q7",
+          "type": "written",
+          "body": "احسب 4.2 + 3.85.",
+          "modelAnswer": "4.20 + 3.85 = 8.05.",
+          "explain": "أضفنا صفرا كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x10q8",
+          "type": "written",
+          "body": "لماذا نرتب الفواصل في عمود؟",
+          "modelAnswer": "لتتقابل الأجزاء العشرية المتشابهة في القيمة المكانية وتجمع معا.",
+          "explain": "ترتيب كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x11-e524",
+      "lessonId": "eg-les-pm4-x11",
+      "topicId": "eg-top-pri4-math-t2-data",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: المخطط بالنقاط والمدى",
+      "questions": [
+        {
+          "id": "e524-pm4-x11q1",
+          "type": "mcq",
+          "body": "القيمة الأكثر تكرارا في 5 و6 و6 و7 و6 و8:",
+          "choices": [
+            "8",
+            "7",
+            "6",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "تظهر ثلاث مرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x11q2",
+          "type": "mcq",
+          "body": "مدى هذه البيانات:",
+          "choices": [
+            "5",
+            "3",
+            "13",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "8 - 5 = 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x11q3",
+          "type": "mcq",
+          "body": "عدد النقاط فوق العدد 6:",
+          "choices": [
+            "6",
+            "2",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "تكرر 6 ثلاث مرات.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x11q4",
+          "type": "mcq",
+          "body": "مجموع عدد النقاط يساوي:",
+          "choices": [
+            "3",
+            "8",
+            "5",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "عدد القيم 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x11q5",
+          "type": "tf",
+          "body": "المخطط بالنقاط يعرض تكرار القيم.",
+          "answer": true,
+          "explain": "النقاط تتراكم فوق القيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x11q6",
+          "type": "tf",
+          "body": "المدى هو مجموع أكبر وأصغر قيمة.",
+          "answer": false,
+          "explain": "المدى هو الفرق بينهما.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x11q7",
+          "type": "written",
+          "body": "أوجد مدى البيانات 12 و15 و9 و20.",
+          "modelAnswer": "المدى = 20 - 9 = 11.",
+          "explain": "فرق كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x11q8",
+          "type": "written",
+          "body": "ما فائدة المخطط بالنقاط؟",
+          "modelAnswer": "يظهر تكرار كل قيمة بسرعة ويساعد على مقارنة البيانات وإيجاد الأكثر تكرارا.",
+          "explain": "فائدة كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x12-e524",
+      "lessonId": "eg-les-pm4-x12",
+      "topicId": "eg-top-pri4-math-t2-geometry",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: المستقيمات المتوازية والمتعامدة والمتقاطعة",
+      "questions": [
+        {
+          "id": "e524-pm4-x12q1",
+          "type": "mcq",
+          "body": "مستقيمان لا يلتقيان مهما امتدا:",
+          "choices": [
+            "متوازيان",
+            "منحنيان",
+            "متعامدان",
+            "متقاطعان"
+          ],
+          "answer": 0,
+          "explain": "المسافة بينهما ثابتة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x12q2",
+          "type": "mcq",
+          "body": "مستقيمان يصنعان زاوية قائمة:",
+          "choices": [
+            "منحنيان",
+            "متوازيان",
+            "متطابقان",
+            "متعامدان"
+          ],
+          "answer": 3,
+          "explain": "90 درجة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x12q3",
+          "type": "mcq",
+          "body": "جزء له نهايتان:",
+          "choices": [
+            "قطعة مستقيمة",
+            "زاوية",
+            "مستقيم",
+            "شعاع"
+          ],
+          "answer": 0,
+          "explain": "نقطتان تحدانها.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x12q4",
+          "type": "mcq",
+          "body": "جزء له بداية ويمتد في اتجاه واحد:",
+          "choices": [
+            "زاوية قائمة",
+            "نقطة",
+            "شعاع",
+            "قطعة مستقيمة"
+          ],
+          "answer": 2,
+          "explain": "نقطة بداية فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x12q5",
+          "type": "tf",
+          "body": "المتعامدان متقاطعان أيضا.",
+          "answer": true,
+          "explain": "يلتقيان في نقطة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x12q6",
+          "type": "tf",
+          "body": "المستقيمان المتوازيان يتقاطعان في نقطة.",
+          "answer": false,
+          "explain": "لا يتقاطعان أبدا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x12q7",
+          "type": "written",
+          "body": "اذكر مثالين من الحياة لمستقيمين متوازيين.",
+          "modelAnswer": "حافتا السكة الحديدية وجانبا الطريق المستقيم متوازيان.",
+          "explain": "أمثلة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x12q8",
+          "type": "written",
+          "body": "وضح الفرق بين الشعاع والقطعة المستقيمة.",
+          "modelAnswer": "الشعاع له بداية فقط ويمتد، والقطعة لها نقطتان تحدانها من الطرفين.",
+          "explain": "فرق كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm4-x13-e524",
+      "lessonId": "eg-les-pm4-x13",
+      "topicId": "eg-top-pri4-math-t2-angles",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: أنواع الزوايا وجمعها",
+      "questions": [
+        {
+          "id": "e524-pm4-x13q1",
+          "type": "mcq",
+          "body": "زاوية قياسها 70 درجة هي:",
+          "choices": [
+            "منفرجة",
+            "مستقيمة",
+            "قائمة",
+            "حادة"
+          ],
+          "answer": 3,
+          "explain": "أقل من 90 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x13q2",
+          "type": "mcq",
+          "body": "زاوية قياسها 120 درجة هي:",
+          "choices": [
+            "منفرجة",
+            "مستقيمة",
+            "حادة",
+            "قائمة"
+          ],
+          "answer": 0,
+          "explain": "بين 90 و180.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x13q3",
+          "type": "mcq",
+          "body": "زاويتان 40 درجة و50 درجة معا:",
+          "choices": [
+            "90 درجة",
+            "180 درجة",
+            "45 درجة",
+            "10 درجات"
+          ],
+          "answer": 0,
+          "explain": "40 + 50 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x13q4",
+          "type": "mcq",
+          "body": "زاوية مستقيمة مقسمة إلى 120 درجة وزاوية أخرى، الأخرى تساوي:",
+          "choices": [
+            "120 درجة",
+            "90 درجة",
+            "60 درجة",
+            "30 درجة"
+          ],
+          "answer": 2,
+          "explain": "180 - 120 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x13q5",
+          "type": "tf",
+          "body": "قياس الزاوية المستقيمة 180 درجة.",
+          "answer": true,
+          "explain": "نصف دورة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e524-pm4-x13q6",
+          "type": "tf",
+          "body": "الزاوية الحادة أكبر من الزاوية القائمة.",
+          "answer": false,
+          "explain": "الحادة أقل من 90 درجة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x13q7",
+          "type": "written",
+          "body": "زاويتان معا تكونان زاوية قائمة، إحداهما 35 درجة، أوجد الأخرى.",
+          "modelAnswer": "90 - 35 = 55 درجة.",
+          "explain": "طرح كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e524-pm4-x13q8",
+          "type": "written",
+          "body": "كيف تعرف أن الزاوية منفرجة؟",
+          "modelAnswer": "تكون أكبر من الزاوية القائمة وأصغر من المستقيمة، أي بين 90 و180 درجة.",
+          "explain": "تصنيف كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
