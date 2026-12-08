@@ -394209,6 +394209,200 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-p-ict-x1-e522",
+      "lessonId": "eg-les-p-ict-x1",
+      "topicId": "eg-top-prep-ict-g7b",
+      "subjectId": "eg-subj-prep-ict",
+      "title": "اختبار: المفتاح الأساسي والعلاقة بين الجداول",
+      "questions": [
+        {
+          "id": "e522-p-ict-x1q1",
+          "type": "mcq",
+          "body": "حقل يصلح مفتاحا أساسيا:",
+          "choices": [
+            "الصف",
+            "اسم الأب",
+            "رقم الطالب",
+            "المدينة"
+          ],
+          "answer": 2,
+          "explain": "يختلف من طالب إلى آخر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e522-p-ict-x1q2",
+          "type": "mcq",
+          "body": "الصف الكامل من البيانات في الجدول يسمى:",
+          "choices": [
+            "استعلاما",
+            "مفتاحا",
+            "سجلا",
+            "حقلا"
+          ],
+          "answer": 2,
+          "explain": "السجل يضم بيانات عنصر واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "e522-p-ict-x1q3",
+          "type": "mcq",
+          "body": "لربط جدولين نستخدم:",
+          "choices": [
+            "اسم الملف",
+            "حجم الخط",
+            "لونا مشتركا",
+            "حقلا مشتركا"
+          ],
+          "answer": 3,
+          "explain": "الحقل المشترك هو أساس العلاقة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e522-p-ict-x1q4",
+          "type": "mcq",
+          "body": "العمود في الجدول يسمى:",
+          "choices": [
+            "سجلا",
+            "نموذجا",
+            "تقريرا",
+            "حقلا"
+          ],
+          "answer": 3,
+          "explain": "الحقل يمثل نوعا واحدا من البيانات.",
+          "difficulty": 2
+        },
+        {
+          "id": "e522-p-ict-x1q5",
+          "type": "tf",
+          "body": "لا تتكرر قيمة المفتاح الأساسي في سجلين.",
+          "answer": true,
+          "explain": "فرادته تميز كل سجل.",
+          "difficulty": 1
+        },
+        {
+          "id": "e522-p-ict-x1q6",
+          "type": "tf",
+          "body": "يمكن ترك المفتاح الأساسي فارغا.",
+          "answer": false,
+          "explain": "يجب أن تكون له قيمة في كل سجل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e522-p-ict-x1q7",
+          "type": "written",
+          "body": "لماذا لا يصلح الاسم الأول مفتاحا أساسيا؟",
+          "modelAnswer": "لأن عدة طلاب قد يحملون الاسم نفسه فلا يميز السجل بدقة.",
+          "explain": "التكرار كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e522-p-ict-x1q8",
+          "type": "written",
+          "body": "اذكر فائدة المفتاح الأساسي.",
+          "modelAnswer": "يمنع تكرار السجلات ويسرع البحث ويربط الجداول ببعضها.",
+          "explain": "فوائد كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-ict-x2-e522",
+      "lessonId": "eg-les-p-ict-x2",
+      "topicId": "eg-top-prep-ict-g8b",
+      "subjectId": "eg-subj-prep-ict",
+      "title": "اختبار: الروابط والصور في صفحات الويب",
+      "questions": [
+        {
+          "id": "e522-p-ict-x2q1",
+          "type": "mcq",
+          "body": "الوسم المستخدم لإنشاء رابط:",
+          "choices": [
+            "a",
+            "img",
+            "table",
+            "p"
+          ],
+          "answer": 0,
+          "explain": "الوسم a ينشئ الرابط.",
+          "difficulty": 1
+        },
+        {
+          "id": "e522-p-ict-x2q2",
+          "type": "mcq",
+          "body": "الخاصية التي تحدد وجهة الرابط:",
+          "choices": [
+            "src",
+            "alt",
+            "href",
+            "width"
+          ],
+          "answer": 2,
+          "explain": "href تحمل العنوان.",
+          "difficulty": 1
+        },
+        {
+          "id": "e522-p-ict-x2q3",
+          "type": "mcq",
+          "body": "الوسم المستخدم لعرض صورة:",
+          "choices": [
+            "li",
+            "img",
+            "h1",
+            "a"
+          ],
+          "answer": 1,
+          "explain": "img لإدراج الصورة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e522-p-ict-x2q4",
+          "type": "mcq",
+          "body": "الخاصية التي تصف الصورة نصا:",
+          "choices": [
+            "alt",
+            "href",
+            "name",
+            "color"
+          ],
+          "answer": 0,
+          "explain": "alt وصف بديل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e522-p-ict-x2q5",
+          "type": "tf",
+          "body": "الخاصية src تحدد مسار الصورة.",
+          "answer": true,
+          "explain": "src اختصار source.",
+          "difficulty": 1
+        },
+        {
+          "id": "e522-p-ict-x2q6",
+          "type": "tf",
+          "body": "الخاصية alt تحدد عنوان الرابط.",
+          "answer": false,
+          "explain": "alt تصف الصورة، وhref تحدد العنوان.",
+          "difficulty": 2
+        },
+        {
+          "id": "e522-p-ict-x2q7",
+          "type": "written",
+          "body": "لماذا نكتب خاصية alt للصورة؟",
+          "modelAnswer": "لتظهر وصفا للصورة عند تعذر تحميلها ولمن يستخدم قارئ الشاشة.",
+          "explain": "فائدة alt كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e522-p-ict-x2q8",
+          "type": "written",
+          "body": "لماذا نستخدم صورا مناسبة الحجم؟",
+          "modelAnswer": "لأن الصور الكبيرة تبطئ فتح الصفحة والصور المناسبة تحسن سرعة التصفح.",
+          "explain": "سرعة كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
