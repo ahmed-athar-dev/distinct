@@ -540757,6 +540757,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-upt3-mtbf",
+      "lessonId": "les-upt3-mtbf",
+      "topicId": "top-upt-adv2",
+      "subjectId": "subj-it-uptimex",
+      "title": "اختبار: التوافر من MTBF وMTTR",
+      "questions": [
+        {
+          "id": "upt3818-mtbf-1",
+          "type": "mcq",
+          "body": "990÷(990+10):",
+          "choices": [
+            "99%",
+            "90%",
+            "99.9%",
+            "9.9%"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mtbf-2",
+          "type": "mcq",
+          "body": "MTTR=5:",
+          "choices": [
+            "99%",
+            "≈99.5%",
+            "95%",
+            "50%"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mtbf-3",
+          "type": "mcq",
+          "body": "تسريع الإصلاح:",
+          "choices": [
+            "يخفضه",
+            "لا أثر",
+            "يرفع التوافر",
+            "يلغي العطل"
+          ],
+          "answer": 2,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mtbf-4",
+          "type": "mcq",
+          "body": "MTTR هو:",
+          "choices": [
+            "الزمن بين الأعطال",
+            "نسبة",
+            "قانون",
+            "متوسط زمن الإصلاح"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mtbf-5",
+          "type": "mcq",
+          "body": "MTBF هو:",
+          "choices": [
+            "متوسط الزمن بين الأعطال",
+            "زمن الإصلاح",
+            "سرعة",
+            "حجم"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mtbf-6",
+          "type": "tf",
+          "body": "تقليل MTTR يرفع التوافر.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mtbf-7",
+          "type": "tf",
+          "body": "990÷1000=9.9%.",
+          "answer": false,
+          "explain": "99%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mtbf-8",
+          "type": "tf",
+          "body": "MTBF هو الزمن بين الأعطال.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mtbf-9",
+          "type": "tf",
+          "body": "MTTR هو زمن الصيانة الوقائية.",
+          "answer": false,
+          "explain": "الإصلاح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-upt3-ser",
+      "lessonId": "les-upt3-ser",
+      "topicId": "top-upt-adv2",
+      "subjectId": "subj-it-uptimex",
+      "title": "اختبار: التوافر على التوالي",
+      "questions": [
+        {
+          "id": "upt3818-ser-1",
+          "type": "mcq",
+          "body": "99% × 99%:",
+          "choices": [
+            "99%",
+            "98.01%",
+            "100%",
+            "198%"
+          ],
+          "answer": 1,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-ser-2",
+          "type": "mcq",
+          "body": "0.999³ تقريبًا:",
+          "choices": [
+            "99.9%",
+            "97%",
+            "99.7%",
+            "100%"
+          ],
+          "answer": 2,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-ser-3",
+          "type": "mcq",
+          "body": "إضافة مكونات متتابعة:",
+          "choices": [
+            "ترفعه",
+            "لا أثر",
+            "تلغيه",
+            "تخفض التوافر"
+          ],
+          "answer": 3,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-ser-4",
+          "type": "mcq",
+          "body": "التوافر على التوالي:",
+          "choices": [
+            "حاصل ضرب",
+            "مجموع",
+            "فرق",
+            "قسمة"
+          ],
+          "answer": 0,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-ser-5",
+          "type": "mcq",
+          "body": "أقل من أي مكون منفردًا:",
+          "choices": [
+            "لا",
+            "نعم غالبًا",
+            "دائمًا أعلى",
+            "لا يمكن"
+          ],
+          "answer": 1,
+          "explain": "استنتاج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-ser-6",
+          "type": "tf",
+          "body": "التوالي يخفض التوافر الكلي.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-ser-7",
+          "type": "tf",
+          "body": "99%×99%=99%.",
+          "answer": false,
+          "explain": "98.01%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-ser-8",
+          "type": "tf",
+          "body": "التوافر على التوالي حاصل ضرب.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-ser-9",
+          "type": "tf",
+          "body": "التوالي يرفع التوافر.",
+          "answer": false,
+          "explain": "يخفض. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-upt3-par",
+      "lessonId": "les-upt3-par",
+      "topicId": "top-upt-adv2",
+      "subjectId": "subj-it-uptimex",
+      "title": "اختبار: التكرار على التوازي",
+      "questions": [
+        {
+          "id": "upt3818-par-1",
+          "type": "mcq",
+          "body": "1-0.01²:",
+          "choices": [
+            "0.99",
+            "0.9",
+            "0.9999",
+            "0.98"
+          ],
+          "answer": 2,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-par-2",
+          "type": "mcq",
+          "body": "النتيجة بالمئة:",
+          "choices": [
+            "99%",
+            "99.9%",
+            "98%",
+            "99.99%"
+          ],
+          "answer": 3,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-par-3",
+          "type": "mcq",
+          "body": "التكرار على التوازي:",
+          "choices": [
+            "يرفع التوافر",
+            "يخفضه",
+            "لا أثر",
+            "يلغيه"
+          ],
+          "answer": 0,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-par-4",
+          "type": "mcq",
+          "body": "يفقد التكرار فائدته عند:",
+          "choices": [
+            "نسخ مختلفة",
+            "نقطة فشل مشتركة",
+            "فصل المواقع",
+            "فحص دوري"
+          ],
+          "answer": 1,
+          "explain": "تحفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-par-5",
+          "type": "mcq",
+          "body": "الشرط للنجاح:",
+          "choices": [
+            "نسخة واحدة",
+            "تشارك الكهرباء",
+            "فشل مستقل للنسختين",
+            "عطل مشترك"
+          ],
+          "answer": 2,
+          "explain": "شرط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-par-6",
+          "type": "tf",
+          "body": "النسختان المستقلتان ترفعان التوافر.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-par-7",
+          "type": "tf",
+          "body": "1-0.01²=0.99.",
+          "answer": false,
+          "explain": "0.9999. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-par-8",
+          "type": "tf",
+          "body": "نقطة الفشل المشتركة تضعف التكرار.",
+          "answer": true,
+          "explain": "تحفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-par-9",
+          "type": "tf",
+          "body": "التكرار يلغي الحاجة للمراقبة.",
+          "answer": false,
+          "explain": "لا يلغيها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-upt3-year",
+      "lessonId": "les-upt3-year",
+      "topicId": "top-upt-adv2",
+      "subjectId": "subj-it-uptimex",
+      "title": "اختبار: التوقف السنوي المسموح",
+      "questions": [
+        {
+          "id": "upt3818-year-1",
+          "type": "mcq",
+          "body": "دقائق السنة:",
+          "choices": [
+            "52560",
+            "5256000",
+            "8760",
+            "525600"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-year-2",
+          "type": "mcq",
+          "body": "0.1% منها:",
+          "choices": [
+            "525.6",
+            "52.56",
+            "5256",
+            "5.256"
+          ],
+          "answer": 0,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-year-3",
+          "type": "mcq",
+          "body": "بالساعات تقريبًا:",
+          "choices": [
+            "5.26",
+            "8.76",
+            "87.6",
+            "0.88"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-year-4",
+          "type": "mcq",
+          "body": "تسعة إضافية تقلل المسموح:",
+          "choices": [
+            "ضعفين",
+            "100 ضعف",
+            "10 أضعاف",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-year-5",
+          "type": "mcq",
+          "body": "هذه الأرقام:",
+          "choices": [
+            "عقدية",
+            "حكومية",
+            "ثابتة للجميع",
+            "حسابية تعليمية"
+          ],
+          "answer": 3,
+          "explain": "نوع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-year-6",
+          "type": "tf",
+          "body": "0.1% من 525600 يساوي 525.6.",
+          "answer": true,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-year-7",
+          "type": "tf",
+          "body": "525600 هي دقائق الشهر.",
+          "answer": false,
+          "explain": "السنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-year-8",
+          "type": "tf",
+          "body": "525.6÷60≈8.76.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-year-9",
+          "type": "tf",
+          "body": "تسعة إضافية تزيد المسموح.",
+          "answer": false,
+          "explain": "تقلله. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-upt3-mon",
+      "lessonId": "les-upt3-mon",
+      "topicId": "top-upt-adv2",
+      "subjectId": "subj-it-uptimex",
+      "title": "اختبار: المراقبة وزمن الاكتشاف",
+      "questions": [
+        {
+          "id": "upt3818-mon-1",
+          "type": "mcq",
+          "body": "20+40:",
+          "choices": [
+            "60",
+            "20",
+            "40",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mon-2",
+          "type": "mcq",
+          "body": "2+40:",
+          "choices": [
+            "38",
+            "42",
+            "40",
+            "80"
+          ],
+          "answer": 1,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mon-3",
+          "type": "mcq",
+          "body": "التوفير:",
+          "choices": [
+            "60 دقيقة",
+            "2 دقيقة",
+            "18 دقيقة",
+            "40 دقيقة"
+          ],
+          "answer": 2,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mon-4",
+          "type": "mcq",
+          "body": "المراقبة تقصر:",
+          "choices": [
+            "زمن الإصلاح فقط",
+            "حجم الملف",
+            "اللون",
+            "زمن الاكتشاف"
+          ],
+          "answer": 3,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mon-5",
+          "type": "mcq",
+          "body": "التنبيه التلقائي:",
+          "choices": [
+            "إشعار عند العطل",
+            "حذف السجل",
+            "إخفاء العطل",
+            "إيقاف الخدمة"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mon-6",
+          "type": "tf",
+          "body": "المراقبة تقلل زمن الاكتشاف.",
+          "answer": true,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mon-7",
+          "type": "tf",
+          "body": "20+40=40.",
+          "answer": false,
+          "explain": "60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mon-8",
+          "type": "tf",
+          "body": "60-42=18.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "upt3818-mon-9",
+          "type": "tf",
+          "body": "زمن الاكتشاف لا يدخل في التوقف.",
+          "answer": false,
+          "explain": "يدخل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
