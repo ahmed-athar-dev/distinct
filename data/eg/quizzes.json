@@ -375876,6 +375876,782 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-mat-x1-e486",
+      "lessonId": "eg-les-g11-mat-x1",
+      "topicId": "eg-top-g11-math-u1",
+      "subjectId": "eg-subj-g11-math",
+      "title": "اختبار: الدالة الحقيقية: المجال والتعويض وإيجاد القيم",
+      "questions": [
+        {
+          "id": "e486-g11-mat-x1q1",
+          "type": "mcq",
+          "body": "f(x) = x² − 3x + 2 فإن f(2):",
+          "choices": [
+            "0",
+            "−4",
+            "2",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "4 − 6 + 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x1q2",
+          "type": "mcq",
+          "body": "مجال الدالة 1 ÷ (x − 3):",
+          "choices": [
+            "كل الأعداد الحقيقية ما عدا 3",
+            "x أكبر من 3",
+            "كل الأعداد",
+            "x = 3 فقط"
+          ],
+          "answer": 0,
+          "explain": "استبعاد جذر المقام.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x1q3",
+          "type": "mcq",
+          "body": "f(0) للدالة x² − 3x + 2:",
+          "choices": [
+            "0",
+            "2",
+            "−3",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "التعويض بالصفر.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x1q4",
+          "type": "mcq",
+          "body": "f(3) للدالة نفسها:",
+          "choices": [
+            "−2",
+            "9",
+            "0",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "9 − 9 + 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x1q5",
+          "type": "tf",
+          "body": "مجال كثيرة الحدود كل الأعداد الحقيقية.",
+          "answer": true,
+          "explain": "لا مقام ولا جذر زوجي.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x1q6",
+          "type": "tf",
+          "body": "يمكن لعنصر في المجال أن يقابل صورتين.",
+          "answer": false,
+          "explain": "تعريف الدالة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x1q7",
+          "type": "written",
+          "body": "أوجد مجال الدالة 5 ÷ (x + 2).",
+          "modelAnswer": "كل الأعداد الحقيقية ما عدا سالب 2 لأنه يجعل المقام صفرا.",
+          "explain": "استبعاد الجذر.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x1q8",
+          "type": "written",
+          "body": "f(x) = 2x + 1 أوجد f(4).",
+          "modelAnswer": "2 × 4 + 1 = 9.",
+          "explain": "تعويض مباشر.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mat-x2-e486",
+      "lessonId": "eg-les-g11-mat-x2",
+      "topicId": "eg-top-g11-math-u2",
+      "subjectId": "eg-subj-g11-math",
+      "title": "اختبار: قوانين الأسس واللوغاريتمات وتطبيقاتها",
+      "questions": [
+        {
+          "id": "e486-g11-mat-x2q1",
+          "type": "mcq",
+          "body": "لوغاريتم 8 للأساس 2:",
+          "choices": [
+            "3",
+            "2",
+            "4",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "2³ = 8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x2q2",
+          "type": "mcq",
+          "body": "لوغاريتم 1000 للأساس 10:",
+          "choices": [
+            "100",
+            "30",
+            "3",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "10³ = 1000 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x2q3",
+          "type": "mcq",
+          "body": "log 2 + log 5 بالأساس 10:",
+          "choices": [
+            "7",
+            "3",
+            "log 7",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "log 10 = 1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x2q4",
+          "type": "mcq",
+          "body": "لوغاريتم 32 للأساس 2:",
+          "choices": [
+            "16",
+            "6",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "2⁵ = 32 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x2q5",
+          "type": "tf",
+          "body": "لوغاريتم حاصل الضرب يساوي مجموع اللوغاريتمين.",
+          "answer": true,
+          "explain": "قانون أساسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x2q6",
+          "type": "tf",
+          "body": "log(a + b) = log a + log b.",
+          "answer": false,
+          "explain": "لا قانون للجمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x2q7",
+          "type": "written",
+          "body": "احسب لوغاريتم 81 للأساس 3.",
+          "modelAnswer": "3 أس 4 = 81 فاللوغاريتم يساوي 4.",
+          "explain": "تعريف اللوغاريتم.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x2q8",
+          "type": "written",
+          "body": "بسط: log 12 − log 3 بالأساس 10.",
+          "modelAnswer": "log(12 ÷ 3) = log 4.",
+          "explain": "قانون القسمة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mat-x3-e486",
+      "lessonId": "eg-les-g11-mat-x3",
+      "topicId": "eg-top-g11-math-u3",
+      "subjectId": "eg-subj-g11-math",
+      "title": "اختبار: النهايات: التعويض المباشر والتحليل لإزالة عدم التعيين",
+      "questions": [
+        {
+          "id": "e486-g11-mat-x3q1",
+          "type": "mcq",
+          "body": "نهاية (x² − 4) ÷ (x − 2) عندما x تقترب من 2:",
+          "choices": [
+            "0",
+            "غير موجودة",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "x + 2 = 4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x3q2",
+          "type": "mcq",
+          "body": "عند التعويض وحصول 0 ÷ 0 نلجأ إلى:",
+          "choices": [
+            "إعلان عدم وجود النهاية",
+            "اعتبارها واحدا",
+            "اعتبارها صفرا",
+            "التحليل والحذف"
+          ],
+          "answer": 3,
+          "explain": "إزالة عدم التعيين.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x3q3",
+          "type": "mcq",
+          "body": "نهاية (x² − 9) ÷ (x − 3) عندما x تقترب من 3:",
+          "choices": [
+            "6",
+            "0",
+            "9",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "x + 3 = 6 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x3q4",
+          "type": "mcq",
+          "body": "نهاية الدالة 3x + 1 عندما x تقترب من 2:",
+          "choices": [
+            "3",
+            "6",
+            "7",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "تعويض مباشر.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x3q5",
+          "type": "tf",
+          "body": "التعويض المباشر هو الخطوة الأولى دائما لحساب النهاية.",
+          "answer": true,
+          "explain": "قاعدة البداية.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x3q6",
+          "type": "tf",
+          "body": "0 ÷ 0 تعني أن النهاية صفر دائما.",
+          "answer": false,
+          "explain": "عدم تعيين يحتاج معالجة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x3q7",
+          "type": "written",
+          "body": "احسب نهاية (x² − 1) ÷ (x − 1) عندما x تقترب من 1.",
+          "modelAnswer": "نحلل البسط (x − 1)(x + 1) ونحذف (x − 1) فيتبقى x + 1 وبالتعويض النهاية 2.",
+          "explain": "خطوات كاملة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x3q8",
+          "type": "written",
+          "body": "متى نستخدم التحليل في حساب النهايات؟",
+          "modelAnswer": "عندما يعطي التعويض المباشر صورة عدم تعيين مثل صفر على صفر فنحذف العامل المشترك ثم نعوض.",
+          "explain": "منهج الحل كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mat-x4-e486",
+      "lessonId": "eg-les-g11-mat-x4",
+      "topicId": "eg-top-g11-math-u4",
+      "subjectId": "eg-subj-g11-math",
+      "title": "اختبار: النسب المثلثية والمتطابقة الأساسية",
+      "questions": [
+        {
+          "id": "e486-g11-mat-x4q1",
+          "type": "mcq",
+          "body": "إذا كانت جا θ = 3 ÷ 5 لزاوية حادة فإن جتا θ:",
+          "choices": [
+            "4 ÷ 5",
+            "5 ÷ 3",
+            "3 ÷ 4",
+            "1 ÷ 5"
+          ],
+          "answer": 0,
+          "explain": "جذر (1 − 9/25).",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x4q2",
+          "type": "mcq",
+          "body": "ظا θ في المثال السابق:",
+          "choices": [
+            "5 ÷ 4",
+            "4 ÷ 3",
+            "3 ÷ 5",
+            "3 ÷ 4"
+          ],
+          "answer": 3,
+          "explain": "جا ÷ جتا كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x4q3",
+          "type": "mcq",
+          "body": "إذا كانت جا θ = 12 ÷ 13 لزاوية حادة فإن جتا θ:",
+          "choices": [
+            "13 ÷ 12",
+            "12 ÷ 5",
+            "1 ÷ 13",
+            "5 ÷ 13"
+          ],
+          "answer": 3,
+          "explain": "جذر (1 − 144/169).",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x4q4",
+          "type": "mcq",
+          "body": "جا 30 تساوي جتا:",
+          "choices": [
+            "45",
+            "30",
+            "90",
+            "60"
+          ],
+          "answer": 3,
+          "explain": "زوايا متتامة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x4q5",
+          "type": "tf",
+          "body": "جا تربيع θ + جتا تربيع θ = 1 لأي زاوية.",
+          "answer": true,
+          "explain": "متطابقة فيثاغورس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x4q6",
+          "type": "tf",
+          "body": "الوتر هو الضلع المقابل للزاوية الحادة المطلوبة.",
+          "answer": false,
+          "explain": "المقابل للقائمة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x4q7",
+          "type": "written",
+          "body": "أثبت أن (1 − جا²θ) ÷ جتا θ = جتا θ.",
+          "modelAnswer": "من المتطابقة 1 − جا²θ = جتا²θ، وبقسمة الطرفين على جتا θ نحصل على جتا θ.",
+          "explain": "برهان جبري كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x4q8",
+          "type": "written",
+          "body": "إذا كانت ظا θ = 1 لزاوية حادة فما قياسها؟",
+          "modelAnswer": "ظا 45 = 1 لأن المقابل يساوي المجاور، فالزاوية 45 درجة.",
+          "explain": "زاوية خاصة كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mat-x5-e486",
+      "lessonId": "eg-les-g11-mat-x5",
+      "topicId": "eg-top-g11-mat3-al",
+      "subjectId": "eg-subj-g11-math",
+      "title": "اختبار: البراهين الجبرية: إثبات المتطابقات وخطوات البرهان",
+      "questions": [
+        {
+          "id": "e486-g11-mat-x5q1",
+          "type": "mcq",
+          "body": "(a + b) تربيع تساوي:",
+          "choices": [
+            "a² + 2ab + b²",
+            "2a² + 2b²",
+            "a² + ab + b²",
+            "a² + b²"
+          ],
+          "answer": 0,
+          "explain": "نشر كامل كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x5q2",
+          "type": "mcq",
+          "body": "الفرق بين مربعين a² − b² يساوي:",
+          "choices": [
+            "(a − b)²",
+            "(a + b)²",
+            "a − b",
+            "(a − b)(a + b)"
+          ],
+          "answer": 3,
+          "explain": "تحليل معروف.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x5q3",
+          "type": "mcq",
+          "body": "(a + b)² − (a − b)² يساوي:",
+          "choices": [
+            "0",
+            "4ab",
+            "a² − b²",
+            "2ab"
+          ],
+          "answer": 1,
+          "explain": "طرح المنشورين.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x5q4",
+          "type": "mcq",
+          "body": "المتطابقة تكون صحيحة:",
+          "choices": [
+            "لكل قيم المتغيرات",
+            "عند الصفر فقط",
+            "لقيمة واحدة فقط",
+            "للأعداد الموجبة فقط"
+          ],
+          "answer": 0,
+          "explain": "تعريفها كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x5q5",
+          "type": "tf",
+          "body": "(a − b)² = a² − 2ab + b².",
+          "answer": true,
+          "explain": "نشر صحيح كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x5q6",
+          "type": "tf",
+          "body": "(a + b)² = a² + b² متطابقة صحيحة.",
+          "answer": false,
+          "explain": "ينقصها 2ab كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x5q7",
+          "type": "written",
+          "body": "برهن أن (x + 1)² − x² = 2x + 1.",
+          "modelAnswer": "بالنشر: x² + 2x + 1 − x² = 2x + 1 وهو الطرف الأيسر فيتم البرهان.",
+          "explain": "خطوات معللة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x5q8",
+          "type": "written",
+          "body": "حلل x² − 25 إلى عوامل.",
+          "modelAnswer": "فرق بين مربعين: (x − 5)(x + 5).",
+          "explain": "فرق مربعين كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mat-x6-e486",
+      "lessonId": "eg-les-g11-mat-x6",
+      "topicId": "eg-top-g11-mat3-sq",
+      "subjectId": "eg-subj-g11-math",
+      "title": "اختبار: المتتابعات الحسابية والهندسية: الحد العام والمجموع",
+      "questions": [
+        {
+          "id": "e486-g11-mat-x6q1",
+          "type": "mcq",
+          "body": "الحد العاشر لمتتابعة حسابية a = 3 و d = 2:",
+          "choices": [
+            "21",
+            "23",
+            "30",
+            "19"
+          ],
+          "answer": 0,
+          "explain": "3 + 9 × 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x6q2",
+          "type": "mcq",
+          "body": "مجموع أول 10 حدود منها:",
+          "choices": [
+            "105",
+            "240",
+            "60",
+            "120"
+          ],
+          "answer": 3,
+          "explain": "5 × 24 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x6q3",
+          "type": "mcq",
+          "body": "الحد الرابع لمتتابعة هندسية a = 2 و r = 3:",
+          "choices": [
+            "162",
+            "36",
+            "54",
+            "18"
+          ],
+          "answer": 2,
+          "explain": "2 × 27 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x6q4",
+          "type": "mcq",
+          "body": "الحد السادس لحسابية a = 5 و d = 3:",
+          "choices": [
+            "23",
+            "20",
+            "15",
+            "18"
+          ],
+          "answer": 1,
+          "explain": "5 + 15 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x6q5",
+          "type": "tf",
+          "body": "في المتتابعة الهندسية نضرب الحد في نسبة ثابتة.",
+          "answer": true,
+          "explain": "تعريفها كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x6q6",
+          "type": "tf",
+          "body": "الحد الأول يقابل r أس 1 في القانون.",
+          "answer": false,
+          "explain": "يقابل r أس 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x6q7",
+          "type": "written",
+          "body": "متتابعة حسابية حدها الأول 7 وأساسها 4، أوجد حدها الخامس.",
+          "modelAnswer": "a₅ = 7 + 4 × 4 = 23.",
+          "explain": "تطبيق القانون.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x6q8",
+          "type": "written",
+          "body": "متتابعة هندسية a = 5 و r = 2، أوجد حدها الخامس.",
+          "modelAnswer": "a₅ = 5 × 2 أس 4 = 80.",
+          "explain": "تطبيق هندسي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mat-x7-e486",
+      "lessonId": "eg-les-g11-mat-x7",
+      "topicId": "eg-top-g11-mat3-cx",
+      "subjectId": "eg-subj-g11-math",
+      "title": "اختبار: الأعداد المركبة وحل المعادلات التربيعية ذات المميز السالب",
+      "questions": [
+        {
+          "id": "e486-g11-mat-x7q1",
+          "type": "mcq",
+          "body": "جذرا المعادلة x تربيع + 4 = 0:",
+          "choices": [
+            "2 و −2",
+            "4i و −4i",
+            "2i و −2i",
+            "لا جذور"
+          ],
+          "answer": 2,
+          "explain": "x² = −4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x7q2",
+          "type": "mcq",
+          "body": "مميز المعادلة x² − 2x + 5 = 0:",
+          "choices": [
+            "16",
+            "24",
+            "−12",
+            "−16"
+          ],
+          "answer": 3,
+          "explain": "4 − 20 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x7q3",
+          "type": "mcq",
+          "body": "جذرا x² − 2x + 5 = 0:",
+          "choices": [
+            "2 + 4i و 2 − 4i",
+            "1 + 4i و 1 − 4i",
+            "−1 ± 2i",
+            "1 + 2i و 1 − 2i"
+          ],
+          "answer": 3,
+          "explain": "(2 ± 4i) ÷ 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x7q4",
+          "type": "mcq",
+          "body": "مجموع جذري المعادلة السابقة:",
+          "choices": [
+            "4i",
+            "2",
+            "−2",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "−b ÷ a كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x7q5",
+          "type": "tf",
+          "body": "الجذران المركبان لمعادلة حقيقية المعاملات يكونان مترافقين.",
+          "answer": true,
+          "explain": "زوج مترافق كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x7q6",
+          "type": "tf",
+          "body": "√(−9) = −3.",
+          "answer": false,
+          "explain": "تساوي 3i كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x7q7",
+          "type": "written",
+          "body": "حل المعادلة x تربيع + 9 = 0.",
+          "modelAnswer": "x تربيع = −9 فالجذران x = 3i و x = −3i.",
+          "explain": "حل مباشر كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x7q8",
+          "type": "written",
+          "body": "تحقق أن حاصل ضرب جذري x² − 2x + 5 = 0 يساوي 5.",
+          "modelAnswer": "(1 + 2i)(1 − 2i) = 1 − 4i² = 1 + 4 = 5 وهو c ÷ a.",
+          "explain": "تحقق كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-mat-x8-e486",
+      "lessonId": "eg-les-g11-mat-x8",
+      "topicId": "eg-top-g11-mat3-gm",
+      "subjectId": "eg-subj-g11-math",
+      "title": "اختبار: المستقيم في المستوى: الميل ومعادلة المستقيم والمسافة",
+      "questions": [
+        {
+          "id": "e486-g11-mat-x8q1",
+          "type": "mcq",
+          "body": "ميل المستقيم المار بـ (1, 2) و (3, 6):",
+          "choices": [
+            "نصف",
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "4 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x8q2",
+          "type": "mcq",
+          "body": "معادلة المستقيم في المثال السابق:",
+          "choices": [
+            "y = x + 2",
+            "y = 2x",
+            "y = 4x",
+            "y = 2x + 2"
+          ],
+          "answer": 1,
+          "explain": "يمر بنقطة الأصل هنا.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x8q3",
+          "type": "mcq",
+          "body": "المسافة بين (1, 2) و (3, 6):",
+          "choices": [
+            "4",
+            "6",
+            "2√5",
+            "√8"
+          ],
+          "answer": 2,
+          "explain": "جذر 20 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x8q4",
+          "type": "mcq",
+          "body": "ميل المستقيم المار بـ (0, 1) و (2, 7):",
+          "choices": [
+            "3",
+            "3.5",
+            "6",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "6 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x8q5",
+          "type": "tf",
+          "body": "المستقيمان المتوازيان لهما الميل نفسه.",
+          "answer": true,
+          "explain": "شرط التوازي.",
+          "difficulty": 1
+        },
+        {
+          "id": "e486-g11-mat-x8q6",
+          "type": "tf",
+          "body": "المستقيمان المتعامدان مجموع ميليهما صفر.",
+          "answer": false,
+          "explain": "حاصل ضربهما −1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x8q7",
+          "type": "written",
+          "body": "أوجد معادلة المستقيم المار بـ (0, 1) وميله 3.",
+          "modelAnswer": "y = 3x + 1 لأن المقطع الصادي 1 والميل 3.",
+          "explain": "ميل ومقطع كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e486-g11-mat-x8q8",
+          "type": "written",
+          "body": "هل المستقيمان y = 2x + 5 و y = −(1÷2)x + 3 متعامدان؟",
+          "modelAnswer": "نعم لأن حاصل ضرب ميليهما 2 × (−1 ÷ 2) = −1.",
+          "explain": "شرط التعامد.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
