@@ -382666,6 +382666,491 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-ict-x1-e502",
+      "lessonId": "eg-les-g11-ict-x1",
+      "topicId": "eg-top-g11-it-webbasics",
+      "subjectId": "eg-subj-g11-ict",
+      "title": "اختبار: لغة HTML وبنية صفحة الويب",
+      "questions": [
+        {
+          "id": "e502-g11-ict-x1q1",
+          "type": "mcq",
+          "body": "لغة وصف محتوى صفحات الويب:",
+          "choices": [
+            "HTML",
+            "Python",
+            "Excel",
+            "SQL"
+          ],
+          "answer": 0,
+          "explain": "لغة ترميز كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x1q2",
+          "type": "mcq",
+          "body": "الوسم المستخدم للفقرة:",
+          "choices": [
+            "a",
+            "img",
+            "ul",
+            "p"
+          ],
+          "answer": 3,
+          "explain": "paragraph كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x1q3",
+          "type": "mcq",
+          "body": "الجزء الذي يظهر للزائر:",
+          "choices": [
+            "head",
+            "body",
+            "meta",
+            "title"
+          ],
+          "answer": 1,
+          "explain": "محتوى الصفحة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x1q4",
+          "type": "mcq",
+          "body": "لغة تنسيق شكل الصفحة:",
+          "choices": [
+            "SQL",
+            "CSS",
+            "HTML",
+            "BIOS"
+          ],
+          "answer": 1,
+          "explain": "ألوان وخطوط.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x1q5",
+          "type": "tf",
+          "body": "الوسم a يستخدم لإنشاء رابط.",
+          "answer": true,
+          "explain": "anchor كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x1q6",
+          "type": "tf",
+          "body": "وسم title يظهر داخل body كفقرة.",
+          "answer": false,
+          "explain": "داخل head كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x1q7",
+          "type": "written",
+          "body": "اشرح الفرق بين HTML وCSS.",
+          "modelAnswer": "HTML تصف بنية المحتوى كالعناوين والفقرات، وCSS تتحكم في مظهره كالألوان والخطوط.",
+          "explain": "فرق كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x1q8",
+          "type": "written",
+          "body": "لماذا يجب إغلاق الوسوم؟",
+          "modelAnswer": "لأن الإغلاق يحدد نهاية العنصر فيعرض المتصفح الصفحة بشكل صحيح دون اضطراب.",
+          "explain": "إغلاق كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-ict-x2-e502",
+      "lessonId": "eg-les-g11-ict-x2",
+      "topicId": "eg-top-g11-it-project",
+      "subjectId": "eg-subj-g11-ict",
+      "title": "اختبار: مراحل إنتاج مشروع رقمي",
+      "questions": [
+        {
+          "id": "e502-g11-ict-x2q1",
+          "type": "mcq",
+          "body": "أول مراحل إنتاج المشروع:",
+          "choices": [
+            "النشر",
+            "التخطيط",
+            "الصيانة",
+            "الاختبار"
+          ],
+          "answer": 1,
+          "explain": "تبدأ بالفكرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x2q2",
+          "type": "mcq",
+          "body": "مرحلة كشف الأخطاء:",
+          "choices": [
+            "الاختبار",
+            "التصميم",
+            "التخطيط",
+            "النشر"
+          ],
+          "answer": 0,
+          "explain": "قبل الإطلاق.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x2q3",
+          "type": "mcq",
+          "body": "رسم هيكل المشروع يتم في:",
+          "choices": [
+            "الاختبار",
+            "الصيانة",
+            "التصميم",
+            "النشر"
+          ],
+          "answer": 2,
+          "explain": "نماذج الشاشات.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x2q4",
+          "type": "mcq",
+          "body": "المرحلة التي تلي التنفيذ:",
+          "choices": [
+            "التخطيط",
+            "الفكرة",
+            "التصميم",
+            "الاختبار"
+          ],
+          "answer": 3,
+          "explain": "فحص النتيجة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x2q5",
+          "type": "tf",
+          "body": "يجب أن يبدأ المشروع بالتخطيط.",
+          "answer": true,
+          "explain": "تحديد الهدف.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x2q6",
+          "type": "tf",
+          "body": "يمكن نشر المشروع دون اختبار دون أي أثر.",
+          "answer": false,
+          "explain": "قد تظهر أخطاء.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x2q7",
+          "type": "written",
+          "body": "رتب مراحل إنتاج المشروع الرقمي.",
+          "modelAnswer": "التخطيط ثم التصميم ثم التنفيذ ثم الاختبار ثم النشر والصيانة.",
+          "explain": "ترتيب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x2q8",
+          "type": "written",
+          "body": "لماذا يهم تحديد الجمهور المستهدف في التخطيط؟",
+          "modelAnswer": "لأن تصميم المشروع ومحتواه يختاران بحسب احتياجات من سيستخدمونه فيكون أنفع.",
+          "explain": "جمهور كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-ict-x3-e502",
+      "lessonId": "eg-les-g11-ict-x3",
+      "topicId": "eg-top-g11-it-build",
+      "subjectId": "eg-subj-g11-ict",
+      "title": "اختبار: بناء صفحات موقع القاموس المصور",
+      "questions": [
+        {
+          "id": "e502-g11-ict-x3q1",
+          "type": "mcq",
+          "body": "الخاصية التي تحدد وجهة الرابط:",
+          "choices": [
+            "src",
+            "title",
+            "href",
+            "alt"
+          ],
+          "answer": 2,
+          "explain": "عنوان الصفحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x3q2",
+          "type": "mcq",
+          "body": "الوسم المستخدم لعرض صورة:",
+          "choices": [
+            "li",
+            "img",
+            "h1",
+            "p"
+          ],
+          "answer": 1,
+          "explain": "image كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x3q3",
+          "type": "mcq",
+          "body": "الخاصية التي تصف الصورة نصيا:",
+          "choices": [
+            "css",
+            "alt",
+            "href",
+            "id"
+          ],
+          "answer": 1,
+          "explain": "نص بديل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x3q4",
+          "type": "mcq",
+          "body": "سبب شيوع مشاكل الصور والروابط:",
+          "choices": [
+            "لون الخط",
+            "قصر الشاشة",
+            "خطأ المسار",
+            "حجم الورق"
+          ],
+          "answer": 2,
+          "explain": "ملف غير موجود.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x3q5",
+          "type": "tf",
+          "body": "ينصح بقائمة تنقل موحدة في الصفحات.",
+          "answer": true,
+          "explain": "تسهل التصفح.",
+          "difficulty": 1
+        },
+        {
+          "id": "e502-g11-ict-x3q6",
+          "type": "tf",
+          "body": "خاصية alt تحدد موقع الملف.",
+          "answer": false,
+          "explain": "تصف الصورة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x3q7",
+          "type": "written",
+          "body": "ما عناصر صفحة مصطلح في القاموس المصور؟",
+          "modelAnswer": "عنوان بوسم h1 وصورة بوسم img وفقرة تعريف، مع رابط للعودة إلى الصفحة الرئيسية.",
+          "explain": "عناصر كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e502-g11-ict-x3q8",
+          "type": "written",
+          "body": "لماذا ننظم الملفات في مجلدات؟",
+          "modelAnswer": "حتى تكون مسارات الصور والروابط صحيحة وسهلة الصيانة فلا تظهر أخطاء عرض.",
+          "explain": "تنظيم كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pai-x1-e503",
+      "lessonId": "eg-les-g11-pai-x1",
+      "topicId": "eg-top-g11-pa-cyber",
+      "subjectId": "eg-subj-g11-progai",
+      "title": "اختبار: أساسيات الأمن السيبراني وكلمات المرور",
+      "questions": [
+        {
+          "id": "e503-g11-pai-x1q1",
+          "type": "mcq",
+          "body": "حماية الأجهزة والبيانات من الاختراق تسمى:",
+          "choices": [
+            "التصميم",
+            "الأمن السيبراني",
+            "التخزين",
+            "البرمجة"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e503-g11-pai-x1q2",
+          "type": "mcq",
+          "body": "خداع المستخدم لكشف بياناته:",
+          "choices": [
+            "الضغط",
+            "التحديث",
+            "التصيد",
+            "النسخ"
+          ],
+          "answer": 2,
+          "explain": "هجوم شائع كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e503-g11-pai-x1q3",
+          "type": "mcq",
+          "body": "كلمة المرور القوية:",
+          "choices": [
+            "رقم 1234",
+            "تاريخ الميلاد",
+            "اسم المستخدم",
+            "طويلة وتجمع أنواعا من الرموز"
+          ],
+          "answer": 3,
+          "explain": "يصعب تخمينها.",
+          "difficulty": 2
+        },
+        {
+          "id": "e503-g11-pai-x1q4",
+          "type": "mcq",
+          "body": "وسيلة حماية إضافية عند الدخول:",
+          "choices": [
+            "التحقق بخطوتين",
+            "إيقاف التحديث",
+            "فتح كل الروابط",
+            "مشاركة كلمة المرور"
+          ],
+          "answer": 0,
+          "explain": "طبقة ثانية كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e503-g11-pai-x1q5",
+          "type": "tf",
+          "body": "تحديث البرامج يساعد في سد الثغرات.",
+          "answer": true,
+          "explain": "إصلاحات أمنية.",
+          "difficulty": 1
+        },
+        {
+          "id": "e503-g11-pai-x1q6",
+          "type": "tf",
+          "body": "يفضل استخدام كلمة المرور نفسها لكل الحسابات.",
+          "answer": false,
+          "explain": "اختراق واحد يكشف الكل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e503-g11-pai-x1q7",
+          "type": "written",
+          "body": "اذكر وسيلتين لحماية حسابك.",
+          "modelAnswer": "استخدام كلمة مرور قوية مختلفة لكل حساب وتفعيل التحقق بخطوتين مع تحديث البرامج.",
+          "explain": "حماية كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e503-g11-pai-x1q8",
+          "type": "written",
+          "body": "كيف تتعرف على رسالة تصيد؟",
+          "modelAnswer": "تطلب بيانات سرية بإلحاح وتحوي رابطا مجهولا أو عنوان مرسل غريبا وأخطاء لغوية.",
+          "explain": "تمييز كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-pai-x2-e503",
+      "lessonId": "eg-les-g11-pai-x2",
+      "topicId": "eg-top-g11-pa-webapp",
+      "subjectId": "eg-subj-g11-progai",
+      "title": "اختبار: تطبيقات الويب: العميل والخادم",
+      "questions": [
+        {
+          "id": "e503-g11-pai-x2q1",
+          "type": "mcq",
+          "body": "الذي يرسل الطلب في نموذج العميل والخادم:",
+          "choices": [
+            "المتصفح",
+            "الطابعة",
+            "الراوتر فقط",
+            "قاعدة البيانات"
+          ],
+          "answer": 0,
+          "explain": "العميل كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e503-g11-pai-x2q2",
+          "type": "mcq",
+          "body": "الواجهة التي يراها المستخدم:",
+          "choices": [
+            "الخادمية",
+            "السحابية",
+            "الأمامية",
+            "الخلفية"
+          ],
+          "answer": 2,
+          "explain": "Front-end كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e503-g11-pai-x2q3",
+          "type": "mcq",
+          "body": "لغة تنسيق الواجهة:",
+          "choices": [
+            "Python",
+            "C",
+            "SQL",
+            "CSS"
+          ],
+          "answer": 3,
+          "explain": "شكل الصفحة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e503-g11-pai-x2q4",
+          "type": "mcq",
+          "body": "تخزين بيانات المستخدمين يتم في:",
+          "choices": [
+            "قاعدة البيانات",
+            "الشاشة",
+            "لوحة المفاتيح",
+            "الطابعة"
+          ],
+          "answer": 0,
+          "explain": "في الخلفية كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e503-g11-pai-x2q5",
+          "type": "tf",
+          "body": "تعمل تطبيقات الويب عبر المتصفح.",
+          "answer": true,
+          "explain": "دون تثبيت كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e503-g11-pai-x2q6",
+          "type": "tf",
+          "body": "الخادم هو الذي يرسل الطلب في كل مرة.",
+          "answer": false,
+          "explain": "العميل يرسله.",
+          "difficulty": 2
+        },
+        {
+          "id": "e503-g11-pai-x2q7",
+          "type": "written",
+          "body": "اشرح نموذج العميل والخادم.",
+          "modelAnswer": "يرسل المتصفح طلبا إلى الخادم فيعالجه ويرد بصفحة أو بيانات تعرض للمستخدم.",
+          "explain": "نموذج كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e503-g11-pai-x2q8",
+          "type": "written",
+          "body": "اذكر الفرق بين الواجهة الأمامية والخلفية.",
+          "modelAnswer": "الأمامية ما يراه المستخدم ويتفاعل معه، والخلفية تنفذ المنطق وتتعامل مع الخادم وقاعدة البيانات.",
+          "explain": "فرق كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
