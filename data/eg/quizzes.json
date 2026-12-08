@@ -368116,6 +368116,200 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-ict-c1-e473",
+      "lessonId": "eg-les-g12-ict-c1",
+      "topicId": "eg-top-g12-ict-u1",
+      "subjectId": "eg-subj-g12-ict",
+      "title": "اختبار: التحويل اليدوي من العشري إلى الثنائي وبالعكس مع حالات الاختبار",
+      "questions": [
+        {
+          "id": "e473-g12-ict-c1q1",
+          "type": "mcq",
+          "body": "13 بالنظام الثنائي:",
+          "choices": [
+            "1001",
+            "1101",
+            "1011",
+            "1110"
+          ],
+          "answer": 1,
+          "explain": "8 + 4 + 1 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e473-g12-ict-c1q2",
+          "type": "mcq",
+          "body": "الثنائي 1010 بالعشري:",
+          "choices": [
+            "12",
+            "5",
+            "10",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "8 + 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e473-g12-ict-c1q3",
+          "type": "mcq",
+          "body": "كيف نقرأ البواقي؟",
+          "choices": [
+            "عشوائيا",
+            "من الأخير إلى الأول",
+            "الأول فقط",
+            "من الأول إلى الأخير"
+          ],
+          "answer": 1,
+          "explain": "عكس الترتيب.",
+          "difficulty": 2
+        },
+        {
+          "id": "e473-g12-ict-c1q4",
+          "type": "mcq",
+          "body": "أي قيمة تعد حدية للاختبار؟",
+          "choices": [
+            "100",
+            "0",
+            "13",
+            "77"
+          ],
+          "answer": 1,
+          "explain": "طرف النطاق كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e473-g12-ict-c1q5",
+          "type": "tf",
+          "body": "255 بالثنائي هي 11111111.",
+          "answer": true,
+          "explain": "ثمانية آحاد.",
+          "difficulty": 1
+        },
+        {
+          "id": "e473-g12-ict-c1q6",
+          "type": "tf",
+          "body": "نكتب الناتج المتوقع بعد تشغيل البرنامج.",
+          "answer": false,
+          "explain": "قبل التشغيل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e473-g12-ict-c1q7",
+          "type": "written",
+          "body": "حول 10 إلى ثنائي.",
+          "modelAnswer": "10 ÷ 2 = 5 باقي 0 ثم 2 باقي 1 ثم 1 باقي 0 ثم 0 باقي 1 فالناتج 1010.",
+          "explain": "نقرأ البواقي لأعلى.",
+          "difficulty": 2
+        },
+        {
+          "id": "e473-g12-ict-c1q8",
+          "type": "written",
+          "body": "لماذا نختبر القيمة 0؟",
+          "modelAnswer": "لأن البرامج تخطئ كثيرا عند الحدود فنتأكد أن المحول يتعامل مع أصغر مدخل.",
+          "explain": "الحدود تكشف الأخطاء.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-ict-c2-e473",
+      "lessonId": "eg-les-g12-ict-c2",
+      "topicId": "eg-top-g12-ict-u2",
+      "subjectId": "eg-subj-g12-ict",
+      "title": "اختبار: دمج البوابات: NAND وNOR وجداول الحقيقة",
+      "questions": [
+        {
+          "id": "e473-g12-ict-c2q1",
+          "type": "mcq",
+          "body": "ناتج NAND عندما يكون المدخلان 1:",
+          "choices": [
+            "غير معرف",
+            "0",
+            "2",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "AND تعطي 1 وNOT تقلبه.",
+          "difficulty": 1
+        },
+        {
+          "id": "e473-g12-ict-c2q2",
+          "type": "mcq",
+          "body": "ناتج NOR عندما يكون المدخلان 0:",
+          "choices": [
+            "0",
+            "2",
+            "غير معرف",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "OR تعطي 0 وNOT تقلبه.",
+          "difficulty": 1
+        },
+        {
+          "id": "e473-g12-ict-c2q3",
+          "type": "mcq",
+          "body": "عدد صفوف جدول حقيقة لمدخلين:",
+          "choices": [
+            "2",
+            "4",
+            "3",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "2 × 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e473-g12-ict-c2q4",
+          "type": "mcq",
+          "body": "NAND تساوي:",
+          "choices": [
+            "NOT لـ OR",
+            "AND لـ NOT",
+            "NOT لـ AND",
+            "OR لـ AND"
+          ],
+          "answer": 2,
+          "explain": "التعريف كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e473-g12-ict-c2q5",
+          "type": "tf",
+          "body": "NOR تعطي 1 فقط عندما يكون المدخلان 0.",
+          "answer": true,
+          "explain": "وإلا تكون OR واحدا.",
+          "difficulty": 1
+        },
+        {
+          "id": "e473-g12-ict-c2q6",
+          "type": "tf",
+          "body": "ناتج NAND للمدخل 01 يساوي 0.",
+          "answer": false,
+          "explain": "يساوي 1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e473-g12-ict-c2q7",
+          "type": "written",
+          "body": "اكتب نواتج NOR للمداخل 00 و01 و10 و11.",
+          "modelAnswer": "النواتج 1 و0 و0 و0 لأن NOR تعطي 1 فقط عندما يكون المدخلان 0.",
+          "explain": "نقلب OR كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e473-g12-ict-c2q8",
+          "type": "written",
+          "body": "لماذا نبني جدول الحقيقة قبل الكود؟",
+          "modelAnswer": "لأنه يعطي النتائج المتوقعة فنتحقق أن الكود يطابق كل صف.",
+          "explain": "الجدول مواصفة.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
