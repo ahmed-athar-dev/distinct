@@ -491473,6 +491473,783 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-medlab-sampx-practice",
+      "lessonId": "les-slp9-time",
+      "topicId": "top-slp9-1",
+      "subjectId": "subj-medlab-sampx",
+      "title": "اختبار تدريبي شامل: عدد العينات وزمن الدفعات: حساب تنظيمي (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1070x01",
+          "type": "mcq",
+          "body": "10 حالات بـ 3 عينات:",
+          "choices": [
+            "7",
+            "13",
+            "30",
+            "3.3"
+          ],
+          "answer": 2,
+          "explain": "10 × 3. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1070x02",
+          "type": "mcq",
+          "body": "50 عينة وسعة 10:",
+          "choices": [
+            "500",
+            "60",
+            "40",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "50 ÷ 10 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1070x03",
+          "type": "mcq",
+          "body": "5 دفعات وزمن 20:",
+          "choices": [
+            "25",
+            "100",
+            "15",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "5 × 20 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1070x04",
+          "type": "mcq",
+          "body": "45 عينة وحاوية 10، الحاويات:",
+          "choices": [
+            "450",
+            "4.5",
+            "5",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "4.5 تقرب إلى 5.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1070x05",
+          "type": "tf",
+          "body": "زيادة السعة تقلل عدد الدفعات.",
+          "answer": true,
+          "explain": "المقام أكبر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1070x06",
+          "type": "written",
+          "body": "اشرح زمن الدفعة.",
+          "modelAnswer": "عينات؛ سعة؛ دفعات؛ زمن",
+          "explain": "نحسب الدفعات ثم نضربها في زمن الدفعة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-eng-beamx-practice",
+      "lessonId": "les-bem9-load",
+      "topicId": "top-bem9-1",
+      "subjectId": "subj-eng-beamx",
+      "title": "اختبار تدريبي شامل: العزم والحمل الموزع: حساب أساسي (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1070x07",
+          "type": "mcq",
+          "body": "قوة 7 وذراع 4:",
+          "choices": [
+            "1.75",
+            "28",
+            "11",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "7 × 4. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1070x08",
+          "type": "mcq",
+          "body": "F1=8 وd1=3 وd2=6، F2:",
+          "choices": [
+            "48",
+            "2",
+            "4",
+            "16"
+          ],
+          "answer": 2,
+          "explain": "24 ÷ 6 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1070x09",
+          "type": "mcq",
+          "body": "3 لكل متر وطول 8:",
+          "choices": [
+            "11",
+            "5",
+            "2.7",
+            "24"
+          ],
+          "answer": 3,
+          "explain": "3 × 8 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1070x10",
+          "type": "mcq",
+          "body": "حمل كلي 24، رد كل مسند:",
+          "choices": [
+            "8",
+            "12",
+            "24",
+            "48"
+          ],
+          "answer": 1,
+          "explain": "24 ÷ 2 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1070x11",
+          "type": "tf",
+          "body": "في الاتزان العزمان متساويان.",
+          "answer": true,
+          "explain": "تعريف كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1070x12",
+          "type": "written",
+          "body": "اشرح العزم.",
+          "modelAnswer": "قوة؛ ذراع؛ ضرب؛ عزم",
+          "explain": "العزم قوة في ذراع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-law-casex-practice",
+      "lessonId": "les-cse9-order",
+      "topicId": "top-cse9-1",
+      "subjectId": "subj-law-casex",
+      "title": "اختبار تدريبي شامل: حساب الأيام ونسب المراحل: حساب عام (تدريب وليس امتحاناً رسمياً)",
+      "questions": [
+        {
+          "id": "qb1070x13",
+          "type": "mcq",
+          "body": "من 3 إلى 23:",
+          "choices": [
+            "26",
+            "3",
+            "20",
+            "69"
+          ],
+          "answer": 2,
+          "explain": "23 − 3. أرقام افتراضية توضيحية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1070x14",
+          "type": "mcq",
+          "body": "من 25 إلى 5 من الشهر التالي (30 يوماً):",
+          "choices": [
+            "20",
+            "5",
+            "30",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "5 + 5 كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1070x15",
+          "type": "mcq",
+          "body": "مراحل 15 و25 و10، المجموع:",
+          "choices": [
+            "15",
+            "50",
+            "3750",
+            "25"
+          ],
+          "answer": 1,
+          "explain": "جمع كما ورد في الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1070x16",
+          "type": "mcq",
+          "body": "مرحلة 25 من 50:",
+          "choices": [
+            "2%",
+            "25%",
+            "200%",
+            "50%"
+          ],
+          "answer": 3,
+          "explain": "25 ÷ 50 كما ورد في الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1070x17",
+          "type": "tf",
+          "body": "مجموع نسب كل المراحل 100%.",
+          "answer": true,
+          "explain": "تعريف كما ورد في الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1070x18",
+          "type": "written",
+          "body": "اشرح حساب الأيام.",
+          "modelAnswer": "بداية؛ نهاية؛ طرح؛ أيام",
+          "explain": "نطرح تاريخ البداية من النهاية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-sck9-turn",
+      "lessonId": "les-sck9-turn",
+      "topicId": "top-sck9-1",
+      "subjectId": "subj-pharm-stockcx",
+      "title": "اختبار: معدل دوران المخزون",
+      "questions": [
+        {
+          "id": "qb1071x11",
+          "type": "mcq",
+          "body": "معدل الدوران =:",
+          "choices": [
+            "المخزون ÷ المبيعات",
+            "المبيعات ÷ متوسط المخزون",
+            "المبيعات × المخزون",
+            "المبيعات فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1071x12",
+          "type": "mcq",
+          "body": "مبيعات 600 ومخزون 100:",
+          "choices": [
+            "60000",
+            "700",
+            "6",
+            "500"
+          ],
+          "answer": 2,
+          "explain": "600 ÷ 100 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1071x13",
+          "type": "mcq",
+          "body": "مبيعات 240 ومخزون 80:",
+          "choices": [
+            "320",
+            "160",
+            "19200",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "240 ÷ 80 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1071x14",
+          "type": "tf",
+          "body": "ارتفاع الدوران يعني تجدداً أسرع.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1071x15",
+          "type": "tf",
+          "body": "الدوران = المخزون ÷ المبيعات.",
+          "answer": false,
+          "explain": "عكس كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1071x16",
+          "type": "mcq",
+          "body": "360 يوماً ودوران 6، التغطية:",
+          "choices": [
+            "60",
+            "2160",
+            "366",
+            "354"
+          ],
+          "answer": 0,
+          "explain": "360 ÷ 6 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1071x17",
+          "type": "written",
+          "body": "اشرح معدل الدوران.",
+          "modelAnswer": "مبيعات؛ مخزون؛ قسمة؛ دوران؛ 6؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نقسم المبيعات على متوسط المخزون.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-sck9-avg",
+      "lessonId": "les-sck9-avg",
+      "topicId": "top-sck9-1",
+      "subjectId": "subj-pharm-stockcx",
+      "title": "اختبار: متوسط المخزون",
+      "questions": [
+        {
+          "id": "qb1071x21",
+          "type": "mcq",
+          "body": "متوسط المخزون =:",
+          "choices": [
+            "أول − آخر",
+            "(أول + آخر) ÷ 2",
+            "أول × آخر",
+            "آخر فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1071x22",
+          "type": "mcq",
+          "body": "أول 80 وآخر 120:",
+          "choices": [
+            "200",
+            "40",
+            "100",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "200 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1071x23",
+          "type": "mcq",
+          "body": "أول 200 وآخر 100:",
+          "choices": [
+            "300",
+            "100",
+            "200",
+            "150"
+          ],
+          "answer": 3,
+          "explain": "300 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1071x24",
+          "type": "tf",
+          "body": "الآخر = الأول + المشتريات − المبيعات.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1071x25",
+          "type": "tf",
+          "body": "الآخر = الأول − المشتريات + المبيعات.",
+          "answer": false,
+          "explain": "عكس كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1071x26",
+          "type": "mcq",
+          "body": "أول 50 ومشتريات 100 ومبيعات 90، الآخر:",
+          "choices": [
+            "60",
+            "240",
+            "40",
+            "140"
+          ],
+          "answer": 0,
+          "explain": "150 − 90 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1071x27",
+          "type": "written",
+          "body": "اشرح متوسط المخزون.",
+          "modelAnswer": "أول؛ آخر؛ جمع؛ نصف؛ 100؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نجمع المخزونين ونقسم على اثنين.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cfl9-net",
+      "lessonId": "les-cfl9-net",
+      "topicId": "top-cfl9-1",
+      "subjectId": "subj-bus-cashflx",
+      "title": "اختبار: صافي التدفق النقدي",
+      "questions": [
+        {
+          "id": "qb1072x11",
+          "type": "mcq",
+          "body": "الصافي =:",
+          "choices": [
+            "المقبوضات + المدفوعات",
+            "المقبوضات − المدفوعات",
+            "المقبوضات ÷ المدفوعات",
+            "المقبوضات فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1072x12",
+          "type": "mcq",
+          "body": "مقبوضات 5000 ومدفوعات 3500:",
+          "choices": [
+            "8500",
+            "−1500",
+            "1500",
+            "3500"
+          ],
+          "answer": 2,
+          "explain": "5000 − 3500 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1072x13",
+          "type": "mcq",
+          "body": "افتتاحي 2000 وصافي 1500:",
+          "choices": [
+            "500",
+            "2000",
+            "3000",
+            "3500"
+          ],
+          "answer": 3,
+          "explain": "جمع كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1072x14",
+          "type": "tf",
+          "body": "الصافي السالب يعني مدفوعات أكبر من المقبوضات.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1072x15",
+          "type": "tf",
+          "body": "الختامي = الافتتاحي − الصافي.",
+          "answer": false,
+          "explain": "جمع كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1072x16",
+          "type": "mcq",
+          "body": "مقبوضات 800 ومدفوعات 1000:",
+          "choices": [
+            "−200",
+            "200",
+            "1800",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "800 − 1000 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1072x17",
+          "type": "written",
+          "body": "اشرح الصافي.",
+          "modelAnswer": "مقبوضات؛ مدفوعات؛ طرح؛ رصيد؛ 1500؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نطرح المدفوعات من المقبوضات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-cfl9-cum",
+      "lessonId": "les-cfl9-cum",
+      "topicId": "top-cfl9-1",
+      "subjectId": "subj-bus-cashflx",
+      "title": "اختبار: الرصيد التراكمي عبر أشهر",
+      "questions": [
+        {
+          "id": "qb1072x21",
+          "type": "mcq",
+          "body": "الرصيد الجديد =:",
+          "choices": [
+            "السابق − الصافي",
+            "السابق + الصافي",
+            "السابق × الصافي",
+            "الصافي فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1072x22",
+          "type": "mcq",
+          "body": "1000 وصافي +300:",
+          "choices": [
+            "700",
+            "300",
+            "1300",
+            "3000"
+          ],
+          "answer": 2,
+          "explain": "جمع كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1072x23",
+          "type": "mcq",
+          "body": "1300 وصافي −500:",
+          "choices": [
+            "1800",
+            "500",
+            "650",
+            "800"
+          ],
+          "answer": 3,
+          "explain": "1300 − 500 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1072x24",
+          "type": "tf",
+          "body": "الرصيد يحسب شهراً بعد شهر بالترتيب.",
+          "answer": true,
+          "explain": "تتابع كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1072x25",
+          "type": "tf",
+          "body": "الأشهر لا يهم ترتيبها في الرصيد الجاري.",
+          "answer": false,
+          "explain": "الترتيب مهم كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1072x26",
+          "type": "mcq",
+          "body": "500 وصافيان −200 و−200:",
+          "choices": [
+            "100",
+            "900",
+            "0",
+            "−100"
+          ],
+          "answer": 0,
+          "explain": "500 − 400 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1072x27",
+          "type": "written",
+          "body": "اشرح الرصيد التراكمي.",
+          "modelAnswer": "سابق؛ صافي؛ جمع؛ شهر؛ 1300؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نضيف صافي كل شهر إلى الرصيد السابق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-rgr9-line",
+      "lessonId": "les-rgr9-line",
+      "topicId": "top-rgr9-1",
+      "subjectId": "subj-ds-regrx",
+      "title": "اختبار: معادلة الخط المستقيم",
+      "questions": [
+        {
+          "id": "qb1073x11",
+          "type": "mcq",
+          "body": "الميل بين نقطتين =:",
+          "choices": [
+            "Δx ÷ Δy",
+            "Δy ÷ Δx",
+            "Δy × Δx",
+            "Δy فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1073x12",
+          "type": "mcq",
+          "body": "النقطتان (1،3) و(3،7):",
+          "choices": [
+            "4",
+            "0.5",
+            "2",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "4 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1073x13",
+          "type": "mcq",
+          "body": "y = 1 + 2x عند x=5:",
+          "choices": [
+            "10",
+            "7",
+            "15",
+            "11"
+          ],
+          "answer": 3,
+          "explain": "1 + 10 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1073x14",
+          "type": "tf",
+          "body": "الميل السالب يعني نقصان y مع زيادة x.",
+          "answer": true,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1073x15",
+          "type": "tf",
+          "body": "القاطع هو قيمة y عند x=1.",
+          "answer": false,
+          "explain": "عند x=0 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1073x16",
+          "type": "mcq",
+          "body": "النقطتان (0،4) و(2،0):",
+          "choices": [
+            "−2",
+            "2",
+            "−0.5",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "−4 ÷ 2 كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1073x17",
+          "type": "written",
+          "body": "اشرح معادلة الخط.",
+          "modelAnswer": "ميل؛ قاطع؛ فرق؛ قسمة؛ 2؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "y قاطع زائد ميل في x.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-rgr9-res",
+      "lessonId": "les-rgr9-res",
+      "topicId": "top-rgr9-1",
+      "subjectId": "subj-ds-regrx",
+      "title": "اختبار: البواقي وجودة التنبؤ",
+      "questions": [
+        {
+          "id": "qb1073x21",
+          "type": "mcq",
+          "body": "الباقي =:",
+          "choices": [
+            "حقيقي + متنبأ",
+            "حقيقي − متنبأ",
+            "حقيقي ÷ متنبأ",
+            "متنبأ فقط"
+          ],
+          "answer": 1,
+          "explain": "تعريف كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1073x22",
+          "type": "mcq",
+          "body": "حقيقية 10 ومتنبأ 8:",
+          "choices": [
+            "18",
+            "−2",
+            "2",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "10 − 8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1073x23",
+          "type": "mcq",
+          "body": "حقيقية 5 ومتنبأ 7:",
+          "choices": [
+            "2",
+            "12",
+            "35",
+            "−2"
+          ],
+          "answer": 3,
+          "explain": "5 − 7 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1073x24",
+          "type": "tf",
+          "body": "الباقي يكون موجباً أو سالباً.",
+          "answer": true,
+          "explain": "فرق بإشارة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1073x25",
+          "type": "tf",
+          "body": "الباقي الصفر يعني خطأ كبيراً.",
+          "answer": false,
+          "explain": "لا خطأ كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1073x26",
+          "type": "mcq",
+          "body": "باقٍ 2 و−2، المجموع:",
+          "choices": [
+            "0",
+            "4",
+            "−4",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "جمع كما ورد في نص الدرس.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1073x27",
+          "type": "written",
+          "body": "اشرح الباقي.",
+          "modelAnswer": "حقيقي؛ متنبأ؛ طرح؛ خطأ؛ 2؛ أرقام افتراضية؛ والقاعدة.",
+          "explain": "نطرح القيمة المتنبأ بها من الحقيقية.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
