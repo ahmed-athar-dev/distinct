@@ -534208,6 +534208,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-osc3-rr",
+      "lessonId": "les-osc3-rr",
+      "topicId": "top-osc-adv2",
+      "subjectId": "subj-os-schedx",
+      "title": "اختبار: التناوب الدوري وشرائح الزمن",
+      "questions": [
+        {
+          "id": "osc3809-rr-1",
+          "type": "mcq",
+          "body": "عملية 6 وشريحة 2 تحتاج:",
+          "choices": [
+            "3 شرائح",
+            "2 شريحة",
+            "4 شرائح",
+            "6 شرائح"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-rr-2",
+          "type": "mcq",
+          "body": "عملية زمنها 1 تحتاج:",
+          "choices": [
+            "شريحتين",
+            "شريحة واحدة",
+            "3 شرائح",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "مقارنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-rr-3",
+          "type": "mcq",
+          "body": "بعد انتهاء الشريحة تعود العملية:",
+          "choices": [
+            "لأوله",
+            "للخارج دائمًا",
+            "لآخر الطابور",
+            "للقرص"
+          ],
+          "answer": 2,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-rr-4",
+          "type": "mcq",
+          "body": "التناوب يمنع:",
+          "choices": [
+            "كل الانتظار",
+            "التشغيل",
+            "الجدولة",
+            "تجويع القصيرة"
+          ],
+          "answer": 3,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-rr-5",
+          "type": "mcq",
+          "body": "الشريحة هي:",
+          "choices": [
+            "وقت ثابت",
+            "عملية",
+            "ذاكرة",
+            "ملف"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-rr-6",
+          "type": "tf",
+          "body": "التناوب الدوري يعطي كل عملية شريحة ثابتة.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-rr-7",
+          "type": "tf",
+          "body": "عملية 6 بشريحة 2 تحتاج شريحتين.",
+          "answer": false,
+          "explain": "3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-rr-8",
+          "type": "tf",
+          "body": "6÷2=3.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-rr-9",
+          "type": "tf",
+          "body": "العملية تعود لأول الطابور.",
+          "answer": false,
+          "explain": "لآخره. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-osc3-wait",
+      "lessonId": "les-osc3-wait",
+      "topicId": "top-osc-adv2",
+      "subjectId": "subj-os-schedx",
+      "title": "اختبار: متوسط الانتظار في التناوب",
+      "questions": [
+        {
+          "id": "osc3809-wait-1",
+          "type": "mcq",
+          "body": "انتهاء P3:",
+          "choices": [
+            "1",
+            "5",
+            "3",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "محاكاة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-wait-2",
+          "type": "mcq",
+          "body": "انتهاء P1:",
+          "choices": [
+            "6",
+            "8",
+            "10",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "محاكاة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-wait-3",
+          "type": "mcq",
+          "body": "انتظار P2 (8-3):",
+          "choices": [
+            "8",
+            "3",
+            "11",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-wait-4",
+          "type": "mcq",
+          "body": "مجموع الانتظار:",
+          "choices": [
+            "13",
+            "10",
+            "23",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-wait-5",
+          "type": "mcq",
+          "body": "المتوسط تقريبًا:",
+          "choices": [
+            "13",
+            "4.33",
+            "3",
+            "6.5"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-wait-6",
+          "type": "tf",
+          "body": "الانتظار = الانتهاء - زمن التنفيذ.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-wait-7",
+          "type": "tf",
+          "body": "انتظار P2 يساوي 8.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-wait-8",
+          "type": "tf",
+          "body": "13÷3≈4.33.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-wait-9",
+          "type": "tf",
+          "body": "P3 تنتهي عند 10.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-osc3-ctx",
+      "lessonId": "les-osc3-ctx",
+      "topicId": "top-osc-adv2",
+      "subjectId": "subj-os-schedx",
+      "title": "اختبار: كلفة تبديل السياق",
+      "questions": [
+        {
+          "id": "osc3809-ctx-1",
+          "type": "mcq",
+          "body": "10 تبديلات × 1:",
+          "choices": [
+            "1 مللي ثانية",
+            "100 مللي ثانية",
+            "10 مللي ثانية",
+            "11 مللي ثانية"
+          ],
+          "answer": 2,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-ctx-2",
+          "type": "mcq",
+          "body": "10 من 100:",
+          "choices": [
+            "1%",
+            "100%",
+            "0.1%",
+            "10%"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-ctx-3",
+          "type": "mcq",
+          "body": "الشريحة الأصغر تعني تبديلًا:",
+          "choices": [
+            "أكثر",
+            "أقل",
+            "بلا فرق",
+            "معدومًا"
+          ],
+          "answer": 0,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-ctx-4",
+          "type": "mcq",
+          "body": "التبديل يستهلك وقتًا:",
+          "choices": [
+            "يفيده دائمًا",
+            "لا يفيد المستخدم مباشرة",
+            "معدومًا",
+            "مجانيًا"
+          ],
+          "answer": 1,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-ctx-5",
+          "type": "mcq",
+          "body": "تبديل السياق يحفظ:",
+          "choices": [
+            "الشاشة",
+            "الملف",
+            "حالة العملية",
+            "الكلمة"
+          ],
+          "answer": 2,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-ctx-6",
+          "type": "tf",
+          "body": "تبديل السياق له كلفة زمنية.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-ctx-7",
+          "type": "tf",
+          "body": "الشريحة الأصغر تقلل التبديل.",
+          "answer": false,
+          "explain": "تزيده. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-ctx-8",
+          "type": "tf",
+          "body": "10÷100=10%.",
+          "answer": true,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-ctx-9",
+          "type": "tf",
+          "body": "التبديل مجاني دائمًا.",
+          "answer": false,
+          "explain": "كلفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-osc3-util",
+      "lessonId": "les-osc3-util",
+      "topicId": "top-osc-adv2",
+      "subjectId": "subj-os-schedx",
+      "title": "اختبار: استخدام المعالج",
+      "questions": [
+        {
+          "id": "osc3809-util-1",
+          "type": "mcq",
+          "body": "80 من 100:",
+          "choices": [
+            "8%",
+            "20%",
+            "180%",
+            "80%"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-util-2",
+          "type": "mcq",
+          "body": "100 - 80:",
+          "choices": [
+            "20",
+            "180",
+            "80",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-util-3",
+          "type": "mcq",
+          "body": "هدف الجدولة:",
+          "choices": [
+            "إيقافه",
+            "إبقاء المعالج مشغولًا بعمل مفيد",
+            "تركه خاملًا",
+            "زيادة التبديل"
+          ],
+          "answer": 1,
+          "explain": "هدف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-util-4",
+          "type": "mcq",
+          "body": "الخمول هو:",
+          "choices": [
+            "وقت العمل",
+            "الذاكرة",
+            "وقت بلا عمل",
+            "الشريحة"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-util-5",
+          "type": "mcq",
+          "body": "الاستخدام العالي يعني:",
+          "choices": [
+            "عملًا أقل",
+            "لا شيء",
+            "انقطاعًا",
+            "عملًا أكثر"
+          ],
+          "answer": 3,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-util-6",
+          "type": "tf",
+          "body": "الاستخدام = العمل ÷ الكلي.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-util-7",
+          "type": "tf",
+          "body": "100-80=180.",
+          "answer": false,
+          "explain": "20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-util-8",
+          "type": "tf",
+          "body": "80÷100=80%.",
+          "answer": true,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-util-9",
+          "type": "tf",
+          "body": "الخمول هو وقت العمل.",
+          "answer": false,
+          "explain": "بلا عمل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-osc3-thr",
+      "lessonId": "les-osc3-thr",
+      "topicId": "top-osc-adv2",
+      "subjectId": "subj-os-schedx",
+      "title": "اختبار: الإنتاجية بالعمليات في الثانية",
+      "questions": [
+        {
+          "id": "osc3809-thr-1",
+          "type": "mcq",
+          "body": "12 عملية في 4 ثوانٍ:",
+          "choices": [
+            "3 في الثانية",
+            "48 في الثانية",
+            "8 في الثانية",
+            "4 في الثانية"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-thr-2",
+          "type": "mcq",
+          "body": "3×60:",
+          "choices": [
+            "63",
+            "180",
+            "120",
+            "360"
+          ],
+          "answer": 1,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-thr-3",
+          "type": "mcq",
+          "body": "الإنتاجية تتأثر بـ:",
+          "choices": [
+            "اللون",
+            "الاسم",
+            "الجدولة وطول العمليات",
+            "الصوت"
+          ],
+          "answer": 2,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-thr-4",
+          "type": "mcq",
+          "body": "الإنتاجية تقيس:",
+          "choices": [
+            "حجم الذاكرة",
+            "عدد الملفات",
+            "لون الشاشة",
+            "العمليات المنجزة لكل وقت"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-thr-5",
+          "type": "mcq",
+          "body": "المنجزة تعني:",
+          "choices": [
+            "المكتملة",
+            "المنتظرة",
+            "المحذوفة",
+            "المعلقة"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-thr-6",
+          "type": "tf",
+          "body": "الإنتاجية عدد العمليات المنجزة لكل وحدة زمن.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-thr-7",
+          "type": "tf",
+          "body": "12÷4=48.",
+          "answer": false,
+          "explain": "3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-thr-8",
+          "type": "tf",
+          "body": "3×60=180.",
+          "answer": true,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "osc3809-thr-9",
+          "type": "tf",
+          "body": "الجدولة لا تؤثر في الإنتاجية.",
+          "answer": false,
+          "explain": "تؤثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
