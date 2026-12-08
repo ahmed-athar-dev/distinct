@@ -8878,6 +8878,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-icte-c1",
+                      "title": "Converting by Hand: Decimal to Binary and Back, with Test Cases",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Before coding a converter, check the method by hand. To convert decimal to binary, divide by 2 repeatedly and read the remainders from the last to the first. For 13: 13 divided by 2 gives 6 remainder 1, 6 gives 3 remainder 0, 3 gives 1 remainder 1, 1 gives 0 remainder 1, so 13 is 1101. To convert binary to decimal, multiply each digit by its power of 2: 1101 is 8 plus 4 plus 0 plus 1, which is 13. Test cases prove a program works: choose normal values such as 13, an edge value such as 0, and a large value such as 255, which is 11111111 in binary. Expected output must be written before running the program. A common mistake is reading the remainders in the wrong order. Strategy: compute by hand first and compare. Practice: convert 10 to binary.",
+                      "points": [
+                        "Decimal to binary: divide by 2 and read remainders upward.",
+                        "Binary to decimal: add powers of 2 for each 1.",
+                        "Test with normal, edge and large values."
+                      ],
+                      "terms": [
+                        {
+                          "t": "remainder",
+                          "d": "what is left after division"
+                        },
+                        {
+                          "t": "test case",
+                          "d": "an input with a known expected output"
+                        },
+                        {
+                          "t": "edge value",
+                          "d": "a value at the limit, like 0"
+                        }
+                      ],
+                      "examples": [
+                        "13 in binary is 1101 and 255 is 11111111."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -9069,6 +9102,39 @@
                       ],
                       "examples": [
                         "A fire alarm uses OR logic: smoke or heat alone is enough to trigger it."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-icte-c2",
+                      "title": "Combining Gates: NAND, NOR and Truth Tables",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Gates can be combined. A NAND gate is an AND gate followed by NOT, so it outputs 0 only when both inputs are 1. A NOR gate is an OR gate followed by NOT, so it outputs 1 only when both inputs are 0. A truth table lists every input combination and the output. With two inputs there are four rows: 00, 01, 10, 11. For NAND the outputs are 1, 1, 1, 0. For NOR the outputs are 1, 0, 0, 0. In code we simulate a gate with a function: for AND we return a and b, and for NOT we return the opposite. A combined gate is a function calling other functions. A common mistake is forgetting that NOT flips the AND result. Strategy: build the truth table first, then write code to match it. Practice: write the NOR outputs for the four rows.",
+                      "points": [
+                        "NAND = NOT(AND); NOR = NOT(OR).",
+                        "A truth table lists all input rows and outputs.",
+                        "Simulate gates with functions that call each other."
+                      ],
+                      "terms": [
+                        {
+                          "t": "NAND",
+                          "d": "an AND gate followed by NOT"
+                        },
+                        {
+                          "t": "NOR",
+                          "d": "an OR gate followed by NOT"
+                        },
+                        {
+                          "t": "truth table",
+                          "d": "a table of all inputs and outputs"
+                        }
+                      ],
+                      "examples": [
+                        "NAND outputs 1, 1, 1, 0 for inputs 00, 01, 10, 11."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -27413,6 +27479,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g12-philo-c1",
+                      "title": "مراجعة الفلسفة التطبيقية: الربط بين القيمة والقرار",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "الفلسفة التطبيقية تنقل التفكير الفلسفي إلى مشكلات الحياة، مثل البيئة والطب والمهنة. تقوم المراجعة على ثلاث خطوات: تحديد المشكلة، ثم تحليل القيم المتنازعة فيها، ثم الوصول إلى قرار مبرر. في قضية البيئة تتنازع قيمة التنمية الاقتصادية وقيمة حماية الموارد للأجيال القادمة. وفي البيوتيقا تتنازع قيمة الحياة وقيمة حرية المريض وقراره. وفي أخلاقيات المهنة تتنازع المصلحة الخاصة والأمانة تجاه المجتمع. القرار الأخلاقي الجيد يعتمد على أسباب يمكن شرحها لا على الهوى. خطأ شائع: الظن أن الفلسفة نظرية بعيدة عن الواقع. استراتيجية: اكتب القيمتين المتعارضتين ثم رجح بحجة. تدريب: حلل مشكلة رمي المخلفات في النيل.",
+                      "points": [
+                        "نحدد المشكلة ثم القيم المتنازعة ثم القرار المبرر.",
+                        "كل مجال له قيمه المتعارضة.",
+                        "القرار الجيد معلل بأسباب."
+                      ],
+                      "terms": [
+                        {
+                          "t": "الفلسفة التطبيقية",
+                          "d": "تطبيق التفكير الفلسفي على مشكلات واقعية"
+                        },
+                        {
+                          "t": "البيوتيقا",
+                          "d": "أخلاق التعامل مع الحياة والطب"
+                        },
+                        {
+                          "t": "القرار المبرر",
+                          "d": "قرار تسنده أسباب"
+                        }
+                      ],
+                      "examples": [
+                        "رمي المخلفات في النيل: قيمة الراحة العاجلة تتعارض مع حق الأجيال في ماء نظيف."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -27566,6 +27665,39 @@
                       ],
                       "examples": [
                         "البحث بكلمتين مع و يعطي نتائج تحوي الكلمتين معًا."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g12-philo-c2",
+                      "title": "مراجعة المنطق التطبيقي: المغالطات وصحة الاستدلال",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "المغالطة خطأ في الاستدلال يبدو صحيحا. من أمثلتها: التعميم المتسرع، أي الحكم على الجميع من حالة واحدة. ومغالطة الشخصنة، أي مهاجمة قائل الرأي بدل الرأي. ومغالطة الاحتكام للجمهور، أي اعتبار الرأي صحيحا لأن كثيرين يؤمنون به. وفي الاستنباط يكون الاستدلال صحيحا إذا لزمت النتيجة من المقدمات، ويكون سليما إذا كانت المقدمات صادقة أيضا. مثال: كل المعادن توصل الكهرباء، النحاس معدن، فالنحاس يوصل الكهرباء. وفي الاستقراء النتيجة محتملة لا ضرورية. خطأ شائع: الخلط بين صحة الاستدلال وصدق النتيجة. استراتيجية: افحص المقدمات ثم الصلة. تدريب: حدد المغالطة في: رأيته كاذبا مرة فكل أقواله كاذبة.",
+                      "points": [
+                        "المغالطة خطأ استدلال يبدو صحيحا.",
+                        "الاستدلال صحيح إذا لزمت النتيجة، وسليم إذا صدقت المقدمات.",
+                        "الاستقراء احتمالي والاستنباط ضروري."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المغالطة",
+                          "d": "خطأ في الاستدلال"
+                        },
+                        {
+                          "t": "الاستدلال الصحيح",
+                          "d": "نتيجته لازمة من مقدماته"
+                        },
+                        {
+                          "t": "التعميم المتسرع",
+                          "d": "حكم عام من حالة واحدة"
+                        }
+                      ],
+                      "examples": [
+                        "كل المعادن توصل الكهرباء والنحاس معدن فالنحاس يوصل الكهرباء."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
