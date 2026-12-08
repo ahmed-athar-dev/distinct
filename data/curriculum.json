@@ -219790,6 +219790,190 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "id": "top-med-english-adv2",
+                  "name": "تطبيقات: المستويات والتجاويف والاختصارات ومفردات المستشفى والتواصل المهذب",
+                  "lessons": [
+                    {
+                      "id": "les-men3-plane",
+                      "title": "المستويات التشريحية",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "تقسم المستويات التشريحية الجسم تخيليًا: sagittal يقسم إلى يمين ويسار، وfrontal (coronal) إلى أمامي وخلفي، وtransverse (horizontal) إلى علوي وسفلي. مثال 1: شق يمر من الأنف إلى الخلف يقسم الجسم يمينًا ويسارًا فهو sagittal. مثال 2: مستوى يفصل الصدر عن البطن أفقيًا هو transverse. وmidsagittal يمر بالمنتصف تمامًا. محتوى تعليمي أصلي، لا كتاب وزارة، مراجعة مدرس مطلوبة، وهو لتعلم اللغة لا للتشخيص أو الإرشاد الطبي.",
+                      "points": [
+                        "sagittal يمين ويسار.",
+                        "frontal أمام وخلف.",
+                        "transverse علوي وسفلي.",
+                        "midsagittal منتصف."
+                      ],
+                      "terms": [
+                        {
+                          "t": "sagittal",
+                          "d": "مستوى يمين ويسار"
+                        },
+                        {
+                          "t": "coronal",
+                          "d": "مستوى أمامي خلفي"
+                        },
+                        {
+                          "t": "transverse",
+                          "d": "مستوى أفقي"
+                        }
+                      ],
+                      "examples": [
+                        "مثال 1: sagittal. مثال 2: transverse."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b844-men3"
+                      ]
+                    },
+                    {
+                      "id": "les-men3-cav",
+                      "title": "تجاويف الجسم",
+                      "minutes": 40,
+                      "requires": [
+                        "les-men3-plane"
+                      ],
+                      "summary": "ينقسم الجسم إلى تجويف ظهري dorsal وبطني ventral. الظهري يضم القحفي cranial للدماغ والشوكي spinal للحبل الشوكي. البطني يضم الصدري thoracic والبطني abdominal والحوضي pelvic. مثال 1: القلب في thoracic cavity. مثال 2: المثانة غالبًا في pelvic cavity والمعدة في abdominal cavity. يفصل الحجاب الحاجز الصدر عن البطن (diaphragm). محتوى تعليمي أصلي، لا كتاب وزارة، مراجعة مدرس مطلوبة، وهو لتعلم اللغة لا للتشخيص أو الإرشاد الطبي.",
+                      "points": [
+                        "dorsal ظهري.",
+                        "ventral بطني.",
+                        "thoracic صدري.",
+                        "pelvic حوضي."
+                      ],
+                      "terms": [
+                        {
+                          "t": "cranial",
+                          "d": "قحفي"
+                        },
+                        {
+                          "t": "thoracic",
+                          "d": "صدري"
+                        },
+                        {
+                          "t": "diaphragm",
+                          "d": "حجاب حاجز"
+                        }
+                      ],
+                      "examples": [
+                        "مثال 1: القلب thoracic. مثال 2: المعدة abdominal."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b844-men3"
+                      ]
+                    },
+                    {
+                      "id": "les-men3-abbr",
+                      "title": "اختصارات شائعة في المستشفى",
+                      "minutes": 40,
+                      "requires": [
+                        "les-men3-cav"
+                      ],
+                      "summary": "اختصارات إنجليزية عامة: BP ضغط الدم وHR معدل القلب وRR معدل التنفس وECG تخطيط القلب وICU العناية المركزة وER الطوارئ وCBC صورة دم كاملة. مثال 1: ICU = Intensive Care Unit. مثال 2: ECG = Electrocardiogram. تختلف بعض الاختصارات بين المؤسسات، فلا نستعمل غير المعتمد محليًا. هذا تعريف للغة فقط. محتوى تعليمي أصلي، لا كتاب وزارة، مراجعة مدرس مطلوبة، وهو لتعلم اللغة لا للتشخيص أو الإرشاد الطبي.",
+                      "points": [
+                        "BP ضغط.",
+                        "HR قلب.",
+                        "ICU عناية.",
+                        "ECG تخطيط."
+                      ],
+                      "terms": [
+                        {
+                          "t": "ICU",
+                          "d": "عناية مركزة"
+                        },
+                        {
+                          "t": "ER",
+                          "d": "طوارئ"
+                        },
+                        {
+                          "t": "CBC",
+                          "d": "صورة دم"
+                        }
+                      ],
+                      "examples": [
+                        "مثال 1: ICU. مثال 2: ECG."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b844-men3"
+                      ]
+                    },
+                    {
+                      "id": "les-men3-adm",
+                      "title": "مفردات دخول المستشفى وخروجه",
+                      "minutes": 40,
+                      "requires": [
+                        "les-men3-abbr"
+                      ],
+                      "summary": "مفردات: admit قبول للإقامة وdischarge خروج وinpatient مريض مقيم وoutpatient مريض خارجي وreferral تحويل إلى مختص وfollow-up متابعة. مثال 1: The patient was admitted yesterday أي قُبل أمس. مثال 2: He will be discharged tomorrow أي سيخرج غدًا، and an outpatient follow-up appointment is arranged. جمل تعليمية بلا بيانات مريض حقيقية. محتوى تعليمي أصلي، لا كتاب وزارة، مراجعة مدرس مطلوبة، وهو لتعلم اللغة لا للتشخيص أو الإرشاد الطبي.",
+                      "points": [
+                        "admit قبول.",
+                        "discharge خروج.",
+                        "referral تحويل.",
+                        "follow-up متابعة."
+                      ],
+                      "terms": [
+                        {
+                          "t": "inpatient",
+                          "d": "مقيم"
+                        },
+                        {
+                          "t": "outpatient",
+                          "d": "خارجي"
+                        },
+                        {
+                          "t": "referral",
+                          "d": "تحويل"
+                        }
+                      ],
+                      "examples": [
+                        "مثال 1: admitted. مثال 2: discharged."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b844-men3"
+                      ]
+                    },
+                    {
+                      "id": "les-men3-comm",
+                      "title": "عبارات مهذبة للتواصل مع المرضى",
+                      "minutes": 40,
+                      "requires": [
+                        "les-men3-adm"
+                      ],
+                      "summary": "لغة واضحة ومهذبة: Could you tell me your name? هل تذكر اسمك. Please let me know if anything is unclear. أخبرني إن كان شيء غير واضح. I will explain what we are going to do. سأشرح ما سنفعله. مثال 1: بدء الجملة بـ Could you للطلب بأدب. مثال 2: استعمال please وthank you. نتجنب الاصطلاحات الصعبة مع المريض ونتأكد من الفهم. هذا درس لغة وليس بروتوكولًا سريريًا. محتوى تعليمي أصلي، لا كتاب وزارة، مراجعة مدرس مطلوبة، وهو لتعلم اللغة لا للتشخيص أو الإرشاد الطبي.",
+                      "points": [
+                        "Could you للطلب.",
+                        "please وthank you.",
+                        "نشرح بلغة بسيطة.",
+                        "نتأكد من الفهم."
+                      ],
+                      "terms": [
+                        {
+                          "t": "polite",
+                          "d": "مهذب"
+                        },
+                        {
+                          "t": "explain",
+                          "d": "شرح"
+                        },
+                        {
+                          "t": "understand",
+                          "d": "فهم"
+                        }
+                      ],
+                      "examples": [
+                        "مثال 1: Could you. مثال 2: please."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-b844-men3"
+                      ]
+                    }
+                  ]
                 }
               ]
             },
