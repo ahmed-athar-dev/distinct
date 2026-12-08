@@ -373160,6 +373160,394 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g12-pma-x1-e481",
+      "lessonId": "eg-les-g12-pma-x1",
+      "topicId": "eg-top-g12-pmath-alg-u1",
+      "subjectId": "eg-subj-g12-pmath-alg",
+      "title": "اختبار: نظرية ذات الحدين: الحد العام وإيجاد المعاملات",
+      "questions": [
+        {
+          "id": "e481-g12-pma-x1q1",
+          "type": "mcq",
+          "body": "الحد العام في مفكوك (a + b) أس n هو الحد رقم:",
+          "choices": [
+            "r + 1",
+            "r",
+            "n − 1",
+            "n"
+          ],
+          "answer": 0,
+          "explain": "الترتيب يبدأ من صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x1q2",
+          "type": "mcq",
+          "body": "عدد حدود مفكوك (a + b) أس 5:",
+          "choices": [
+            "6",
+            "10",
+            "5",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "n + 1 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x1q3",
+          "type": "mcq",
+          "body": "معامل x تكعيب في (2x + 1) أس 5:",
+          "choices": [
+            "40",
+            "160",
+            "80",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "10 × 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x1q4",
+          "type": "mcq",
+          "body": "مجموع معاملات مفكوك (a + b) أس n:",
+          "choices": [
+            "n تربيع",
+            "2 أس n",
+            "مضروب n",
+            "n + 1"
+          ],
+          "answer": 1,
+          "explain": "بوضع a = b = 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x1q5",
+          "type": "tf",
+          "body": "5 قاف 2 تساوي 10.",
+          "answer": true,
+          "explain": "10 طرق اختيار.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x1q6",
+          "type": "tf",
+          "body": "الحد الأول في المفكوك يقابل r = 1.",
+          "answer": false,
+          "explain": "يقابل r = 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x1q7",
+          "type": "written",
+          "body": "أوجد معامل x تربيع في (x + 3) أس 4.",
+          "modelAnswer": "n = 4 وأس x هو 2 فيكون r = 2: 4 قاف 2 × 3 تربيع = 6 × 9 = 54.",
+          "explain": "تطبيق الحد العام.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x1q8",
+          "type": "written",
+          "body": "كيف تحسب 5 قاف 2؟",
+          "modelAnswer": "مضروب 5 ÷ (مضروب 2 × مضروب 3) = 120 ÷ (2 × 6) = 10.",
+          "explain": "قانون التوافيق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pma-x2-e481",
+      "lessonId": "eg-les-g12-pma-x2",
+      "topicId": "eg-top-g12-pmath-alg-u2",
+      "subjectId": "eg-subj-g12-pmath-alg",
+      "title": "اختبار: الأعداد المركبة: العمليات والمرافق والمقياس",
+      "questions": [
+        {
+          "id": "e481-g12-pma-x2q1",
+          "type": "mcq",
+          "body": "i أس 4 تساوي:",
+          "choices": [
+            "−1",
+            "i",
+            "−i",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "دورة كل أربع.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x2q2",
+          "type": "mcq",
+          "body": "ناتج (2 + 3i) + (1 − 4i):",
+          "choices": [
+            "3 − i",
+            "2 − i",
+            "3 + i",
+            "3 + 7i"
+          ],
+          "answer": 0,
+          "explain": "جمع الجزأين.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x2q3",
+          "type": "mcq",
+          "body": "ناتج (1 + i)(1 − i):",
+          "choices": [
+            "0",
+            "2i",
+            "−2",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "فرق بين مربعين.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x2q4",
+          "type": "mcq",
+          "body": "مقياس العدد 3 + 4i:",
+          "choices": [
+            "7",
+            "12",
+            "5",
+            "25"
+          ],
+          "answer": 2,
+          "explain": "جذر 25 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x2q5",
+          "type": "tf",
+          "body": "حاصل ضرب العدد المركب في مرافقه عدد حقيقي.",
+          "answer": true,
+          "explain": "a تربيع + b تربيع.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x2q6",
+          "type": "tf",
+          "body": "i تكعيب تساوي i.",
+          "answer": false,
+          "explain": "تساوي −i كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x2q7",
+          "type": "written",
+          "body": "أوجد مقياس العدد 5 + 12i.",
+          "modelAnswer": "الجذر التربيعي لـ (25 + 144) = الجذر التربيعي لـ 169 = 13.",
+          "explain": "قانون المقياس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x2q8",
+          "type": "written",
+          "body": "ما مرافق العدد 2 − 5i وما حاصل ضربهما؟",
+          "modelAnswer": "المرافق 2 + 5i وحاصل الضرب 4 + 25 = 29.",
+          "explain": "مرافق وضرب كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pma-x3-e481",
+      "lessonId": "eg-les-g12-pma-x3",
+      "topicId": "eg-top-g12-pmath-alg-u3",
+      "subjectId": "eg-subj-g12-pmath-alg",
+      "title": "اختبار: القياس في ثلاثة أبعاد: حجوم المجسمات الشائعة",
+      "questions": [
+        {
+          "id": "e481-g12-pma-x3q1",
+          "type": "mcq",
+          "body": "حجم أسطوانة r = 3 و h = 7:",
+          "choices": [
+            "126π",
+            "21π",
+            "63π",
+            "63"
+          ],
+          "answer": 2,
+          "explain": "π × 9 × 7 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x3q2",
+          "type": "mcq",
+          "body": "حجم مخروط r = 3 و h = 4:",
+          "choices": [
+            "12",
+            "12π",
+            "4π",
+            "36π"
+          ],
+          "answer": 1,
+          "explain": "الثلث × 36π.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x3q3",
+          "type": "mcq",
+          "body": "حجم كرة r = 3:",
+          "choices": [
+            "12π",
+            "36π",
+            "27π",
+            "108π"
+          ],
+          "answer": 1,
+          "explain": "الأربعة أثلاث × 27.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x3q4",
+          "type": "mcq",
+          "body": "حجم المخروط يساوي حجم أسطوانة مساوية له في القاعدة والارتفاع مضروبا في:",
+          "choices": [
+            "الثلث",
+            "النصف",
+            "الواحد الصحيح",
+            "الثلاثة أرباع"
+          ],
+          "answer": 0,
+          "explain": "علاقة مدبب بعمود.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x3q5",
+          "type": "tf",
+          "body": "حجم الهرم ثلث مساحة قاعدته في ارتفاعه.",
+          "answer": true,
+          "explain": "قانون الهرم.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x3q6",
+          "type": "tf",
+          "body": "حجم الكرة يساوي (4 ÷ 3) π r تربيع.",
+          "answer": false,
+          "explain": "r تكعيب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x3q7",
+          "type": "written",
+          "body": "احسب حجم كرة نصف قطرها 6 سم.",
+          "modelAnswer": "(4 ÷ 3) × π × 216 = 288π سم مكعب.",
+          "explain": "تطبيق قانون الكرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x3q8",
+          "type": "written",
+          "body": "أسطوانة ومخروط لهما نفس القاعدة والارتفاع وحجم الأسطوانة 90π، فما حجم المخروط؟",
+          "modelAnswer": "حجم المخروط ثلث حجم الأسطوانة = 30π.",
+          "explain": "علاقة الثلث.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g12-pma-x4-e481",
+      "lessonId": "eg-les-g12-pma-x4",
+      "topicId": "eg-top-g12-pmath-alg-u4",
+      "subjectId": "eg-subj-g12-pmath-alg",
+      "title": "اختبار: الإحداثيات في الفراغ: المسافة بين نقطتين ونقطة المنتصف",
+      "questions": [
+        {
+          "id": "e481-g12-pma-x4q1",
+          "type": "mcq",
+          "body": "المسافة بين (1, 2, 3) و (4, 6, 3):",
+          "choices": [
+            "25",
+            "7",
+            "5",
+            "√9"
+          ],
+          "answer": 2,
+          "explain": "جذر 25 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x4q2",
+          "type": "mcq",
+          "body": "نقطة منتصف القطعة بين (1, 2, 3) و (4, 6, 3):",
+          "choices": [
+            "(3, 4, 0)",
+            "(2, 3, 1.5)",
+            "(2.5, 4, 3)",
+            "(5, 8, 6)"
+          ],
+          "answer": 2,
+          "explain": "متوسط الإحداثيات.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x4q3",
+          "type": "mcq",
+          "body": "المسافة بين الأصل و (2, 3, 6):",
+          "choices": [
+            "49",
+            "7",
+            "11",
+            "√11"
+          ],
+          "answer": 1,
+          "explain": "جذر 49 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x4q4",
+          "type": "mcq",
+          "body": "قانون المسافة في الفراغ يحتوي على:",
+          "choices": [
+            "فرق واحد",
+            "فرقين فقط",
+            "أربعة فروق",
+            "ثلاثة فروق مربعة"
+          ],
+          "answer": 3,
+          "explain": "ثلاثة محاور.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x4q5",
+          "type": "tf",
+          "body": "المسافة بين نقطتين لا تكون سالبة أبدا.",
+          "answer": true,
+          "explain": "طول موجب أو صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e481-g12-pma-x4q6",
+          "type": "tf",
+          "body": "نقطة المنتصف تحسب بجمع الإحداثيات دون قسمة.",
+          "answer": false,
+          "explain": "متوسطها أي القسمة على 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x4q7",
+          "type": "written",
+          "body": "أوجد المسافة بين (0, 0, 0) و (2, 3, 6).",
+          "modelAnswer": "مربعات الفروق 4 و9 و36 مجموعها 49 وجذرها 7.",
+          "explain": "تطبيق القانون.",
+          "difficulty": 2
+        },
+        {
+          "id": "e481-g12-pma-x4q8",
+          "type": "written",
+          "body": "كيف تحسب نقطة المنتصف بين نقطتين في الفراغ؟",
+          "modelAnswer": "نأخذ متوسط كل إحداثي: مجموع إحداثيي الطرفين مقسوما على 2 لكل من x و y و z.",
+          "explain": "قاعدة المنتصف.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
