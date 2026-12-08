@@ -392560,6 +392560,1267 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-p-math-x1-e520",
+      "lessonId": "eg-les-p-math-x1",
+      "topicId": "eg-top-math7-t1-algebra",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: حل معادلة خطية من خطوتين",
+      "questions": [
+        {
+          "id": "e520-p-math-x1q1",
+          "type": "mcq",
+          "body": "حل المعادلة 3س + 5 = 20 هو:",
+          "choices": [
+            "س = 15",
+            "س = 25",
+            "س = 5",
+            "س = 8"
+          ],
+          "answer": 2,
+          "explain": "نطرح 5 ثم نقسم على 3 فنجد 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x1q2",
+          "type": "mcq",
+          "body": "بعد طرح 5 من طرفي 3س + 5 = 20 تصير:",
+          "choices": [
+            "3س = 25",
+            "س = 15",
+            "3س = 15",
+            "3س = 5"
+          ],
+          "answer": 2,
+          "explain": "20 - 5 = 15.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x1q3",
+          "type": "mcq",
+          "body": "حل المعادلة 2س - 4 = 10:",
+          "choices": [
+            "س = 7",
+            "س = 12",
+            "س = 3",
+            "س = 14"
+          ],
+          "answer": 0,
+          "explain": "2س = 14 ثم س = 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x1q4",
+          "type": "mcq",
+          "body": "العملية العكسية للضرب هي:",
+          "choices": [
+            "القسمة",
+            "الطرح",
+            "الأس",
+            "الجمع"
+          ],
+          "answer": 0,
+          "explain": "القسمة تلغي أثر الضرب.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x1q5",
+          "type": "tf",
+          "body": "نتحقق من الحل بتعويض قيمة المجهول في المعادلة.",
+          "answer": true,
+          "explain": "إذا تحققت المساواة فالحل صحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x1q6",
+          "type": "tf",
+          "body": "نجري العملية على أحد طرفي المعادلة فقط.",
+          "answer": false,
+          "explain": "نجريها على الطرفين ليبقى التوازن.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x1q7",
+          "type": "written",
+          "body": "حل المعادلة 4س + 3 = 19 مع شرح الخطوات.",
+          "modelAnswer": "نطرح 3 فتصير 4س = 16، ثم نقسم على 4 فيكون س = 4.",
+          "explain": "خطوتان كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x1q8",
+          "type": "written",
+          "body": "لماذا نجري العملية على الطرفين معا؟",
+          "modelAnswer": "لكي تبقى المعادلة متوازنة وتظل المساواة صحيحة بعد كل خطوة.",
+          "explain": "مبدأ التوازن.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x2-e520",
+      "lessonId": "eg-les-p-math-x2",
+      "topicId": "eg-top-math7-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الوسيط والمنوال",
+      "questions": [
+        {
+          "id": "e520-p-math-x2q1",
+          "type": "mcq",
+          "body": "وسيط البيانات 2 و4 و4 و5 و9:",
+          "choices": [
+            "4",
+            "2",
+            "9",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "القيمة الوسطى هي الثالثة وهي 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x2q2",
+          "type": "mcq",
+          "body": "منوال البيانات 2 و4 و4 و5 و9:",
+          "choices": [
+            "4",
+            "9",
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "4 تكررت مرتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x2q3",
+          "type": "mcq",
+          "body": "وسيط البيانات 3 و5 و7 و9 و11 و13:",
+          "choices": [
+            "8",
+            "7",
+            "10",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "(7 + 9) ÷ 2 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x2q4",
+          "type": "mcq",
+          "body": "مدى البيانات 3 و5 و7 و9:",
+          "choices": [
+            "9",
+            "6",
+            "3",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "9 - 3 = 6 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x2q5",
+          "type": "tf",
+          "body": "يجب ترتيب البيانات قبل إيجاد الوسيط.",
+          "answer": true,
+          "explain": "الوسيط يعتمد على ترتيب القيم.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x2q6",
+          "type": "tf",
+          "body": "المنوال دائما أكبر قيمة في البيانات.",
+          "answer": false,
+          "explain": "المنوال هو الأكثر تكرارا وليس الأكبر.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x2q7",
+          "type": "written",
+          "body": "أوجد وسيط البيانات 8 و3 و5 و1 و9.",
+          "modelAnswer": "بعد الترتيب 1 و3 و5 و8 و9 يكون الوسيط 5 لأنه في المنتصف.",
+          "explain": "ترتيب ثم منتصف.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x2q8",
+          "type": "written",
+          "body": "متى يكون الوسيط متوسط قيمتين؟",
+          "modelAnswer": "عندما يكون عدد البيانات زوجيا فنأخذ متوسط القيمتين الوسطيين.",
+          "explain": "عدد زوجي كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x3-e520",
+      "lessonId": "eg-les-p-math-x3",
+      "topicId": "eg-top-math7-t2-powers",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: قوانين الأسس",
+      "questions": [
+        {
+          "id": "e520-p-math-x3q1",
+          "type": "mcq",
+          "body": "2^3 × 2^4 يساوي:",
+          "choices": [
+            "4^7",
+            "2^1",
+            "2^12",
+            "2^7"
+          ],
+          "answer": 3,
+          "explain": "نجمع الأسين 3 + 4 = 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x3q2",
+          "type": "mcq",
+          "body": "3^5 ÷ 3^2 يساوي:",
+          "choices": [
+            "27",
+            "9",
+            "3",
+            "243"
+          ],
+          "answer": 0,
+          "explain": "3^3 = 27 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x3q3",
+          "type": "mcq",
+          "body": "(2^3)^2 يساوي:",
+          "choices": [
+            "16",
+            "32",
+            "64",
+            "25"
+          ],
+          "answer": 2,
+          "explain": "2^6 = 64 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x3q4",
+          "type": "mcq",
+          "body": "قيمة 7^0 هي:",
+          "choices": [
+            "70",
+            "1",
+            "0",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "أي عدد غير الصفر أسه صفر يساوي 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x3q5",
+          "type": "tf",
+          "body": "2^3 × 2^4 = 2^7 = 128.",
+          "answer": true,
+          "explain": "2^7 = 128 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x3q6",
+          "type": "tf",
+          "body": "لجمع قوتين بالأساس نفسه نضرب الأسين.",
+          "answer": false,
+          "explain": "نجمع الأسين عند ضرب القوتين.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x3q7",
+          "type": "written",
+          "body": "بسط 5^6 ÷ 5^4 واحسب قيمته.",
+          "modelAnswer": "نطرح الأسين فنجد 5^2 وهي 25.",
+          "explain": "قسمة قوى كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x3q8",
+          "type": "written",
+          "body": "لماذا يكون 10^0 يساوي 1؟",
+          "modelAnswer": "لأن قسمة 10^3 على 10^3 تعطي 10^0 وهي تساوي 1 لأن العدد مقسوم على نفسه.",
+          "explain": "تفسير كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x4-e520",
+      "lessonId": "eg-les-p-math-x4",
+      "topicId": "eg-top-math7-t2-prob",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الحدث المؤكد والحدث المستحيل",
+      "questions": [
+        {
+          "id": "e520-p-math-x4q1",
+          "type": "mcq",
+          "body": "احتمال ظهور 7 عند رمي نرد عادي:",
+          "choices": [
+            "1",
+            "0",
+            "7/6",
+            "1/6"
+          ],
+          "answer": 1,
+          "explain": "لا يوجد وجه عليه 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x4q2",
+          "type": "mcq",
+          "body": "احتمال ظهور عدد أقل من 7:",
+          "choices": [
+            "1/6",
+            "1",
+            "1/2",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "كل الأوجه أقل من 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x4q3",
+          "type": "mcq",
+          "body": "احتمال ظهور عدد زوجي:",
+          "choices": [
+            "1/6",
+            "1/2",
+            "2/3",
+            "1/3"
+          ],
+          "answer": 1,
+          "explain": "زوجية 2 و4 و6 من ست نتائج.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x4q4",
+          "type": "mcq",
+          "body": "احتمال ظهور عدد أكبر من 4:",
+          "choices": [
+            "1/6",
+            "1/2",
+            "1/3",
+            "2/3"
+          ],
+          "answer": 2,
+          "explain": "5 و6 من ست نتائج.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x4q5",
+          "type": "tf",
+          "body": "لا يمكن أن يكون الاحتمال أكبر من 1.",
+          "answer": true,
+          "explain": "أكبر قيمة للاحتمال هي 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x4q6",
+          "type": "tf",
+          "body": "احتمال الحدث المستحيل يساوي 1.",
+          "answer": false,
+          "explain": "المستحيل صفر.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x4q7",
+          "type": "written",
+          "body": "احسب احتمال سحب كرة حمراء من كيس فيه 2 حمراء و3 زرقاء.",
+          "modelAnswer": "عدد الكرات 5 والحمراء 2 فالاحتمال 2/5.",
+          "explain": "نواتج مناسبة على كلية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x4q8",
+          "type": "written",
+          "body": "اذكر مثالا لحدث مؤكد عند رمي نرد.",
+          "modelAnswer": "ظهور عدد أصغر من 7 حدث مؤكد لأن كل الأوجه أقل منه.",
+          "explain": "احتمال 1 كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x5-e520",
+      "lessonId": "eg-les-p-math-x5",
+      "topicId": "eg-top-math8-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: المدرج التكراري ومركز الفئة",
+      "questions": [
+        {
+          "id": "e520-p-math-x5q1",
+          "type": "mcq",
+          "body": "مركز الفئة 10 - 20:",
+          "choices": [
+            "20",
+            "10",
+            "15",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "(10 + 20) ÷ 2 = 15.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x5q2",
+          "type": "mcq",
+          "body": "طول الفئة 20 - 30:",
+          "choices": [
+            "20",
+            "25",
+            "50",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "30 - 20 = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x5q3",
+          "type": "mcq",
+          "body": "إذا كانت التكرارات 3 و5 و7 و5 فمجموعها:",
+          "choices": [
+            "20",
+            "25",
+            "10",
+            "15"
+          ],
+          "answer": 0,
+          "explain": "3 + 5 + 7 + 5 = 20.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x5q4",
+          "type": "mcq",
+          "body": "أعمدة المدرج التكراري:",
+          "choices": [
+            "متباعدة",
+            "دائرية",
+            "متلاصقة",
+            "متقطعة"
+          ],
+          "answer": 2,
+          "explain": "لأن الفئات متصلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x5q5",
+          "type": "tf",
+          "body": "مجموع التكرارات يساوي عدد القيم.",
+          "answer": true,
+          "explain": "كل قيمة تحسب في فئة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x5q6",
+          "type": "tf",
+          "body": "ارتفاع العمود في المدرج يمثل مركز الفئة.",
+          "answer": false,
+          "explain": "يمثل تكرار الفئة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x5q7",
+          "type": "written",
+          "body": "أوجد مركز الفئة 40 - 60.",
+          "modelAnswer": "مركز الفئة (40 + 60) ÷ 2 = 50.",
+          "explain": "متوسط الحدين.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x5q8",
+          "type": "written",
+          "body": "لماذا تكون الفئات متساوية الطول؟",
+          "modelAnswer": "لتكون المقارنة بين الأعمدة عادلة ويمثل الارتفاع التكرار بوضوح.",
+          "explain": "سبب كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x6-e520",
+      "lessonId": "eg-les-p-math-x6",
+      "topicId": "eg-top-math8-t2-prop",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: تقسيم كمية بنسبة معلومة",
+      "questions": [
+        {
+          "id": "e520-p-math-x6q1",
+          "type": "mcq",
+          "body": "تقسيم 40 بنسبة 3 : 5 يعطي:",
+          "choices": [
+            "10 و30",
+            "24 و16",
+            "15 و25",
+            "20 و20"
+          ],
+          "answer": 2,
+          "explain": "قيمة الجزء 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x6q2",
+          "type": "mcq",
+          "body": "مجموع أجزاء النسبة 3 : 5:",
+          "choices": [
+            "35",
+            "2",
+            "8",
+            "15"
+          ],
+          "answer": 2,
+          "explain": "3 + 5 = 8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x6q3",
+          "type": "mcq",
+          "body": "تقسيم 60 بنسبة 1 : 2 يعطي:",
+          "choices": [
+            "20 و40",
+            "15 و45",
+            "30 و30",
+            "10 و50"
+          ],
+          "answer": 0,
+          "explain": "قيمة الجزء 20.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x6q4",
+          "type": "mcq",
+          "body": "إذا كانت نسبة بنين إلى بنات 2 : 3 والمجموع 30 فعدد البنات:",
+          "choices": [
+            "20",
+            "15",
+            "12",
+            "18"
+          ],
+          "answer": 3,
+          "explain": "الجزء 6 والبنات 18.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x6q5",
+          "type": "tf",
+          "body": "مجموع النصيبين يساوي الكمية الأصلية.",
+          "answer": true,
+          "explain": "للتحقق من الحل.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x6q6",
+          "type": "tf",
+          "body": "نقسم الكمية على الفرق بين أجزاء النسبة.",
+          "answer": false,
+          "explain": "نقسمها على مجموع الأجزاء.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x6q7",
+          "type": "written",
+          "body": "قسم 90 جنيها بين أخوين بنسبة 4 : 5.",
+          "modelAnswer": "مجموع الأجزاء 9 وقيمة الجزء 10 فالنصيبان 40 و50.",
+          "explain": "تطبيق كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x6q8",
+          "type": "written",
+          "body": "كيف تتحقق من صحة التقسيم؟",
+          "modelAnswer": "نجمع النصيبين فإن ساوى الكمية الأصلية والنسبة بينهما صحيحة فالحل صحيح.",
+          "explain": "تحقق كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x7-e520",
+      "lessonId": "eg-les-p-math-x7",
+      "topicId": "eg-top-math8-t2-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: الاحتمال التجريبي والنظري",
+      "questions": [
+        {
+          "id": "e520-p-math-x7q1",
+          "type": "mcq",
+          "body": "احتمال تجريبي لـ 30 صورة في 50 رمية:",
+          "choices": [
+            "5/3",
+            "30/20",
+            "3/5",
+            "1/2"
+          ],
+          "answer": 2,
+          "explain": "30 ÷ 50 = 3/5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x7q2",
+          "type": "mcq",
+          "body": "احتمال سحب كرة زرقاء من 5 حمراء و3 زرقاء و2 خضراء:",
+          "choices": [
+            "1/3",
+            "3/5",
+            "3/10",
+            "3/7"
+          ],
+          "answer": 2,
+          "explain": "3 من 10 كرات.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x7q3",
+          "type": "mcq",
+          "body": "الاحتمال النظري لظهور الصورة في قطعة نقود:",
+          "choices": [
+            "1/2",
+            "1/3",
+            "1/4",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "نتيجتان متساويتان.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x7q4",
+          "type": "mcq",
+          "body": "عند زيادة عدد المحاولات يقترب التجريبي من:",
+          "choices": [
+            "العدد صفر",
+            "النظري",
+            "العدد 100",
+            "المدى"
+          ],
+          "answer": 1,
+          "explain": "قانون الأعداد الكبيرة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x7q5",
+          "type": "tf",
+          "body": "الاحتمال التجريبي يعتمد على تجربة فعلية.",
+          "answer": true,
+          "explain": "نحسبه من نتائج التجربة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x7q6",
+          "type": "tf",
+          "body": "الاحتمال النظري قد يزيد على 1.",
+          "answer": false,
+          "explain": "أكبر قيمة له 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x7q7",
+          "type": "written",
+          "body": "احسب الاحتمال التجريبي لظهور الصورة 12 مرة في 20 رمية.",
+          "modelAnswer": "12 ÷ 20 = 3/5.",
+          "explain": "قسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x7q8",
+          "type": "written",
+          "body": "لماذا يختلف التجريبي عن النظري أحيانا؟",
+          "modelAnswer": "لأن نتائج التجربة تتأثر بالصدفة وبعدد المحاولات القليل.",
+          "explain": "سبب كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x8-e520",
+      "lessonId": "eg-les-p-math-x8",
+      "topicId": "eg-top-math9-t1-prop",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: التغير الطردي والعكسي",
+      "questions": [
+        {
+          "id": "e520-p-math-x8q1",
+          "type": "mcq",
+          "body": "إذا ص = 12 عند س = 3 طرديا فثابت التغير:",
+          "choices": [
+            "15",
+            "4",
+            "36",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "12 ÷ 3 = 4 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x8q2",
+          "type": "mcq",
+          "body": "في المسألة السابقة قيمة ص عند س = 5:",
+          "choices": [
+            "9",
+            "15",
+            "20",
+            "60"
+          ],
+          "answer": 2,
+          "explain": "4 × 5 = 20 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x8q3",
+          "type": "mcq",
+          "body": "إذا س ص = 24 وكان س = 4 فإن ص:",
+          "choices": [
+            "6",
+            "20",
+            "96",
+            "28"
+          ],
+          "answer": 0,
+          "explain": "24 ÷ 4 = 6 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x8q4",
+          "type": "mcq",
+          "body": "العلاقة بين السرعة والزمن لمسافة ثابتة:",
+          "choices": [
+            "لا علاقة",
+            "ثابتة",
+            "طردية",
+            "عكسية"
+          ],
+          "answer": 3,
+          "explain": "زيادة السرعة تقلل الزمن.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x8q5",
+          "type": "tf",
+          "body": "في التغير الطردي نسبة ص إلى س ثابتة.",
+          "answer": true,
+          "explain": "تساوي ثابت التغير ك.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x8q6",
+          "type": "tf",
+          "body": "في التغير العكسي يزيد ص بزيادة س دائما.",
+          "answer": false,
+          "explain": "يقل ص إذا زاد س.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x8q7",
+          "type": "written",
+          "body": "إذا ص = 30 عند س = 6 طرديا، أوجد ص عند س = 9.",
+          "modelAnswer": "ك = 30 ÷ 6 = 5 فيكون ص = 5 × 9 = 45.",
+          "explain": "نوجد ك كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x8q8",
+          "type": "written",
+          "body": "اذكر مثالا لتغير عكسي في الحياة.",
+          "modelAnswer": "كلما زاد عدد العمال لإنجاز عمل معين قل الزمن اللازم له.",
+          "explain": "علاقة عكسية.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x9-e520",
+      "lessonId": "eg-les-p-math-x9",
+      "topicId": "eg-top-math9-t1-stats",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: حساب الانحراف المعياري",
+      "questions": [
+        {
+          "id": "e520-p-math-x9q1",
+          "type": "mcq",
+          "body": "الوسط الحسابي للبيانات 2 و4 و6 و8 و10:",
+          "choices": [
+            "5",
+            "8",
+            "30",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "30 ÷ 5 = 6 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x9q2",
+          "type": "mcq",
+          "body": "مجموع مربعات الانحرافات عن الوسط لهذه البيانات:",
+          "choices": [
+            "16",
+            "30",
+            "20",
+            "40"
+          ],
+          "answer": 3,
+          "explain": "16 + 4 + 0 + 4 + 16 = 40.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x9q3",
+          "type": "mcq",
+          "body": "الانحراف المعياري لها يساوي تقريبا:",
+          "choices": [
+            "6",
+            "4",
+            "2.83",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "√8 ≈ 2.83 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x9q4",
+          "type": "mcq",
+          "body": "مدى هذه البيانات:",
+          "choices": [
+            "8",
+            "10",
+            "2",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "10 - 2 = 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x9q5",
+          "type": "tf",
+          "body": "البيانات الأقل تشتتا لها انحراف معياري أصغر.",
+          "answer": true,
+          "explain": "القيم قريبة من وسطها.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x9q6",
+          "type": "tf",
+          "body": "الانحراف المعياري قد يكون سالبا.",
+          "answer": false,
+          "explain": "هو جذر تربيعي فلا يكون سالبا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x9q7",
+          "type": "written",
+          "body": "أوجد الانحراف المعياري للبيانات 4 و4 و4.",
+          "modelAnswer": "كل القيم تساوي وسطها فالانحرافات صفر والانحراف المعياري صفر.",
+          "explain": "لا تشتت كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x9q8",
+          "type": "written",
+          "body": "لماذا نربع الانحرافات؟",
+          "modelAnswer": "لأن الانحرافات الموجبة والسالبة تلغي بعضها عند الجمع والتربيع يمنع ذلك.",
+          "explain": "سبب التربيع.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x10-e520",
+      "lessonId": "eg-les-p-math-x10",
+      "topicId": "eg-top-math9-t1-trig",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: تطبيقات على النسب المثلثية",
+      "questions": [
+        {
+          "id": "e520-p-math-x10q1",
+          "type": "mcq",
+          "body": "في المثلث 3 و4 و5 جا الزاوية المقابلة لـ 3:",
+          "choices": [
+            "4/5",
+            "3/5",
+            "5/3",
+            "3/4"
+          ],
+          "answer": 1,
+          "explain": "المقابل ÷ الوتر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x10q2",
+          "type": "mcq",
+          "body": "جتا نفس الزاوية:",
+          "choices": [
+            "5/4",
+            "3/4",
+            "3/5",
+            "4/5"
+          ],
+          "answer": 3,
+          "explain": "المجاور ÷ الوتر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x10q3",
+          "type": "mcq",
+          "body": "ظا نفس الزاوية:",
+          "choices": [
+            "4/5",
+            "3/5",
+            "4/3",
+            "3/4"
+          ],
+          "answer": 3,
+          "explain": "المقابل ÷ المجاور.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x10q4",
+          "type": "mcq",
+          "body": "ارتفاع سلم طوله 5 م بزاوية 30°:",
+          "choices": [
+            "2.5 م",
+            "1.5 م",
+            "5 م",
+            "10 م"
+          ],
+          "answer": 0,
+          "explain": "5 × جا 30° = 2.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x10q5",
+          "type": "tf",
+          "body": "ظا 45° تساوي 1.",
+          "answer": true,
+          "explain": "المقابل يساوي المجاور.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x10q6",
+          "type": "tf",
+          "body": "جا الزاوية = المجاور ÷ الوتر.",
+          "answer": false,
+          "explain": "ذلك هو جتا كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x10q7",
+          "type": "written",
+          "body": "أوجد ارتفاع سلم طوله 8 م يميل بزاوية 30°.",
+          "modelAnswer": "الارتفاع = 8 × جا 30° = 8 × 1/2 = 4 م.",
+          "explain": "تطبيق كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x10q8",
+          "type": "written",
+          "body": "لماذا لا تزيد جا وجتا الزاوية الحادة على 1؟",
+          "modelAnswer": "لأن الوتر أطول ضلع في المثلث القائم فتكون النسبة أقل من 1.",
+          "explain": "وتر أطول كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x11-e520",
+      "lessonId": "eg-les-p-math-x11",
+      "topicId": "eg-top-math9-t2-zeros",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: أصفار الدالة التربيعية بالتحليل",
+      "questions": [
+        {
+          "id": "e520-p-math-x11q1",
+          "type": "mcq",
+          "body": "أصفار د(س) = س² - 5س + 6:",
+          "choices": [
+            "-2 و-3",
+            "5 و6",
+            "1 و6",
+            "2 و3"
+          ],
+          "answer": 3,
+          "explain": "(س - 2)(س - 3).",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x11q2",
+          "type": "mcq",
+          "body": "أصفار د(س) = س² - 9:",
+          "choices": [
+            "9 و-9",
+            "3 و-3",
+            "0 و3",
+            "3 فقط"
+          ],
+          "answer": 1,
+          "explain": "فرق بين مربعين.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x11q3",
+          "type": "mcq",
+          "body": "أصفار د(س) = س(س - 4):",
+          "choices": [
+            "0 و4",
+            "0 و-4",
+            "4 فقط",
+            "1 و4"
+          ],
+          "answer": 0,
+          "explain": "كل عامل بصفر.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x11q4",
+          "type": "mcq",
+          "body": "إذا كان حاصل ضرب عاملين صفرا فإن:",
+          "choices": [
+            "أحدهما صفر",
+            "كلاهما موجب",
+            "كلاهما سالب",
+            "لا يتحقق"
+          ],
+          "answer": 0,
+          "explain": "خاصية حاصل الضرب الصفري.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x11q5",
+          "type": "tf",
+          "body": "العدد 2 صفر للدالة س² - 5س + 6.",
+          "answer": true,
+          "explain": "4 - 10 + 6 = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x11q6",
+          "type": "tf",
+          "body": "للدالة س² - 9 صفر واحد فقط.",
+          "answer": false,
+          "explain": "لها صفران هما 3 و-3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x11q7",
+          "type": "written",
+          "body": "أوجد أصفار س² - 7س + 12.",
+          "modelAnswer": "نحلل (س - 3)(س - 4) فيكون الصفران 3 و4.",
+          "explain": "تحليل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x11q8",
+          "type": "written",
+          "body": "كيف نتحقق من أن 3 صفر للدالة س² - 5س + 6؟",
+          "modelAnswer": "نعوض: 9 - 15 + 6 = 0 فالدالة تساوي صفرا عند 3.",
+          "explain": "تعويض كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x12-e520",
+      "lessonId": "eg-les-p-math-x12",
+      "topicId": "eg-top-math9-t2-events",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: قانون احتمال اتحاد حدثين",
+      "questions": [
+        {
+          "id": "e520-p-math-x12q1",
+          "type": "mcq",
+          "body": "ل(أ ∪ ب) في المثال:",
+          "choices": [
+            "1",
+            "5/6",
+            "2/3",
+            "1/3"
+          ],
+          "answer": 2,
+          "explain": "1/2 + 1/2 - 1/3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x12q2",
+          "type": "mcq",
+          "body": "تقاطع أ وب في المثال:",
+          "choices": [
+            "{2,4,5,6}",
+            "{5}",
+            "{4,6}",
+            "{2}"
+          ],
+          "answer": 2,
+          "explain": "النتائج المشتركة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x12q3",
+          "type": "mcq",
+          "body": "احتمال التقاطع:",
+          "choices": [
+            "1/3",
+            "1/6",
+            "2/3",
+            "1/2"
+          ],
+          "answer": 0,
+          "explain": "2 من 6 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x12q4",
+          "type": "mcq",
+          "body": "عدد عناصر الاتحاد {2,4,5,6}:",
+          "choices": [
+            "3",
+            "6",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "أربع نتائج كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x12q5",
+          "type": "tf",
+          "body": "نطرح التقاطع لأنه يعد مرتين.",
+          "answer": true,
+          "explain": "عنصر التقاطع في أ وفي ب.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x12q6",
+          "type": "tf",
+          "body": "إذا تقاطع الحدثان فهما متنافيان.",
+          "answer": false,
+          "explain": "المتنافيان لا يتقاطعان.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x12q7",
+          "type": "written",
+          "body": "أوجد ل(أ ∪ ب) إذا ل(أ)=0.3 وب=0.4 وتقاطعهما 0.1.",
+          "modelAnswer": "0.3 + 0.4 - 0.1 = 0.6.",
+          "explain": "قانون كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x12q8",
+          "type": "written",
+          "body": "ما احتمال اتحاد حدثين متنافيين؟",
+          "modelAnswer": "هو مجموع احتماليهما لأن التقاطع خال فلا نطرح شيئا.",
+          "explain": "متنافيان كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-p-math-x13-e520",
+      "lessonId": "eg-les-p-math-x13",
+      "topicId": "eg-top-math9-t2-circle",
+      "subjectId": "eg-subj-prep-math",
+      "title": "اختبار: العمود من المركز على الوتر",
+      "questions": [
+        {
+          "id": "e520-p-math-x13q1",
+          "type": "mcq",
+          "body": "نصف الوتر عندما ن ق = 5 وبعده 3:",
+          "choices": [
+            "4 سم",
+            "2 سم",
+            "8 سم",
+            "16 سم"
+          ],
+          "answer": 0,
+          "explain": "√(25 - 9) = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x13q2",
+          "type": "mcq",
+          "body": "طول هذا الوتر:",
+          "choices": [
+            "8 سم",
+            "6 سم",
+            "4 سم",
+            "16 سم"
+          ],
+          "answer": 0,
+          "explain": "2 × 4 = 8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x13q3",
+          "type": "mcq",
+          "body": "أطول وتر في الدائرة:",
+          "choices": [
+            "المماس",
+            "نصف القطر",
+            "القوس",
+            "القطر"
+          ],
+          "answer": 3,
+          "explain": "القطر يمر بالمركز.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x13q4",
+          "type": "mcq",
+          "body": "العمود من المركز على الوتر:",
+          "choices": [
+            "لا يقطعه",
+            "ينصفه",
+            "يضاعفه",
+            "يوازيه"
+          ],
+          "answer": 1,
+          "explain": "خاصية أساسية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x13q5",
+          "type": "tf",
+          "body": "الوتران المتساويان يبعدان البعد نفسه عن المركز.",
+          "answer": true,
+          "explain": "من خواص الدائرة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e520-p-math-x13q6",
+          "type": "tf",
+          "body": "القطر ليس وترا.",
+          "answer": false,
+          "explain": "القطر وتر يمر بالمركز.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x13q7",
+          "type": "written",
+          "body": "أوجد طول وتر بعده 4 سم عن مركز دائرة نصف قطرها 5 سم.",
+          "modelAnswer": "نصف الوتر √(25 - 16) = 3 فطول الوتر 6 سم.",
+          "explain": "فيثاغورس كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e520-p-math-x13q8",
+          "type": "written",
+          "body": "لماذا القطر أطول وتر؟",
+          "modelAnswer": "لأنه يمر بالمركز فيساوي ضعف نصف القطر، وكل وتر آخر أقصر منه.",
+          "explain": "خاصية القطر.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
