@@ -530101,6 +530101,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-msc3-pin",
+      "lessonId": "les-msc3-pin",
+      "topicId": "top-msc-adv2",
+      "subjectId": "subj-mobile-sec",
+      "title": "اختبار: رمز القفل وعدد التخمينات",
+      "questions": [
+        {
+          "id": "msc3803-pin-1",
+          "type": "mcq",
+          "body": "رموز 4 أرقام:",
+          "choices": [
+            "10000",
+            "400",
+            "1000",
+            "40000"
+          ],
+          "answer": 0,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-pin-2",
+          "type": "mcq",
+          "body": "رموز 6 أرقام:",
+          "choices": [
+            "600",
+            "1000000",
+            "100000",
+            "60000"
+          ],
+          "answer": 1,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-pin-3",
+          "type": "mcq",
+          "body": "النسبة بين 6 و4 خانات:",
+          "choices": [
+            "10 أضعاف",
+            "2 ضعف",
+            "100 ضعف",
+            "1000 ضعف"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-pin-4",
+          "type": "mcq",
+          "body": "زيادة الخانات:",
+          "choices": [
+            "تسهله",
+            "لا تؤثر",
+            "تلغي الرمز",
+            "تصعب التخمين"
+          ],
+          "answer": 3,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-pin-5",
+          "type": "mcq",
+          "body": "يفيد أيضًا:",
+          "choices": [
+            "الحد من المحاولات",
+            "نشر الرمز",
+            "رمز واحد للكل",
+            "إيقاف القفل"
+          ],
+          "answer": 0,
+          "explain": "دفاع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-pin-6",
+          "type": "tf",
+          "body": "زيادة الخانات تزيد الاحتمالات.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-pin-7",
+          "type": "tf",
+          "body": "10^6 تساوي 600.",
+          "answer": false,
+          "explain": "مليون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-pin-8",
+          "type": "tf",
+          "body": "10^4=10000.",
+          "answer": true,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-pin-9",
+          "type": "tf",
+          "body": "الحد من المحاولات لا فائدة منه.",
+          "answer": false,
+          "explain": "مفيد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-msc3-lock",
+      "lessonId": "les-msc3-lock",
+      "topicId": "top-msc-adv2",
+      "subjectId": "subj-mobile-sec",
+      "title": "اختبار: قفل المحاولات الفاشلة",
+      "questions": [
+        {
+          "id": "msc3803-lock-1",
+          "type": "mcq",
+          "body": "5 من 10000 بالمئة:",
+          "choices": [
+            "5%",
+            "0.05%",
+            "0.5%",
+            "50%"
+          ],
+          "answer": 1,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-lock-2",
+          "type": "mcq",
+          "body": "10 من 10000:",
+          "choices": [
+            "1%",
+            "10%",
+            "0.1%",
+            "0.01%"
+          ],
+          "answer": 2,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-lock-3",
+          "type": "mcq",
+          "body": "عدد المحاولات الأقل يعني فرصة:",
+          "choices": [
+            "أكبر",
+            "ثابتة دائمًا",
+            "معدومة تمامًا",
+            "أقل"
+          ],
+          "answer": 3,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-lock-4",
+          "type": "mcq",
+          "body": "التأخير المتزايد:",
+          "choices": [
+            "يعزز الحماية",
+            "يلغيها",
+            "لا أثر",
+            "يكشف الرمز"
+          ],
+          "answer": 0,
+          "explain": "دفاع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-lock-5",
+          "type": "mcq",
+          "body": "الحد يقلل:",
+          "choices": [
+            "حجم الشاشة",
+            "فرصة التخمين",
+            "سرعة الشبكة",
+            "لون التطبيق"
+          ],
+          "answer": 1,
+          "explain": "فائدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-lock-6",
+          "type": "tf",
+          "body": "حد المحاولات يقلل فرصة التخمين.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-lock-7",
+          "type": "tf",
+          "body": "5÷10000=5%.",
+          "answer": false,
+          "explain": "0.05%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-lock-8",
+          "type": "tf",
+          "body": "10÷10000=0.1%.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-lock-9",
+          "type": "tf",
+          "body": "التأخير يضعف الحماية.",
+          "answer": false,
+          "explain": "يعززها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-msc3-perm",
+      "lessonId": "les-msc3-perm",
+      "topicId": "top-msc-adv2",
+      "subjectId": "subj-mobile-sec",
+      "title": "اختبار: الأذونات وأقل امتياز",
+      "questions": [
+        {
+          "id": "msc3803-perm-1",
+          "type": "mcq",
+          "body": "12 - 5:",
+          "choices": [
+            "17",
+            "5",
+            "7",
+            "60"
+          ],
+          "answer": 2,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-perm-2",
+          "type": "mcq",
+          "body": "7 من 12 تقريبًا:",
+          "choices": [
+            "7%",
+            "12%",
+            "70%",
+            "58.3%"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-perm-3",
+          "type": "mcq",
+          "body": "أقل امتياز يعني طلب:",
+          "choices": [
+            "ما يلزم فقط",
+            "كل الأذونات",
+            "لا شيء أبدًا",
+            "أذونات الجهاز كلها"
+          ],
+          "answer": 0,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-perm-4",
+          "type": "mcq",
+          "body": "الإذن الزائد:",
+          "choices": [
+            "يقللها",
+            "يوسع المخاطر",
+            "لا أثر",
+            "يسرع الشبكة"
+          ],
+          "answer": 1,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-perm-5",
+          "type": "mcq",
+          "body": "تُراجع الأذونات:",
+          "choices": [
+            "أبدًا",
+            "بعد الحذف فقط",
+            "دوريًا",
+            "بالصدفة"
+          ],
+          "answer": 2,
+          "explain": "منهج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-perm-6",
+          "type": "tf",
+          "body": "التطبيق يطلب الأذونات اللازمة فقط.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-perm-7",
+          "type": "tf",
+          "body": "الأذونات الزائدة تقلل المخاطر.",
+          "answer": false,
+          "explain": "تزيدها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-perm-8",
+          "type": "tf",
+          "body": "12-5=7.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-perm-9",
+          "type": "tf",
+          "body": "لا تُراجع الأذونات.",
+          "answer": false,
+          "explain": "تُراجع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-msc3-upd",
+      "lessonId": "les-msc3-upd",
+      "topicId": "top-msc-adv2",
+      "subjectId": "subj-mobile-sec",
+      "title": "اختبار: التحديثات وسد الثغرات",
+      "questions": [
+        {
+          "id": "msc3803-upd-1",
+          "type": "mcq",
+          "body": "800 من 1000:",
+          "choices": [
+            "8%",
+            "20%",
+            "800%",
+            "80%"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-upd-2",
+          "type": "mcq",
+          "body": "1000 - 800:",
+          "choices": [
+            "200",
+            "1800",
+            "800",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-upd-3",
+          "type": "mcq",
+          "body": "الجهاز غير المحدّث:",
+          "choices": [
+            "أكثر أمانًا",
+            "أكثر عرضة",
+            "لا فرق",
+            "مؤمّن تمامًا"
+          ],
+          "answer": 1,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-upd-4",
+          "type": "mcq",
+          "body": "التحديث الأمني يسد:",
+          "choices": [
+            "لون الواجهة",
+            "حجم الشاشة",
+            "ثغرات معروفة",
+            "الاسم"
+          ],
+          "answer": 2,
+          "explain": "وظيفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-upd-5",
+          "type": "mcq",
+          "body": "ما يرفع نسبة التحديث:",
+          "choices": [
+            "إخفاء التحديث",
+            "حذف الإشعار",
+            "إيقافه",
+            "رسائل واضحة"
+          ],
+          "answer": 3,
+          "explain": "منهج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-upd-6",
+          "type": "tf",
+          "body": "التحديثات تسد ثغرات.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-upd-7",
+          "type": "tf",
+          "body": "800÷1000=8%.",
+          "answer": false,
+          "explain": "80%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-upd-8",
+          "type": "tf",
+          "body": "1000-800=200.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-upd-9",
+          "type": "tf",
+          "body": "عدم التحديث أكثر أمانًا.",
+          "answer": false,
+          "explain": "أقل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-msc3-store",
+      "lessonId": "les-msc3-store",
+      "topicId": "top-msc-adv2",
+      "subjectId": "subj-mobile-sec",
+      "title": "اختبار: التخزين الآمن للبيانات",
+      "questions": [
+        {
+          "id": "msc3803-store-1",
+          "type": "mcq",
+          "body": "6 من 8:",
+          "choices": [
+            "75%",
+            "60%",
+            "86%",
+            "6%"
+          ],
+          "answer": 0,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-store-2",
+          "type": "mcq",
+          "body": "8 - 6:",
+          "choices": [
+            "14",
+            "2",
+            "6",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-store-3",
+          "type": "mcq",
+          "body": "البيانات الحساسة تُخزن:",
+          "choices": [
+            "نصًا صريحًا",
+            "بلا حماية",
+            "مشفرة",
+            "في ملف عام"
+          ],
+          "answer": 2,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-store-4",
+          "type": "mcq",
+          "body": "تقليل المخزن:",
+          "choices": [
+            "يزيدها",
+            "لا أثر",
+            "يلغي التطبيق",
+            "يقلل المخاطر"
+          ],
+          "answer": 3,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-store-5",
+          "type": "mcq",
+          "body": "نفضل:",
+          "choices": [
+            "مخازن المنصة الآمنة",
+            "ملفًا نصيًا عاديًا",
+            "رسالة عامة",
+            "لقطة شاشة"
+          ],
+          "answer": 0,
+          "explain": "منهج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-store-6",
+          "type": "tf",
+          "body": "تشفير البيانات الحساسة مبدأ دفاعي.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-store-7",
+          "type": "tf",
+          "body": "النص الصريح مناسب لكلمات المرور.",
+          "answer": false,
+          "explain": "غير آمن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-store-8",
+          "type": "tf",
+          "body": "6÷8=75%.",
+          "answer": true,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "msc3803-store-9",
+          "type": "tf",
+          "body": "نخزن كل شيء دائمًا.",
+          "answer": false,
+          "explain": "نقلل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
