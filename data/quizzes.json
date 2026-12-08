@@ -546751,6 +546751,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-png3-wavg",
+      "lessonId": "les-png3-wavg",
+      "topicId": "top-png-adv2",
+      "subjectId": "subj-it-pingx",
+      "title": "اختبار: المتوسط المرجح عبر خادمين",
+      "questions": [
+        {
+          "id": "png3826-wavg-1",
+          "type": "mcq",
+          "body": "10×20+30×40:",
+          "choices": [
+            "1400",
+            "1200",
+            "200",
+            "60"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-wavg-2",
+          "type": "mcq",
+          "body": "المتوسط المرجح:",
+          "choices": [
+            "30",
+            "35",
+            "40",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-wavg-3",
+          "type": "mcq",
+          "body": "(20+40)÷2:",
+          "choices": [
+            "35",
+            "60",
+            "30",
+            "20"
+          ],
+          "answer": 2,
+          "explain": "متوسط بسيط.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-wavg-4",
+          "type": "mcq",
+          "body": "الترجيح يراعي:",
+          "choices": [
+            "اللون",
+            "الاسم",
+            "الحجم",
+            "عدد القياسات"
+          ],
+          "answer": 3,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-wavg-5",
+          "type": "mcq",
+          "body": "عدد القياسات الكلي:",
+          "choices": [
+            "40",
+            "30",
+            "10",
+            "50"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-wavg-6",
+          "type": "tf",
+          "body": "المتوسط المرجح يراعي عدد القياسات.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-wavg-7",
+          "type": "tf",
+          "body": "المتوسط المرجح هنا 30.",
+          "answer": false,
+          "explain": "35. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-wavg-8",
+          "type": "tf",
+          "body": "1400÷40=35.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-wavg-9",
+          "type": "tf",
+          "body": "المتوسط البسيط للمجموعتين هو 35.",
+          "answer": false,
+          "explain": "30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-png3-sd",
+      "lessonId": "les-png3-sd",
+      "topicId": "top-png-adv2",
+      "subjectId": "subj-it-pingx",
+      "title": "اختبار: الانحراف المعياري للقياسات",
+      "questions": [
+        {
+          "id": "png3826-sd-1",
+          "type": "mcq",
+          "body": "متوسط 20 و30 و40:",
+          "choices": [
+            "20",
+            "30",
+            "40",
+            "90"
+          ],
+          "answer": 1,
+          "explain": "متوسط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-sd-2",
+          "type": "mcq",
+          "body": "مجموع المربعات 100+0+100:",
+          "choices": [
+            "100",
+            "0",
+            "200",
+            "300"
+          ],
+          "answer": 2,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-sd-3",
+          "type": "mcq",
+          "body": "التباين:",
+          "choices": [
+            "200",
+            "30",
+            "8.16",
+            "≈66.67"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-sd-4",
+          "type": "mcq",
+          "body": "الانحراف ≈",
+          "choices": [
+            "8.16",
+            "66.67",
+            "30",
+            "200"
+          ],
+          "answer": 0,
+          "explain": "جذر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-sd-5",
+          "type": "mcq",
+          "body": "تشتت أقل يعني:",
+          "choices": [
+            "استقرارًا أقل",
+            "استقرارًا أكثر",
+            "لا شيء",
+            "عطلًا"
+          ],
+          "answer": 1,
+          "explain": "تفسير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-sd-6",
+          "type": "tf",
+          "body": "الانحراف المعياري جذر التباين.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-sd-7",
+          "type": "tf",
+          "body": "التباين هنا 200.",
+          "answer": false,
+          "explain": "66.67. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-sd-8",
+          "type": "tf",
+          "body": "متوسط 20 و30 و40 يساوي 30.",
+          "answer": true,
+          "explain": "متوسط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-sd-9",
+          "type": "tf",
+          "body": "التشتت الأقل يعني استقرارًا أقل.",
+          "answer": false,
+          "explain": "أكثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-png3-slo",
+      "lessonId": "les-png3-slo",
+      "topicId": "top-png-adv2",
+      "subjectId": "subj-it-pingx",
+      "title": "اختبار: الالتزام بهدف مستوى الخدمة",
+      "questions": [
+        {
+          "id": "png3826-slo-1",
+          "type": "mcq",
+          "body": "28 من 30:",
+          "choices": [
+            "28%",
+            "98%",
+            "93.3%",
+            "83.3%"
+          ],
+          "answer": 2,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-slo-2",
+          "type": "mcq",
+          "body": "30 - 28:",
+          "choices": [
+            "58",
+            "28",
+            "3",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-slo-3",
+          "type": "mcq",
+          "body": "هدف الالتزام يُحدَّد:",
+          "choices": [
+            "داخليًا لكل خدمة",
+            "عالميًا بلا استثناء",
+            "بالصدفة",
+            "قانونيًا فقط"
+          ],
+          "answer": 0,
+          "explain": "تحفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-slo-4",
+          "type": "mcq",
+          "body": "الأيام الفائتة هي:",
+          "choices": [
+            "التي حققته",
+            "التي لم تحقق الهدف",
+            "المحذوفة",
+            "القادمة"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-slo-5",
+          "type": "mcq",
+          "body": "الالتزام يقيس:",
+          "choices": [
+            "الحجم",
+            "اللون",
+            "نسبة تحقق الأهداف",
+            "السعر"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-slo-6",
+          "type": "tf",
+          "body": "الالتزام نسبة الأيام التي تحقق فيها الهدف.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-slo-7",
+          "type": "tf",
+          "body": "28÷30=28%.",
+          "answer": false,
+          "explain": "93.3%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-slo-8",
+          "type": "tf",
+          "body": "30-28=2.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-slo-9",
+          "type": "tf",
+          "body": "الهدف ثابت لكل الخدمات.",
+          "answer": false,
+          "explain": "داخلي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-png3-to",
+      "lessonId": "les-png3-to",
+      "topicId": "top-png-adv2",
+      "subjectId": "subj-it-pingx",
+      "title": "اختبار: المهلة وإعادة المحاولة",
+      "questions": [
+        {
+          "id": "png3826-to-1",
+          "type": "mcq",
+          "body": "200×3:",
+          "choices": [
+            "203",
+            "100",
+            "2000",
+            "600"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-to-2",
+          "type": "mcq",
+          "body": "أسوأ انتظار:",
+          "choices": [
+            "600 مللي ثانية",
+            "200 مللي ثانية",
+            "100 مللي ثانية",
+            "1 ثانية"
+          ],
+          "answer": 0,
+          "explain": "نتيجة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-to-3",
+          "type": "mcq",
+          "body": "المحاولات الإضافية:",
+          "choices": [
+            "تقصره",
+            "تطيل الأسوأ",
+            "لا أثر",
+            "تلغيه"
+          ],
+          "answer": 1,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-to-4",
+          "type": "mcq",
+          "body": "التأخير المتزايد يجنب:",
+          "choices": [
+            "النجاح",
+            "الاتصال",
+            "إثقال الخادم",
+            "الاستجابة"
+          ],
+          "answer": 2,
+          "explain": "فائدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-to-5",
+          "type": "mcq",
+          "body": "المهلة هي:",
+          "choices": [
+            "سرعة",
+            "حجم",
+            "اسم",
+            "حد انتظار"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-to-6",
+          "type": "tf",
+          "body": "تأخير متزايد بين المحاولات ممارسة جيدة.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-to-7",
+          "type": "tf",
+          "body": "200×3=203.",
+          "answer": false,
+          "explain": "600. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-to-8",
+          "type": "tf",
+          "body": "المحاولات الإضافية تطيل أسوأ الحالات.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-to-9",
+          "type": "tf",
+          "body": "المحاولات الإضافية تقصر الأسوأ.",
+          "answer": false,
+          "explain": "تطيلها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-png3-eb",
+      "lessonId": "les-png3-eb",
+      "topicId": "top-png-adv2",
+      "subjectId": "subj-it-pingx",
+      "title": "اختبار: ميزانية الأخطاء",
+      "questions": [
+        {
+          "id": "png3826-eb-1",
+          "type": "mcq",
+          "body": "1% من 10000:",
+          "choices": [
+            "100",
+            "10",
+            "1000",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-eb-2",
+          "type": "mcq",
+          "body": "100 - 62:",
+          "choices": [
+            "162",
+            "38",
+            "62",
+            "48"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-eb-3",
+          "type": "mcq",
+          "body": "عند نفاد الميزانية:",
+          "choices": [
+            "نسرع الإصدار",
+            "نتجاهل",
+            "نعالج الاستقرار",
+            "نحذف السجلات"
+          ],
+          "answer": 2,
+          "explain": "منهج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-eb-4",
+          "type": "mcq",
+          "body": "الهدف 99% يسمح بخطأ:",
+          "choices": [
+            "99%",
+            "10%",
+            "0%",
+            "1%"
+          ],
+          "answer": 3,
+          "explain": "تفسير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-eb-5",
+          "type": "mcq",
+          "body": "الميزانية تحد:",
+          "choices": [
+            "الأخطاء المسموحة",
+            "الأسعار",
+            "الأسماء",
+            "الألوان"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-eb-6",
+          "type": "tf",
+          "body": "نفاد ميزانية الأخطاء يستدعي معالجة الاستقرار.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-eb-7",
+          "type": "tf",
+          "body": "1% من 10000 يساوي 10.",
+          "answer": false,
+          "explain": "100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-eb-8",
+          "type": "tf",
+          "body": "100-62=38.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "png3826-eb-9",
+          "type": "tf",
+          "body": "الهدف 99% لا يسمح بأي خطأ.",
+          "answer": false,
+          "explain": "1%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
