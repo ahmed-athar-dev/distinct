@@ -537205,6 +537205,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-cpx3-nest",
+      "lessonId": "les-cpx3-nest",
+      "topicId": "top-cpx-adv2",
+      "subjectId": "subj-it-compx",
+      "title": "اختبار: الحلقات المتداخلة",
+      "questions": [
+        {
+          "id": "cpx3813-nest-1",
+          "type": "mcq",
+          "body": "n=100 بحلقتين متداخلتين:",
+          "choices": [
+            "10000",
+            "200",
+            "100",
+            "1000"
+          ],
+          "answer": 0,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-nest-2",
+          "type": "mcq",
+          "body": "حلقة واحدة n=100:",
+          "choices": [
+            "10000",
+            "100",
+            "200",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "عد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-nest-3",
+          "type": "mcq",
+          "body": "النسبة بين الحالتين:",
+          "choices": [
+            "10 أضعاف",
+            "2 ضعف",
+            "100 ضعف",
+            "لا فرق"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-nest-4",
+          "type": "mcq",
+          "body": "نتجنب التداخل عندما:",
+          "choices": [
+            "لا نحتاج شيئًا",
+            "نريد البطء",
+            "الحلقة فارغة",
+            "توجد طريقة أبسط"
+          ],
+          "answer": 3,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-nest-5",
+          "type": "mcq",
+          "body": "الحلقتان المتداخلتان تنفذان:",
+          "choices": [
+            "نحو n×n",
+            "نحو n",
+            "نحو 2n",
+            "نحو log n"
+          ],
+          "answer": 0,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-nest-6",
+          "type": "tf",
+          "body": "حلقتان متداخلتان تنفذان نحو n×n عملية.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-nest-7",
+          "type": "tf",
+          "body": "100×100=1000.",
+          "answer": false,
+          "explain": "10000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-nest-8",
+          "type": "tf",
+          "body": "حلقة واحدة على n تنفذ نحو n.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-nest-9",
+          "type": "tf",
+          "body": "التداخل لا يزيد العمليات.",
+          "answer": false,
+          "explain": "يزيدها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cpx3-sum",
+      "lessonId": "les-cpx3-sum",
+      "topicId": "top-cpx-adv2",
+      "subjectId": "subj-it-compx",
+      "title": "اختبار: جمع الأعداد من 1 إلى n",
+      "questions": [
+        {
+          "id": "cpx3813-sum-1",
+          "type": "mcq",
+          "body": "100×101÷2:",
+          "choices": [
+            "10100",
+            "5050",
+            "5000",
+            "10000"
+          ],
+          "answer": 1,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-sum-2",
+          "type": "mcq",
+          "body": "الحلقة على n=100 تنفذ نحو:",
+          "choices": [
+            "5050 جمعة",
+            "10000 جمعة",
+            "100 جمعة",
+            "1 جمعة"
+          ],
+          "answer": 2,
+          "explain": "عد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-sum-3",
+          "type": "mcq",
+          "body": "الصيغة تحتاج عددًا:",
+          "choices": [
+            "n من العمليات",
+            "n×n",
+            "لا نهائيًا",
+            "ثابتًا من العمليات"
+          ],
+          "answer": 3,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-sum-4",
+          "type": "mcq",
+          "body": "الحلقة تتميز بـ:",
+          "choices": [
+            "بساطة الفهم",
+            "سرعة ثابتة",
+            "لا تحتاج n",
+            "حل رياضي"
+          ],
+          "answer": 0,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-sum-5",
+          "type": "mcq",
+          "body": "مجموع 1 إلى 10:",
+          "choices": [
+            "50",
+            "55",
+            "110",
+            "45"
+          ],
+          "answer": 1,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-sum-6",
+          "type": "tf",
+          "body": "مجموع 1 إلى n = n(n+1)÷2.",
+          "answer": true,
+          "explain": "صيغة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-sum-7",
+          "type": "tf",
+          "body": "100×101÷2=10100.",
+          "answer": false,
+          "explain": "5050. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-sum-8",
+          "type": "tf",
+          "body": "الصيغة تنفذ عددًا ثابتًا من العمليات.",
+          "answer": true,
+          "explain": "ميزة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-sum-9",
+          "type": "tf",
+          "body": "الحلقة أسرع دائمًا من الصيغة.",
+          "answer": false,
+          "explain": "العكس عادة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cpx3-log",
+      "lessonId": "les-cpx3-log",
+      "topicId": "top-cpx-adv2",
+      "subjectId": "subj-it-compx",
+      "title": "اختبار: البحث الثنائي وعدد الخطوات",
+      "questions": [
+        {
+          "id": "cpx3813-log-1",
+          "type": "mcq",
+          "body": "2^20:",
+          "choices": [
+            "20,000",
+            "1,000,000",
+            "1,048,576",
+            "40"
+          ],
+          "answer": 2,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-log-2",
+          "type": "mcq",
+          "body": "خطوات البحث الثنائي لمليون عنصر نحو:",
+          "choices": [
+            "1000",
+            "500000",
+            "1000000",
+            "20"
+          ],
+          "answer": 3,
+          "explain": "تقدير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-log-3",
+          "type": "mcq",
+          "body": "الخطي لمليون عنصر قد يحتاج:",
+          "choices": [
+            "مليون خطوة",
+            "20 خطوة",
+            "1000 خطوة",
+            "خطوة"
+          ],
+          "answer": 0,
+          "explain": "أسوأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-log-4",
+          "type": "mcq",
+          "body": "مضاعفة الحجم تضيف للثنائي:",
+          "choices": [
+            "ضعف الخطوات",
+            "خطوة واحدة",
+            "لا شيء",
+            "مليونًا"
+          ],
+          "answer": 1,
+          "explain": "خاصية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-log-5",
+          "type": "mcq",
+          "body": "شرط الثنائي:",
+          "choices": [
+            "أي مصفوفة",
+            "مصفوفة فارغة",
+            "مصفوفة مرتبة",
+            "أرقام زوجية"
+          ],
+          "answer": 2,
+          "explain": "شرط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-log-6",
+          "type": "tf",
+          "body": "البحث الثنائي يتطلب مصفوفة مرتبة.",
+          "answer": true,
+          "explain": "شرط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-log-7",
+          "type": "tf",
+          "body": "مليون عنصر يحتاج مليون خطوة بالثنائي.",
+          "answer": false,
+          "explain": "نحو 20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-log-8",
+          "type": "tf",
+          "body": "2^20=1,048,576.",
+          "answer": true,
+          "explain": "قوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-log-9",
+          "type": "tf",
+          "body": "مضاعفة الحجم تضاعف خطوات الثنائي.",
+          "answer": false,
+          "explain": "خطوة واحدة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cpx3-time",
+      "lessonId": "les-cpx3-time",
+      "topicId": "top-cpx-adv2",
+      "subjectId": "subj-it-compx",
+      "title": "اختبار: تقدير زمن التنفيذ",
+      "questions": [
+        {
+          "id": "cpx3813-time-1",
+          "type": "mcq",
+          "body": "n=1000 زمن n²:",
+          "choices": [
+            "1 ثانية",
+            "100 ثانية",
+            "10 ثوانٍ",
+            "0.01 ثانية"
+          ],
+          "answer": 3,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-time-2",
+          "type": "mcq",
+          "body": "n=100000:",
+          "choices": [
+            "100 ثانية",
+            "0.01 ثانية",
+            "10 ثوانٍ",
+            "1000 ثانية"
+          ],
+          "answer": 0,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-time-3",
+          "type": "mcq",
+          "body": "التعقيد التربيعي مع كبر n:",
+          "choices": [
+            "يسرّع",
+            "يبطئ كثيرًا",
+            "لا يتغير",
+            "يختفي"
+          ],
+          "answer": 1,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-time-4",
+          "type": "mcq",
+          "body": "الأرقام هنا:",
+          "choices": [
+            "قياسات رسمية",
+            "ثابتة",
+            "تقريبية تعليمية",
+            "إلزامية"
+          ],
+          "answer": 2,
+          "explain": "نوع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-time-5",
+          "type": "mcq",
+          "body": "10^8 عملية في الثانية افتراض:",
+          "choices": [
+            "قانوني",
+            "مضمون لكل جهاز",
+            "معيار دولي",
+            "تعليمي"
+          ],
+          "answer": 3,
+          "explain": "نوع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-time-6",
+          "type": "tf",
+          "body": "الأرقام في التقدير تقريبية.",
+          "answer": true,
+          "explain": "نوع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-time-7",
+          "type": "tf",
+          "body": "n=1000 يعطي 100 ثانية لـ n².",
+          "answer": false,
+          "explain": "0.01. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-time-8",
+          "type": "tf",
+          "body": "10^10÷10^8=100.",
+          "answer": true,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-time-9",
+          "type": "tf",
+          "body": "التربيعي لا يتأثر بحجم n.",
+          "answer": false,
+          "explain": "يتأثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cpx3-dbl",
+      "lessonId": "les-cpx3-dbl",
+      "topicId": "top-cpx-adv2",
+      "subjectId": "subj-it-compx",
+      "title": "اختبار: أثر مضاعفة المدخل",
+      "questions": [
+        {
+          "id": "cpx3813-dbl-1",
+          "type": "mcq",
+          "body": "تربيعي 5 ثوانٍ عند ضعف n:",
+          "choices": [
+            "20 ثانية",
+            "10 ثوانٍ",
+            "25 ثانية",
+            "5 ثوانٍ"
+          ],
+          "answer": 0,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-dbl-2",
+          "type": "mcq",
+          "body": "خطي 5 ثوانٍ عند ضعف n:",
+          "choices": [
+            "20 ثانية",
+            "10 ثوانٍ",
+            "5 ثوانٍ",
+            "25 ثانية"
+          ],
+          "answer": 1,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-dbl-3",
+          "type": "mcq",
+          "body": "مضاعفة n في التربيعي تضرب الزمن في:",
+          "choices": [
+            "2",
+            "8",
+            "4",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-dbl-4",
+          "type": "mcq",
+          "body": "اللوغاريتمي عند المضاعفة:",
+          "choices": [
+            "يتضاعف",
+            "يتربع",
+            "لا يعمل",
+            "يزيد خطوة"
+          ],
+          "answer": 3,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-dbl-5",
+          "type": "mcq",
+          "body": "نستعمل ذلك:",
+          "choices": [
+            "للتوقع قبل التجربة",
+            "للإخفاء",
+            "للحذف",
+            "للتخمين فقط"
+          ],
+          "answer": 0,
+          "explain": "فائدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-dbl-6",
+          "type": "tf",
+          "body": "مضاعفة n في التربيعي تضرب الزمن بـ4.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-dbl-7",
+          "type": "tf",
+          "body": "الخطي يتضاعف 4 مرات عند ضعف n.",
+          "answer": false,
+          "explain": "مرتين. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-dbl-8",
+          "type": "tf",
+          "body": "5×4=20.",
+          "answer": true,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cpx3813-dbl-9",
+          "type": "tf",
+          "body": "اللوغاريتمي يتربع.",
+          "answer": false,
+          "explain": "خطوة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
