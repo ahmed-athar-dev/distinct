@@ -549193,6 +549193,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-tcp3-win",
+      "lessonId": "les-tcp3-win",
+      "topicId": "top-it-tcpx-adv2",
+      "subjectId": "subj-it-tcpx",
+      "title": "اختبار: نافذة الإرسال والإنتاجية",
+      "questions": [
+        {
+          "id": "tcp3829-win-1",
+          "type": "mcq",
+          "body": "64000÷0.08:",
+          "choices": [
+            "800000",
+            "80000",
+            "8000000",
+            "512000"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-win-2",
+          "type": "mcq",
+          "body": "64000÷0.04:",
+          "choices": [
+            "800000",
+            "1600000",
+            "160000",
+            "256000"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-win-3",
+          "type": "mcq",
+          "body": "تقصير زمن الذهاب والعودة إلى النصف:",
+          "choices": [
+            "ينصفه",
+            "لا يغيره",
+            "يضاعف الناتج",
+            "يلغيه"
+          ],
+          "answer": 2,
+          "explain": "علاقة عكسية.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-win-4",
+          "type": "mcq",
+          "body": "الإنتاجية القصوى =",
+          "choices": [
+            "النافذة × الزمن",
+            "الزمن فقط",
+            "اللون",
+            "النافذة ÷ الزمن"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-win-5",
+          "type": "mcq",
+          "body": "تكبير النافذة:",
+          "choices": [
+            "يرفع الإنتاجية",
+            "يخفضها",
+            "لا أثر",
+            "يحذف الحزم"
+          ],
+          "answer": 0,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-win-6",
+          "type": "tf",
+          "body": "الإنتاجية القصوى = النافذة ÷ زمن الذهاب والعودة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-win-7",
+          "type": "tf",
+          "body": "64000÷0.08=80000.",
+          "answer": false,
+          "explain": "800000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-win-8",
+          "type": "tf",
+          "body": "64000÷0.04=1600000.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-win-9",
+          "type": "tf",
+          "body": "تقصير الزمن يخفض الإنتاجية.",
+          "answer": false,
+          "explain": "يرفعها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-tcp3-seg",
+      "lessonId": "les-tcp3-seg",
+      "topicId": "top-it-tcpx-adv2",
+      "subjectId": "subj-it-tcpx",
+      "title": "اختبار: عدد الحزم والتجزئة",
+      "questions": [
+        {
+          "id": "tcp3829-seg-1",
+          "type": "mcq",
+          "body": "15000÷1500:",
+          "choices": [
+            "15",
+            "10",
+            "150",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-seg-2",
+          "type": "mcq",
+          "body": "4500÷1000:",
+          "choices": [
+            "5.5",
+            "45",
+            "4.5",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-seg-3",
+          "type": "mcq",
+          "body": "عدد الحزم لـ4500 بحزم 1000:",
+          "choices": [
+            "4",
+            "6",
+            "45",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "تقريب للأعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-seg-4",
+          "type": "mcq",
+          "body": "الحزمة الأخيرة غالبًا:",
+          "choices": [
+            "أصغر",
+            "أكبر",
+            "محذوفة",
+            "مكررة"
+          ],
+          "answer": 0,
+          "explain": "باقٍ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-seg-5",
+          "type": "mcq",
+          "body": "نقرّب للأعلى لأن الباقي:",
+          "choices": [
+            "يُهمل",
+            "يحتاج حزمة",
+            "يُحذف",
+            "يتضاعف"
+          ],
+          "answer": 1,
+          "explain": "منطق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-seg-6",
+          "type": "tf",
+          "body": "نقرّب عدد الحزم إلى الأعلى.",
+          "answer": true,
+          "explain": "الباقي يحتاج حزمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-seg-7",
+          "type": "tf",
+          "body": "15000÷1500=100.",
+          "answer": false,
+          "explain": "10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-seg-8",
+          "type": "tf",
+          "body": "4500 بايت بحزم 1000 تحتاج 5 حزم.",
+          "answer": true,
+          "explain": "تقريب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-seg-9",
+          "type": "tf",
+          "body": "الحزمة الأخيرة أكبر دائمًا.",
+          "answer": false,
+          "explain": "أصغر غالبًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-tcp3-hs",
+      "lessonId": "les-tcp3-hs",
+      "topicId": "top-it-tcpx-adv2",
+      "subjectId": "subj-it-tcpx",
+      "title": "اختبار: المصافحة وإعادة استعمال الاتصال",
+      "questions": [
+        {
+          "id": "tcp3829-hs-1",
+          "type": "mcq",
+          "body": "50+50:",
+          "choices": [
+            "50",
+            "500",
+            "100",
+            "25"
+          ],
+          "answer": 2,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-hs-2",
+          "type": "mcq",
+          "body": "10×50:",
+          "choices": [
+            "60",
+            "100",
+            "5",
+            "500"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-hs-3",
+          "type": "mcq",
+          "body": "إعادة استعمال الاتصال:",
+          "choices": [
+            "توفر زمن الإعداد",
+            "تزيده",
+            "لا أثر",
+            "تحذفه"
+          ],
+          "answer": 0,
+          "explain": "فائدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-hs-4",
+          "type": "mcq",
+          "body": "الإعداد يستغرق في التقدير:",
+          "choices": [
+            "ثانية ثابتة",
+            "زمن ذهاب وعودة",
+            "صفرًا",
+            "ساعة"
+          ],
+          "answer": 1,
+          "explain": "تبسيط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-hs-5",
+          "type": "mcq",
+          "body": "10 اتصالات جديدة مقابل واحد معاد:",
+          "choices": [
+            "50 مقابل 500",
+            "متساويان",
+            "500 مقابل 50",
+            "100 مقابل 100"
+          ],
+          "answer": 2,
+          "explain": "مقارنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-hs-6",
+          "type": "tf",
+          "body": "إعادة الاستعمال توفر زمن الإعداد.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-hs-7",
+          "type": "tf",
+          "body": "10×50=60.",
+          "answer": false,
+          "explain": "500. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-hs-8",
+          "type": "tf",
+          "body": "الإعداد 50 والطلب 50 يعطي 100.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-hs-9",
+          "type": "tf",
+          "body": "كل اتصال جديد بلا كلفة زمنية.",
+          "answer": false,
+          "explain": "له كلفة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-tcp3-loss",
+      "lessonId": "les-tcp3-loss",
+      "topicId": "top-it-tcpx-adv2",
+      "subjectId": "subj-it-tcpx",
+      "title": "اختبار: فقد الحزم وإعادة الإرسال",
+      "questions": [
+        {
+          "id": "tcp3829-loss-1",
+          "type": "mcq",
+          "body": "2% من 1000:",
+          "choices": [
+            "2",
+            "200",
+            "12",
+            "20"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-loss-2",
+          "type": "mcq",
+          "body": "1000+20:",
+          "choices": [
+            "1020",
+            "1002",
+            "1200",
+            "980"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-loss-3",
+          "type": "mcq",
+          "body": "5% من 400:",
+          "choices": [
+            "5",
+            "20",
+            "40",
+            "45"
+          ],
+          "answer": 1,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-loss-4",
+          "type": "mcq",
+          "body": "الفقد المرتفع:",
+          "choices": [
+            "يسرعه",
+            "لا أثر",
+            "يبطئ النقل",
+            "يلغي الحزم"
+          ],
+          "answer": 2,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-loss-5",
+          "type": "mcq",
+          "body": "الإعادة هي:",
+          "choices": [
+            "حذف",
+            "تشفير",
+            "ضغط",
+            "إرسال حزمة مفقودة"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-loss-6",
+          "type": "tf",
+          "body": "الفقد المرتفع يبطئ النقل.",
+          "answer": true,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-loss-7",
+          "type": "tf",
+          "body": "2% من 1000 تساوي 200.",
+          "answer": false,
+          "explain": "20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-loss-8",
+          "type": "tf",
+          "body": "1000+20=1020.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-loss-9",
+          "type": "tf",
+          "body": "الإعادة تنقص عدد الحزم المرسلة.",
+          "answer": false,
+          "explain": "تزيده. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-tcp3-eph",
+      "lessonId": "les-tcp3-eph",
+      "topicId": "top-it-tcpx-adv2",
+      "subjectId": "subj-it-tcpx",
+      "title": "اختبار: منافذ العميل المؤقتة",
+      "questions": [
+        {
+          "id": "tcp3829-eph-1",
+          "type": "mcq",
+          "body": "100÷10000:",
+          "choices": [
+            "1%",
+            "10%",
+            "0.1%",
+            "100%"
+          ],
+          "answer": 0,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-eph-2",
+          "type": "mcq",
+          "body": "2500÷10000:",
+          "choices": [
+            "2.5%",
+            "25%",
+            "250%",
+            "52%"
+          ],
+          "answer": 1,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-eph-3",
+          "type": "mcq",
+          "body": "نفاد المدى يسبب:",
+          "choices": [
+            "تسريعًا",
+            "لا شيء",
+            "فشل الاتصالات الجديدة",
+            "حذف الخادم"
+          ],
+          "answer": 2,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-eph-4",
+          "type": "mcq",
+          "body": "نعالج الخطر بـ:",
+          "choices": [
+            "تجاهله",
+            "حذف السجلات",
+            "إيقاف الشبكة",
+            "المراقبة وإعادة الاستعمال"
+          ],
+          "answer": 3,
+          "explain": "ممارسة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-eph-5",
+          "type": "mcq",
+          "body": "المدى الفعلي:",
+          "choices": [
+            "يختلف بحسب النظام",
+            "ثابت عالميًا",
+            "صفر",
+            "لا وجود له"
+          ],
+          "answer": 0,
+          "explain": "تحفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-eph-6",
+          "type": "tf",
+          "body": "كل اتصال عميل يستعمل منفذًا مؤقتًا.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-eph-7",
+          "type": "tf",
+          "body": "2500÷10000=2.5%.",
+          "answer": false,
+          "explain": "25%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-eph-8",
+          "type": "tf",
+          "body": "نفاد المدى يفشل الاتصالات الجديدة.",
+          "answer": true,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tcp3829-eph-9",
+          "type": "tf",
+          "body": "المدى الفعلي واحد في كل الأنظمة.",
+          "answer": false,
+          "explain": "يختلف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
