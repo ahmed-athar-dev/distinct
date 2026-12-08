@@ -536650,6 +536650,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-bwd3-bit",
+      "lessonId": "les-bwd3-bit",
+      "topicId": "top-bwd-adv2",
+      "subjectId": "subj-it-bwx",
+      "title": "اختبار: البت والبايت في الشبكات",
+      "questions": [
+        {
+          "id": "bwd3812-bit-1",
+          "type": "mcq",
+          "body": "25 ميغابايت بالميغابت:",
+          "choices": [
+            "200",
+            "25",
+            "3.1",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-bit-2",
+          "type": "mcq",
+          "body": "1 ميغابايت:",
+          "choices": [
+            "1 ميغابت",
+            "8 ميغابت",
+            "80 ميغابت",
+            "0.8 ميغابت"
+          ],
+          "answer": 1,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-bit-3",
+          "type": "mcq",
+          "body": "البايت =",
+          "choices": [
+            "4 بت",
+            "16 بت",
+            "8 بت",
+            "10 بت"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-bit-4",
+          "type": "mcq",
+          "body": "الحرف b الصغير يعني:",
+          "choices": [
+            "بايت",
+            "ميغا",
+            "ثانية",
+            "بت"
+          ],
+          "answer": 3,
+          "explain": "رمز. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-bit-5",
+          "type": "mcq",
+          "body": "سرعات الشبكة تُقاس بـ:",
+          "choices": [
+            "البت في الثانية",
+            "البايت فقط",
+            "المتر",
+            "الغرام"
+          ],
+          "answer": 0,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-bit-6",
+          "type": "tf",
+          "body": "البايت يساوي 8 بت.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-bit-7",
+          "type": "tf",
+          "body": "25×8=25.",
+          "answer": false,
+          "explain": "200. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-bit-8",
+          "type": "tf",
+          "body": "1 ميغابايت يساوي 8 ميغابت.",
+          "answer": true,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-bit-9",
+          "type": "tf",
+          "body": "الشبكات تقيس السرعة بالأمتار.",
+          "answer": false,
+          "explain": "بت/ث. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-bwd3-dl",
+      "lessonId": "les-bwd3-dl",
+      "topicId": "top-bwd-adv2",
+      "subjectId": "subj-it-bwx",
+      "title": "اختبار: زمن التنزيل النظري والفعلي",
+      "questions": [
+        {
+          "id": "bwd3812-dl-1",
+          "type": "mcq",
+          "body": "200÷50:",
+          "choices": [
+            "250 ثانية",
+            "4 ثوانٍ",
+            "0.25 ثانية",
+            "40 ثانية"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-dl-2",
+          "type": "mcq",
+          "body": "80% من 50:",
+          "choices": [
+            "30",
+            "4",
+            "40",
+            "45"
+          ],
+          "answer": 2,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-dl-3",
+          "type": "mcq",
+          "body": "200÷40:",
+          "choices": [
+            "8 ثوانٍ",
+            "4 ثوانٍ",
+            "50 ثانية",
+            "5 ثوانٍ"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-dl-4",
+          "type": "mcq",
+          "body": "السرعة الفعلية عادة:",
+          "choices": [
+            "أقل من المعلنة",
+            "أكبر دائمًا",
+            "تساويها دائمًا",
+            "معدومة"
+          ],
+          "answer": 0,
+          "explain": "واقع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-dl-5",
+          "type": "mcq",
+          "body": "زمن التنزيل =",
+          "choices": [
+            "الحجم × السرعة",
+            "الحجم ÷ السرعة",
+            "السرعة - الحجم",
+            "الحجم + السرعة"
+          ],
+          "answer": 1,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-dl-6",
+          "type": "tf",
+          "body": "السرعة الفعلية قد تقل عن المعلنة.",
+          "answer": true,
+          "explain": "واقع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-dl-7",
+          "type": "tf",
+          "body": "200÷50=40.",
+          "answer": false,
+          "explain": "4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-dl-8",
+          "type": "tf",
+          "body": "200÷40=5.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-dl-9",
+          "type": "tf",
+          "body": "زمن التنزيل = الحجم × السرعة.",
+          "answer": false,
+          "explain": "÷. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-bwd3-lat",
+      "lessonId": "les-bwd3-lat",
+      "topicId": "top-bwd-adv2",
+      "subjectId": "subj-it-bwx",
+      "title": "اختبار: التأخير الثابت وزمن النقل",
+      "questions": [
+        {
+          "id": "bwd3812-lat-1",
+          "type": "mcq",
+          "body": "8÷100 بالمللي ثانية:",
+          "choices": [
+            "8",
+            "800",
+            "80",
+            "0.8"
+          ],
+          "answer": 2,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-lat-2",
+          "type": "mcq",
+          "body": "الزمن الكلي:",
+          "choices": [
+            "80",
+            "50",
+            "180",
+            "130"
+          ],
+          "answer": 3,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-lat-3",
+          "type": "mcq",
+          "body": "في الطلبات الصغيرة يغلب:",
+          "choices": [
+            "التأخير",
+            "الحجم",
+            "اللون",
+            "الاسم"
+          ],
+          "answer": 0,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-lat-4",
+          "type": "mcq",
+          "body": "0.08 ثانية =",
+          "choices": [
+            "8 مللي ثانية",
+            "80 مللي ثانية",
+            "800 مللي ثانية",
+            "0.8 مللي ثانية"
+          ],
+          "answer": 1,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-lat-5",
+          "type": "mcq",
+          "body": "الزمن الكلي يشمل:",
+          "choices": [
+            "النقل فقط",
+            "التأخير فقط",
+            "التأخير والنقل",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "مكونات. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-lat-6",
+          "type": "tf",
+          "body": "التأخير الثابت جزء من زمن الطلب.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-lat-7",
+          "type": "tf",
+          "body": "50+80=100.",
+          "answer": false,
+          "explain": "130. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-lat-8",
+          "type": "tf",
+          "body": "0.08 ثانية = 80 مللي ثانية.",
+          "answer": true,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-lat-9",
+          "type": "tf",
+          "body": "الحجم يغلب دائمًا.",
+          "answer": false,
+          "explain": "للكبير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-bwd3-share",
+      "lessonId": "les-bwd3-share",
+      "topicId": "top-bwd-adv2",
+      "subjectId": "subj-it-bwx",
+      "title": "اختبار: تقاسم عرض الحزمة",
+      "questions": [
+        {
+          "id": "bwd3812-share-1",
+          "type": "mcq",
+          "body": "100 بين 4:",
+          "choices": [
+            "4",
+            "400",
+            "50",
+            "25"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-share-2",
+          "type": "mcq",
+          "body": "100 بين 5:",
+          "choices": [
+            "20",
+            "5",
+            "500",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-share-3",
+          "type": "mcq",
+          "body": "زيادة المستخدمين:",
+          "choices": [
+            "تزيده",
+            "تقلل النصيب",
+            "لا أثر",
+            "تلغي الشبكة"
+          ],
+          "answer": 1,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-share-4",
+          "type": "mcq",
+          "body": "التقاسم المتساوي:",
+          "choices": [
+            "السرعة × العدد",
+            "العدد - السرعة",
+            "السرعة ÷ العدد",
+            "السرعة + العدد"
+          ],
+          "answer": 2,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-share-5",
+          "type": "mcq",
+          "body": "النصيب هو:",
+          "choices": [
+            "العدد",
+            "الملف",
+            "الحرف",
+            "الحصة"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-share-6",
+          "type": "tf",
+          "body": "زيادة المستخدمين تقلل النصيب.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-share-7",
+          "type": "tf",
+          "body": "100÷4=40.",
+          "answer": false,
+          "explain": "25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-share-8",
+          "type": "tf",
+          "body": "100÷5=20.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-share-9",
+          "type": "tf",
+          "body": "التقاسم يعني الضرب.",
+          "answer": false,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-bwd3-pkt",
+      "lessonId": "les-bwd3-pkt",
+      "topicId": "top-bwd-adv2",
+      "subjectId": "subj-it-bwx",
+      "title": "اختبار: تجزئة الملف إلى حزم",
+      "questions": [
+        {
+          "id": "bwd3812-pkt-1",
+          "type": "mcq",
+          "body": "3,000,000÷1500:",
+          "choices": [
+            "2000",
+            "200",
+            "20000",
+            "450"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-pkt-2",
+          "type": "mcq",
+          "body": "1% من 2000:",
+          "choices": [
+            "2",
+            "20",
+            "200",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-pkt-3",
+          "type": "mcq",
+          "body": "الحزم المفقودة في بعض البروتوكولات:",
+          "choices": [
+            "تُنسى دائمًا",
+            "تحذف الملف",
+            "تُعاد",
+            "تزيد الحجم"
+          ],
+          "answer": 2,
+          "explain": "منهج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-pkt-4",
+          "type": "mcq",
+          "body": "الحزمة هي:",
+          "choices": [
+            "الملف كله",
+            "الشبكة",
+            "الحاسوب",
+            "جزء من البيانات"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-pkt-5",
+          "type": "mcq",
+          "body": "الملف الأكبر يحتاج حزمًا:",
+          "choices": [
+            "أكثر",
+            "أقل",
+            "لا حزمًا",
+            "الحجم نفسه"
+          ],
+          "answer": 0,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-pkt-6",
+          "type": "tf",
+          "body": "الملف يقسم إلى حزم.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-pkt-7",
+          "type": "tf",
+          "body": "3,000,000÷1500=200.",
+          "answer": false,
+          "explain": "2000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-pkt-8",
+          "type": "tf",
+          "body": "1% من 2000 يساوي 20.",
+          "answer": true,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bwd3812-pkt-9",
+          "type": "tf",
+          "body": "الحزم المفقودة لا تعاد في أي بروتوكول.",
+          "answer": false,
+          "explain": "بعضها يعيدها.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
