@@ -395761,6 +395761,588 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pm5-x1-e525",
+      "lessonId": "eg-les-pm5-x1",
+      "topicId": "eg-top-pri5-math-t1-mult",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الضرب بتحليل العامل الثاني",
+      "questions": [
+        {
+          "id": "e525-pm5-x1q1",
+          "type": "mcq",
+          "body": "234 × 12 =",
+          "choices": [
+            "2908",
+            "2708",
+            "2808",
+            "2088"
+          ],
+          "answer": 2,
+          "explain": "2340 + 468 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x1q2",
+          "type": "mcq",
+          "body": "125 × 40 =",
+          "choices": [
+            "50000",
+            "4500",
+            "5000",
+            "500"
+          ],
+          "answer": 2,
+          "explain": "125 × 4 = 500 ثم × 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x1q3",
+          "type": "mcq",
+          "body": "الناتج الجزئي الأول في 234 × 12 هو:",
+          "choices": [
+            "234",
+            "2340",
+            "2808",
+            "468"
+          ],
+          "answer": 1,
+          "explain": "234 × 10 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x1q4",
+          "type": "mcq",
+          "body": "تقدير 234 × 12 قريب من:",
+          "choices": [
+            "200",
+            "2000",
+            "1200",
+            "20000"
+          ],
+          "answer": 1,
+          "explain": "200 × 10 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x1q5",
+          "type": "tf",
+          "body": "نحلل 12 إلى 10 + 2 عند الضرب.",
+          "answer": true,
+          "explain": "هذه خاصية التوزيع.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x1q6",
+          "type": "tf",
+          "body": "234 × 12 = 2308.",
+          "answer": false,
+          "explain": "الناتج الصحيح 2808.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x1q7",
+          "type": "written",
+          "body": "احسب 123 × 15 بالتوزيع.",
+          "modelAnswer": "123 × 10 = 1230 و123 × 5 = 615 والمجموع 1845.",
+          "explain": "توزيع كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x1q8",
+          "type": "written",
+          "body": "لماذا نقدر الناتج؟",
+          "modelAnswer": "لنعرف أن الناتج النهائي معقول ونكتشف أخطاء في الجمع أو وضع الأصفار.",
+          "explain": "التقدير كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm5-x2-e525",
+      "lessonId": "eg-les-pm5-x2",
+      "topicId": "eg-top-pri5-math-t1-div",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: القسمة مع الباقي وتفسيره",
+      "questions": [
+        {
+          "id": "e525-pm5-x2q1",
+          "type": "mcq",
+          "body": "باقي 250 ÷ 12:",
+          "choices": [
+            "20",
+            "8",
+            "12",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "12 × 20 = 240.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x2q2",
+          "type": "mcq",
+          "body": "1248 ÷ 6 =",
+          "choices": [
+            "28",
+            "218",
+            "208",
+            "206"
+          ],
+          "answer": 2,
+          "explain": "6 × 208 = 1248.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x2q3",
+          "type": "mcq",
+          "body": "عدد الحافلات اللازمة لـ 250 تلميذا في حافلات تسع 12:",
+          "choices": [
+            "20",
+            "25",
+            "21",
+            "22"
+          ],
+          "answer": 2,
+          "explain": "20 لا تكفي والباقي يحتاج حافلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x2q4",
+          "type": "mcq",
+          "body": "للتحقق من 250 ÷ 12 = 20 والباقي 10 نحسب:",
+          "choices": [
+            "12 + 20 + 10",
+            "20 × 10",
+            "250 × 12",
+            "12 × 20 + 10"
+          ],
+          "answer": 3,
+          "explain": "الناتج 250 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x2q5",
+          "type": "tf",
+          "body": "الباقي لا يزيد على المقسوم عليه.",
+          "answer": true,
+          "explain": "يكون أصغر منه.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x2q6",
+          "type": "tf",
+          "body": "نهمل الباقي دائما في كل المسائل.",
+          "answer": false,
+          "explain": "نفسره بحسب السؤال.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x2q7",
+          "type": "written",
+          "body": "اقسم 500 على 24 واكتب الباقي.",
+          "modelAnswer": "24 × 20 = 480 فالخارج 20 والباقي 20.",
+          "explain": "قسمة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x2q8",
+          "type": "written",
+          "body": "لماذا نحتاج 21 حافلة لا 20؟",
+          "modelAnswer": "لأن الحافلات العشرين لا تتسع لكل التلاميذ، والباقي 10 تلاميذ يحتاجون حافلة إضافية.",
+          "explain": "تفسير كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm5-x3-e525",
+      "lessonId": "eg-les-pm5-x3",
+      "topicId": "eg-top-pri5-math-t1-expr",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: الأقواس المتداخلة وكتابة التعبير",
+      "questions": [
+        {
+          "id": "e525-pm5-x3q1",
+          "type": "mcq",
+          "body": "3 × (4 + 2) + 5 =",
+          "choices": [
+            "23",
+            "17",
+            "30",
+            "41"
+          ],
+          "answer": 0,
+          "explain": "3 × 6 + 5 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x3q2",
+          "type": "mcq",
+          "body": "2 × [(8 - 3) + 4] =",
+          "choices": [
+            "24",
+            "18",
+            "22",
+            "14"
+          ],
+          "answer": 1,
+          "explain": "2 × 9 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x3q3",
+          "type": "mcq",
+          "body": "ضعف مجموع 5 و3:",
+          "choices": [
+            "2 + 5 × 3",
+            "2 × 5 + 3",
+            "2 × (5 + 3)",
+            "5 + 3"
+          ],
+          "answer": 2,
+          "explain": "الضعف للمجموع كله.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x3q4",
+          "type": "mcq",
+          "body": "قيمة 2 × (5 + 3) هي:",
+          "choices": [
+            "13",
+            "11",
+            "16",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "2 × 8 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x3q5",
+          "type": "tf",
+          "body": "نبدأ بالأقواس الداخلية.",
+          "answer": true,
+          "explain": "ثم الخارجية.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x3q6",
+          "type": "tf",
+          "body": "2 × 5 + 3 تساوي 2 × (5 + 3).",
+          "answer": false,
+          "explain": "الأولى 13 والثانية 16.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x3q7",
+          "type": "written",
+          "body": "اكتب تعبيرا لـ: ثلاثة أمثال الفرق بين 9 و4.",
+          "modelAnswer": "3 × (9 - 4) وقيمته 15.",
+          "explain": "كتابة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x3q8",
+          "type": "written",
+          "body": "لماذا نحتاج الأقواس في ضعف المجموع؟",
+          "modelAnswer": "لتدل على أن الضعف يشمل المجموع كله وليس العدد الأول فقط.",
+          "explain": "دور الأقواس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm5-x4-e525",
+      "lessonId": "eg-les-pm5-x4",
+      "topicId": "eg-top-pri5-math-t2-mixed",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: تحويل العدد الكسري إلى كسر غير فعلي",
+      "questions": [
+        {
+          "id": "e525-pm5-x4q1",
+          "type": "mcq",
+          "body": "2 3/4 تساوي:",
+          "choices": [
+            "11/4",
+            "9/4",
+            "8/3",
+            "6/4"
+          ],
+          "answer": 0,
+          "explain": "2 × 4 + 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x4q2",
+          "type": "mcq",
+          "body": "17/5 تساوي:",
+          "choices": [
+            "5 3/2",
+            "3 2/5",
+            "3 5/2",
+            "2 3/5"
+          ],
+          "answer": 1,
+          "explain": "17 ÷ 5 = 3 والباقي 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x4q3",
+          "type": "mcq",
+          "body": "3 1/2 تساوي:",
+          "choices": [
+            "3/2",
+            "4/2",
+            "7/2",
+            "6/2"
+          ],
+          "answer": 2,
+          "explain": "3 × 2 + 1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x4q4",
+          "type": "mcq",
+          "body": "كسر غير فعلي:",
+          "choices": [
+            "4/9",
+            "9/4",
+            "3/4",
+            "1/2"
+          ],
+          "answer": 1,
+          "explain": "البسط أكبر من المقام.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x4q5",
+          "type": "tf",
+          "body": "11/4 تساوي 2 3/4.",
+          "answer": true,
+          "explain": "11 ÷ 4 = 2 والباقي 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x4q6",
+          "type": "tf",
+          "body": "3/5 كسر غير فعلي.",
+          "answer": false,
+          "explain": "بسطه أصغر من مقامه.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x4q7",
+          "type": "written",
+          "body": "حول 4 2/3 إلى كسر غير فعلي.",
+          "modelAnswer": "4 × 3 + 2 = 14 فالكسر 14/3.",
+          "explain": "تحويل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x4q8",
+          "type": "written",
+          "body": "لماذا نحول الأعداد الكسرية قبل ضربها؟",
+          "modelAnswer": "لأن الضرب في الكسور غير الفعلية أسهل وأقل عرضة للخطأ من التعامل مع الجزأين معا.",
+          "explain": "فائدة كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm5-x5-e525",
+      "lessonId": "eg-les-pm5-x5",
+      "topicId": "eg-top-pri5-math-t2-volume",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: حجم متوازي المستطيلات والأشكال المركبة",
+      "questions": [
+        {
+          "id": "e525-pm5-x5q1",
+          "type": "mcq",
+          "body": "حجم صندوق 5 × 4 × 3 سم:",
+          "choices": [
+            "12 سم³",
+            "20 سم³",
+            "60 سم³",
+            "47 سم³"
+          ],
+          "answer": 2,
+          "explain": "5 × 4 × 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x5q2",
+          "type": "mcq",
+          "body": "حجم مكعب ضلعه 3 سم:",
+          "choices": [
+            "6 سم³",
+            "27 سم³",
+            "9 سم³",
+            "81 سم³"
+          ],
+          "answer": 1,
+          "explain": "3 × 3 × 3 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x5q3",
+          "type": "mcq",
+          "body": "حجم الشكل المركب من 24 و6:",
+          "choices": [
+            "20 سم³",
+            "18 سم³",
+            "30 سم³",
+            "144 سم³"
+          ],
+          "answer": 2,
+          "explain": "24 + 6 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x5q4",
+          "type": "mcq",
+          "body": "وحدة قياس الحجم:",
+          "choices": [
+            "م",
+            "سم³",
+            "سم²",
+            "سم"
+          ],
+          "answer": 1,
+          "explain": "وحدات مكعبة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x5q5",
+          "type": "tf",
+          "body": "1 لتر يساوي 1000 سم³.",
+          "answer": true,
+          "explain": "علاقة السعة بالحجم.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x5q6",
+          "type": "tf",
+          "body": "حجم المنشور = الطول + العرض + الارتفاع.",
+          "answer": false,
+          "explain": "الحجم حاصل ضرب الأبعاد الثلاثة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x5q7",
+          "type": "written",
+          "body": "أوجد حجم صندوق 10 × 6 × 2 سم.",
+          "modelAnswer": "الحجم 10 × 6 × 2 = 120 سم³.",
+          "explain": "ضرب كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x5q8",
+          "type": "written",
+          "body": "كيف نحسب حجم شكل مركب؟",
+          "modelAnswer": "نقسمه إلى متوازيات مستطيلات ونحسب حجم كل جزء ثم نجمع الأحجام.",
+          "explain": "تقسيم كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pm5-x6-e525",
+      "lessonId": "eg-les-pm5-x6",
+      "topicId": "eg-top-pri5-math-t2-pie",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار: قراءة القطاعات الدائرية بالنسب",
+      "questions": [
+        {
+          "id": "e525-pm5-x6q1",
+          "type": "mcq",
+          "body": "نسبة نصف الدائرة:",
+          "choices": [
+            "25 بالمئة",
+            "50 بالمئة",
+            "75 بالمئة",
+            "100 بالمئة"
+          ],
+          "answer": 1,
+          "explain": "نصف 100 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x6q2",
+          "type": "mcq",
+          "body": "نسبة ربع الدائرة:",
+          "choices": [
+            "50 بالمئة",
+            "20 بالمئة",
+            "75 بالمئة",
+            "25 بالمئة"
+          ],
+          "answer": 3,
+          "explain": "ربع 100 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x6q3",
+          "type": "mcq",
+          "body": "25 بالمئة من 200 تلميذ:",
+          "choices": [
+            "25 تلميذا",
+            "50 تلميذا",
+            "75 تلميذا",
+            "100 تلميذ"
+          ],
+          "answer": 1,
+          "explain": "200 ÷ 4 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x6q4",
+          "type": "mcq",
+          "body": "مجموع نسب كل القطاعات:",
+          "choices": [
+            "10 بالمئة",
+            "200 بالمئة",
+            "50 بالمئة",
+            "100 بالمئة"
+          ],
+          "answer": 3,
+          "explain": "الدائرة كاملة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x6q5",
+          "type": "tf",
+          "body": "القطاع الأكبر يمثل أكبر نسبة.",
+          "answer": true,
+          "explain": "الحجم يتناسب مع النسبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e525-pm5-x6q6",
+          "type": "tf",
+          "body": "نصف الدائرة يمثل 25 بالمئة.",
+          "answer": false,
+          "explain": "يمثل 50 بالمئة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x6q7",
+          "type": "written",
+          "body": "إذا كان قطاع 10 بالمئة من 300 كتاب، فكم كتابا؟",
+          "modelAnswer": "10 بالمئة من 300 يساوي 30 كتابا.",
+          "explain": "نسبة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e525-pm5-x6q8",
+          "type": "written",
+          "body": "كيف نتأكد من صحة تمثيل بالقطاعات الدائرية؟",
+          "modelAnswer": "نجمع نسب كل القطاعات فإذا كان المجموع 100 بالمئة فالتمثيل مكتمل.",
+          "explain": "تحقق كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
