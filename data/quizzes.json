@@ -549748,6 +549748,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-mbs3-spread",
+      "lessonId": "les-mbs3-spread",
+      "topicId": "top-med-biostat-adv2",
+      "subjectId": "subj-med-biostat",
+      "title": "اختبار: التشتت: المدى والتباين والانحراف",
+      "questions": [
+        {
+          "id": "mbs3830-spread-1",
+          "type": "mcq",
+          "body": "مدى 4 و6 و6 و8 و12:",
+          "choices": [
+            "8",
+            "12",
+            "4",
+            "7.2"
+          ],
+          "answer": 0,
+          "explain": "12-4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-spread-2",
+          "type": "mcq",
+          "body": "متوسط القيم:",
+          "choices": [
+            "6",
+            "7.2",
+            "8",
+            "36"
+          ],
+          "answer": 1,
+          "explain": "مجموع÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-spread-3",
+          "type": "mcq",
+          "body": "تباين العينة:",
+          "choices": [
+            "36.8",
+            "7.2",
+            "9.2",
+            "3.03"
+          ],
+          "answer": 2,
+          "explain": "36.8÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-spread-4",
+          "type": "mcq",
+          "body": "الانحراف ≈",
+          "choices": [
+            "9.2",
+            "36.8",
+            "8",
+            "3.03"
+          ],
+          "answer": 3,
+          "explain": "جذر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-spread-5",
+          "type": "mcq",
+          "body": "نقسم تباين العينة على:",
+          "choices": [
+            "n-1",
+            "n+1",
+            "2",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-spread-6",
+          "type": "tf",
+          "body": "الانحراف المعياري جذر التباين.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-spread-7",
+          "type": "tf",
+          "body": "المدى هنا 12.",
+          "answer": false,
+          "explain": "8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-spread-8",
+          "type": "tf",
+          "body": "مجموع المربعات هنا 36.8.",
+          "answer": true,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-spread-9",
+          "type": "tf",
+          "body": "نقسم تباين العينة على n+1.",
+          "answer": false,
+          "explain": "n-1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mbs3-prev",
+      "lessonId": "les-mbs3-prev",
+      "topicId": "top-med-biostat-adv2",
+      "subjectId": "subj-med-biostat",
+      "title": "اختبار: أثر الانتشار على القيمة التنبؤية",
+      "questions": [
+        {
+          "id": "mbs3830-prev-1",
+          "type": "mcq",
+          "body": "مصابون من 1000 بانتشار 10%:",
+          "choices": [
+            "10",
+            "100",
+            "900",
+            "90"
+          ],
+          "answer": 1,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-prev-2",
+          "type": "mcq",
+          "body": "إيجابيون كاذبون:",
+          "choices": [
+            "90",
+            "720",
+            "180",
+            "100"
+          ],
+          "answer": 2,
+          "explain": "900×0.2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-prev-3",
+          "type": "mcq",
+          "body": "PPV بانتشار 10%:",
+          "choices": [
+            "90%",
+            "≈98.6%",
+            "50%",
+            "≈33.3%"
+          ],
+          "answer": 3,
+          "explain": "90÷270. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-prev-4",
+          "type": "mcq",
+          "body": "PPV بانتشار 1%:",
+          "choices": [
+            "≈4.3%",
+            "33.3%",
+            "90%",
+            "1%"
+          ],
+          "answer": 0,
+          "explain": "9÷207. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-prev-5",
+          "type": "mcq",
+          "body": "انخفاض الانتشار:",
+          "choices": [
+            "يرفعه",
+            "يخفض PPV",
+            "لا أثر",
+            "يلغيه"
+          ],
+          "answer": 1,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-prev-6",
+          "type": "tf",
+          "body": "PPV تتغير بتغير الانتشار.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-prev-7",
+          "type": "tf",
+          "body": "PPV بانتشار 10% هنا 90%.",
+          "answer": false,
+          "explain": "33.3%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-prev-8",
+          "type": "tf",
+          "body": "NPV هنا ≈98.6%.",
+          "answer": true,
+          "explain": "720÷730. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-prev-9",
+          "type": "tf",
+          "body": "انخفاض الانتشار يرفع PPV.",
+          "answer": false,
+          "explain": "يخفضها. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mbs3-risk",
+      "lessonId": "les-mbs3-risk",
+      "topicId": "top-med-biostat-adv2",
+      "subjectId": "subj-med-biostat",
+      "title": "اختبار: الخطر النسبي ونسبة الأرجحية",
+      "questions": [
+        {
+          "id": "mbs3830-risk-1",
+          "type": "mcq",
+          "body": "خطر المعرضين:",
+          "choices": [
+            "0.10",
+            "0.70",
+            "0.30",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "30÷100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-risk-2",
+          "type": "mcq",
+          "body": "الخطر النسبي:",
+          "choices": [
+            "0.3",
+            "30",
+            "0.2",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "0.30÷0.10.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-risk-3",
+          "type": "mcq",
+          "body": "فرق الخطر:",
+          "choices": [
+            "0.20",
+            "3",
+            "0.40",
+            "0.10"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-risk-4",
+          "type": "mcq",
+          "body": "نسبة الأرجحية ≈",
+          "choices": [
+            "3",
+            "3.86",
+            "0.33",
+            "30"
+          ],
+          "answer": 1,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-risk-5",
+          "type": "mcq",
+          "body": "الخطر النسبي فوق 1 يعني:",
+          "choices": [
+            "سببية مؤكدة",
+            "لا ارتباط",
+            "ارتباطًا أعلى",
+            "خطأ"
+          ],
+          "answer": 2,
+          "explain": "تفسير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-risk-6",
+          "type": "tf",
+          "body": "الارتباط الإحصائي لا يثبت السببية وحده.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-risk-7",
+          "type": "tf",
+          "body": "الخطر النسبي هنا 30.",
+          "answer": false,
+          "explain": "3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-risk-8",
+          "type": "tf",
+          "body": "فرق الخطر هنا 0.20.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-risk-9",
+          "type": "tf",
+          "body": "نسبة الأرجحية هنا 0.33.",
+          "answer": false,
+          "explain": "≈3.86. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mbs3-norm",
+      "lessonId": "les-mbs3-norm",
+      "topicId": "top-med-biostat-adv2",
+      "subjectId": "subj-med-biostat",
+      "title": "اختبار: التوزيع الطبيعي وقاعدة 68-95",
+      "questions": [
+        {
+          "id": "mbs3830-norm-1",
+          "type": "mcq",
+          "body": "100-15:",
+          "choices": [
+            "115",
+            "70",
+            "130",
+            "85"
+          ],
+          "answer": 3,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-norm-2",
+          "type": "mcq",
+          "body": "نطاق 95%:",
+          "choices": [
+            "70 إلى 130",
+            "85 إلى 115",
+            "100 إلى 130",
+            "55 إلى 145"
+          ],
+          "answer": 0,
+          "explain": "انحرافان. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-norm-3",
+          "type": "mcq",
+          "body": "z لقيمة 130:",
+          "choices": [
+            "1",
+            "2",
+            "30",
+            "15"
+          ],
+          "answer": 1,
+          "explain": "30÷15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-norm-4",
+          "type": "mcq",
+          "body": "z لقيمة 115:",
+          "choices": [
+            "2",
+            "15",
+            "1",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "15÷15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-norm-5",
+          "type": "mcq",
+          "body": "تصح القاعدة لتوزيع:",
+          "choices": [
+            "أي توزيع",
+            "منحرف جدًا",
+            "ثنائي القمة",
+            "قريب من الجرس"
+          ],
+          "answer": 3,
+          "explain": "شرط. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-norm-6",
+          "type": "tf",
+          "body": "نحو 95% ضمن انحرافين عن المتوسط في الجرس.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-norm-7",
+          "type": "tf",
+          "body": "z لقيمة 130 هنا 1.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-norm-8",
+          "type": "tf",
+          "body": "نطاق 68% هنا 85 إلى 115.",
+          "answer": true,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-norm-9",
+          "type": "tf",
+          "body": "القاعدة تصح لأي توزيع.",
+          "answer": false,
+          "explain": "قريب من الجرس.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mbs3-se",
+      "lessonId": "les-mbs3-se",
+      "topicId": "top-med-biostat-adv2",
+      "subjectId": "subj-med-biostat",
+      "title": "اختبار: الخطأ المعياري وحجم العينة",
+      "questions": [
+        {
+          "id": "mbs3830-se-1",
+          "type": "mcq",
+          "body": "جذر 36:",
+          "choices": [
+            "6",
+            "36",
+            "18",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "جذر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-se-2",
+          "type": "mcq",
+          "body": "SE عند n=36:",
+          "choices": [
+            "6",
+            "2",
+            "12",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "12÷6. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-se-3",
+          "type": "mcq",
+          "body": "SE عند n=144:",
+          "choices": [
+            "2",
+            "12",
+            "1",
+            "0.5"
+          ],
+          "answer": 2,
+          "explain": "12÷12. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-se-4",
+          "type": "mcq",
+          "body": "نطاق متوسط 50 بـ±4:",
+          "choices": [
+            "48 إلى 52",
+            "50 إلى 54",
+            "42 إلى 58",
+            "46 إلى 54"
+          ],
+          "answer": 3,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-se-5",
+          "type": "mcq",
+          "body": "زيادة n:",
+          "choices": [
+            "تضيق النطاق",
+            "توسعه",
+            "لا أثر",
+            "تلغيه"
+          ],
+          "answer": 0,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-se-6",
+          "type": "tf",
+          "body": "زيادة حجم العينة تقلل الخطأ المعياري.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-se-7",
+          "type": "tf",
+          "body": "SE عند n=36 يساوي 6.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-se-8",
+          "type": "tf",
+          "body": "SE عند n=144 يساوي 1.",
+          "answer": true,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mbs3830-se-9",
+          "type": "tf",
+          "body": "الخطأ المعياري لا يتأثر بحجم العينة.",
+          "answer": false,
+          "explain": "يتأثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
