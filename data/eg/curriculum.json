@@ -62340,6 +62340,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-gm-x1",
+                      "title": "مجال الدالة والدوال الزوجية والفردية",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "مجال الدالة هو مجموعة قيم x التي يمكن التعويض بها. في الدالة الجذرية يجب أن يكون ما تحت الجذر أكبر من أو يساوي الصفر، فمجال د(س)=جذر(س−3) هو س≥3. وفي الدالة الكسرية يجب ألا يساوي المقام صفرا، فمجال 1/(س−2) هو ح−{2}. الدالة زوجية إذا كانت د(−س)=د(س) مثل س²، وفردية إذا كانت د(−س)=−د(س) مثل س³. خطأ شائع: نسيان استبعاد أصفار المقام. استراتيجية: فكر في القيم الممنوعة. تدريب: أوجد مجال 1/(س−5).",
+                      "points": [
+                        "الجذر يتطلب ما تحته ≥ 0.",
+                        "المقام لا يساوي صفرا.",
+                        "زوجية: د(−س)=د(س)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المجال",
+                          "d": "القيم المسموح بها للمتغير"
+                        },
+                        {
+                          "t": "دالة زوجية",
+                          "d": "تحقق د(−س)=د(س)"
+                        },
+                        {
+                          "t": "دالة فردية",
+                          "d": "تحقق د(−س)=−د(س)"
+                        }
+                      ],
+                      "examples": [
+                        "د(س)=س²−4 فتكون د(−2)=4−4=0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -62450,6 +62483,39 @@
                       ],
                       "examples": [
                         "10000 جنيه بفائدة مركبة 8% تصبح 10000 x (1.08)^10 أي حوالي 21589 جنيها بعد 10 سنوات."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-gm-x2",
+                      "title": "اللوغاريتمات وقوانينها",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "اللوغاريتم هو الأس الذي يرفع إليه الأساس للحصول على العدد: لو₂ 8 = 3 لأن 2³ = 8، ولو₁₀ 1000 = 3. قوانين اللوغاريتمات: لو(أ×ب)=لو أ + لو ب، ولو(أ÷ب)=لو أ − لو ب، ولو(أⁿ)=ن×لو أ. أيضا لو أ 1 = 0 ولو أ أ = 1. خطأ شائع: لو(أ+ب)=لو أ + لو ب. استراتيجية: اكتب الصورة الأسية. تدريب: احسب لو₃ 81.",
+                      "points": [
+                        "لو₂ 8 = 3.",
+                        "لو(أب)=لو أ + لو ب.",
+                        "لو أ 1 = 0."
+                      ],
+                      "terms": [
+                        {
+                          "t": "اللوغاريتم",
+                          "d": "الأس الذي يعطي العدد"
+                        },
+                        {
+                          "t": "الأساس",
+                          "d": "العدد المرفوع للأس"
+                        },
+                        {
+                          "t": "قانون الضرب",
+                          "d": "لو(أب)=لو أ+لو ب"
+                        }
+                      ],
+                      "examples": [
+                        "لو₂ 4 + لو₂ 8 = 2 + 3 = 5 = لو₂ 32."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -62570,6 +62636,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-gm-x3",
+                      "title": "حساب النهايات",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نهاية الدالة عند نقطة هي القيمة التي تقترب منها الدالة عندما يقترب المتغير من تلك النقطة. للدوال متعددة الحدود نعوض مباشرة: نها س→3 (2س+1) = 7. إذا حصلنا على 0/0 نحلل البسط والمقام ونختصر: نها س→2 (س²−4)/(س−2) = نها (س+2) = 4. ومن النهايات المشهورة نها س→0 جاس/س = 1. خطأ شائع: الحكم بعدم وجود النهاية عند 0/0. استراتيجية: حلل ثم اختصر. تدريب: احسب نها س→3 (س²−9)/(س−3).",
+                      "points": [
+                        "نعوض مباشرة إن أمكن.",
+                        "عند 0/0 حلل واختصر.",
+                        "نها جاس/س = 1."
+                      ],
+                      "terms": [
+                        {
+                          "t": "النهاية",
+                          "d": "القيمة التي تقترب منها الدالة"
+                        },
+                        {
+                          "t": "صيغة غير معينة",
+                          "d": "الناتج 0/0"
+                        },
+                        {
+                          "t": "التحليل",
+                          "d": "كتابة العبارة كحاصل ضرب"
+                        }
+                      ],
+                      "examples": [
+                        "(س²−9)/(س−3) = (س+3)(س−3)/(س−3) = س+3 فالنهاية عند 3 تساوي 6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -62680,6 +62779,39 @@
                       ],
                       "examples": [
                         "سلم طوله 10 م مائل بزاوية 30 درجة يبلغ ارتفاعا 10 x جا(30) = 5 م على الحائط."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-gm-x4",
+                      "title": "النسب المثلثية والقياس الدائري",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "النسب المثلثية للزوايا الخاصة: جا30°=1/2 وجتا60°=1/2 وظا45°=1. المتطابقة الأساسية: جا²θ + جتا²θ = 1. القياس الدائري: π راديان = 180°، فـ 90° = π/2 و60° = π/3 و30° = π/6. للتحويل من الدرجات إلى الراديان نضرب في π/180. خطأ شائع: الخلط بين الدرجات والراديان. استراتيجية: π = 180. تدريب: حول 45° إلى راديان.",
+                      "points": [
+                        "جا30°=1/2.",
+                        "جا²+جتا²=1.",
+                        "π راديان = 180°."
+                      ],
+                      "terms": [
+                        {
+                          "t": "الراديان",
+                          "d": "وحدة قياس الزوايا"
+                        },
+                        {
+                          "t": "المتطابقة",
+                          "d": "علاقة صحيحة لكل القيم"
+                        },
+                        {
+                          "t": "الزاوية الخاصة",
+                          "d": "زاوية نسبها معروفة"
+                        }
+                      ],
+                      "examples": [
+                        "45° = 45×π/180 = π/4 راديان."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -73831,6 +73963,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-gn-x1",
+                      "title": "Domain, Even and Odd Functions",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The domain of a function is the set of x values it accepts. For a square root, the expression under the root must be zero or positive, so f(x)=sqrt(x-3) has domain x >= 3. For a fraction, the denominator cannot be zero, so 1/(x-2) has domain all reals except 2. A function is even if f(-x)=f(x), such as x squared, and odd if f(-x)=-f(x), such as x cubed. Even functions have graphs symmetric about the y-axis. Common mistake: forgetting to exclude values that make the denominator zero. Strategy: list forbidden values first. Practice: find the domain of 1/(x-5).",
+                      "points": [
+                        "Root: expression under it >= 0.",
+                        "Fraction: denominator not zero.",
+                        "Even: f(-x)=f(x)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "domain",
+                          "d": "the set of allowed input values"
+                        },
+                        {
+                          "t": "even function",
+                          "d": "a function with f(-x)=f(x)"
+                        },
+                        {
+                          "t": "odd function",
+                          "d": "a function with f(-x)=-f(x)"
+                        }
+                      ],
+                      "examples": [
+                        "For f(x)=x squared minus 4, f(-2)=4-4=0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -73941,6 +74106,39 @@
                       ],
                       "examples": [
                         "10000 pounds at 8% compound interest becomes 10000 x (1.08)^10, about 21589 pounds after 10 years."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-gn-x2",
+                      "title": "Logarithms and Their Laws",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "A logarithm is the exponent that the base must be raised to in order to get a number: log base 2 of 8 is 3 because 2 cubed is 8, and log base 10 of 1000 is 3. Laws: log(ab)=log a + log b, log(a/b)=log a - log b, and log(a^n)=n log a. Also log base a of 1 is 0 and log base a of a is 1. Common mistake: log(a+b)=log a + log b. Strategy: rewrite in exponent form. Practice: compute log base 3 of 81.",
+                      "points": [
+                        "log2 8 = 3.",
+                        "log(ab)=log a + log b.",
+                        "log of 1 is 0."
+                      ],
+                      "terms": [
+                        {
+                          "t": "logarithm",
+                          "d": "the exponent that gives the number"
+                        },
+                        {
+                          "t": "base",
+                          "d": "the number being raised to a power"
+                        },
+                        {
+                          "t": "product law",
+                          "d": "log(ab)=log a + log b"
+                        }
+                      ],
+                      "examples": [
+                        "log2 4 + log2 8 = 2 + 3 = 5 = log2 32."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -74061,6 +74259,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-g11-gn-x3",
+                      "title": "Evaluating Limits",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The limit of a function at a point is the value it approaches as x gets close to that point. For polynomials we substitute directly: the limit as x approaches 3 of (2x+1) is 7. When substitution gives 0 over 0, we factor and cancel: the limit as x approaches 2 of (x^2-4)/(x-2) equals the limit of (x+2), which is 4. A famous limit is sin x over x, which approaches 1 as x approaches 0. Common mistake: saying the limit does not exist at 0 over 0. Strategy: factor, then cancel. Practice: find the limit of (x^2-9)/(x-3) at 3.",
+                      "points": [
+                        "Substitute when possible.",
+                        "At 0/0, factor and cancel.",
+                        "sin x / x tends to 1."
+                      ],
+                      "terms": [
+                        {
+                          "t": "limit",
+                          "d": "the value a function approaches"
+                        },
+                        {
+                          "t": "indeterminate form",
+                          "d": "a result such as 0 over 0"
+                        },
+                        {
+                          "t": "factoring",
+                          "d": "writing an expression as a product"
+                        }
+                      ],
+                      "examples": [
+                        "(x^2-9)/(x-3)=(x+3)(x-3)/(x-3)=x+3, so the limit at 3 is 6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -74171,6 +74402,39 @@
                       ],
                       "examples": [
                         "A ladder of 10 m leaning at 30 degrees reaches 10 x sin(30) = 5 m high on the wall."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-g11-gn-x4",
+                      "title": "Trig Ratios and Radian Measure",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Special angle values: sin 30 degrees = 1/2, cos 60 degrees = 1/2, tan 45 degrees = 1. The main identity is sin squared theta plus cos squared theta equals 1. Radians: pi radians = 180 degrees, so 90 degrees = pi/2, 60 degrees = pi/3 and 30 degrees = pi/6. To convert degrees to radians multiply by pi/180. Common mistake: mixing degrees and radians. Strategy: remember pi equals 180. Practice: convert 45 degrees to radians.",
+                      "points": [
+                        "sin 30 = 1/2.",
+                        "sin^2 + cos^2 = 1.",
+                        "pi radians = 180 degrees."
+                      ],
+                      "terms": [
+                        {
+                          "t": "radian",
+                          "d": "a unit for measuring angles"
+                        },
+                        {
+                          "t": "identity",
+                          "d": "a statement true for all values"
+                        },
+                        {
+                          "t": "special angle",
+                          "d": "an angle with known ratios"
+                        }
+                      ],
+                      "examples": [
+                        "45 degrees = 45 x pi/180 = pi/4 radians."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

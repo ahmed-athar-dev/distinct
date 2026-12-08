@@ -388195,6 +388195,782 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-g11-gm-x1-e516",
+      "lessonId": "eg-les-g11-gm-x1",
+      "topicId": "eg-top-g11-gm-fn",
+      "subjectId": "eg-subj-g11-gmath",
+      "title": "اختبار: مجال الدالة والدوال الزوجية والفردية",
+      "questions": [
+        {
+          "id": "e516-g11-gm-x1q1",
+          "type": "mcq",
+          "body": "مجال د(س)=جذر(س−3) هو:",
+          "choices": [
+            "س ≤ 3",
+            "س ≥ 3",
+            "س > 0",
+            "كل الأعداد"
+          ],
+          "answer": 1,
+          "explain": "ما تحت الجذر ≥ 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x1q2",
+          "type": "mcq",
+          "body": "إذا كانت د(س)=2س+1 فإن د(3)=",
+          "choices": [
+            "7",
+            "6",
+            "5",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "2×3+1=7 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x1q3",
+          "type": "mcq",
+          "body": "الدالة س² هي دالة:",
+          "choices": [
+            "زوجية",
+            "ثابتة",
+            "خطية فقط",
+            "فردية"
+          ],
+          "answer": 0,
+          "explain": "(−س)²=س² كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x1q4",
+          "type": "mcq",
+          "body": "مجال 1/(س−2):",
+          "choices": [
+            "ح−{2}",
+            "ح",
+            "ح−{0}",
+            "س>2 فقط"
+          ],
+          "answer": 0,
+          "explain": "المقام لا يساوي صفرا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x1q5",
+          "type": "tf",
+          "body": "الدالة س³ فردية.",
+          "answer": true,
+          "explain": "(−س)³=−س³ كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x1q6",
+          "type": "tf",
+          "body": "مجال 1/(س−5) هو ح−{0}.",
+          "answer": false,
+          "explain": "هو ح−{5} كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x1q7",
+          "type": "written",
+          "body": "أوجد مجال د(س)=1/(س+4).",
+          "modelAnswer": "المقام لا يساوي صفرا فيكون س+4≠0، أي س≠−4، والمجال ح−{−4}.",
+          "explain": "مجال كسري كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x1q8",
+          "type": "written",
+          "body": "هل د(س)=س²+1 زوجية أم فردية؟",
+          "modelAnswer": "زوجية لأن د(−س)=(−س)²+1=س²+1=د(س).",
+          "explain": "اختبار كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gm-x2-e516",
+      "lessonId": "eg-les-g11-gm-x2",
+      "topicId": "eg-top-g11-gm-exp",
+      "subjectId": "eg-subj-g11-gmath",
+      "title": "اختبار: اللوغاريتمات وقوانينها",
+      "questions": [
+        {
+          "id": "e516-g11-gm-x2q1",
+          "type": "mcq",
+          "body": "لو₂ 8 =",
+          "choices": [
+            "2",
+            "8",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "2³=8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x2q2",
+          "type": "mcq",
+          "body": "لو₁₀ 1000 =",
+          "choices": [
+            "2",
+            "3",
+            "10",
+            "100"
+          ],
+          "answer": 1,
+          "explain": "10³=1000 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x2q3",
+          "type": "mcq",
+          "body": "لو₃ 81 =",
+          "choices": [
+            "4",
+            "27",
+            "9",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "3⁴=81 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x2q4",
+          "type": "mcq",
+          "body": "لو أ 1 =",
+          "choices": [
+            "غير معرف",
+            "0",
+            "1",
+            "أ"
+          ],
+          "answer": 1,
+          "explain": "أ⁰=1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x2q5",
+          "type": "tf",
+          "body": "لو₂ 16 = 4.",
+          "answer": true,
+          "explain": "2⁴=16 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x2q6",
+          "type": "tf",
+          "body": "لو(أ+ب)=لو أ + لو ب.",
+          "answer": false,
+          "explain": "القانون للضرب.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x2q7",
+          "type": "written",
+          "body": "احسب لو₂ 4 + لو₂ 8.",
+          "modelAnswer": "لو₂ 4 = 2 و لو₂ 8 = 3، فالناتج 5 وهو يساوي لو₂ 32.",
+          "explain": "تطبيق كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x2q8",
+          "type": "written",
+          "body": "اكتب 5² = 25 في صورة لوغاريتمية.",
+          "modelAnswer": "لو₅ 25 = 2.",
+          "explain": "تحويل كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gm-x3-e516",
+      "lessonId": "eg-les-g11-gm-x3",
+      "topicId": "eg-top-g11-gm-lim",
+      "subjectId": "eg-subj-g11-gmath",
+      "title": "اختبار: حساب النهايات",
+      "questions": [
+        {
+          "id": "e516-g11-gm-x3q1",
+          "type": "mcq",
+          "body": "نها س→3 (2س+1) =",
+          "choices": [
+            "7",
+            "6",
+            "5",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "تعويض مباشر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x3q2",
+          "type": "mcq",
+          "body": "نها س→2 (س²−4)/(س−2) =",
+          "choices": [
+            "0",
+            "4",
+            "غير موجودة",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "س+2 عند 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x3q3",
+          "type": "mcq",
+          "body": "نها س→3 (س²−9)/(س−3) =",
+          "choices": [
+            "9",
+            "6",
+            "0",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "س+3 عند 3 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x3q4",
+          "type": "mcq",
+          "body": "نها س→0 جاس/س =",
+          "choices": [
+            "جا1",
+            "∞",
+            "0",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "نهاية مشهورة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x3q5",
+          "type": "tf",
+          "body": "عند الحصول على 0/0 نحلل ونختصر.",
+          "answer": true,
+          "explain": "الخطوة المناسبة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x3q6",
+          "type": "tf",
+          "body": "إذا كان الناتج 0/0 فالنهاية غير موجودة دائما.",
+          "answer": false,
+          "explain": "قد توجد بعد الاختصار.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x3q7",
+          "type": "written",
+          "body": "احسب نها س→1 (س²−1)/(س−1).",
+          "modelAnswer": "نحلل البسط إلى (س−1)(س+1) ونختصر فتصبح س+1، وعند س=1 تساوي 2.",
+          "explain": "حل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x3q8",
+          "type": "written",
+          "body": "احسب نها س→2 (3س−1).",
+          "modelAnswer": "نعوض مباشرة: 3×2−1=5.",
+          "explain": "تعويض كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gm-x4-e516",
+      "lessonId": "eg-les-g11-gm-x4",
+      "topicId": "eg-top-g11-gm-trig",
+      "subjectId": "eg-subj-g11-gmath",
+      "title": "اختبار: النسب المثلثية والقياس الدائري",
+      "questions": [
+        {
+          "id": "e516-g11-gm-x4q1",
+          "type": "mcq",
+          "body": "جا30° =",
+          "choices": [
+            "√3/2",
+            "0",
+            "1/2",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "قيمة خاصة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x4q2",
+          "type": "mcq",
+          "body": "90° بالراديان =",
+          "choices": [
+            "2π",
+            "π/2",
+            "π",
+            "π/4"
+          ],
+          "answer": 1,
+          "explain": "نصف π كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x4q3",
+          "type": "mcq",
+          "body": "جا²θ + جتا²θ =",
+          "choices": [
+            "2",
+            "جاθ",
+            "1",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "متطابقة كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x4q4",
+          "type": "mcq",
+          "body": "ظا45° =",
+          "choices": [
+            "0",
+            "√3",
+            "1",
+            "1/2"
+          ],
+          "answer": 2,
+          "explain": "جا=جتا كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x4q5",
+          "type": "tf",
+          "body": "جتا60° = 1/2.",
+          "answer": true,
+          "explain": "قيمة خاصة كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e516-g11-gm-x4q6",
+          "type": "tf",
+          "body": "π راديان تساوي 90°.",
+          "answer": false,
+          "explain": "تساوي 180° كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x4q7",
+          "type": "written",
+          "body": "حول 45° إلى راديان.",
+          "modelAnswer": "45×π/180 = π/4 راديان.",
+          "explain": "تحويل كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e516-g11-gm-x4q8",
+          "type": "written",
+          "body": "إذا كان جاθ=0.6 وθ حادة فما جتاθ؟",
+          "modelAnswer": "جتا²θ = 1−0.36 = 0.64 فجتاθ = 0.8.",
+          "explain": "تطبيق كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-x1-e517",
+      "lessonId": "eg-les-g11-gn-x1",
+      "topicId": "eg-top-g11-gn-u1",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Domain, Even and Odd Functions",
+      "questions": [
+        {
+          "id": "e517-g11-gn-x1q1",
+          "type": "mcq",
+          "body": "The domain of f(x)=sqrt(x-3) is:",
+          "choices": [
+            "x <= 3",
+            "x >= 3",
+            "all reals",
+            "x > 0"
+          ],
+          "answer": 1,
+          "explain": "Under the root must be >= 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x1q2",
+          "type": "mcq",
+          "body": "If f(x)=2x+1, then f(3)=",
+          "choices": [
+            "6",
+            "7",
+            "9",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "2(3)+1=7 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x1q3",
+          "type": "mcq",
+          "body": "The function x squared is:",
+          "choices": [
+            "linear",
+            "odd",
+            "even",
+            "constant"
+          ],
+          "answer": 2,
+          "explain": "(-x)^2=x^2 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x1q4",
+          "type": "mcq",
+          "body": "The domain of 1/(x-2) excludes:",
+          "choices": [
+            "1",
+            "2",
+            "0",
+            "-2"
+          ],
+          "answer": 1,
+          "explain": "Denominator not zero.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x1q5",
+          "type": "tf",
+          "body": "The function x cubed is odd.",
+          "answer": true,
+          "explain": "(-x)^3=-x^3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x1q6",
+          "type": "tf",
+          "body": "The domain of 1/(x-5) is all reals except 0.",
+          "answer": false,
+          "explain": "It excludes 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x1q7",
+          "type": "written",
+          "body": "Find the domain of f(x)=1/(x+4).",
+          "modelAnswer": "The denominator cannot be zero, so x+4 is not 0, meaning x is not -4. The domain is all reals except -4.",
+          "explain": "Fraction domain.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x1q8",
+          "type": "written",
+          "body": "Is f(x)=x squared plus 1 even or odd?",
+          "modelAnswer": "It is even because f(-x)=(-x)^2+1=x^2+1=f(x).",
+          "explain": "Test كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-x2-e517",
+      "lessonId": "eg-les-g11-gn-x2",
+      "topicId": "eg-top-g11-gn-u2",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Logarithms and Their Laws",
+      "questions": [
+        {
+          "id": "e517-g11-gn-x2q1",
+          "type": "mcq",
+          "body": "log base 2 of 8 =",
+          "choices": [
+            "8",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "2^3=8 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x2q2",
+          "type": "mcq",
+          "body": "log base 10 of 1000 =",
+          "choices": [
+            "100",
+            "3",
+            "10",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "10^3=1000 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x2q3",
+          "type": "mcq",
+          "body": "log base 3 of 81 =",
+          "choices": [
+            "27",
+            "9",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "3^4=81 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x2q4",
+          "type": "mcq",
+          "body": "log base a of 1 =",
+          "choices": [
+            "a",
+            "1",
+            "undefined",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "a^0=1 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x2q5",
+          "type": "tf",
+          "body": "log base 2 of 16 equals 4.",
+          "answer": true,
+          "explain": "2^4=16 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x2q6",
+          "type": "tf",
+          "body": "log(a+b) equals log a plus log b.",
+          "answer": false,
+          "explain": "The law applies to products.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x2q7",
+          "type": "written",
+          "body": "Compute log2 4 + log2 8.",
+          "modelAnswer": "log2 4 is 2 and log2 8 is 3, so the sum is 5, which equals log2 32.",
+          "explain": "Application.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x2q8",
+          "type": "written",
+          "body": "Write 5 squared = 25 as a logarithm.",
+          "modelAnswer": "log base 5 of 25 = 2.",
+          "explain": "Conversion كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-x3-e517",
+      "lessonId": "eg-les-g11-gn-x3",
+      "topicId": "eg-top-g11-gn-u3",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Evaluating Limits",
+      "questions": [
+        {
+          "id": "e517-g11-gn-x3q1",
+          "type": "mcq",
+          "body": "The limit as x approaches 3 of (2x+1) is:",
+          "choices": [
+            "7",
+            "6",
+            "5",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "Direct substitution.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x3q2",
+          "type": "mcq",
+          "body": "The limit as x approaches 2 of (x^2-4)/(x-2) is:",
+          "choices": [
+            "does not exist",
+            "2",
+            "4",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "x+2 at 2 كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x3q3",
+          "type": "mcq",
+          "body": "The limit as x approaches 3 of (x^2-9)/(x-3) is:",
+          "choices": [
+            "9",
+            "0",
+            "6",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "x+3 at 3 كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x3q4",
+          "type": "mcq",
+          "body": "The limit as x approaches 0 of sin x over x is:",
+          "choices": [
+            "sin 1",
+            "0",
+            "infinity",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "Known limit.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x3q5",
+          "type": "tf",
+          "body": "At 0 over 0 we factor and cancel.",
+          "answer": true,
+          "explain": "Standard step.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x3q6",
+          "type": "tf",
+          "body": "A result of 0 over 0 always means the limit does not exist.",
+          "answer": false,
+          "explain": "It may exist after cancelling.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x3q7",
+          "type": "written",
+          "body": "Find the limit as x approaches 1 of (x^2-1)/(x-1).",
+          "modelAnswer": "Factor the numerator as (x-1)(x+1) and cancel to get x+1, which equals 2 at x=1.",
+          "explain": "Solution كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x3q8",
+          "type": "written",
+          "body": "Find the limit as x approaches 2 of (3x-1).",
+          "modelAnswer": "Substitute directly: 3(2)-1=5.",
+          "explain": "Direct كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-g11-gn-x4-e517",
+      "lessonId": "eg-les-g11-gn-x4",
+      "topicId": "eg-top-g11-gn-u4",
+      "subjectId": "eg-subj-g11-gmath-en",
+      "title": "اختبار: Trig Ratios and Radian Measure",
+      "questions": [
+        {
+          "id": "e517-g11-gn-x4q1",
+          "type": "mcq",
+          "body": "sin 30 degrees =",
+          "choices": [
+            "1",
+            "1/2",
+            "0",
+            "sqrt3/2"
+          ],
+          "answer": 1,
+          "explain": "Special value.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x4q2",
+          "type": "mcq",
+          "body": "90 degrees in radians is:",
+          "choices": [
+            "pi/2",
+            "2pi",
+            "pi/4",
+            "pi"
+          ],
+          "answer": 0,
+          "explain": "Half of pi كما ورد في نص الدرس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x4q3",
+          "type": "mcq",
+          "body": "sin^2 theta + cos^2 theta =",
+          "choices": [
+            "sin theta",
+            "0",
+            "2",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "Identity كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x4q4",
+          "type": "mcq",
+          "body": "tan 45 degrees =",
+          "choices": [
+            "1",
+            "1/2",
+            "sqrt3",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "sin equals cos.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x4q5",
+          "type": "tf",
+          "body": "cos 60 degrees equals 1/2.",
+          "answer": true,
+          "explain": "Special value.",
+          "difficulty": 1
+        },
+        {
+          "id": "e517-g11-gn-x4q6",
+          "type": "tf",
+          "body": "pi radians equals 90 degrees.",
+          "answer": false,
+          "explain": "It equals 180 degrees.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x4q7",
+          "type": "written",
+          "body": "Convert 45 degrees to radians.",
+          "modelAnswer": "45 times pi over 180 equals pi/4 radians.",
+          "explain": "Conversion كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e517-g11-gn-x4q8",
+          "type": "written",
+          "body": "If sin theta = 0.6 and theta is acute, find cos theta.",
+          "modelAnswer": "cos^2 theta = 1-0.36 = 0.64, so cos theta = 0.8.",
+          "explain": "Application.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
