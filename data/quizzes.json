@@ -543754,6 +543754,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-che3-lru",
+      "lessonId": "les-che3-lru",
+      "topicId": "top-che-adv2",
+      "subjectId": "subj-it-cachex",
+      "title": "اختبار: سياسة الأقدم استعمالًا LRU",
+      "questions": [
+        {
+          "id": "che3822-lru-1",
+          "type": "mcq",
+          "body": "إصابات LRU في السلسلة:",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "محاكاة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-lru-2",
+          "type": "mcq",
+          "body": "الإخفاقات:",
+          "choices": [
+            "6",
+            "7",
+            "5",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-lru-3",
+          "type": "mcq",
+          "body": "النسبة:",
+          "choices": [
+            "25%",
+            "10%",
+            "12.5%",
+            "1%"
+          ],
+          "answer": 2,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-lru-4",
+          "type": "mcq",
+          "body": "LRU تطرد:",
+          "choices": [
+            "الأحدث",
+            "العشوائي",
+            "الأكبر",
+            "الأقدم استعمالًا"
+          ],
+          "answer": 3,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-lru-5",
+          "type": "mcq",
+          "body": "الطلب 4 يطرد:",
+          "choices": [
+            "2",
+            "1",
+            "3",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "محاكاة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-lru-6",
+          "type": "tf",
+          "body": "LRU تطرد الأقدم استعمالًا.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-lru-7",
+          "type": "tf",
+          "body": "إصابات LRU هنا 3.",
+          "answer": false,
+          "explain": "1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-lru-8",
+          "type": "tf",
+          "body": "8-1=7 إخفاقات.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-lru-9",
+          "type": "tf",
+          "body": "LRU تطرد الأحدث.",
+          "answer": false,
+          "explain": "الأقدم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-che3-fifo",
+      "lessonId": "les-che3-fifo",
+      "topicId": "top-che-adv2",
+      "subjectId": "subj-it-cachex",
+      "title": "اختبار: FIFO ومقارنتها",
+      "questions": [
+        {
+          "id": "che3822-fifo-1",
+          "type": "mcq",
+          "body": "إصابات FIFO:",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "محاكاة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-fifo-2",
+          "type": "mcq",
+          "body": "الأفضل في هذه السلسلة:",
+          "choices": [
+            "LRU",
+            "متساويتان",
+            "FIFO",
+            "لا أحد"
+          ],
+          "answer": 2,
+          "explain": "مقارنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-fifo-3",
+          "type": "mcq",
+          "body": "تفوق سياسة:",
+          "choices": [
+            "دائم",
+            "مستحيل",
+            "قانوني",
+            "يتغير بحسب السلسلة"
+          ],
+          "answer": 3,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-fifo-4",
+          "type": "mcq",
+          "body": "FIFO تطرد:",
+          "choices": [
+            "الأقدم دخولًا",
+            "الأقدم استعمالًا",
+            "الأكبر",
+            "العشوائي"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-fifo-5",
+          "type": "mcq",
+          "body": "الفرق في الإصابات:",
+          "choices": [
+            "2",
+            "1",
+            "0",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-fifo-6",
+          "type": "tf",
+          "body": "لا توجد سياسة أفضل في كل الحالات.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-fifo-7",
+          "type": "tf",
+          "body": "إصابات FIFO هنا 1.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-fifo-8",
+          "type": "tf",
+          "body": "FIFO تطرد الأقدم دخولًا.",
+          "answer": true,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-fifo-9",
+          "type": "tf",
+          "body": "LRU أفضل دائمًا.",
+          "answer": false,
+          "explain": "ليس دائمًا.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-che3-cap",
+      "lessonId": "les-che3-cap",
+      "topicId": "top-che-adv2",
+      "subjectId": "subj-it-cachex",
+      "title": "اختبار: أثر زيادة السعة",
+      "questions": [
+        {
+          "id": "che3822-cap-1",
+          "type": "mcq",
+          "body": "إصابات LRU بسعة 4:",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "محاكاة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-cap-2",
+          "type": "mcq",
+          "body": "النسبة:",
+          "choices": [
+            "12.5%",
+            "25%",
+            "50%",
+            "37.5%"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-cap-3",
+          "type": "mcq",
+          "body": "زيادة السعة تزيد الإصابات:",
+          "choices": [
+            "عادة",
+            "أبدًا",
+            "دائمًا بلا استثناء",
+            "لا علاقة"
+          ],
+          "answer": 0,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-cap-4",
+          "type": "mcq",
+          "body": "ثمن السعة الأكبر:",
+          "choices": [
+            "لا شيء",
+            "كلفة أو بطء أحيانًا",
+            "مجانية",
+            "أسرع دائمًا"
+          ],
+          "answer": 1,
+          "explain": "تحفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-cap-5",
+          "type": "mcq",
+          "body": "الفرق في الإصابات:",
+          "choices": [
+            "1",
+            "3",
+            "2",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-cap-6",
+          "type": "tf",
+          "body": "السعة الأكبر تزيد الإصابات عادة.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-cap-7",
+          "type": "tf",
+          "body": "3÷8=12.5%.",
+          "answer": false,
+          "explain": "37.5%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-cap-8",
+          "type": "tf",
+          "body": "السعة الأكبر قد تكلف أكثر.",
+          "answer": true,
+          "explain": "تحفظ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-cap-9",
+          "type": "tf",
+          "body": "السعة لا تؤثر في الإصابات.",
+          "answer": false,
+          "explain": "تؤثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-che3-dm",
+      "lessonId": "les-che3-dm",
+      "topicId": "top-che-adv2",
+      "subjectId": "subj-it-cachex",
+      "title": "اختبار: الذاكرة المخطّطة مباشرة",
+      "questions": [
+        {
+          "id": "che3822-dm-1",
+          "type": "mcq",
+          "body": "19 mod 8:",
+          "choices": [
+            "2",
+            "1",
+            "19",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "باقي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-dm-2",
+          "type": "mcq",
+          "body": "11 mod 8:",
+          "choices": [
+            "3",
+            "1",
+            "8",
+            "11"
+          ],
+          "answer": 0,
+          "explain": "باقي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-dm-3",
+          "type": "mcq",
+          "body": "4 mod 8:",
+          "choices": [
+            "0",
+            "4",
+            "8",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "باقي. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-dm-4",
+          "type": "mcq",
+          "body": "64 كيلوبايت ÷ 64 بايتًا:",
+          "choices": [
+            "64",
+            "4096",
+            "1024",
+            "512"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-dm-5",
+          "type": "mcq",
+          "body": "التصادم يسبب:",
+          "choices": [
+            "تسريعًا",
+            "لا شيء",
+            "إلغاء الذاكرة",
+            "طردًا قد يكون غير ضروري"
+          ],
+          "answer": 3,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-dm-6",
+          "type": "tf",
+          "body": "الخانة = العنوان mod عدد الخانات.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-dm-7",
+          "type": "tf",
+          "body": "11 mod 8 = 1.",
+          "answer": false,
+          "explain": "3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-dm-8",
+          "type": "tf",
+          "body": "64×1024÷64=1024.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-dm-9",
+          "type": "tf",
+          "body": "التصادم لا يسبب طردًا.",
+          "answer": false,
+          "explain": "قد يسببه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-che3-amat",
+      "lessonId": "les-che3-amat",
+      "topicId": "top-che-adv2",
+      "subjectId": "subj-it-cachex",
+      "title": "اختبار: متوسط زمن الوصول AMAT",
+      "questions": [
+        {
+          "id": "che3822-amat-1",
+          "type": "mcq",
+          "body": "0.9×1+0.1×100:",
+          "choices": [
+            "10.9",
+            "100",
+            "1",
+            "9.1"
+          ],
+          "answer": 0,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-amat-2",
+          "type": "mcq",
+          "body": "0.95×2+0.05×100:",
+          "choices": [
+            "5",
+            "6.9",
+            "2",
+            "7.9"
+          ],
+          "answer": 1,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-amat-3",
+          "type": "mcq",
+          "body": "رفع الإصابة:",
+          "choices": [
+            "يرفعه",
+            "لا أثر",
+            "يخفض المتوسط",
+            "يلغيه"
+          ],
+          "answer": 2,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-amat-4",
+          "type": "mcq",
+          "body": "سبب الأثر الكبير:",
+          "choices": [
+            "الإصابة مكلفة",
+            "الصدفة",
+            "اللون",
+            "الإخفاق مكلف"
+          ],
+          "answer": 3,
+          "explain": "تفسير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-amat-5",
+          "type": "mcq",
+          "body": "AMAT يقيس:",
+          "choices": [
+            "متوسط زمن الوصول",
+            "الحجم",
+            "السعر",
+            "الاسم"
+          ],
+          "answer": 0,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-amat-6",
+          "type": "tf",
+          "body": "رفع نسبة الإصابة يخفض AMAT.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-amat-7",
+          "type": "tf",
+          "body": "0.9×1+0.1×100=100.",
+          "answer": false,
+          "explain": "10.9. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-amat-8",
+          "type": "tf",
+          "body": "الإخفاق أبطأ من الإصابة.",
+          "answer": true,
+          "explain": "واقع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "che3822-amat-9",
+          "type": "tf",
+          "body": "AMAT يقيس الحجم.",
+          "answer": false,
+          "explain": "الزمن. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
