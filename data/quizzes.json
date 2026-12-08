@@ -542644,6 +542644,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-ltc3-med",
+      "lessonId": "les-ltc3-med",
+      "topicId": "top-ltc-adv2",
+      "subjectId": "subj-it-latencyx",
+      "title": "اختبار: المتوسط والوسيط في قياسات الزمن",
+      "questions": [
+        {
+          "id": "ltc3820-med-1",
+          "type": "mcq",
+          "body": "مجموع القياسات الخمسة:",
+          "choices": [
+            "181",
+            "161",
+            "191",
+            "95"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-med-2",
+          "type": "mcq",
+          "body": "المتوسط:",
+          "choices": [
+            "22",
+            "36.2",
+            "181",
+            "45"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-med-3",
+          "type": "mcq",
+          "body": "الوسيط:",
+          "choices": [
+            "36.2",
+            "21",
+            "22",
+            "23"
+          ],
+          "answer": 2,
+          "explain": "ترتيب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-med-4",
+          "type": "mcq",
+          "body": "عند وجود شاذ يمثل الشائع أفضل:",
+          "choices": [
+            "المتوسط",
+            "المجموع",
+            "الأكبر",
+            "الوسيط"
+          ],
+          "answer": 3,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-med-5",
+          "type": "mcq",
+          "body": "القيمة الشاذة هنا:",
+          "choices": [
+            "95",
+            "20",
+            "22",
+            "23"
+          ],
+          "answer": 0,
+          "explain": "تحديد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-med-6",
+          "type": "tf",
+          "body": "الوسيط أقل تأثرًا بالشاذ.",
+          "answer": true,
+          "explain": "خاصية. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-med-7",
+          "type": "tf",
+          "body": "المتوسط هنا 22.",
+          "answer": false,
+          "explain": "36.2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-med-8",
+          "type": "tf",
+          "body": "الوسيط هنا 22.",
+          "answer": true,
+          "explain": "ترتيب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-med-9",
+          "type": "tf",
+          "body": "المجموع هنا 161.",
+          "answer": false,
+          "explain": "181. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ltc3-jit",
+      "lessonId": "les-ltc3-jit",
+      "topicId": "top-ltc-adv2",
+      "subjectId": "subj-it-latencyx",
+      "title": "اختبار: التذبذب في زمن الاستجابة",
+      "questions": [
+        {
+          "id": "ltc3820-jit-1",
+          "type": "mcq",
+          "body": "48 - 20:",
+          "choices": [
+            "68",
+            "28",
+            "18",
+            "38"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-jit-2",
+          "type": "mcq",
+          "body": "المدى يقيس:",
+          "choices": [
+            "المتوسط",
+            "الحجم",
+            "تغير القياسات",
+            "اللون"
+          ],
+          "answer": 2,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-jit-3",
+          "type": "mcq",
+          "body": "الأكثر تأثرًا بالتذبذب:",
+          "choices": [
+            "تنزيل ملف",
+            "نسخ احتياطي ليلي",
+            "حفظ صورة",
+            "المكالمة الصوتية"
+          ],
+          "answer": 3,
+          "explain": "مثال. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-jit-4",
+          "type": "mcq",
+          "body": "المخزن المؤقت:",
+          "choices": [
+            "يخفف الأثر",
+            "يزيده",
+            "يلغي الصوت",
+            "يوقف الشبكة"
+          ],
+          "answer": 0,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-jit-5",
+          "type": "mcq",
+          "body": "التذبذب هو:",
+          "choices": [
+            "سرعة التنزيل",
+            "تغير زمن الاستجابة",
+            "عدد الحزم",
+            "حجم الملف"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-jit-6",
+          "type": "tf",
+          "body": "التذبذب يضر بالمكالمات الصوتية.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-jit-7",
+          "type": "tf",
+          "body": "48-20=68.",
+          "answer": false,
+          "explain": "28. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-jit-8",
+          "type": "tf",
+          "body": "المدى = الأكبر - الأصغر.",
+          "answer": true,
+          "explain": "قاعدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-jit-9",
+          "type": "tf",
+          "body": "التذبذب هو عدد الحزم.",
+          "answer": false,
+          "explain": "تغير الزمن.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ltc3-prop",
+      "lessonId": "les-ltc3-prop",
+      "topicId": "top-ltc-adv2",
+      "subjectId": "subj-it-latencyx",
+      "title": "اختبار: زمن الانتشار والمسافة",
+      "questions": [
+        {
+          "id": "ltc3820-prop-1",
+          "type": "mcq",
+          "body": "3000÷200000 بالمللي ثانية:",
+          "choices": [
+            "1.5",
+            "150",
+            "15",
+            "0.15"
+          ],
+          "answer": 2,
+          "explain": "تحويل. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-prop-2",
+          "type": "mcq",
+          "body": "الذهاب والإياب:",
+          "choices": [
+            "15 مللي ثانية",
+            "60 مللي ثانية",
+            "3 مللي ثانية",
+            "30 مللي ثانية"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-prop-3",
+          "type": "mcq",
+          "body": "حد المسافة:",
+          "choices": [
+            "لا يزول بالتحسين",
+            "يزول بالبرمجة",
+            "يختفي",
+            "يتضاعف"
+          ],
+          "answer": 0,
+          "explain": "واقع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-prop-4",
+          "type": "mcq",
+          "body": "كلما زادت المسافة:",
+          "choices": [
+            "قل",
+            "زاد الحد الأدنى للتأخير",
+            "لا أثر",
+            "انعدم"
+          ],
+          "answer": 1,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-prop-5",
+          "type": "mcq",
+          "body": "الأرقام هنا:",
+          "choices": [
+            "دقيقة جدًا",
+            "قانونية",
+            "تقريبية",
+            "ثابتة"
+          ],
+          "answer": 2,
+          "explain": "نوع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-prop-6",
+          "type": "tf",
+          "body": "المسافة تضع حدًا أدنى للتأخير.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-prop-7",
+          "type": "tf",
+          "body": "الذهاب والإياب 15 مللي ثانية.",
+          "answer": false,
+          "explain": "30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-prop-8",
+          "type": "tf",
+          "body": "3000÷200000=0.015 ثانية.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-prop-9",
+          "type": "tf",
+          "body": "البرمجة تلغي حد المسافة.",
+          "answer": false,
+          "explain": "لا تلغيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ltc3-retx",
+      "lessonId": "les-ltc3-retx",
+      "topicId": "top-ltc-adv2",
+      "subjectId": "subj-it-latencyx",
+      "title": "اختبار: الفقد وإعادة الإرسال",
+      "questions": [
+        {
+          "id": "ltc3820-retx-1",
+          "type": "mcq",
+          "body": "2% من 500:",
+          "choices": [
+            "2",
+            "100",
+            "20",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "نسبة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-retx-2",
+          "type": "mcq",
+          "body": "المرسل بعد الإعادة:",
+          "choices": [
+            "510",
+            "500",
+            "490",
+            "520"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-retx-3",
+          "type": "mcq",
+          "body": "إعادة الإرسال تزيد:",
+          "choices": [
+            "السرعة فقط",
+            "الزمن والحمل",
+            "لا شيء",
+            "الذاكرة فقط"
+          ],
+          "answer": 1,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-retx-4",
+          "type": "mcq",
+          "body": "الفقد 2% يعني:",
+          "choices": [
+            "20 من كل 100",
+            "2 من كل 10",
+            "2 من كل 100",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "تفسير. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-retx-5",
+          "type": "mcq",
+          "body": "الحزمة المفقودة قد:",
+          "choices": [
+            "تحذف الشبكة",
+            "تصير ملفًا",
+            "تغير اللون",
+            "تُعاد"
+          ],
+          "answer": 3,
+          "explain": "منهج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-retx-6",
+          "type": "tf",
+          "body": "إعادة الإرسال تزيد الحمل.",
+          "answer": true,
+          "explain": "أثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-retx-7",
+          "type": "tf",
+          "body": "2% من 500 تساوي 100.",
+          "answer": false,
+          "explain": "10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-retx-8",
+          "type": "tf",
+          "body": "500+10=510.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-retx-9",
+          "type": "tf",
+          "body": "الفقد لا يؤثر في الزمن.",
+          "answer": false,
+          "explain": "يؤثر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ltc3-pct",
+      "lessonId": "les-ltc3-pct",
+      "topicId": "top-ltc-adv2",
+      "subjectId": "subj-it-latencyx",
+      "title": "اختبار: المئين 95 وزمن الاستجابة",
+      "questions": [
+        {
+          "id": "ltc3820-pct-1",
+          "type": "mcq",
+          "body": "القياسات الأبطأ من المئين 95 من 100:",
+          "choices": [
+            "5",
+            "95",
+            "10",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-pct-2",
+          "type": "mcq",
+          "body": "المئين 95 يقل عنه:",
+          "choices": [
+            "5% فقط",
+            "95% من القياسات",
+            "نصفها",
+            "كلها"
+          ],
+          "answer": 1,
+          "explain": "تعريف. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-pct-3",
+          "type": "mcq",
+          "body": "يكشف:",
+          "choices": [
+            "اللون",
+            "الحجم",
+            "البطء النادر",
+            "الاسم"
+          ],
+          "answer": 2,
+          "explain": "فائدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-pct-4",
+          "type": "mcq",
+          "body": "نراقبه مع:",
+          "choices": [
+            "اللون",
+            "الاسم",
+            "لا شيء",
+            "الوسيط"
+          ],
+          "answer": 3,
+          "explain": "منهج. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-pct-5",
+          "type": "mcq",
+          "body": "القياس رقم 95 من 100 مرتبة:",
+          "choices": [
+            "المئين 95 تقريبًا",
+            "الوسيط",
+            "الأصغر",
+            "الأكبر"
+          ],
+          "answer": 0,
+          "explain": "تحديد. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-pct-6",
+          "type": "tf",
+          "body": "المئين 95 يكشف البطء النادر.",
+          "answer": true,
+          "explain": "فائدة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-pct-7",
+          "type": "tf",
+          "body": "100-95=95.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-pct-8",
+          "type": "tf",
+          "body": "المتوسط وحده قد يخفي البطء النادر.",
+          "answer": true,
+          "explain": "مبدأ. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ltc3820-pct-9",
+          "type": "tf",
+          "body": "المئين 95 هو الأكبر دائمًا.",
+          "answer": false,
+          "explain": "ليس الأكبر.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
