@@ -419623,6 +419623,394 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-mtf-x1-e552",
+      "lessonId": "eg-les-mtf-x1",
+      "topicId": "eg-top-g10-mtf-prop",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Le théorème de la droite des milieux",
+      "questions": [
+        {
+          "id": "e552-mtf-x1q1",
+          "type": "mcq",
+          "body": "D et E sont les milieux de AB et AC. Si BC = 18 cm, alors DE mesure :",
+          "choices": [
+            "36 cm",
+            "6 cm",
+            "18 cm",
+            "9 cm"
+          ],
+          "answer": 3,
+          "explain": "DE est la moitié de BC, donc 18 / 2 = 9 cm.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x1q2",
+          "type": "mcq",
+          "body": "Le segment qui joint les milieux de deux côtés d'un triangle est :",
+          "choices": [
+            "perpendiculaire au troisième côté",
+            "plus long que le troisième côté",
+            "égal au troisième côté",
+            "parallèle au troisième côté"
+          ],
+          "answer": 3,
+          "explain": "Il est parallèle au troisième côté.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x1q3",
+          "type": "mcq",
+          "body": "Si DE = 5 cm joint les milieux de deux côtés, le troisième côté mesure :",
+          "choices": [
+            "5 cm",
+            "10 cm",
+            "2,5 cm",
+            "15 cm"
+          ],
+          "answer": 1,
+          "explain": "Le troisième côté est le double de DE.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x1q4",
+          "type": "mcq",
+          "body": "Dans ABC, D est le milieu de AB, et la parallèle à BC passant par D coupe AC en E. Alors E est :",
+          "choices": [
+            "le milieu de BC",
+            "le milieu de AC",
+            "hors du triangle",
+            "le sommet C"
+          ],
+          "answer": 1,
+          "explain": "Cette parallèle coupe l'autre côté en son milieu.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x1q5",
+          "type": "tf",
+          "body": "Le segment des milieux de deux côtés mesure la moitié du troisième côté.",
+          "answer": true,
+          "explain": "C'est le théorème de la droite des milieux.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x1q6",
+          "type": "tf",
+          "body": "Le segment des milieux de deux côtés est égal au troisième côté.",
+          "answer": false,
+          "explain": "Il en mesure seulement la moitié.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x1q7",
+          "type": "written",
+          "body": "Le troisième côté d'un triangle mesure 26 cm. Calculer le segment qui joint les milieux des deux autres côtés.",
+          "modelAnswer": "13 cm, car ce segment est la moitié du troisième côté.",
+          "explain": "On divise par 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x1q8",
+          "type": "written",
+          "body": "Pourquoi le segment des milieux est-il parallèle au troisième côté ?",
+          "modelAnswer": "Il partage deux côtés dans le même rapport, donc il est parallèle au troisième côté.",
+          "explain": "Rapports égaux.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mtf-x2-e552",
+      "lessonId": "eg-les-mtf-x2",
+      "topicId": "eg-top-g10-mf-alg",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Calculer l'image d'un nombre et trouver l'ensemble image",
+      "questions": [
+        {
+          "id": "e552-mtf-x2q1",
+          "type": "mcq",
+          "body": "Si f(x) = 2x + 3, alors f(4) vaut :",
+          "choices": [
+            "14",
+            "11",
+            "9",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "2(4) + 3 = 11.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x2q2",
+          "type": "mcq",
+          "body": "Si f(x) = x au carré - 1, alors f(3) vaut :",
+          "choices": [
+            "2",
+            "5",
+            "8",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "9 - 1 = 8 (comme dans le texte de la leçon).",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x2q3",
+          "type": "mcq",
+          "body": "Pour f(x) = 2x + 3 sur {1, 2, 3}, l'ensemble image est :",
+          "choices": [
+            "{1, 2, 3}",
+            "{3, 5, 7}",
+            "{2, 4, 6}",
+            "{5, 7, 9}"
+          ],
+          "answer": 3,
+          "explain": "Les images sont 5, 7 et 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x2q4",
+          "type": "mcq",
+          "body": "L'ensemble de toutes les valeurs de départ d'une fonction s'appelle :",
+          "choices": [
+            "le coefficient",
+            "l'ensemble image",
+            "la pente",
+            "le domaine"
+          ],
+          "answer": 3,
+          "explain": "Les départs forment le domaine.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x2q5",
+          "type": "tf",
+          "body": "Dans une fonction, chaque valeur de départ a exactement une image.",
+          "answer": true,
+          "explain": "C'est la définition d'une fonction.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x2q6",
+          "type": "tf",
+          "body": "Si f(x) = 5x, alors f(2) = 7.",
+          "answer": false,
+          "explain": "f(2) = 10 (comme dans le texte de la leçon).",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x2q7",
+          "type": "written",
+          "body": "Calculer f(-2) si f(x) = 3x + 4.",
+          "modelAnswer": "f(-2) = 3(-2) + 4 = -2.",
+          "explain": "On remplace x par -2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x2q8",
+          "type": "written",
+          "body": "Expliquer la différence entre domaine et ensemble image.",
+          "modelAnswer": "Le domaine contient les valeurs de départ, l'ensemble image contient les résultats.",
+          "explain": "Départs et résultats.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mtf-x3-e552",
+      "lessonId": "eg-les-mtf-x3",
+      "topicId": "eg-top-g10-mf-sim",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Rapport de similitude et aire des polygones semblables",
+      "questions": [
+        {
+          "id": "e552-mtf-x3q1",
+          "type": "mcq",
+          "body": "Deux polygones semblables ont un rapport k = 3. Le rapport de leurs aires est :",
+          "choices": [
+            "6",
+            "27",
+            "3",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "Le rapport des aires est k au carré, soit 9.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x3q2",
+          "type": "mcq",
+          "body": "Un triangle a une aire de 4 cm2. Un triangle semblable a k = 2. Son aire est :",
+          "choices": [
+            "16 cm2",
+            "8 cm2",
+            "6 cm2",
+            "2 cm2"
+          ],
+          "answer": 0,
+          "explain": "4 x 2 au carré = 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x3q3",
+          "type": "mcq",
+          "body": "Deux polygones semblables ont des périmètres 10 et 30. Le rapport est :",
+          "choices": [
+            "20",
+            "3",
+            "1/3",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "30 / 10 = 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x3q4",
+          "type": "mcq",
+          "body": "Dans des polygones semblables, qu'est-ce qui reste égal ?",
+          "choices": [
+            "les côtés",
+            "les périmètres",
+            "les aires",
+            "les angles correspondants"
+          ],
+          "answer": 3,
+          "explain": "Les angles restent égaux.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x3q5",
+          "type": "tf",
+          "body": "Dans des polygones semblables, le rapport des aires est égal au rapport des côtés.",
+          "answer": false,
+          "explain": "Il est égal au carré du rapport des côtés.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x3q6",
+          "type": "tf",
+          "body": "Des polygones semblables ont des angles correspondants égaux.",
+          "answer": true,
+          "explain": "Cela fait partie de la définition.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x3q7",
+          "type": "written",
+          "body": "Deux rectangles semblables ont k = 2. Le petit a une aire de 6. Calculer l'aire du grand.",
+          "modelAnswer": "6 x 4 = 24 unités d'aire, car l'aire est multipliée par k au carré.",
+          "explain": "k au carré vaut 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x3q8",
+          "type": "written",
+          "body": "Pourquoi le rapport des aires n'est-il pas égal à k ?",
+          "modelAnswer": "L'aire a deux dimensions, donc la longueur et la largeur sont multipliées par k, ce qui donne k au carré.",
+          "explain": "Deux dimensions.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mtf-x4-e552",
+      "lessonId": "eg-les-mtf-x4",
+      "topicId": "eg-top-g10-mf-trig",
+      "subjectId": "eg-subj-g10-math-fr",
+      "title": "اختبار: Rapports trigonométriques des angles remarquables",
+      "questions": [
+        {
+          "id": "e552-mtf-x4q1",
+          "type": "mcq",
+          "body": "sin 30 vaut :",
+          "choices": [
+            "1",
+            "1/2",
+            "racine de 3 sur 2",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "C'est une valeur remarquable.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x4q2",
+          "type": "mcq",
+          "body": "tan 45 vaut :",
+          "choices": [
+            "0",
+            "1",
+            "1/2",
+            "racine de 3"
+          ],
+          "answer": 1,
+          "explain": "Opposé et adjacent sont égaux.",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x4q3",
+          "type": "mcq",
+          "body": "cos 60 vaut :",
+          "choices": [
+            "racine de 2",
+            "1",
+            "racine de 3 sur 2",
+            "1/2"
+          ],
+          "answer": 3,
+          "explain": "cos 60 = sin 30.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x4q4",
+          "type": "mcq",
+          "body": "Dans un triangle rectangle, l'hypoténuse mesure 12 et un angle vaut 30. Le côté opposé à cet angle mesure :",
+          "choices": [
+            "4",
+            "6",
+            "12",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "12 x sin 30 = 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x4q5",
+          "type": "tf",
+          "body": "sin 30 = cos 60.",
+          "answer": true,
+          "explain": "sin x = cos (90 - x).",
+          "difficulty": 1
+        },
+        {
+          "id": "e552-mtf-x4q6",
+          "type": "tf",
+          "body": "tan 45 = 0.",
+          "answer": false,
+          "explain": "tan 45 vaut 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x4q7",
+          "type": "written",
+          "body": "Dans un triangle rectangle, les côtés opposé et adjacent mesurent 5. Trouver l'angle.",
+          "modelAnswer": "tan = 5/5 = 1, donc l'angle vaut 45 degrés.",
+          "explain": "tan 45 = 1 (comme dans le texte de la leçon).",
+          "difficulty": 2
+        },
+        {
+          "id": "e552-mtf-x4q8",
+          "type": "written",
+          "body": "Expliquer pourquoi sin 40 = cos 50.",
+          "modelAnswer": "Les angles sont complémentaires et sin x = cos (90 - x), donc sin 40 = cos 50.",
+          "explain": "Angles complémentaires.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

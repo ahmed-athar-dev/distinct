@@ -58342,6 +58342,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mtf-x1",
+                      "title": "Le théorème de la droite des milieux",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Dans un triangle, la droite qui passe par les milieux de deux côtés est parallèle au troisième côté, et le segment qui joint ces milieux mesure la moitié du troisième côté. Par exemple, dans le triangle ABC, si D est le milieu de AB et E le milieu de AC, alors DE est parallèle à BC et DE = BC / 2. Si BC = 14 cm, alors DE = 7 cm.",
+                      "points": [
+                        "Le segment des milieux est parallèle au troisième côté.",
+                        "Sa longueur est la moitié du troisième côté.",
+                        "On l'utilise pour trouver des longueurs."
+                      ],
+                      "terms": [
+                        {
+                          "t": "milieu",
+                          "d": "point qui partage un segment en deux parties égales"
+                        },
+                        {
+                          "t": "parallèle",
+                          "d": "qui ne se coupent jamais"
+                        },
+                        {
+                          "t": "rapport",
+                          "d": "comparaison de deux longueurs"
+                        }
+                      ],
+                      "examples": [
+                        "Dans ABC, D et E sont les milieux de AB et AC. Si BC = 20 cm, alors DE = 10 cm."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -58691,6 +58724,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mtf-x2",
+                      "title": "Calculer l'image d'un nombre et trouver l'ensemble image",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Une fonction associe à chaque nombre de départ un seul résultat. Pour calculer l'image de 4 par f(x) = 2x + 3, on remplace x par 4 : f(4) = 2(4) + 3 = 11. L'ensemble de départ est le domaine et l'ensemble des résultats est l'ensemble image. Si le domaine est {1, 2, 3}, les images sont 5, 7 et 9.",
+                      "points": [
+                        "On remplace x par la valeur donnée.",
+                        "Le domaine contient les départs.",
+                        "Chaque départ a une seule image."
+                      ],
+                      "terms": [
+                        {
+                          "t": "fonction",
+                          "d": "règle qui donne un seul résultat par valeur"
+                        },
+                        {
+                          "t": "domaine",
+                          "d": "ensemble des valeurs de départ"
+                        },
+                        {
+                          "t": "image",
+                          "d": "résultat obtenu par la fonction"
+                        }
+                      ],
+                      "examples": [
+                        "Si f(x) = 3x - 1, alors f(2) = 5."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -58806,6 +58872,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mtf-x3",
+                      "title": "Rapport de similitude et aire des polygones semblables",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Deux polygones sont semblables si leurs angles sont égaux et si leurs côtés correspondants sont proportionnels. Le rapport des côtés correspondants est le rapport de similitude k. Le rapport des périmètres est k, mais le rapport des aires est k au carré. Si k = 3, la grande aire vaut 9 fois la petite. Un triangle d'aire 4 cm2 et k = 2 donne un triangle d'aire 16 cm2.",
+                      "points": [
+                        "Les côtés correspondants ont un rapport constant k.",
+                        "Le rapport des périmètres est k.",
+                        "Le rapport des aires est k au carré."
+                      ],
+                      "terms": [
+                        {
+                          "t": "rapport de similitude",
+                          "d": "rapport des côtés correspondants"
+                        },
+                        {
+                          "t": "semblables",
+                          "d": "de même forme mais pas forcément de même taille"
+                        },
+                        {
+                          "t": "correspondants",
+                          "d": "qui se correspondent"
+                        }
+                      ],
+                      "examples": [
+                        "Si k = 3 et la petite aire vaut 5, la grande aire vaut 45."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -58916,6 +59015,39 @@
                       ],
                       "examples": [
                         "A 50 m du minaret, l angle d elevation du sommet est 30 degres; la hauteur = 50 x tan(30) environ 28,9 m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-mtf-x4",
+                      "title": "Rapports trigonométriques des angles remarquables",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Dans un triangle rectangle, sin = côté opposé / hypoténuse, cos = côté adjacent / hypoténuse et tan = opposé / adjacent. Valeurs à retenir : sin 30 = 1/2, cos 60 = 1/2, tan 45 = 1, sin 45 = cos 45 = racine de 2 sur 2, sin 60 = cos 30 = racine de 3 sur 2. De plus sin x = cos (90 - x).",
+                      "points": [
+                        "sin, cos et tan sont des rapports de côtés.",
+                        "Retenir sin 30 = 1/2 et tan 45 = 1.",
+                        "sin x = cos (90 - x)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "sinus",
+                          "d": "opposé sur hypoténuse"
+                        },
+                        {
+                          "t": "cosinus",
+                          "d": "adjacent sur hypoténuse"
+                        },
+                        {
+                          "t": "tangente",
+                          "d": "opposé sur adjacent"
+                        }
+                      ],
+                      "examples": [
+                        "Dans un triangle rectangle d'hypoténuse 10 et d'angle 30, le côté opposé mesure 5."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
