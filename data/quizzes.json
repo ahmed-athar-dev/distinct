@@ -633553,6 +633553,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-bst3-avg",
+      "lessonId": "les-bst3-avg",
+      "topicId": "top-ds-boostx-adv2",
+      "subjectId": "subj-ds-boostx",
+      "title": "اختبار: الدمج بالمتوسط: تعمق",
+      "questions": [
+        {
+          "id": "bst3946-avg-1",
+          "type": "mcq",
+          "body": "10 و12 و14:",
+          "choices": [
+            "12",
+            "36",
+            "10",
+            "14"
+          ],
+          "answer": 0,
+          "explain": "36÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-avg-2",
+          "type": "mcq",
+          "body": "8 و12:",
+          "choices": [
+            "20",
+            "10",
+            "8",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "20÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-avg-3",
+          "type": "mcq",
+          "body": "10 و20 و30 و40:",
+          "choices": [
+            "100",
+            "20",
+            "25",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "100÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-avg-4",
+          "type": "mcq",
+          "body": "التوقع المدمج =",
+          "choices": [
+            "أعلى توقع",
+            "أدنى توقع",
+            "العدد ÷ المجموع",
+            "مجموع التوقعات ÷ عددها"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-avg-5",
+          "type": "mcq",
+          "body": "5 و10 و15 متوسطها:",
+          "choices": [
+            "10",
+            "30",
+            "15",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "30÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-avg-6",
+          "type": "tf",
+          "body": "المدمج = المجموع ÷ العدد.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-avg-7",
+          "type": "tf",
+          "body": "36÷3 تساوي 36.",
+          "answer": false,
+          "explain": "12. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-avg-8",
+          "type": "tf",
+          "body": "20÷2 تساوي 10.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-avg-9",
+          "type": "tf",
+          "body": "100÷4 تساوي 100.",
+          "answer": false,
+          "explain": "25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-bst3-wavg",
+      "lessonId": "les-bst3-wavg",
+      "topicId": "top-ds-boostx-adv2",
+      "subjectId": "subj-ds-boostx",
+      "title": "اختبار: الدمج بالمتوسط الموزون",
+      "questions": [
+        {
+          "id": "bst3946-wavg-1",
+          "type": "mcq",
+          "body": "8×1 + 16×3 على 4:",
+          "choices": [
+            "12",
+            "14",
+            "56",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "56÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-wavg-2",
+          "type": "mcq",
+          "body": "6×1 + 14×3 على 4:",
+          "choices": [
+            "48",
+            "10",
+            "12",
+            "14"
+          ],
+          "answer": 2,
+          "explain": "48÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-wavg-3",
+          "type": "mcq",
+          "body": "10×1 + 30×3 على 4:",
+          "choices": [
+            "100",
+            "20",
+            "30",
+            "25"
+          ],
+          "answer": 3,
+          "explain": "100÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-wavg-4",
+          "type": "mcq",
+          "body": "المدمج الموزون =",
+          "choices": [
+            "مج (توقع × وزن) ÷ مج الأوزان",
+            "متوسط بسيط دائما",
+            "أعلى توقع فقط",
+            "مجموع الأوزان فقط"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-wavg-5",
+          "type": "mcq",
+          "body": "النموذج الأعلى وزنا يسحب المدمج نحوه:",
+          "choices": [
+            "لا",
+            "نعم",
+            "يعكسه",
+            "لا علاقة"
+          ],
+          "answer": 1,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-wavg-6",
+          "type": "tf",
+          "body": "الموزون = مج (توقع × وزن) ÷ مج الأوزان.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-wavg-7",
+          "type": "tf",
+          "body": "56÷4 تساوي 56.",
+          "answer": false,
+          "explain": "14. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-wavg-8",
+          "type": "tf",
+          "body": "48÷4 تساوي 12.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-wavg-9",
+          "type": "tf",
+          "body": "100÷4 تساوي 30.",
+          "answer": false,
+          "explain": "25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-bst3-err",
+      "lessonId": "les-bst3-err",
+      "topicId": "top-ds-boostx-adv2",
+      "subjectId": "subj-ds-boostx",
+      "title": "اختبار: خطأ المدمج مقابل المفرد: تعمق",
+      "questions": [
+        {
+          "id": "bst3946-err-1",
+          "type": "mcq",
+          "body": "حقيقي 10 ومدمج 11 خطؤه:",
+          "choices": [
+            "21",
+            "11",
+            "1",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "|10−11|. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-err-2",
+          "type": "mcq",
+          "body": "حقيقي 20 ومدمج 20 خطؤه:",
+          "choices": [
+            "20",
+            "40",
+            "2",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "|20−20|. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-err-3",
+          "type": "mcq",
+          "body": "حقيقي 5 ومدمج 6 خطؤه:",
+          "choices": [
+            "1",
+            "11",
+            "6",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "|5−6|. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-err-4",
+          "type": "mcq",
+          "body": "الخطأ =",
+          "choices": [
+            "التوقع فقط",
+            "|الحقيقي − التوقع|",
+            "الحقيقي + التوقع",
+            "الحقيقي × التوقع"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-err-5",
+          "type": "mcq",
+          "body": "خطأ المدمج أقل من المفردين:",
+          "choices": [
+            "مستحيل",
+            "دائما صفر",
+            "ممكن",
+            "غير معرف"
+          ],
+          "answer": 2,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-err-6",
+          "type": "tf",
+          "body": "الخطأ = |الحقيقي − التوقع|.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-err-7",
+          "type": "tf",
+          "body": "|10−11| تساوي 21.",
+          "answer": false,
+          "explain": "1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-err-8",
+          "type": "tf",
+          "body": "|20−20| تساوي 0.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-err-9",
+          "type": "tf",
+          "body": "|5−6| تساوي 11.",
+          "answer": false,
+          "explain": "1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-bst3-cmp",
+      "lessonId": "les-bst3-cmp",
+      "topicId": "top-ds-boostx-adv2",
+      "subjectId": "subj-ds-boostx",
+      "title": "اختبار: متى يساوي المدمج ومتى يتفوق",
+      "questions": [
+        {
+          "id": "bst3946-cmp-1",
+          "type": "mcq",
+          "body": "2+4:",
+          "choices": [
+            "2",
+            "8",
+            "4",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-cmp-2",
+          "type": "mcq",
+          "body": "4−2:",
+          "choices": [
+            "2",
+            "6",
+            "8",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-cmp-3",
+          "type": "mcq",
+          "body": "مدمج 20 لحقيقي 20 مقابل خطأين 2 و2:",
+          "choices": [
+            "يساويهما فقط",
+            "أقل منهما",
+            "أعلى منهما",
+            "لا يقارن"
+          ],
+          "answer": 1,
+          "explain": "0<2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-cmp-4",
+          "type": "mcq",
+          "body": "مدمج 11 لحقيقي 10 مقابل 2 و4:",
+          "choices": [
+            "أعلى منهما",
+            "يساوي 4",
+            "أقل منهما",
+            "لا يقارن"
+          ],
+          "answer": 2,
+          "explain": "1 أصغر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-cmp-5",
+          "type": "mcq",
+          "body": "الدمج يخفف التذبذب:",
+          "choices": [
+            "أبدا",
+            "دائما يضاعفه",
+            "يمنعه كليا",
+            "غالبا"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-cmp-6",
+          "type": "tf",
+          "body": "الدمج يخفف التذبذب غالبا.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-cmp-7",
+          "type": "tf",
+          "body": "2+4 تساوي 8.",
+          "answer": false,
+          "explain": "6. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-cmp-8",
+          "type": "tf",
+          "body": "خطأ 0 أقل من 2.",
+          "answer": true,
+          "explain": "مقارنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-cmp-9",
+          "type": "tf",
+          "body": "4−2 تساوي 6.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-bst3-lim",
+      "lessonId": "les-bst3-lim",
+      "topicId": "top-ds-boostx-adv2",
+      "subjectId": "subj-ds-boostx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "bst3946-lim-1",
+          "type": "mcq",
+          "body": "12+10:",
+          "choices": [
+            "22",
+            "2",
+            "120",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-lim-2",
+          "type": "mcq",
+          "body": "12−10:",
+          "choices": [
+            "22",
+            "2",
+            "120",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-lim-3",
+          "type": "mcq",
+          "body": "الدرس قرار اعتماد نموذج:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-lim-4",
+          "type": "mcq",
+          "body": "قرارات النماذج الفعلية تعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وبيانات حقيقية"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لنموذج حقيقي"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس قرار اعتماد نموذج.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-lim-7",
+          "type": "tf",
+          "body": "12+10 تساوي 120.",
+          "answer": false,
+          "explain": "22. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-lim-8",
+          "type": "tf",
+          "body": "القرارات الفعلية لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "bst3946-lim-9",
+          "type": "tf",
+          "body": "12−10 تساوي 22.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
