@@ -421369,6 +421369,782 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-mn-x1-e556",
+      "lessonId": "eg-les-mn-x1",
+      "topicId": "eg-top-g11-mn-u1",
+      "subjectId": "eg-subj-g11-pmath-en",
+      "title": "اختبار: Domain, even functions and odd functions",
+      "questions": [
+        {
+          "id": "e556-mn-x1q1",
+          "type": "mcq",
+          "body": "The domain of f(x) = 1/(x - 2) is:",
+          "choices": [
+            "all real numbers except 2",
+            "x greater than 2 only",
+            "x equal to 2 only",
+            "all real numbers"
+          ],
+          "answer": 0,
+          "explain": "x = 2 makes the denominator zero.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x1q2",
+          "type": "mcq",
+          "body": "The domain of f(x) = square root of (x - 3) is:",
+          "choices": [
+            "all real numbers",
+            "x is at least 0",
+            "x is at most 3",
+            "x is at least 3"
+          ],
+          "answer": 3,
+          "explain": "The expression under the root must be 0 or more.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x1q3",
+          "type": "mcq",
+          "body": "Which function is even?",
+          "choices": [
+            "f(x) = x + 1",
+            "f(x) = x cubed",
+            "f(x) = x squared",
+            "f(x) = 2x"
+          ],
+          "answer": 2,
+          "explain": "(-x) squared = x squared.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x1q4",
+          "type": "mcq",
+          "body": "Which function is odd?",
+          "choices": [
+            "f(x) = 5",
+            "f(x) = x squared",
+            "f(x) = x squared + 1",
+            "f(x) = x cubed"
+          ],
+          "answer": 3,
+          "explain": "(-x) cubed = -(x cubed).",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x1q5",
+          "type": "tf",
+          "body": "The graph of an even function is symmetric about the y-axis.",
+          "answer": true,
+          "explain": "This follows from f(-x) = f(x).",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x1q6",
+          "type": "tf",
+          "body": "Every function is either even or odd.",
+          "answer": false,
+          "explain": "For example f(x) = x + 1 is neither.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x1q7",
+          "type": "written",
+          "body": "Find the domain of f(x) = square root of (x + 5).",
+          "modelAnswer": "x + 5 must be at least 0, so the domain is x at least -5.",
+          "explain": "Under the root, 0 or more.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x1q8",
+          "type": "written",
+          "body": "Show that f(x) = x to the fourth power is even.",
+          "modelAnswer": "f(-x) = (-x) to the fourth = x to the fourth = f(x), so f is even.",
+          "explain": "Test f(-x) (as shown in the lesson text).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mn-x2-e556",
+      "lessonId": "eg-les-mn-x2",
+      "topicId": "eg-top-g11-mn-u2",
+      "subjectId": "eg-subj-g11-pmath-en",
+      "title": "اختبار: Laws of logarithms and exponents",
+      "questions": [
+        {
+          "id": "e556-mn-x2q1",
+          "type": "mcq",
+          "body": "log base 2 of 8 equals:",
+          "choices": [
+            "3",
+            "2",
+            "8",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "2 cubed = 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x2q2",
+          "type": "mcq",
+          "body": "log base 10 of 1000 equals:",
+          "choices": [
+            "2",
+            "3",
+            "100",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "10 cubed = 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x2q3",
+          "type": "mcq",
+          "body": "log 4 + log 25 (base 10) equals:",
+          "choices": [
+            "1",
+            "2",
+            "29",
+            "100"
+          ],
+          "answer": 1,
+          "explain": "log(4 x 25) = log 100 = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x2q4",
+          "type": "mcq",
+          "body": "2 cubed times 2 to the fourth equals:",
+          "choices": [
+            "2 to the first",
+            "2 to the twelfth",
+            "4 to the seventh",
+            "2 to the seventh"
+          ],
+          "answer": 3,
+          "explain": "Add the exponents: 3 + 4 = 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x2q5",
+          "type": "tf",
+          "body": "log(xy) = log x + log y.",
+          "answer": true,
+          "explain": "This is the product law.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x2q6",
+          "type": "tf",
+          "body": "log(a + b) = log a + log b.",
+          "answer": false,
+          "explain": "The law applies to products, not to sums.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x2q7",
+          "type": "written",
+          "body": "Solve 2 to the power x = 32.",
+          "modelAnswer": "32 = 2 to the fifth, so x = 5.",
+          "explain": "Write 32 as a power of 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x2q8",
+          "type": "written",
+          "body": "Explain why log 1 = 0 in any base.",
+          "modelAnswer": "Any base raised to the power 0 equals 1, so the logarithm of 1 is 0.",
+          "explain": "a to the 0 is 1.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mn-x3-e556",
+      "lessonId": "eg-les-mn-x3",
+      "topicId": "eg-top-g11-mn-u3",
+      "subjectId": "eg-subj-g11-pmath-en",
+      "title": "اختبار: Evaluating limits by substitution and factoring",
+      "questions": [
+        {
+          "id": "e556-mn-x3q1",
+          "type": "mcq",
+          "body": "The limit of (2x + 1) as x approaches 3 is:",
+          "choices": [
+            "3",
+            "7",
+            "1",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "Substitute x = 3: 2(3) + 1 = 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x3q2",
+          "type": "mcq",
+          "body": "The limit of (x squared - 4)/(x - 2) as x approaches 2 is:",
+          "choices": [
+            "4",
+            "2",
+            "0",
+            "does not exist"
+          ],
+          "answer": 0,
+          "explain": "Factor and cancel, leaving x + 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x3q3",
+          "type": "mcq",
+          "body": "The limit of (x squared + x) as x approaches 1 is:",
+          "choices": [
+            "3",
+            "0",
+            "2",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "1 + 1 = 2 (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x3q4",
+          "type": "mcq",
+          "body": "When substitution gives 0/0, you should:",
+          "choices": [
+            "factor and simplify",
+            "say the limit is 1",
+            "stop",
+            "say the limit is 0"
+          ],
+          "answer": 0,
+          "explain": "0/0 means more work is needed.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x3q5",
+          "type": "tf",
+          "body": "The limit of a polynomial can be found by direct substitution.",
+          "answer": true,
+          "explain": "Polynomials are continuous.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x3q6",
+          "type": "tf",
+          "body": "The limit at x = a always equals f(a).",
+          "answer": false,
+          "explain": "The function may be undefined at a.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x3q7",
+          "type": "written",
+          "body": "Find the limit of (x squared - 25)/(x - 5) as x approaches 5.",
+          "modelAnswer": "Factor as (x - 5)(x + 5), cancel, and get 5 + 5 = 10.",
+          "explain": "Cancel x - 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x3q8",
+          "type": "written",
+          "body": "Explain why we can cancel (x - 2) when finding the limit at x = 2.",
+          "modelAnswer": "The limit looks at x near 2 but not equal to 2, so x - 2 is not zero and can be cancelled.",
+          "explain": "x is not 2 (as shown in the lesson text).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mn-x4-e556",
+      "lessonId": "eg-les-mn-x4",
+      "topicId": "eg-top-g11-mn-u4",
+      "subjectId": "eg-subj-g11-pmath-en",
+      "title": "اختبار: Using the sine rule and the cosine rule",
+      "questions": [
+        {
+          "id": "e556-mn-x4q1",
+          "type": "mcq",
+          "body": "In a triangle a = 6, A = 30 degrees, B = 90 degrees. Side b equals:",
+          "choices": [
+            "12",
+            "3",
+            "18",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "b = 6 x sin 90 / sin 30 = 6 / 0.5 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x4q2",
+          "type": "mcq",
+          "body": "With b = 5, c = 8 and A = 60 degrees, side a equals:",
+          "choices": [
+            "13",
+            "3",
+            "49",
+            "7"
+          ],
+          "answer": 3,
+          "explain": "a squared = 25 + 64 - 40 = 49.",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x4q3",
+          "type": "mcq",
+          "body": "With b = 3, c = 4 and A = 90 degrees, side a equals:",
+          "choices": [
+            "7",
+            "1",
+            "5",
+            "25"
+          ],
+          "answer": 2,
+          "explain": "cos 90 = 0, so a squared = 25.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x4q4",
+          "type": "mcq",
+          "body": "Two sides and the included angle are known. Which rule finds the third side?",
+          "choices": [
+            "the sine rule only",
+            "Thales's theorem",
+            "the cosine rule",
+            "none"
+          ],
+          "answer": 2,
+          "explain": "The cosine rule fits this data.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x4q5",
+          "type": "tf",
+          "body": "When A = 90 degrees, the cosine rule becomes the Pythagorean theorem.",
+          "answer": true,
+          "explain": "cos 90 = 0 (as shown in the lesson text).",
+          "difficulty": 1
+        },
+        {
+          "id": "e556-mn-x4q6",
+          "type": "tf",
+          "body": "The sine rule says a / sin A = b / cos B.",
+          "answer": false,
+          "explain": "It uses sin B, not cos B.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x4q7",
+          "type": "written",
+          "body": "In a triangle, a = 10, A = 30 degrees and B = 30 degrees. Find b.",
+          "modelAnswer": "The angles are equal so the opposite sides are equal and b = 10.",
+          "explain": "Equal angles, equal sides.",
+          "difficulty": 2
+        },
+        {
+          "id": "e556-mn-x4q8",
+          "type": "written",
+          "body": "Explain when you would choose the sine rule instead of the cosine rule.",
+          "modelAnswer": "Use the sine rule when you know a side and its opposite angle, plus one more angle or side.",
+          "explain": "Matching pair.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mr-x1-e557",
+      "lessonId": "eg-les-mr-x1",
+      "topicId": "eg-top-g11-mr-u1",
+      "subjectId": "eg-subj-g11-pmath-fr",
+      "title": "اختبار: Domaine, fonctions paires et impaires",
+      "questions": [
+        {
+          "id": "e557-mr-x1q1",
+          "type": "mcq",
+          "body": "Le domaine de f(x) = 1/(x - 2) est :",
+          "choices": [
+            "x supérieur à 2 seulement",
+            "tous les réels",
+            "tous les réels sauf 2",
+            "x égal à 2 seulement"
+          ],
+          "answer": 2,
+          "explain": "x = 2 annule le dénominateur.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x1q2",
+          "type": "mcq",
+          "body": "Le domaine de f(x) = racine de (x - 3) est :",
+          "choices": [
+            "tous les réels",
+            "x inférieur ou égal à 3",
+            "x supérieur ou égal à 0",
+            "x supérieur ou égal à 3"
+          ],
+          "answer": 3,
+          "explain": "L'expression sous la racine doit être positive ou nulle.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x1q3",
+          "type": "mcq",
+          "body": "Quelle fonction est paire ?",
+          "choices": [
+            "f(x) = x + 1",
+            "f(x) = x au cube",
+            "f(x) = x au carré",
+            "f(x) = 2x"
+          ],
+          "answer": 2,
+          "explain": "(-x) au carré = x au carré.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x1q4",
+          "type": "mcq",
+          "body": "Quelle fonction est impaire ?",
+          "choices": [
+            "f(x) = x au carré",
+            "f(x) = x au cube",
+            "f(x) = x au carré + 1",
+            "f(x) = 5"
+          ],
+          "answer": 1,
+          "explain": "(-x) au cube = -(x au cube).",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x1q5",
+          "type": "tf",
+          "body": "Le graphique d'une fonction paire est symétrique par rapport à l'axe des ordonnées.",
+          "answer": true,
+          "explain": "Cela découle de f(-x) = f(x).",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x1q6",
+          "type": "tf",
+          "body": "Toute fonction est soit paire, soit impaire.",
+          "answer": false,
+          "explain": "Par exemple f(x) = x + 1 n'est ni l'une ni l'autre.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x1q7",
+          "type": "written",
+          "body": "Trouver le domaine de f(x) = racine de (x + 5).",
+          "modelAnswer": "x + 5 doit être positif ou nul, donc le domaine est x supérieur ou égal à -5.",
+          "explain": "Sous la racine, 0 ou plus.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x1q8",
+          "type": "written",
+          "body": "Montrer que f(x) = x puissance 4 est paire.",
+          "modelAnswer": "f(-x) = (-x) puissance 4 = x puissance 4 = f(x), donc f est paire.",
+          "explain": "On teste f(-x).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mr-x2-e557",
+      "lessonId": "eg-les-mr-x2",
+      "topicId": "eg-top-g11-mr-u2",
+      "subjectId": "eg-subj-g11-pmath-fr",
+      "title": "اختبار: Lois des logarithmes et des exposants",
+      "questions": [
+        {
+          "id": "e557-mr-x2q1",
+          "type": "mcq",
+          "body": "log base 2 de 8 vaut :",
+          "choices": [
+            "2",
+            "8",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "2 au cube = 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x2q2",
+          "type": "mcq",
+          "body": "log base 10 de 1000 vaut :",
+          "choices": [
+            "100",
+            "3",
+            "2",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "10 au cube = 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x2q3",
+          "type": "mcq",
+          "body": "log 4 + log 25 (base 10) vaut :",
+          "choices": [
+            "2",
+            "100",
+            "29",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "log(4 x 25) = log 100 = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x2q4",
+          "type": "mcq",
+          "body": "2 au cube fois 2 puissance 4 égale :",
+          "choices": [
+            "2 puissance 7",
+            "4 puissance 7",
+            "2 puissance 12",
+            "2 puissance 1"
+          ],
+          "answer": 0,
+          "explain": "On additionne les exposants : 3 + 4 = 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x2q5",
+          "type": "tf",
+          "body": "log(xy) = log x + log y.",
+          "answer": true,
+          "explain": "C'est la loi du produit.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x2q6",
+          "type": "tf",
+          "body": "log(a + b) = log a + log b.",
+          "answer": false,
+          "explain": "La loi s'applique aux produits, pas aux sommes.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x2q7",
+          "type": "written",
+          "body": "Résoudre 2 puissance x = 32.",
+          "modelAnswer": "32 = 2 puissance 5, donc x = 5.",
+          "explain": "On écrit 32 comme puissance de 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x2q8",
+          "type": "written",
+          "body": "Expliquer pourquoi log 1 = 0 dans toute base.",
+          "modelAnswer": "Toute base élevée à la puissance 0 vaut 1, donc le logarithme de 1 est 0.",
+          "explain": "a puissance 0 vaut 1.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mr-x3-e557",
+      "lessonId": "eg-les-mr-x3",
+      "topicId": "eg-top-g11-mr-u3",
+      "subjectId": "eg-subj-g11-pmath-fr",
+      "title": "اختبار: Calculer des limites par substitution et factorisation",
+      "questions": [
+        {
+          "id": "e557-mr-x3q1",
+          "type": "mcq",
+          "body": "La limite de (2x + 1) quand x tend vers 3 est :",
+          "choices": [
+            "3",
+            "7",
+            "1",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "On remplace x par 3 : 2(3) + 1 = 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x3q2",
+          "type": "mcq",
+          "body": "La limite de (x au carré - 4)/(x - 2) quand x tend vers 2 est :",
+          "choices": [
+            "2",
+            "0",
+            "n'existe pas",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "On factorise et on simplifie : x + 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x3q3",
+          "type": "mcq",
+          "body": "La limite de (x au carré + x) quand x tend vers 1 est :",
+          "choices": [
+            "3",
+            "1",
+            "0",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "1 + 1 = 2 (comme dans le texte de la leçon).",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x3q4",
+          "type": "mcq",
+          "body": "Quand la substitution donne 0/0, il faut :",
+          "choices": [
+            "factoriser et simplifier",
+            "dire que la limite est 0",
+            "dire que la limite est 1",
+            "s'arrêter"
+          ],
+          "answer": 0,
+          "explain": "0/0 demande un travail de plus.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x3q5",
+          "type": "tf",
+          "body": "La limite d'un polynôme se trouve par substitution directe.",
+          "answer": true,
+          "explain": "Les polynômes sont continus.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x3q6",
+          "type": "tf",
+          "body": "La limite en a est toujours égale à f(a).",
+          "answer": false,
+          "explain": "La fonction peut ne pas être définie en a.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x3q7",
+          "type": "written",
+          "body": "Trouver la limite de (x au carré - 25)/(x - 5) quand x tend vers 5.",
+          "modelAnswer": "On factorise (x - 5)(x + 5), on simplifie et on obtient 5 + 5 = 10.",
+          "explain": "On simplifie par x - 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x3q8",
+          "type": "written",
+          "body": "Pourquoi peut-on simplifier par (x - 2) pour la limite en 2 ?",
+          "modelAnswer": "La limite regarde x proche de 2 mais différent de 2, donc x - 2 n'est pas nul.",
+          "explain": "x n'est pas égal à 2.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mr-x4-e557",
+      "lessonId": "eg-les-mr-x4",
+      "topicId": "eg-top-g11-mr-u4",
+      "subjectId": "eg-subj-g11-pmath-fr",
+      "title": "اختبار: Utiliser la loi des sinus et la loi des cosinus",
+      "questions": [
+        {
+          "id": "e557-mr-x4q1",
+          "type": "mcq",
+          "body": "Dans un triangle a = 6, A = 30 degrés, B = 90 degrés. Le côté b vaut :",
+          "choices": [
+            "6",
+            "12",
+            "3",
+            "18"
+          ],
+          "answer": 1,
+          "explain": "b = 6 x sin 90 / sin 30 = 6 / 0,5 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x4q2",
+          "type": "mcq",
+          "body": "Avec b = 5, c = 8 et A = 60 degrés, le côté a vaut :",
+          "choices": [
+            "49",
+            "13",
+            "3",
+            "7"
+          ],
+          "answer": 3,
+          "explain": "a au carré = 25 + 64 - 40 = 49.",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x4q3",
+          "type": "mcq",
+          "body": "Avec b = 3, c = 4 et A = 90 degrés, le côté a vaut :",
+          "choices": [
+            "7",
+            "1",
+            "25",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "cos 90 = 0, donc a au carré = 25.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x4q4",
+          "type": "mcq",
+          "body": "On connaît deux côtés et l'angle compris. Quelle loi donne le troisième côté ?",
+          "choices": [
+            "la loi des sinus seulement",
+            "aucune",
+            "la loi des cosinus",
+            "le théorème de Thalès"
+          ],
+          "answer": 2,
+          "explain": "La loi des cosinus convient à ces données.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x4q5",
+          "type": "tf",
+          "body": "Quand A = 90 degrés, la loi des cosinus devient le théorème de Pythagore.",
+          "answer": true,
+          "explain": "cos 90 = 0 (comme dans le texte de la leçon).",
+          "difficulty": 1
+        },
+        {
+          "id": "e557-mr-x4q6",
+          "type": "tf",
+          "body": "La loi des sinus dit que a / sin A = b / cos B.",
+          "answer": false,
+          "explain": "Elle utilise sin B et non cos B.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x4q7",
+          "type": "written",
+          "body": "Dans un triangle, a = 10, A = 30 degrés et B = 30 degrés. Trouver b.",
+          "modelAnswer": "Les angles sont égaux donc les côtés opposés sont égaux et b = 10.",
+          "explain": "Angles égaux, côtés égaux.",
+          "difficulty": 2
+        },
+        {
+          "id": "e557-mr-x4q8",
+          "type": "written",
+          "body": "Expliquer quand choisir la loi des sinus plutôt que la loi des cosinus.",
+          "modelAnswer": "On utilise la loi des sinus quand on connaît un côté et son angle opposé, plus un autre angle ou côté.",
+          "explain": "Couple côté-angle.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

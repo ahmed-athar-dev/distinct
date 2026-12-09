@@ -78115,6 +78115,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mn-x1",
+                      "title": "Domain, even functions and odd functions",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The domain of a function is the set of x values for which it is defined. For f(x) = 1/(x - 2), x cannot be 2 because division by zero is undefined, so the domain is all real numbers except 2. For f(x) = square root of (x - 3), the expression under the root must be at least 0, so x is at least 3. A function is even if f(-x) = f(x), such as x squared, and its graph is symmetric about the y-axis. It is odd if f(-x) = -f(x), such as x cubed, and its graph is symmetric about the origin.",
+                      "points": [
+                        "Avoid division by zero and negative roots.",
+                        "Even: f(-x) = f(x).",
+                        "Odd: f(-x) = -f(x)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "domain",
+                          "d": "the set of allowed inputs"
+                        },
+                        {
+                          "t": "even function",
+                          "d": "a function with f(-x) = f(x)"
+                        },
+                        {
+                          "t": "odd function",
+                          "d": "a function with f(-x) = -f(x)"
+                        }
+                      ],
+                      "examples": [
+                        "For f(x) = x cubed, f(-2) = -8 = -f(2), so f is odd."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -78225,6 +78258,39 @@
                       ],
                       "examples": [
                         "2^x = 10 gives x = log(10)/log(2) about 3.32; the logarithm turns the unknown exponent into ordinary arithmetic."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-mn-x2",
+                      "title": "Laws of logarithms and exponents",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "A logarithm answers the question: to what power must the base be raised? So log base 2 of 8 is 3 because 2 cubed is 8. The main laws are: log(xy) = log x + log y, log(x/y) = log x - log y, and log(x to the n) = n log x. For exponents, a to the m times a to the n equals a to the (m + n). Example: log 4 + log 25 (base 10) = log 100 = 2.",
+                      "points": [
+                        "log base a of x is the power of a that gives x.",
+                        "log of a product is a sum of logs.",
+                        "a to the m times a to the n = a to the (m + n)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "logarithm",
+                          "d": "the power that gives a number from a base"
+                        },
+                        {
+                          "t": "base",
+                          "d": "the number being raised to a power"
+                        },
+                        {
+                          "t": "exponent",
+                          "d": "the power"
+                        }
+                      ],
+                      "examples": [
+                        "2 cubed times 2 to the fourth equals 2 to the seventh, which is 128."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -78345,6 +78411,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mn-x3",
+                      "title": "Evaluating limits by substitution and factoring",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The limit of f(x) as x approaches a is the value that f(x) gets close to. For a polynomial, the limit is found by direct substitution: the limit of (2x + 1) as x approaches 3 is 7. When substitution gives 0/0, factor and cancel. For (x squared - 4)/(x - 2), factor the top as (x - 2)(x + 2), cancel (x - 2) and the limit as x approaches 2 is 2 + 2 = 4.",
+                      "points": [
+                        "Try direct substitution first.",
+                        "If it gives 0/0, factor and cancel.",
+                        "A limit describes closeness, not always f(a)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "limit",
+                          "d": "the value a function approaches"
+                        },
+                        {
+                          "t": "substitution",
+                          "d": "replacing x by the number it approaches"
+                        },
+                        {
+                          "t": "factor",
+                          "d": "write as a product"
+                        }
+                      ],
+                      "examples": [
+                        "The limit of (x squared - 9)/(x - 3) as x approaches 3 is 6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -78455,6 +78554,39 @@
                       ],
                       "examples": [
                         "With b = 8, c = 5, A = 60 degrees: a^2 = 64 + 25 - 80 x 0.5 = 49, so a = 7."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-mn-x4",
+                      "title": "Using the sine rule and the cosine rule",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "In a triangle ABC with sides a, b, c opposite angles A, B, C, the sine rule is a / sin A = b / sin B = c / sin C. The cosine rule is a squared = b squared + c squared - 2bc cos A. Use the sine rule when you know a side and its opposite angle plus one more angle or side. Use the cosine rule for two sides and the included angle. Example: b = 5, c = 8, A = 60 degrees gives a squared = 25 + 64 - 40 = 49, so a = 7.",
+                      "points": [
+                        "Sine rule: a / sin A = b / sin B.",
+                        "Cosine rule: a squared = b squared + c squared - 2bc cos A.",
+                        "Choose the rule from the known data."
+                      ],
+                      "terms": [
+                        {
+                          "t": "sine rule",
+                          "d": "sides are proportional to the sines of opposite angles"
+                        },
+                        {
+                          "t": "cosine rule",
+                          "d": "a rule linking three sides and one angle"
+                        },
+                        {
+                          "t": "included angle",
+                          "d": "the angle between two given sides"
+                        }
+                      ],
+                      "examples": [
+                        "With b = 3, c = 4 and A = 90 degrees, a squared = 9 + 16 - 0 = 25, so a = 5."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -78584,6 +78716,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mr-x1",
+                      "title": "Domaine, fonctions paires et impaires",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le domaine d'une fonction est l'ensemble des valeurs de x pour lesquelles elle est définie. Pour f(x) = 1/(x - 2), x ne peut pas valoir 2 car on ne divise pas par zéro : le domaine est tous les réels sauf 2. Pour f(x) = racine de (x - 3), l'expression sous la racine doit être positive ou nulle, donc x est au moins 3. Une fonction est paire si f(-x) = f(x), comme x au carré, et son graphique est symétrique par rapport à l'axe des ordonnées. Elle est impaire si f(-x) = -f(x), comme x au cube, avec une symétrie par rapport à l'origine.",
+                      "points": [
+                        "Éviter la division par zéro et les racines de nombres négatifs.",
+                        "Paire : f(-x) = f(x).",
+                        "Impaire : f(-x) = -f(x)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "domaine",
+                          "d": "ensemble des valeurs permises"
+                        },
+                        {
+                          "t": "fonction paire",
+                          "d": "fonction avec f(-x) = f(x)"
+                        },
+                        {
+                          "t": "fonction impaire",
+                          "d": "fonction avec f(-x) = -f(x)"
+                        }
+                      ],
+                      "examples": [
+                        "Pour f(x) = x au cube, f(-2) = -8 = -f(2), donc f est impaire."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -78694,6 +78859,39 @@
                       ],
                       "examples": [
                         "2^x = 10 donne x = log(10)/log(2) environ 3.32 ; le logarithme transforme l'inconnue exposant en calcul ordinaire."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-mr-x2",
+                      "title": "Lois des logarithmes et des exposants",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Un logarithme répond à la question : à quelle puissance faut-il élever la base ? Ainsi log base 2 de 8 vaut 3 car 2 au cube vaut 8. Les lois principales sont : log(xy) = log x + log y, log(x/y) = log x - log y et log(x puissance n) = n log x. Pour les exposants, a puissance m fois a puissance n égale a puissance (m + n). Exemple : log 4 + log 25 (base 10) = log 100 = 2.",
+                      "points": [
+                        "log base a de x est la puissance de a qui donne x.",
+                        "Le log d'un produit est une somme de logs.",
+                        "a puissance m fois a puissance n = a puissance (m + n)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "logarithme",
+                          "d": "puissance qui donne un nombre à partir d'une base"
+                        },
+                        {
+                          "t": "base",
+                          "d": "nombre élevé à une puissance"
+                        },
+                        {
+                          "t": "exposant",
+                          "d": "la puissance"
+                        }
+                      ],
+                      "examples": [
+                        "2 au cube fois 2 puissance 4 égale 2 puissance 7, soit 128."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -78814,6 +79012,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mr-x3",
+                      "title": "Calculer des limites par substitution et factorisation",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La limite de f(x) quand x tend vers a est la valeur dont f(x) s'approche. Pour un polynôme, on la trouve par substitution directe : la limite de (2x + 1) quand x tend vers 3 est 7. Quand la substitution donne 0/0, on factorise et on simplifie. Pour (x au carré - 4)/(x - 2), on écrit le numérateur (x - 2)(x + 2), on simplifie par (x - 2) et la limite quand x tend vers 2 est 2 + 2 = 4.",
+                      "points": [
+                        "On essaie d'abord la substitution directe.",
+                        "Si on obtient 0/0, on factorise et on simplifie.",
+                        "Une limite décrit une approche, pas toujours f(a)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "limite",
+                          "d": "valeur dont une fonction s'approche"
+                        },
+                        {
+                          "t": "substitution",
+                          "d": "remplacer x par la valeur vers laquelle il tend"
+                        },
+                        {
+                          "t": "factoriser",
+                          "d": "écrire sous forme de produit"
+                        }
+                      ],
+                      "examples": [
+                        "La limite de (x au carré - 9)/(x - 3) quand x tend vers 3 est 6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -78924,6 +79155,39 @@
                       ],
                       "examples": [
                         "Avec b = 8, c = 5, A = 60 degres : a^2 = 64 + 25 - 80 x 0.5 = 49, donc a = 7."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-mr-x4",
+                      "title": "Utiliser la loi des sinus et la loi des cosinus",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Dans un triangle ABC avec les côtés a, b, c opposés aux angles A, B, C, la loi des sinus s'écrit a / sin A = b / sin B = c / sin C. La loi des cosinus s'écrit a au carré = b au carré + c au carré - 2bc cos A. On utilise la loi des sinus quand on connaît un côté et son angle opposé plus un autre angle ou côté. On utilise la loi des cosinus pour deux côtés et l'angle compris. Exemple : b = 5, c = 8, A = 60 degrés donne a au carré = 25 + 64 - 40 = 49, donc a = 7.",
+                      "points": [
+                        "Loi des sinus : a / sin A = b / sin B.",
+                        "Loi des cosinus : a au carré = b au carré + c au carré - 2bc cos A.",
+                        "On choisit la loi selon les données."
+                      ],
+                      "terms": [
+                        {
+                          "t": "loi des sinus",
+                          "d": "les côtés sont proportionnels aux sinus des angles opposés"
+                        },
+                        {
+                          "t": "loi des cosinus",
+                          "d": "relation entre trois côtés et un angle"
+                        },
+                        {
+                          "t": "angle compris",
+                          "d": "angle entre deux côtés donnés"
+                        }
+                      ],
+                      "examples": [
+                        "Avec b = 3, c = 4 et A = 90 degrés, a au carré = 9 + 16 - 0 = 25, donc a = 5."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
