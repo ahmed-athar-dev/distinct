@@ -637660,6 +637660,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-chg3-cv",
+      "lessonId": "les-chg3-cv",
+      "topicId": "top-ds-cvx-adv2",
+      "subjectId": "subj-ds-cvx",
+      "title": "اختبار: معامل التغير: تعمق",
+      "questions": [
+        {
+          "id": "chg3952-cv-1",
+          "type": "mcq",
+          "body": "انحراف 5 ومتوسط 50:",
+          "choices": [
+            "10%",
+            "55%",
+            "250%",
+            "5%"
+          ],
+          "answer": 0,
+          "explain": "500÷50. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cv-2",
+          "type": "mcq",
+          "body": "انحراف 4 ومتوسط 20:",
+          "choices": [
+            "24%",
+            "20%",
+            "80%",
+            "4%"
+          ],
+          "answer": 1,
+          "explain": "400÷20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cv-3",
+          "type": "mcq",
+          "body": "انحراف 3 ومتوسط 60:",
+          "choices": [
+            "20%",
+            "180%",
+            "5%",
+            "3%"
+          ],
+          "answer": 2,
+          "explain": "300÷60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cv-4",
+          "type": "mcq",
+          "body": "معامل التغير =",
+          "choices": [
+            "المتوسط ÷ الانحراف",
+            "الانحراف فقط",
+            "المتوسط − الانحراف",
+            "الانحراف × 100 ÷ المتوسط"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cv-5",
+          "type": "mcq",
+          "body": "انحراف 6 ومتوسط 30 يعطي:",
+          "choices": [
+            "20%",
+            "36%",
+            "5%",
+            "6%"
+          ],
+          "answer": 0,
+          "explain": "600÷30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cv-6",
+          "type": "tf",
+          "body": "المعامل = الانحراف × 100 ÷ المتوسط.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cv-7",
+          "type": "tf",
+          "body": "500÷50 تساوي 250.",
+          "answer": false,
+          "explain": "10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cv-8",
+          "type": "tf",
+          "body": "400÷20 تساوي 20.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cv-9",
+          "type": "tf",
+          "body": "300÷60 تساوي 180.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-chg3-cmp",
+      "lessonId": "les-chg3-cmp",
+      "topicId": "top-ds-cvx-adv2",
+      "subjectId": "subj-ds-cvx",
+      "title": "اختبار: مقارنة التشتت بين مجموعتين",
+      "questions": [
+        {
+          "id": "chg3952-cmp-1",
+          "type": "mcq",
+          "body": "أيهما أكثر تشتتا نسبيا 10% أم 20%:",
+          "choices": [
+            "10%",
+            "20%",
+            "متساويتان",
+            "لا يقارن"
+          ],
+          "answer": 1,
+          "explain": "مقارنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cmp-2",
+          "type": "mcq",
+          "body": "10+20:",
+          "choices": [
+            "200",
+            "10",
+            "30",
+            "20"
+          ],
+          "answer": 2,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cmp-3",
+          "type": "mcq",
+          "body": "20−10:",
+          "choices": [
+            "30",
+            "200",
+            "20",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cmp-4",
+          "type": "mcq",
+          "body": "20+5:",
+          "choices": [
+            "25",
+            "15",
+            "100",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cmp-5",
+          "type": "mcq",
+          "body": "المعامل يسمح بمقارنة مقياسين مختلفين:",
+          "choices": [
+            "لا",
+            "نعم",
+            "مستحيل",
+            "مجهول"
+          ],
+          "answer": 1,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cmp-6",
+          "type": "tf",
+          "body": "الأعلى معاملا أكثر تشتتا نسبيا.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cmp-7",
+          "type": "tf",
+          "body": "10+20 تساوي 200.",
+          "answer": false,
+          "explain": "30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cmp-8",
+          "type": "tf",
+          "body": "20−10 تساوي 10.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-cmp-9",
+          "type": "tf",
+          "body": "20+5 تساوي 100.",
+          "answer": false,
+          "explain": "25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-chg3-z",
+      "lessonId": "les-chg3-z",
+      "topicId": "top-ds-cvx-adv2",
+      "subjectId": "subj-ds-cvx",
+      "title": "اختبار: الدرجة المعيارية: تعمق",
+      "questions": [
+        {
+          "id": "chg3952-z-1",
+          "type": "mcq",
+          "body": "قيمة 70 ومتوسط 60 وانحراف 5:",
+          "choices": [
+            "10",
+            "-2",
+            "2",
+            "50"
+          ],
+          "answer": 2,
+          "explain": "10÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-z-2",
+          "type": "mcq",
+          "body": "قيمة 45 ومتوسط 50 وانحراف 5:",
+          "choices": [
+            "1",
+            "-5",
+            "9",
+            "-1"
+          ],
+          "answer": 3,
+          "explain": "-5÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-z-3",
+          "type": "mcq",
+          "body": "قيمة 30 ومتوسط 50 وانحراف 10:",
+          "choices": [
+            "-2",
+            "2",
+            "-20",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "-20÷10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-z-4",
+          "type": "mcq",
+          "body": "الدرجة المعيارية =",
+          "choices": [
+            "المتوسط ÷ الانحراف",
+            "(القيمة − المتوسط) ÷ الانحراف",
+            "القيمة × الانحراف",
+            "المتوسط + القيمة"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-z-5",
+          "type": "mcq",
+          "body": "قيمة 90 ومتوسط 80 وانحراف 10 تعطي:",
+          "choices": [
+            "10",
+            "-1",
+            "1",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "10÷10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-z-6",
+          "type": "tf",
+          "body": "الدرجة = (القيمة − المتوسط) ÷ الانحراف.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-z-7",
+          "type": "tf",
+          "body": "10÷5 تساوي 50.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-z-8",
+          "type": "tf",
+          "body": "-5÷5 تساوي -1.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-z-9",
+          "type": "tf",
+          "body": "-20÷10 تساوي 2.",
+          "answer": false,
+          "explain": "-2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-chg3-back",
+      "lessonId": "les-chg3-back",
+      "topicId": "top-ds-cvx-adv2",
+      "subjectId": "subj-ds-cvx",
+      "title": "اختبار: من الدرجة المعيارية إلى القيمة",
+      "questions": [
+        {
+          "id": "chg3952-back-1",
+          "type": "mcq",
+          "body": "متوسط 50 ودرجة 2 وانحراف 5:",
+          "choices": [
+            "55",
+            "100",
+            "70",
+            "60"
+          ],
+          "answer": 3,
+          "explain": "50+10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-back-2",
+          "type": "mcq",
+          "body": "درجة -1 وانحراف 5:",
+          "choices": [
+            "45",
+            "55",
+            "44",
+            "40"
+          ],
+          "answer": 0,
+          "explain": "50−5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-back-3",
+          "type": "mcq",
+          "body": "درجة 3 وانحراف 5:",
+          "choices": [
+            "53",
+            "65",
+            "150",
+            "75"
+          ],
+          "answer": 1,
+          "explain": "50+15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-back-4",
+          "type": "mcq",
+          "body": "القيمة =",
+          "choices": [
+            "المتوسط − الدرجة دائما",
+            "الدرجة فقط",
+            "المتوسط + الدرجة × الانحراف",
+            "المتوسط ÷ الانحراف"
+          ],
+          "answer": 2,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-back-5",
+          "type": "mcq",
+          "body": "درجة -2 وانحراف 5 تعطي:",
+          "choices": [
+            "60",
+            "48",
+            "45",
+            "40"
+          ],
+          "answer": 3,
+          "explain": "50−10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-back-6",
+          "type": "tf",
+          "body": "القيمة = المتوسط + الدرجة × الانحراف.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-back-7",
+          "type": "tf",
+          "body": "50+10 تساوي 100.",
+          "answer": false,
+          "explain": "60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-back-8",
+          "type": "tf",
+          "body": "50−5 تساوي 45.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-back-9",
+          "type": "tf",
+          "body": "50+15 تساوي 53.",
+          "answer": false,
+          "explain": "65. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-chg3-lim",
+      "lessonId": "les-chg3-lim",
+      "topicId": "top-ds-cvx-adv2",
+      "subjectId": "subj-ds-cvx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "chg3952-lim-1",
+          "type": "mcq",
+          "body": "10+20:",
+          "choices": [
+            "30",
+            "200",
+            "10",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-lim-2",
+          "type": "mcq",
+          "body": "20−10:",
+          "choices": [
+            "30",
+            "10",
+            "200",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-lim-3",
+          "type": "mcq",
+          "body": "الدرس استنتاج عن بيانات حقيقية:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-lim-4",
+          "type": "mcq",
+          "body": "التحليل الإحصائي الفعلي يعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وبيانات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لمسح حقيقي"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس استنتاجا حقيقيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-lim-7",
+          "type": "tf",
+          "body": "10+20 تساوي 200.",
+          "answer": false,
+          "explain": "30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-lim-8",
+          "type": "tf",
+          "body": "التحليل الفعلي لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "chg3952-lim-9",
+          "type": "tf",
+          "body": "20−10 تساوي 30.",
+          "answer": false,
+          "explain": "10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
