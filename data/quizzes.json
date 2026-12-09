@@ -635218,6 +635218,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-cmp3-prob",
+      "lessonId": "les-cmp3-prob",
+      "topicId": "top-ds-cmplx-adv2",
+      "subjectId": "subj-ds-cmplx",
+      "title": "اختبار: الاحتمال البسيط: تعمق",
+      "questions": [
+        {
+          "id": "cmp3949-prob-1",
+          "type": "mcq",
+          "body": "2 من 8:",
+          "choices": [
+            "25%",
+            "20%",
+            "16%",
+            "40%"
+          ],
+          "answer": 0,
+          "explain": "200÷8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-prob-2",
+          "type": "mcq",
+          "body": "6 من 10:",
+          "choices": [
+            "6%",
+            "60%",
+            "40%",
+            "66%"
+          ],
+          "answer": 1,
+          "explain": "600÷10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-prob-3",
+          "type": "mcq",
+          "body": "4 من 50:",
+          "choices": [
+            "4%",
+            "12%",
+            "8%",
+            "50%"
+          ],
+          "answer": 2,
+          "explain": "400÷50. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-prob-4",
+          "type": "mcq",
+          "body": "الاحتمال =",
+          "choices": [
+            "الكلية ÷ المواتية",
+            "المواتية فقط",
+            "الكلية − المواتية",
+            "المواتية × 100 ÷ الكلية"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-prob-5",
+          "type": "mcq",
+          "body": "9 من 30 تعطي:",
+          "choices": [
+            "30%",
+            "27%",
+            "33%",
+            "9%"
+          ],
+          "answer": 0,
+          "explain": "900÷30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-prob-6",
+          "type": "tf",
+          "body": "الاحتمال = المواتية × 100 ÷ الكلية.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-prob-7",
+          "type": "tf",
+          "body": "200÷8 تساوي 16.",
+          "answer": false,
+          "explain": "25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-prob-8",
+          "type": "tf",
+          "body": "600÷10 تساوي 60.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-prob-9",
+          "type": "tf",
+          "body": "4 من 50 تساوي 12%.",
+          "answer": false,
+          "explain": "8%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cmp3-comp",
+      "lessonId": "les-cmp3-comp",
+      "topicId": "top-ds-cmplx-adv2",
+      "subjectId": "subj-ds-cmplx",
+      "title": "اختبار: احتمال المتممة: تعمق",
+      "questions": [
+        {
+          "id": "cmp3949-comp-1",
+          "type": "mcq",
+          "body": "متممة 30%:",
+          "choices": [
+            "30%",
+            "70%",
+            "100%",
+            "60%"
+          ],
+          "answer": 1,
+          "explain": "100−30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-comp-2",
+          "type": "mcq",
+          "body": "متممة 25%:",
+          "choices": [
+            "25%",
+            "50%",
+            "75%",
+            "85%"
+          ],
+          "answer": 2,
+          "explain": "100−25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-comp-3",
+          "type": "mcq",
+          "body": "متممة 8%:",
+          "choices": [
+            "8%",
+            "88%",
+            "98%",
+            "92%"
+          ],
+          "answer": 3,
+          "explain": "100−8. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-comp-4",
+          "type": "mcq",
+          "body": "احتمال المتممة =",
+          "choices": [
+            "100 − نسبة الحدوث",
+            "نسبة الحدوث نفسها",
+            "100 + النسبة",
+            "صفر دائما"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-comp-5",
+          "type": "mcq",
+          "body": "متممة 60% تساوي:",
+          "choices": [
+            "60%",
+            "40%",
+            "160%",
+            "50%"
+          ],
+          "answer": 1,
+          "explain": "100−60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-comp-6",
+          "type": "tf",
+          "body": "المتممة = 100 − النسبة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-comp-7",
+          "type": "tf",
+          "body": "100−30 تساوي 130.",
+          "answer": false,
+          "explain": "70. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-comp-8",
+          "type": "tf",
+          "body": "100−25 تساوي 75.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-comp-9",
+          "type": "tf",
+          "body": "متممة 60% هي 160%.",
+          "answer": false,
+          "explain": "40%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cmp3-union",
+      "lessonId": "les-cmp3-union",
+      "topicId": "top-ds-cmplx-adv2",
+      "subjectId": "subj-ds-cmplx",
+      "title": "اختبار: مجموع الاحتمالين يساوي 100",
+      "questions": [
+        {
+          "id": "cmp3949-union-1",
+          "type": "mcq",
+          "body": "25+75:",
+          "choices": [
+            "50",
+            "1875",
+            "100",
+            "75"
+          ],
+          "answer": 2,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-union-2",
+          "type": "mcq",
+          "body": "30+70:",
+          "choices": [
+            "40",
+            "2100",
+            "70",
+            "100"
+          ],
+          "answer": 3,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-union-3",
+          "type": "mcq",
+          "body": "60+40:",
+          "choices": [
+            "100",
+            "20",
+            "2400",
+            "60"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-union-4",
+          "type": "mcq",
+          "body": "مجموع نسبتي الحدوث وعدمه =",
+          "choices": [
+            "50",
+            "100",
+            "صفر",
+            "عدد الحالات"
+          ],
+          "answer": 1,
+          "explain": "تحقق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-union-5",
+          "type": "mcq",
+          "body": "مجموع أكبر من 100 يعني:",
+          "choices": [
+            "صحيحا دائما",
+            "مكافأة",
+            "خطأ في الحساب",
+            "لا شيء"
+          ],
+          "answer": 2,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-union-6",
+          "type": "tf",
+          "body": "مجموع النسبتين 100.",
+          "answer": true,
+          "explain": "تحقق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-union-7",
+          "type": "tf",
+          "body": "25+75 تساوي 1875.",
+          "answer": false,
+          "explain": "100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-union-8",
+          "type": "tf",
+          "body": "30+70 تساوي 100.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-union-9",
+          "type": "tf",
+          "body": "60+40 تساوي 2400.",
+          "answer": false,
+          "explain": "100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cmp3-count",
+      "lessonId": "les-cmp3-count",
+      "topicId": "top-ds-cmplx-adv2",
+      "subjectId": "subj-ds-cmplx",
+      "title": "اختبار: العدد المتوقع من النسبة",
+      "questions": [
+        {
+          "id": "cmp3949-count-1",
+          "type": "mcq",
+          "body": "30% من 50:",
+          "choices": [
+            "80",
+            "1500",
+            "30",
+            "15"
+          ],
+          "answer": 3,
+          "explain": "30÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-count-2",
+          "type": "mcq",
+          "body": "25% من 80:",
+          "choices": [
+            "20",
+            "105",
+            "2000",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "80÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-count-3",
+          "type": "mcq",
+          "body": "60% من 40:",
+          "choices": [
+            "100",
+            "24",
+            "2400",
+            "40"
+          ],
+          "answer": 1,
+          "explain": "40×3÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-count-4",
+          "type": "mcq",
+          "body": "العدد المتوقع =",
+          "choices": [
+            "الكلي ÷ النسبة",
+            "النسبة فقط",
+            "النسبة × الكلي ÷ 100",
+            "الكلي − النسبة"
+          ],
+          "answer": 2,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-count-5",
+          "type": "mcq",
+          "body": "المتوقع قد لا يطابق الواقع في تجربة واحدة:",
+          "choices": [
+            "لا",
+            "يطابق دائما",
+            "مستحيل",
+            "نعم"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-count-6",
+          "type": "tf",
+          "body": "المتوقع = النسبة × الكلي ÷ 100.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-count-7",
+          "type": "tf",
+          "body": "30% من 50 تساوي 80.",
+          "answer": false,
+          "explain": "15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-count-8",
+          "type": "tf",
+          "body": "25% من 80 تساوي 20.",
+          "answer": true,
+          "explain": "حساب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-count-9",
+          "type": "tf",
+          "body": "60% من 40 تساوي 100.",
+          "answer": false,
+          "explain": "24. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cmp3-lim",
+      "lessonId": "les-cmp3-lim",
+      "topicId": "top-ds-cmplx-adv2",
+      "subjectId": "subj-ds-cmplx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "cmp3949-lim-1",
+          "type": "mcq",
+          "body": "70+30:",
+          "choices": [
+            "100",
+            "40",
+            "2100",
+            "30"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-lim-2",
+          "type": "mcq",
+          "body": "70−30:",
+          "choices": [
+            "100",
+            "40",
+            "2100",
+            "70"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-lim-3",
+          "type": "mcq",
+          "body": "الدرس تنبؤ واقعي:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-lim-4",
+          "type": "mcq",
+          "body": "التقديرات الفعلية تعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وسياقات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لتجربة حقيقية"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس تنبؤا واقعيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-lim-7",
+          "type": "tf",
+          "body": "70+30 تساوي 2100.",
+          "answer": false,
+          "explain": "100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-lim-8",
+          "type": "tf",
+          "body": "التقديرات الفعلية لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cmp3949-lim-9",
+          "type": "tf",
+          "body": "70−30 تساوي 100.",
+          "answer": false,
+          "explain": "40. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
