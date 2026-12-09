@@ -638215,6 +638215,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-err3-abs",
+      "lessonId": "les-err3-abs",
+      "topicId": "top-ds-errorx-adv2",
+      "subjectId": "subj-ds-errorx",
+      "title": "اختبار: الخطأ المطلق: تعمق",
+      "questions": [
+        {
+          "id": "err3953-abs-1",
+          "type": "mcq",
+          "body": "حقيقية 10 ومتوقعة 8:",
+          "choices": [
+            "2",
+            "18",
+            "-2",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-abs-2",
+          "type": "mcq",
+          "body": "حقيقية 5 ومتوقعة 7:",
+          "choices": [
+            "-2",
+            "2",
+            "12",
+            "35"
+          ],
+          "answer": 1,
+          "explain": "مطلق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-abs-3",
+          "type": "mcq",
+          "body": "حقيقية 20 ومتوقعة 25:",
+          "choices": [
+            "-5",
+            "45",
+            "5",
+            "500"
+          ],
+          "answer": 2,
+          "explain": "مطلق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-abs-4",
+          "type": "mcq",
+          "body": "الخطأ المطلق =",
+          "choices": [
+            "المتوقعة فقط",
+            "الحقيقية + المتوقعة",
+            "الحقيقية × المتوقعة",
+            "|الحقيقية − المتوقعة|"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-abs-5",
+          "type": "mcq",
+          "body": "حقيقية 12 ومتوقعة 9 خطؤها:",
+          "choices": [
+            "3",
+            "21",
+            "108",
+            "-3"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-abs-6",
+          "type": "tf",
+          "body": "المطلق = |الحقيقية − المتوقعة|.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-abs-7",
+          "type": "tf",
+          "body": "|10−8| تساوي 18.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-abs-8",
+          "type": "tf",
+          "body": "|5−7| تساوي 2.",
+          "answer": true,
+          "explain": "مطلق. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-abs-9",
+          "type": "tf",
+          "body": "|20−25| تساوي -5.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-err3-mae",
+      "lessonId": "les-err3-mae",
+      "topicId": "top-ds-errorx-adv2",
+      "subjectId": "subj-ds-errorx",
+      "title": "اختبار: متوسط الخطأ المطلق MAE: تعمق",
+      "questions": [
+        {
+          "id": "err3953-mae-1",
+          "type": "mcq",
+          "body": "أخطاء 2 و4 و6:",
+          "choices": [
+            "12",
+            "4",
+            "6",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "12÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mae-2",
+          "type": "mcq",
+          "body": "أخطاء 1 و1:",
+          "choices": [
+            "2",
+            "11",
+            "1",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "2÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mae-3",
+          "type": "mcq",
+          "body": "أخطاء 2 و2 و3 و5:",
+          "choices": [
+            "12",
+            "4",
+            "5",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "12÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mae-4",
+          "type": "mcq",
+          "body": "MAE =",
+          "choices": [
+            "مجموع المطلقة ÷ العدد",
+            "أكبر خطأ",
+            "أصغر خطأ",
+            "العدد ÷ المجموع"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mae-5",
+          "type": "mcq",
+          "body": "أخطاء 3 و3 متوسطها:",
+          "choices": [
+            "9",
+            "3",
+            "6",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "6÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mae-6",
+          "type": "tf",
+          "body": "MAE = المجموع ÷ العدد.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mae-7",
+          "type": "tf",
+          "body": "12÷3 تساوي 12.",
+          "answer": false,
+          "explain": "4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mae-8",
+          "type": "tf",
+          "body": "2÷2 تساوي 1.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mae-9",
+          "type": "tf",
+          "body": "12÷4 تساوي 4.",
+          "answer": false,
+          "explain": "3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-err3-mse",
+      "lessonId": "les-err3-mse",
+      "topicId": "top-ds-errorx-adv2",
+      "subjectId": "subj-ds-errorx",
+      "title": "اختبار: متوسط مربع الخطأ MSE: تعمق",
+      "questions": [
+        {
+          "id": "err3953-mse-1",
+          "type": "mcq",
+          "body": "أخطاء 2 و4 MSE:",
+          "choices": [
+            "20",
+            "6",
+            "10",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "20÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mse-2",
+          "type": "mcq",
+          "body": "أخطاء 3 و3 MSE:",
+          "choices": [
+            "18",
+            "6",
+            "3",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "18÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mse-3",
+          "type": "mcq",
+          "body": "أخطاء 1 و3 MSE:",
+          "choices": [
+            "5",
+            "10",
+            "4",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "10÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mse-4",
+          "type": "mcq",
+          "body": "MSE =",
+          "choices": [
+            "مجموع الأخطاء ÷ العدد",
+            "مجموع مربعات الأخطاء ÷ العدد",
+            "أكبر خطأ",
+            "مربع العدد"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mse-5",
+          "type": "mcq",
+          "body": "التربيع يزيد وزن الأخطاء الكبيرة:",
+          "choices": [
+            "لا",
+            "يقللها",
+            "نعم",
+            "لا أثر"
+          ],
+          "answer": 2,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mse-6",
+          "type": "tf",
+          "body": "MSE = مج المربعات ÷ العدد.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mse-7",
+          "type": "tf",
+          "body": "20÷2 تساوي 20.",
+          "answer": false,
+          "explain": "10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mse-8",
+          "type": "tf",
+          "body": "18÷2 تساوي 9.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-mse-9",
+          "type": "tf",
+          "body": "10÷2 تساوي 10.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-err3-rmse",
+      "lessonId": "les-err3-rmse",
+      "topicId": "top-ds-errorx-adv2",
+      "subjectId": "subj-ds-errorx",
+      "title": "اختبار: RMSE والمقارنة بين المقاييس",
+      "questions": [
+        {
+          "id": "err3953-rmse-1",
+          "type": "mcq",
+          "body": "جذر 4:",
+          "choices": [
+            "16",
+            "8",
+            "4",
+            "2"
+          ],
+          "answer": 3,
+          "explain": "2×2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-rmse-2",
+          "type": "mcq",
+          "body": "جذر 9:",
+          "choices": [
+            "3",
+            "81",
+            "18",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "3×3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-rmse-3",
+          "type": "mcq",
+          "body": "أخطاء 2 و4: MAE مقابل MSE:",
+          "choices": [
+            "10 و3",
+            "3 و10",
+            "6 و20",
+            "4 و4"
+          ],
+          "answer": 1,
+          "explain": "6÷2 و20÷2.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-rmse-4",
+          "type": "mcq",
+          "body": "10−3:",
+          "choices": [
+            "13",
+            "30",
+            "7",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-rmse-5",
+          "type": "mcq",
+          "body": "10+3:",
+          "choices": [
+            "7",
+            "30",
+            "10",
+            "13"
+          ],
+          "answer": 3,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-rmse-6",
+          "type": "tf",
+          "body": "RMSE = جذر MSE.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-rmse-7",
+          "type": "tf",
+          "body": "جذر 4 يساوي 16.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-rmse-8",
+          "type": "tf",
+          "body": "جذر 9 يساوي 3.",
+          "answer": true,
+          "explain": "جذر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-rmse-9",
+          "type": "tf",
+          "body": "10−3 تساوي 30.",
+          "answer": false,
+          "explain": "7. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-err3-lim",
+      "lessonId": "les-err3-lim",
+      "topicId": "top-ds-errorx-adv2",
+      "subjectId": "subj-ds-errorx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "err3953-lim-1",
+          "type": "mcq",
+          "body": "10+3:",
+          "choices": [
+            "13",
+            "7",
+            "30",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-lim-2",
+          "type": "mcq",
+          "body": "10−3:",
+          "choices": [
+            "13",
+            "7",
+            "30",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-lim-3",
+          "type": "mcq",
+          "body": "الدرس تقييم منتج حقيقي:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-lim-4",
+          "type": "mcq",
+          "body": "تقييم النماذج الفعلي يعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وبيانات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لنموذج حقيقي"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس تقييم منتج حقيقيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-lim-7",
+          "type": "tf",
+          "body": "10+3 تساوي 30.",
+          "answer": false,
+          "explain": "13. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-lim-8",
+          "type": "tf",
+          "body": "التقييم الفعلي لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "err3953-lim-9",
+          "type": "tf",
+          "body": "10−3 تساوي 13.",
+          "answer": false,
+          "explain": "7. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
