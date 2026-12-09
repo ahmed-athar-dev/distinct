@@ -634108,6 +634108,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-ctr3-mean",
+      "lessonId": "les-ctr3-mean",
+      "topicId": "top-ds-centralx-adv2",
+      "subjectId": "subj-ds-centralx",
+      "title": "اختبار: المتوسط الحسابي: تعمق",
+      "questions": [
+        {
+          "id": "ctr3947-mean-1",
+          "type": "mcq",
+          "body": "متوسط 3 و5 و10:",
+          "choices": [
+            "6",
+            "18",
+            "5",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "18÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mean-2",
+          "type": "mcq",
+          "body": "متوسط 1 و2 و3 و4 و100:",
+          "choices": [
+            "110",
+            "22",
+            "3",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "110÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mean-3",
+          "type": "mcq",
+          "body": "متوسط 10 و20 و30:",
+          "choices": [
+            "60",
+            "15",
+            "20",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "60÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mean-4",
+          "type": "mcq",
+          "body": "المتوسط =",
+          "choices": [
+            "العدد ÷ المجموع",
+            "أكبر قيمة",
+            "أصغر قيمة",
+            "المجموع ÷ العدد"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mean-5",
+          "type": "mcq",
+          "body": "قيمة كبيرة جدا ترفع المتوسط:",
+          "choices": [
+            "نعم",
+            "لا",
+            "تخفضه دائما",
+            "لا أثر"
+          ],
+          "answer": 0,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mean-6",
+          "type": "tf",
+          "body": "المتوسط = المجموع ÷ العدد.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mean-7",
+          "type": "tf",
+          "body": "18÷3 تساوي 18.",
+          "answer": false,
+          "explain": "6. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mean-8",
+          "type": "tf",
+          "body": "110÷5 تساوي 22.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mean-9",
+          "type": "tf",
+          "body": "60÷3 تساوي 60.",
+          "answer": false,
+          "explain": "20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ctr3-med",
+      "lessonId": "les-ctr3-med",
+      "topicId": "top-ds-centralx-adv2",
+      "subjectId": "subj-ds-centralx",
+      "title": "اختبار: الوسيط: تعمق",
+      "questions": [
+        {
+          "id": "ctr3947-med-1",
+          "type": "mcq",
+          "body": "وسيط 3 و5 و10:",
+          "choices": [
+            "6",
+            "5",
+            "3",
+            "10"
+          ],
+          "answer": 1,
+          "explain": "الوسطى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-med-2",
+          "type": "mcq",
+          "body": "وسيط 2 و4 و6 و8:",
+          "choices": [
+            "4",
+            "6",
+            "5",
+            "20"
+          ],
+          "answer": 2,
+          "explain": "(4+6)÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-med-3",
+          "type": "mcq",
+          "body": "وسيط 1 و2 و3 و4 و100:",
+          "choices": [
+            "22",
+            "100",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "الوسطى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-med-4",
+          "type": "mcq",
+          "body": "العدد الزوجي وسيطه =",
+          "choices": [
+            "متوسط الوسطيين",
+            "أكبر قيمة",
+            "أصغر قيمة",
+            "مجموع القيم"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-med-5",
+          "type": "mcq",
+          "body": "الوسيط أقل تأثرا بالقيم المتطرفة من المتوسط:",
+          "choices": [
+            "لا",
+            "نعم",
+            "مستحيل",
+            "مجهول"
+          ],
+          "answer": 1,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-med-6",
+          "type": "tf",
+          "body": "الوسيط قيمة وسطى مرتبة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-med-7",
+          "type": "tf",
+          "body": "وسيط 3 و5 و10 هو 6.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-med-8",
+          "type": "tf",
+          "body": "(4+6)÷2 تساوي 5.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-med-9",
+          "type": "tf",
+          "body": "وسيط 1 و2 و3 و4 و100 هو 22.",
+          "answer": false,
+          "explain": "3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ctr3-mode",
+      "lessonId": "les-ctr3-mode",
+      "topicId": "top-ds-centralx-adv2",
+      "subjectId": "subj-ds-centralx",
+      "title": "اختبار: المنوال والمدى: تعمق",
+      "questions": [
+        {
+          "id": "ctr3947-mode-1",
+          "type": "mcq",
+          "body": "منوال 2 و3 و3 و5:",
+          "choices": [
+            "2",
+            "5",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "الأكثر تكرارا.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mode-2",
+          "type": "mcq",
+          "body": "مدى 2 و3 و3 و5:",
+          "choices": [
+            "5",
+            "13",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "5−2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mode-3",
+          "type": "mcq",
+          "body": "مدى 4 و9:",
+          "choices": [
+            "5",
+            "13",
+            "36",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "9−4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mode-4",
+          "type": "mcq",
+          "body": "المدى =",
+          "choices": [
+            "الأصغر − الأكبر",
+            "الأكبر − الأصغر",
+            "الأكبر + الأصغر",
+            "الأكبر فقط"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mode-5",
+          "type": "mcq",
+          "body": "10 و10 و10 مداها:",
+          "choices": [
+            "10",
+            "30",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "10−10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mode-6",
+          "type": "tf",
+          "body": "المنوال الأكثر تكرارا.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mode-7",
+          "type": "tf",
+          "body": "9−4 تساوي 13.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mode-8",
+          "type": "tf",
+          "body": "10−10 تساوي 0.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-mode-9",
+          "type": "tf",
+          "body": "100−1 تساوي 101.",
+          "answer": false,
+          "explain": "99. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ctr3-cmp",
+      "lessonId": "les-ctr3-cmp",
+      "topicId": "top-ds-centralx-adv2",
+      "subjectId": "subj-ds-centralx",
+      "title": "اختبار: المتوسط مقابل الوسيط",
+      "questions": [
+        {
+          "id": "ctr3947-cmp-1",
+          "type": "mcq",
+          "body": "22−3:",
+          "choices": [
+            "25",
+            "66",
+            "3",
+            "19"
+          ],
+          "answer": 3,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-cmp-2",
+          "type": "mcq",
+          "body": "6−5:",
+          "choices": [
+            "1",
+            "11",
+            "30",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-cmp-3",
+          "type": "mcq",
+          "body": "6+5:",
+          "choices": [
+            "1",
+            "11",
+            "30",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-cmp-4",
+          "type": "mcq",
+          "body": "22−6:",
+          "choices": [
+            "28",
+            "132",
+            "16",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-cmp-5",
+          "type": "mcq",
+          "body": "تباعد كبير بين المتوسط والوسيط يوحي بـ:",
+          "choices": [
+            "خطأ حتما",
+            "تساوي القيم",
+            "لا شيء",
+            "قيم متطرفة"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-cmp-6",
+          "type": "tf",
+          "body": "تباعدهما يوحي بقيم متطرفة.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-cmp-7",
+          "type": "tf",
+          "body": "22−3 تساوي 25.",
+          "answer": false,
+          "explain": "19. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-cmp-8",
+          "type": "tf",
+          "body": "6−5 تساوي 1.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-cmp-9",
+          "type": "tf",
+          "body": "6+5 تساوي 30.",
+          "answer": false,
+          "explain": "11. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-ctr3-lim",
+      "lessonId": "les-ctr3-lim",
+      "topicId": "top-ds-centralx-adv2",
+      "subjectId": "subj-ds-centralx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "ctr3947-lim-1",
+          "type": "mcq",
+          "body": "6+5:",
+          "choices": [
+            "11",
+            "1",
+            "30",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-lim-2",
+          "type": "mcq",
+          "body": "22−6:",
+          "choices": [
+            "28",
+            "16",
+            "132",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-lim-3",
+          "type": "mcq",
+          "body": "الدرس استنتاج عن بيانات حقيقية:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-lim-4",
+          "type": "mcq",
+          "body": "التحليل الإحصائي الفعلي يعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وبيانات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لمسح حقيقي"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس استنتاجا حقيقيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-lim-7",
+          "type": "tf",
+          "body": "6+5 تساوي 30.",
+          "answer": false,
+          "explain": "11. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-lim-8",
+          "type": "tf",
+          "body": "التحليل الفعلي لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "ctr3947-lim-9",
+          "type": "tf",
+          "body": "22−6 تساوي 28.",
+          "answer": false,
+          "explain": "16. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
