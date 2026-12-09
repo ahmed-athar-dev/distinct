@@ -593149,6 +593149,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-mfx3-stress",
+      "lessonId": "les-mfx3-stress",
+      "topicId": "top-eng-matfluid-adv2",
+      "subjectId": "subj-eng-matfluid",
+      "title": "اختبار: الإجهاد",
+      "questions": [
+        {
+          "id": "mfx3890-stress-1",
+          "type": "mcq",
+          "body": "20000÷100:",
+          "choices": [
+            "200",
+            "2000",
+            "20",
+            "19900"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-stress-2",
+          "type": "mcq",
+          "body": "5000÷50:",
+          "choices": [
+            "10",
+            "100",
+            "1000",
+            "4950"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-stress-3",
+          "type": "mcq",
+          "body": "8000÷40:",
+          "choices": [
+            "20",
+            "2000",
+            "200",
+            "7960"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-stress-4",
+          "type": "mcq",
+          "body": "الإجهاد =",
+          "choices": [
+            "قوة × مساحة",
+            "مساحة ÷ قوة",
+            "قوة + مساحة",
+            "قوة ÷ مساحة"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-stress-5",
+          "type": "mcq",
+          "body": "لنفس القوة مساحة أكبر تعطي إجهادًا:",
+          "choices": [
+            "أقل",
+            "أكبر",
+            "نفسه",
+            "صفرًا"
+          ],
+          "answer": 0,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-stress-6",
+          "type": "tf",
+          "body": "الإجهاد = القوة ÷ المساحة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-stress-7",
+          "type": "tf",
+          "body": "20000÷100 تساوي 2000.",
+          "answer": false,
+          "explain": "200. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-stress-8",
+          "type": "tf",
+          "body": "5000÷50 تساوي 100.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-stress-9",
+          "type": "tf",
+          "body": "مساحة أكبر ترفع الإجهاد لنفس القوة.",
+          "answer": false,
+          "explain": "تخفضه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mfx3-strain",
+      "lessonId": "les-mfx3-strain",
+      "topicId": "top-eng-matfluid-adv2",
+      "subjectId": "subj-eng-matfluid",
+      "title": "اختبار: الانفعال ومعامل المرونة",
+      "questions": [
+        {
+          "id": "mfx3890-strain-1",
+          "type": "mcq",
+          "body": "200÷0.001:",
+          "choices": [
+            "20000",
+            "200000",
+            "2000",
+            "200"
+          ],
+          "answer": 1,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-strain-2",
+          "type": "mcq",
+          "body": "2÷1000:",
+          "choices": [
+            "0.02",
+            "0.2",
+            "0.002",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-strain-3",
+          "type": "mcq",
+          "body": "100÷0.002:",
+          "choices": [
+            "5000",
+            "500",
+            "50",
+            "50000"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-strain-4",
+          "type": "mcq",
+          "body": "معامل المرونة =",
+          "choices": [
+            "إجهاد ÷ انفعال",
+            "إجهاد × انفعال",
+            "انفعال ÷ إجهاد",
+            "إجهاد − انفعال"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-strain-5",
+          "type": "mcq",
+          "body": "الانفعال له وحدة:",
+          "choices": [
+            "باسكال",
+            "لا",
+            "نيوتن",
+            "متر"
+          ],
+          "answer": 1,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-strain-6",
+          "type": "tf",
+          "body": "الانفعال بلا وحدة.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-strain-7",
+          "type": "tf",
+          "body": "200÷0.001 تساوي 2000.",
+          "answer": false,
+          "explain": "200000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-strain-8",
+          "type": "tf",
+          "body": "المعامل = الإجهاد ÷ الانفعال.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-strain-9",
+          "type": "tf",
+          "body": "2÷1000 تساوي 0.02.",
+          "answer": false,
+          "explain": "0.002. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mfx3-depth",
+      "lessonId": "les-mfx3-depth",
+      "topicId": "top-eng-matfluid-adv2",
+      "subjectId": "subj-eng-matfluid",
+      "title": "اختبار: ضغط السائل مع العمق",
+      "questions": [
+        {
+          "id": "mfx3890-depth-1",
+          "type": "mcq",
+          "body": "1000×10×2:",
+          "choices": [
+            "2000",
+            "1002",
+            "20000",
+            "200000"
+          ],
+          "answer": 2,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-depth-2",
+          "type": "mcq",
+          "body": "1000×10×0.5:",
+          "choices": [
+            "500",
+            "50000",
+            "1050",
+            "5000"
+          ],
+          "answer": 3,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-depth-3",
+          "type": "mcq",
+          "body": "1000×10×3:",
+          "choices": [
+            "30000",
+            "3000",
+            "300000",
+            "1030"
+          ],
+          "answer": 0,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-depth-4",
+          "type": "mcq",
+          "body": "الضغط عند عمق =",
+          "choices": [
+            "كثافة ÷ عمق",
+            "كثافة × جاذبية × عمق",
+            "عمق ÷ جاذبية",
+            "كثافة + عمق"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-depth-5",
+          "type": "mcq",
+          "body": "مع زيادة العمق الضغط:",
+          "choices": [
+            "ينقص",
+            "يثبت",
+            "يزداد",
+            "يصفر"
+          ],
+          "answer": 2,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-depth-6",
+          "type": "tf",
+          "body": "الضغط = الكثافة × الجاذبية × العمق.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-depth-7",
+          "type": "tf",
+          "body": "1000×10×2 تساوي 2000.",
+          "answer": false,
+          "explain": "20000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-depth-8",
+          "type": "tf",
+          "body": "الضغط يزداد مع العمق.",
+          "answer": true,
+          "explain": "علاقة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-depth-9",
+          "type": "tf",
+          "body": "1000×10×0.5 تساوي 500.",
+          "answer": false,
+          "explain": "5000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mfx3-pascal",
+      "lessonId": "les-mfx3-pascal",
+      "topicId": "top-eng-matfluid-adv2",
+      "subjectId": "subj-eng-matfluid",
+      "title": "اختبار: المكبس الهيدروليكي",
+      "questions": [
+        {
+          "id": "mfx3890-pascal-1",
+          "type": "mcq",
+          "body": "0.5÷0.01:",
+          "choices": [
+            "5",
+            "500",
+            "0.05",
+            "50"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-pascal-2",
+          "type": "mcq",
+          "body": "100×50:",
+          "choices": [
+            "5000",
+            "500",
+            "50000",
+            "150"
+          ],
+          "answer": 0,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-pascal-3",
+          "type": "mcq",
+          "body": "50×20:",
+          "choices": [
+            "100",
+            "1000",
+            "70",
+            "10000"
+          ],
+          "answer": 1,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-pascal-4",
+          "type": "mcq",
+          "body": "القوة الكبرى =",
+          "choices": [
+            "صغرى ÷ النسبة",
+            "صغرى + النسبة",
+            "صغرى × نسبة المساحتين",
+            "نسبة − صغرى"
+          ],
+          "answer": 2,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-pascal-5",
+          "type": "mcq",
+          "body": "الضغط في جانبي المكبس المثالي:",
+          "choices": [
+            "مضاعف",
+            "منصّف",
+            "صفر",
+            "متساو"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-pascal-6",
+          "type": "tf",
+          "body": "الضغط يتساوى في جانبي المكبس المثالي.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-pascal-7",
+          "type": "tf",
+          "body": "0.5÷0.01 تساوي 5.",
+          "answer": false,
+          "explain": "50. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-pascal-8",
+          "type": "tf",
+          "body": "100×50 تساوي 5000.",
+          "answer": true,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-pascal-9",
+          "type": "tf",
+          "body": "50×20 تساوي 70.",
+          "answer": false,
+          "explain": "1000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-mfx3-lim",
+      "lessonId": "les-mfx3-lim",
+      "topicId": "top-eng-matfluid-adv2",
+      "subjectId": "subj-eng-matfluid",
+      "title": "اختبار: حدود الدرس والسلامة",
+      "questions": [
+        {
+          "id": "mfx3890-lim-1",
+          "type": "mcq",
+          "body": "5000÷50:",
+          "choices": [
+            "100",
+            "10",
+            "1000",
+            "5050"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-lim-2",
+          "type": "mcq",
+          "body": "200×100:",
+          "choices": [
+            "2000",
+            "20000",
+            "300",
+            "10200"
+          ],
+          "answer": 1,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-lim-3",
+          "type": "mcq",
+          "body": "الدرس يتحقق من سلامة مكبس حقيقي:",
+          "choices": [
+            "نعم",
+            "دائمًا",
+            "لا",
+            "رسميًا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-lim-4",
+          "type": "mcq",
+          "body": "معدات الضغط العالي:",
+          "choices": [
+            "آمنة دائمًا",
+            "لعبة",
+            "بلا قواعد",
+            "خطرة وتصيّنها مؤهلون"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-lim-5",
+          "type": "mcq",
+          "body": "اعتماد التصميم الفعلي لـ:",
+          "choices": [
+            "مهندسين مؤهلين",
+            "أي أحد",
+            "الدرس",
+            "التخمين"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-lim-6",
+          "type": "tf",
+          "body": "الدرس لا يعتمد تصميمًا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-lim-7",
+          "type": "tf",
+          "body": "5000÷50 تساوي 10.",
+          "answer": false,
+          "explain": "100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-lim-8",
+          "type": "tf",
+          "body": "معدات الضغط العالي خطرة.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "mfx3890-lim-9",
+          "type": "tf",
+          "body": "200×100 تساوي 2000.",
+          "answer": false,
+          "explain": "20000. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
