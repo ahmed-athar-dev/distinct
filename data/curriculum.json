@@ -187674,6 +187674,83 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "subj-bus-unitx",
+              "name": "سعر الوحدة ونسبة الخصم: حساب",
+              "icon": "coin",
+              "color": "#22D3EE",
+              "color2": "#6366F1",
+              "topics": [
+                {
+                  "id": "top-bun79-1",
+                  "name": "الوحدة 1: المقارنة بين العروض",
+                  "lessons": [
+                    {
+                      "id": "les-bun-unit",
+                      "title": "سعر الوحدة ومقارنة العروض",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "الفكرة\nلمقارنة عروض بكميات مختلفة نحسب سعر الوحدة = السعر ÷ الكمية.\n\nمثال محلول 1 (أرقام افتراضية توضيحية)\nعبوتان: 4 بـ 12 (3 للوحدة) و8 بـ 20 (2.5 للوحدة)، فالثانية أرخص للوحدة.\n\nمثال محلول 2 (أرقام افتراضية توضيحية)\n5 كغ بـ 20: الكيلو 4، وثمن 2.5 كغ = 2.5 × 4 = 10.\n\nتنبيه\nتأكد من تطابق الوحدات قبل المقارنة. العبوة الأكبر ليست دائماً الأرخص.\n\nخلاصة\n- سعر الوحدة = السعر ÷ الكمية.\n- الحساب فقط بلا توصية شراء.\n\nتدريب الدرس: 20 سؤالاً تدريبياً (اختيار من متعدد، صح وخطأ، وأسئلة مقالية) بأسلوب الامتحانات الجامعية، وهي تدريبات أصلية وليست امتحانات رسمية سابقة.",
+                      "points": [
+                        "السعر ÷ الكمية",
+                        "نقارن بسعر الوحدة",
+                        "نوحد الوحدات"
+                      ],
+                      "terms": [
+                        {
+                          "t": "سعر الوحدة",
+                          "d": "ثمن وحدة واحدة"
+                        },
+                        {
+                          "t": "عرض",
+                          "d": "سعر وكمية"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 20 ÷ 8 = 2.5.",
+                        "مثال افتراضي: 2.5 × 4 = 10."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مفاهيم عامة وحساب لم تقرأ من صفحة محددة؛ أرقام افتراضية موسومة؛ تدريبات أصلية وليست امتحانات رسمية"
+                      ]
+                    },
+                    {
+                      "id": "les-bun-disc",
+                      "title": "نسبة الخصم والسعر بعد الخصم",
+                      "minutes": 35,
+                      "requires": [
+                        "les-bun-unit"
+                      ],
+                      "summary": "الفكرة\nالسعر بعد الخصم = السعر الأصلي × (1 − نسبة الخصم). ونسبة الخصم = (الأصلي − الجديد) ÷ الأصلي × 100.\n\nمثال محلول 1 (أرقام افتراضية توضيحية)\n250 بخصم 20%: 250 × 0.8 = 200.\n\nمثال محلول 2 (أرقام افتراضية توضيحية)\nخصمان متتاليان 10% و10% على 100: 100 ثم 90 ثم 81، فالخصم الكلي 19%.\n\nالحساب العكسي\nبعد خصم 20% صار السعر 40، فالأصلي 40 ÷ 0.8 = 50.\n\nخلاصة\n- الخصم على السعر قبله.\n- الحساب فقط بلا توصية شراء.\n\nتدريب الدرس: 20 سؤالاً تدريبياً (اختيار من متعدد، صح وخطأ، وأسئلة مقالية) بأسلوب الامتحانات الجامعية، وهي تدريبات أصلية وليست امتحانات رسمية سابقة.",
+                      "points": [
+                        "معامل السعر = 1 − الخصم",
+                        "الخصم المتتالي لا يجمع",
+                        "الأصلي = الجديد ÷ المعامل"
+                      ],
+                      "terms": [
+                        {
+                          "t": "نسبة الخصم",
+                          "d": "جزء من السعر الأصلي"
+                        },
+                        {
+                          "t": "معامل السعر",
+                          "d": "النسبة المتبقية"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 250 × 0.8 = 200.",
+                        "مثال افتراضي: 100 → 90 → 81."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مفاهيم عامة وحساب لم تقرأ من صفحة محددة؛ أرقام افتراضية موسومة؛ تدريبات أصلية وليست امتحانات رسمية"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -236924,6 +237001,83 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "subj-ds-combx",
+              "name": "التباديل والتوافيق: العد الأساسي",
+              "icon": "chart",
+              "color": "#22D3EE",
+              "color2": "#6366F1",
+              "topics": [
+                {
+                  "id": "top-cmb78-1",
+                  "name": "الوحدة 1: العد",
+                  "lessons": [
+                    {
+                      "id": "les-cmb-perm",
+                      "title": "مبدأ الضرب والتباديل",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "الفكرة\nمبدأ الضرب: إذا كانت الخطوة الأولى لها m طريقة والثانية n طريقة فالمجموع m × n.\n\nالتباديل\nترتيب r عنصراً من n عنصراً: P(n,r) = n! ÷ (n−r)!. ولترتيب الكل n!.\n\nمثال محلول 1 (أرقام افتراضية توضيحية)\nترتيب 4 طلاب في صف: 4! = 24.\n\nمثال محلول 2 (أرقام افتراضية توضيحية)\nP(7,2) = 7 × 6 = 42.\n\nخلاصة\n- في التباديل الترتيب مهم.\n- 0! = 1.\n\nتدريب الدرس: 20 سؤالاً تدريبياً (اختيار من متعدد، صح وخطأ، وأسئلة مقالية) بأسلوب الامتحانات الجامعية، وهي تدريبات أصلية وليست امتحانات رسمية سابقة.",
+                      "points": [
+                        "الضرب لا الجمع",
+                        "P = n!/(n−r)!",
+                        "0! = 1"
+                      ],
+                      "terms": [
+                        {
+                          "t": "مضروب",
+                          "d": "حاصل ضرب الأعداد حتى 1"
+                        },
+                        {
+                          "t": "تباديل",
+                          "d": "ترتيبات مع الاهتمام بالترتيب"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 4! = 24.",
+                        "مثال افتراضي: P(7,2) = 42."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مفاهيم عامة وحساب لم تقرأ من صفحة محددة؛ أرقام افتراضية موسومة؛ تدريبات أصلية وليست امتحانات رسمية"
+                      ]
+                    },
+                    {
+                      "id": "les-cmb-comb",
+                      "title": "التوافيق: الاختيار بلا ترتيب",
+                      "minutes": 35,
+                      "requires": [
+                        "les-cmb-perm"
+                      ],
+                      "summary": "الفكرة\nالتوافيق تعد الاختيارات التي لا يهم فيها الترتيب: C(n,r) = n! ÷ (r! × (n−r)!).\n\nالعلاقة بالتباديل\nP(n,r) = C(n,r) × r!، ولذلك C = P ÷ r!. وأيضاً C(n,r) = C(n,n−r).\n\nمثال محلول 1 (أرقام افتراضية توضيحية)\nC(6,3) = (6×5×4) ÷ (3×2×1) = 20.\n\nمثال محلول 2 (أرقام افتراضية توضيحية)\nمن 5 أشخاص لجنة من 2: C(5,2) = 10، بينما ترتيب اثنين P(5,2) = 20.\n\nخلاصة\n- الترتيب غير مهم.\n- C(n,0) = C(n,n) = 1.\n\nتدريب الدرس: 20 سؤالاً تدريبياً (اختيار من متعدد، صح وخطأ، وأسئلة مقالية) بأسلوب الامتحانات الجامعية، وهي تدريبات أصلية وليست امتحانات رسمية سابقة.",
+                      "points": [
+                        "الترتيب غير مهم",
+                        "C = P ÷ r!",
+                        "C(n,r) = C(n,n−r)"
+                      ],
+                      "terms": [
+                        {
+                          "t": "توافيق",
+                          "d": "اختيارات بلا ترتيب"
+                        },
+                        {
+                          "t": "لجنة",
+                          "d": "مثال على الاختيار"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: C(6,3) = 20.",
+                        "مثال افتراضي: C(5,2) = 10."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مفاهيم عامة وحساب لم تقرأ من صفحة محددة؛ أرقام افتراضية موسومة؛ تدريبات أصلية وليست امتحانات رسمية"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -249445,7 +249599,7 @@
         },
         {
           "id": "track-cs-gaza",
-          "name": "علم الحاسوب (وفق خطط الجامعة الإسلامية وجامعة الأزهر بغزة)",
+          "name": "علم الحاسوب",
           "subjects": [
             {
               "id": "subj-cs-os",
@@ -275163,6 +275317,83 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "subj-cs-boolx",
+              "name": "المنطق البولياني وجداول الحقيقة: حساب",
+              "icon": "code",
+              "color": "#22D3EE",
+              "color2": "#6366F1",
+              "topics": [
+                {
+                  "id": "top-blx77-1",
+                  "name": "الوحدة 1: المنطق البولياني",
+                  "lessons": [
+                    {
+                      "id": "les-blx-rows",
+                      "title": "البوابات المنطقية وجداول الحقيقة",
+                      "minutes": 35,
+                      "requires": [],
+                      "summary": "الفكرة\nالمنطق البولياني يتعامل مع قيمتين فقط: 0 و1. البوابات الأساسية AND وOR وNOT، ومعها XOR.\n\nقواعد البوابات\n- AND: الناتج 1 فقط إذا كان المدخلان 1.\n- OR: الناتج 1 إذا كان أحد المدخلين على الأقل 1.\n- NOT: تعكس القيمة.\n- XOR: الناتج 1 عند اختلاف المدخلين.\n\nعدد صفوف جدول الحقيقة\nلكل مدخل حالتان، فعدد الصفوف 2^n.\n\nمثال محلول 1 (أرقام افتراضية توضيحية)\nلثلاثة مدخلات: 2³ = 8 صفوف، ولأربعة: 16.\n\nمثال محلول 2 (أرقام افتراضية توضيحية)\nA=1 وB=0: AND تعطي 0، وOR تعطي 1، وXOR تعطي 1.\n\nخلاصة\n- الصفوف = 2^n.\n- AND تحتاج الاثنين، وOR تكفيها واحدة.\n\nتدريب الدرس: 20 سؤالاً تدريبياً (اختيار من متعدد، صح وخطأ، وأسئلة مقالية) بأسلوب الامتحانات الجامعية، وهي تدريبات أصلية وليست امتحانات رسمية سابقة.",
+                      "points": [
+                        "AND تحتاج الاثنين",
+                        "OR تكفيها واحدة",
+                        "صفوف الجدول 2^n"
+                      ],
+                      "terms": [
+                        {
+                          "t": "بوابة",
+                          "d": "دائرة تنفذ عملية منطقية"
+                        },
+                        {
+                          "t": "جدول الحقيقة",
+                          "d": "يعرض الناتج لكل تركيبة"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: 3 مدخلات تعطي 8 صفوف.",
+                        "مثال افتراضي: A=1 وB=0: AND = 0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مفاهيم عامة وحساب لم تقرأ من صفحة محددة؛ أرقام افتراضية موسومة؛ تدريبات أصلية وليست امتحانات رسمية"
+                      ]
+                    },
+                    {
+                      "id": "les-blx-expr",
+                      "title": "تقييم التعبيرات المنطقية والأقواس",
+                      "minutes": 35,
+                      "requires": [
+                        "les-blx-rows"
+                      ],
+                      "summary": "الفكرة\nالتعبير المنطقي المركب يحسب خطوة خطوة، ونبدأ بالأقواس ثم NOT ثم AND ثم OR.\n\nمثال محلول 1 (أرقام افتراضية توضيحية)\n(A AND B) OR C عند A=1 وB=0 وC=1: الأقواس 1 AND 0 = 0، ثم 0 OR 1 = 1.\n\nمثال محلول 2 (أرقام افتراضية توضيحية)\nA AND (B OR C) عند A=0 وB=1 وC=1: الأقواس 1، ثم 0 AND 1 = 0.\n\nقانونا دي مورغان\n- NOT (A AND B) = (NOT A) OR (NOT B).\n- NOT (A OR B) = (NOT A) AND (NOT B).\n\nخلاصة\n- الأقواس تحدد ترتيب الحساب.\n- النفي المزدوج يعيد القيمة الأصلية.\n\nتدريب الدرس: 20 سؤالاً تدريبياً (اختيار من متعدد، صح وخطأ، وأسئلة مقالية) بأسلوب الامتحانات الجامعية، وهي تدريبات أصلية وليست امتحانات رسمية سابقة.",
+                      "points": [
+                        "الأقواس أولاً",
+                        "دي مورغان",
+                        "النفي المزدوج"
+                      ],
+                      "terms": [
+                        {
+                          "t": "تعبير",
+                          "d": "ربط متغيرات ببوابات"
+                        },
+                        {
+                          "t": "دي مورغان",
+                          "d": "قانونا نفي AND وOR"
+                        }
+                      ],
+                      "examples": [
+                        "مثال افتراضي: (1 AND 0) OR 1 = 1.",
+                        "مثال افتراضي: 0 AND (1 OR 1) = 0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "مفاهيم عامة وحساب لم تقرأ من صفحة محددة؛ أرقام افتراضية موسومة؛ تدريبات أصلية وليست امتحانات رسمية"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -295158,6 +295389,145 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "subj-self-python2",
+              "name": "بايثون المستوى الثاني",
+              "icon": "code",
+              "color": "#0E7490",
+              "color2": "#67E8F9",
+              "topics": [
+                {
+                  "id": "top-self-py2-data",
+                  "name": "بنى البيانات والملفات والأخطاء",
+                  "lessons": [
+                    {
+                      "id": "les-self-py2-1",
+                      "title": "القواميس والمجموعات: بيانات بأسماء بدل الأرقام",
+                      "minutes": 25,
+                      "requires": [
+                        "les-self-py-6"
+                      ],
+                      "summary": "هدف الدرس: أن تخزن البيانات الموسومة في قواميس وتتعامل مع المجموعات. القاموس dict يخزن أزواجا من مفتاح وقيمة بين { } مثل {\"name\": \"ليان\", \"age\": 15}، وتقرأ القيمة باسم المفتاح d[\"name\"] وتضيف زوجا جديدا بالإسناد. المفاتيح فريدة؛ تكرار المفتاح يستبدل قيمته. الدالة get ترجع قيمة افتراضية بدل الخطأ عند غياب المفتاح. المجموعة set تخزن عناصر فريدة بلا ترتيب وتفيد في إزالة التكرار واختبار الوجود بسرعة.",
+                      "points": [
+                        "d = {\"name\": \"ليان\"} قاموس بمفتاح \"name\" وقيمته \"ليان\".",
+                        "d[\"name\"] تقرأ القيمة؛ d[\"city\"] = \"نابلس\" تضيف زوجا جديدا.",
+                        "المفتاح المكرر يستبدل القيمة القديمة؛ المفاتيح لا تتكرر.",
+                        "d.get(\"phone\", \"غير معروف\") ترجع الافتراضي بدل خطأ KeyError.",
+                        "\"name\" in d يفحص وجود مفتاح.",
+                        "d.keys() وd.values() وd.items() تعرض المفاتيح والقيم والأزواج.",
+                        "s = {1, 2, 2, 3} مجموعة تصبح {1, 2, 3}؛ التكرار يحذف تلقائيا.",
+                        "set([1, 1, 2]) تحول قائمة إلى مجموعة لإزالة التكرار."
+                      ],
+                      "terms": [
+                        {
+                          "t": "قاموس",
+                          "d": "بنية تخزن أزواج مفتاح:قيمة وتقرأ القيم بالاسم"
+                        },
+                        {
+                          "t": "مفتاح",
+                          "d": "اسم فريد داخل القاموس يشير إلى قيمة"
+                        },
+                        {
+                          "t": "مجموعة",
+                          "d": "بنية تخزن عناصر فريدة بلا ترتيب"
+                        },
+                        {
+                          "t": "KeyError",
+                          "d": "خطأ يظهر عند قراءة مفتاح غير موجود بالقوسين"
+                        }
+                      ],
+                      "examples": [
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`student = {\"name\": \"ليان\", \"grade\": 90}`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(student[\"name\"])`</span><span style=\"display:block;margin-top:6px\">الناتج: ليان</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`student[\"city\"] = \"نابلس\"`</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`print(student.get(\"phone\", \"لا يوجد\"))`</span><span style=\"display:block;margin-top:6px\">الناتج: لا يوجد</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`nums = {1, 2, 2, 3, 3}`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(nums)`</span><span style=\"display:block;margin-top:6px\">الناتج: {1, 2, 3}</span>"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": []
+                    },
+                    {
+                      "id": "les-self-py2-2",
+                      "title": "النصوص المتقدمة وقراءة الملفات وكتابتها",
+                      "minutes": 25,
+                      "requires": [
+                        "les-self-py2-1"
+                      ],
+                      "summary": "هدف الدرس: أن تتقن دوال النصوص الشائعة وتقرأ الملفات وتكتبها. للنصوص دوال مثل lower وupper وstrip وsplit وreplace وstartswith، والدمج بـ join. القولبة الحديثة بـ f-string تدرج القيم داخل النص: f\"مرحبا {name}\". للملفات: open(\"file.txt\", \"r\") للقراءة و\"w\" للكتابة و\"a\" للإلحاق، وread يقرأ الكل وreadlines يعطي الأسطر قائمة، ونغلق الملف بـ close أو نستخدم with فيغلق تلقائيا.",
+                      "points": [
+                        "\"مرحبا\".upper() تعيد \"مرحبا\"؛ مع النص اللاتيني \"abc\".upper() تعيد \"ABC\".",
+                        "\"  نص  \".strip() يزيل الفراغات من الطرفين.",
+                        "\"أ،ب،ج\".split(\"،\") تعيد قائمة بالأجزاء.",
+                        "\"،\".join([\"أ\", \"ب\"]) تدمج القائمة في نص واحد.",
+                        "f\"عمري {age}\" تدرج قيمة المتغير داخل النص.",
+                        "open(\"data.txt\", \"r\", encoding=\"utf-8\") يفتح ملفا عربيا للقراءة.",
+                        "with open(...) as f: يضمن إغلاق الملف تلقائيا.",
+                        "الوضع \"w\" يمسح المحتوى القديم؛ الوضع \"a\" يلحق في النهاية."
+                      ],
+                      "terms": [
+                        {
+                          "t": "f-string",
+                          "d": "نص يبدأ بـ f قبل التنصيص ويدرج قيم المتغيرات بـ {}"
+                        },
+                        {
+                          "t": "ترميز",
+                          "d": "طريقة تمثيل الحروف بالبايتات؛ العربية تحتاج utf-8"
+                        },
+                        {
+                          "t": "with",
+                          "d": "بنية تفتح الملف وتغلقه تلقائيا عند انتهاء الكتلة"
+                        }
+                      ],
+                      "examples": [
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`name = \"ليان\"`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(f\"مرحبا {name}\")`</span><span style=\"display:block;margin-top:6px\">الناتج: مرحبا ليان</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`line = \"أ،ب،ج\"`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(line.split(\"،\"))`</span><span style=\"display:block;margin-top:6px\">الناتج: ['أ', 'ب', 'ج']</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`with open(\"notes.txt\", \"w\", encoding=\"utf-8\") as f:`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    f.write(\"أول سطر\")`</span><span style=\"display:block;margin-top:6px\">الناتج: كتب الملف وأغلق تلقائيا</span>"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": []
+                    },
+                    {
+                      "id": "les-self-py2-3",
+                      "title": "معالجة الأخطاء والمكتبات",
+                      "minutes": 25,
+                      "requires": [
+                        "les-self-py2-2"
+                      ],
+                      "summary": "هدف الدرس: أن تحمي برنامجك من الانهيار وتستفيد من مكتبات بايثون الجاهزة. الأخطاء أثناء التنفيذ (exceptions) توقف البرنامج إن لم تعالجها: try يحتوي الشيفرة الخطرة وexcept يلتقط الخطأ وينفذ بديلا، ويمكن تحديد النوع مثل except ValueError، وelse تنفذ عند النجاح وfinally تنفذ دائما. المكتبات كود جاهز تستورده بـ import: math للرياضيات وrandom للعشوائية وdatetime للتواريخ، ومنها تستدعي الدوال مثل math.sqrt(16).",
+                      "points": [
+                        "try: يحتوي الشيفرة التي قد تفشل؛ except: يلتقط الخطأ.",
+                        "except ValueError: يلتقط نوعا محددا من الأخطاء فقط.",
+                        "finally: تنفذ دائما سواء نجحت try أم فشلت.",
+                        "int(\"abc\") يرفع ValueError لأن النص ليس عددا.",
+                        "import math ثم math.sqrt(16) تعطي 4.0.",
+                        "random.randint(1, 6) يعطي عددا عشوائيا بين 1 و6 شاملا الطرفين.",
+                        "from math import pi يستورد اسما واحدا مباشرة.",
+                        "المكتبة القياسية تأتي مع بايثون دون تثبيت إضافي."
+                      ],
+                      "terms": [
+                        {
+                          "t": "استثناء",
+                          "d": "خطأ أثناء التنفيذ يمكن التقاطه ومعالجته بدل انهيار البرنامج"
+                        },
+                        {
+                          "t": "مكتبة",
+                          "d": "مجموعة دوال جاهزة تستوردها بـ import"
+                        },
+                        {
+                          "t": "ValueError",
+                          "d": "خطأ يرفع عند قيمة لا تناسب العملية مثل تحويل نص غير عددي"
+                        }
+                      ],
+                      "examples": [
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`try:`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    n = int(\"abc\")`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`except ValueError:`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`    print(\"ليس عددا\")`</span><span style=\"display:block;margin-top:6px\">الناتج: ليس عددا</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`import math`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(math.sqrt(16))`</span><span style=\"display:block;margin-top:6px\">الناتج: 4.0</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`import random`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`print(random.randint(1, 6))`</span><span style=\"display:block;margin-top:6px\">الناتج: عدد عشوائي بين 1 و6</span>"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": []
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -295363,6 +295733,136 @@
                       "refs": [
                         "res-self-bbc-lower"
                       ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "subj-self-en-conv",
+              "name": "الإنجليزية: محادثة يومية",
+              "icon": "globe",
+              "color": "#0D9488",
+              "color2": "#5EEAD4",
+              "topics": [
+                {
+                  "id": "top-self-enc-daily",
+                  "name": "محادثة الحياة اليومية",
+                  "lessons": [
+                    {
+                      "id": "les-self-enc-1",
+                      "title": "التحيات والتعارف: Greetings and introductions",
+                      "minutes": 20,
+                      "requires": [
+                        "les-self-en-5"
+                      ],
+                      "summary": "هدف الدرس: أن تحيي الآخرين وتعرف عن نفسك بالإنجليزية في المواقف اليومية. التحية الرسمية Good morning/afternoon/evening والعادية Hello أو Hi. للتعارف: What is your name? ويجاب My name is... أو I am...، وعبارة اللقاء Nice to meet you وردها Nice to meet you too. للسؤال عن الحال How are you? وتجاب I am fine, thank you أو Very well, thanks، ويمكن رد السؤال بـ And you?. الوداع: Goodbye أو Bye أو See you later.",
+                      "points": [
+                        "Hello وHi تحيتان عامتان؛ Hi أقل رسمية.",
+                        "Good morning للصباح وGood evening للمساء.",
+                        "What is your name? تجاب بـ My name is أحمد أو I am أحمد.",
+                        "Nice to meet you تقال عند أول لقاء وردها Nice to meet you too.",
+                        "How are you? تجاب بـ I am fine, thank you ويسأل رد السؤال And you?.",
+                        "See you later تعني أراك لاحقا وتصلح للوداع بين الأصدقاء.",
+                        "This is... تستخدم لتقديم شخص آخر: This is my friend Omar."
+                      ],
+                      "terms": [
+                        {
+                          "t": "greeting",
+                          "d": "تحية: كلمة أو جملة تبدأ بها اللقاء مثل Hello"
+                        },
+                        {
+                          "t": "introduction",
+                          "d": "تعارف: أن تقول اسمك أو تقدم شخصا لآخر"
+                        },
+                        {
+                          "t": "formal",
+                          "d": "رسمي: أسلوب يناسب العمل والغرباء مثل Good morning"
+                        }
+                      ],
+                      "examples": [
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`A: Good morning! What is your name?`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`B: My name is Sara. Nice to meet you.`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`A: Nice to meet you too.`</span><span style=\"display:block;margin-top:6px\">المعنى: صباح الخير! ما اسمك؟ / اسمي سارة، تشرفت بمعرفتك / وأنا تشرفت بك</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`A: How are you?`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`B: I am fine, thank you. And you?`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`A: Very well, thanks.`</span><span style=\"display:block;margin-top:6px\">المعنى: كيف حالك؟ / بخير شكرا، وأنت؟ / بخير جدا شكرا</span>"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": []
+                    },
+                    {
+                      "id": "les-self-enc-2",
+                      "title": "في المتجر والأرقام: Shopping and numbers",
+                      "minutes": 20,
+                      "requires": [
+                        "les-self-enc-1"
+                      ],
+                      "summary": "هدف الدرس: أن تشتري وتسأل عن الأسعار بالإنجليزية وتستخدم الأرقام بثقة. الأرقام الأساسية one إلى ten ثم eleven, twelve, thirteen... والعشرات twenty, thirty إلى one hundred. في المتجر: How much is this? للسؤال عن السعر ويجاب It is five dinars. للطلب بأدب: Can I have...?, please. وللدفع: Here you are ويقابلها Thank you. كلمات مفيدة: cheap رخيص وexpensive غال وdiscount خصم.",
+                      "points": [
+                        "الأرقام 1-10: one, two, three, four, five, six, seven, eight, nine, ten.",
+                        "13-19 تنتهي بـ -teen: thirteen, fourteen... والعشرات بـ -ty: thirty, forty.",
+                        "21 يقال twenty-one بوصل العددين بشرطة.",
+                        "How much is this? سؤال السعر للمفرد، وHow much are these? للجمع.",
+                        "It is three dinars للإجابة عن السعر.",
+                        "Can I have a coffee, please? طلب مهذب.",
+                        "cheap رخيص وexpensive غال؛ على العرض sale تخفيضات."
+                      ],
+                      "terms": [
+                        {
+                          "t": "price",
+                          "d": "سعر: ما تدفعه مقابل السلعة"
+                        },
+                        {
+                          "t": "discount",
+                          "d": "خصم: تخفيض من السعر الأصلي"
+                        },
+                        {
+                          "t": "receipt",
+                          "d": "إيصال: ورقة تثبت الشراء"
+                        }
+                      ],
+                      "examples": [
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`A: How much is this shirt?`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`B: It is fifteen dinars.`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`A: Can I have it, please?`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`B: Here you are.`</span><span style=\"display:block;margin-top:6px\">المعنى: بكم هذا القميص؟ / بخمسة عشر دينارا / هل لي به من فضلك؟ / تفضل</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`twenty-one = 21`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`forty-five = 45`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`one hundred = 100`</span><span style=\"display:block;margin-top:6px\">المعنى: وصل العشرات بالآحاد بشرطة</span>"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": []
+                    },
+                    {
+                      "id": "les-self-enc-3",
+                      "title": "الاتجاهات والوقت: Directions and time",
+                      "minutes": 20,
+                      "requires": [
+                        "les-self-enc-2"
+                      ],
+                      "summary": "هدف الدرس: أن تسأل عن الطريق وتفهم الإجابة وتقول الوقت بالإنجليزية. للسؤال: Where is the bank? أو Excuse me, how can I get to the station?. الإرشاد: go straight ahead امض مستقيما, turn left انعطف يسارا, turn right يمينا, it is on your left على يسارك, next to بجانب, opposite مقابل, near قريب من. للوقت: What time is it? ويجاب It is three o'clock، والنصف half past three والربع quarter past / quarter to.",
+                      "points": [
+                        "Excuse me تفتتح السؤال بأدب مع الغرباء.",
+                        "Where is the...? للسؤال عن مكان مفرد.",
+                        "go straight ahead امض إلى الأمام مباشرة.",
+                        "turn left / turn right للانعطاف يسارا أو يمينا.",
+                        "next to بجانب وopposite في الجهة المقابلة وnear قريب.",
+                        "It is two o'clock الساعة الثانية تماما.",
+                        "half past five = 5:30 و quarter past five = 5:15 و quarter to six = 5:45.",
+                        "أيام الأسبوع: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday."
+                      ],
+                      "terms": [
+                        {
+                          "t": "direction",
+                          "d": "اتجاه: وصف الطريق إلى مكان"
+                        },
+                        {
+                          "t": "landmark",
+                          "d": "معلم: بنية معروفة تستدل بها مثل مسجد أو بنك"
+                        },
+                        {
+                          "t": "past / to",
+                          "d": "بعد / قبل الساعة في قول الوقت"
+                        }
+                      ],
+                      "examples": [
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`A: Excuse me, where is the pharmacy?`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`B: Go straight ahead, then turn left. It is next to the bank.`</span><span style=\"display:block;margin-top:6px\">المعنى: عفوا أين الصيدلية؟ / امض مستقيما ثم انعطف يسارا، إنها بجانب البنك</span>",
+                        "<span dir=\"ltr\" style=\"display:block;text-align:left\">`half past seven = 7:30`</span><span dir=\"ltr\" style=\"display:block;text-align:left\">`quarter to nine = 8:45`</span><span style=\"display:block;margin-top:6px\">المعنى: النصف = 30 دقيقة والربع = 15</span>"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": []
                     }
                   ]
                 }
