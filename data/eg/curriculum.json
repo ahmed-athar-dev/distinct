@@ -25705,6 +25705,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-me-x1",
+                      "title": "Calculating moments and balancing a seesaw",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The moment of a force about a point is the force times the perpendicular distance from the point to the line of action of the force: moment = F x d. Its unit is the newton metre (N m). A force of 10 N at a perpendicular distance of 0.5 m gives a moment of 5 N m. For a body in equilibrium, the sum of the clockwise moments equals the sum of the anticlockwise moments. If 20 N acts 2 m to the left of the pivot, a force F at 4 m on the right balances it when 4F = 40, so F = 10 N.",
+                      "points": [
+                        "Moment = force x perpendicular distance.",
+                        "Unit: N m.",
+                        "Equilibrium: clockwise moments = anticlockwise moments."
+                      ],
+                      "terms": [
+                        {
+                          "t": "moment",
+                          "d": "turning effect of a force"
+                        },
+                        {
+                          "t": "pivot",
+                          "d": "the fixed point of turning"
+                        },
+                        {
+                          "t": "equilibrium",
+                          "d": "a state of balance"
+                        }
+                      ],
+                      "examples": [
+                        "A 10 N force at 0.5 m from a pivot has a moment of 5 N m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -25820,6 +25853,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-me-x2",
+                      "title": "Resultant of like parallel forces and beam reactions",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Two like parallel forces act in the same direction. Their resultant is their sum and it acts between them, closer to the larger force. For forces 6 N and 4 N acting 5 m apart, the resultant is 10 N. Taking moments about the 6 N force, 10 x d = 4 x 5, so d = 2 m from the 6 N force. A uniform beam of weight 60 N and length 6 m resting on two end supports has equal reactions of 30 N each, because its weight acts at the middle.",
+                      "points": [
+                        "Like parallel forces: resultant = sum.",
+                        "The resultant is closer to the larger force.",
+                        "Use moments to find its line of action."
+                      ],
+                      "terms": [
+                        {
+                          "t": "resultant",
+                          "d": "a single force with the same effect"
+                        },
+                        {
+                          "t": "like forces",
+                          "d": "parallel forces in the same direction"
+                        },
+                        {
+                          "t": "reaction",
+                          "d": "the force of a support"
+                        }
+                      ],
+                      "examples": [
+                        "A uniform beam of weight 60 N on two end supports has reactions of 30 N each."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -25930,6 +25996,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-me-x3",
+                      "title": "The moment of a couple",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "A couple is a pair of equal and opposite parallel forces that do not act along the same line. A couple has no resultant force, but it has a turning effect. The moment of a couple is the force times the perpendicular distance between the lines of action: moment = F x d. Two forces of 8 N acting 0.5 m apart give a moment of 4 N m. The moment of a couple is the same about any point. To balance a couple, another couple of equal and opposite moment is needed.",
+                      "points": [
+                        "A couple has two equal, opposite, parallel forces.",
+                        "Moment = F x d.",
+                        "The same about any point."
+                      ],
+                      "terms": [
+                        {
+                          "t": "couple",
+                          "d": "two equal opposite parallel forces"
+                        },
+                        {
+                          "t": "turning effect",
+                          "d": "tendency to rotate"
+                        },
+                        {
+                          "t": "arm of the couple",
+                          "d": "the distance between the forces"
+                        }
+                      ],
+                      "examples": [
+                        "Turning a steering wheel with two hands applies a couple."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -26035,6 +26134,39 @@
                       ],
                       "examples": [
                         "A body thrown upward at 20 m/s rises h = 400 / 19.6 about 20.4 m before falling back, returning with the same speed."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-me-x4",
+                      "title": "Velocity and acceleration from displacement; free fall",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "If displacement is s = 3t squared + 2t, then velocity is v = ds/dt = 6t + 2 and acceleration is a = dv/dt = 6. At t = 2 s, v = 14 m/s. For a body falling freely from rest with g = 10 m/s squared, v = gt and s = 1/2 gt squared. After 3 s, v = 30 m/s and the distance fallen is 1/2 x 10 x 9 = 45 m. The equation v squared = u squared + 2as links speeds and displacement.",
+                      "points": [
+                        "v = ds/dt, a = dv/dt.",
+                        "Free fall: v = gt, s = 1/2 gt squared.",
+                        "Use g = 10 m/s squared as given."
+                      ],
+                      "terms": [
+                        {
+                          "t": "displacement",
+                          "d": "position change with direction"
+                        },
+                        {
+                          "t": "free fall",
+                          "d": "motion under gravity only"
+                        },
+                        {
+                          "t": "derivative",
+                          "d": "rate of change"
+                        }
+                      ],
+                      "examples": [
+                        "For s = 3t squared + 2t, at t = 2 the velocity is 14 m/s."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -26160,6 +26292,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-me-x5",
+                      "title": "Newton's second law with connected bodies",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Newton's second law says F = ma. A net force of 20 N on a 4 kg body gives an acceleration of 20 / 4 = 5 m/s squared. For two bodies of masses 3 kg and 2 kg joined by a string over a smooth pulley (g = 10), the acceleration is a = (3 - 2) x 10 / (3 + 2) = 2 m/s squared. For the 3 kg body: 30 - T = 3 x 2, so the tension is T = 24 N. The same tension acts on both bodies.",
+                      "points": [
+                        "F = ma with the net force.",
+                        "Connected bodies share the same acceleration.",
+                        "Tension is the same on both sides of a smooth pulley."
+                      ],
+                      "terms": [
+                        {
+                          "t": "net force",
+                          "d": "the total force on a body"
+                        },
+                        {
+                          "t": "tension",
+                          "d": "the pulling force in a string"
+                        },
+                        {
+                          "t": "smooth pulley",
+                          "d": "a pulley with no friction"
+                        }
+                      ],
+                      "examples": [
+                        "For masses 3 kg and 2 kg over a smooth pulley, a = 2 m/s squared and T = 24 N."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -26270,6 +26435,39 @@
                       ],
                       "examples": [
                         "A 1000 kg car at 20 m/s holds 200 kJ of kinetic energy; stopping it over 50 m requires a friction force of 4 kN."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-me-x6",
+                      "title": "Work, kinetic energy and power calculations",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Work done by a constant force is W = F s cos theta. A force of 10 N moving a body 5 m in its own direction does 50 J of work. Kinetic energy is 1/2 m v squared, so a 2 kg body at 3 m/s has 9 J. Gravitational potential energy is m g h, so 2 kg raised 5 m (g = 10) gains 100 J. Power is the rate of doing work: P = W / t, so 600 J in 30 s is 20 W. Also P = F v, so 50 N at 4 m/s gives 200 W.",
+                      "points": [
+                        "W = F s cos theta.",
+                        "KE = 1/2 m v squared, PE = m g h.",
+                        "P = W / t = F v."
+                      ],
+                      "terms": [
+                        {
+                          "t": "work",
+                          "d": "force times displacement in its direction"
+                        },
+                        {
+                          "t": "power",
+                          "d": "rate of doing work"
+                        },
+                        {
+                          "t": "watt",
+                          "d": "one joule per second"
+                        }
+                      ],
+                      "examples": [
+                        "600 J of work in 30 s gives a power of 20 W."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -26394,6 +26592,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mf-x1",
+                      "title": "Calculer des moments et équilibrer une balançoire",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le moment d'une force par rapport à un point est la force multipliée par la distance perpendiculaire entre le point et la droite d'action de la force : moment = F x d. Son unité est le newton mètre (N m). Une force de 10 N à une distance perpendiculaire de 0,5 m donne un moment de 5 N m. Pour un corps en équilibre, la somme des moments horaires égale la somme des moments antihoraires. Si 20 N agit à 2 m à gauche du pivot, une force F à 4 m à droite l'équilibre quand 4F = 40, donc F = 10 N.",
+                      "points": [
+                        "Moment = force x distance perpendiculaire.",
+                        "Unité : N m.",
+                        "Équilibre : moments horaires = moments antihoraires."
+                      ],
+                      "terms": [
+                        {
+                          "t": "moment",
+                          "d": "effet de rotation d'une force"
+                        },
+                        {
+                          "t": "pivot",
+                          "d": "point fixe de rotation"
+                        },
+                        {
+                          "t": "équilibre",
+                          "d": "état de balance"
+                        }
+                      ],
+                      "examples": [
+                        "Une force de 10 N à 0,5 m d'un pivot a un moment de 5 N m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -26509,6 +26740,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mf-x2",
+                      "title": "Résultante de forces parallèles de même sens et réactions d'appuis",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Deux forces parallèles de même sens ont une résultante égale à leur somme, qui s'applique entre elles, plus près de la plus grande force. Pour des forces de 6 N et 4 N distantes de 5 m, la résultante est 10 N. En prenant les moments par rapport à la force de 6 N, 10 x d = 4 x 5, donc d = 2 m de la force de 6 N. Une poutre homogène de poids 60 N et de longueur 6 m sur deux appuis aux extrémités a deux réactions égales de 30 N, car son poids s'applique en son milieu.",
+                      "points": [
+                        "Forces de même sens : résultante = somme.",
+                        "La résultante est plus proche de la plus grande force.",
+                        "On utilise les moments pour sa ligne d'action."
+                      ],
+                      "terms": [
+                        {
+                          "t": "résultante",
+                          "d": "force unique de même effet"
+                        },
+                        {
+                          "t": "forces de même sens",
+                          "d": "forces parallèles dans la même direction"
+                        },
+                        {
+                          "t": "réaction",
+                          "d": "force exercée par un appui"
+                        }
+                      ],
+                      "examples": [
+                        "Une poutre homogène de poids 60 N sur deux appuis a des réactions de 30 N chacune."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -26619,6 +26883,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mf-x3",
+                      "title": "Le moment d'un couple",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Un couple est formé de deux forces parallèles, égales et opposées, qui n'ont pas la même droite d'action. Un couple n'a pas de résultante, mais il a un effet de rotation. Le moment d'un couple est la force multipliée par la distance perpendiculaire entre les droites d'action : moment = F x d. Deux forces de 8 N distantes de 0,5 m donnent un moment de 4 N m. Le moment d'un couple est le même par rapport à n'importe quel point. Pour équilibrer un couple, il faut un autre couple de moment égal et opposé.",
+                      "points": [
+                        "Un couple : deux forces égales, opposées, parallèles.",
+                        "Moment = F x d.",
+                        "Le même par rapport à tout point."
+                      ],
+                      "terms": [
+                        {
+                          "t": "couple",
+                          "d": "deux forces parallèles égales et opposées"
+                        },
+                        {
+                          "t": "effet de rotation",
+                          "d": "tendance à faire tourner"
+                        },
+                        {
+                          "t": "bras du couple",
+                          "d": "distance entre les forces"
+                        }
+                      ],
+                      "examples": [
+                        "Tourner un volant avec deux mains applique un couple."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -26724,6 +27021,39 @@
                       ],
                       "examples": [
                         "Lancé vertical à 20 m/s : temps de montée = 20/9.8 ≈ 2.04 s, hauteur maximale = 400/19.6 ≈ 20.4 m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-mf-x4",
+                      "title": "Vitesse et accélération à partir du déplacement ; chute libre",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Si le déplacement est s = 3t au carré + 2t, la vitesse est v = ds/dt = 6t + 2 et l'accélération est a = dv/dt = 6. À t = 2 s, v = 14 m/s. Pour un corps en chute libre depuis le repos avec g = 10 m/s2, v = gt et s = 1/2 gt au carré. Après 3 s, v = 30 m/s et la distance parcourue est 1/2 x 10 x 9 = 45 m. L'équation v au carré = u au carré + 2as relie vitesses et déplacement.",
+                      "points": [
+                        "v = ds/dt, a = dv/dt.",
+                        "Chute libre : v = gt, s = 1/2 gt au carré.",
+                        "On prend g = 10 m/s2 comme donné."
+                      ],
+                      "terms": [
+                        {
+                          "t": "déplacement",
+                          "d": "changement de position avec direction"
+                        },
+                        {
+                          "t": "chute libre",
+                          "d": "mouvement sous la seule gravité"
+                        },
+                        {
+                          "t": "dérivée",
+                          "d": "taux de variation"
+                        }
+                      ],
+                      "examples": [
+                        "Pour s = 3t au carré + 2t, à t = 2 la vitesse est 14 m/s."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -26849,6 +27179,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-mf-x5",
+                      "title": "Deuxième loi de Newton avec des corps liés",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La deuxième loi de Newton s'écrit F = ma. Une force résultante de 20 N sur un corps de 4 kg donne une accélération de 20 / 4 = 5 m/s2. Pour deux corps de masses 3 kg et 2 kg reliés par un fil sur une poulie lisse (g = 10), l'accélération est a = (3 - 2) x 10 / (3 + 2) = 2 m/s2. Pour le corps de 3 kg : 30 - T = 3 x 2, donc la tension est T = 24 N. La même tension s'exerce sur les deux corps.",
+                      "points": [
+                        "F = ma avec la force résultante.",
+                        "Les corps liés ont la même accélération.",
+                        "La tension est la même des deux côtés d'une poulie lisse."
+                      ],
+                      "terms": [
+                        {
+                          "t": "force résultante",
+                          "d": "force totale sur un corps"
+                        },
+                        {
+                          "t": "tension",
+                          "d": "force de traction dans un fil"
+                        },
+                        {
+                          "t": "poulie lisse",
+                          "d": "poulie sans frottement"
+                        }
+                      ],
+                      "examples": [
+                        "Pour des masses de 3 kg et 2 kg sur une poulie lisse, a = 2 m/s2 et T = 24 N."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -26959,6 +27322,39 @@
                       ],
                       "examples": [
                         "Distance d'arrêt proportionnelle à v² : passer de 50 à 100 km/h multiplie la distance de freinage par quatre environ."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-mf-x6",
+                      "title": "Travail, énergie cinétique et puissance",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le travail d'une force constante est W = F s cos theta. Une force de 10 N déplaçant un corps de 5 m dans sa propre direction fournit 50 J. L'énergie cinétique est 1/2 m v au carré, donc un corps de 2 kg à 3 m/s a 9 J. L'énergie potentielle de pesanteur est m g h, donc 2 kg élevés de 5 m (g = 10) gagnent 100 J. La puissance est le travail par unité de temps : P = W / t, donc 600 J en 30 s font 20 W. Aussi P = F v, donc 50 N à 4 m/s donnent 200 W.",
+                      "points": [
+                        "W = F s cos theta.",
+                        "Ec = 1/2 m v au carré, Ep = m g h.",
+                        "P = W / t = F v."
+                      ],
+                      "terms": [
+                        {
+                          "t": "travail",
+                          "d": "force fois déplacement dans sa direction"
+                        },
+                        {
+                          "t": "puissance",
+                          "d": "travail par unité de temps"
+                        },
+                        {
+                          "t": "watt",
+                          "d": "un joule par seconde"
+                        }
+                      ],
+                      "examples": [
+                        "600 J de travail en 30 s donnent une puissance de 20 W."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
