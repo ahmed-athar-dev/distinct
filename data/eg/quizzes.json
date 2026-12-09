@@ -419235,6 +419235,394 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-mte-x1-e551",
+      "lessonId": "eg-les-mte-x1",
+      "topicId": "eg-top-g10-mte-prop",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: The midpoint theorem",
+      "questions": [
+        {
+          "id": "e551-mte-x1q1",
+          "type": "mcq",
+          "body": "D and E are midpoints of AB and AC. If BC = 18 cm, then DE equals:",
+          "choices": [
+            "9 cm",
+            "6 cm",
+            "36 cm",
+            "18 cm"
+          ],
+          "answer": 0,
+          "explain": "DE is half of BC, so 18 / 2 = 9 cm.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x1q2",
+          "type": "mcq",
+          "body": "The segment joining two midpoints of a triangle is:",
+          "choices": [
+            "equal to the third side",
+            "longer than the third side",
+            "perpendicular to the third side",
+            "parallel to the third side"
+          ],
+          "answer": 3,
+          "explain": "It is parallel to the third side.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x1q3",
+          "type": "mcq",
+          "body": "If DE = 5 cm joins the midpoints of two sides, the third side equals:",
+          "choices": [
+            "15 cm",
+            "2.5 cm",
+            "10 cm",
+            "5 cm"
+          ],
+          "answer": 2,
+          "explain": "The third side is twice DE.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x1q4",
+          "type": "mcq",
+          "body": "In triangle ABC, D is the midpoint of AB and DE is parallel to BC with E on AC. Then E is:",
+          "choices": [
+            "the midpoint of AC",
+            "the vertex C",
+            "the midpoint of BC",
+            "outside the triangle"
+          ],
+          "answer": 0,
+          "explain": "A line through a midpoint parallel to a side bisects the other side.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x1q5",
+          "type": "tf",
+          "body": "The segment joining two midpoints of a triangle is half the third side.",
+          "answer": true,
+          "explain": "This is the midpoint theorem.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x1q6",
+          "type": "tf",
+          "body": "The segment joining two midpoints of a triangle is equal in length to the third side.",
+          "answer": false,
+          "explain": "It is only half as long.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x1q7",
+          "type": "written",
+          "body": "The third side of a triangle is 26 cm. Find the segment joining the midpoints of the other two sides.",
+          "modelAnswer": "13 cm, because the segment is half of the third side.",
+          "explain": "Divide by 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x1q8",
+          "type": "written",
+          "body": "Explain why the midpoint segment is parallel to the third side.",
+          "modelAnswer": "By the midpoint theorem, the segment divides two sides in equal ratios, so it is parallel to the third side.",
+          "explain": "Equal ratios give parallel lines.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mte-x2-e551",
+      "lessonId": "eg-les-mte-x2",
+      "topicId": "eg-top-g10-me-alg",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Evaluating functions and finding the range",
+      "questions": [
+        {
+          "id": "e551-mte-x2q1",
+          "type": "mcq",
+          "body": "If f(x) = 2x + 3, then f(4) equals:",
+          "choices": [
+            "11",
+            "14",
+            "8",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "2(4) + 3 = 11.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x2q2",
+          "type": "mcq",
+          "body": "If f(x) = x squared - 1, then f(3) equals:",
+          "choices": [
+            "5",
+            "2",
+            "8",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "9 - 1 = 8 (as shown in the lesson text).",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x2q3",
+          "type": "mcq",
+          "body": "For f(x) = 2x + 3 with domain {1, 2, 3}, the range is:",
+          "choices": [
+            "{3, 5, 7}",
+            "{2, 4, 6}",
+            "{1, 2, 3}",
+            "{5, 7, 9}"
+          ],
+          "answer": 3,
+          "explain": "The outputs are 5, 7 and 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x2q4",
+          "type": "mcq",
+          "body": "The set of all possible inputs of a function is called its:",
+          "choices": [
+            "slope",
+            "domain",
+            "range",
+            "image set only"
+          ],
+          "answer": 1,
+          "explain": "Inputs form the domain.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x2q5",
+          "type": "tf",
+          "body": "In a function, each input has exactly one output.",
+          "answer": true,
+          "explain": "This defines a function.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x2q6",
+          "type": "tf",
+          "body": "If f(x) = 5x, then f(2) = 7.",
+          "answer": false,
+          "explain": "f(2) = 10 (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x2q7",
+          "type": "written",
+          "body": "Find f(-2) if f(x) = 3x + 4.",
+          "modelAnswer": "f(-2) = 3(-2) + 4 = -2.",
+          "explain": "Substitute (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x2q8",
+          "type": "written",
+          "body": "Explain the difference between domain and range.",
+          "modelAnswer": "The domain is the set of inputs, while the range is the set of outputs.",
+          "explain": "Inputs and outputs.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mte-x3-e551",
+      "lessonId": "eg-les-mte-x3",
+      "topicId": "eg-top-g10-me-sim",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Scale factor and the area of similar polygons",
+      "questions": [
+        {
+          "id": "e551-mte-x3q1",
+          "type": "mcq",
+          "body": "Two similar polygons have scale factor 3. The ratio of their areas is:",
+          "choices": [
+            "3",
+            "6",
+            "27",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "Area ratio is k squared = 9.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x3q2",
+          "type": "mcq",
+          "body": "A triangle has area 4 cm squared. A similar triangle has scale factor 2. Its area is:",
+          "choices": [
+            "8 cm squared",
+            "6 cm squared",
+            "2 cm squared",
+            "16 cm squared"
+          ],
+          "answer": 3,
+          "explain": "4 x 2 squared = 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x3q3",
+          "type": "mcq",
+          "body": "Two similar polygons have perimeters 10 and 30. The scale factor is:",
+          "choices": [
+            "9",
+            "20",
+            "3",
+            "1/3"
+          ],
+          "answer": 2,
+          "explain": "30 / 10 = 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x3q4",
+          "type": "mcq",
+          "body": "Which stays the same in similar polygons?",
+          "choices": [
+            "the side lengths",
+            "the areas",
+            "the measure of corresponding angles",
+            "the perimeters"
+          ],
+          "answer": 2,
+          "explain": "Angles stay equal.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x3q5",
+          "type": "tf",
+          "body": "In similar polygons, the ratio of areas equals the ratio of sides.",
+          "answer": false,
+          "explain": "It equals the square of the ratio of sides.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x3q6",
+          "type": "tf",
+          "body": "Similar polygons have equal corresponding angles.",
+          "answer": true,
+          "explain": "This is part of the definition.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x3q7",
+          "type": "written",
+          "body": "Two similar rectangles have scale factor 2. The small one has area 6. Find the large area.",
+          "modelAnswer": "6 x 4 = 24 square units, because area scales by k squared.",
+          "explain": "k squared is 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x3q8",
+          "type": "written",
+          "body": "Why is the area ratio not equal to the scale factor?",
+          "modelAnswer": "Area has two dimensions, so both length and width are multiplied by k, giving k squared.",
+          "explain": "Two dimensions.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-mte-x4-e551",
+      "lessonId": "eg-les-mte-x4",
+      "topicId": "eg-top-g10-me-trig",
+      "subjectId": "eg-subj-g10-math-en",
+      "title": "اختبار: Trigonometric ratios of special angles",
+      "questions": [
+        {
+          "id": "e551-mte-x4q1",
+          "type": "mcq",
+          "body": "sin 30 equals:",
+          "choices": [
+            "1",
+            "root 3 / 2",
+            "1/2",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "This is a special value.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x4q2",
+          "type": "mcq",
+          "body": "tan 45 equals:",
+          "choices": [
+            "1",
+            "1/2",
+            "root 3",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "Opposite and adjacent are equal.",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x4q3",
+          "type": "mcq",
+          "body": "cos 60 equals:",
+          "choices": [
+            "1/2",
+            "root 2",
+            "root 3 / 2",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "cos 60 = sin 30.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x4q4",
+          "type": "mcq",
+          "body": "In a right triangle the hypotenuse is 12 and one angle is 30. The side opposite that angle is:",
+          "choices": [
+            "24",
+            "6",
+            "4",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "12 x sin 30 = 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x4q5",
+          "type": "tf",
+          "body": "sin 30 = cos 60.",
+          "answer": true,
+          "explain": "sin x = cos (90 - x).",
+          "difficulty": 1
+        },
+        {
+          "id": "e551-mte-x4q6",
+          "type": "tf",
+          "body": "tan 45 = 0.",
+          "answer": false,
+          "explain": "tan 45 = 1 (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x4q7",
+          "type": "written",
+          "body": "In a right triangle the opposite side is 5 and the adjacent side is 5. Find the angle.",
+          "modelAnswer": "tan = 5/5 = 1, so the angle is 45 degrees.",
+          "explain": "tan 45 = 1 (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e551-mte-x4q8",
+          "type": "written",
+          "body": "Explain why sin 40 equals cos 50.",
+          "modelAnswer": "The two angles are complementary, and sin x = cos (90 - x), so sin 40 = cos 50.",
+          "explain": "Complementary angles.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
