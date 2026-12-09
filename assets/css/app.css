@@ -494,3 +494,33 @@ body.reading .explain{font-size:16px;line-height:1.95}
 body.reading .card strong{color:var(--text);font-weight:700}
 .searchbar input{border:0!important;background:transparent!important;box-shadow:none!important;min-width:0;width:auto;padding:8px 10px}
 .searchbar .btn,.searchbar button{flex:none}
+
+/* Premium v2: calm, minimal, clear hierarchy (CSS only, no function changes) */
+.section{margin-block:clamp(26px,5vw,44px)}
+.section-head{margin-bottom:14px}
+.section-head h2{font-size:clamp(19px,4.6vw,23px);font-weight:700;letter-spacing:0;color:var(--text)}
+.section-head .section-more{font-size:13px;color:var(--muted);opacity:.9}
+.card{border-color:color-mix(in srgb,var(--border) 70%,transparent);padding:clamp(16px,4vw,22px)}
+.card.hover:hover{transform:translateY(-2px)}
+/* continue-learning is the primary action on home */
+#continue-section{margin-top:-6px}
+#continue-section .card{border-color:rgba(124,92,255,.45);background:linear-gradient(135deg,rgba(124,92,255,.16),rgba(34,211,238,.08)),var(--surface)}
+/* one icon style: same stroke, consistent sizing */
+.lucide{stroke-width:1.8}
+.btn .lucide,.chip .lucide,.section-more .lucide{width:18px;height:18px}
+.card>.lucide:first-child,.card .icon-box .lucide{width:22px;height:22px}
+/* quiz: clearer feedback and calm transitions */
+.choice{transition:border-color .18s ease,background .18s ease,transform .18s ease;padding:14px 16px;border-radius:14px}
+.choice:not(.correct):not(.wrong):hover{transform:translateY(-1px)}
+.choice.correct{background:rgba(34,197,94,.18);box-shadow:0 0 0 1px var(--success) inset}
+.choice.wrong{background:rgba(239,68,68,.16);box-shadow:0 0 0 1px var(--danger) inset}
+.choice.correct,.choice.wrong{animation:dstPop .24s ease}
+@keyframes dstPop{0%{transform:scale(.985)}60%{transform:scale(1.01)}100%{transform:scale(1)}}
+body.reading .container,body.reading main{max-width:720px}
+body.reading h1{font-size:clamp(24px,6vw,30px);line-height:1.5}
+body.reading h2{font-size:clamp(20px,5vw,24px);margin-top:1.6em}
+@media (max-width:520px){
+  .container{padding-inline:14px}
+  .card{border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){.choice,.choice.correct,.choice.wrong{animation:none;transition:none}}
