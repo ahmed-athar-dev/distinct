@@ -647206,6 +647206,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-tvs3-fold",
+      "lessonId": "les-tvs3-fold",
+      "topicId": "top-ds-tvsplx-adv2",
+      "subjectId": "subj-ds-tvsplx",
+      "title": "اختبار: حجم الطية: تعمق",
+      "questions": [
+        {
+          "id": "tvs3965-fold-1",
+          "type": "mcq",
+          "body": "100 عينة و5 طيات:",
+          "choices": [
+            "20",
+            "500",
+            "5",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "100÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-fold-2",
+          "type": "mcq",
+          "body": "90 عينة و3 طيات:",
+          "choices": [
+            "270",
+            "30",
+            "3",
+            "33"
+          ],
+          "answer": 1,
+          "explain": "90÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-fold-3",
+          "type": "mcq",
+          "body": "200 عينة و5 طيات:",
+          "choices": [
+            "1000",
+            "4",
+            "40",
+            "45"
+          ],
+          "answer": 2,
+          "explain": "200÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-fold-4",
+          "type": "mcq",
+          "body": "حجم الطية =",
+          "choices": [
+            "الكلي × الطيات",
+            "الطيات ÷ الكلي",
+            "الكلي − الطيات",
+            "الكلي ÷ عدد الطيات"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-fold-5",
+          "type": "mcq",
+          "body": "120 عينة و4 طيات تعطي:",
+          "choices": [
+            "30",
+            "480",
+            "4",
+            "34"
+          ],
+          "answer": 0,
+          "explain": "120÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-fold-6",
+          "type": "tf",
+          "body": "الطية = الكلي ÷ عدد الطيات.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-fold-7",
+          "type": "tf",
+          "body": "100÷5 تساوي 500.",
+          "answer": false,
+          "explain": "20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-fold-8",
+          "type": "tf",
+          "body": "90÷3 تساوي 30.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-fold-9",
+          "type": "tf",
+          "body": "200÷5 تساوي 45.",
+          "answer": false,
+          "explain": "40. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-tvs3-train",
+      "lessonId": "les-tvs3-train",
+      "topicId": "top-ds-tvsplx-adv2",
+      "subjectId": "subj-ds-tvsplx",
+      "title": "اختبار: تدريب كل جولة: تعمق",
+      "questions": [
+        {
+          "id": "tvs3965-train-1",
+          "type": "mcq",
+          "body": "5 طيات بحجم 20 تدريب الجولة:",
+          "choices": [
+            "100",
+            "80",
+            "20",
+            "40"
+          ],
+          "answer": 1,
+          "explain": "4×20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-train-2",
+          "type": "mcq",
+          "body": "3 طيات بحجم 30 تدريب الجولة:",
+          "choices": [
+            "90",
+            "30",
+            "60",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "2×30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-train-3",
+          "type": "mcq",
+          "body": "5 طيات بحجم 40 تدريب الجولة:",
+          "choices": [
+            "200",
+            "40",
+            "120",
+            "160"
+          ],
+          "answer": 3,
+          "explain": "4×40. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-train-4",
+          "type": "mcq",
+          "body": "تدريب الجولة =",
+          "choices": [
+            "(عدد الطيات − 1) × حجم الطية",
+            "حجم الطية فقط",
+            "الكلي × الطيات",
+            "الطيات − 1"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-train-5",
+          "type": "mcq",
+          "body": "4 طيات بحجم 30 تدريبها:",
+          "choices": [
+            "120",
+            "90",
+            "30",
+            "60"
+          ],
+          "answer": 1,
+          "explain": "3×30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-train-6",
+          "type": "tf",
+          "body": "التدريب = (الطيات − 1) × الحجم.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-train-7",
+          "type": "tf",
+          "body": "4×20 تساوي 20.",
+          "answer": false,
+          "explain": "80. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-train-8",
+          "type": "tf",
+          "body": "2×30 تساوي 60.",
+          "answer": true,
+          "explain": "ضرب. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-train-9",
+          "type": "tf",
+          "body": "4×40 تساوي 120.",
+          "answer": false,
+          "explain": "160. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-tvs3-rounds",
+      "lessonId": "les-tvs3-rounds",
+      "topicId": "top-ds-tvsplx-adv2",
+      "subjectId": "subj-ds-tvsplx",
+      "title": "اختبار: عدد الجولات وتغطية البيانات",
+      "questions": [
+        {
+          "id": "tvs3965-rounds-1",
+          "type": "mcq",
+          "body": "5 طيات عدد الجولات:",
+          "choices": [
+            "20",
+            "25",
+            "5",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "عدد الطيات.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-rounds-2",
+          "type": "mcq",
+          "body": "5 طيات بحجم 20 تغطي اختبارا:",
+          "choices": [
+            "20",
+            "500",
+            "80",
+            "100"
+          ],
+          "answer": 3,
+          "explain": "5×20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-rounds-3",
+          "type": "mcq",
+          "body": "20+80:",
+          "choices": [
+            "100",
+            "60",
+            "1600",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-rounds-4",
+          "type": "mcq",
+          "body": "عدد الجولات =",
+          "choices": [
+            "حجم الطية",
+            "عدد الطيات",
+            "الكلي",
+            "الطيات − 1"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-rounds-5",
+          "type": "mcq",
+          "body": "كل عينة تختبر مرة واحدة عبر الجولات:",
+          "choices": [
+            "لا",
+            "مرتين",
+            "نعم",
+            "أبدا"
+          ],
+          "answer": 2,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-rounds-6",
+          "type": "tf",
+          "body": "الجولات = عدد الطيات.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-rounds-7",
+          "type": "tf",
+          "body": "5×20 تساوي 500.",
+          "answer": false,
+          "explain": "100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-rounds-8",
+          "type": "tf",
+          "body": "20+80 تساوي 100.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-rounds-9",
+          "type": "tf",
+          "body": "كل عينة تختبر مرة.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-tvs3-avg",
+      "lessonId": "les-tvs3-avg",
+      "topicId": "top-ds-tvsplx-adv2",
+      "subjectId": "subj-ds-tvsplx",
+      "title": "اختبار: متوسط دقات الطيات",
+      "questions": [
+        {
+          "id": "tvs3965-avg-1",
+          "type": "mcq",
+          "body": "دقات 80 و90 و70:",
+          "choices": [
+            "240",
+            "70",
+            "90",
+            "80"
+          ],
+          "answer": 3,
+          "explain": "240÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-avg-2",
+          "type": "mcq",
+          "body": "دقات 60 و80 و100:",
+          "choices": [
+            "80",
+            "240",
+            "60",
+            "100"
+          ],
+          "answer": 0,
+          "explain": "240÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-avg-3",
+          "type": "mcq",
+          "body": "90−70:",
+          "choices": [
+            "160",
+            "20",
+            "6300",
+            "70"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-avg-4",
+          "type": "mcq",
+          "body": "الدقة التقديرية =",
+          "choices": [
+            "أعلى دقة",
+            "أدنى دقة",
+            "متوسط دقات الجولات",
+            "مجموع الدقات"
+          ],
+          "answer": 2,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-avg-5",
+          "type": "mcq",
+          "body": "تقارب دقات الطيات يوحي بثبات التقدير:",
+          "choices": [
+            "لا",
+            "ضعف",
+            "لا شيء",
+            "نعم"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-avg-6",
+          "type": "tf",
+          "body": "التقديرية = متوسط الدقات.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-avg-7",
+          "type": "tf",
+          "body": "240÷3 تساوي 240.",
+          "answer": false,
+          "explain": "80. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-avg-8",
+          "type": "tf",
+          "body": "90−70 تساوي 160.",
+          "answer": false,
+          "explain": "20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-avg-9",
+          "type": "tf",
+          "body": "التقارب يوحي بالثبات.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-tvs3-lim",
+      "lessonId": "les-tvs3-lim",
+      "topicId": "top-ds-tvsplx-adv2",
+      "subjectId": "subj-ds-tvsplx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "tvs3965-lim-1",
+          "type": "mcq",
+          "body": "20+80:",
+          "choices": [
+            "100",
+            "60",
+            "1600",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-lim-2",
+          "type": "mcq",
+          "body": "90−70:",
+          "choices": [
+            "160",
+            "20",
+            "6300",
+            "70"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-lim-3",
+          "type": "mcq",
+          "body": "الدرس تقييم منتج حقيقي:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-lim-4",
+          "type": "mcq",
+          "body": "تقييم النماذج الفعلي يعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وبيانات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لنموذج حقيقي"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس تقييم منتج حقيقيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-lim-7",
+          "type": "tf",
+          "body": "20+80 تساوي 1600.",
+          "answer": false,
+          "explain": "100. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-lim-8",
+          "type": "tf",
+          "body": "التقييم الفعلي لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "tvs3965-lim-9",
+          "type": "tf",
+          "body": "90−70 تساوي 160.",
+          "answer": false,
+          "explain": "20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
