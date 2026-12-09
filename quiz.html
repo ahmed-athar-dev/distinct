@@ -21,6 +21,7 @@ import { store } from './assets/js/store.js';
 import { scheduleReview } from './assets/js/journey.js';
 
 boot('quiz.html');
+document.body.classList.add('reading');
 const qz = await getQuizzes();
 const cur = await getCurriculum();
 const app = document.getElementById('app');

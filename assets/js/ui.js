@@ -347,8 +347,8 @@ export function boot(active) {
   }
   guardBlank();
   if (['', 'index.html', 'onboarding.html'].includes(page)) maybeAskCountry();
-  // الخط (83KB) يُحمَّل بعد ظهور المحتوى، كي لا ينافس البيانات على اتصال بطيء
-  const loadFonts = () => { if (document.querySelector('link[data-cairo]')) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'assets/fonts/cairo.css'; l.dataset.cairo = '1'; document.head.appendChild(l); };
+  // الخط (Plex Arabic، نحو 90KB للعربية) يُحمَّل بعد ظهور المحتوى، كي لا ينافس البيانات على اتصال بطيء
+  const loadFonts = () => { if (document.querySelector('link[data-cairo]')) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'assets/fonts/plex.css'; l.dataset.cairo = '1'; document.head.appendChild(l); };
   window.__loadFonts = loadFonts;
   setTimeout(loadFonts, 12000);
   window.addEventListener('load', () => setTimeout(() => { if (!window.__dlPending) loadFonts(); }, 400));

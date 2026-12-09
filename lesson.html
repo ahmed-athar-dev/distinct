@@ -22,6 +22,7 @@ import { lessonNeighbors } from './assets/js/nextlesson.js';
 import { attachVoiceButton } from './assets/js/voice.js';
 
 boot('subjects.html');
+document.body.classList.add('reading');
 const cur = await getCurriculum();
 const id = new URLSearchParams(location.search).get('lesson');
 const found = id && findLesson(cur, id);
