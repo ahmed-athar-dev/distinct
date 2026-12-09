@@ -681996,6 +681996,1558 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-self-css2-1",
+      "lessonId": "les-self-css2-1",
+      "topicId": "top-self-css2-layout",
+      "subjectId": "subj-self-css2",
+      "title": "اختبار: المحددات والألوان والوحدات",
+      "questions": [
+        {
+          "id": "s1006x-cs1-1",
+          "type": "mcq",
+          "body": "أي محدد يستهدف كل الفقرات في الصفحة؟",
+          "choices": [
+            "#p",
+            "p",
+            "*p",
+            ".p"
+          ],
+          "answer": 1,
+          "explain": "اسم الوسم وحده يستهدف كل العناصر من ذلك النوع.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-2",
+          "type": "mcq",
+          "body": "ماذا يستهدف المحدد .note؟",
+          "choices": [
+            "العنصر الذي معرفه note",
+            "كل عنصر يحمل class=\"note\"",
+            "وسم note",
+            "أول فقرة"
+          ],
+          "answer": 1,
+          "explain": "النقطة تعني صنف class وقد يحمله عدة عناصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-3",
+          "type": "mcq",
+          "body": "ماذا يستهدف المحدد #header؟",
+          "choices": [
+            "العنصر الذي id=\"header\"",
+            "كل الترويسات",
+            "صنف header",
+            "أول h1"
+          ],
+          "answer": 0,
+          "explain": "العلامة # تعني المعرف الفريد id.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-4",
+          "type": "tf",
+          "body": "يمكن لأكثر من عنصر أن يحمل نفس المعرف id في الصفحة الواحدة بشكل صحيح.",
+          "answer": false,
+          "explain": "المعرف يجب أن يكون فريدا؛ للتكرار نستخدم class.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-5",
+          "type": "mcq",
+          "body": "ماذا يستهدف .card p؟",
+          "choices": [
+            "كل الفقرات وكل card",
+            "الفقرات داخل عناصر card",
+            "الفقرات التي صنفها card",
+            "أول card فقط"
+          ],
+          "answer": 1,
+          "explain": "الفراغ بين محددين يعني «داخل»: p المنحدرة من card.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-6",
+          "type": "mcq",
+          "body": "ما اللون الذي تمثله #FF0000؟",
+          "choices": [
+            "الأخضر",
+            "الأزرق",
+            "الأحمر",
+            "الأسود"
+          ],
+          "answer": 2,
+          "explain": "FF في خانة الأحمر وصفر للباقي: أحمر كامل.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-7",
+          "type": "tf",
+          "body": "background-color تغير لون النص.",
+          "answer": false,
+          "explain": "background-color للخلفية؛ لون النص تغيره color.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-8",
+          "type": "mcq",
+          "body": "أي وحدة ثابتة لا تتغير بحجم الشاشة؟",
+          "choices": [
+            "rem",
+            "px",
+            "%",
+            "vw"
+          ],
+          "answer": 1,
+          "explain": "البكسل px وحدة مطلقة ثابتة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-9",
+          "type": "mcq",
+          "body": "ماذا تعني width: 50%؟",
+          "choices": [
+            "50 بكسل",
+            "نصف عرض العنصر الأب",
+            "نصف عرض الشاشة دائما",
+            "50 حرفا"
+          ],
+          "answer": 1,
+          "explain": "النسبة المئوية تحسب من عرض الحاوية الأب.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-10",
+          "type": "tf",
+          "body": "rem وحدة نسبية من حجم خط عنصر الجذر html.",
+          "answer": true,
+          "explain": "1rem يساوي حجم خط الجذر وعادة 16px افتراضيا.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-11",
+          "type": "mcq",
+          "body": "أي كود يجعل نص كل العناوين h2 أخضر؟",
+          "choices": [
+            "h2: color green",
+            "h2 { color: green; }",
+            ".h2 { text: green; }",
+            "#h2 { color: green; }"
+          ],
+          "answer": 1,
+          "explain": "المحدد h2 مع الخاصية color داخل أقواس معقوفة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-12",
+          "type": "mcq",
+          "body": "ما الفرق بين .a .b و .a.b؟",
+          "choices": [
+            "الأول خطأ",
+            "الثاني للمعرفات",
+            "لا فرق",
+            "الأول b داخل a والثاني عنصر يحمل الصنفين معا"
+          ],
+          "answer": 3,
+          "explain": "الفراغ يعني الانحدار؛ التصاق النقطتين يعني الصنفان على نفس العنصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-13",
+          "type": "tf",
+          "body": "اللون #000000 هو الأبيض.",
+          "answer": false,
+          "explain": "000000 أسود؛ الأبيض #FFFFFF.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-14",
+          "type": "mcq",
+          "body": "أي وحدة تناسب تصميما يتجاوب مع حجم خط المستخدم؟",
+          "choices": [
+            "rem",
+            "px",
+            "pt",
+            "cm"
+          ],
+          "answer": 0,
+          "explain": "rem تتبع إعداد خط المتصفح فيفضلها الوصول والتجاوب.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-15",
+          "type": "mcq",
+          "body": "ماذا يعني font-size: 2rem إذا كان حجم خط الجذر 16px؟",
+          "choices": [
+            "8px",
+            "16px",
+            "2px",
+            "32px"
+          ],
+          "answer": 3,
+          "explain": "ضعف 16 يساوي 32 بكسل.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-16",
+          "type": "written",
+          "body": "اكتب قاعدة CSS تجعل خلفية كل عنصر بصنف alert صفراء.",
+          "modelAnswer": ".alert {\n  background-color: yellow;\n}",
+          "explain": "النموذج: محدد الصنف .alert مع خاصية background-color.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1006x-cs1-17",
+          "type": "written",
+          "body": "اشرح بجملة متى تستخدم class ومتى تستخدم id للتنسيق.",
+          "modelAnswer": "أستخدم class عندما يتكرر النمط على عدة عناصر مثل كل البطاقات، وأستخدم id لعنصر فريد واحد في الصفحة مثل الترويسة الرئيسية، ومع الأصناف يمكن جمع أكثر من صنف على العنصر الواحد.",
+          "explain": "الجواب النموذجي: class للتكرار وid للفريد.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1006x-cs1-18",
+          "type": "mcq",
+          "body": "أي صيغة لون صحيحة؟",
+          "choices": [
+            "rgb(29, 78, 216)",
+            "#12345",
+            "rgb(299, 78, 500)",
+            "hex: blue"
+          ],
+          "answer": 0,
+          "explain": "rgb تأخذ ثلاث قيم من 0 إلى 255.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-19",
+          "type": "mcq",
+          "body": "ماذا تستهدف li في ul li؟",
+          "choices": [
+            "كل li وul",
+            "أول li",
+            "عناصر li داخل ul فقط",
+            "li ذات الصنف ul"
+          ],
+          "answer": 2,
+          "explain": "المحدد المركب بالفراغ يقصر الاستهداف على المنحدرين.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-20",
+          "type": "mcq",
+          "body": "أي قاعدة تجعل عرض الصورة كامل عرض حاويتها؟",
+          "choices": [
+            "img { width: 100px; }",
+            "img { size: full; }",
+            "img { width: 100%; }",
+            "img { width: auto 100; }"
+          ],
+          "answer": 2,
+          "explain": "width: 100% يمدد الصورة بعرض الأب.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs1-21",
+          "type": "mcq",
+          "body": "ماذا تعني vw؟",
+          "choices": [
+            "وحدة من عرض نافذة المتصفح",
+            "عرض ثابت",
+            "نسبة من الأب",
+            "وحدة وزن الخط"
+          ],
+          "answer": 0,
+          "explain": "1vw يساوي 1% من عرض النافذة (viewport width).",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-self-css2-2",
+      "lessonId": "les-self-css2-2",
+      "topicId": "top-self-css2-layout",
+      "subjectId": "subj-self-css2",
+      "title": "اختبار: نموذج الصندوق",
+      "questions": [
+        {
+          "id": "s1006x-cs2-1",
+          "type": "mcq",
+          "body": "ما ترتيب طبقات الصندوق من الداخل إلى الخارج؟",
+          "choices": [
+            "border ثم padding ثم المحتوى ثم margin",
+            "المحتوى ثم margin ثم border ثم padding",
+            "margin ثم المحتوى ثم padding ثم border",
+            "المحتوى ثم padding ثم border ثم margin"
+          ],
+          "answer": 3,
+          "explain": "المحتوى في الوسط، حوله الحشو، ثم الإطار، ثم الهامش خارجا.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-2",
+          "type": "mcq",
+          "body": "ماذا يفعل padding: 16px؟",
+          "choices": [
+            "خط بحجم 16",
+            "إطار بسماكة 16",
+            "مسافة خارجية",
+            "مسافة داخلية 16 بكسل حول المحتوى"
+          ],
+          "answer": 3,
+          "explain": "padding حشو داخلي يبعد المحتوى عن الإطار.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-3",
+          "type": "tf",
+          "body": "margin هي المسافة بين المحتوى والإطار.",
+          "answer": false,
+          "explain": "تلك padding؛ margin خارج الصندوق تفصله عن العناصر المجاورة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-4",
+          "type": "mcq",
+          "body": "ما معنى margin: 10px 20px؟",
+          "choices": [
+            "10 يمين و20 يسار",
+            "10 لكل الجهات و20 إضافية",
+            "10 عموديا و20 أفقيا",
+            "خطأ في الصياغة"
+          ],
+          "answer": 2,
+          "explain": "قيمتان: الأولى أعلى وأسفل والثانية يمين ويسار.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-5",
+          "type": "mcq",
+          "body": "ما معنى margin: 5px 10px 15px 20px؟",
+          "choices": [
+            "خطأ",
+            "أعلى 5 ويمين 10 وأسفل 15 ويسار 20",
+            "أعلى 20 ويمين 15 وأسفل 10 ويسار 5",
+            "5 لكل الجهات"
+          ],
+          "answer": 1,
+          "explain": "أربع قيم بترتيب عقارب الساعة بدءا من الأعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-6",
+          "type": "mcq",
+          "body": "أي صياغة إطار صحيحة؟",
+          "choices": [
+            "border: 2 solid red;",
+            "frame: 2px solid red;",
+            "border-size: 2px;",
+            "border: 2px solid red;"
+          ],
+          "answer": 3,
+          "explain": "الاختصار border: السماكة ثم النمط ثم اللون.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-7",
+          "type": "tf",
+          "body": "مع box-sizing: border-box يشمل width قيمة الحشو والإطار.",
+          "answer": true,
+          "explain": "border-box تجعل العرض المعلن هو العرض الكلي فلا مفاجآت حسابية.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-8",
+          "type": "mcq",
+          "body": "كيف توسط عنصرا له عرض محدد أفقيا داخل أبيه؟",
+          "choices": [
+            "margin: auto 0",
+            "align: middle",
+            "padding: center",
+            "margin: 0 auto"
+          ],
+          "answer": 3,
+          "explain": "margin: 0 auto يقسم الفراغ يمينا ويسارا بالتساوي.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-9",
+          "type": "mcq",
+          "body": "عنصر عرض محتواه 100px وحشوه 10px من كل جهة وإطاره 2px، ما عرضه الكلي الافتراضي؟",
+          "choices": [
+            "124px",
+            "100px",
+            "104px",
+            "110px"
+          ],
+          "answer": 0,
+          "explain": "100 + 10+10 + 2+2 = 124px بالحساب الافتراضي content-box.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-10",
+          "type": "tf",
+          "body": "padding-top تستهدف الحشو العلوي فقط.",
+          "answer": true,
+          "explain": "كل جهة لها خاصية مستقلة: top وright وbottom وleft.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-11",
+          "type": "mcq",
+          "body": "ماذا يحدث عند margin سالبة مثل margin-top: -10px؟",
+          "choices": [
+            "خطأ دائما",
+            "يقترب العنصر من الأعلى بمقدار 10",
+            "يختفي العنصر",
+            "يتضاعف الحجم"
+          ],
+          "answer": 1,
+          "explain": "الهوامش السالبة قانونية وتسحب العنصر عكس الاتجاه.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-12",
+          "type": "mcq",
+          "body": "أي خاصية تزيل الإطار نهائيا؟",
+          "choices": [
+            "border: collapse;",
+            "border: hide",
+            "border: none",
+            "no-border: true"
+          ],
+          "answer": 2,
+          "explain": "border: none تلغي الإطار.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-13",
+          "type": "tf",
+          "body": "الهوامش العمودية بين فقرتين قد تندمج ويؤخذ الأكبر منهما.",
+          "answer": true,
+          "explain": "ظاهرة margin collapsing: الهامش الأكبر يطغى.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-14",
+          "type": "mcq",
+          "body": "ما الفرق بين padding: 10px وpadding: 10px 20px؟",
+          "choices": [
+            "لا فرق",
+            "الثانية خطأ",
+            "الأولى 10 لكل الجهات والثانية 10 عموديا و20 أفقيا",
+            "الأولى للأعلى فقط"
+          ],
+          "answer": 2,
+          "explain": "قيمة واحدة تعم والقيمتان تقسمان عمودي/أفقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-15",
+          "type": "mcq",
+          "body": "أي قاعدة تعطي إطارا منقطة سماكته 1px باللون الرمادي؟",
+          "choices": [
+            "border: dotted 1 gray;",
+            "outline: dotted;",
+            "border: 1px dotted gray;",
+            "border: 1px dashed gray none;"
+          ],
+          "answer": 2,
+          "explain": "dotted منقطة وبالترتيب سماكة نمط لون.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-16",
+          "type": "written",
+          "body": "اكتب قاعدة لصنف box بحشو 20px وإطار أسود 1px وهامش سفلي 30px فقط.",
+          "modelAnswer": ".box {\n  padding: 20px;\n  border: 1px solid black;\n  margin-bottom: 30px;\n}",
+          "explain": "النموذج يستخدم padding وborder وmargin-bottom للجهة الواحدة.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1006x-cs2-17",
+          "type": "written",
+          "body": "اشرح بجملة لماذا يفضل المطورون box-sizing: border-box.",
+          "modelAnswer": "لأن العرض المعلن في width يصبح هو العرض الكلي شاملا الحشو والإطار، فلا يتجاوز العنصر المساحة المتوقعة عند تغيير الحشو أو الإطار، وهذا يسهل بناء التخطيطات الدقيقة.",
+          "explain": "الجواب النموذجي يذكر أن الحساب يصبح متوقعا.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1006x-cs2-18",
+          "type": "mcq",
+          "body": "ماذا تعني القيمة auto في margin: 0 auto؟",
+          "choices": [
+            "أكبر قيمة",
+            "صفر",
+            "يحسب المتصفح الهامش تلقائيا بالتساوي",
+            "يرث من الأب"
+          ],
+          "answer": 2,
+          "explain": "auto توزع الفراغ المتاح بالتساوي فيتوسط العنصر.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-19",
+          "type": "mcq",
+          "body": "أي خاصية تتحكم بالمسافة بين عنوان h1 والفقرة التي تليه؟",
+          "choices": [
+            "border-spacing",
+            "padding-top للعنوان",
+            "line-gap",
+            "margin-bottom للعنوان"
+          ],
+          "answer": 3,
+          "explain": "الهامش السفلي للعنوان يفصله عما بعده.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-20",
+          "type": "mcq",
+          "body": "ما ناتج padding: 8px 16px 8px 16px؟",
+          "choices": [
+            "أعلى وأسفل 8 ويمين ويسار 16",
+            "أعلى 16 وأسفل 8",
+            "كل الجهات 8",
+            "خطأ"
+          ],
+          "answer": 0,
+          "explain": "بالترتيب أعلى يمين أسفل يسار: 8 و16 و8 و16.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs2-21",
+          "type": "mcq",
+          "body": "ما دور خاصية border-radius؟",
+          "choices": [
+            "تكبير الإطار",
+            "إخفاء الإطار",
+            "تغيير لون الإطار",
+            "تدوير زوايا الإطار"
+          ],
+          "answer": 3,
+          "explain": "border-radius تجعل الزوايا مستديرة بمقدار القيمة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-self-css2-3",
+      "lessonId": "les-self-css2-3",
+      "topicId": "top-self-css2-layout",
+      "subjectId": "subj-self-css2",
+      "title": "اختبار: تخطيط فليكس",
+      "questions": [
+        {
+          "id": "s1006x-cs3-1",
+          "type": "mcq",
+          "body": "أي خاصية تفعل فليكس بوكس؟",
+          "choices": [
+            "display: flex",
+            "flex: on",
+            "layout: flex",
+            "position: flex"
+          ],
+          "answer": 0,
+          "explain": "توضع display: flex على الحاوية لتفعيل التخطيط المرن.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-2",
+          "type": "mcq",
+          "body": "ما الاتجاه الافتراضي لترتيب العناصر في الحاوية المرنة؟",
+          "choices": [
+            "تراكب",
+            "صف أفقي row",
+            "شبكة",
+            "عمود رأسي"
+          ],
+          "answer": 1,
+          "explain": "flex-direction الافتراضية row أي أفقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-3",
+          "type": "mcq",
+          "body": "ماذا تفعل flex-direction: column؟",
+          "choices": [
+            "تخفي العمود",
+            "تعكس الترتيب",
+            "ترتبها أفقيا",
+            "ترتب العناصر عموديا من الأعلى للأسفل"
+          ],
+          "answer": 3,
+          "explain": "column تجعل المحور الرئيسي عموديا.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-4",
+          "type": "mcq",
+          "body": "ماذا تفعل justify-content: center؟",
+          "choices": [
+            "تجمع العناصر في منتصف المحور الرئيسي",
+            "توسعها عموديا",
+            "توزعها بفراغ متساو",
+            "تخفي الزائد"
+          ],
+          "answer": 0,
+          "explain": "center توسّط العناصر أفقيا في row.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-5",
+          "type": "mcq",
+          "body": "ماذا تفعل justify-content: space-between؟",
+          "choices": [
+            "توسّط الكل",
+            "تجعل العناصر متساوية",
+            "تلصق الأول بالبداية والأخير بالنهاية وتوزع الفراغ بينها",
+            "تضع فراغا متساويا قبل كل عنصر وبعده"
+          ],
+          "answer": 2,
+          "explain": "space-between فراغات متساوية بين العناصر ولا فراغ عند الطرفين.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-6",
+          "type": "tf",
+          "body": "align-items تتحكم بمحاذاة العناصر على المحور العمودي.",
+          "answer": true,
+          "explain": "في row يكون المحور العمودي رأسيا فيتوسطها align-items: center.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-7",
+          "type": "mcq",
+          "body": "أي قيمة توسّط العناصر رأسيا في حاوية row؟",
+          "choices": [
+            "text-align: center",
+            "vertical: middle",
+            "align-items: center",
+            "justify-content: center"
+          ],
+          "answer": 2,
+          "explain": "المحور العمودي في row رأسي وتحكمه align-items.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-8",
+          "type": "mcq",
+          "body": "ماذا تفعل gap: 12px؟",
+          "choices": [
+            "حشو داخلي",
+            "سماكة إطار",
+            "فراغ ثابت 12 بكسل بين العناصر",
+            "هامش خارجي للحاوية"
+          ],
+          "answer": 2,
+          "explain": "gap تضبط المسافات بين العناصر دون هوامش فردية.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-9",
+          "type": "mcq",
+          "body": "كيف تجعل عنصرا واحدا يتمدد ويملأ الفراغ المتبقي؟",
+          "choices": [
+            "grow: yes",
+            "width: full",
+            "flex: auto 0",
+            "flex: 1"
+          ],
+          "answer": 3,
+          "explain": "flex: 1 تعطي العنصر نصيبا متمددا من الفراغ.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-10",
+          "type": "tf",
+          "body": "flex-wrap: wrap تسمح للعناصر بالنزول إلى أسطر جديدة عند ضيق المساحة.",
+          "answer": true,
+          "explain": "الافتراضي nowrap يزحم العناصر في سطر واحد.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-11",
+          "type": "mcq",
+          "body": "لتوسيط عنصر تماما (أفقي وعمودي) في حاوية flex نحتاج:",
+          "choices": [
+            "text-align: center فقط",
+            "justify-content فقط",
+            "align-items فقط",
+            "justify-content: center مع align-items: center"
+          ],
+          "answer": 3,
+          "explain": "توسيط المحورين معا يحتاج الخاصيتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-12",
+          "type": "mcq",
+          "body": "على أي عنصر توضع خصائص display: flex وjustify-content؟",
+          "choices": [
+            "كل ابن",
+            "عنصر html",
+            "أول ابن فقط",
+            "الحاوية الأب"
+          ],
+          "answer": 3,
+          "explain": "خصائص التخطيط على الحاوية؛ أبناؤها المباشرون يصبحون مرنين.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-13",
+          "type": "tf",
+          "body": "flex: 1 على كل البطاقات يجعلها متساوية العرض.",
+          "answer": true,
+          "explain": "flex: 1 تعني flex-grow: 1 مع flex-basis: 0، فيتقاسم العناصر الفراغ بالتساوي مهما اختلف محتواها.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-14",
+          "type": "mcq",
+          "body": "ما ناتج: حاوية row فيها 3 عناصر مع justify-content: flex-end؟",
+          "choices": [
+            "تختفي",
+            "تتوسط",
+            "تتوزع بفراغ",
+            "تلتصق العناصر بنهاية الحاوية"
+          ],
+          "answer": 3,
+          "explain": "flex-end تجمع العناصر عند نهاية المحور الرئيسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-15",
+          "type": "mcq",
+          "body": "أي خاصية تحكم المسافة بين الأسطر عند الالتفاف؟",
+          "choices": [
+            "margin",
+            "spacing",
+            "line-height",
+            "row-gap أو gap"
+          ],
+          "answer": 3,
+          "explain": "gap بقيمتين أو row-gap تضبط المسافة بين الأسطر.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-16",
+          "type": "written",
+          "body": "اكتب قاعدة لشريط علوي nav يوزع عناصره بفراغ بينها ويوسّطها عموديا.",
+          "modelAnswer": "nav {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}",
+          "explain": "النموذج: تفعيل flex ثم توزيع على المحور الرئيسي وتوسيط عمودي.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1006x-cs3-17",
+          "type": "written",
+          "body": "اشرح بجملة الفرق بين justify-content وalign-items.",
+          "modelAnswer": "justify-content توزع العناصر على المحور الرئيسي أي أفقيا في row وعموديا في column، بينما align-items تضبط محاذاتها على المحور العمودي أي عموديا في row وأفقيا في column.",
+          "explain": "الجواب النموذجي يربط كل خاصية بمحورها.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1006x-cs3-18",
+          "type": "mcq",
+          "body": "ماذا يفعل flex-direction: row-reverse؟",
+          "choices": [
+            "يرتب أبجديا",
+            "لا شيء",
+            "يعكس اتجاه الصف فيبدأ من الطرف الآخر",
+            "يحول لعمود"
+          ],
+          "answer": 2,
+          "explain": "row-reverse صف أفقي معكوس الاتجاه.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-19",
+          "type": "mcq",
+          "body": "في حاوية column، ماذا يضبط justify-content؟",
+          "choices": [
+            "الإطار",
+            "التوزيع الأفقي",
+            "حجم الخط",
+            "التوزيع العمودي للعناصر"
+          ],
+          "answer": 3,
+          "explain": "في column المحور الرئيسي عمودي فتوزع justify-content رأسيا.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1006x-cs3-20",
+          "type": "mcq",
+          "body": "ما ناتج وضع gap: 10px 20px؟",
+          "choices": [
+            "10 لكل شيء",
+            "خطأ",
+            "20 بين الأسطر",
+            "10 بين الأسطر و20 بين الأعمدة"
+          ],
+          "answer": 3,
+          "explain": "القيمة الأولى row-gap والثانية column-gap.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-self-pc-1",
+      "lessonId": "les-self-pc-1",
+      "topicId": "top-self-pc-basics",
+      "subjectId": "subj-self-computer",
+      "title": "اختبار: أجزاء الحاسوب والعتاد",
+      "questions": [
+        {
+          "id": "s1007x-pc1-1",
+          "type": "mcq",
+          "body": "أي قطعة تعد «عقل» الحاسوب؟",
+          "choices": [
+            "لوحة المفاتيح",
+            "مكبر الصوت",
+            "المعالج CPU",
+            "الشاشة"
+          ],
+          "answer": 2,
+          "explain": "المعالج ينفذ كل التعليمات والعمليات.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-2",
+          "type": "mcq",
+          "body": "أي من هذه وحدة إدخال؟",
+          "choices": [
+            "الشاشة",
+            "السماعات",
+            "الطابعة",
+            "لوحة المفاتيح"
+          ],
+          "answer": 3,
+          "explain": "لوحة المفاتيح تدخل البيانات؛ الباقي وحدات إخراج.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-3",
+          "type": "mcq",
+          "body": "أي من هذه وحدة إخراج؟",
+          "choices": [
+            "الفأرة",
+            "الطابعة",
+            "الماسح الضوئي",
+            "الميكروفون"
+          ],
+          "answer": 1,
+          "explain": "الطابعة تخرج النتائج على الورق.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-4",
+          "type": "tf",
+          "body": "ذاكرة RAM تحفظ الملفات بعد إطفاء الجهاز.",
+          "answer": false,
+          "explain": "RAM مؤقتة تمحى بالإطفاء؛ الحفظ الدائم على قرص التخزين.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-5",
+          "type": "mcq",
+          "body": "ما الفرق الأهم بين SSD وHDD؟",
+          "choices": [
+            "HDD أسرع دائما",
+            "لا فرق",
+            "SSD أرخص دائما",
+            "SSD أسرع وبلا أجزاء متحركة"
+          ],
+          "answer": 3,
+          "explain": "SSD إلكترونية سريعة وHDD ميكانيكية بأقراص دوارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-6",
+          "type": "mcq",
+          "body": "أين تحفظ صورك وملفاتك بقاء طويلا؟",
+          "choices": [
+            "الشاشة",
+            "وحدة التخزين HDD أو SSD",
+            "ذاكرة RAM",
+            "المعالج"
+          ],
+          "answer": 1,
+          "explain": "وحدات التخزين تحفظ البيانات بعد قطع الكهرباء.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-7",
+          "type": "tf",
+          "body": "الشاشة اللمسية تجمع الإدخال والإخراج.",
+          "answer": true,
+          "explain": "تعرض (إخراج) وتستقبل اللمس (إدخال).",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-8",
+          "type": "mcq",
+          "body": "ما وظيفة نظام التشغيل؟",
+          "choices": [
+            "يصنع الألعاب",
+            "يزيد سرعة الإنترنت",
+            "يدير العتاد والبرامج ويسهل استخدام الجهاز",
+            "يحرر الصور فقط"
+          ],
+          "answer": 2,
+          "explain": "نظام التشغيل مثل ويندوز أو أندرويد مدير موارد الجهاز.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-9",
+          "type": "mcq",
+          "body": "أي مما يلي برمجيات وليس عتادا؟",
+          "choices": [
+            "الشاشة",
+            "الفأرة",
+            "متصفح الإنترنت",
+            "اللوحة الأم"
+          ],
+          "answer": 2,
+          "explain": "المتصفح برنامج؛ الباقي قطع ملموسة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-10",
+          "type": "tf",
+          "body": "اللوحة الأم تربط مكونات الحاسوب ببعضها.",
+          "answer": true,
+          "explain": "كل القطع تتواصل عبر اللوحة الأم.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-11",
+          "type": "mcq",
+          "body": "جهاز فيه RAM أكبر يعني غالبا:",
+          "choices": [
+            "تشغيل برامج أكثر معا بسلاسة",
+            "صور أفضل دائما",
+            "بطارية أطول",
+            "إنترنت أسرع"
+          ],
+          "answer": 0,
+          "explain": "RAM ذاكرة العمل؛ زيادتها تساعد تعدد المهام.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-12",
+          "type": "mcq",
+          "body": "الماسح الضوئي (سكانر) وحدة:",
+          "choices": [
+            "معالجة",
+            "تخزين",
+            "إخراج",
+            "إدخال"
+          ],
+          "answer": 3,
+          "explain": "يدخل صور الورق إلى الجهاز فهو إدخال.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-13",
+          "type": "mcq",
+          "body": "أي ترتيب صحيح لعمل الحاسوب؟",
+          "choices": [
+            "إخراج ثم إدخال ثم معالجة",
+            "تخزين فقط",
+            "معالجة دون إدخال",
+            "إدخال ثم معالجة ثم إخراج مع تخزين"
+          ],
+          "answer": 3,
+          "explain": "يدخل البيانات ويعالجها ويخرجها ويستطيع تخزينها.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-14",
+          "type": "tf",
+          "body": "المعالج وRAM داخل علبة الحاسوب (الصندوق) وليسا على سطح المكتب.",
+          "answer": true,
+          "explain": "هما قطعتان داخليتان على اللوحة الأم.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-15",
+          "type": "written",
+          "body": "رتب هذه القطع إلى إدخال أو إخراج: الشاشة، الفأرة، السماعات، الميكروفون.",
+          "modelAnswer": "إدخال: الفأرة والميكروفون. إخراج: الشاشة والسماعات.",
+          "explain": "التصنيف حسب اتجاه البيانات: داخل الحاسوب أم خارجه.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1007x-pc1-16",
+          "type": "written",
+          "body": "اشرح بجملة الفرق بين RAM وقرص التخزين.",
+          "modelAnswer": "RAM ذاكرة عمل مؤقتة سريعة يستخدمها الجهاز أثناء التشغيل وتمحى عند الإطفاء، أما قرص التخزين فيحفظ الملفات والبرامج بشكل دائم حتى بعد فصل الكهرباء.",
+          "explain": "الجواب النموذجي يقابل بين المؤقت والدائم.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1007x-pc1-17",
+          "type": "mcq",
+          "body": "لماذا يفتح جهاز بـ SSD البرامج أسرع؟",
+          "choices": [
+            "لأن قراءة البيانات منها أسرع من القرص الميكانيكي",
+            "لأنها أقدم",
+            "لأنها أثقل",
+            "لأنها أكبر حجما"
+          ],
+          "answer": 0,
+          "explain": "سرعة القراءة العالية تقصر زمن الإقلاع وفتح البرامج.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-18",
+          "type": "mcq",
+          "body": "أي جهاز يطبع المستندات على ورق؟",
+          "choices": [
+            "الشاشة",
+            "الماوس",
+            "الماسح",
+            "الطابعة"
+          ],
+          "answer": 3,
+          "explain": "الطابعة وحدة إخراج ورقي.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-19",
+          "type": "mcq",
+          "body": "برنامج تحرير النصوص مثل Word يصنف:",
+          "choices": [
+            "نظام تشغيل",
+            "معالجا",
+            "عتادا",
+            "تطبيقا"
+          ],
+          "answer": 3,
+          "explain": "Word تطبيق يعمل فوق نظام التشغيل.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc1-20",
+          "type": "mcq",
+          "body": "ماذا يحدث لمحتوى RAM عند إطفاء الحاسوب؟",
+          "choices": [
+            "يحفظ تلقائيا",
+            "يضغط",
+            "ينتقل للشاشة",
+            "يمحى بالكامل"
+          ],
+          "answer": 3,
+          "explain": "RAM متطايرة: فقدان الطاقة يعني فقدان محتواها.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-self-pc-2",
+      "lessonId": "les-self-pc-2",
+      "topicId": "top-self-pc-basics",
+      "subjectId": "subj-self-computer",
+      "title": "اختبار: الملفات ونظام التشغيل",
+      "questions": [
+        {
+          "id": "s1007x-pc2-1",
+          "type": "mcq",
+          "body": "ماذا يدل امتداد الملف .jpg؟",
+          "choices": [
+            "نص",
+            "صورة",
+            "صوت",
+            "فيديو"
+          ],
+          "answer": 1,
+          "explain": "jpg امتداد شائع لملفات الصور.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-2",
+          "type": "mcq",
+          "body": "أي امتداد لملف نصي بسيط؟",
+          "choices": [
+            ".mp3",
+            ".exe",
+            ".jpg",
+            ".txt"
+          ],
+          "answer": 3,
+          "explain": "txt للنصوص وmp3 للصوت وexe للبرامج.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-3",
+          "type": "tf",
+          "body": "المجلد يمكن أن يحوي مجلدات أخرى.",
+          "answer": true,
+          "explain": "التداخل يسمح بتنظيم شجري للملفات.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-4",
+          "type": "mcq",
+          "body": "ما الفرق بين النسخ والقص؟",
+          "choices": [
+            "لا فرق",
+            "القص يبقي الأصل",
+            "النسخ أسرع دائما",
+            "النسخ يبقي الأصل والقص ينقله"
+          ],
+          "answer": 3,
+          "explain": "Copy تكرر الملف في مكانين وCut تنقله.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-5",
+          "type": "mcq",
+          "body": "أين يذهب الملف عند حذفه في ويندوز؟",
+          "choices": [
+            "سلة المهملات",
+            "السحابة",
+            "يختفي فورا نهائيا",
+            "سطح المكتب"
+          ],
+          "answer": 0,
+          "explain": "Recycle Bin تحفظ المحذوفات مؤقتا للاسترجاع.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-6",
+          "type": "tf",
+          "body": "بعد إفراغ سلة المهملات يصعب استرجاع الملفات.",
+          "answer": true,
+          "explain": "الإفراغ حذف نهائي فلا تفرغ إلا وأنت متأكد.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-7",
+          "type": "mcq",
+          "body": "ما اسم أداة تصفح الملفات في ويندوز؟",
+          "choices": [
+            "Task Manager",
+            "File Explorer",
+            "Control Panel",
+            "Paint"
+          ],
+          "answer": 1,
+          "explain": "مستكشف الملفات File Explorer لإدارة الملفات والمجلدات.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-8",
+          "type": "mcq",
+          "body": "كيف تعيد تسمية ملف؟",
+          "choices": [
+            "حذفه وإنشاء جديد",
+            "زر أيمن ثم Rename",
+            "سحبه لسلة المهملات",
+            "فتحه بالنقر المزدوج"
+          ],
+          "answer": 1,
+          "explain": "القائمة اليمنى فيها خيار إعادة التسمية.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-9",
+          "type": "mcq",
+          "body": "ماذا يعني المسار Documents/مدرسة/واجب.docx؟",
+          "choices": [
+            "مجلد اسمه Documents فقط",
+            "ملف واجب داخل مجلد مدرسة داخل Documents",
+            "ثلاثة ملفات منفصلة",
+            "خطأ"
+          ],
+          "answer": 1,
+          "explain": "المسار سلسلة مجلدات توصل للملف.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-10",
+          "type": "tf",
+          "body": "النسخ الاحتياطي يحمي من ضياع الملفات عند عطل الجهاز.",
+          "answer": true,
+          "explain": "احتفظ بنسخة ثانية على قرص خارجي أو سحابة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-11",
+          "type": "mcq",
+          "body": "أي اختصار لوحة مفاتيح يلصق المنسوخ؟",
+          "choices": [
+            "Ctrl+P",
+            "Ctrl+C",
+            "Ctrl+X",
+            "Ctrl+V"
+          ],
+          "answer": 3,
+          "explain": "C للنسخ وX للقص وV للصق وP للطباعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-12",
+          "type": "mcq",
+          "body": "ملف بامتداد .pdf يفتح عادة بـ:",
+          "choices": [
+            "مشغل موسيقى",
+            "قارئ PDF",
+            "معالج صور",
+            "آلة حاسبة"
+          ],
+          "answer": 1,
+          "explain": "PDF مستندات تقرأ ببرامج مثل المتصفح أو قارئ PDF.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-13",
+          "type": "mcq",
+          "body": "ماذا يفعل النقر المزدوج على مجلد؟",
+          "choices": [
+            "يضغطه",
+            "يفتحه ويعرض محتواه",
+            "يحذفه",
+            "يعيد تسميته"
+          ],
+          "answer": 1,
+          "explain": "النقر المزدوج للفتح.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-14",
+          "type": "tf",
+          "body": "يمكن البحث عن ملف باسمه من مربع البحث.",
+          "answer": true,
+          "explain": "خانة البحث في المستكشف تجد الملفات بسرعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-15",
+          "type": "mcq",
+          "body": "أي امتداد لملف موسيقى؟",
+          "choices": [
+            ".zip",
+            ".png",
+            ".mp3",
+            ".docx"
+          ],
+          "answer": 2,
+          "explain": "mp3 صوت؛ docx وورد؛ png صورة؛ zip ضغط.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-16",
+          "type": "mcq",
+          "body": "ما فائدة تنظيم الملفات في مجلدات؟",
+          "choices": [
+            "تسريع الإنترنت",
+            "لا فائدة",
+            "توفير الكهرباء",
+            "إيجادها بسرعة وعدم ضياعها"
+          ],
+          "answer": 3,
+          "explain": "التنظيم يوفر الوقت ويمنع الفوضى.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-17",
+          "type": "written",
+          "body": "اكتب أسماء ثلاثة ملفات بامتدادات مختلفة: صورة ومستند نصي وصوت.",
+          "modelAnswer": "رحلة.jpg وواجب.txt ونشيد.mp3",
+          "explain": "النموذج يوظف امتدادات jpg وtxt وmp3 بأسماء عربية صحيحة.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1007x-pc2-18",
+          "type": "written",
+          "body": "اشرح بجملة كيف تسترجع ملفا حذفته بالخطأ.",
+          "modelAnswer": "أفتح سلة المهملات من سطح المكتب وأبحث عن الملف ثم أنقر عليه بالزر الأيمن وأختار استعادة Restore فيعود إلى مكانه الأصلي، وهذا ممكن ما لم تكن السلة أفرغت.",
+          "explain": "الجواب النموذجي يذكر الاستعادة من السلة قبل إفراغها.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1007x-pc2-19",
+          "type": "mcq",
+          "body": "أي عملية تنقل ملفا من مجلد لآخر دون بقاء نسخة في الأصل؟",
+          "choices": [
+            "قص ولصق",
+            "نسخ ولصق",
+            "سحب للشاشة",
+            "طباعة"
+          ],
+          "answer": 0,
+          "explain": "القص واللصق ينقل الملف.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc2-20",
+          "type": "mcq",
+          "body": "ماذا يفعل الضغط (zip) على الملفات؟",
+          "choices": [
+            "يجمعها ويصغر حجمها للإرسال",
+            "يحولها لصور",
+            "يخفيها نهائيا",
+            "يحذفها"
+          ],
+          "answer": 0,
+          "explain": "الملفات المضغوطة حزمة واحدة أسهل للمشاركة.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-self-pc-3",
+      "lessonId": "les-self-pc-3",
+      "topicId": "top-self-pc-basics",
+      "subjectId": "subj-self-computer",
+      "title": "اختبار: الإنترنت والبحث الآمن",
+      "questions": [
+        {
+          "id": "s1007x-pc3-1",
+          "type": "mcq",
+          "body": "ما وظيفة المتصفح؟",
+          "choices": [
+            "تسريع الجهاز",
+            "عرض صفحات ومواقع الويب",
+            "تخزين الصور",
+            "طباعة المستندات"
+          ],
+          "answer": 1,
+          "explain": "المتصفح مثل كروم أو فايرفوكس بوابة الويب.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-2",
+          "type": "mcq",
+          "body": "أين تكتب عنوان الموقع؟",
+          "choices": [
+            "شريط العنوان أعلى المتصفح",
+            "في لوحة المفاتيح",
+            "في سلة المهملات",
+            "في الطابعة"
+          ],
+          "answer": 0,
+          "explain": "شريط العنوان في أعلى نافذة المتصفح يقبل URL أو بحثا.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-3",
+          "type": "tf",
+          "body": "https تعني أن الاتصال بالموقع مشفر، وقد تظهر علامة قفل في بعض المتصفحات.",
+          "answer": true,
+          "explain": "التشفير يحمي البيانات المتبادلة مع الموقع.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-4",
+          "type": "mcq",
+          "body": "أي كلمة مرور أقوى؟",
+          "choices": [
+            "كلمة قاموس قصيرة",
+            "عبارة طويلة بأحرف وأرقام ورموز مختلفة",
+            "123456",
+            "اسمك وتاريخ ميلادك"
+          ],
+          "answer": 1,
+          "explain": "القوة في الطول والتنوع وعدم التخمين السهل.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-5",
+          "type": "tf",
+          "body": "يجوز إعطاء رمز التحقق OTP لموظف بنك يتصل بك.",
+          "answer": false,
+          "explain": "لا أحد يطلب رمز التحقق؛ مشاركته تعني تسليم حسابك.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-6",
+          "type": "mcq",
+          "body": "ما التصيد (phishing)؟",
+          "choices": [
+            "فيروس يدمر الملفات",
+            "نوع من الطابعات",
+            "برنامج رسم",
+            "رسائل مزيفة تقلد جهات موثوقة لسرقة بياناتك"
+          ],
+          "answer": 3,
+          "explain": "التصيد خداع اجتماعي لسرقة كلمات المرور والبيانات.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-7",
+          "type": "mcq",
+          "body": "قبل إدخال كلمة المرور في موقع، ماذا تفعل؟",
+          "choices": [
+            "أدخلها بسرعة",
+            "أغلق المتصفح",
+            "أتحقق من عنوان الموقع URL بدقة",
+            "أرسلها لصديق"
+          ],
+          "answer": 2,
+          "explain": "المواقع المزيفة تقلد الشكل لكن عنوانها مختلف.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-8",
+          "type": "mcq",
+          "body": "ما صيغة عنوان البريد الإلكتروني الصحيحة؟",
+          "choices": [
+            "name@example.com",
+            "name#example",
+            "www.name@com",
+            "name.example.com"
+          ],
+          "answer": 0,
+          "explain": "البريد: اسم ثم @ ثم نطاق مثل example.com.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-9",
+          "type": "tf",
+          "body": "يمكن إرفاق ملفات برسالة البريد الإلكتروني.",
+          "answer": true,
+          "explain": "زر المرفقات يلحق ملفات بالرسالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-10",
+          "type": "mcq",
+          "body": "ما فائدة استخدام كلمة مرور مختلفة لكل حساب؟",
+          "choices": [
+            "اختراق حساب لا يكشف بقية الحسابات",
+            "لا فائدة",
+            "يزيد سرعة النت",
+            "يسهل تذكرها"
+          ],
+          "answer": 0,
+          "explain": "تكرار كلمة المرور يجعل اختراقا واحدا يهدد كل حساباتك.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-11",
+          "type": "mcq",
+          "body": "محرك البحث جوجل يساعدك على:",
+          "choices": [
+            "إيجاد معلومات ومواقع بكلمات مفتاحية",
+            "حذف الملفات",
+            "تنظيف الجهاز",
+            "طباعة الصور"
+          ],
+          "answer": 0,
+          "explain": "البحث بكلمات دقيقة يوصلك للمعلومة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-12",
+          "type": "tf",
+          "body": "الروابط في رسائل مجهولة المصدر آمنة دائما.",
+          "answer": false,
+          "explain": "روابط المجهولين قد تقود لمواقع تصيد؛ لا تنقرها.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-13",
+          "type": "mcq",
+          "body": "أي علامة تشير لموقع مشفر؟",
+          "choices": [
+            "علامة تعجب",
+            "نجمة",
+            "https في شريط العنوان (وقد يظهر قفل في بعض المتصفحات)",
+            "سهم أحمر"
+          ],
+          "answer": 2,
+          "explain": "https هو المؤشر الأساسي للتشفير، أما علامة القفل فقد تظهر في بعض المتصفحات.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-14",
+          "type": "mcq",
+          "body": "ما المقصود بحقل «الموضوع» (Subject) في رسالة البريد؟",
+          "choices": [
+            "سطر قصير يلخص محتواها",
+            "عنوانك الشخصي",
+            "كلمة المرور",
+            "توقيع المستلم"
+          ],
+          "answer": 0,
+          "explain": "الموضوع يسبق النص ويخبر المستلم بفحوى الرسالة.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-15",
+          "type": "written",
+          "body": "اكتب ثلاث قواعد ذهبية لحماية حساباتك على الإنترنت.",
+          "modelAnswer": "كلمة مرور قوية ومختلفة لكل حساب، ولا أشارك كلمة المرور أو رمز التحقق مع أحد أبدا، وأتحقق من عنوان الموقع الحقيقي قبل إدخال بياناتي.",
+          "explain": "النموذج يذكر القوة والسرية والتحقق من العنوان.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1007x-pc3-16",
+          "type": "written",
+          "body": "اشرح بجملة كيف تعرف رسالة تصيد.",
+          "modelAnswer": "تصلني رسالة تستعجلني أو تخوفني وتطلب بيانات حساسة أو فيها رابط لموقع عنوانه غريب لا يطابق الموقع الرسمي للجهة التي تدعيها، وغالبا مليئة بأخطاء لغوية أو عروض مغرية مستحيلة.",
+          "explain": "الجواب النموذجي يذكر الاستعجال والرابط المشبوه والطلب الحساس.",
+          "difficulty": 2
+        },
+        {
+          "id": "s1007x-pc3-17",
+          "type": "mcq",
+          "body": "ماذا تفعل إذا وصلتك رسالة تطلب كلمة مرورك؟",
+          "choices": [
+            "أنقر الرابط لأتأكد",
+            "أرسلها فورا",
+            "أرسلها لأصدقائي",
+            "أتجاهلها وأحذفها ولا أنقر روابطها"
+          ],
+          "answer": 3,
+          "explain": "الجهات الرسمية لا تطلب كلمات المرور برسائل.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-18",
+          "type": "mcq",
+          "body": "أي متصفح من التالي؟",
+          "choices": [
+            "وورد",
+            "كروم",
+            "ويندوز",
+            "فوتوشوب"
+          ],
+          "answer": 1,
+          "explain": "كروم متصفح؛ ويندوز نظام تشغيل والباقي تطبيقات.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-19",
+          "type": "mcq",
+          "body": "عند البحث عن «واجب رياضيات كسور»، أفضل صياغة:",
+          "choices": [
+            "حروف عشوائية",
+            "كلمة واحدة عامة: رياضيات",
+            "كلمات مفتاحية دقيقة: كسور تمارين محلولة",
+            "جملة طويلة غامضة"
+          ],
+          "answer": 2,
+          "explain": "الكلمات الدقيقة تضيق النتائج وتسرع الوصول.",
+          "difficulty": 1
+        },
+        {
+          "id": "s1007x-pc3-20",
+          "type": "mcq",
+          "body": "ماذا يعني الرمز @ في البريد الإلكتروني؟",
+          "choices": [
+            "رمز عربي",
+            "علامة تجارية",
+            "خطأ مطبعي",
+            "يفصل اسم المستخدم عن نطاق الخدمة"
+          ],
+          "answer": 3,
+          "explain": "user@domain: الاسم قبل @ والخدمة بعدها.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
