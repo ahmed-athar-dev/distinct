@@ -640657,6 +640657,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-med3-med",
+      "lessonId": "les-med3-med",
+      "topicId": "top-ds-medx-adv2",
+      "subjectId": "subj-ds-medx",
+      "title": "اختبار: الوسيط: تعمق",
+      "questions": [
+        {
+          "id": "med3956-med-1",
+          "type": "mcq",
+          "body": "وسيط 3 و5 و9:",
+          "choices": [
+            "5",
+            "3",
+            "9",
+            "17"
+          ],
+          "answer": 0,
+          "explain": "الوسطى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-med-2",
+          "type": "mcq",
+          "body": "وسيط 2 و7 و8 و10 و15:",
+          "choices": [
+            "7",
+            "8",
+            "10",
+            "42"
+          ],
+          "answer": 1,
+          "explain": "الوسطى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-med-3",
+          "type": "mcq",
+          "body": "وسيط 1 و3 و5 و7 و9:",
+          "choices": [
+            "3",
+            "7",
+            "5",
+            "25"
+          ],
+          "answer": 2,
+          "explain": "الوسطى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-med-4",
+          "type": "mcq",
+          "body": "الوسيط =",
+          "choices": [
+            "أكبر قيمة",
+            "أصغر قيمة",
+            "مجموع القيم",
+            "القيمة الوسطى بعد الترتيب"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-med-5",
+          "type": "mcq",
+          "body": "الترتيب قبل إيجاد الوسيط ضروري:",
+          "choices": [
+            "نعم",
+            "لا",
+            "اختياري",
+            "مستحيل"
+          ],
+          "answer": 0,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-med-6",
+          "type": "tf",
+          "body": "الوسيط قيمة وسطى مرتبة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-med-7",
+          "type": "tf",
+          "body": "وسيط 3 و5 و9 هو 9.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-med-8",
+          "type": "tf",
+          "body": "وسيط 2 و7 و8 و10 و15 هو 8.",
+          "answer": true,
+          "explain": "الوسطى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-med-9",
+          "type": "tf",
+          "body": "وسيط 1 و3 و5 و7 و9 هو 25.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-med3-even",
+      "lessonId": "les-med3-even",
+      "topicId": "top-ds-medx-adv2",
+      "subjectId": "subj-ds-medx",
+      "title": "اختبار: وسيط العدد الزوجي: تعمق",
+      "questions": [
+        {
+          "id": "med3956-even-1",
+          "type": "mcq",
+          "body": "وسيط 2 و4 و6 و8:",
+          "choices": [
+            "6",
+            "5",
+            "4",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "(4+6)÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-even-2",
+          "type": "mcq",
+          "body": "وسيط 10 و20 و30 و40:",
+          "choices": [
+            "20",
+            "30",
+            "25",
+            "100"
+          ],
+          "answer": 2,
+          "explain": "(20+30)÷2.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-even-3",
+          "type": "mcq",
+          "body": "25−5:",
+          "choices": [
+            "30",
+            "125",
+            "5",
+            "20"
+          ],
+          "answer": 3,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-even-4",
+          "type": "mcq",
+          "body": "وسيط العدد الزوجي =",
+          "choices": [
+            "متوسط القيمتين الوسطيتين",
+            "الأكبر",
+            "الأصغر",
+            "المجموع"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-even-5",
+          "type": "mcq",
+          "body": "الوسيط في الزوجي قد لا يكون من القيم نفسها:",
+          "choices": [
+            "لا",
+            "نعم",
+            "مستحيل",
+            "دائما منها"
+          ],
+          "answer": 1,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-even-6",
+          "type": "tf",
+          "body": "الزوجي وسيطه متوسط الوسطيتين.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-even-7",
+          "type": "tf",
+          "body": "(4+6)÷2 تساوي 6.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-even-8",
+          "type": "tf",
+          "body": "(20+30)÷2 تساوي 25.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-even-9",
+          "type": "tf",
+          "body": "25−5 تساوي 125.",
+          "answer": false,
+          "explain": "20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-med3-mean",
+      "lessonId": "les-med3-mean",
+      "topicId": "top-ds-medx-adv2",
+      "subjectId": "subj-ds-medx",
+      "title": "اختبار: المتوسط الحسابي: تعمق",
+      "questions": [
+        {
+          "id": "med3956-mean-1",
+          "type": "mcq",
+          "body": "متوسط 4 و6 و8 و10:",
+          "choices": [
+            "28",
+            "8",
+            "7",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "28÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-mean-2",
+          "type": "mcq",
+          "body": "متوسط 12 و18:",
+          "choices": [
+            "30",
+            "6",
+            "14",
+            "15"
+          ],
+          "answer": 3,
+          "explain": "30÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-mean-3",
+          "type": "mcq",
+          "body": "متوسط 3 و5 و7 و9 و11:",
+          "choices": [
+            "7",
+            "35",
+            "5",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "35÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-mean-4",
+          "type": "mcq",
+          "body": "المتوسط =",
+          "choices": [
+            "العدد ÷ المجموع",
+            "المجموع ÷ العدد",
+            "أكبر قيمة",
+            "القيمة الوسطى"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-mean-5",
+          "type": "mcq",
+          "body": "متوسط 2 و4 و6:",
+          "choices": [
+            "12",
+            "2",
+            "4",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "12÷3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-mean-6",
+          "type": "tf",
+          "body": "المتوسط = المجموع ÷ العدد.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-mean-7",
+          "type": "tf",
+          "body": "28÷4 تساوي 28.",
+          "answer": false,
+          "explain": "7. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-mean-8",
+          "type": "tf",
+          "body": "30÷2 تساوي 15.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-mean-9",
+          "type": "tf",
+          "body": "35÷5 تساوي 35.",
+          "answer": false,
+          "explain": "7. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-med3-cmp",
+      "lessonId": "les-med3-cmp",
+      "topicId": "top-ds-medx-adv2",
+      "subjectId": "subj-ds-medx",
+      "title": "اختبار: متى يتباعد المتوسط عن الوسيط",
+      "questions": [
+        {
+          "id": "med3956-cmp-1",
+          "type": "mcq",
+          "body": "متوسط 1 و2 و3 و4 و50:",
+          "choices": [
+            "3",
+            "60",
+            "10",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "60÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-cmp-2",
+          "type": "mcq",
+          "body": "الفرق بين 12 و3:",
+          "choices": [
+            "9",
+            "15",
+            "36",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-cmp-3",
+          "type": "mcq",
+          "body": "مدى 1 و50:",
+          "choices": [
+            "51",
+            "49",
+            "50",
+            "48"
+          ],
+          "answer": 1,
+          "explain": "50−1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-cmp-4",
+          "type": "mcq",
+          "body": "7+5:",
+          "choices": [
+            "2",
+            "35",
+            "12",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-cmp-5",
+          "type": "mcq",
+          "body": "وسيط 1 و2 و3 و4 و50 هو:",
+          "choices": [
+            "12",
+            "50",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "الوسطى. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-cmp-6",
+          "type": "tf",
+          "body": "المتطرفة ترفع المتوسط أكثر.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-cmp-7",
+          "type": "tf",
+          "body": "60÷5 تساوي 60.",
+          "answer": false,
+          "explain": "12. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-cmp-8",
+          "type": "tf",
+          "body": "50−1 تساوي 51.",
+          "answer": false,
+          "explain": "49. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-cmp-9",
+          "type": "tf",
+          "body": "7+5 تساوي 35.",
+          "answer": false,
+          "explain": "12. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-med3-lim",
+      "lessonId": "les-med3-lim",
+      "topicId": "top-ds-medx-adv2",
+      "subjectId": "subj-ds-medx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "med3956-lim-1",
+          "type": "mcq",
+          "body": "7+5:",
+          "choices": [
+            "12",
+            "2",
+            "35",
+            "7"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-lim-2",
+          "type": "mcq",
+          "body": "7−5:",
+          "choices": [
+            "12",
+            "2",
+            "35",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-lim-3",
+          "type": "mcq",
+          "body": "الدرس استنتاج عن بيانات حقيقية:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-lim-4",
+          "type": "mcq",
+          "body": "التحليل الإحصائي الفعلي يعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وبيانات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لمسح حقيقي"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس استنتاجا حقيقيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-lim-7",
+          "type": "tf",
+          "body": "7+5 تساوي 35.",
+          "answer": false,
+          "explain": "12. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-lim-8",
+          "type": "tf",
+          "body": "التحليل الفعلي لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "med3956-lim-9",
+          "type": "tf",
+          "body": "7−5 تساوي 12.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
