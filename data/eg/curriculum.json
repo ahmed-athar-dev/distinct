@@ -19185,6 +19185,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pw-x1",
+                      "title": "Pascal's triangle and binomial coefficients",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Pascal's triangle gives the coefficients of (a + b) to the power n. Row 4 is 1, 4, 6, 4, 1, so (x + 1) to the fourth is x to the fourth + 4x cubed + 6x squared + 4x + 1. Each coefficient is C(n, r) = n! / (r!(n - r)!). For example C(5, 2) = 10. The sum of all coefficients of (1 + x) to the power n is 2 to the power n, found by putting x = 1.",
+                      "points": [
+                        "Row n of Pascal's triangle gives the coefficients.",
+                        "C(n, r) = n! / (r!(n - r)!).",
+                        "Sum of coefficients = 2 to the n for (1 + x) to the n."
+                      ],
+                      "terms": [
+                        {
+                          "t": "binomial coefficient",
+                          "d": "the number C(n, r)"
+                        },
+                        {
+                          "t": "factorial",
+                          "d": "the product n x (n - 1) x ... x 1"
+                        },
+                        {
+                          "t": "Pascal's triangle",
+                          "d": "a triangle of binomial coefficients"
+                        }
+                      ],
+                      "examples": [
+                        "The coefficient of x cubed in (1 + x) to the fifth is C(5, 3) = 10."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -19295,6 +19328,39 @@
                       ],
                       "examples": [
                         "z = 1 + i equals sqrt(2)(cos π/4 + i sin π/4), so z^8 = 16(cos 2π + i sin 2π) = 16."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pw-x2",
+                      "title": "Multiplying complex numbers in polar form",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "A complex number z = a + bi can be written in polar form as r(cos theta + i sin theta), where r is the modulus and theta is the argument. For 1 + i, r = root 2 and theta = 45 degrees. When two complex numbers are multiplied, their moduli multiply and their arguments add. So 2(cos 30 + i sin 30) times 3(cos 60 + i sin 60) = 6(cos 90 + i sin 90) = 6i. De Moivre's theorem gives (cos theta + i sin theta) to the n = cos n theta + i sin n theta.",
+                      "points": [
+                        "Polar form: r(cos theta + i sin theta).",
+                        "Multiply moduli, add arguments.",
+                        "De Moivre: angle times n."
+                      ],
+                      "terms": [
+                        {
+                          "t": "modulus",
+                          "d": "distance of the number from the origin"
+                        },
+                        {
+                          "t": "argument",
+                          "d": "the angle with the positive real axis"
+                        },
+                        {
+                          "t": "polar form",
+                          "d": "form using modulus and argument"
+                        }
+                      ],
+                      "examples": [
+                        "(cos 30 + i sin 30) cubed = cos 90 + i sin 90 = i."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -19415,6 +19481,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pw-x3",
+                      "title": "Dot product, cross product and their uses",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "For vectors a = (a1, a2, a3) and b = (b1, b2, b3), the dot product is a1 b1 + a2 b2 + a3 b3. It is a number, and it equals zero when the vectors are perpendicular. For a = (2, 3, 1) and b = (1, -1, 1) the dot product is 2 - 3 + 1 = 0, so they are perpendicular. The cross product a x b is a vector perpendicular to both, and its magnitude is the area of the parallelogram formed by a and b. For example (1, 0, 0) x (0, 1, 0) = (0, 0, 1).",
+                      "points": [
+                        "Dot product gives a number.",
+                        "Dot product zero means perpendicular.",
+                        "Cross product gives a perpendicular vector."
+                      ],
+                      "terms": [
+                        {
+                          "t": "dot product",
+                          "d": "a number a1 b1 + a2 b2 + a3 b3"
+                        },
+                        {
+                          "t": "cross product",
+                          "d": "a vector perpendicular to both vectors"
+                        },
+                        {
+                          "t": "perpendicular",
+                          "d": "at a right angle"
+                        }
+                      ],
+                      "examples": [
+                        "(2, 0, 0) x (0, 3, 0) = (0, 0, 6), so the parallelogram area is 6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -19525,6 +19624,39 @@
                       ],
                       "examples": [
                         "The plane through A(1,0,2) with normal (2,-1,1): 2(x-1)-(y-0)+(z-2)=0, that is 2x-y+z-4=0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pw-x4",
+                      "title": "Equations of lines and planes: worked examples",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "A line through the point (1, 2, 3) with direction vector (2, 0, 1) has the vector equation r = (1, 2, 3) + t(2, 0, 1). For t = 2 the point is (5, 2, 5). A plane with normal vector (a, b, c) has the equation ax + by + cz = d. The plane x + 2y + 3z = 6 meets the axes at (6, 0, 0), (0, 3, 0) and (0, 0, 2). The distance from the origin to the plane 2x + 2y + z = 9 is 9 / root(4 + 4 + 1) = 9 / 3 = 3.",
+                      "points": [
+                        "Line: r = point + t direction.",
+                        "Plane: ax + by + cz = d.",
+                        "Distance from origin: d over the length of the normal."
+                      ],
+                      "terms": [
+                        {
+                          "t": "direction vector",
+                          "d": "a vector parallel to a line"
+                        },
+                        {
+                          "t": "normal vector",
+                          "d": "a vector perpendicular to a plane"
+                        },
+                        {
+                          "t": "parameter",
+                          "d": "the variable t in the line equation"
+                        }
+                      ],
+                      "examples": [
+                        "The point (5, 2, 5) lies on the line r = (1, 2, 3) + t(2, 0, 1) at t = 2."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -19645,6 +19777,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pw-x5",
+                      "title": "Chain rule and product rule practice",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The chain rule says that the derivative of f(g(x)) is f'(g(x)) times g'(x). So the derivative of (3x + 1) to the fourth is 4(3x + 1) cubed times 3 = 12(3x + 1) cubed. The derivative of sin 2x is 2 cos 2x. The product rule says (uv)' = u'v + uv'. So the derivative of x e to the x is e to the x + x e to the x = e to the x (1 + x). The derivative of ln(x squared + 1) is 2x / (x squared + 1).",
+                      "points": [
+                        "Chain rule: outer derivative times inner derivative.",
+                        "Product rule: u'v + uv'.",
+                        "Derivative of ln u is u' / u."
+                      ],
+                      "terms": [
+                        {
+                          "t": "chain rule",
+                          "d": "rule for differentiating composite functions"
+                        },
+                        {
+                          "t": "product rule",
+                          "d": "rule for differentiating a product"
+                        },
+                        {
+                          "t": "composite function",
+                          "d": "a function of a function"
+                        }
+                      ],
+                      "examples": [
+                        "The derivative of sin 2x is 2 cos 2x."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -19760,6 +19925,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pw-x6",
+                      "title": "Finding maxima and minima with the second derivative",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "To find extreme values, solve f'(x) = 0. Then use the second derivative: if f''(x) is positive, the point is a minimum, and if f''(x) is negative, it is a maximum. For f(x) = x cubed - 3x, f'(x) = 3x squared - 3, which is zero at x = 1 and x = -1. Since f''(x) = 6x, f''(1) = 6 is positive, so x = 1 gives a minimum with f(1) = -2. And f''(-1) = -6 is negative, so x = -1 gives a maximum with f(-1) = 2.",
+                      "points": [
+                        "Solve f'(x) = 0.",
+                        "f'' positive means minimum.",
+                        "f'' negative means maximum."
+                      ],
+                      "terms": [
+                        {
+                          "t": "critical point",
+                          "d": "a point where f'(x) = 0"
+                        },
+                        {
+                          "t": "maximum",
+                          "d": "a local highest value"
+                        },
+                        {
+                          "t": "minimum",
+                          "d": "a local lowest value"
+                        }
+                      ],
+                      "examples": [
+                        "For f(x) = x squared - 4x + 5, the minimum is at x = 2 and its value is 1."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -19870,6 +20068,39 @@
                       ],
                       "examples": [
                         "The area between y=x² and y=x on [0,1]: integral from 0 to 1 of (x - x²) dx = 1/2 - 1/3 = 1/6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pw-x7",
+                      "title": "Basic integrals and the area under a curve",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Integration reverses differentiation. The integral of 3x squared + 2x is x cubed + x squared + C. The integral of e to the x is e to the x + C, and the integral of 1/x is ln x + C. A definite integral gives a number: the integral from 0 to 2 of x dx is [x squared / 2] from 0 to 2 = 2. The area under y = x squared from 0 to 3 is [x cubed / 3] from 0 to 3 = 9. The integral from 0 to pi of sin x dx equals 2.",
+                      "points": [
+                        "Integration reverses differentiation.",
+                        "Definite integral = F(b) - F(a).",
+                        "Area under a curve above the x-axis is the definite integral."
+                      ],
+                      "terms": [
+                        {
+                          "t": "integral",
+                          "d": "the reverse of a derivative"
+                        },
+                        {
+                          "t": "constant of integration",
+                          "d": "the + C in an indefinite integral"
+                        },
+                        {
+                          "t": "definite integral",
+                          "d": "an integral with limits, giving a number"
+                        }
+                      ],
+                      "examples": [
+                        "The area under y = x squared from 0 to 3 equals 9 square units."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -19999,6 +20230,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pr-x1",
+                      "title": "Triangle de Pascal et coefficients binomiaux",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le triangle de Pascal donne les coefficients de (a + b) puissance n. La ligne 4 est 1, 4, 6, 4, 1, donc (x + 1) puissance 4 = x puissance 4 + 4x au cube + 6x au carré + 4x + 1. Chaque coefficient est C(n, r) = n! / (r!(n - r)!). Par exemple C(5, 2) = 10. La somme de tous les coefficients de (1 + x) puissance n est 2 puissance n, en prenant x = 1.",
+                      "points": [
+                        "La ligne n du triangle de Pascal donne les coefficients.",
+                        "C(n, r) = n! / (r!(n - r)!).",
+                        "Somme des coefficients = 2 puissance n."
+                      ],
+                      "terms": [
+                        {
+                          "t": "coefficient binomial",
+                          "d": "le nombre C(n, r)"
+                        },
+                        {
+                          "t": "factorielle",
+                          "d": "produit n x (n - 1) x ... x 1"
+                        },
+                        {
+                          "t": "triangle de Pascal",
+                          "d": "triangle de coefficients binomiaux"
+                        }
+                      ],
+                      "examples": [
+                        "Le coefficient de x au cube dans (1 + x) puissance 5 est C(5, 3) = 10."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -20109,6 +20373,39 @@
                       ],
                       "examples": [
                         "z = 1 + i s'écrit racine de 2 (cos π/4 + i sin π/4), donc z^8 = 16(cos 2π + i sin 2π) = 16."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pr-x2",
+                      "title": "Multiplier des nombres complexes en forme trigonométrique",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Un nombre complexe z = a + bi s'écrit en forme trigonométrique r(cos theta + i sin theta), où r est le module et theta l'argument. Pour 1 + i, r = racine de 2 et theta = 45 degrés. Quand on multiplie deux nombres complexes, les modules se multiplient et les arguments s'additionnent. Donc 2(cos 30 + i sin 30) fois 3(cos 60 + i sin 60) = 6(cos 90 + i sin 90) = 6i. La formule de De Moivre donne (cos theta + i sin theta) puissance n = cos n theta + i sin n theta.",
+                      "points": [
+                        "Forme : r(cos theta + i sin theta).",
+                        "Modules multipliés, arguments additionnés.",
+                        "De Moivre : l'angle est multiplié par n."
+                      ],
+                      "terms": [
+                        {
+                          "t": "module",
+                          "d": "distance du nombre à l'origine"
+                        },
+                        {
+                          "t": "argument",
+                          "d": "angle avec l'axe réel positif"
+                        },
+                        {
+                          "t": "forme trigonométrique",
+                          "d": "forme avec module et argument"
+                        }
+                      ],
+                      "examples": [
+                        "(cos 30 + i sin 30) au cube = cos 90 + i sin 90 = i."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -20229,6 +20526,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pr-x3",
+                      "title": "Produit scalaire, produit vectoriel et usages",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Pour les vecteurs a = (a1, a2, a3) et b = (b1, b2, b3), le produit scalaire vaut a1 b1 + a2 b2 + a3 b3. C'est un nombre, et il est nul quand les vecteurs sont perpendiculaires. Pour a = (2, 3, 1) et b = (1, -1, 1), le produit scalaire vaut 2 - 3 + 1 = 0, donc ils sont perpendiculaires. Le produit vectoriel a x b est un vecteur perpendiculaire aux deux, et sa norme est l'aire du parallélogramme formé par a et b. Par exemple (1, 0, 0) x (0, 1, 0) = (0, 0, 1).",
+                      "points": [
+                        "Le produit scalaire est un nombre.",
+                        "Produit scalaire nul : perpendiculaires.",
+                        "Le produit vectoriel est un vecteur perpendiculaire."
+                      ],
+                      "terms": [
+                        {
+                          "t": "produit scalaire",
+                          "d": "nombre a1 b1 + a2 b2 + a3 b3"
+                        },
+                        {
+                          "t": "produit vectoriel",
+                          "d": "vecteur perpendiculaire aux deux vecteurs"
+                        },
+                        {
+                          "t": "perpendiculaire",
+                          "d": "à angle droit"
+                        }
+                      ],
+                      "examples": [
+                        "(2, 0, 0) x (0, 3, 0) = (0, 0, 6), donc l'aire du parallélogramme est 6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -20339,6 +20669,39 @@
                       ],
                       "examples": [
                         "Le plan passant par A(1,0,2) de normal (2,-1,1) : 2(x-1)-(y-0)+(z-2)=0, soit 2x-y+z-4=0."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pr-x4",
+                      "title": "Équations de droites et de plans : exemples",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Une droite passant par le point (1, 2, 3) de vecteur directeur (2, 0, 1) a pour équation vectorielle r = (1, 2, 3) + t(2, 0, 1). Pour t = 2, le point est (5, 2, 5). Un plan de vecteur normal (a, b, c) a pour équation ax + by + cz = d. Le plan x + 2y + 3z = 6 coupe les axes en (6, 0, 0), (0, 3, 0) et (0, 0, 2). La distance de l'origine au plan 2x + 2y + z = 9 vaut 9 / racine(4 + 4 + 1) = 9 / 3 = 3.",
+                      "points": [
+                        "Droite : r = point + t directeur.",
+                        "Plan : ax + by + cz = d.",
+                        "Distance à l'origine : d sur la norme du normal."
+                      ],
+                      "terms": [
+                        {
+                          "t": "vecteur directeur",
+                          "d": "vecteur parallèle à une droite"
+                        },
+                        {
+                          "t": "vecteur normal",
+                          "d": "vecteur perpendiculaire à un plan"
+                        },
+                        {
+                          "t": "paramètre",
+                          "d": "la variable t dans l'équation de la droite"
+                        }
+                      ],
+                      "examples": [
+                        "Le point (5, 2, 5) est sur la droite r = (1, 2, 3) + t(2, 0, 1) pour t = 2."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -20459,6 +20822,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pr-x5",
+                      "title": "Dérivée d'une composée et d'un produit",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La dérivée de f(g(x)) est f'(g(x)) fois g'(x). Ainsi la dérivée de (3x + 1) puissance 4 est 4(3x + 1) au cube fois 3 = 12(3x + 1) au cube. La dérivée de sin 2x est 2 cos 2x. Pour un produit, (uv)' = u'v + uv'. Ainsi la dérivée de x e puissance x est e puissance x + x e puissance x = e puissance x (1 + x). La dérivée de ln(x au carré + 1) est 2x / (x au carré + 1).",
+                      "points": [
+                        "Composée : dérivée extérieure fois dérivée intérieure.",
+                        "Produit : u'v + uv'.",
+                        "La dérivée de ln u est u' / u."
+                      ],
+                      "terms": [
+                        {
+                          "t": "dérivée d'une composée",
+                          "d": "règle pour dériver f(g(x))"
+                        },
+                        {
+                          "t": "dérivée d'un produit",
+                          "d": "règle (uv)' = u'v + uv'"
+                        },
+                        {
+                          "t": "fonction composée",
+                          "d": "fonction d'une fonction"
+                        }
+                      ],
+                      "examples": [
+                        "La dérivée de sin 2x est 2 cos 2x."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -20574,6 +20970,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pr-x6",
+                      "title": "Maxima et minima avec la dérivée seconde",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Pour trouver des extrema, on résout f'(x) = 0. Puis on utilise la dérivée seconde : si f''(x) est positive, c'est un minimum, et si f''(x) est négative, c'est un maximum. Pour f(x) = x au cube - 3x, f'(x) = 3x au carré - 3, nulle en x = 1 et x = -1. Comme f''(x) = 6x, f''(1) = 6 est positive, donc x = 1 donne un minimum avec f(1) = -2. Et f''(-1) = -6 est négative, donc x = -1 donne un maximum avec f(-1) = 2.",
+                      "points": [
+                        "On résout f'(x) = 0.",
+                        "f'' positive : minimum.",
+                        "f'' négative : maximum."
+                      ],
+                      "terms": [
+                        {
+                          "t": "point critique",
+                          "d": "point où f'(x) = 0"
+                        },
+                        {
+                          "t": "maximum",
+                          "d": "plus grande valeur locale"
+                        },
+                        {
+                          "t": "minimum",
+                          "d": "plus petite valeur locale"
+                        }
+                      ],
+                      "examples": [
+                        "Pour f(x) = x au carré - 4x + 5, le minimum est en x = 2 et vaut 1."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -20684,6 +21113,39 @@
                       ],
                       "examples": [
                         "L'aire entre y=x² et y=x sur [0,1] : intégrale de 0 à 1 de (x - x²) dx = 1/2 - 1/3 = 1/6."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pr-x7",
+                      "title": "Intégrales de base et aire sous une courbe",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "L'intégration est l'opération inverse de la dérivation. L'intégrale de 3x au carré + 2x est x au cube + x au carré + C. L'intégrale de e puissance x est e puissance x + C et celle de 1/x est ln x + C. Une intégrale définie donne un nombre : l'intégrale de 0 à 2 de x dx vaut [x au carré / 2] de 0 à 2 = 2. L'aire sous y = x au carré de 0 à 3 vaut [x au cube / 3] de 0 à 3 = 9. L'intégrale de 0 à pi de sin x dx vaut 2.",
+                      "points": [
+                        "L'intégration inverse la dérivation.",
+                        "Intégrale définie = F(b) - F(a).",
+                        "Aire sous une courbe au-dessus de l'axe : intégrale définie."
+                      ],
+                      "terms": [
+                        {
+                          "t": "intégrale",
+                          "d": "opération inverse de la dérivée"
+                        },
+                        {
+                          "t": "constante d'intégration",
+                          "d": "le + C d'une primitive"
+                        },
+                        {
+                          "t": "intégrale définie",
+                          "d": "intégrale avec bornes, donnant un nombre"
+                        }
+                      ],
+                      "examples": [
+                        "L'aire sous y = x au carré de 0 à 3 vaut 9 unités d'aire."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

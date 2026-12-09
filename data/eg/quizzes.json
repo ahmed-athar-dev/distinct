@@ -424958,6 +424958,1364 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pw-x1-e566",
+      "lessonId": "eg-les-pw-x1",
+      "topicId": "eg-top-g12-pw-a1",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Pascal's triangle and binomial coefficients",
+      "questions": [
+        {
+          "id": "e566-pw-x1q1",
+          "type": "mcq",
+          "body": "The coefficients of (x + 1) to the fourth are:",
+          "choices": [
+            "1, 2, 1",
+            "1, 3, 3, 1",
+            "1, 4, 6, 4, 1",
+            "1, 5, 10, 10, 5, 1"
+          ],
+          "answer": 2,
+          "explain": "This is row 4 of Pascal's triangle.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x1q2",
+          "type": "mcq",
+          "body": "C(5, 2) equals:",
+          "choices": [
+            "20",
+            "25",
+            "5",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "5! / (2! 3!) = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x1q3",
+          "type": "mcq",
+          "body": "The sum of the coefficients in the expansion of (1 + x) to the sixth is:",
+          "choices": [
+            "6",
+            "64",
+            "36",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "Put x = 1: 2 to the sixth is 64.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x1q4",
+          "type": "mcq",
+          "body": "The coefficient of x squared in (1 + x) to the fourth is:",
+          "choices": [
+            "1",
+            "6",
+            "2",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "C(4, 2) = 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x1q5",
+          "type": "tf",
+          "body": "C(n, 0) = 1 for every n.",
+          "answer": true,
+          "explain": "There is exactly one way to choose nothing.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x1q6",
+          "type": "tf",
+          "body": "The expansion of (a + b) to the power n has n terms.",
+          "answer": false,
+          "explain": "It has n + 1 terms.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x1q7",
+          "type": "written",
+          "body": "Write the expansion of (x + 1) cubed.",
+          "modelAnswer": "x cubed + 3x squared + 3x + 1, using row 3: 1, 3, 3, 1.",
+          "explain": "Use row 3 (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x1q8",
+          "type": "written",
+          "body": "Explain why the sum of the coefficients of (1 + x) to the n is 2 to the n.",
+          "modelAnswer": "Substituting x = 1 gives (1 + 1) to the n, which equals 2 to the n.",
+          "explain": "Put x = 1 (as shown in the lesson text).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pw-x2-e566",
+      "lessonId": "eg-les-pw-x2",
+      "topicId": "eg-top-g12-pw-a2",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Multiplying complex numbers in polar form",
+      "questions": [
+        {
+          "id": "e566-pw-x2q1",
+          "type": "mcq",
+          "body": "The modulus of 1 + i is:",
+          "choices": [
+            "2",
+            "1",
+            "0",
+            "root 2"
+          ],
+          "answer": 3,
+          "explain": "Root of (1 + 1).",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x2q2",
+          "type": "mcq",
+          "body": "The argument of 1 + i is:",
+          "choices": [
+            "30 degrees",
+            "45 degrees",
+            "60 degrees",
+            "90 degrees"
+          ],
+          "answer": 1,
+          "explain": "tan theta = 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x2q3",
+          "type": "mcq",
+          "body": "2(cos 30 + i sin 30) times 3(cos 60 + i sin 60) equals:",
+          "choices": [
+            "6(cos 1800 + i sin 1800)",
+            "6(cos 90 + i sin 90)",
+            "6(cos 30 + i sin 30)",
+            "5(cos 90 + i sin 90)"
+          ],
+          "answer": 1,
+          "explain": "Multiply moduli 2 x 3 and add 30 + 60.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x2q4",
+          "type": "mcq",
+          "body": "(cos 30 + i sin 30) cubed equals:",
+          "choices": [
+            "i",
+            "-i",
+            "-1",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "De Moivre gives cos 90 + i sin 90.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x2q5",
+          "type": "tf",
+          "body": "When multiplying complex numbers, the arguments add.",
+          "answer": true,
+          "explain": "This is the rule in polar form.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x2q6",
+          "type": "tf",
+          "body": "When multiplying complex numbers, the moduli add.",
+          "answer": false,
+          "explain": "The moduli multiply.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x2q7",
+          "type": "written",
+          "body": "Write 1 + i in polar form.",
+          "modelAnswer": "Root 2 (cos 45 + i sin 45).",
+          "explain": "r = root 2, theta = 45.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x2q8",
+          "type": "written",
+          "body": "Explain how De Moivre's theorem helps raise a complex number to a power.",
+          "modelAnswer": "The modulus is raised to the power n and the argument is multiplied by n.",
+          "explain": "Power and angle.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pw-x3-e566",
+      "lessonId": "eg-les-pw-x3",
+      "topicId": "eg-top-g12-pw-a3",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Dot product, cross product and their uses",
+      "questions": [
+        {
+          "id": "e566-pw-x3q1",
+          "type": "mcq",
+          "body": "The dot product of (2, 3, 1) and (1, -1, 1) is:",
+          "choices": [
+            "6",
+            "2",
+            "0",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "2 - 3 + 1 = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x3q2",
+          "type": "mcq",
+          "body": "The dot product of (1, 2, 2) and (2, 0, 1) is:",
+          "choices": [
+            "0",
+            "5",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "2 + 0 + 2 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x3q3",
+          "type": "mcq",
+          "body": "The cross product (1, 0, 0) x (0, 1, 0) equals:",
+          "choices": [
+            "(0, 0, 1)",
+            "(0, 1, 0)",
+            "(0, 0, 0)",
+            "(1, 1, 0)"
+          ],
+          "answer": 0,
+          "explain": "i x j = k (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x3q4",
+          "type": "mcq",
+          "body": "The area of the parallelogram formed by (2, 0, 0) and (0, 3, 0) is:",
+          "choices": [
+            "6",
+            "3",
+            "5",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "The cross product is (0, 0, 6).",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x3q5",
+          "type": "tf",
+          "body": "If the dot product of two nonzero vectors is zero, they are perpendicular.",
+          "answer": true,
+          "explain": "cos 90 = 0 (as shown in the lesson text).",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x3q6",
+          "type": "tf",
+          "body": "The dot product of two vectors is a vector.",
+          "answer": false,
+          "explain": "It is a number.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x3q7",
+          "type": "written",
+          "body": "Show that (1, 2, 3) and (3, 0, -1) are perpendicular.",
+          "modelAnswer": "The dot product is 3 + 0 - 3 = 0, so they are perpendicular.",
+          "explain": "Compute the dot product.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x3q8",
+          "type": "written",
+          "body": "Explain what the cross product gives.",
+          "modelAnswer": "A vector perpendicular to both vectors, whose magnitude is the area of the parallelogram they form.",
+          "explain": "Perpendicular vector.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pw-x4-e566",
+      "lessonId": "eg-les-pw-x4",
+      "topicId": "eg-top-g12-pw-a4",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Equations of lines and planes: worked examples",
+      "questions": [
+        {
+          "id": "e566-pw-x4q1",
+          "type": "mcq",
+          "body": "On r = (1, 2, 3) + t(2, 0, 1), the point at t = 2 is:",
+          "choices": [
+            "(2, 0, 2)",
+            "(3, 2, 4)",
+            "(4, 4, 6)",
+            "(5, 2, 5)"
+          ],
+          "answer": 3,
+          "explain": "(1 + 4, 2 + 0, 3 + 2).",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x4q2",
+          "type": "mcq",
+          "body": "The plane x + 2y + 3z = 6 meets the z-axis at:",
+          "choices": [
+            "(0, 0, 6)",
+            "(0, 0, 3)",
+            "(0, 0, 1)",
+            "(0, 0, 2)"
+          ],
+          "answer": 3,
+          "explain": "3z = 6 gives z = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x4q3",
+          "type": "mcq",
+          "body": "A normal vector to the plane 2x + 2y + z = 9 is:",
+          "choices": [
+            "(2, 2, 1)",
+            "(2, 2, 9)",
+            "(9, 0, 0)",
+            "(1, 1, 1)"
+          ],
+          "answer": 0,
+          "explain": "The coefficients give the normal.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x4q4",
+          "type": "mcq",
+          "body": "The distance from the origin to 2x + 2y + z = 9 is:",
+          "choices": [
+            "root 9 plus 1",
+            "9",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "9 divided by root of 9, which is 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x4q5",
+          "type": "tf",
+          "body": "The point (1, 1, 1) lies on the plane x + 2y + 3z = 6.",
+          "answer": true,
+          "explain": "1 + 2 + 3 = 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x4q6",
+          "type": "tf",
+          "body": "The direction vector of a line is perpendicular to the line.",
+          "answer": false,
+          "explain": "It is parallel to the line.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x4q7",
+          "type": "written",
+          "body": "Find the equation of the plane through the origin with normal (1, 1, 1).",
+          "modelAnswer": "x + y + z = 0, because the plane passes through the origin so d = 0.",
+          "explain": "d = 0 (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x4q8",
+          "type": "written",
+          "body": "Explain how to check whether a point lies on a plane.",
+          "modelAnswer": "Substitute its coordinates into the equation of the plane and see whether both sides are equal.",
+          "explain": "Substitute (as shown in the lesson text).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pw-x5-e566",
+      "lessonId": "eg-les-pw-x5",
+      "topicId": "eg-top-g12-pw-c1",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Chain rule and product rule practice",
+      "questions": [
+        {
+          "id": "e566-pw-x5q1",
+          "type": "mcq",
+          "body": "The derivative of (3x + 1) to the fourth is:",
+          "choices": [
+            "(3x + 1) cubed",
+            "12(3x + 1) cubed",
+            "4(3x + 1) cubed",
+            "3(3x + 1) to the fourth"
+          ],
+          "answer": 1,
+          "explain": "4(3x + 1) cubed times 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x5q2",
+          "type": "mcq",
+          "body": "The derivative of sin 2x is:",
+          "choices": [
+            "2 cos 2x",
+            "cos 2x",
+            "-2 cos 2x",
+            "2 sin 2x"
+          ],
+          "answer": 0,
+          "explain": "Chain rule gives 2 cos 2x.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x5q3",
+          "type": "mcq",
+          "body": "The derivative of x e to the x is:",
+          "choices": [
+            "e to the x (1 + x)",
+            "x e to the x",
+            "e to the x",
+            "1 + e to the x"
+          ],
+          "answer": 0,
+          "explain": "Product rule: e^x + x e^x.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x5q4",
+          "type": "mcq",
+          "body": "The derivative of ln(x squared + 1) is:",
+          "choices": [
+            "2x",
+            "2x / (x squared + 1)",
+            "1 / 2x",
+            "1 / (x squared + 1)"
+          ],
+          "answer": 1,
+          "explain": "u' / u with u = x squared + 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x5q5",
+          "type": "tf",
+          "body": "The product rule says (uv)' = u'v + uv'.",
+          "answer": true,
+          "explain": "This is the product rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x5q6",
+          "type": "tf",
+          "body": "The derivative of a product is the product of the derivatives.",
+          "answer": false,
+          "explain": "Use the product rule instead.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x5q7",
+          "type": "written",
+          "body": "Differentiate (2x + 5) cubed.",
+          "modelAnswer": "3(2x + 5) squared times 2 = 6(2x + 5) squared.",
+          "explain": "Chain rule (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x5q8",
+          "type": "written",
+          "body": "Explain when the chain rule is used.",
+          "modelAnswer": "It is used when one function is inside another, such as (3x + 1) to the fourth.",
+          "explain": "Composite function.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pw-x6-e566",
+      "lessonId": "eg-les-pw-x6",
+      "topicId": "eg-top-g12-pw-c2",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Finding maxima and minima with the second derivative",
+      "questions": [
+        {
+          "id": "e566-pw-x6q1",
+          "type": "mcq",
+          "body": "The critical points of f(x) = x cubed - 3x are:",
+          "choices": [
+            "x = 1 and x = -1",
+            "x = 3 and x = -3",
+            "x = 0 only",
+            "x = 2 and x = -2"
+          ],
+          "answer": 0,
+          "explain": "3x squared - 3 = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x6q2",
+          "type": "mcq",
+          "body": "For f(x) = x cubed - 3x, the point x = 1 is a:",
+          "choices": [
+            "point with no tangent",
+            "minimum",
+            "maximum",
+            "zero of f''"
+          ],
+          "answer": 1,
+          "explain": "f''(1) = 6 is positive.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x6q3",
+          "type": "mcq",
+          "body": "The local maximum value of f(x) = x cubed - 3x is:",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "-2"
+          ],
+          "answer": 2,
+          "explain": "f(-1) = -1 + 3 = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x6q4",
+          "type": "mcq",
+          "body": "The minimum value of f(x) = x squared - 4x + 5 is:",
+          "choices": [
+            "1",
+            "-1",
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "f(2) = 4 - 8 + 5 = 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x6q5",
+          "type": "tf",
+          "body": "If f'(x) = 0 and f''(x) is negative, there is a local maximum.",
+          "answer": true,
+          "explain": "The curve is concave down.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x6q6",
+          "type": "tf",
+          "body": "If f'(x) = 0, there must be a minimum.",
+          "answer": false,
+          "explain": "It could be a maximum or an inflection point.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x6q7",
+          "type": "written",
+          "body": "Find the critical point of f(x) = x squared - 6x.",
+          "modelAnswer": "f'(x) = 2x - 6 = 0, so x = 3.",
+          "explain": "Solve f' = 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x6q8",
+          "type": "written",
+          "body": "Explain how the second derivative tells us whether a point is a maximum or minimum.",
+          "modelAnswer": "If f'' is positive the curve bends upward so it is a minimum, and if f'' is negative it is a maximum.",
+          "explain": "Concavity (as shown in the lesson text).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pw-x7-e566",
+      "lessonId": "eg-les-pw-x7",
+      "topicId": "eg-top-g12-pw-c3",
+      "subjectId": "eg-subj-g12-pmath-en",
+      "title": "اختبار: Basic integrals and the area under a curve",
+      "questions": [
+        {
+          "id": "e566-pw-x7q1",
+          "type": "mcq",
+          "body": "The integral of 3x squared + 2x is:",
+          "choices": [
+            "3x cubed + x squared + C",
+            "x cubed + 2x + C",
+            "6x + 2 + C",
+            "x cubed + x squared + C"
+          ],
+          "answer": 3,
+          "explain": "Raise each power by 1 and divide.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x7q2",
+          "type": "mcq",
+          "body": "The integral from 0 to 2 of x dx equals:",
+          "choices": [
+            "8",
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "[x squared / 2] from 0 to 2 = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x7q3",
+          "type": "mcq",
+          "body": "The area under y = x squared from 0 to 3 is:",
+          "choices": [
+            "27",
+            "3",
+            "18",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "3 cubed / 3 = 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x7q4",
+          "type": "mcq",
+          "body": "The integral of e to the x is:",
+          "choices": [
+            "1 / e to the x + C",
+            "e to the (x + 1) + C",
+            "e to the x + C",
+            "x e to the x + C"
+          ],
+          "answer": 2,
+          "explain": "e to the x is its own integral.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x7q5",
+          "type": "tf",
+          "body": "The integral of 1/x is ln x + C.",
+          "answer": true,
+          "explain": "This is a standard integral.",
+          "difficulty": 1
+        },
+        {
+          "id": "e566-pw-x7q6",
+          "type": "tf",
+          "body": "An indefinite integral has no constant of integration.",
+          "answer": false,
+          "explain": "It always includes + C.",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x7q7",
+          "type": "written",
+          "body": "Evaluate the integral from 1 to 3 of 2x dx.",
+          "modelAnswer": "[x squared] from 1 to 3 = 9 - 1 = 8.",
+          "explain": "F(3) - F(1).",
+          "difficulty": 2
+        },
+        {
+          "id": "e566-pw-x7q8",
+          "type": "written",
+          "body": "Explain why a definite integral gives a number but an indefinite integral does not.",
+          "modelAnswer": "A definite integral uses limits and gives F(b) - F(a), while an indefinite integral is a family of functions with + C.",
+          "explain": "Limits give a number.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pr-x1-e567",
+      "lessonId": "eg-les-pr-x1",
+      "topicId": "eg-top-g12-pr-a1",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Triangle de Pascal et coefficients binomiaux",
+      "questions": [
+        {
+          "id": "e567-pr-x1q1",
+          "type": "mcq",
+          "body": "Les coefficients de (x + 1) puissance 4 sont :",
+          "choices": [
+            "1, 3, 3, 1",
+            "1, 2, 1",
+            "1, 4, 6, 4, 1",
+            "1, 5, 10, 10, 5, 1"
+          ],
+          "answer": 2,
+          "explain": "C'est la ligne 4 du triangle de Pascal.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x1q2",
+          "type": "mcq",
+          "body": "C(5, 2) vaut :",
+          "choices": [
+            "25",
+            "20",
+            "10",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "5! / (2! 3!) = 10.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x1q3",
+          "type": "mcq",
+          "body": "La somme des coefficients de (1 + x) puissance 6 est :",
+          "choices": [
+            "12",
+            "36",
+            "6",
+            "64"
+          ],
+          "answer": 3,
+          "explain": "Avec x = 1 : 2 puissance 6 = 64.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x1q4",
+          "type": "mcq",
+          "body": "Le coefficient de x au carré dans (1 + x) puissance 4 est :",
+          "choices": [
+            "1",
+            "2",
+            "6",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "C(4, 2) = 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x1q5",
+          "type": "tf",
+          "body": "C(n, 0) = 1 pour tout n.",
+          "answer": true,
+          "explain": "Il n'y a qu'une façon de ne rien choisir.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x1q6",
+          "type": "tf",
+          "body": "Le développement de (a + b) puissance n a n termes.",
+          "answer": false,
+          "explain": "Il a n + 1 termes.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x1q7",
+          "type": "written",
+          "body": "Écrire le développement de (x + 1) au cube.",
+          "modelAnswer": "x au cube + 3x au carré + 3x + 1, avec la ligne 3 : 1, 3, 3, 1.",
+          "explain": "On utilise la ligne 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x1q8",
+          "type": "written",
+          "body": "Expliquer pourquoi la somme des coefficients de (1 + x) puissance n vaut 2 puissance n.",
+          "modelAnswer": "En remplaçant x par 1, on obtient (1 + 1) puissance n, soit 2 puissance n.",
+          "explain": "On prend x = 1.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pr-x2-e567",
+      "lessonId": "eg-les-pr-x2",
+      "topicId": "eg-top-g12-pr-a2",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Multiplier des nombres complexes en forme trigonométrique",
+      "questions": [
+        {
+          "id": "e567-pr-x2q1",
+          "type": "mcq",
+          "body": "Le module de 1 + i est :",
+          "choices": [
+            "2",
+            "racine de 2",
+            "0",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "Racine de (1 + 1).",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x2q2",
+          "type": "mcq",
+          "body": "L'argument de 1 + i est :",
+          "choices": [
+            "60 degrés",
+            "30 degrés",
+            "90 degrés",
+            "45 degrés"
+          ],
+          "answer": 3,
+          "explain": "tan theta = 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x2q3",
+          "type": "mcq",
+          "body": "2(cos 30 + i sin 30) fois 3(cos 60 + i sin 60) vaut :",
+          "choices": [
+            "6(cos 1800 + i sin 1800)",
+            "5(cos 90 + i sin 90)",
+            "6(cos 30 + i sin 30)",
+            "6(cos 90 + i sin 90)"
+          ],
+          "answer": 3,
+          "explain": "On multiplie 2 x 3 et on additionne 30 + 60.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x2q4",
+          "type": "mcq",
+          "body": "(cos 30 + i sin 30) au cube vaut :",
+          "choices": [
+            "-1",
+            "i",
+            "-i",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "De Moivre donne cos 90 + i sin 90.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x2q5",
+          "type": "tf",
+          "body": "En multipliant des complexes, les arguments s'additionnent.",
+          "answer": true,
+          "explain": "C'est la règle en forme trigonométrique.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x2q6",
+          "type": "tf",
+          "body": "En multipliant des complexes, les modules s'additionnent.",
+          "answer": false,
+          "explain": "Les modules se multiplient.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x2q7",
+          "type": "written",
+          "body": "Écrire 1 + i en forme trigonométrique.",
+          "modelAnswer": "Racine de 2 (cos 45 + i sin 45).",
+          "explain": "r = racine de 2, theta = 45.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x2q8",
+          "type": "written",
+          "body": "Expliquer comment la formule de De Moivre aide à élever un complexe à une puissance.",
+          "modelAnswer": "Le module est élevé à la puissance n et l'argument est multiplié par n.",
+          "explain": "Puissance et angle.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pr-x3-e567",
+      "lessonId": "eg-les-pr-x3",
+      "topicId": "eg-top-g12-pr-a3",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Produit scalaire, produit vectoriel et usages",
+      "questions": [
+        {
+          "id": "e567-pr-x3q1",
+          "type": "mcq",
+          "body": "Le produit scalaire de (2, 3, 1) et (1, -1, 1) vaut :",
+          "choices": [
+            "2",
+            "4",
+            "0",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "2 - 3 + 1 = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x3q2",
+          "type": "mcq",
+          "body": "Le produit scalaire de (1, 2, 2) et (2, 0, 1) vaut :",
+          "choices": [
+            "5",
+            "3",
+            "0",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "2 + 0 + 2 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x3q3",
+          "type": "mcq",
+          "body": "Le produit vectoriel (1, 0, 0) x (0, 1, 0) vaut :",
+          "choices": [
+            "(0, 0, 0)",
+            "(0, 1, 0)",
+            "(1, 1, 0)",
+            "(0, 0, 1)"
+          ],
+          "answer": 3,
+          "explain": "i x j = k (comme dans le texte de la leçon).",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x3q4",
+          "type": "mcq",
+          "body": "L'aire du parallélogramme formé par (2, 0, 0) et (0, 3, 0) vaut :",
+          "choices": [
+            "6",
+            "3",
+            "5",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "Le produit vectoriel est (0, 0, 6).",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x3q5",
+          "type": "tf",
+          "body": "Si le produit scalaire de deux vecteurs non nuls est nul, ils sont perpendiculaires.",
+          "answer": true,
+          "explain": "cos 90 = 0 (comme dans le texte de la leçon).",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x3q6",
+          "type": "tf",
+          "body": "Le produit scalaire de deux vecteurs est un vecteur.",
+          "answer": false,
+          "explain": "C'est un nombre.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x3q7",
+          "type": "written",
+          "body": "Montrer que (1, 2, 3) et (3, 0, -1) sont perpendiculaires.",
+          "modelAnswer": "Le produit scalaire vaut 3 + 0 - 3 = 0, donc ils sont perpendiculaires.",
+          "explain": "On calcule le produit scalaire.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x3q8",
+          "type": "written",
+          "body": "Expliquer ce que donne le produit vectoriel.",
+          "modelAnswer": "Un vecteur perpendiculaire aux deux vecteurs, dont la norme est l'aire du parallélogramme qu'ils forment.",
+          "explain": "Vecteur perpendiculaire.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pr-x4-e567",
+      "lessonId": "eg-les-pr-x4",
+      "topicId": "eg-top-g12-pr-a4",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Équations de droites et de plans : exemples",
+      "questions": [
+        {
+          "id": "e567-pr-x4q1",
+          "type": "mcq",
+          "body": "Sur r = (1, 2, 3) + t(2, 0, 1), le point pour t = 2 est :",
+          "choices": [
+            "(4, 4, 6)",
+            "(5, 2, 5)",
+            "(3, 2, 4)",
+            "(2, 0, 2)"
+          ],
+          "answer": 1,
+          "explain": "(1 + 4, 2 + 0, 3 + 2).",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x4q2",
+          "type": "mcq",
+          "body": "Le plan x + 2y + 3z = 6 coupe l'axe des z en :",
+          "choices": [
+            "(0, 0, 1)",
+            "(0, 0, 3)",
+            "(0, 0, 2)",
+            "(0, 0, 6)"
+          ],
+          "answer": 2,
+          "explain": "3z = 6 donne z = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x4q3",
+          "type": "mcq",
+          "body": "Un vecteur normal au plan 2x + 2y + z = 9 est :",
+          "choices": [
+            "(9, 0, 0)",
+            "(2, 2, 1)",
+            "(2, 2, 9)",
+            "(1, 1, 1)"
+          ],
+          "answer": 1,
+          "explain": "Les coefficients donnent le normal.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x4q4",
+          "type": "mcq",
+          "body": "La distance de l'origine à 2x + 2y + z = 9 vaut :",
+          "choices": [
+            "racine de 9 plus 1",
+            "9",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "9 divisé par racine de 9, soit 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x4q5",
+          "type": "tf",
+          "body": "Le point (1, 1, 1) est sur le plan x + 2y + 3z = 6.",
+          "answer": true,
+          "explain": "1 + 2 + 3 = 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x4q6",
+          "type": "tf",
+          "body": "Le vecteur directeur d'une droite est perpendiculaire à la droite.",
+          "answer": false,
+          "explain": "Il est parallèle à la droite.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x4q7",
+          "type": "written",
+          "body": "Trouver l'équation du plan passant par l'origine de normal (1, 1, 1).",
+          "modelAnswer": "x + y + z = 0, car le plan passe par l'origine donc d = 0.",
+          "explain": "d = 0 (comme dans le texte de la leçon).",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x4q8",
+          "type": "written",
+          "body": "Expliquer comment vérifier si un point est sur un plan.",
+          "modelAnswer": "On remplace ses coordonnées dans l'équation du plan et on regarde si les deux membres sont égaux.",
+          "explain": "On remplace.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pr-x5-e567",
+      "lessonId": "eg-les-pr-x5",
+      "topicId": "eg-top-g12-pr-c1",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Dérivée d'une composée et d'un produit",
+      "questions": [
+        {
+          "id": "e567-pr-x5q1",
+          "type": "mcq",
+          "body": "La dérivée de (3x + 1) puissance 4 est :",
+          "choices": [
+            "3(3x + 1) puissance 4",
+            "4(3x + 1) au cube",
+            "(3x + 1) au cube",
+            "12(3x + 1) au cube"
+          ],
+          "answer": 3,
+          "explain": "4(3x + 1) au cube fois 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x5q2",
+          "type": "mcq",
+          "body": "La dérivée de sin 2x est :",
+          "choices": [
+            "2 sin 2x",
+            "-2 cos 2x",
+            "2 cos 2x",
+            "cos 2x"
+          ],
+          "answer": 2,
+          "explain": "On obtient 2 cos 2x.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x5q3",
+          "type": "mcq",
+          "body": "La dérivée de x e puissance x est :",
+          "choices": [
+            "e puissance x",
+            "1 + e puissance x",
+            "e puissance x (1 + x)",
+            "x e puissance x"
+          ],
+          "answer": 2,
+          "explain": "Produit : e^x + x e^x.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x5q4",
+          "type": "mcq",
+          "body": "La dérivée de ln(x au carré + 1) est :",
+          "choices": [
+            "1 / 2x",
+            "2x",
+            "2x / (x au carré + 1)",
+            "1 / (x au carré + 1)"
+          ],
+          "answer": 2,
+          "explain": "u' / u avec u = x au carré + 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x5q5",
+          "type": "tf",
+          "body": "La règle du produit dit que (uv)' = u'v + uv'.",
+          "answer": true,
+          "explain": "C'est la règle du produit.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x5q6",
+          "type": "tf",
+          "body": "La dérivée d'un produit est le produit des dérivées.",
+          "answer": false,
+          "explain": "Il faut utiliser la règle du produit.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x5q7",
+          "type": "written",
+          "body": "Dériver (2x + 5) au cube.",
+          "modelAnswer": "3(2x + 5) au carré fois 2 = 6(2x + 5) au carré.",
+          "explain": "Dérivée d'une composée.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x5q8",
+          "type": "written",
+          "body": "Expliquer quand on utilise la dérivée d'une composée.",
+          "modelAnswer": "Quand une fonction est à l'intérieur d'une autre, comme (3x + 1) puissance 4.",
+          "explain": "Fonction composée.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pr-x6-e567",
+      "lessonId": "eg-les-pr-x6",
+      "topicId": "eg-top-g12-pr-c2",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Maxima et minima avec la dérivée seconde",
+      "questions": [
+        {
+          "id": "e567-pr-x6q1",
+          "type": "mcq",
+          "body": "Les points critiques de f(x) = x au cube - 3x sont :",
+          "choices": [
+            "x = 2 et x = -2",
+            "x = 1 et x = -1",
+            "x = 0 seulement",
+            "x = 3 et x = -3"
+          ],
+          "answer": 1,
+          "explain": "3x au carré - 3 = 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x6q2",
+          "type": "mcq",
+          "body": "Pour f(x) = x au cube - 3x, le point x = 1 est un :",
+          "choices": [
+            "maximum",
+            "point sans tangente",
+            "minimum",
+            "zéro de f''"
+          ],
+          "answer": 2,
+          "explain": "f''(1) = 6 est positive.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x6q3",
+          "type": "mcq",
+          "body": "Le maximum local de f(x) = x au cube - 3x vaut :",
+          "choices": [
+            "0",
+            "2",
+            "-2",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "f(-1) = -1 + 3 = 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x6q4",
+          "type": "mcq",
+          "body": "Le minimum de f(x) = x au carré - 4x + 5 vaut :",
+          "choices": [
+            "-1",
+            "2",
+            "5",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "f(2) = 4 - 8 + 5 = 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x6q5",
+          "type": "tf",
+          "body": "Si f'(x) = 0 et f''(x) est négative, il y a un maximum local.",
+          "answer": true,
+          "explain": "La courbe est concave vers le bas.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x6q6",
+          "type": "tf",
+          "body": "Si f'(x) = 0, il y a forcément un minimum.",
+          "answer": false,
+          "explain": "Ce peut être un maximum ou un point d'inflexion.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x6q7",
+          "type": "written",
+          "body": "Trouver le point critique de f(x) = x au carré - 6x.",
+          "modelAnswer": "f'(x) = 2x - 6 = 0, donc x = 3.",
+          "explain": "On résout f' = 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x6q8",
+          "type": "written",
+          "body": "Expliquer comment la dérivée seconde indique un maximum ou un minimum.",
+          "modelAnswer": "Si f'' est positive la courbe est tournée vers le haut donc minimum, si f'' est négative c'est un maximum.",
+          "explain": "Concavité (comme dans le texte de la leçon).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pr-x7-e567",
+      "lessonId": "eg-les-pr-x7",
+      "topicId": "eg-top-g12-pr-c3",
+      "subjectId": "eg-subj-g12-pmath-fr",
+      "title": "اختبار: Intégrales de base et aire sous une courbe",
+      "questions": [
+        {
+          "id": "e567-pr-x7q1",
+          "type": "mcq",
+          "body": "L'intégrale de 3x au carré + 2x est :",
+          "choices": [
+            "x au cube + 2x + C",
+            "x au cube + x au carré + C",
+            "3x au cube + x au carré + C",
+            "6x + 2 + C"
+          ],
+          "answer": 1,
+          "explain": "On augmente chaque exposant de 1 et on divise.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x7q2",
+          "type": "mcq",
+          "body": "L'intégrale de 0 à 2 de x dx vaut :",
+          "choices": [
+            "1",
+            "2",
+            "8",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "[x au carré / 2] de 0 à 2 = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x7q3",
+          "type": "mcq",
+          "body": "L'aire sous y = x au carré de 0 à 3 vaut :",
+          "choices": [
+            "18",
+            "27",
+            "3",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "3 au cube / 3 = 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x7q4",
+          "type": "mcq",
+          "body": "L'intégrale de e puissance x est :",
+          "choices": [
+            "e puissance (x + 1) + C",
+            "x e puissance x + C",
+            "e puissance x + C",
+            "1 / e puissance x + C"
+          ],
+          "answer": 2,
+          "explain": "e puissance x est sa propre primitive.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x7q5",
+          "type": "tf",
+          "body": "L'intégrale de 1/x est ln x + C.",
+          "answer": true,
+          "explain": "C'est une intégrale usuelle.",
+          "difficulty": 1
+        },
+        {
+          "id": "e567-pr-x7q6",
+          "type": "tf",
+          "body": "Une primitive n'a pas de constante d'intégration.",
+          "answer": false,
+          "explain": "Elle contient toujours + C.",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x7q7",
+          "type": "written",
+          "body": "Calculer l'intégrale de 1 à 3 de 2x dx.",
+          "modelAnswer": "[x au carré] de 1 à 3 = 9 - 1 = 8.",
+          "explain": "F(3) - F(1).",
+          "difficulty": 2
+        },
+        {
+          "id": "e567-pr-x7q8",
+          "type": "written",
+          "body": "Expliquer pourquoi une intégrale définie donne un nombre mais pas une primitive.",
+          "modelAnswer": "L'intégrale définie utilise des bornes et donne F(b) - F(a), tandis qu'une primitive est une famille de fonctions avec + C.",
+          "explain": "Les bornes donnent un nombre.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
