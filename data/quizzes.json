@@ -644209,6 +644209,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-prb3-basic",
+      "lessonId": "les-prb3-basic",
+      "topicId": "top-ds-probx-adv2",
+      "subjectId": "subj-ds-probx",
+      "title": "اختبار: الاحتمال الأساسي بالنسبة: تعمق",
+      "questions": [
+        {
+          "id": "prb3961-basic-1",
+          "type": "mcq",
+          "body": "3 من 10:",
+          "choices": [
+            "30%",
+            "3%",
+            "13%",
+            "70%"
+          ],
+          "answer": 0,
+          "explain": "300÷10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-basic-2",
+          "type": "mcq",
+          "body": "4 من 20:",
+          "choices": [
+            "4%",
+            "20%",
+            "24%",
+            "80%"
+          ],
+          "answer": 1,
+          "explain": "400÷20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-basic-3",
+          "type": "mcq",
+          "body": "متممة 30%:",
+          "choices": [
+            "30%",
+            "100%",
+            "70%",
+            "60%"
+          ],
+          "answer": 2,
+          "explain": "100−30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-basic-4",
+          "type": "mcq",
+          "body": "متممة 20%:",
+          "choices": [
+            "20%",
+            "120%",
+            "75%",
+            "80%"
+          ],
+          "answer": 3,
+          "explain": "100−20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-basic-5",
+          "type": "mcq",
+          "body": "الاحتمال يقع بين 0% و100%:",
+          "choices": [
+            "نعم",
+            "لا",
+            "فوق 100",
+            "تحت الصفر"
+          ],
+          "answer": 0,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-basic-6",
+          "type": "tf",
+          "body": "الاحتمال = المواتية × 100 ÷ الكلية.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-basic-7",
+          "type": "tf",
+          "body": "300÷10 تساوي 3.",
+          "answer": false,
+          "explain": "30. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-basic-8",
+          "type": "tf",
+          "body": "400÷20 تساوي 20.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-basic-9",
+          "type": "tf",
+          "body": "متممة 30% هي 60%.",
+          "answer": false,
+          "explain": "70%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-prb3-ind",
+      "lessonId": "les-prb3-ind",
+      "topicId": "top-ds-probx-adv2",
+      "subjectId": "subj-ds-probx",
+      "title": "اختبار: الأحداث المستقلة: تعمق",
+      "questions": [
+        {
+          "id": "prb3961-ind-1",
+          "type": "mcq",
+          "body": "30% و50% معا:",
+          "choices": [
+            "80%",
+            "15%",
+            "20%",
+            "1500%"
+          ],
+          "answer": 1,
+          "explain": "30×50÷100.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-ind-2",
+          "type": "mcq",
+          "body": "40% و25% معا:",
+          "choices": [
+            "65%",
+            "1000%",
+            "10%",
+            "16%"
+          ],
+          "answer": 2,
+          "explain": "40×25÷100.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-ind-3",
+          "type": "mcq",
+          "body": "20% و20% معا:",
+          "choices": [
+            "40%",
+            "2%",
+            "400%",
+            "4%"
+          ],
+          "answer": 3,
+          "explain": "20×20÷100.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-ind-4",
+          "type": "mcq",
+          "body": "احتمال حدثين مستقلين معا =",
+          "choices": [
+            "حاصل ضرب نسبتيهما ÷ 100",
+            "مجموعهما",
+            "أكبرهما",
+            "أصغرهما"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-ind-5",
+          "type": "mcq",
+          "body": "50% و50% معا تعطيان:",
+          "choices": [
+            "100%",
+            "25%",
+            "50%",
+            "2500%"
+          ],
+          "answer": 1,
+          "explain": "50×50÷100.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-ind-6",
+          "type": "tf",
+          "body": "المستقلان يضربان.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-ind-7",
+          "type": "tf",
+          "body": "30×50÷100 تساوي 80.",
+          "answer": false,
+          "explain": "15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-ind-8",
+          "type": "tf",
+          "body": "40×25÷100 تساوي 10.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-ind-9",
+          "type": "tf",
+          "body": "50×50÷100 تساوي 100.",
+          "answer": false,
+          "explain": "25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-prb3-exp",
+      "lessonId": "les-prb3-exp",
+      "topicId": "top-ds-probx-adv2",
+      "subjectId": "subj-ds-probx",
+      "title": "اختبار: القيمة المتوقعة: تعمق",
+      "questions": [
+        {
+          "id": "prb3961-exp-1",
+          "type": "mcq",
+          "body": "10 بنسبة 50% و2 بنسبة 50%:",
+          "choices": [
+            "12",
+            "500",
+            "6",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "5+1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-exp-2",
+          "type": "mcq",
+          "body": "8 بنسبة 25% و4 بنسبة 75%:",
+          "choices": [
+            "12",
+            "6",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "2+3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-exp-3",
+          "type": "mcq",
+          "body": "ربح 12 بنسبة 50% وخسارة 2 بنسبة 50%:",
+          "choices": [
+            "5",
+            "10",
+            "7",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "6−1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-exp-4",
+          "type": "mcq",
+          "body": "القيمة المتوقعة =",
+          "choices": [
+            "أكبر قيمة",
+            "مج (قيمة × نسبتها ÷ 100)",
+            "مجموع القيم",
+            "أصغر قيمة"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-exp-5",
+          "type": "mcq",
+          "body": "التوقع ضمان لنتيجة مرة واحدة:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "أحيانا يضمن"
+          ],
+          "answer": 2,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-exp-6",
+          "type": "tf",
+          "body": "المتوقعة = مج (قيمة × نسبة).",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-exp-7",
+          "type": "tf",
+          "body": "5+1 تساوي 12.",
+          "answer": false,
+          "explain": "6. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-exp-8",
+          "type": "tf",
+          "body": "2+3 تساوي 5.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-exp-9",
+          "type": "tf",
+          "body": "6−1 تساوي 7.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-prb3-cmp",
+      "lessonId": "les-prb3-cmp",
+      "topicId": "top-ds-probx-adv2",
+      "subjectId": "subj-ds-probx",
+      "title": "اختبار: مقارنة توقعين",
+      "questions": [
+        {
+          "id": "prb3961-cmp-1",
+          "type": "mcq",
+          "body": "25+15:",
+          "choices": [
+            "10",
+            "375",
+            "25",
+            "40"
+          ],
+          "answer": 3,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-cmp-2",
+          "type": "mcq",
+          "body": "50−25:",
+          "choices": [
+            "25",
+            "75",
+            "1250",
+            "50"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-cmp-3",
+          "type": "mcq",
+          "body": "توقع 6 أعلى من 5:",
+          "choices": [
+            "لا",
+            "نعم",
+            "متساويان",
+            "مستحيل"
+          ],
+          "answer": 1,
+          "explain": "مقارنة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-cmp-4",
+          "type": "mcq",
+          "body": "التوقع الأعلى أفضل دائما لكل الناس:",
+          "choices": [
+            "نعم",
+            "حتما",
+            "لا",
+            "أبدا"
+          ],
+          "answer": 2,
+          "explain": "تعتمد الأهداف.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-cmp-5",
+          "type": "mcq",
+          "body": "الاحتمالات المنفصلة لا تجمع إلا بشروط:",
+          "choices": [
+            "لا",
+            "تجمع دائما",
+            "مستحيل",
+            "نعم"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-cmp-6",
+          "type": "tf",
+          "body": "تقارن التوقعات قبل الحكم.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-cmp-7",
+          "type": "tf",
+          "body": "25+15 تساوي 375.",
+          "answer": false,
+          "explain": "40. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-cmp-8",
+          "type": "tf",
+          "body": "50−25 تساوي 25.",
+          "answer": true,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-cmp-9",
+          "type": "tf",
+          "body": "التوقع الأعلى ليس أفضل حتما.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-prb3-lim",
+      "lessonId": "les-prb3-lim",
+      "topicId": "top-ds-probx-adv2",
+      "subjectId": "subj-ds-probx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "prb3961-lim-1",
+          "type": "mcq",
+          "body": "25+15:",
+          "choices": [
+            "40",
+            "10",
+            "375",
+            "25"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-lim-2",
+          "type": "mcq",
+          "body": "50−25:",
+          "choices": [
+            "75",
+            "25",
+            "1250",
+            "50"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-lim-3",
+          "type": "mcq",
+          "body": "الدرس تنبؤ واقعي أو لعبة مال:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-lim-4",
+          "type": "mcq",
+          "body": "التقديرات الفعلية تعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وسياقات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لتجربة حقيقية"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس تنبؤا واقعيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-lim-7",
+          "type": "tf",
+          "body": "25+15 تساوي 375.",
+          "answer": false,
+          "explain": "40. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-lim-8",
+          "type": "tf",
+          "body": "التقديرات الفعلية لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "prb3961-lim-9",
+          "type": "tf",
+          "body": "50−25 تساوي 1250.",
+          "answer": false,
+          "explain": "25. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
