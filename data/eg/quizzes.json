@@ -422727,6 +422727,297 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-web-x1-e560",
+      "lessonId": "eg-les-web-x1",
+      "topicId": "eg-top-self-web-html",
+      "subjectId": "eg-subj-self-web",
+      "title": "اختبار: الروابط والصور والقوائم في HTML",
+      "questions": [
+        {
+          "id": "e560-web-x1q1",
+          "type": "mcq",
+          "body": "الخاصية التي تحدد وجهة الرابط في وسم a هي:",
+          "choices": [
+            "src",
+            "href",
+            "alt",
+            "list"
+          ],
+          "answer": 1,
+          "explain": "href تحدد العنوان.",
+          "difficulty": 1
+        },
+        {
+          "id": "e560-web-x1q2",
+          "type": "mcq",
+          "body": "الخاصية التي تحدد مسار الصورة في وسم img هي:",
+          "choices": [
+            "href",
+            "src",
+            "link",
+            "alt"
+          ],
+          "answer": 1,
+          "explain": "src لمسار الصورة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e560-web-x1q3",
+          "type": "mcq",
+          "body": "وسم القائمة المرتبة هو:",
+          "choices": [
+            "img",
+            "li",
+            "ol",
+            "ul"
+          ],
+          "answer": 2,
+          "explain": "ol قائمة مرتبة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e560-web-x1q4",
+          "type": "mcq",
+          "body": "وسم عنصر داخل القائمة هو:",
+          "choices": [
+            "img",
+            "a",
+            "li",
+            "ol فقط"
+          ],
+          "answer": 2,
+          "explain": "كل عنصر يكتب بوسم li.",
+          "difficulty": 2
+        },
+        {
+          "id": "e560-web-x1q5",
+          "type": "tf",
+          "body": "الخاصية alt تعطي نصًا بديلًا يصف الصورة.",
+          "answer": true,
+          "explain": "تفيد عند تعذر ظهور الصورة وللقارئات الصوتية.",
+          "difficulty": 1
+        },
+        {
+          "id": "e560-web-x1q6",
+          "type": "tf",
+          "body": "وسم ul ينشئ قائمة مرتبة بالأرقام.",
+          "answer": false,
+          "explain": "ul قائمة غير مرتبة، أما ol فمرتبة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e560-web-x1q7",
+          "type": "written",
+          "body": "اكتب بالكلمات كيف تضيف رابطًا إلى موقع في صفحتك.",
+          "modelAnswer": "أستخدم وسم a وأكتب عنوان الموقع في الخاصية href ثم نص الرابط.",
+          "explain": "a مع href كما ورد في نص الدرس.",
+          "difficulty": 2
+        },
+        {
+          "id": "e560-web-x1q8",
+          "type": "written",
+          "body": "لماذا نكتب alt مع الصور؟",
+          "modelAnswer": "لأنها تصف الصورة إذا لم تظهر، وتساعد من يستخدمون القارئات الصوتية.",
+          "explain": "وصف بديل كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-web-x2-e560",
+      "lessonId": "eg-les-web-x2",
+      "topicId": "eg-top-self-web-css",
+      "subjectId": "eg-subj-self-web",
+      "title": "اختبار: المحدِّدات والهوامش في CSS",
+      "questions": [
+        {
+          "id": "e560-web-x2q1",
+          "type": "mcq",
+          "body": "المحدد p في CSS يشمل:",
+          "choices": [
+            "الصور",
+            "فقرة واحدة فقط",
+            "العنوان الأول فقط",
+            "كل الفقرات"
+          ],
+          "answer": 3,
+          "explain": "محدد الوسم يشمل كل العناصر من هذا النوع.",
+          "difficulty": 1
+        },
+        {
+          "id": "e560-web-x2q2",
+          "type": "mcq",
+          "body": "تبدأ محددات الفئة في CSS بعلامة:",
+          "choices": [
+            "النجمة",
+            "النقطة",
+            "الشباك #",
+            "الفاصلة"
+          ],
+          "answer": 1,
+          "explain": "الفئة تكتب مع نقطة قبل اسمها.",
+          "difficulty": 1
+        },
+        {
+          "id": "e560-web-x2q3",
+          "type": "mcq",
+          "body": "المسافة الخارجية حول العنصر تسمى:",
+          "choices": [
+            "padding",
+            "margin",
+            "border",
+            "color"
+          ],
+          "answer": 1,
+          "explain": "margin للمسافة الخارجية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e560-web-x2q4",
+          "type": "mcq",
+          "body": "المسافة الداخلية بين المحتوى والإطار تسمى:",
+          "choices": [
+            "src",
+            "padding",
+            "href",
+            "margin"
+          ],
+          "answer": 1,
+          "explain": "padding للمسافة الداخلية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e560-web-x2q5",
+          "type": "tf",
+          "body": "القاعدة p { color: blue; } تجعل لون النص أزرق.",
+          "answer": true,
+          "explain": "color تغير لون النص.",
+          "difficulty": 1
+        },
+        {
+          "id": "e560-web-x2q6",
+          "type": "tf",
+          "body": "الخاصية margin تغير المسافة الداخلية.",
+          "answer": false,
+          "explain": "margin خارجية، وpadding داخلية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e560-web-x2q7",
+          "type": "written",
+          "body": "اكتب بالكلمات ما تفعله القاعدة p { margin: 10px; }.",
+          "modelAnswer": "تضيف مسافة خارجية قدرها 10 بكسل حول كل فقرة.",
+          "explain": "margin مسافة خارجية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e560-web-x2q8",
+          "type": "written",
+          "body": "ما الفرق بين padding و margin؟",
+          "modelAnswer": "padding مسافة داخل الإطار حول المحتوى، وmargin مسافة خارج الإطار بين العنصر وما حوله.",
+          "explain": "داخل وخارج كما ورد في نص الدرس.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-sen-x1-e561",
+      "lessonId": "eg-les-sen-x1",
+      "topicId": "eg-top-self-en-tenses",
+      "subjectId": "eg-subj-self-english",
+      "title": "اختبار: الماضي البسيط: Past Simple",
+      "questions": [
+        {
+          "id": "e561-sen-x1q1",
+          "type": "mcq",
+          "body": "ماضي الفعل play هو:",
+          "choices": [
+            "playing",
+            "plad",
+            "played",
+            "plays"
+          ],
+          "answer": 2,
+          "explain": "الفعل المنتظم يأخذ ed.",
+          "difficulty": 1
+        },
+        {
+          "id": "e561-sen-x1q2",
+          "type": "mcq",
+          "body": "ماضي الفعل go هو:",
+          "choices": [
+            "goes",
+            "went",
+            "goed",
+            "gone"
+          ],
+          "answer": 1,
+          "explain": "go فعل شاذ ماضيه went.",
+          "difficulty": 1
+        },
+        {
+          "id": "e561-sen-x1q3",
+          "type": "mcq",
+          "body": "الجملة الصحيحة في النفي هي:",
+          "choices": [
+            "I do not played.",
+            "I not played.",
+            "I did not play.",
+            "I did not played."
+          ],
+          "answer": 2,
+          "explain": "بعد did not نستخدم الفعل الأصلي.",
+          "difficulty": 2
+        },
+        {
+          "id": "e561-sen-x1q4",
+          "type": "mcq",
+          "body": "السؤال الصحيح عن الماضي هو:",
+          "choices": [
+            "Did you eat?",
+            "Do you ate?",
+            "You did eat?",
+            "Did you ate?"
+          ],
+          "answer": 0,
+          "explain": "نبدأ بـ Did ثم الفعل الأصلي.",
+          "difficulty": 2
+        },
+        {
+          "id": "e561-sen-x1q5",
+          "type": "tf",
+          "body": "كلمة yesterday تدل على الزمن الماضي.",
+          "answer": true,
+          "explain": "تستخدم معها صيغة الماضي.",
+          "difficulty": 1
+        },
+        {
+          "id": "e561-sen-x1q6",
+          "type": "tf",
+          "body": "ماضي الفعل see هو seed.",
+          "answer": false,
+          "explain": "الصحيح saw لأن see فعل شاذ.",
+          "difficulty": 2
+        },
+        {
+          "id": "e561-sen-x1q7",
+          "type": "written",
+          "body": "اكتب جملة في الماضي البسيط عما فعلته أمس.",
+          "modelAnswer": "I studied English yesterday.",
+          "explain": "فعل منتظم مع ed.",
+          "difficulty": 2
+        },
+        {
+          "id": "e561-sen-x1q8",
+          "type": "written",
+          "body": "لماذا نكتب Did you play ولا نكتب Did you played؟",
+          "modelAnswer": "لأن did تحمل علامة الماضي، فيبقى الفعل بعدها على صورته الأصلية.",
+          "explain": "الفعل الأصلي بعد did.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

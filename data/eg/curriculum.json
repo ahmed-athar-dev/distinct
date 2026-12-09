@@ -146171,6 +146171,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-web-x1",
+                      "title": "الروابط والصور والقوائم في HTML",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "تضيف صفحات HTML عناصر كثيرة غير النص. الرابط يُكتب بالوسم a ومعه الخاصية href التي تحدد العنوان. الصورة تُكتب بالوسم img ومعه الخاصية src لمسار الصورة والخاصية alt لنص بديل يصف الصورة. القوائم نوعان: قائمة غير مرتبة بالوسم ul وقائمة مرتبة بالوسم ol، وكل عنصر داخلها يُكتب بالوسم li.",
+                      "points": [
+                        "الرابط: الوسم a مع href.",
+                        "الصورة: الوسم img مع src و alt.",
+                        "القوائم: ul و ol وعناصرها li."
+                      ],
+                      "terms": [
+                        {
+                          "t": "href",
+                          "d": "خاصية تحدد وجهة الرابط"
+                        },
+                        {
+                          "t": "alt",
+                          "d": "نص بديل يصف الصورة"
+                        },
+                        {
+                          "t": "li",
+                          "d": "وسم عنصر داخل قائمة"
+                        }
+                      ],
+                      "examples": [
+                        "الوسم a مع href يربط بصفحة أخرى، والوسم img مع src يعرض صورة."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -146277,6 +146310,39 @@
                       ],
                       "examples": [
                         "قاعدة: p { padding: 8px; margin: 12px; border: 1px solid gray; }"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-web-x2",
+                      "title": "المحدِّدات والهوامش في CSS",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "في CSS يحدد المحدد العنصر الذي سيتغير تنسيقه. المحدد من نوع الوسم مثل p يشمل كل الفقرات، والمحدد من نوع الفئة يبدأ بنقطة مثل .card ويشمل العناصر التي لها هذه الفئة. وكل عنصر يحيط به صندوق: المحتوى ثم padding وهو المسافة الداخلية ثم border وهو الإطار ثم margin وهو المسافة الخارجية. مثال: p { color: blue; margin: 10px; }.",
+                      "points": [
+                        "المحدد يختار العناصر المراد تنسيقها.",
+                        "الفئة تبدأ بنقطة مثل .card.",
+                        "الصندوق: محتوى ثم padding ثم border ثم margin."
+                      ],
+                      "terms": [
+                        {
+                          "t": "المحدد",
+                          "d": "جزء من CSS يختار العناصر"
+                        },
+                        {
+                          "t": "padding",
+                          "d": "المسافة الداخلية بين المحتوى والإطار"
+                        },
+                        {
+                          "t": "margin",
+                          "d": "المسافة الخارجية حول العنصر"
+                        }
+                      ],
+                      "examples": [
+                        "القاعدة p { color: blue; } تجعل كل الفقرات زرقاء."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -146552,6 +146618,39 @@
                       ],
                       "examples": [
                         "She plays tennis. He does not play. Does she play?"
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-sen-x1",
+                      "title": "الماضي البسيط: Past Simple",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "نستخدم الماضي البسيط للحديث عن عمل بدأ وانتهى في الماضي، ومعه كلمات مثل yesterday و last week. في الأفعال المنتظمة نضيف ed إلى الفعل: play تصبح played، و work تصبح worked. وهناك أفعال شاذة لها صيغة خاصة مثل go تصبح went، و see تصبح saw، و eat تصبح ate. للنفي نستخدم did not مع الفعل الأصلي: I did not play. وللسؤال نبدأ بـ Did: Did you play?",
+                      "points": [
+                        "الماضي البسيط لعمل انتهى في الماضي.",
+                        "المنتظم: نضيف ed.",
+                        "النفي والسؤال: did مع الفعل الأصلي."
+                      ],
+                      "terms": [
+                        {
+                          "t": "past simple",
+                          "d": "الماضي البسيط"
+                        },
+                        {
+                          "t": "regular verb",
+                          "d": "فعل منتظم يأخذ ed"
+                        },
+                        {
+                          "t": "irregular verb",
+                          "d": "فعل شاذ له صيغة خاصة"
+                        }
+                      ],
+                      "examples": [
+                        "I played football yesterday. She went to school last week."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
