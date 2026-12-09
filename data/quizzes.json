@@ -636550,6 +636550,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-cnf3-acc",
+      "lessonId": "les-cnf3-acc",
+      "topicId": "top-ds-confx-adv2",
+      "subjectId": "subj-ds-confx",
+      "title": "اختبار: الدقة من مصفوفة الالتباس: تعمق",
+      "questions": [
+        {
+          "id": "cnf3950-acc-1",
+          "type": "mcq",
+          "body": "40+45 من 100:",
+          "choices": [
+            "85%",
+            "95%",
+            "100%",
+            "15%"
+          ],
+          "answer": 0,
+          "explain": "85. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-acc-2",
+          "type": "mcq",
+          "body": "30+50 من 100:",
+          "choices": [
+            "70%",
+            "80%",
+            "90%",
+            "20%"
+          ],
+          "answer": 1,
+          "explain": "80. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-acc-3",
+          "type": "mcq",
+          "body": "35+55 من 100:",
+          "choices": [
+            "85%",
+            "95%",
+            "90%",
+            "10%"
+          ],
+          "answer": 2,
+          "explain": "90. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-acc-4",
+          "type": "mcq",
+          "body": "الدقة =",
+          "choices": [
+            "موجب حقيقي فقط",
+            "سالب حقيقي فقط",
+            "المجموع ÷ الصحيح",
+            "(موجب حقيقي + سالب حقيقي) ÷ المجموع"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-acc-5",
+          "type": "mcq",
+          "body": "الدقة وحدها لا تكفي عند اختلال الفئتين:",
+          "choices": [
+            "نعم",
+            "لا",
+            "دائما كافية",
+            "مستحيلة"
+          ],
+          "answer": 0,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-acc-6",
+          "type": "tf",
+          "body": "الدقة = الصحيح ÷ المجموع.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-acc-7",
+          "type": "tf",
+          "body": "40+45 تساوي 95.",
+          "answer": false,
+          "explain": "85. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-acc-8",
+          "type": "tf",
+          "body": "30+50 تساوي 80.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-acc-9",
+          "type": "tf",
+          "body": "35+55 تساوي 85.",
+          "answer": false,
+          "explain": "90. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cnf3-precrec",
+      "lessonId": "les-cnf3-precrec",
+      "topicId": "top-ds-confx-adv2",
+      "subjectId": "subj-ds-confx",
+      "title": "اختبار: الضبط والاستدعاء: تعمق",
+      "questions": [
+        {
+          "id": "cnf3950-precrec-1",
+          "type": "mcq",
+          "body": "موجب حقيقي 40 وكاذب 10 ضبطا:",
+          "choices": [
+            "50%",
+            "80%",
+            "75%",
+            "90%"
+          ],
+          "answer": 1,
+          "explain": "40÷50. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-precrec-2",
+          "type": "mcq",
+          "body": "موجب حقيقي 30 وكاذب 10 ضبطا:",
+          "choices": [
+            "80%",
+            "30%",
+            "75%",
+            "60%"
+          ],
+          "answer": 2,
+          "explain": "30÷40. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-precrec-3",
+          "type": "mcq",
+          "body": "موجب حقيقي 45 وسالب كاذب 5 استدعاء:",
+          "choices": [
+            "45%",
+            "80%",
+            "75%",
+            "90%"
+          ],
+          "answer": 3,
+          "explain": "45÷50. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-precrec-4",
+          "type": "mcq",
+          "body": "الضبط =",
+          "choices": [
+            "موجب حقيقي ÷ كل ما صنف موجبا",
+            "كل الموجبات الفعلية ÷ TP",
+            "TP × FP",
+            "المجموع ÷ TP"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-precrec-5",
+          "type": "mcq",
+          "body": "الاستدعاء يقيس نسبة الموجبات الفعلية المكتشفة:",
+          "choices": [
+            "لا",
+            "نعم",
+            "السالبات فقط",
+            "لا شيء"
+          ],
+          "answer": 1,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-precrec-6",
+          "type": "tf",
+          "body": "الضبط = TP ÷ (TP+FP).",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-precrec-7",
+          "type": "tf",
+          "body": "40÷50 تساوي 50%.",
+          "answer": false,
+          "explain": "80%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-precrec-8",
+          "type": "tf",
+          "body": "30÷40 تساوي 75%.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-precrec-9",
+          "type": "tf",
+          "body": "45÷50 تساوي 80%.",
+          "answer": false,
+          "explain": "90%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cnf3-f1",
+      "lessonId": "les-cnf3-f1",
+      "topicId": "top-ds-confx-adv2",
+      "subjectId": "subj-ds-confx",
+      "title": "اختبار: مقياس F1: تعمق",
+      "questions": [
+        {
+          "id": "cnf3950-f1-1",
+          "type": "mcq",
+          "body": "ضبط 80 واستدعاء 80 يعطي F1:",
+          "choices": [
+            "160",
+            "6400",
+            "80",
+            "70"
+          ],
+          "answer": 2,
+          "explain": "12800÷160.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-f1-2",
+          "type": "mcq",
+          "body": "ضبط 75 واستدعاء 75 يعطي:",
+          "choices": [
+            "150",
+            "5625",
+            "65",
+            "75"
+          ],
+          "answer": 3,
+          "explain": "11250÷150.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-f1-3",
+          "type": "mcq",
+          "body": "ضبط 90 واستدعاء 90 يعطي:",
+          "choices": [
+            "90",
+            "180",
+            "8100",
+            "85"
+          ],
+          "answer": 0,
+          "explain": "16200÷180.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-f1-4",
+          "type": "mcq",
+          "body": "F1 =",
+          "choices": [
+            "P + R",
+            "2 × P × R ÷ (P + R)",
+            "P × R",
+            "P − R"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-f1-5",
+          "type": "mcq",
+          "body": "تساوي P وR يجعل F1 مساويا لهما:",
+          "choices": [
+            "لا",
+            "أقل دائما",
+            "نعم",
+            "صفرا"
+          ],
+          "answer": 2,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-f1-6",
+          "type": "tf",
+          "body": "F1 = 2PR ÷ (P+R).",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-f1-7",
+          "type": "tf",
+          "body": "12800÷160 تساوي 160.",
+          "answer": false,
+          "explain": "80. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-f1-8",
+          "type": "tf",
+          "body": "11250÷150 تساوي 75.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-f1-9",
+          "type": "tf",
+          "body": "16200÷180 تساوي 100.",
+          "answer": false,
+          "explain": "90. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cnf3-err",
+      "lessonId": "les-cnf3-err",
+      "topicId": "top-ds-confx-adv2",
+      "subjectId": "subj-ds-confx",
+      "title": "اختبار: معدل الخطأ والمجموع",
+      "questions": [
+        {
+          "id": "cnf3950-err-1",
+          "type": "mcq",
+          "body": "100−85:",
+          "choices": [
+            "185",
+            "85",
+            "100",
+            "15"
+          ],
+          "answer": 3,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-err-2",
+          "type": "mcq",
+          "body": "كاذبان 5 و10 مجموعهما:",
+          "choices": [
+            "15",
+            "50",
+            "150",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-err-3",
+          "type": "mcq",
+          "body": "40+5+10+45:",
+          "choices": [
+            "90",
+            "100",
+            "2000",
+            "55"
+          ],
+          "answer": 1,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-err-4",
+          "type": "mcq",
+          "body": "معدل الخطأ =",
+          "choices": [
+            "الدقة نفسها",
+            "100 + الدقة",
+            "100 − الدقة",
+            "صفر دائما"
+          ],
+          "answer": 2,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-err-5",
+          "type": "mcq",
+          "body": "خانات المصفوفة الأربع مجموعها عدد الحالات:",
+          "choices": [
+            "لا",
+            "أحيانا فقط",
+            "مستحيل",
+            "نعم"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-err-6",
+          "type": "tf",
+          "body": "الخطأ = 100 − الدقة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-err-7",
+          "type": "tf",
+          "body": "5+10 تساوي 50.",
+          "answer": false,
+          "explain": "15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-err-8",
+          "type": "tf",
+          "body": "40+5+10+45 تساوي 100.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-err-9",
+          "type": "tf",
+          "body": "100−85 تساوي 185.",
+          "answer": false,
+          "explain": "15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-cnf3-lim",
+      "lessonId": "les-cnf3-lim",
+      "topicId": "top-ds-confx-adv2",
+      "subjectId": "subj-ds-confx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "cnf3950-lim-1",
+          "type": "mcq",
+          "body": "85+80:",
+          "choices": [
+            "165",
+            "5",
+            "6800",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-lim-2",
+          "type": "mcq",
+          "body": "85−80:",
+          "choices": [
+            "165",
+            "5",
+            "6800",
+            "85"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-lim-3",
+          "type": "mcq",
+          "body": "الدرس تقييم منتج حقيقي:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-lim-4",
+          "type": "mcq",
+          "body": "تقييم النماذج الفعلي يعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وبيانات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لنموذج حقيقي"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس تقييم منتج حقيقيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-lim-7",
+          "type": "tf",
+          "body": "85+80 تساوي 6800.",
+          "answer": false,
+          "explain": "165. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-lim-8",
+          "type": "tf",
+          "body": "التقييم الفعلي لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "cnf3950-lim-9",
+          "type": "tf",
+          "body": "85−80 تساوي 165.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
