@@ -629446,6 +629446,561 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-att3-calc",
+      "lessonId": "les-att3-calc",
+      "topicId": "top-edu-attrx-adv2",
+      "subjectId": "subj-edu-attrx",
+      "title": "اختبار: نسبة الحضور: تعمق في الحساب",
+      "questions": [
+        {
+          "id": "att3940-calc-1",
+          "type": "mcq",
+          "body": "36 من 40 تعطي:",
+          "choices": [
+            "90%",
+            "80%",
+            "75%",
+            "40%"
+          ],
+          "answer": 0,
+          "explain": "3600÷40. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-calc-2",
+          "type": "mcq",
+          "body": "15 من 20 تعطي:",
+          "choices": [
+            "15%",
+            "75%",
+            "35%",
+            "80%"
+          ],
+          "answer": 1,
+          "explain": "1500÷20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-calc-3",
+          "type": "mcq",
+          "body": "24 من 32 تعطي:",
+          "choices": [
+            "76%",
+            "80%",
+            "75%",
+            "32%"
+          ],
+          "answer": 2,
+          "explain": "2400÷32. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-calc-4",
+          "type": "mcq",
+          "body": "نسبة الحضور =",
+          "choices": [
+            "غياب ÷ الحضور",
+            "إجمالي ÷ محضورة",
+            "محضورة فقط",
+            "محضورة × 100 ÷ الإجمالي"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-calc-5",
+          "type": "mcq",
+          "body": "نسبتا 24 من 32 و9 من 12:",
+          "choices": [
+            "متساويتان",
+            "مختلفتان",
+            "الأولى أعلى",
+            "الثانية أعلى"
+          ],
+          "answer": 0,
+          "explain": "75=75. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-calc-6",
+          "type": "tf",
+          "body": "نسبة الحضور = المحضورة × 100 ÷ الإجمالي.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-calc-7",
+          "type": "tf",
+          "body": "3600÷40 تساوي 80.",
+          "answer": false,
+          "explain": "90. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-calc-8",
+          "type": "tf",
+          "body": "1500÷20 تساوي 75.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-calc-9",
+          "type": "tf",
+          "body": "24 من 32 تساوي 75%.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-att3-miss",
+      "lessonId": "les-att3-miss",
+      "topicId": "top-edu-attrx-adv2",
+      "subjectId": "subj-edu-attrx",
+      "title": "اختبار: الحضور من عدد الغياب",
+      "questions": [
+        {
+          "id": "att3940-miss-1",
+          "type": "mcq",
+          "body": "40 حصة و4 غياب:",
+          "choices": [
+            "10%",
+            "90%",
+            "4%",
+            "96%"
+          ],
+          "answer": 1,
+          "explain": "36×100÷40.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-miss-2",
+          "type": "mcq",
+          "body": "30 حصة و3 غياب:",
+          "choices": [
+            "10%",
+            "3%",
+            "90%",
+            "93%"
+          ],
+          "answer": 2,
+          "explain": "27×100÷30.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-miss-3",
+          "type": "mcq",
+          "body": "20 حصة و5 غياب:",
+          "choices": [
+            "25%",
+            "5%",
+            "80%",
+            "75%"
+          ],
+          "answer": 3,
+          "explain": "15×100÷20.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-miss-4",
+          "type": "mcq",
+          "body": "عدد الحضور =",
+          "choices": [
+            "الإجمالي − الغياب",
+            "الغياب فقط",
+            "الإجمالي + الغياب",
+            "الغياب × 100"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-miss-5",
+          "type": "mcq",
+          "body": "غياب أقل في نفس الإجمالي يرفع النسبة:",
+          "choices": [
+            "لا",
+            "نعم",
+            "يخفضها",
+            "لا علاقة"
+          ],
+          "answer": 1,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-miss-6",
+          "type": "tf",
+          "body": "الحضور = الإجمالي − الغياب.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-miss-7",
+          "type": "tf",
+          "body": "36 من 40 تساوي 96%.",
+          "answer": false,
+          "explain": "90%. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-miss-8",
+          "type": "tf",
+          "body": "27×100÷30 تساوي 90.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-miss-9",
+          "type": "tf",
+          "body": "15×100÷20 تساوي 80.",
+          "answer": false,
+          "explain": "75. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-att3-avg",
+      "lessonId": "les-att3-avg",
+      "topicId": "top-edu-attrx-adv2",
+      "subjectId": "subj-edu-attrx",
+      "title": "اختبار: متوسط علامات الصف: تعمق",
+      "questions": [
+        {
+          "id": "att3940-avg-1",
+          "type": "mcq",
+          "body": "350÷5:",
+          "choices": [
+            "60",
+            "75",
+            "70",
+            "355"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-avg-2",
+          "type": "mcq",
+          "body": "480÷8:",
+          "choices": [
+            "70",
+            "50",
+            "488",
+            "60"
+          ],
+          "answer": 3,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-avg-3",
+          "type": "mcq",
+          "body": "270÷3:",
+          "choices": [
+            "90",
+            "80",
+            "100",
+            "273"
+          ],
+          "answer": 0,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-avg-4",
+          "type": "mcq",
+          "body": "المتوسط =",
+          "choices": [
+            "أعلى علامة",
+            "مجموع العلامات ÷ عدد الطلاب",
+            "أدنى علامة",
+            "العلامات × العدد"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-avg-5",
+          "type": "mcq",
+          "body": "540÷6 يعطي:",
+          "choices": [
+            "60",
+            "100",
+            "90",
+            "546"
+          ],
+          "answer": 2,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-avg-6",
+          "type": "tf",
+          "body": "المتوسط = المجموع ÷ العدد.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-avg-7",
+          "type": "tf",
+          "body": "350÷5 تساوي 355.",
+          "answer": false,
+          "explain": "70. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-avg-8",
+          "type": "tf",
+          "body": "480÷8 تساوي 60.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-avg-9",
+          "type": "tf",
+          "body": "270÷3 تساوي 80.",
+          "answer": false,
+          "explain": "90. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-att3-comb",
+      "lessonId": "les-att3-comb",
+      "topicId": "top-edu-attrx-adv2",
+      "subjectId": "subj-edu-attrx",
+      "title": "اختبار: دمج شعبتين في حساب واحد",
+      "questions": [
+        {
+          "id": "att3940-comb-1",
+          "type": "mcq",
+          "body": "(75×12+65×8)÷20:",
+          "choices": [
+            "70",
+            "140",
+            "65",
+            "71"
+          ],
+          "answer": 3,
+          "explain": "1420÷20. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-comb-2",
+          "type": "mcq",
+          "body": "(36+18)×100÷60:",
+          "choices": [
+            "90",
+            "54",
+            "75",
+            "80"
+          ],
+          "answer": 0,
+          "explain": "5400÷60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-comb-3",
+          "type": "mcq",
+          "body": "(15+24)×100÷52:",
+          "choices": [
+            "39",
+            "75",
+            "52",
+            "80"
+          ],
+          "answer": 1,
+          "explain": "3900÷52. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-comb-4",
+          "type": "mcq",
+          "body": "متوسط شعبتين مدموجتين =",
+          "choices": [
+            "متوسط المتوسطين دائما",
+            "أعلى متوسط",
+            "مجموع العلامات الكلي ÷ العدد الكلي",
+            "أدنى متوسط"
+          ],
+          "answer": 2,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-comb-5",
+          "type": "mcq",
+          "body": "تساوي أعداد الشعبتين يجعل متوسط المتوسطين صحيحا:",
+          "choices": [
+            "لا",
+            "مستحيل",
+            "أبدا",
+            "نعم"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-comb-6",
+          "type": "tf",
+          "body": "الدمج يستخدم المجاميع الكلية.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-comb-7",
+          "type": "tf",
+          "body": "1420÷20 تساوي 140.",
+          "answer": false,
+          "explain": "71. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-comb-8",
+          "type": "tf",
+          "body": "54×100÷60 تساوي 90.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-comb-9",
+          "type": "tf",
+          "body": "39×100÷52 تساوي 80.",
+          "answer": false,
+          "explain": "75. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-att3-lim",
+      "lessonId": "les-att3-lim",
+      "topicId": "top-edu-attrx-adv2",
+      "subjectId": "subj-edu-attrx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "att3940-lim-1",
+          "type": "mcq",
+          "body": "90−75:",
+          "choices": [
+            "15",
+            "165",
+            "75",
+            "90"
+          ],
+          "answer": 0,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-lim-2",
+          "type": "mcq",
+          "body": "90+75:",
+          "choices": [
+            "15",
+            "165",
+            "155",
+            "175"
+          ],
+          "answer": 1,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-lim-3",
+          "type": "mcq",
+          "body": "الدرس قرار علامات حقيقي:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-lim-4",
+          "type": "mcq",
+          "body": "سياسات الحضور الفعلية تحددها:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "المؤسسة التعليمية ومختصوها"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لكشف حقيقي"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس قرار علامات حقيقيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-lim-7",
+          "type": "tf",
+          "body": "90−75 تساوي 165.",
+          "answer": false,
+          "explain": "15. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-lim-8",
+          "type": "tf",
+          "body": "السياسات الفعلية للمؤسسة ومختصيها.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "att3940-lim-9",
+          "type": "tf",
+          "body": "90+75 تساوي 155.",
+          "answer": false,
+          "explain": "165. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
