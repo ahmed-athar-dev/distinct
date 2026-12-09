@@ -638770,6 +638770,561 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "q-knn3-dist",
+      "lessonId": "les-knn3-dist",
+      "topicId": "top-ds-knnx-adv2",
+      "subjectId": "subj-ds-knnx",
+      "title": "اختبار: مسافة مانهاتن: تعمق",
+      "questions": [
+        {
+          "id": "knn3954-dist-1",
+          "type": "mcq",
+          "body": "بين (1،1) و(4،5):",
+          "choices": [
+            "7",
+            "5",
+            "20",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "3+4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-dist-2",
+          "type": "mcq",
+          "body": "بين (0،0) و(3،3):",
+          "choices": [
+            "9",
+            "6",
+            "3",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "3+3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-dist-3",
+          "type": "mcq",
+          "body": "بين (1،2) و(4،4):",
+          "choices": [
+            "7",
+            "3",
+            "5",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "3+2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-dist-4",
+          "type": "mcq",
+          "body": "مسافة مانهاتن =",
+          "choices": [
+            "جذر مجموع المربعين",
+            "الفرق الأكبر فقط",
+            "الإحداثيات × بعضها",
+            "|فرق السينات| + |فرق الصادات|"
+          ],
+          "answer": 3,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-dist-5",
+          "type": "mcq",
+          "body": "بين (2،5) و(6،1) المسافة:",
+          "choices": [
+            "8",
+            "4",
+            "16",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "4+4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-dist-6",
+          "type": "tf",
+          "body": "مانهاتن = مج مطلقي الفرقين.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-dist-7",
+          "type": "tf",
+          "body": "3+4 تساوي 20.",
+          "answer": false,
+          "explain": "7. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-dist-8",
+          "type": "tf",
+          "body": "3+3 تساوي 6.",
+          "answer": true,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-dist-9",
+          "type": "tf",
+          "body": "3+2 تساوي 9.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-knn3-near",
+      "lessonId": "les-knn3-near",
+      "topicId": "top-ds-knnx-adv2",
+      "subjectId": "subj-ds-knnx",
+      "title": "اختبار: الجار الأقرب: تعمق",
+      "questions": [
+        {
+          "id": "knn3954-near-1",
+          "type": "mcq",
+          "body": "من 5 و3 و8 الأقرب:",
+          "choices": [
+            "5",
+            "3",
+            "8",
+            "16"
+          ],
+          "answer": 1,
+          "explain": "أصغر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-near-2",
+          "type": "mcq",
+          "body": "من 7 و6 و5 الأقرب:",
+          "choices": [
+            "7",
+            "6",
+            "5",
+            "18"
+          ],
+          "answer": 2,
+          "explain": "أصغر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-near-3",
+          "type": "mcq",
+          "body": "8−3:",
+          "choices": [
+            "11",
+            "24",
+            "3",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-near-4",
+          "type": "mcq",
+          "body": "الجار الأقرب =",
+          "choices": [
+            "صاحب أصغر مسافة",
+            "صاحب أكبر مسافة",
+            "أول نقطة",
+            "آخر نقطة"
+          ],
+          "answer": 0,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-near-5",
+          "type": "mcq",
+          "body": "مسافة أصغر تعني تشابها:",
+          "choices": [
+            "أقل",
+            "أكبر",
+            "معدوما",
+            "سلبيا"
+          ],
+          "answer": 1,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-near-6",
+          "type": "tf",
+          "body": "الأقرب أصغر مسافة.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-near-7",
+          "type": "tf",
+          "body": "أصغر 5 و3 و8 هو 8.",
+          "answer": false,
+          "explain": "3. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-near-8",
+          "type": "tf",
+          "body": "أصغر 7 و6 و5 هو 5.",
+          "answer": true,
+          "explain": "أصغر. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-near-9",
+          "type": "tf",
+          "body": "8−3 تساوي 24.",
+          "answer": false,
+          "explain": "5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-knn3-vote",
+      "lessonId": "les-knn3-vote",
+      "topicId": "top-ds-knnx-adv2",
+      "subjectId": "subj-ds-knnx",
+      "title": "اختبار: التصويت بين الجيران: تعمق",
+      "questions": [
+        {
+          "id": "knn3954-vote-1",
+          "type": "mcq",
+          "body": "3 أصوات من 5:",
+          "choices": [
+            "35%",
+            "53%",
+            "60%",
+            "75%"
+          ],
+          "answer": 2,
+          "explain": "300÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-vote-2",
+          "type": "mcq",
+          "body": "4 أصوات من 5:",
+          "choices": [
+            "45%",
+            "90%",
+            "70%",
+            "80%"
+          ],
+          "answer": 3,
+          "explain": "400÷5. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-vote-3",
+          "type": "mcq",
+          "body": "3 أصوات من 4:",
+          "choices": [
+            "75%",
+            "34%",
+            "70%",
+            "80%"
+          ],
+          "answer": 0,
+          "explain": "300÷4. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-vote-4",
+          "type": "mcq",
+          "body": "نسبة الأصوات =",
+          "choices": [
+            "k ÷ الأصوات",
+            "أصوات الفئة × 100 ÷ k",
+            "الأصوات فقط",
+            "k × الأصوات"
+          ],
+          "answer": 1,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-vote-5",
+          "type": "mcq",
+          "body": "7 من 10 تعطي:",
+          "choices": [
+            "17%",
+            "73%",
+            "70%",
+            "80%"
+          ],
+          "answer": 2,
+          "explain": "700÷10. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-vote-6",
+          "type": "tf",
+          "body": "النسبة = الأصوات × 100 ÷ k.",
+          "answer": true,
+          "explain": "قانون. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-vote-7",
+          "type": "tf",
+          "body": "300÷5 تساوي 53.",
+          "answer": false,
+          "explain": "60. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-vote-8",
+          "type": "tf",
+          "body": "400÷5 تساوي 80.",
+          "answer": true,
+          "explain": "قسمة. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-vote-9",
+          "type": "tf",
+          "body": "300÷4 تساوي 34.",
+          "answer": false,
+          "explain": "75. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-knn3-tie",
+      "lessonId": "les-knn3-tie",
+      "topicId": "top-ds-knnx-adv2",
+      "subjectId": "subj-ds-knnx",
+      "title": "اختبار: التعادل واختيار k فرديا",
+      "questions": [
+        {
+          "id": "knn3954-tie-1",
+          "type": "mcq",
+          "body": "صوت من 2 لكل فئة:",
+          "choices": [
+            "100% لإحداهما",
+            "25% لكل",
+            "لا نسبة",
+            "50% لكل"
+          ],
+          "answer": 3,
+          "explain": "100÷2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-tie-2",
+          "type": "mcq",
+          "body": "مع فئتين يفضل k:",
+          "choices": [
+            "فرديا",
+            "زوجيا",
+            "صفرا",
+            "كبيرا دائما"
+          ],
+          "answer": 0,
+          "explain": "تفادي التعادل.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-tie-3",
+          "type": "mcq",
+          "body": "7+6:",
+          "choices": [
+            "1",
+            "13",
+            "42",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-tie-4",
+          "type": "mcq",
+          "body": "7−5:",
+          "choices": [
+            "12",
+            "35",
+            "2",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-tie-5",
+          "type": "mcq",
+          "body": "التعادل مع k فردي في فئتين:",
+          "choices": [
+            "ممكن دائما",
+            "شائع",
+            "محبذ",
+            "مستحيل"
+          ],
+          "answer": 3,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-tie-6",
+          "type": "tf",
+          "body": "k الفردي يتفادى التعادل في فئتين.",
+          "answer": true,
+          "explain": "مفهوم. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-tie-7",
+          "type": "tf",
+          "body": "100÷2 تساوي 100.",
+          "answer": false,
+          "explain": "50. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-tie-8",
+          "type": "tf",
+          "body": "7+6 تساوي 42.",
+          "answer": false,
+          "explain": "13. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-tie-9",
+          "type": "tf",
+          "body": "7−5 تساوي 35.",
+          "answer": false,
+          "explain": "2. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "q-knn3-lim",
+      "lessonId": "les-knn3-lim",
+      "topicId": "top-ds-knnx-adv2",
+      "subjectId": "subj-ds-knnx",
+      "title": "اختبار: حدود الدرس والتنبيه",
+      "questions": [
+        {
+          "id": "knn3954-lim-1",
+          "type": "mcq",
+          "body": "7+6:",
+          "choices": [
+            "13",
+            "1",
+            "42",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "جمع. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-lim-2",
+          "type": "mcq",
+          "body": "7−6:",
+          "choices": [
+            "13",
+            "1",
+            "42",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "طرح. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-lim-3",
+          "type": "mcq",
+          "body": "الدرس قرار تصنيف لمنتج:",
+          "choices": [
+            "نعم",
+            "دائما",
+            "لا",
+            "رسميا"
+          ],
+          "answer": 2,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-lim-4",
+          "type": "mcq",
+          "body": "التطبيقات الفعلية تعود لـ:",
+          "choices": [
+            "الدرس وحده",
+            "التخمين",
+            "الصدفة",
+            "مختصين وبيانات موثقة"
+          ],
+          "answer": 3,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-lim-5",
+          "type": "mcq",
+          "body": "أرقام الدرس:",
+          "choices": [
+            "افتراضية توضيحية",
+            "حقيقية",
+            "رسمية",
+            "لبيانات حقيقية"
+          ],
+          "answer": 0,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-lim-6",
+          "type": "tf",
+          "body": "الدرس ليس قرار تصنيف حقيقيا.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-lim-7",
+          "type": "tf",
+          "body": "7+6 تساوي 42.",
+          "answer": false,
+          "explain": "13. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-lim-8",
+          "type": "tf",
+          "body": "التطبيقات الفعلية لمختصين.",
+          "answer": true,
+          "explain": "تنبيه. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        },
+        {
+          "id": "knn3954-lim-9",
+          "type": "tf",
+          "body": "7−6 تساوي 13.",
+          "answer": false,
+          "explain": "1. وهذا هو الجواب الصحيح.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
