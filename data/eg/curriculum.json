@@ -31381,6 +31381,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-se-x1",
+                      "title": "Interpreting the correlation coefficient",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The correlation coefficient r measures the strength and direction of a linear relationship between two variables. Its value is always between -1 and 1. A value near 1 means a strong positive relationship: when one variable rises, the other rises. A value near -1 means a strong negative relationship. A value near 0 means almost no linear relationship. Correlation does not prove cause: ice cream sales and sunburn both rise in summer, but one does not cause the other.",
+                      "points": [
+                        "r is between -1 and 1.",
+                        "Sign shows direction, size shows strength.",
+                        "Correlation is not causation."
+                      ],
+                      "terms": [
+                        {
+                          "t": "correlation coefficient",
+                          "d": "a number measuring linear relationship"
+                        },
+                        {
+                          "t": "positive",
+                          "d": "both variables rise together"
+                        },
+                        {
+                          "t": "negative",
+                          "d": "one rises while the other falls"
+                        }
+                      ],
+                      "examples": [
+                        "If r = -0.9, the relationship is strong and negative."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -31491,6 +31524,39 @@
                       ],
                       "examples": [
                         "If the mean is 50 and the standard deviation is 5, the coefficient of variation equals 10%, a percentage comparable with any other group."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-se-x2",
+                      "title": "Range, interquartile range and outliers",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The range is the largest value minus the smallest value, but one extreme value can change it a lot. The interquartile range, IQR = Q3 - Q1, measures the spread of the middle half of the data, so it is less affected by extreme values. For the data 1, 3, 5, 7, 9, 11, 13, 15 the median is 8, Q1 = 4 and Q3 = 12, so IQR = 8. An outlier is a value far from the rest of the data.",
+                      "points": [
+                        "Range = largest - smallest.",
+                        "IQR = Q3 - Q1.",
+                        "IQR resists extreme values."
+                      ],
+                      "terms": [
+                        {
+                          "t": "range",
+                          "d": "largest value minus smallest value"
+                        },
+                        {
+                          "t": "quartile",
+                          "d": "a value dividing ordered data into four parts"
+                        },
+                        {
+                          "t": "outlier",
+                          "d": "a value far from the others"
+                        }
+                      ],
+                      "examples": [
+                        "For 1, 3, 5, 7, 9, 11, 13, 15 the IQR is 12 - 4 = 8."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -31611,6 +31677,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-se-x3",
+                      "title": "Complement and addition rules in probability",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Probability is a number from 0 to 1. The complement of event A is the event that A does not happen, and P(not A) = 1 - P(A). Two events are mutually exclusive if they cannot happen together, and then P(A or B) = P(A) + P(B). When rolling two fair dice, there are 36 equally likely outcomes. The sum 7 happens in 6 of them, so P(sum 7) = 6/36 = 1/6.",
+                      "points": [
+                        "P(not A) = 1 - P(A).",
+                        "Mutually exclusive: P(A or B) = P(A) + P(B).",
+                        "Probabilities lie between 0 and 1."
+                      ],
+                      "terms": [
+                        {
+                          "t": "complement",
+                          "d": "the event that A does not happen"
+                        },
+                        {
+                          "t": "mutually exclusive",
+                          "d": "events that cannot happen together"
+                        },
+                        {
+                          "t": "sample space",
+                          "d": "all possible outcomes"
+                        }
+                      ],
+                      "examples": [
+                        "If P(rain) = 0.3, then P(no rain) = 0.7."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -31726,6 +31825,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-se-x4",
+                      "title": "Expected value of a discrete random variable",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The expected value E(X) of a discrete random variable is the sum of each value multiplied by its probability. For X = 0, 1, 2 with probabilities 0.2, 0.5, 0.3, E(X) = 0 x 0.2 + 1 x 0.5 + 2 x 0.3 = 1.1. The variance is E(X squared) - (E(X)) squared. Here E(X squared) = 0 + 0.5 + 1.2 = 1.7 and the variance is 1.7 - 1.21 = 0.49. For a binomial variable with n trials and probability p, the mean is np and the variance is np(1 - p).",
+                      "points": [
+                        "E(X) = sum of x times P(x).",
+                        "Variance = E(X squared) - mean squared.",
+                        "Binomial: mean np, variance np(1 - p)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "expected value",
+                          "d": "the long-run average of a random variable"
+                        },
+                        {
+                          "t": "variance",
+                          "d": "a measure of spread"
+                        },
+                        {
+                          "t": "binomial",
+                          "d": "a count of successes in n independent trials"
+                        }
+                      ],
+                      "examples": [
+                        "For a binomial with n = 10 and p = 0.3, the mean is 3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -31836,6 +31968,39 @@
                       ],
                       "examples": [
                         "With mean 70 and standard deviation 10: the grade 90 has Z = 2, and the proportion above it is about 2.5% of students."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-se-x5",
+                      "title": "The empirical rule and Z scores",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "For a normal distribution with mean mu and standard deviation sigma, about 68% of values lie within one standard deviation of the mean, about 95% within two and about 99.7% within three. The Z score of a value x is z = (x - mu) / sigma. It tells how many standard deviations x is from the mean. If mu = 70 and sigma = 10, then x = 85 has z = 1.5, and z = -2 corresponds to x = 50.",
+                      "points": [
+                        "68%, 95%, 99.7% rule.",
+                        "z = (x - mu) / sigma.",
+                        "Z shows distance from the mean in standard deviations."
+                      ],
+                      "terms": [
+                        {
+                          "t": "standard deviation",
+                          "d": "a typical distance from the mean"
+                        },
+                        {
+                          "t": "Z score",
+                          "d": "number of standard deviations from the mean"
+                        },
+                        {
+                          "t": "normal distribution",
+                          "d": "a bell-shaped distribution"
+                        }
+                      ],
+                      "examples": [
+                        "With mean 100 and standard deviation 15, about 68% of values lie between 85 and 115."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -31965,6 +32130,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-sf-x1",
+                      "title": "Interpréter le coefficient de corrélation",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Le coefficient de corrélation r mesure la force et le sens d'une relation linéaire entre deux variables. Sa valeur est toujours comprise entre -1 et 1. Une valeur proche de 1 indique une forte relation positive : quand l'une des variables augmente, l'autre augmente. Une valeur proche de -1 indique une forte relation négative. Une valeur proche de 0 indique presque aucune relation linéaire. Corrélation n'est pas causalité : les ventes de glaces et les coups de soleil augmentent en été, mais l'un ne cause pas l'autre.",
+                      "points": [
+                        "r est compris entre -1 et 1.",
+                        "Le signe donne le sens, la valeur donne la force.",
+                        "Corrélation n'est pas causalité."
+                      ],
+                      "terms": [
+                        {
+                          "t": "coefficient de corrélation",
+                          "d": "nombre qui mesure une relation linéaire"
+                        },
+                        {
+                          "t": "positive",
+                          "d": "les deux variables augmentent ensemble"
+                        },
+                        {
+                          "t": "négative",
+                          "d": "l'une augmente quand l'autre diminue"
+                        }
+                      ],
+                      "examples": [
+                        "Si r = -0,9, la relation est forte et négative."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -32075,6 +32273,39 @@
                       ],
                       "examples": [
                         "Si la moyenne est 50 et l'écart-type 5, le coefficient de variation vaut 10%, pourcentage comparable à toute autre série."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-sf-x2",
+                      "title": "Étendue, écart interquartile et valeurs aberrantes",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "L'étendue est la plus grande valeur moins la plus petite, mais une valeur extrême peut la changer beaucoup. L'écart interquartile, EIQ = Q3 - Q1, mesure la dispersion de la moitié centrale des données, donc il est moins sensible aux valeurs extrêmes. Pour les données 1, 3, 5, 7, 9, 11, 13, 15 la médiane est 8, Q1 = 4 et Q3 = 12, donc EIQ = 8. Une valeur aberrante est une valeur très éloignée des autres.",
+                      "points": [
+                        "Étendue = plus grande - plus petite.",
+                        "EIQ = Q3 - Q1.",
+                        "L'EIQ résiste aux valeurs extrêmes."
+                      ],
+                      "terms": [
+                        {
+                          "t": "étendue",
+                          "d": "plus grande valeur moins plus petite valeur"
+                        },
+                        {
+                          "t": "quartile",
+                          "d": "valeur qui partage les données ordonnées en quatre parties"
+                        },
+                        {
+                          "t": "valeur aberrante",
+                          "d": "valeur très éloignée des autres"
+                        }
+                      ],
+                      "examples": [
+                        "Pour 1, 3, 5, 7, 9, 11, 13, 15 l'EIQ vaut 12 - 4 = 8."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -32195,6 +32426,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-sf-x3",
+                      "title": "Événement contraire et règle d'addition",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Une probabilité est un nombre entre 0 et 1. L'événement contraire de A est l'événement « A ne se produit pas », et P(non A) = 1 - P(A). Deux événements sont incompatibles s'ils ne peuvent pas se produire ensemble, et alors P(A ou B) = P(A) + P(B). Avec deux dés équilibrés, il y a 36 issues équiprobables. La somme 7 apparaît dans 6 d'entre elles, donc P(somme 7) = 6/36 = 1/6.",
+                      "points": [
+                        "P(non A) = 1 - P(A).",
+                        "Incompatibles : P(A ou B) = P(A) + P(B).",
+                        "Une probabilité est entre 0 et 1."
+                      ],
+                      "terms": [
+                        {
+                          "t": "événement contraire",
+                          "d": "événement où A ne se produit pas"
+                        },
+                        {
+                          "t": "incompatibles",
+                          "d": "qui ne peuvent pas se produire ensemble"
+                        },
+                        {
+                          "t": "univers",
+                          "d": "ensemble de toutes les issues"
+                        }
+                      ],
+                      "examples": [
+                        "Si P(pluie) = 0,3, alors P(pas de pluie) = 0,7."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -32310,6 +32574,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-sf-x4",
+                      "title": "Espérance d'une variable aléatoire discrète",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "L'espérance E(X) d'une variable aléatoire discrète est la somme de chaque valeur multipliée par sa probabilité. Pour X = 0, 1, 2 avec les probabilités 0,2, 0,5 et 0,3, E(X) = 0 x 0,2 + 1 x 0,5 + 2 x 0,3 = 1,1. La variance est E(X au carré) - (E(X)) au carré. Ici E(X au carré) = 0 + 0,5 + 1,2 = 1,7 et la variance vaut 1,7 - 1,21 = 0,49. Pour une loi binomiale de n essais et de probabilité p, la moyenne est np et la variance np(1 - p).",
+                      "points": [
+                        "E(X) = somme de x fois P(x).",
+                        "Variance = E(X au carré) - moyenne au carré.",
+                        "Binomiale : moyenne np, variance np(1 - p)."
+                      ],
+                      "terms": [
+                        {
+                          "t": "espérance",
+                          "d": "moyenne à long terme d'une variable aléatoire"
+                        },
+                        {
+                          "t": "variance",
+                          "d": "mesure de la dispersion"
+                        },
+                        {
+                          "t": "loi binomiale",
+                          "d": "nombre de succès dans n essais indépendants"
+                        }
+                      ],
+                      "examples": [
+                        "Pour une binomiale avec n = 10 et p = 0,3, la moyenne est 3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -32420,6 +32717,39 @@
                       ],
                       "examples": [
                         "Avec moyenne 70 et écart-type 10 : la note 90 a Z = 2, et la proportion au-dessus d'elle est environ 2.5% des élèves."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-sf-x5",
+                      "title": "La règle empirique et les scores Z",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Pour une loi normale de moyenne mu et d'écart-type sigma, environ 68 % des valeurs sont à moins d'un écart-type de la moyenne, environ 95 % à moins de deux et environ 99,7 % à moins de trois. Le score Z d'une valeur x est z = (x - mu) / sigma. Il indique à combien d'écarts-types x se trouve de la moyenne. Si mu = 70 et sigma = 10, alors x = 85 a z = 1,5, et z = -2 correspond à x = 50.",
+                      "points": [
+                        "Règle 68 %, 95 %, 99,7 %.",
+                        "z = (x - mu) / sigma.",
+                        "Z mesure la distance à la moyenne en écarts-types."
+                      ],
+                      "terms": [
+                        {
+                          "t": "écart-type",
+                          "d": "distance typique à la moyenne"
+                        },
+                        {
+                          "t": "score Z",
+                          "d": "nombre d'écarts-types par rapport à la moyenne"
+                        },
+                        {
+                          "t": "loi normale",
+                          "d": "loi en forme de cloche"
+                        }
+                      ],
+                      "examples": [
+                        "Avec une moyenne de 100 et un écart-type de 15, environ 68 % des valeurs sont entre 85 et 115."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [

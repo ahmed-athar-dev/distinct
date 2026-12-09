@@ -423018,6 +423018,976 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-se-x1-e562",
+      "lessonId": "eg-les-se-x1",
+      "topicId": "eg-top-g12-se-u1",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Interpreting the correlation coefficient",
+      "questions": [
+        {
+          "id": "e562-se-x1q1",
+          "type": "mcq",
+          "body": "A correlation coefficient of 0.95 shows a:",
+          "choices": [
+            "weak negative relationship",
+            "strong positive relationship",
+            "perfect negative relationship",
+            "no relationship"
+          ],
+          "answer": 1,
+          "explain": "Near 1 means strong positive.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x1q2",
+          "type": "mcq",
+          "body": "A correlation coefficient of -0.9 shows a:",
+          "choices": [
+            "no relationship",
+            "weak positive relationship",
+            "strong positive relationship",
+            "strong negative relationship"
+          ],
+          "answer": 3,
+          "explain": "Near -1 means strong negative.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x1q3",
+          "type": "mcq",
+          "body": "Which value of r is impossible?",
+          "choices": [
+            "1.4",
+            "0",
+            "-1",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "r must lie between -1 and 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x1q4",
+          "type": "mcq",
+          "body": "A value of r close to 0 means:",
+          "choices": [
+            "almost no linear relationship",
+            "a strong positive relationship",
+            "a strong negative relationship",
+            "a perfect relationship"
+          ],
+          "answer": 0,
+          "explain": "Zero means no linear relationship.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x1q5",
+          "type": "tf",
+          "body": "A strong correlation proves that one variable causes the other.",
+          "answer": false,
+          "explain": "Correlation alone does not prove cause.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x1q6",
+          "type": "tf",
+          "body": "The value r = -1 shows a perfect negative linear relationship.",
+          "answer": true,
+          "explain": "All points lie on a falling line.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x1q7",
+          "type": "written",
+          "body": "Describe what r = 0.8 tells us.",
+          "modelAnswer": "There is a strong positive linear relationship, so as one variable increases the other tends to increase.",
+          "explain": "Strong and positive.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x1q8",
+          "type": "written",
+          "body": "Why can two variables be correlated without one causing the other?",
+          "modelAnswer": "A third factor may affect both, or the link may be by chance, so correlation alone does not show cause.",
+          "explain": "Hidden factor.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-se-x2-e562",
+      "lessonId": "eg-les-se-x2",
+      "topicId": "eg-top-g12-se-u2",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Range, interquartile range and outliers",
+      "questions": [
+        {
+          "id": "e562-se-x2q1",
+          "type": "mcq",
+          "body": "The range of 4, 9, 12, 20 is:",
+          "choices": [
+            "24",
+            "16",
+            "8",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "20 - 4 = 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x2q2",
+          "type": "mcq",
+          "body": "If Q1 = 4 and Q3 = 12, the IQR is:",
+          "choices": [
+            "16",
+            "8",
+            "4",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "12 - 4 = 8 (as shown in the lesson text).",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x2q3",
+          "type": "mcq",
+          "body": "Which measure is less affected by an extreme value?",
+          "choices": [
+            "range",
+            "interquartile range",
+            "smallest value",
+            "largest value"
+          ],
+          "answer": 1,
+          "explain": "IQR uses the middle half of the data.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x2q4",
+          "type": "mcq",
+          "body": "The median of 1, 3, 5, 7, 9, 11, 13, 15 is:",
+          "choices": [
+            "7",
+            "9",
+            "6",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "The middle values are 7 and 9, so the median is 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x2q5",
+          "type": "tf",
+          "body": "An outlier is a value far from the rest of the data.",
+          "answer": true,
+          "explain": "This is the definition.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x2q6",
+          "type": "tf",
+          "body": "The range is not affected by extreme values.",
+          "answer": false,
+          "explain": "One extreme value changes the range a lot.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x2q7",
+          "type": "written",
+          "body": "Find the range of the marks 12, 15, 9, 20, 18.",
+          "modelAnswer": "Range = 20 - 9 = 11.",
+          "explain": "Largest minus smallest.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x2q8",
+          "type": "written",
+          "body": "Explain why the IQR is useful when there is an outlier.",
+          "modelAnswer": "It measures only the middle half of the data, so a single extreme value hardly changes it.",
+          "explain": "Middle half.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-se-x3-e562",
+      "lessonId": "eg-les-se-x3",
+      "topicId": "eg-top-g12-se-u3",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Complement and addition rules in probability",
+      "questions": [
+        {
+          "id": "e562-se-x3q1",
+          "type": "mcq",
+          "body": "If P(A) = 0.3, then P(not A) equals:",
+          "choices": [
+            "0.3",
+            "1.3",
+            "0.07",
+            "0.7"
+          ],
+          "answer": 3,
+          "explain": "1 - 0.3 = 0.7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x3q2",
+          "type": "mcq",
+          "body": "A fair die is rolled. P(an even number) is:",
+          "choices": [
+            "1/3",
+            "1/2",
+            "2/3",
+            "1/6"
+          ],
+          "answer": 1,
+          "explain": "3 even numbers out of 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x3q3",
+          "type": "mcq",
+          "body": "Two fair dice are rolled. P(sum = 7) is:",
+          "choices": [
+            "1/36",
+            "1/12",
+            "1/6",
+            "7/36"
+          ],
+          "answer": 2,
+          "explain": "6 outcomes out of 36.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x3q4",
+          "type": "mcq",
+          "body": "A die is rolled. P(1 or 2), which are mutually exclusive, is:",
+          "choices": [
+            "1/3",
+            "1/6",
+            "1/12",
+            "2/3"
+          ],
+          "answer": 0,
+          "explain": "1/6 + 1/6 = 1/3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x3q5",
+          "type": "tf",
+          "body": "A probability can be greater than 1.",
+          "answer": false,
+          "explain": "Probabilities lie between 0 and 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x3q6",
+          "type": "tf",
+          "body": "P(not A) = 1 - P(A).",
+          "answer": true,
+          "explain": "This is the complement rule.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x3q7",
+          "type": "written",
+          "body": "A bag has 3 red and 7 blue balls. Find P(red).",
+          "modelAnswer": "P(red) = 3/10.",
+          "explain": "3 out of 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x3q8",
+          "type": "written",
+          "body": "Explain what mutually exclusive events are.",
+          "modelAnswer": "They are events that cannot happen at the same time, such as getting a 2 and a 5 on one roll.",
+          "explain": "No overlap (as shown in the lesson text).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-se-x4-e562",
+      "lessonId": "eg-les-se-x4",
+      "topicId": "eg-top-g12-se-u4",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: Expected value of a discrete random variable",
+      "questions": [
+        {
+          "id": "e562-se-x4q1",
+          "type": "mcq",
+          "body": "X takes 0, 1, 2 with probabilities 0.2, 0.5, 0.3. E(X) equals:",
+          "choices": [
+            "1.1",
+            "1",
+            "3",
+            "0.5"
+          ],
+          "answer": 0,
+          "explain": "0 + 0.5 + 0.6 = 1.1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x4q2",
+          "type": "mcq",
+          "body": "For a binomial with n = 10 and p = 0.3, the mean is:",
+          "choices": [
+            "7",
+            "13",
+            "3",
+            "0.3"
+          ],
+          "answer": 2,
+          "explain": "np = 10 x 0.3 = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x4q3",
+          "type": "mcq",
+          "body": "For a binomial with n = 10 and p = 0.3, the variance is:",
+          "choices": [
+            "0.9",
+            "3",
+            "7",
+            "2.1"
+          ],
+          "answer": 3,
+          "explain": "np(1 - p) = 10 x 0.3 x 0.7 = 2.1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x4q4",
+          "type": "mcq",
+          "body": "The probabilities of a discrete distribution add up to:",
+          "choices": [
+            "1",
+            "the mean",
+            "100",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "The total probability is 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x4q5",
+          "type": "tf",
+          "body": "Expected value is the long-run average of a random variable.",
+          "answer": true,
+          "explain": "It is the mean of the distribution.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x4q6",
+          "type": "tf",
+          "body": "The variance of a random variable can be negative.",
+          "answer": false,
+          "explain": "Variance is never negative.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x4q7",
+          "type": "written",
+          "body": "A fair coin is tossed 20 times. Find the mean number of heads.",
+          "modelAnswer": "Mean = np = 20 x 0.5 = 10.",
+          "explain": "Use np (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x4q8",
+          "type": "written",
+          "body": "Explain what E(X) tells us.",
+          "modelAnswer": "It gives the average value of X we would expect over many repeats of the experiment.",
+          "explain": "Long-run average.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-se-x5-e562",
+      "lessonId": "eg-les-se-x5",
+      "topicId": "eg-top-g12-se-u5",
+      "subjectId": "eg-subj-g12-stats-en",
+      "title": "اختبار: The empirical rule and Z scores",
+      "questions": [
+        {
+          "id": "e562-se-x5q1",
+          "type": "mcq",
+          "body": "In a normal distribution, about what percentage lies within one standard deviation of the mean?",
+          "choices": [
+            "99.7%",
+            "50%",
+            "68%",
+            "95%"
+          ],
+          "answer": 2,
+          "explain": "This is the empirical rule.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x5q2",
+          "type": "mcq",
+          "body": "With mean 70 and standard deviation 10, the Z score of 85 is:",
+          "choices": [
+            "-1.5",
+            "15",
+            "1.5",
+            "0.67"
+          ],
+          "answer": 2,
+          "explain": "(85 - 70) / 10 = 1.5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x5q3",
+          "type": "mcq",
+          "body": "With mean 70 and standard deviation 10, a Z score of -2 corresponds to:",
+          "choices": [
+            "90",
+            "-20",
+            "50",
+            "68"
+          ],
+          "answer": 2,
+          "explain": "70 - 2 x 10 = 50.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x5q4",
+          "type": "mcq",
+          "body": "About 95% of normal values lie within:",
+          "choices": [
+            "one standard deviation",
+            "two standard deviations of the mean",
+            "five standard deviations",
+            "half a standard deviation"
+          ],
+          "answer": 1,
+          "explain": "This is the 95% rule.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x5q5",
+          "type": "tf",
+          "body": "A Z score of 0 means the value equals the mean.",
+          "answer": true,
+          "explain": "There is zero distance from the mean.",
+          "difficulty": 1
+        },
+        {
+          "id": "e562-se-x5q6",
+          "type": "tf",
+          "body": "The normal curve is not symmetric.",
+          "answer": false,
+          "explain": "It is symmetric about the mean.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x5q7",
+          "type": "written",
+          "body": "The mean is 100 and the standard deviation is 15. Between what values do about 95% of the data lie?",
+          "modelAnswer": "Between 70 and 130, since 100 - 30 = 70 and 100 + 30 = 130.",
+          "explain": "Two standard deviations.",
+          "difficulty": 2
+        },
+        {
+          "id": "e562-se-x5q8",
+          "type": "written",
+          "body": "Explain what a Z score tells us.",
+          "modelAnswer": "It shows how many standard deviations a value is above or below the mean.",
+          "explain": "Distance in sigma.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-sf-x1-e563",
+      "lessonId": "eg-les-sf-x1",
+      "topicId": "eg-top-g12-sf-u1",
+      "subjectId": "eg-subj-g12-stats-fr",
+      "title": "اختبار: Interpréter le coefficient de corrélation",
+      "questions": [
+        {
+          "id": "e563-sf-x1q1",
+          "type": "mcq",
+          "body": "Un coefficient de corrélation de 0,95 indique :",
+          "choices": [
+            "une faible relation négative",
+            "une relation négative parfaite",
+            "une forte relation positive",
+            "aucune relation"
+          ],
+          "answer": 2,
+          "explain": "Proche de 1 : forte relation positive.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x1q2",
+          "type": "mcq",
+          "body": "Un coefficient de corrélation de -0,9 indique :",
+          "choices": [
+            "aucune relation",
+            "une faible relation positive",
+            "une forte relation négative",
+            "une forte relation positive"
+          ],
+          "answer": 2,
+          "explain": "Proche de -1 : forte relation négative.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x1q3",
+          "type": "mcq",
+          "body": "Quelle valeur de r est impossible ?",
+          "choices": [
+            "-1",
+            "1,4",
+            "0,5",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "r doit rester entre -1 et 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x1q4",
+          "type": "mcq",
+          "body": "Une valeur de r proche de 0 signifie :",
+          "choices": [
+            "une relation parfaite",
+            "presque aucune relation linéaire",
+            "une forte relation positive",
+            "une forte relation négative"
+          ],
+          "answer": 1,
+          "explain": "Zéro signifie aucune relation linéaire.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x1q5",
+          "type": "tf",
+          "body": "Une forte corrélation prouve que l'une des variables cause l'autre.",
+          "answer": false,
+          "explain": "La corrélation seule ne prouve pas la cause.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x1q6",
+          "type": "tf",
+          "body": "La valeur r = -1 indique une relation linéaire négative parfaite.",
+          "answer": true,
+          "explain": "Tous les points sont sur une droite décroissante.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x1q7",
+          "type": "written",
+          "body": "Décrire ce que r = 0,8 nous apprend.",
+          "modelAnswer": "La relation linéaire est forte et positive : quand l'une augmente, l'autre tend à augmenter.",
+          "explain": "Forte et positive.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x1q8",
+          "type": "written",
+          "body": "Pourquoi deux variables peuvent-elles être corrélées sans cause directe ?",
+          "modelAnswer": "Un troisième facteur peut agir sur les deux, ou le lien peut être dû au hasard.",
+          "explain": "Facteur caché.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-sf-x2-e563",
+      "lessonId": "eg-les-sf-x2",
+      "topicId": "eg-top-g12-sf-u2",
+      "subjectId": "eg-subj-g12-stats-fr",
+      "title": "اختبار: Étendue, écart interquartile et valeurs aberrantes",
+      "questions": [
+        {
+          "id": "e563-sf-x2q1",
+          "type": "mcq",
+          "body": "L'étendue de 4, 9, 12, 20 est :",
+          "choices": [
+            "16",
+            "24",
+            "8",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "20 - 4 = 16.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x2q2",
+          "type": "mcq",
+          "body": "Si Q1 = 4 et Q3 = 12, l'écart interquartile est :",
+          "choices": [
+            "16",
+            "12",
+            "8",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "12 - 4 = 8 (comme dans le texte de la leçon).",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x2q3",
+          "type": "mcq",
+          "body": "Quelle mesure est la moins sensible à une valeur extrême ?",
+          "choices": [
+            "la plus grande valeur",
+            "l'étendue",
+            "l'écart interquartile",
+            "la plus petite valeur"
+          ],
+          "answer": 2,
+          "explain": "L'EIQ utilise la moitié centrale.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x2q4",
+          "type": "mcq",
+          "body": "La médiane de 1, 3, 5, 7, 9, 11, 13, 15 est :",
+          "choices": [
+            "6",
+            "8",
+            "7",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "Les valeurs centrales sont 7 et 9 : médiane 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x2q5",
+          "type": "tf",
+          "body": "Une valeur aberrante est une valeur très éloignée des autres.",
+          "answer": true,
+          "explain": "C'est la définition.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x2q6",
+          "type": "tf",
+          "body": "L'étendue n'est pas affectée par les valeurs extrêmes.",
+          "answer": false,
+          "explain": "Une valeur extrême change beaucoup l'étendue.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x2q7",
+          "type": "written",
+          "body": "Trouver l'étendue des notes 12, 15, 9, 20, 18.",
+          "modelAnswer": "Étendue = 20 - 9 = 11.",
+          "explain": "Plus grande moins plus petite.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x2q8",
+          "type": "written",
+          "body": "Expliquer pourquoi l'EIQ est utile en présence d'une valeur aberrante.",
+          "modelAnswer": "Il ne mesure que la moitié centrale des données, donc une valeur extrême le change à peine.",
+          "explain": "Moitié centrale.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-sf-x3-e563",
+      "lessonId": "eg-les-sf-x3",
+      "topicId": "eg-top-g12-sf-u3",
+      "subjectId": "eg-subj-g12-stats-fr",
+      "title": "اختبار: Événement contraire et règle d'addition",
+      "questions": [
+        {
+          "id": "e563-sf-x3q1",
+          "type": "mcq",
+          "body": "Si P(A) = 0,3, alors P(non A) vaut :",
+          "choices": [
+            "0,3",
+            "0,7",
+            "0,07",
+            "1,3"
+          ],
+          "answer": 1,
+          "explain": "1 - 0,3 = 0,7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x3q2",
+          "type": "mcq",
+          "body": "On lance un dé équilibré. P(nombre pair) vaut :",
+          "choices": [
+            "1/2",
+            "1/6",
+            "2/3",
+            "1/3"
+          ],
+          "answer": 0,
+          "explain": "3 nombres pairs sur 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x3q3",
+          "type": "mcq",
+          "body": "On lance deux dés équilibrés. P(somme = 7) vaut :",
+          "choices": [
+            "1/12",
+            "1/36",
+            "1/6",
+            "7/36"
+          ],
+          "answer": 2,
+          "explain": "6 issues sur 36.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x3q4",
+          "type": "mcq",
+          "body": "On lance un dé. P(1 ou 2), événements incompatibles, vaut :",
+          "choices": [
+            "2/3",
+            "1/12",
+            "1/6",
+            "1/3"
+          ],
+          "answer": 3,
+          "explain": "1/6 + 1/6 = 1/3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x3q5",
+          "type": "tf",
+          "body": "Une probabilité peut être supérieure à 1.",
+          "answer": false,
+          "explain": "Une probabilité est comprise entre 0 et 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x3q6",
+          "type": "tf",
+          "body": "P(non A) = 1 - P(A).",
+          "answer": true,
+          "explain": "C'est la règle de l'événement contraire.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x3q7",
+          "type": "written",
+          "body": "Un sac contient 3 boules rouges et 7 bleues. Trouver P(rouge).",
+          "modelAnswer": "P(rouge) = 3/10.",
+          "explain": "3 sur 10 (comme dans le texte de la leçon).",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x3q8",
+          "type": "written",
+          "body": "Expliquer ce que sont des événements incompatibles.",
+          "modelAnswer": "Ce sont des événements qui ne peuvent pas se produire en même temps, comme obtenir 2 et 5 avec un seul dé.",
+          "explain": "Pas de recouvrement.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-sf-x4-e563",
+      "lessonId": "eg-les-sf-x4",
+      "topicId": "eg-top-g12-sf-u4",
+      "subjectId": "eg-subj-g12-stats-fr",
+      "title": "اختبار: Espérance d'une variable aléatoire discrète",
+      "questions": [
+        {
+          "id": "e563-sf-x4q1",
+          "type": "mcq",
+          "body": "X prend 0, 1, 2 avec les probabilités 0,2, 0,5, 0,3. E(X) vaut :",
+          "choices": [
+            "0,5",
+            "3",
+            "1",
+            "1,1"
+          ],
+          "answer": 3,
+          "explain": "0 + 0,5 + 0,6 = 1,1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x4q2",
+          "type": "mcq",
+          "body": "Pour une binomiale avec n = 10 et p = 0,3, la moyenne est :",
+          "choices": [
+            "7",
+            "3",
+            "0,3",
+            "13"
+          ],
+          "answer": 1,
+          "explain": "np = 10 x 0,3 = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x4q3",
+          "type": "mcq",
+          "body": "Pour une binomiale avec n = 10 et p = 0,3, la variance est :",
+          "choices": [
+            "0,9",
+            "3",
+            "2,1",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "np(1 - p) = 10 x 0,3 x 0,7 = 2,1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x4q4",
+          "type": "mcq",
+          "body": "La somme des probabilités d'une loi discrète vaut :",
+          "choices": [
+            "0",
+            "la moyenne",
+            "100",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "La probabilité totale est 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x4q5",
+          "type": "tf",
+          "body": "L'espérance est la moyenne à long terme d'une variable aléatoire.",
+          "answer": true,
+          "explain": "C'est la moyenne de la loi.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x4q6",
+          "type": "tf",
+          "body": "La variance d'une variable aléatoire peut être négative.",
+          "answer": false,
+          "explain": "Une variance n'est jamais négative.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x4q7",
+          "type": "written",
+          "body": "On lance 20 fois une pièce équilibrée. Trouver le nombre moyen de faces.",
+          "modelAnswer": "Moyenne = np = 20 x 0,5 = 10.",
+          "explain": "On utilise np.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x4q8",
+          "type": "written",
+          "body": "Expliquer ce que nous apprend E(X).",
+          "modelAnswer": "Elle donne la valeur moyenne de X que l'on attend en répétant l'expérience de nombreuses fois.",
+          "explain": "Moyenne à long terme.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-sf-x5-e563",
+      "lessonId": "eg-les-sf-x5",
+      "topicId": "eg-top-g12-sf-u5",
+      "subjectId": "eg-subj-g12-stats-fr",
+      "title": "اختبار: La règle empirique et les scores Z",
+      "questions": [
+        {
+          "id": "e563-sf-x5q1",
+          "type": "mcq",
+          "body": "Dans une loi normale, quel pourcentage est à moins d'un écart-type de la moyenne ?",
+          "choices": [
+            "99,7 %",
+            "95 %",
+            "50 %",
+            "68 %"
+          ],
+          "answer": 3,
+          "explain": "C'est la règle empirique.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x5q2",
+          "type": "mcq",
+          "body": "Avec une moyenne de 70 et un écart-type de 10, le score Z de 85 est :",
+          "choices": [
+            "15",
+            "0,67",
+            "-1,5",
+            "1,5"
+          ],
+          "answer": 3,
+          "explain": "(85 - 70) / 10 = 1,5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x5q3",
+          "type": "mcq",
+          "body": "Avec une moyenne de 70 et un écart-type de 10, un score Z de -2 correspond à :",
+          "choices": [
+            "68",
+            "50",
+            "-20",
+            "90"
+          ],
+          "answer": 1,
+          "explain": "70 - 2 x 10 = 50.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x5q4",
+          "type": "mcq",
+          "body": "Environ 95 % des valeurs normales sont à moins de :",
+          "choices": [
+            "un écart-type",
+            "un demi écart-type",
+            "deux écarts-types de la moyenne",
+            "cinq écarts-types"
+          ],
+          "answer": 2,
+          "explain": "C'est la règle des 95 %.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x5q5",
+          "type": "tf",
+          "body": "Un score Z de 0 signifie que la valeur est égale à la moyenne.",
+          "answer": true,
+          "explain": "La distance à la moyenne est nulle.",
+          "difficulty": 1
+        },
+        {
+          "id": "e563-sf-x5q6",
+          "type": "tf",
+          "body": "La courbe normale n'est pas symétrique.",
+          "answer": false,
+          "explain": "Elle est symétrique par rapport à la moyenne.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x5q7",
+          "type": "written",
+          "body": "La moyenne est 100 et l'écart-type 15. Entre quelles valeurs se trouvent environ 95 % des données ?",
+          "modelAnswer": "Entre 70 et 130, car 100 - 30 = 70 et 100 + 30 = 130.",
+          "explain": "Deux écarts-types.",
+          "difficulty": 2
+        },
+        {
+          "id": "e563-sf-x5q8",
+          "type": "written",
+          "body": "Expliquer ce que nous apprend un score Z.",
+          "modelAnswer": "Il indique de combien d'écarts-types une valeur est au-dessus ou au-dessous de la moyenne.",
+          "explain": "Distance en sigma.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
