@@ -420496,6 +420496,879 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-pn-x1-e554",
+      "lessonId": "eg-les-pn-x1",
+      "topicId": "eg-top-g11-pn-u1",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: SI base units and unit conversion",
+      "questions": [
+        {
+          "id": "e554-pn-x1q1",
+          "type": "mcq",
+          "body": "The SI unit of mass is the:",
+          "choices": [
+            "gram",
+            "newton",
+            "kilogram",
+            "litre"
+          ],
+          "answer": 2,
+          "explain": "The kilogram is the SI base unit of mass.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x1q2",
+          "type": "mcq",
+          "body": "2.5 km equals:",
+          "choices": [
+            "2500 m",
+            "25 m",
+            "25000 m",
+            "250 m"
+          ],
+          "answer": 0,
+          "explain": "Multiply by 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x1q3",
+          "type": "mcq",
+          "body": "The prefix milli means:",
+          "choices": [
+            "one million",
+            "one hundredth",
+            "one thousand",
+            "one thousandth"
+          ],
+          "answer": 3,
+          "explain": "Milli is 1/1000.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x1q4",
+          "type": "mcq",
+          "body": "450 g equals:",
+          "choices": [
+            "0.045 kg",
+            "45 kg",
+            "0.45 kg",
+            "4.5 kg"
+          ],
+          "answer": 2,
+          "explain": "Divide grams by 1000.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x1q5",
+          "type": "tf",
+          "body": "The second is the SI base unit of time.",
+          "answer": true,
+          "explain": "Time uses the second.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x1q6",
+          "type": "tf",
+          "body": "The litre is an SI base unit of length.",
+          "answer": false,
+          "explain": "The metre is the base unit of length.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x1q7",
+          "type": "written",
+          "body": "Convert 3 hours into seconds.",
+          "modelAnswer": "3 x 60 x 60 = 10800 seconds.",
+          "explain": "1 hour = 3600 s.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x1q8",
+          "type": "written",
+          "body": "Why do scientists use SI units?",
+          "modelAnswer": "So that measurements are the same and can be compared everywhere in the world.",
+          "explain": "Common standard.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pn-x2-e554",
+      "lessonId": "eg-les-pn-x2",
+      "topicId": "eg-top-g11-pn-u2",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Equations of motion with constant acceleration",
+      "questions": [
+        {
+          "id": "e554-pn-x2q1",
+          "type": "mcq",
+          "body": "A car starts from rest with a = 3 m/s squared. Its speed after 4 s is:",
+          "choices": [
+            "1 m/s",
+            "12 m/s",
+            "7 m/s",
+            "0.75 m/s"
+          ],
+          "answer": 1,
+          "explain": "v = 0 + 3 x 4 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x2q2",
+          "type": "mcq",
+          "body": "A body starts from rest with a = 2 m/s squared for 5 s. Its displacement is:",
+          "choices": [
+            "5 m",
+            "10 m",
+            "25 m",
+            "50 m"
+          ],
+          "answer": 2,
+          "explain": "s = 1/2 x 2 x 25 = 25.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x2q3",
+          "type": "mcq",
+          "body": "Which equation connects v, u, a and s without time?",
+          "choices": [
+            "v squared = u squared + 2as",
+            "v = u + at",
+            "s = vt",
+            "a = s / t"
+          ],
+          "answer": 0,
+          "explain": "This equation has no t.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x2q4",
+          "type": "mcq",
+          "body": "Acceleration is the rate of change of:",
+          "choices": [
+            "velocity",
+            "distance only",
+            "force only",
+            "mass"
+          ],
+          "answer": 0,
+          "explain": "a = change in v / time.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x2q5",
+          "type": "tf",
+          "body": "A body at rest has an initial speed u = 0.",
+          "answer": true,
+          "explain": "At rest, the starting speed is zero.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x2q6",
+          "type": "tf",
+          "body": "For constant acceleration, the equation v = u + at is valid even if a changes.",
+          "answer": false,
+          "explain": "It needs a constant acceleration.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x2q7",
+          "type": "written",
+          "body": "A bike speeds up from 2 m/s to 8 m/s in 3 s. Find a.",
+          "modelAnswer": "a = (8 - 2) / 3 = 2 m/s squared.",
+          "explain": "a = (v - u) / t.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x2q8",
+          "type": "written",
+          "body": "Explain what constant acceleration means.",
+          "modelAnswer": "The velocity changes by the same amount every second.",
+          "explain": "Equal change per second.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pn-x3-e554",
+      "lessonId": "eg-les-pn-x3",
+      "topicId": "eg-top-g11-pn-u3",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Density and how to measure it",
+      "questions": [
+        {
+          "id": "e554-pn-x3q1",
+          "type": "mcq",
+          "body": "A block has mass 200 g and volume 50 cm cubed. Its density is:",
+          "choices": [
+            "10 g/cm cubed",
+            "0.25 g/cm cubed",
+            "4 g/cm cubed",
+            "150 g/cm cubed"
+          ],
+          "answer": 2,
+          "explain": "200 / 50 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x3q2",
+          "type": "mcq",
+          "body": "The formula for density is:",
+          "choices": [
+            "mass times volume",
+            "volume divided by mass",
+            "mass divided by volume",
+            "mass plus volume"
+          ],
+          "answer": 2,
+          "explain": "Density = mass / volume.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x3q3",
+          "type": "mcq",
+          "body": "An object floats in water if its density is:",
+          "choices": [
+            "more than 1 g/cm cubed",
+            "equal to its mass",
+            "less than 1 g/cm cubed",
+            "zero only"
+          ],
+          "answer": 2,
+          "explain": "Less dense objects float.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x3q4",
+          "type": "mcq",
+          "body": "The mass of 5 cm cubed of a material of density 2 g/cm cubed is:",
+          "choices": [
+            "7 g",
+            "0.4 g",
+            "2.5 g",
+            "10 g"
+          ],
+          "answer": 3,
+          "explain": "Mass = density x volume.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x3q5",
+          "type": "tf",
+          "body": "Density can be measured in kg/m cubed.",
+          "answer": true,
+          "explain": "This is the SI unit.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x3q6",
+          "type": "tf",
+          "body": "A larger volume always means a larger density.",
+          "answer": false,
+          "explain": "Density depends on both mass and volume.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x3q7",
+          "type": "written",
+          "body": "Describe how to find the density of a small stone.",
+          "modelAnswer": "Measure its mass with a balance and its volume by water displacement, then divide mass by volume.",
+          "explain": "Mass and volume.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x3q8",
+          "type": "written",
+          "body": "Why does a steel ship float even though steel is dense?",
+          "modelAnswer": "The ship is hollow, so its average density is less than that of water.",
+          "explain": "Average density.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pn-x4-e554",
+      "lessonId": "eg-les-pn-x4",
+      "topicId": "eg-top-g11-pn-u4",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Heat energy and specific heat capacity",
+      "questions": [
+        {
+          "id": "e554-pn-x4q1",
+          "type": "mcq",
+          "body": "Heat needed to warm 2 kg of water (c = 4200) by 10 degrees is:",
+          "choices": [
+            "8400 J",
+            "840 J",
+            "42000 J",
+            "84000 J"
+          ],
+          "answer": 3,
+          "explain": "2 x 4200 x 10 = 84000.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x4q2",
+          "type": "mcq",
+          "body": "In Q = m c delta-T, the letter c stands for:",
+          "choices": [
+            "speed of light",
+            "charge",
+            "concentration",
+            "specific heat capacity"
+          ],
+          "answer": 3,
+          "explain": "c is specific heat capacity.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x4q3",
+          "type": "mcq",
+          "body": "The SI unit of heat energy is the:",
+          "choices": [
+            "watt",
+            "kelvin",
+            "newton",
+            "joule"
+          ],
+          "answer": 3,
+          "explain": "Energy is in joules.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x4q4",
+          "type": "mcq",
+          "body": "If the mass doubles and the temperature change stays the same, the heat needed:",
+          "choices": [
+            "doubles",
+            "becomes zero",
+            "stays the same",
+            "halves"
+          ],
+          "answer": 0,
+          "explain": "Q is proportional to m.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x4q5",
+          "type": "tf",
+          "body": "Water has a high specific heat capacity.",
+          "answer": true,
+          "explain": "It needs a lot of heat to change temperature.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x4q6",
+          "type": "tf",
+          "body": "Heat energy is measured in kelvin.",
+          "answer": false,
+          "explain": "Kelvin measures temperature.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x4q7",
+          "type": "written",
+          "body": "Calculate Q to warm 0.5 kg of water by 20 degrees (c = 4200).",
+          "modelAnswer": "Q = 0.5 x 4200 x 20 = 42000 J.",
+          "explain": "Use Q = m c delta-T.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x4q8",
+          "type": "written",
+          "body": "Why does sea water warm more slowly than sand?",
+          "modelAnswer": "Water has a higher specific heat capacity, so it needs more heat for the same temperature rise.",
+          "explain": "Higher c (as shown in the lesson text).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pn-x5-e554",
+      "lessonId": "eg-les-pn-x5",
+      "topicId": "eg-top-g11-pn-md",
+      "subjectId": "eg-subj-g11-phys-en",
+      "title": "اختبار: Photons and the energy of light",
+      "questions": [
+        {
+          "id": "e554-pn-x5q1",
+          "type": "mcq",
+          "body": "The energy of a photon is given by:",
+          "choices": [
+            "E = mc",
+            "E = f / h",
+            "E = h / f",
+            "E = hf"
+          ],
+          "answer": 3,
+          "explain": "Energy is Planck's constant times frequency.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x5q2",
+          "type": "mcq",
+          "body": "Which photons have more energy?",
+          "choices": [
+            "red light photons",
+            "photons of equal energy always",
+            "no photons have energy",
+            "violet light photons"
+          ],
+          "answer": 3,
+          "explain": "Violet has a higher frequency.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x5q3",
+          "type": "mcq",
+          "body": "If the frequency of light doubles, photon energy:",
+          "choices": [
+            "falls to zero",
+            "doubles",
+            "halves",
+            "stays the same"
+          ],
+          "answer": 1,
+          "explain": "E is proportional to f.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x5q4",
+          "type": "mcq",
+          "body": "The photoelectric effect is the:",
+          "choices": [
+            "bending of light",
+            "sound from light",
+            "ejection of electrons from a metal by light",
+            "melting of metal"
+          ],
+          "answer": 2,
+          "explain": "Light ejects electrons.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x5q5",
+          "type": "tf",
+          "body": "A photon is a packet of light energy.",
+          "answer": true,
+          "explain": "This is the particle view of light.",
+          "difficulty": 1
+        },
+        {
+          "id": "e554-pn-x5q6",
+          "type": "tf",
+          "body": "Making low-frequency light brighter always ejects electrons.",
+          "answer": false,
+          "explain": "Each photon must have enough energy.",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x5q7",
+          "type": "written",
+          "body": "Why does violet light eject electrons more easily than red light?",
+          "modelAnswer": "Violet photons have a higher frequency and so more energy per photon.",
+          "explain": "E = hf (as shown in the lesson text).",
+          "difficulty": 2
+        },
+        {
+          "id": "e554-pn-x5q8",
+          "type": "written",
+          "body": "What does Planck's constant h link together?",
+          "modelAnswer": "It links the energy of a photon to its frequency.",
+          "explain": "E = hf (as shown in the lesson text).",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pf-x1-e555",
+      "lessonId": "eg-les-pf-x1",
+      "topicId": "eg-top-g11-pf-u1",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: Unités de base du SI et conversions",
+      "questions": [
+        {
+          "id": "e555-pf-x1q1",
+          "type": "mcq",
+          "body": "L'unité SI de la masse est :",
+          "choices": [
+            "le litre",
+            "le kilogramme",
+            "le newton",
+            "le gramme"
+          ],
+          "answer": 1,
+          "explain": "Le kilogramme est l'unité de base de la masse.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x1q2",
+          "type": "mcq",
+          "body": "2,5 km valent :",
+          "choices": [
+            "2500 m",
+            "25 m",
+            "25000 m",
+            "250 m"
+          ],
+          "answer": 0,
+          "explain": "On multiplie par 1000.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x1q3",
+          "type": "mcq",
+          "body": "Le préfixe milli signifie :",
+          "choices": [
+            "mille",
+            "un centième",
+            "un million",
+            "un millième"
+          ],
+          "answer": 3,
+          "explain": "Milli vaut 1/1000.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x1q4",
+          "type": "mcq",
+          "body": "450 g valent :",
+          "choices": [
+            "45 kg",
+            "4,5 kg",
+            "0,045 kg",
+            "0,45 kg"
+          ],
+          "answer": 3,
+          "explain": "On divise les grammes par 1000.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x1q5",
+          "type": "tf",
+          "body": "La seconde est l'unité SI de base du temps.",
+          "answer": true,
+          "explain": "Le temps se mesure en secondes.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x1q6",
+          "type": "tf",
+          "body": "Le litre est l'unité SI de base de la longueur.",
+          "answer": false,
+          "explain": "L'unité de base de la longueur est le mètre.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x1q7",
+          "type": "written",
+          "body": "Convertir 3 heures en secondes.",
+          "modelAnswer": "3 x 60 x 60 = 10800 secondes.",
+          "explain": "1 heure = 3600 s.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x1q8",
+          "type": "written",
+          "body": "Pourquoi utilise-t-on les unités SI ?",
+          "modelAnswer": "Pour que les mesures soient les mêmes et comparables partout dans le monde.",
+          "explain": "Un standard commun.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pf-x2-e555",
+      "lessonId": "eg-les-pf-x2",
+      "topicId": "eg-top-g11-pf-u2",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: Équations du mouvement à accélération constante",
+      "questions": [
+        {
+          "id": "e555-pf-x2q1",
+          "type": "mcq",
+          "body": "Une voiture part du repos avec a = 3 m/s2. Sa vitesse après 4 s est :",
+          "choices": [
+            "1 m/s",
+            "7 m/s",
+            "0,75 m/s",
+            "12 m/s"
+          ],
+          "answer": 3,
+          "explain": "v = 0 + 3 x 4 = 12.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x2q2",
+          "type": "mcq",
+          "body": "Un corps part du repos avec a = 2 m/s2 pendant 5 s. Son déplacement est :",
+          "choices": [
+            "50 m",
+            "5 m",
+            "10 m",
+            "25 m"
+          ],
+          "answer": 3,
+          "explain": "s = 1/2 x 2 x 25 = 25.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x2q3",
+          "type": "mcq",
+          "body": "Quelle équation relie v, u, a et s sans le temps ?",
+          "choices": [
+            "v = u + at",
+            "v au carré = u au carré + 2as",
+            "a = s / t",
+            "s = vt"
+          ],
+          "answer": 1,
+          "explain": "Cette équation ne contient pas t.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x2q4",
+          "type": "mcq",
+          "body": "L'accélération est la variation de :",
+          "choices": [
+            "la distance seulement",
+            "la force seulement",
+            "la masse",
+            "la vitesse"
+          ],
+          "answer": 3,
+          "explain": "a = variation de v divisée par le temps.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x2q5",
+          "type": "tf",
+          "body": "Un corps au repos a une vitesse initiale u = 0.",
+          "answer": true,
+          "explain": "Au repos, la vitesse de départ est nulle.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x2q6",
+          "type": "tf",
+          "body": "L'équation v = u + at reste valable même si a change.",
+          "answer": false,
+          "explain": "Elle exige une accélération constante.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x2q7",
+          "type": "written",
+          "body": "Un vélo passe de 2 m/s à 8 m/s en 3 s. Calculer a.",
+          "modelAnswer": "a = (8 - 2) / 3 = 2 m/s2.",
+          "explain": "a = (v - u) / t.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x2q8",
+          "type": "written",
+          "body": "Expliquer ce que signifie accélération constante.",
+          "modelAnswer": "La vitesse change de la même quantité chaque seconde.",
+          "explain": "Même variation par seconde.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pf-x3-e555",
+      "lessonId": "eg-les-pf-x3",
+      "topicId": "eg-top-g11-pf-u3",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: La masse volumique et sa mesure",
+      "questions": [
+        {
+          "id": "e555-pf-x3q1",
+          "type": "mcq",
+          "body": "Un bloc a une masse de 200 g et un volume de 50 cm3. Sa masse volumique est :",
+          "choices": [
+            "0,25 g/cm3",
+            "4 g/cm3",
+            "10 g/cm3",
+            "150 g/cm3"
+          ],
+          "answer": 1,
+          "explain": "200 / 50 = 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x3q2",
+          "type": "mcq",
+          "body": "La formule de la masse volumique est :",
+          "choices": [
+            "masse plus volume",
+            "masse fois volume",
+            "volume divisé par masse",
+            "masse divisée par volume"
+          ],
+          "answer": 3,
+          "explain": "Masse volumique = masse / volume.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x3q3",
+          "type": "mcq",
+          "body": "Un objet flotte dans l'eau si sa masse volumique est :",
+          "choices": [
+            "nulle seulement",
+            "inférieure à 1 g/cm3",
+            "égale à sa masse",
+            "supérieure à 1 g/cm3"
+          ],
+          "answer": 1,
+          "explain": "Un objet moins dense flotte.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x3q4",
+          "type": "mcq",
+          "body": "La masse de 5 cm3 d'un matériau de masse volumique 2 g/cm3 est :",
+          "choices": [
+            "0,4 g",
+            "2,5 g",
+            "10 g",
+            "7 g"
+          ],
+          "answer": 2,
+          "explain": "Masse = masse volumique x volume.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x3q5",
+          "type": "tf",
+          "body": "La masse volumique peut se mesurer en kg/m3.",
+          "answer": true,
+          "explain": "C'est l'unité SI.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x3q6",
+          "type": "tf",
+          "body": "Un volume plus grand donne toujours une masse volumique plus grande.",
+          "answer": false,
+          "explain": "Elle dépend de la masse et du volume.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x3q7",
+          "type": "written",
+          "body": "Décrire comment trouver la masse volumique d'un petit caillou.",
+          "modelAnswer": "On mesure sa masse avec une balance et son volume par déplacement d'eau, puis on divise.",
+          "explain": "Masse et volume.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x3q8",
+          "type": "written",
+          "body": "Pourquoi un navire en acier flotte-t-il alors que l'acier est dense ?",
+          "modelAnswer": "Le navire est creux, donc sa masse volumique moyenne est inférieure à celle de l'eau.",
+          "explain": "Masse volumique moyenne.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-pf-x4-e555",
+      "lessonId": "eg-les-pf-x4",
+      "topicId": "eg-top-g11-pf-u4",
+      "subjectId": "eg-subj-g11-phys-fr",
+      "title": "اختبار: Chaleur et capacité thermique massique",
+      "questions": [
+        {
+          "id": "e555-pf-x4q1",
+          "type": "mcq",
+          "body": "La chaleur pour chauffer 2 kg d'eau (c = 4200) de 10 degrés est :",
+          "choices": [
+            "840 J",
+            "84000 J",
+            "42000 J",
+            "8400 J"
+          ],
+          "answer": 1,
+          "explain": "2 x 4200 x 10 = 84000.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x4q2",
+          "type": "mcq",
+          "body": "Dans Q = m c delta-T, la lettre c représente :",
+          "choices": [
+            "la capacité thermique massique",
+            "la vitesse de la lumière",
+            "la concentration",
+            "la charge"
+          ],
+          "answer": 0,
+          "explain": "c est la capacité thermique massique.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x4q3",
+          "type": "mcq",
+          "body": "L'unité SI de la chaleur est :",
+          "choices": [
+            "le kelvin",
+            "le joule",
+            "le newton",
+            "le watt"
+          ],
+          "answer": 1,
+          "explain": "L'énergie se mesure en joules.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x4q4",
+          "type": "mcq",
+          "body": "Si la masse double et la variation de température reste la même, la chaleur :",
+          "choices": [
+            "est divisée par deux",
+            "double",
+            "reste la même",
+            "devient nulle"
+          ],
+          "answer": 1,
+          "explain": "Q est proportionnelle à m.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x4q5",
+          "type": "tf",
+          "body": "L'eau a une grande capacité thermique massique.",
+          "answer": true,
+          "explain": "Elle demande beaucoup de chaleur.",
+          "difficulty": 1
+        },
+        {
+          "id": "e555-pf-x4q6",
+          "type": "tf",
+          "body": "La chaleur se mesure en kelvin.",
+          "answer": false,
+          "explain": "Le kelvin mesure la température.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x4q7",
+          "type": "written",
+          "body": "Calculer Q pour chauffer 0,5 kg d'eau de 20 degrés (c = 4200).",
+          "modelAnswer": "Q = 0,5 x 4200 x 20 = 42000 J.",
+          "explain": "On utilise Q = m c delta-T.",
+          "difficulty": 2
+        },
+        {
+          "id": "e555-pf-x4q8",
+          "type": "written",
+          "body": "Pourquoi l'eau de mer chauffe-t-elle plus lentement que le sable ?",
+          "modelAnswer": "L'eau a une plus grande capacité thermique massique, donc il lui faut plus de chaleur.",
+          "explain": "c plus grand.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

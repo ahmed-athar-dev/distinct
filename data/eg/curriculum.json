@@ -74603,6 +74603,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pn-x1",
+                      "title": "SI base units and unit conversion",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Physical quantities are measured in units. The SI system uses seven base units, including the metre (m) for length, the kilogram (kg) for mass and the second (s) for time. Prefixes change the size of a unit: kilo means 1000, centi means 1/100 and milli means 1/1000. To convert, multiply or divide by the right factor. For example, 2.5 km = 2.5 x 1000 = 2500 m, and 450 g = 0.45 kg.",
+                      "points": [
+                        "SI base units: metre, kilogram, second.",
+                        "Prefixes: kilo = 1000, milli = 1/1000.",
+                        "Convert by multiplying or dividing by the factor."
+                      ],
+                      "terms": [
+                        {
+                          "t": "SI",
+                          "d": "the international system of units"
+                        },
+                        {
+                          "t": "prefix",
+                          "d": "a word part that scales a unit"
+                        },
+                        {
+                          "t": "conversion",
+                          "d": "changing a value from one unit to another"
+                        }
+                      ],
+                      "examples": [
+                        "A race of 3 km is 3000 m long."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -74713,6 +74746,39 @@
                       ],
                       "examples": [
                         "A car accelerating from rest to 20 m/s in 8 s has a = 2.5 m/s^2 and covers s = (1/2) a t^2 = 80 m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pn-x2",
+                      "title": "Equations of motion with constant acceleration",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "When an object moves in a straight line with constant acceleration a, starting with speed u, its final speed after time t is v = u + at. Its displacement is s = ut + 1/2 at squared. Also v squared = u squared + 2as. For a car starting from rest (u = 0) with a = 2 m/s squared for 5 s, v = 0 + 2 x 5 = 10 m/s and s = 1/2 x 2 x 25 = 25 m.",
+                      "points": [
+                        "v = u + at.",
+                        "s = ut + 1/2 at squared.",
+                        "v squared = u squared + 2as."
+                      ],
+                      "terms": [
+                        {
+                          "t": "acceleration",
+                          "d": "rate of change of velocity"
+                        },
+                        {
+                          "t": "displacement",
+                          "d": "change in position in a given direction"
+                        },
+                        {
+                          "t": "initial speed",
+                          "d": "speed at the start, u"
+                        }
+                      ],
+                      "examples": [
+                        "A car at rest with a = 2 m/s squared reaches 10 m/s after 5 s."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -74833,6 +74899,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pn-x3",
+                      "title": "Density and how to measure it",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Density is the mass of a substance in a unit of volume: density = mass / volume. Its SI unit is kg/m cubed, and g/cm cubed is also used. For example, a block of mass 200 g and volume 50 cm cubed has density 4 g/cm cubed. An object floats in a liquid if its density is less than the density of the liquid. Water has a density of about 1 g/cm cubed.",
+                      "points": [
+                        "density = mass / volume.",
+                        "Units: kg/m cubed or g/cm cubed.",
+                        "Less dense than a liquid means it floats."
+                      ],
+                      "terms": [
+                        {
+                          "t": "density",
+                          "d": "mass per unit volume"
+                        },
+                        {
+                          "t": "volume",
+                          "d": "the space an object takes up"
+                        },
+                        {
+                          "t": "float",
+                          "d": "stay on the surface of a liquid"
+                        }
+                      ],
+                      "examples": [
+                        "A 200 g block of 50 cm cubed has density 4 g/cm cubed."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -74943,6 +75042,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pn-x4",
+                      "title": "Heat energy and specific heat capacity",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "The heat energy needed to change the temperature of a substance is Q = m c delta-T, where m is the mass, c is the specific heat capacity and delta-T is the change in temperature. The specific heat capacity of water is about 4200 J/(kg K). To heat 2 kg of water by 10 degrees, Q = 2 x 4200 x 10 = 84000 J. A substance with a high specific heat capacity needs more heat to change its temperature.",
+                      "points": [
+                        "Q = m c delta-T.",
+                        "Water has a high specific heat capacity.",
+                        "Unit of heat energy: joule."
+                      ],
+                      "terms": [
+                        {
+                          "t": "specific heat capacity",
+                          "d": "heat needed to raise 1 kg by 1 K"
+                        },
+                        {
+                          "t": "joule",
+                          "d": "unit of energy"
+                        },
+                        {
+                          "t": "temperature change",
+                          "d": "final minus initial temperature"
+                        }
+                      ],
+                      "examples": [
+                        "Heating 2 kg of water by 10 degrees needs 84000 J."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -75043,6 +75175,39 @@
                       ],
                       "examples": [
                         "After three half-lives, a sample keeps (1/2)^3 = 1/8 of its original radioactive nuclei."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pn-x5",
+                      "title": "Photons and the energy of light",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Light can behave as particles called photons. The energy of one photon is E = hf, where f is the frequency and h is Planck's constant. A higher frequency means more energy per photon, so violet light photons have more energy than red light photons. In the photoelectric effect, light of high enough frequency can eject electrons from a metal surface. Very bright light of too low a frequency does not eject electrons.",
+                      "points": [
+                        "A photon's energy is E = hf.",
+                        "Higher frequency means more energy.",
+                        "Photoelectric effect needs enough frequency."
+                      ],
+                      "terms": [
+                        {
+                          "t": "photon",
+                          "d": "a packet of light energy"
+                        },
+                        {
+                          "t": "frequency",
+                          "d": "number of waves per second"
+                        },
+                        {
+                          "t": "photoelectric effect",
+                          "d": "ejection of electrons by light"
+                        }
+                      ],
+                      "examples": [
+                        "Violet light has a higher frequency than red light, so its photons carry more energy."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -75167,6 +75332,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pf-x1",
+                      "title": "Unités de base du SI et conversions",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Les grandeurs physiques se mesurent avec des unités. Le système international (SI) a sept unités de base, dont le mètre (m) pour la longueur, le kilogramme (kg) pour la masse et la seconde (s) pour le temps. Les préfixes changent la taille d'une unité : kilo vaut 1000, centi vaut 1/100 et milli vaut 1/1000. Pour convertir, on multiplie ou on divise par le bon facteur. Exemple : 2,5 km = 2,5 x 1000 = 2500 m et 450 g = 0,45 kg.",
+                      "points": [
+                        "Unités de base : mètre, kilogramme, seconde.",
+                        "Préfixes : kilo = 1000, milli = 1/1000.",
+                        "On convertit en multipliant ou en divisant."
+                      ],
+                      "terms": [
+                        {
+                          "t": "SI",
+                          "d": "système international d'unités"
+                        },
+                        {
+                          "t": "préfixe",
+                          "d": "partie de mot qui change l'échelle d'une unité"
+                        },
+                        {
+                          "t": "conversion",
+                          "d": "passage d'une unité à une autre"
+                        }
+                      ],
+                      "examples": [
+                        "Une course de 3 km mesure 3000 m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -75277,6 +75475,39 @@
                       ],
                       "examples": [
                         "Une voiture accelerant du repos a 20 m/s en 8 s a a = 2.5 m/s^2 et parcourt s = (1/2) a t^2 = 80 m."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pf-x2",
+                      "title": "Équations du mouvement à accélération constante",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "Quand un objet se déplace en ligne droite avec une accélération constante a, partant de la vitesse u, sa vitesse après un temps t est v = u + at. Son déplacement est s = ut + 1/2 at au carré. On a aussi v au carré = u au carré + 2as. Pour une voiture partant du repos (u = 0) avec a = 2 m/s2 pendant 5 s : v = 10 m/s et s = 1/2 x 2 x 25 = 25 m.",
+                      "points": [
+                        "v = u + at.",
+                        "s = ut + 1/2 at au carré.",
+                        "v au carré = u au carré + 2as."
+                      ],
+                      "terms": [
+                        {
+                          "t": "accélération",
+                          "d": "variation de la vitesse par seconde"
+                        },
+                        {
+                          "t": "déplacement",
+                          "d": "variation de position dans une direction"
+                        },
+                        {
+                          "t": "vitesse initiale",
+                          "d": "vitesse au départ, u"
+                        }
+                      ],
+                      "examples": [
+                        "Une voiture au repos avec a = 2 m/s2 atteint 10 m/s après 5 s."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
@@ -75397,6 +75628,39 @@
                       "refs": [
                         "res-eg-moe-library"
                       ]
+                    },
+                    {
+                      "id": "eg-les-pf-x3",
+                      "title": "La masse volumique et sa mesure",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La masse volumique est la masse d'une substance par unité de volume : masse volumique = masse / volume. Son unité SI est le kg/m3, et on utilise aussi le g/cm3. Exemple : un bloc de 200 g et de 50 cm3 a une masse volumique de 4 g/cm3. Un objet flotte dans un liquide si sa masse volumique est inférieure à celle du liquide. L'eau a une masse volumique d'environ 1 g/cm3.",
+                      "points": [
+                        "masse volumique = masse / volume.",
+                        "Unités : kg/m3 ou g/cm3.",
+                        "Moins dense qu'un liquide : il flotte."
+                      ],
+                      "terms": [
+                        {
+                          "t": "masse volumique",
+                          "d": "masse par unité de volume"
+                        },
+                        {
+                          "t": "volume",
+                          "d": "espace occupé par un objet"
+                        },
+                        {
+                          "t": "flotter",
+                          "d": "rester à la surface d'un liquide"
+                        }
+                      ],
+                      "examples": [
+                        "Un bloc de 200 g et 50 cm3 a une masse volumique de 4 g/cm3."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
                     }
                   ]
                 },
@@ -75502,6 +75766,39 @@
                       ],
                       "examples": [
                         "Chauffer 2 kg d'eau de 50 degres demande Q = 2 x 4200 x 50 = 420 kJ, avant toute ebullition."
+                      ],
+                      "reviewStatus": "original-intro",
+                      "refs": [
+                        "res-eg-moe-library"
+                      ]
+                    },
+                    {
+                      "id": "eg-les-pf-x4",
+                      "title": "Chaleur et capacité thermique massique",
+                      "minutes": 40,
+                      "requires": [],
+                      "summary": "La chaleur nécessaire pour changer la température d'une substance est Q = m c delta-T, où m est la masse, c la capacité thermique massique et delta-T la variation de température. Pour l'eau, c vaut environ 4200 J/(kg K). Pour chauffer 2 kg d'eau de 10 degrés : Q = 2 x 4200 x 10 = 84000 J. Une substance à grande capacité thermique massique demande plus de chaleur pour changer de température.",
+                      "points": [
+                        "Q = m c delta-T.",
+                        "L'eau a une grande capacité thermique massique.",
+                        "Unité de chaleur : le joule."
+                      ],
+                      "terms": [
+                        {
+                          "t": "capacité thermique massique",
+                          "d": "chaleur pour chauffer 1 kg de 1 K"
+                        },
+                        {
+                          "t": "joule",
+                          "d": "unité d'énergie"
+                        },
+                        {
+                          "t": "variation de température",
+                          "d": "température finale moins initiale"
+                        }
+                      ],
+                      "examples": [
+                        "Chauffer 2 kg d'eau de 10 degrés demande 84000 J."
                       ],
                       "reviewStatus": "original-intro",
                       "refs": [
