@@ -792379,6 +792379,1610 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-les-bt-op",
+      "lessonId": "les-bt-op",
+      "topicId": "top-btx07-1",
+      "subjectId": "subj-it-bitwx",
+      "title": "تدريب: AND وOR وXOR على الأعداد",
+      "questions": [
+        {
+          "id": "qb1307a01",
+          "type": "mcq",
+          "body": "ناتج 12 & 10 (العملية AND على البتات):",
+          "choices": [
+            "8",
+            "22",
+            "14",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "12 = 1100 و10 = 1010 فالناتج 1000 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a02",
+          "type": "mcq",
+          "body": "ناتج 5 | 3 (العملية OR على البتات):",
+          "choices": [
+            "1",
+            "7",
+            "6",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "5 = 0101 و3 = 0011 فالناتج 0111 = 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a03",
+          "type": "mcq",
+          "body": "ناتج 9 ^ 6 (العملية XOR على البتات):",
+          "choices": [
+            "16",
+            "0",
+            "15",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "9 = 1001 و6 = 0110 فالناتج 1111 = 15.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a04",
+          "type": "mcq",
+          "body": "ناتج 14 & 7 (العملية AND على البتات):",
+          "choices": [
+            "9",
+            "15",
+            "21",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "14 = 1110 و7 = 0111 فالناتج 0110 = 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a05",
+          "type": "mcq",
+          "body": "ناتج 8 | 8 (العملية OR على البتات):",
+          "choices": [
+            "8",
+            "9",
+            "0",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "8 = 1000 و8 = 1000 فالناتج 1000 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a06",
+          "type": "mcq",
+          "body": "ناتج 13 ^ 4 (العملية XOR على البتات):",
+          "choices": [
+            "4",
+            "9",
+            "17",
+            "13"
+          ],
+          "answer": 1,
+          "explain": "13 = 1101 و4 = 0100 فالناتج 1001 = 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a07",
+          "type": "mcq",
+          "body": "عدد البتات الواحدة في 6 & 3:",
+          "choices": [
+            "0",
+            "2",
+            "1",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "0110 & 0011 = 0010.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a08",
+          "type": "mcq",
+          "body": "عدد البتات الواحدة في 10 & 5:",
+          "choices": [
+            "3",
+            "2",
+            "1",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "1010 & 0101 = 0000.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a09",
+          "type": "mcq",
+          "body": "x = 7. ناتج x & 1:",
+          "choices": [
+            "1",
+            "0",
+            "7",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "أقل بت في 7 هو 1، وهو 1 للأعداد الفردية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a10",
+          "type": "mcq",
+          "body": "x = 12. ناتج x & 1:",
+          "choices": [
+            "1",
+            "0",
+            "2",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "أقل بت في 12 هو 0، وهو 1 للأعداد الفردية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a11",
+          "type": "mcq",
+          "body": "x = 9. ناتج x & 1:",
+          "choices": [
+            "0",
+            "9",
+            "1",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "أقل بت في 9 هو 1، وهو 1 للأعداد الفردية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a12",
+          "type": "mcq",
+          "body": "ناتج 5 ^ 5:",
+          "choices": [
+            "1",
+            "5",
+            "10",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "XOR لقيمتين متطابقتين يعطي صفراً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a13",
+          "type": "mcq",
+          "body": "ناتج x | 0 لأي x:",
+          "choices": [
+            "x",
+            "1",
+            "-x",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "OR مع صفر لا يغير.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a14",
+          "type": "mcq",
+          "body": "ناتج x & 0 لأي x:",
+          "choices": [
+            "x",
+            "0",
+            "1",
+            "-x"
+          ],
+          "answer": 1,
+          "explain": "AND مع صفر يعطي صفراً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a15",
+          "type": "mcq",
+          "body": "أي عملية تعطي 1 عندما يختلف البتان فقط؟",
+          "choices": [
+            "NOT",
+            "AND",
+            "XOR",
+            "OR"
+          ],
+          "answer": 2,
+          "explain": "التفسير: تعريف XOR.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307a16",
+          "type": "tf",
+          "body": "1 AND 1 = 1.",
+          "answer": true,
+          "explain": "AND تحتاج الاثنين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307a17",
+          "type": "tf",
+          "body": "1 OR 0 = 0.",
+          "answer": false,
+          "explain": "OR تكفيها حالة واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307a18",
+          "type": "tf",
+          "body": "0 XOR 1 = 1.",
+          "answer": true,
+          "explain": "التفسير: البتان مختلفان.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307a19",
+          "type": "tf",
+          "body": "إذا كان x & 1 == 0 فإن x فردي.",
+          "answer": false,
+          "explain": "التفسير: زوجي.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a20",
+          "type": "tf",
+          "body": "AND تستعمل لإخفاء بتات غير مرغوبة (قناع).",
+          "answer": true,
+          "explain": "التفسير: نضرب بـ 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a21",
+          "type": "tf",
+          "body": "x ^ x تساوي x.",
+          "answer": false,
+          "explain": "التفسير: تساوي 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307a22",
+          "type": "written",
+          "body": "احسب 12 & 10 بالتفصيل.",
+          "modelAnswer": "12 = 1100 و10 = 1010 فالنتيجة بت بت 1000 = 8 (أرقام افتراضية توضيحية).",
+          "explain": "نطبق AND على كل بت.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1307a23",
+          "type": "written",
+          "body": "احسب 5 | 3 و5 ^ 3.",
+          "modelAnswer": "5 = 101 و3 = 011: OR = 111 = 7 وXOR = 110 = 6 (أرقام افتراضية توضيحية).",
+          "explain": "نطبق كل عملية بتاً بتاً.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1307a24",
+          "type": "written",
+          "body": "كيف نعرف أن عدداً زوجي باستعمال AND؟",
+          "modelAnswer": "نحسب x & 1: إذا كانت 0 فأقل بت صفر والعدد زوجي، وإذا كانت 1 فهو فردي.",
+          "explain": "التفسير: أقل بت.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-bt-sh",
+      "lessonId": "les-bt-sh",
+      "topicId": "top-btx07-1",
+      "subjectId": "subj-it-bitwx",
+      "title": "تدريب: الإزاحة والأقنعة",
+      "questions": [
+        {
+          "id": "qb1307b01",
+          "type": "mcq",
+          "body": "ناتج 3 << 2:",
+          "choices": [
+            "12",
+            "6",
+            "24",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "الإزاحة لليسار 2 تضرب في 2^2: 3×4 = 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b02",
+          "type": "mcq",
+          "body": "ناتج 5 << 3:",
+          "choices": [
+            "8",
+            "40",
+            "15",
+            "80"
+          ],
+          "answer": 1,
+          "explain": "الإزاحة لليسار 3 تضرب في 2^3: 5×8 = 40.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b03",
+          "type": "mcq",
+          "body": "ناتج 1 << 4:",
+          "choices": [
+            "32",
+            "4",
+            "16",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "الإزاحة لليسار 4 تضرب في 2^4: 1×16 = 16.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b04",
+          "type": "mcq",
+          "body": "ناتج 7 << 1:",
+          "choices": [
+            "28",
+            "7",
+            "8",
+            "14"
+          ],
+          "answer": 3,
+          "explain": "الإزاحة لليسار 1 تضرب في 2^1: 7×2 = 14.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b05",
+          "type": "mcq",
+          "body": "ناتج 2 << 5:",
+          "choices": [
+            "64",
+            "128",
+            "7",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "الإزاحة لليسار 5 تضرب في 2^5: 2×32 = 64.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b06",
+          "type": "mcq",
+          "body": "ناتج 9 << 2:",
+          "choices": [
+            "18",
+            "36",
+            "72",
+            "11"
+          ],
+          "answer": 1,
+          "explain": "الإزاحة لليسار 2 تضرب في 2^2: 9×4 = 36.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b07",
+          "type": "mcq",
+          "body": "ناتج 20 >> 2:",
+          "choices": [
+            "10",
+            "18",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "قسمة صحيحة على 2^2 = 4: 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b08",
+          "type": "mcq",
+          "body": "ناتج 64 >> 3:",
+          "choices": [
+            "16",
+            "9",
+            "61",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "قسمة صحيحة على 2^3 = 8: 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b09",
+          "type": "mcq",
+          "body": "ناتج 37 >> 1:",
+          "choices": [
+            "18",
+            "37",
+            "36",
+            "19"
+          ],
+          "answer": 0,
+          "explain": "قسمة صحيحة على 2^1 = 2: 18.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b10",
+          "type": "mcq",
+          "body": "ناتج 100 >> 4:",
+          "choices": [
+            "20",
+            "6",
+            "7",
+            "96"
+          ],
+          "answer": 1,
+          "explain": "قسمة صحيحة على 2^4 = 16: 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b11",
+          "type": "mcq",
+          "body": "قيمة 1 << 3:",
+          "choices": [
+            "6",
+            "3",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "التفسير: 2^3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307b12",
+          "type": "mcq",
+          "body": "قيمة 1 << 5:",
+          "choices": [
+            "10",
+            "5",
+            "33",
+            "32"
+          ],
+          "answer": 3,
+          "explain": "التفسير: 2^5.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307b13",
+          "type": "mcq",
+          "body": "لضبط البت رقم 3 في x نستعمل:",
+          "choices": [
+            "x | (1 << 3)",
+            "x ^ 3",
+            "x & (1 << 3)",
+            "x >> 3"
+          ],
+          "answer": 0,
+          "explain": "OR مع قناع البت.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1307b14",
+          "type": "mcq",
+          "body": "لاختبار هل البت رقم 2 مضبوط في x:",
+          "choices": [
+            "x << 2",
+            "x & (1 << 2)",
+            "x | (1 << 2)",
+            "x >> 2 + 1"
+          ],
+          "answer": 1,
+          "explain": "التفسير: AND مع القناع.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1307b15",
+          "type": "mcq",
+          "body": "x << 1 تعادل:",
+          "choices": [
+            "x ÷ 2",
+            "x²",
+            "x × 2",
+            "x + 1"
+          ],
+          "answer": 2,
+          "explain": "التفسير: إزاحة لليسار.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307b16",
+          "type": "tf",
+          "body": "الإزاحة لليسار بمقدار 1 تضاعف العدد.",
+          "answer": true,
+          "explain": "التفسير: × 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307b17",
+          "type": "tf",
+          "body": "الإزاحة لليمين بمقدار 1 تضاعف العدد.",
+          "answer": false,
+          "explain": "التفسير: تنصفه.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1307b18",
+          "type": "tf",
+          "body": "1 << 0 تساوي 1.",
+          "answer": true,
+          "explain": "التفسير: 2^0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b19",
+          "type": "tf",
+          "body": "x >> 1 تعطي x/2 بالقسمة الصحيحة.",
+          "answer": true,
+          "explain": "التفسير: تحذف أقل بت.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b20",
+          "type": "tf",
+          "body": "الإزاحة أبطأ دائماً من الضرب.",
+          "answer": false,
+          "explain": "عادة أسرع أو مكافئة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1307b21",
+          "type": "tf",
+          "body": "7 >> 1 تساوي 4.",
+          "answer": false,
+          "explain": "التفسير: تساوي 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1307b22",
+          "type": "written",
+          "body": "احسب 5 << 3 و40 >> 2.",
+          "modelAnswer": "5 × 8 = 40 و40 ÷ 4 = 10 (أرقام افتراضية توضيحية).",
+          "explain": "نضرب أو نقسم على 2^k.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1307b23",
+          "type": "written",
+          "body": "اكتب تعبيراً لضبط البت 1 في x = 4 وجد الناتج.",
+          "modelAnswer": "x | (1 << 1) = 4 | 2 = 6 (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: OR مع قناع.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1307b24",
+          "type": "written",
+          "body": "لماذا تعمل الإزاحة كالضرب في 2؟",
+          "modelAnswer": "لأن كل بت في النظام الثنائي يمثل قوة للعدد 2، وإزاحته خانة لليسار ترفعه إلى القوة التالية فيتضاعف العدد.",
+          "explain": "التفسير: النظام الثنائي.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-py-thm",
+      "lessonId": "les-py-thm",
+      "topicId": "top-pyx08-1",
+      "subjectId": "subj-unib-pytx",
+      "title": "تدريب: نظرية فيثاغورس في المثلث القائم",
+      "questions": [
+        {
+          "id": "qb1308a01",
+          "type": "mcq",
+          "body": "مثلث قائم ضلعاه 3 و4. الوتر:",
+          "choices": [
+            "5",
+            "4",
+            "7",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "√(3²+4²) = √25 = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a02",
+          "type": "mcq",
+          "body": "مثلث قائم ضلعاه 5 و12. الوتر:",
+          "choices": [
+            "17",
+            "13",
+            "14",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "√(5²+12²) = √169 = 13.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a03",
+          "type": "mcq",
+          "body": "مثلث قائم ضلعاه 8 و15. الوتر:",
+          "choices": [
+            "16",
+            "23",
+            "17",
+            "18"
+          ],
+          "answer": 2,
+          "explain": "√(8²+15²) = √289 = 17.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a04",
+          "type": "mcq",
+          "body": "مثلث قائم ضلعاه 6 و8. الوتر:",
+          "choices": [
+            "9",
+            "14",
+            "11",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "√(6²+8²) = √100 = 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a05",
+          "type": "mcq",
+          "body": "مثلث قائم ضلعاه 7 و24. الوتر:",
+          "choices": [
+            "25",
+            "26",
+            "24",
+            "31"
+          ],
+          "answer": 0,
+          "explain": "√(7²+24²) = √625 = 25.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a06",
+          "type": "mcq",
+          "body": "مثلث قائم ضلعاه 9 و12. الوتر:",
+          "choices": [
+            "16",
+            "15",
+            "21",
+            "14"
+          ],
+          "answer": 1,
+          "explain": "√(9²+12²) = √225 = 15.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a07",
+          "type": "mcq",
+          "body": "مثلث قائم وتره 13 وأحد ضلعيه 5. الضلع الآخر:",
+          "choices": [
+            "11",
+            "13",
+            "12",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "√(13²−5²) = √144 = 12.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308a08",
+          "type": "mcq",
+          "body": "مثلث قائم وتره 25 وأحد ضلعيه 7. الضلع الآخر:",
+          "choices": [
+            "18",
+            "25",
+            "23",
+            "24"
+          ],
+          "answer": 3,
+          "explain": "√(25²−7²) = √576 = 24.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308a09",
+          "type": "mcq",
+          "body": "مثلث قائم وتره 10 وأحد ضلعيه 6. الضلع الآخر:",
+          "choices": [
+            "8",
+            "7",
+            "4",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "√(10²−6²) = √64 = 8.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308a10",
+          "type": "mcq",
+          "body": "مثلث قائم وتره 17 وأحد ضلعيه 8. الضلع الآخر:",
+          "choices": [
+            "14",
+            "15",
+            "16",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "√(17²−8²) = √225 = 15.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308a11",
+          "type": "mcq",
+          "body": "الأضلاع 6 و8 و10. هل هو مثلث قائم؟",
+          "choices": [
+            "لا يمكن",
+            "لا",
+            "نعم",
+            "فقط إن كان متساوي الساقين"
+          ],
+          "answer": 2,
+          "explain": "6²+8²=100 و10²=100.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a12",
+          "type": "mcq",
+          "body": "الأضلاع 5 و7 و9. هل هو مثلث قائم؟",
+          "choices": [
+            "نعم",
+            "لا يمكن",
+            "فقط إن كان متساوي الساقين",
+            "لا"
+          ],
+          "answer": 3,
+          "explain": "5²+7²=74 و9²=81.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a13",
+          "type": "mcq",
+          "body": "الأضلاع 9 و12 و15. هل هو مثلث قائم؟",
+          "choices": [
+            "نعم",
+            "لا يمكن",
+            "لا",
+            "فقط إن كان متساوي الساقين"
+          ],
+          "answer": 0,
+          "explain": "9²+12²=225 و15²=225.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a14",
+          "type": "mcq",
+          "body": "في المثلث القائم الوتر هو:",
+          "choices": [
+            "الضلع المجاور",
+            "الضلع المقابل للزاوية القائمة",
+            "أقصر ضلع",
+            "أي ضلع"
+          ],
+          "answer": 1,
+          "explain": "التفسير: أطول ضلع.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1308a15",
+          "type": "tf",
+          "body": "نظرية فيثاغورس تصلح لكل المثلثات.",
+          "answer": false,
+          "explain": "التفسير: للقائم فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1308a16",
+          "type": "tf",
+          "body": "a² + b² = c² حيث c الوتر.",
+          "answer": true,
+          "explain": "التفسير: الصيغة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1308a17",
+          "type": "tf",
+          "body": "الوتر دائماً أقصر من كل ضلع.",
+          "answer": false,
+          "explain": "التفسير: هو الأطول.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1308a18",
+          "type": "tf",
+          "body": "(3,4,5) ثلاثية فيثاغورية.",
+          "answer": true,
+          "explain": "التفسير: 9+16=25.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a19",
+          "type": "tf",
+          "body": "إذا ضربنا ضلعي ثلاثية فيثاغورية في 2 تبقى ثلاثية.",
+          "answer": true,
+          "explain": "التفسير: (6,8,10).",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308a20",
+          "type": "tf",
+          "body": "الوتر يساوي مجموع الضلعين.",
+          "answer": false,
+          "explain": "لا، بل جذر مجموع المربعين.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308a21",
+          "type": "written",
+          "body": "جد وتر مثلث ضلعاه 9 و12.",
+          "modelAnswer": "81 + 144 = 225 والجذر 15 (أرقام افتراضية توضيحية).",
+          "explain": "نربع ونجمع ثم نجذر.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308a22",
+          "type": "written",
+          "body": "تحقق هل 5 و12 و13 تشكل مثلثاً قائماً.",
+          "modelAnswer": "25 + 144 = 169 = 13² فنعم (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نختبر المربعات.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308a23",
+          "type": "written",
+          "body": "لماذا لا يكفي جمع الضلعين لإيجاد الوتر؟",
+          "modelAnswer": "لأن الوتر مائل وأقصر من مجموع الضلعين، والعلاقة بين مربعاتها فقط: c² = a² + b².",
+          "explain": "العلاقة بالمربعات.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-py-dist",
+      "lessonId": "les-py-dist",
+      "topicId": "top-pyx08-1",
+      "subjectId": "subj-unib-pytx",
+      "title": "تدريب: المسافة بين نقطتين ومنتصف القطعة",
+      "questions": [
+        {
+          "id": "qb1308b01",
+          "type": "mcq",
+          "body": "المسافة بين (0,0) و(3,4):",
+          "choices": [
+            "5",
+            "7",
+            "6",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "Δx = 3 وΔy = 4 فالمسافة √(9+16) = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b02",
+          "type": "mcq",
+          "body": "المسافة بين (1,2) و(4,6):",
+          "choices": [
+            "6",
+            "5",
+            "4",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "Δx = 3 وΔy = 4 فالمسافة √(9+16) = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b03",
+          "type": "mcq",
+          "body": "المسافة بين (-1,-1) و(2,3):",
+          "choices": [
+            "4",
+            "6",
+            "5",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "Δx = 3 وΔy = 4 فالمسافة √(9+16) = 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b04",
+          "type": "mcq",
+          "body": "المسافة بين (2,3) و(8,11):",
+          "choices": [
+            "14",
+            "9",
+            "11",
+            "10"
+          ],
+          "answer": 3,
+          "explain": "Δx = 6 وΔy = 8 فالمسافة √(36+64) = 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b05",
+          "type": "mcq",
+          "body": "المسافة بين (0,0) و(5,12):",
+          "choices": [
+            "13",
+            "17",
+            "12",
+            "14"
+          ],
+          "answer": 0,
+          "explain": "Δx = 5 وΔy = 12 فالمسافة √(25+144) = 13.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b06",
+          "type": "mcq",
+          "body": "المسافة بين (-3,1) و(2,13):",
+          "choices": [
+            "14",
+            "13",
+            "17",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "Δx = 5 وΔy = 12 فالمسافة √(25+144) = 13.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b07",
+          "type": "mcq",
+          "body": "منتصف القطعة بين (0,0) و(6,8):",
+          "choices": [
+            "(4,4)",
+            "(3,5)",
+            "(3,4)",
+            "(6,8)"
+          ],
+          "answer": 2,
+          "explain": "المتوسط لكل إحداثي.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b08",
+          "type": "mcq",
+          "body": "منتصف القطعة بين (2,4) و(8,10):",
+          "choices": [
+            "(6,6)",
+            "(6,7)",
+            "(10,14)",
+            "(5,7)"
+          ],
+          "answer": 3,
+          "explain": "المتوسط لكل إحداثي.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b09",
+          "type": "mcq",
+          "body": "منتصف القطعة بين (-2,0) و(4,6):",
+          "choices": [
+            "(1,3)",
+            "(6,6)",
+            "(2,3)",
+            "(2,6)"
+          ],
+          "answer": 0,
+          "explain": "المتوسط لكل إحداثي.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b10",
+          "type": "mcq",
+          "body": "مسافة (0,0) إلى (0,7):",
+          "choices": [
+            "0",
+            "7",
+            "49",
+            "14"
+          ],
+          "answer": 1,
+          "explain": "التفسير: فرق رأسي فقط.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1308b11",
+          "type": "mcq",
+          "body": "صيغة المسافة هي:",
+          "choices": [
+            "√(Δx + Δy)",
+            "Δx + Δy",
+            "√(Δx² + Δy²)",
+            "Δx × Δy"
+          ],
+          "answer": 2,
+          "explain": "التفسير: فيثاغورس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b12",
+          "type": "mcq",
+          "body": "محيط مثلث رؤوسه (0,0) و(3,0) و(0,4):",
+          "choices": [
+            "5",
+            "24",
+            "7",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "التفسير: 3 + 4 + 5.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308b13",
+          "type": "tf",
+          "body": "المسافة لا تعتمد على ترتيب النقطتين.",
+          "answer": true,
+          "explain": "التربيع يلغي الإشارة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1308b14",
+          "type": "tf",
+          "body": "منتصف (2,4) و(6,8) هو (4,6).",
+          "answer": true,
+          "explain": "التفسير: المتوسط.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1308b15",
+          "type": "tf",
+          "body": "المسافة قد تكون سالبة.",
+          "answer": false,
+          "explain": "التفسير: موجبة أو صفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1308b16",
+          "type": "tf",
+          "body": "نقطتان متطابقتان مسافتهما صفر.",
+          "answer": true,
+          "explain": "التفسير: Δx=Δy=0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1308b17",
+          "type": "tf",
+          "body": "المسافة بين (1,1) و(4,5) تساوي 7.",
+          "answer": false,
+          "explain": "التفسير: تساوي 5.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308b18",
+          "type": "written",
+          "body": "احسب المسافة بين (1,2) و(4,6).",
+          "modelAnswer": "Δx=3 وΔy=4 فالمسافة 5 (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نطبق الصيغة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308b19",
+          "type": "written",
+          "body": "جد منتصف القطعة بين (−2,4) و(6,10).",
+          "modelAnswer": "((−2+6)/2, (4+10)/2) = (2,7) (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نحسب المتوسطين.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1308b20",
+          "type": "written",
+          "body": "اشرح كيف تتصل صيغة المسافة بنظرية فيثاغورس.",
+          "modelAnswer": "نرسم مثلثاً قائماً ضلعاه Δx وΔy ووتره هو المسافة بين النقطتين، فالمسافة = √(Δx²+Δy²).",
+          "explain": "التفسير: الفرقان ضلعان.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-sk-stack",
+      "lessonId": "les-sk-stack",
+      "topicId": "top-stx09-1",
+      "subjectId": "subj-it-stkx",
+      "title": "تدريب: المكدس LIFO وعمليات push وpop",
+      "questions": [
+        {
+          "id": "qb1309a01",
+          "type": "mcq",
+          "body": "مكدس فارغ ثم: push(1)، push(2)، push(3)، pop(). القيمة العليا الآن:",
+          "choices": [
+            "2",
+            "0",
+            "3",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "المكدس بعد التنفيذ [1, 2] وقمته 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a02",
+          "type": "mcq",
+          "body": "المكدس نفسه (push(1)، push(2)، push(3)، pop()). عدد العناصر:",
+          "choices": [
+            "3",
+            "2",
+            "4",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "الدفع 3 والسحب 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a03",
+          "type": "mcq",
+          "body": "مكدس فارغ ثم: push(5)، pop()، push(6)، push(7)، pop(). القيمة العليا الآن:",
+          "choices": [
+            "7",
+            "1",
+            "6",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "المكدس بعد التنفيذ [6] وقمته 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a04",
+          "type": "mcq",
+          "body": "المكدس نفسه (push(5)، pop()، push(6)، push(7)، pop()). عدد العناصر:",
+          "choices": [
+            "0",
+            "2",
+            "5",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "الدفع 3 والسحب 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a05",
+          "type": "mcq",
+          "body": "مكدس فارغ ثم: push(4)، push(8)، pop()، push(9)، pop()، push(6). القيمة العليا الآن:",
+          "choices": [
+            "6",
+            "8",
+            "4",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "المكدس بعد التنفيذ [4, 6] وقمته 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a06",
+          "type": "mcq",
+          "body": "المكدس نفسه (push(4)، push(8)، pop()، push(9)، pop()، push(6)). عدد العناصر:",
+          "choices": [
+            "6",
+            "2",
+            "1",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "الدفع 4 والسحب 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a07",
+          "type": "mcq",
+          "body": "مكدس فارغ ثم: push(1)، push(2)، pop()، push(3)، push(4)، pop()، push(5). القيمة العليا الآن:",
+          "choices": [
+            "2",
+            "1",
+            "5",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "المكدس بعد التنفيذ [1, 3, 5] وقمته 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a08",
+          "type": "mcq",
+          "body": "المكدس نفسه (push(1)، push(2)، pop()، push(3)، push(4)، pop()، push(5)). عدد العناصر:",
+          "choices": [
+            "2",
+            "7",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "الدفع 5 والسحب 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a09",
+          "type": "mcq",
+          "body": "مكدس فارغ ثم: push(2)، push(3)، pop()، push(4)، push(5)، push(6)، pop()، pop(). القيمة العليا الآن:",
+          "choices": [
+            "4",
+            "5",
+            "2",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "المكدس بعد التنفيذ [2, 4] وقمته 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a10",
+          "type": "mcq",
+          "body": "المكدس نفسه (push(2)، push(3)، pop()، push(4)، push(5)، push(6)، pop()، pop()). عدد العناصر:",
+          "choices": [
+            "1",
+            "2",
+            "8",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "الدفع 5 والسحب 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a11",
+          "type": "mcq",
+          "body": "المكدس يتبع قاعدة:",
+          "choices": [
+            "عشوائي",
+            "ترتيب أبجدي",
+            "LIFO آخر داخل أول خارج",
+            "FIFO"
+          ],
+          "answer": 2,
+          "explain": "الأخير يخرج أولاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1309a12",
+          "type": "mcq",
+          "body": "تعليمة pop على مكدس فارغ تسبب:",
+          "choices": [
+            "تعيد None دائماً",
+            "تضيف عنصراً",
+            "تعيد 0",
+            "خطأ"
+          ],
+          "answer": 3,
+          "explain": "التفسير: لا عنصر للسحب.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a13",
+          "type": "tf",
+          "body": "المكدس مثل كومة أطباق: نأخذ الأخير الذي وضع.",
+          "answer": true,
+          "explain": "التفسير: LIFO.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1309a14",
+          "type": "tf",
+          "body": "push تضيف عنصراً في أسفل المكدس.",
+          "answer": false,
+          "explain": "التفسير: في الأعلى.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1309a15",
+          "type": "tf",
+          "body": "زر التراجع (Undo) يشبه مكدساً.",
+          "answer": true,
+          "explain": "آخر تغيير يتراجع أولاً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a16",
+          "type": "tf",
+          "body": "peek تزيل العنصر العلوي.",
+          "answer": false,
+          "explain": "التفسير: تقرأ فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a17",
+          "type": "tf",
+          "body": "بعد push(3) ثم pop() يعود المكدس إلى حاله السابق.",
+          "answer": true,
+          "explain": "التفسير: يزال ما أضيف.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309a18",
+          "type": "tf",
+          "body": "pop تعيد العنصر الأول الذي أضيف.",
+          "answer": false,
+          "explain": "التفسير: العلوي الأخير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1309a19",
+          "type": "written",
+          "body": "تتبع: push(1), push(2), pop(), push(3). ما محتوى المكدس؟",
+          "modelAnswer": "بعد push(1),push(2): [1,2]؛ pop تزيل 2 فـ [1]؛ push(3) فـ [1,3] وقمته 3 (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نتتبع كل خطوة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1309a20",
+          "type": "written",
+          "body": "اذكر مثالاً من الحياة على المكدس.",
+          "modelAnswer": "كومة الأطباق: يؤخذ الطبق العلوي أولاً، أو زر الرجوع في المتصفح الذي يعيد آخر صفحة زرتها.",
+          "explain": "التفسير: أمثلة LIFO.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1309a21",
+          "type": "written",
+          "body": "ما الفرق بين pop وpeek؟",
+          "modelAnswer": "pop تزيل العنصر العلوي وتعيده، وpeek تعيده دون إزالته.",
+          "explain": "قراءة مقابل إزالة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-sk-queue",
+      "lessonId": "les-sk-queue",
+      "topicId": "top-stx09-1",
+      "subjectId": "subj-it-stkx",
+      "title": "تدريب: الطابور FIFO وعمليات enqueue وdequeue",
+      "questions": [
+        {
+          "id": "qb1309b01",
+          "type": "mcq",
+          "body": "طابور فارغ ثم: enqueue(1)، enqueue(2)، enqueue(3)، dequeue(). أول عنصر في الطابور الآن:",
+          "choices": [
+            "2",
+            "0",
+            "3",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "الطابور [2, 3]، ومقدمته 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b02",
+          "type": "mcq",
+          "body": "الطابور نفسه (enqueue(1)، enqueue(2)، enqueue(3)، dequeue()). عدد العناصر:",
+          "choices": [
+            "3",
+            "2",
+            "1",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "الإضافة 3 والإزالة 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b03",
+          "type": "mcq",
+          "body": "طابور فارغ ثم: enqueue(5)، dequeue()، enqueue(6)، enqueue(7)، dequeue(). أول عنصر في الطابور الآن:",
+          "choices": [
+            "1",
+            "5",
+            "7",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "الطابور [7]، ومقدمته 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b04",
+          "type": "mcq",
+          "body": "الطابور نفسه (enqueue(5)، dequeue()، enqueue(6)، enqueue(7)، dequeue()). عدد العناصر:",
+          "choices": [
+            "0",
+            "5",
+            "2",
+            "1"
+          ],
+          "answer": 3,
+          "explain": "الإضافة 3 والإزالة 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b05",
+          "type": "mcq",
+          "body": "طابور فارغ ثم: enqueue(4)، enqueue(8)، dequeue()، enqueue(9)، dequeue()، enqueue(6). أول عنصر في الطابور الآن:",
+          "choices": [
+            "9",
+            "4",
+            "8",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "الطابور [9, 6]، ومقدمته 9.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b06",
+          "type": "mcq",
+          "body": "الطابور نفسه (enqueue(4)، enqueue(8)، dequeue()، enqueue(9)، dequeue()، enqueue(6)). عدد العناصر:",
+          "choices": [
+            "1",
+            "2",
+            "6",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "الإضافة 4 والإزالة 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b07",
+          "type": "mcq",
+          "body": "طابور فارغ ثم: enqueue(1)، enqueue(2)، dequeue()، enqueue(3)، enqueue(4)، dequeue()، enqueue(5). أول عنصر في الطابور الآن:",
+          "choices": [
+            "5",
+            "1",
+            "3",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "الطابور [3, 4, 5]، ومقدمته 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b08",
+          "type": "mcq",
+          "body": "الطابور نفسه (enqueue(1)، enqueue(2)، dequeue()، enqueue(3)، enqueue(4)، dequeue()، enqueue(5)). عدد العناصر:",
+          "choices": [
+            "7",
+            "4",
+            "2",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "الإضافة 5 والإزالة 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b09",
+          "type": "mcq",
+          "body": "طابور فارغ ثم: enqueue(2)، enqueue(3)، dequeue()، enqueue(4)، enqueue(5)، enqueue(6)، dequeue()، dequeue(). أول عنصر في الطابور الآن:",
+          "choices": [
+            "5",
+            "6",
+            "4",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "الطابور [5, 6]، ومقدمته 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b10",
+          "type": "mcq",
+          "body": "الطابور نفسه (enqueue(2)، enqueue(3)، dequeue()، enqueue(4)، enqueue(5)، enqueue(6)، dequeue()، dequeue()). عدد العناصر:",
+          "choices": [
+            "3",
+            "2",
+            "8",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "الإضافة 5 والإزالة 3.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b11",
+          "type": "mcq",
+          "body": "الطابور يتبع قاعدة:",
+          "choices": [
+            "LIFO",
+            "حسب الحجم",
+            "FIFO أول داخل أول خارج",
+            "عشوائي"
+          ],
+          "answer": 2,
+          "explain": "الأول يخرج أولاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1309b12",
+          "type": "mcq",
+          "body": "الذي يخدم أولاً في الطابور هو:",
+          "choices": [
+            "الأصغر",
+            "الأكبر",
+            "الأحدث",
+            "الأقدم دخولاً"
+          ],
+          "answer": 3,
+          "explain": "التفسير: FIFO.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1309b13",
+          "type": "mcq",
+          "body": "enqueue(7) ثم enqueue(8) ثم dequeue() تعيد:",
+          "choices": [
+            "7",
+            "8",
+            "15",
+            "لا شيء"
+          ],
+          "answer": 0,
+          "explain": "التفسير: الأول دخولاً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b14",
+          "type": "tf",
+          "body": "dequeue تزيل العنصر من مقدمة الطابور.",
+          "answer": true,
+          "explain": "التفسير: الأقدم.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1309b15",
+          "type": "tf",
+          "body": "الطابور مناسب لطباعة المستندات بالترتيب.",
+          "answer": true,
+          "explain": "التفسير: الأقدم أولاً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b16",
+          "type": "tf",
+          "body": "المكدس والطابور يعيدان العناصر بالترتيب نفسه.",
+          "answer": false,
+          "explain": "LIFO مقابل FIFO.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1309b17",
+          "type": "tf",
+          "body": "enqueue تضيف في مقدمة الطابور.",
+          "answer": false,
+          "explain": "التفسير: في نهايته.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b18",
+          "type": "tf",
+          "body": "إذا أضفنا 1 ثم 2 ثم 3 وأزلنا مرة فالمتبقي 2 ثم 3.",
+          "answer": true,
+          "explain": "التفسير: 1 خرج أولاً.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1309b19",
+          "type": "written",
+          "body": "تتبع: enqueue(1), enqueue(2), dequeue(), enqueue(3). ما محتوى الطابور؟",
+          "modelAnswer": "بعد الإضافتين [1,2]، dequeue تزيل 1 فـ [2]، ثم [2,3] ومقدمته 2 (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نتتبع كل خطوة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1309b20",
+          "type": "written",
+          "body": "قارن مكدساً وطابوراً بعد إضافة 1 ثم 2 ثم 3 وإزالة عنصر.",
+          "modelAnswer": "المكدس يزيل 3 ويبقى [1,2]، والطابور يزيل 1 ويبقى [2,3] (أرقام افتراضية توضيحية).",
+          "explain": "LIFO مقابل FIFO.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1309b21",
+          "type": "written",
+          "body": "اذكر مثالاً من الحياة على الطابور.",
+          "modelAnswer": "طابور الانتظار في المخبز: من وصل أولاً يخدم أولاً، أو مهام الطباعة المنتظرة.",
+          "explain": "التفسير: أمثلة FIFO.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
