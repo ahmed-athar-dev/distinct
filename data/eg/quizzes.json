@@ -461382,6 +461382,570 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "eg-q-prac-self-py-start",
+      "topicId": "eg-top-self-py-start",
+      "subjectId": "eg-subj-self-python",
+      "title": "تدريبات شاملة: أساسيات بايثون — الطباعة والمتغيرات والعمليات",
+      "questions": [
+        {
+          "id": "e596-self-py-startq1",
+          "type": "mcq",
+          "body": "أي سطر يطبع كلمة أهلا على الشاشة في بايثون؟",
+          "choices": [
+            "print('أهلا')",
+            "echo('أهلا')",
+            "write('أهلا')",
+            "طباعة('أهلا')"
+          ],
+          "answer": 0,
+          "explain": "الدالة print تعرض ما بين قوسيها على الشاشة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq2",
+          "type": "mcq",
+          "body": "أي رمز يبدأ به التعليق في بايثون؟",
+          "choices": [
+            "//",
+            "#",
+            ";",
+            "--"
+          ],
+          "answer": 1,
+          "explain": "أي سطر يبدأ بعلامة # تهمله بايثون وهو للقارئ فقط.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-startq3",
+          "type": "mcq",
+          "body": "ما نوع القيمة 7 في بايثون؟",
+          "choices": [
+            "bool",
+            "str",
+            "int",
+            "float"
+          ],
+          "answer": 2,
+          "explain": "العدد الصحيح نوعه int.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-startq4",
+          "type": "mcq",
+          "body": "ما نوع القيمة '7' في بايثون؟",
+          "choices": [
+            "int",
+            "bool",
+            "float",
+            "str"
+          ],
+          "answer": 3,
+          "explain": "القيمة بين علامتي تنصيص نص str حتى لو كانت أرقامًا.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-startq5",
+          "type": "mcq",
+          "body": "ما نوع القيمة True في بايثون؟",
+          "choices": [
+            "bool",
+            "str",
+            "int",
+            "float"
+          ],
+          "answer": 0,
+          "explain": "القيم المنطقية True وFalse نوعها bool.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq6",
+          "type": "mcq",
+          "body": "ناتج العملية 10 % 3 في بايثون هو:",
+          "choices": [
+            "0",
+            "1",
+            "3",
+            "3.33"
+          ],
+          "answer": 1,
+          "explain": "% تعطي باقي القسمة و10 تقسيم 3 فيه الباقي 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq7",
+          "type": "mcq",
+          "body": "ناتج العملية 2 ** 3 في بايثون هو:",
+          "choices": [
+            "6",
+            "9",
+            "8",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "** عملية الأس و2 أس 3 تساوي 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-startq8",
+          "type": "mcq",
+          "body": "ناتج العملية 9 // 2 في بايثون هو:",
+          "choices": [
+            "5",
+            "4.5",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "// قسمة صحيحة تحذف الجزء العشري.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-startq9",
+          "type": "mcq",
+          "body": "ناتج العملية 7 / 2 في بايثون هو:",
+          "choices": [
+            "3.5",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 0,
+          "explain": "القسمة بـ / تعطي عددًا عشريًا دائمًا.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-startq10",
+          "type": "mcq",
+          "body": "ناتج 'بايث' + 'ون' في بايثون هو:",
+          "choices": [
+            "بايث ون",
+            "'بايثون'",
+            "خطأ في بايثون",
+            "'بايث+ون'"
+          ],
+          "answer": 1,
+          "explain": "علامة + للنصوص تدمجها معًا.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq11",
+          "type": "mcq",
+          "body": "ناتج 'ها' * 3 في بايثون هو:",
+          "choices": [
+            "ها3",
+            "ها ها ها",
+            "'هاهاها'",
+            "خطأ في بايثون"
+          ],
+          "answer": 2,
+          "explain": "ضرب نص في عدد يكرر النص.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq12",
+          "type": "mcq",
+          "body": "الدالة التي تكشف نوع القيمة في بايثون هي:",
+          "choices": [
+            "whatis",
+            "typeof",
+            "kind",
+            "type"
+          ],
+          "answer": 3,
+          "explain": "الدالة type تكشف نوع القيمة مثل int أو str.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-startq13",
+          "type": "mcq",
+          "body": "الدالة input في بايثون تعيد ما يكتبه المستخدم من النوع:",
+          "choices": [
+            "str",
+            "int",
+            "bool",
+            "float"
+          ],
+          "answer": 0,
+          "explain": "input تعيد نصًا دائمًا حتى لو كتب المستخدم أرقامًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-startq14",
+          "type": "mcq",
+          "body": "إذا كتب المستخدم 5 فما ناتج int(input()) + 1؟",
+          "choices": [
+            "خطأ",
+            "6",
+            "51",
+            "'51'"
+          ],
+          "answer": 1,
+          "explain": "int تحول النص '5' إلى العدد 5 ثم نضيف 1.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-startq15",
+          "type": "mcq",
+          "body": "أي سطر يخزن العدد 5 في متغير اسمه x؟",
+          "choices": [
+            "5 = x",
+            "x == 5",
+            "x = 5",
+            "let x 5"
+          ],
+          "answer": 2,
+          "explain": "نكتب الاسم ثم = ثم القيمة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq16",
+          "type": "tf",
+          "body": "تعمل بايثون على الأوامر سطرًا بعد سطر بالترتيب.",
+          "answer": true,
+          "explain": "تنفذ بايثون الأسطر واحدًا تلو الآخر من الأعلى للأسفل.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq17",
+          "type": "tf",
+          "body": "التعليقات التي تبدأ بـ # تغير نتيجة البرنامج.",
+          "answer": false,
+          "explain": "التعليق للقارئ فقط وتهمله بايثون تمامًا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-startq18",
+          "type": "tf",
+          "body": "المتغير في بايثون هو اسم يشير إلى قيمة مخزنة.",
+          "answer": true,
+          "explain": "نكتب الاسم ثم = ثم القيمة ليشير الاسم إلى القيمة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-startq19",
+          "type": "tf",
+          "body": "القسمة بـ / في بايثون تعطي دائمًا عددًا صحيحًا.",
+          "answer": false,
+          "explain": "القسمة بـ / تعطي عددًا عشريًا والقسمة الصحيحة تستخدم //.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-startq20",
+          "type": "tf",
+          "body": "الدالة input تعيد عددًا صحيحًا دائمًا.",
+          "answer": false,
+          "explain": "input تعيد نصًا دائمًا ونحوله بـ int عند الحاجة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq21",
+          "type": "tf",
+          "body": "النص في بايثون يوضع بين علامتي تنصيص.",
+          "answer": true,
+          "explain": "مثل 'أهلا' فبدون التنصيص تظن بايثون أنه اسم متغير.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-startq22",
+          "type": "written",
+          "body": "اكتب سطر بايثون يطبع عبارة أنا أتعلم البرمجة.",
+          "modelAnswer": "print('أنا أتعلم البرمجة')",
+          "explain": "نستعمل print مع النص بين علامتي تنصيص.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-startq23",
+          "type": "written",
+          "body": "اشرح لماذا نستعمل int مع input عندما نريد إجراء عملية حسابية على ما يكتبه المستخدم.",
+          "modelAnswer": "لأن input تعيد ما يكتبه المستخدم كنص str دائمًا، والنص لا يصلح للجمع أو الضرب، فنحوله إلى عدد صحيح بالدالة int قبل العملية.",
+          "explain": "input تعيد نصًا وint تحوله لعدد.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-self-py-flow",
+      "topicId": "eg-top-self-py-flow",
+      "subjectId": "eg-subj-self-python",
+      "title": "تدريبات شاملة: القرارات والتكرار والقوائم والدوال",
+      "questions": [
+        {
+          "id": "e596-self-py-flowq1",
+          "type": "mcq",
+          "body": "ما ناتج المقارنة 5 == 5 في بايثون؟",
+          "choices": [
+            "False",
+            "5",
+            "خطأ",
+            "True"
+          ],
+          "answer": 3,
+          "explain": "المقارنة بـ == تنتج قيمة منطقية True أو False.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq2",
+          "type": "mcq",
+          "body": "الدالة range(4) في بايثون تعطي الأعداد:",
+          "choices": [
+            "0 و1 و2 و3",
+            "4 فقط",
+            "0 و1 و2 و3 و4",
+            "1 و2 و3 و4"
+          ],
+          "answer": 0,
+          "explain": "range(n) تعطي الأعداد من 0 إلى n-1.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-flowq3",
+          "type": "mcq",
+          "body": "أي كلمة توقف الحلقة فورًا في بايثون؟",
+          "choices": [
+            "continue",
+            "break",
+            "exit",
+            "stop"
+          ],
+          "answer": 1,
+          "explain": "break توقف الحلقة وcontinue تنتقل للدورة التالية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-flowq4",
+          "type": "mcq",
+          "body": "أي كلمة تنتقل إلى دورة الحلقة التالية دون إكمال باقي الكتلة؟",
+          "choices": [
+            "next",
+            "break",
+            "continue",
+            "pass"
+          ],
+          "answer": 2,
+          "explain": "continue تترك باقي الكتلة وتبدأ الدورة التالية.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-flowq5",
+          "type": "mcq",
+          "body": "ماذا يجب أن يوجد في نهاية سطر if في بايثون؟",
+          "choices": [
+            "نقطة .",
+            "لا شيء",
+            "فاصلة منقوطة ;",
+            "نقطتان :"
+          ],
+          "answer": 3,
+          "explain": "سطر if ينتهي بنقطتين ثم تبدأ الكتلة المزاحة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq6",
+          "type": "mcq",
+          "body": "كم مسافة تزاح بها كتلة if في بايثون؟",
+          "choices": [
+            "أربع مسافات",
+            "مسافة واحدة",
+            "سطر جديد فقط",
+            "علامة تبويبان"
+          ],
+          "answer": 0,
+          "explain": "الكتلة تزاح أربع مسافات لتعرف بايثون أنها تابعة للشرط.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq7",
+          "type": "mcq",
+          "body": "الكلمة elif في بايثون تستعمل لـ:",
+          "choices": [
+            "إنهاء الشرط",
+            "إضافة شرط آخر إذا فشل الأول",
+            "تكرار الشرط",
+            "عكس الشرط"
+          ],
+          "answer": 1,
+          "explain": "elif تضيف شرطًا آخر وelse تنفذ إذا فشلت كل الشروط.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-flowq8",
+          "type": "mcq",
+          "body": "أي سطر يعرف دالة اسمها جمع تأخذ معاملين a وb؟",
+          "choices": [
+            "جمع def(a, b)",
+            "function جمع(a, b)",
+            "def جمع(a, b):",
+            "def = جمع(a, b)"
+          ],
+          "answer": 2,
+          "explain": "نعرف الدالة بـ def ثم الاسم ثم المعاملات ونعيد النتيجة بـ return.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-flowq9",
+          "type": "mcq",
+          "body": "الكلمة التي تعيد نتيجة الدالة في بايثون هي:",
+          "choices": [
+            "send",
+            "give",
+            "output",
+            "return"
+          ],
+          "answer": 3,
+          "explain": "return تعيد نتيجة الدالة لمن استدعاها.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-flowq10",
+          "type": "mcq",
+          "body": "أي رمز يعني لا يساوي في بايثون؟",
+          "choices": [
+            "!=",
+            "=!",
+            "==",
+            "<>"
+          ],
+          "answer": 0,
+          "explain": "!= تعني لا يساوي و== تختبر التساوي.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq11",
+          "type": "mcq",
+          "body": "أول عنصر في القائمة nums = [4, 8, 15] هو nums[0] وقيمته:",
+          "choices": [
+            "8",
+            "4",
+            "1",
+            "15"
+          ],
+          "answer": 1,
+          "explain": "ترقيم القائمة يبدأ من 0 فيكون العنصر الأول nums[0].",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq12",
+          "type": "mcq",
+          "body": "الدالة التي تعطي عدد عناصر القائمة في بايثون هي:",
+          "choices": [
+            "count",
+            "size",
+            "len",
+            "length"
+          ],
+          "answer": 2,
+          "explain": "len تعطي طول القائمة أي عدد عناصرها.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-flowq13",
+          "type": "mcq",
+          "body": "لإضافة عنصر جديد إلى نهاية قائمة نستعمل:",
+          "choices": [
+            "insert",
+            "add",
+            "push",
+            "append"
+          ],
+          "answer": 3,
+          "explain": "نضيف بـ append مثل nums.append(7).",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-flowq14",
+          "type": "mcq",
+          "body": "في الشرط المركب الكلمة and تعني:",
+          "choices": [
+            "يجب تحقق الشرطين معًا",
+            "تنهي الشرط",
+            "تعكس النتيجة",
+            "يكفي أحدهما"
+          ],
+          "answer": 0,
+          "explain": "and تتطلب تحقق الشرطين وor يكفي أحدهما.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-flowq15",
+          "type": "mcq",
+          "body": "الكلمة not في الشرط المركب تعني:",
+          "choices": [
+            "إيقاف البرنامج",
+            "عكس النتيجة المنطقية",
+            "يكفي أحدهما",
+            "تحقق الشرطين"
+          ],
+          "answer": 1,
+          "explain": "not تعكس النتيجة فتصير True إلى False والعكس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq16",
+          "type": "tf",
+          "body": "حلقة while تكرر كتلتها ما دام الشرط صحيحًا.",
+          "answer": true,
+          "explain": "ولا بد أن يتغير شيء داخلها حتى تنتهي الحلقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq17",
+          "type": "tf",
+          "body": "حلقة for تمر على عناصر مجموعة واحدًا واحدًا.",
+          "answer": true,
+          "explain": "مثل for i in range(3) تمر على 0 و1 و2.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-flowq18",
+          "type": "tf",
+          "body": "الحلقة المتداخلة هي حلقة داخل حلقة أخرى.",
+          "answer": true,
+          "explain": "تنفذ الداخلية كاملة لكل دورة من الخارجية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e596-self-py-flowq19",
+          "type": "tf",
+          "body": "في الشرط المركب or يجب أن يتحقق الشرطان معًا.",
+          "answer": false,
+          "explain": "or يكفي تحقق أحدهما أما and فتتطلب الشرطين.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-flowq20",
+          "type": "tf",
+          "body": "يبدأ ترقيم عناصر القائمة في بايثون من 1.",
+          "answer": false,
+          "explain": "الترقيم يبدأ من 0 فالعنصر الأول هو nums[0].",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq21",
+          "type": "tf",
+          "body": "جملة elif تنفذ دائمًا حتى لو تحقق الشرط الأول.",
+          "answer": false,
+          "explain": "elif تفحص فقط إذا فشلت الشروط السابقة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e596-self-py-flowq22",
+          "type": "written",
+          "body": "اكتب جملة شرطية تطبع كبير إذا كان age أكبر من أو يساوي 18.",
+          "modelAnswer": "if age >= 18: ثم في السطر التالي بإزاحة أربع مسافات print('كبير')",
+          "explain": "نستخدم if مع >= والنقطتين ثم كتلة مزاحة.",
+          "difficulty": 3
+        },
+        {
+          "id": "e596-self-py-flowq23",
+          "type": "written",
+          "body": "اشرح الفرق بين break وcontinue في حلقات بايثون.",
+          "modelAnswer": "break توقف الحلقة كلها فورًا وتخرج منها، أما continue فتترك باقي الكتلة وتنتقل إلى الدورة التالية دون إنهاء الحلقة.",
+          "explain": "break تخرج وcontinue تكمل الدورة التالية.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
