@@ -51436,7 +51436,7 @@
         {
           "id": "eg-pm1031",
           "type": "mcq",
-          "body": "قيمة ٢+٣×٤ تساوي:",
+          "body": "قيمة ``٢+٣×٤`` تساوي:",
           "choices": [
             "٢٤",
             "٢٠",
@@ -51444,13 +51444,13 @@
             "١٤"
           ],
           "answer": 3,
-          "explain": "٣×٤=١٢ ثم +٢=١٤.",
+          "explain": "``٣×٤=١٢`` ثم ``+٢=١٤``.",
           "difficulty": 1
         },
         {
           "id": "eg-pm1032",
           "type": "mcq",
-          "body": "قيمة (٢+٣)×٤ تساوي:",
+          "body": "قيمة ``(٢+٣)×٤`` تساوي:",
           "choices": [
             "٩",
             "١٤",
@@ -51458,13 +51458,13 @@
             "٢٠"
           ],
           "answer": 3,
-          "explain": "الحساب: ٥×٤=٢٠.",
+          "explain": "الحساب: ``٥×٤=٢٠``.",
           "difficulty": 1
         },
         {
           "id": "eg-pm1033",
           "type": "mcq",
-          "body": "قيمة ٣س+٢ عندما س=٤ تساوي:",
+          "body": "قيمة ``٣س+٢`` عندما ``س=٤`` تساوي:",
           "choices": [
             "٩",
             "١٤",
@@ -51472,13 +51472,13 @@
             "١٢"
           ],
           "answer": 1,
-          "explain": "الحساب: ١٢+٢=١٤.",
+          "explain": "الحساب: ``١٢+٢=١٤``.",
           "difficulty": 2
         },
         {
           "id": "eg-pm1034",
           "type": "mcq",
-          "body": "قيمة ٢٤-٦÷٢ تساوي:",
+          "body": "قيمة ``٢٤-٦÷٢`` تساوي:",
           "choices": [
             "٢١",
             "١٨",
@@ -51486,13 +51486,13 @@
             "٦"
           ],
           "answer": 0,
-          "explain": "٦÷٢=٣ ثم ٢٤-٣=٢١.",
+          "explain": "``٦÷٢=٣`` ثم ``٢٤-٣=٢١``.",
           "difficulty": 2
         },
         {
           "id": "eg-pm1035",
           "type": "tf",
-          "body": "عند التعويض في ٣س بقيمة س=٤ نحسب ٣×٤=١٢ وليس العدد ٣٤.",
+          "body": "عند التعويض في ``٣س`` بقيمة ``س=٤`` نحسب ``٣×٤=١٢`` وليس العدد ٣٤.",
           "answer": true,
           "explain": "معنى المعامل.",
           "difficulty": 1
@@ -51500,8 +51500,8 @@
         {
           "id": "eg-pm1036",
           "type": "written",
-          "body": "أوجد قيمة كل مقدار: ٥س-٣ عندما س=٦، و٢(ص+٤) عندما ص=٧، و١٠٠÷س+٥ عندما س=٢٠.",
-          "modelAnswer": "٥×٦-٣ = ٣٠-٣ = ٢٧. ٢×(٧+٤) = ٢×١١ = ٢٢. ١٠٠÷٢٠+٥ = ٥+٥ = ١٠.",
+          "body": "أوجد قيمة كل مقدار: ``٥س-٣`` عندما ``س=٦``، و``٢(ص+٤)`` عندما ``ص=٧``، و``١٠٠÷س+٥`` عندما ``س=٢٠``.",
+          "modelAnswer": "``٥×٦-٣ = ٣٠-٣ = ٢٧``. ``٢×(٧+٤) = ٢×١١ = ٢٢``. ``١٠٠÷٢٠+٥ = ٥+٥ = ١٠``.",
           "explain": "نعوض عن كل متغير بقيمته ثم نحسب قيمة كل مقدار على حدة.",
           "difficulty": 3
         }
@@ -517345,6 +517345,1602 @@
           "body": "L'espoir des garçons est une illusion sans aucun geste concret.",
           "answer": false,
           "explain": "Leur espoir est actif: signaux entretenus et mer guettée chaque matin.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-g10-sp-u1",
+      "topicId": "eg-top-g10-sp-u1",
+      "subjectId": "eg-subj-g10-spanish",
+      "title": "اختبار تدريبي: Unidad 1 - Saludos y presentaciones",
+      "questions": [
+        {
+          "id": "e638-g10-sp-u1q1",
+          "type": "mcq",
+          "body": "Por la mañana se saluda con:",
+          "choices": [
+            "buenas noches",
+            "buenos días",
+            "adiós",
+            "hasta luego"
+          ],
+          "answer": 1,
+          "explain": "Buenos días es el saludo de la mañana; las tardes y las noches tienen sus saludos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u1q2",
+          "type": "mcq",
+          "body": "¿Cómo te llamas? se responde con:",
+          "choices": [
+            "Muy bien, gracias",
+            "Tengo dieciséis años",
+            "Me llamo Sara",
+            "Soy de Egipto"
+          ],
+          "answer": 2,
+          "explain": "La pregunta pide el nombre, no la edad ni el origen.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u1q3",
+          "type": "mcq",
+          "body": "Soy de Egipto, soy:",
+          "choices": [
+            "español",
+            "francés",
+            "cairo",
+            "egipcio"
+          ],
+          "answer": 3,
+          "explain": "El gentilicio indica la nacionalidad: Egipto, egipcio.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u1q4",
+          "type": "mcq",
+          "body": "¿Cuántas letras tiene el abecedario español?",
+          "choices": [
+            "27",
+            "25",
+            "26",
+            "29"
+          ],
+          "answer": 0,
+          "explain": "El abecedario español tiene 27 letras, con la ñ incluida.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u1q5",
+          "type": "mcq",
+          "body": "En la palabra hola, la letra h:",
+          "choices": [
+            "suena muy fuerte",
+            "no se pronuncia",
+            "duplica la o",
+            "suena como la y"
+          ],
+          "answer": 1,
+          "explain": "La h es muda: hola se dice ola.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u1q6",
+          "type": "mcq",
+          "body": "Con el yeísmo, la ll de me llamo suena como:",
+          "choices": [
+            "una l clara doble",
+            "la j fuerte",
+            "la y",
+            "la ñ"
+          ],
+          "answer": 2,
+          "explain": "En las regiones yeístas la ll suena como y; la pronunciación exacta varía según la región.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u1q7",
+          "type": "mcq",
+          "body": "El signo que abre una pregunta en español es:",
+          "choices": [
+            "solo ?",
+            "¡",
+            "«",
+            "¿"
+          ],
+          "answer": 3,
+          "explain": "Toda pregunta empieza con ¿ y termina con ?.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u1q8",
+          "type": "mcq",
+          "body": "El error típico es decir mi llamo; la forma correcta es:",
+          "choices": [
+            "me llamo",
+            "mi llamo",
+            "yo me llamo me",
+            "llamo me"
+          ],
+          "answer": 0,
+          "explain": "El pronombre me es parte del verbo llamarse.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u1q9",
+          "type": "mcq",
+          "body": "Deletrear significa:",
+          "choices": [
+            "leer en voz alta",
+            "decir las letras de una palabra una a una",
+            "traducir una palabra",
+            "escribir rápido sin mirar"
+          ],
+          "answer": 1,
+          "explain": "Se deletrea el nombre o el apellido: eme, a, de, i.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u1q10",
+          "type": "mcq",
+          "body": "Con el pronombre yo, el verbo ser es:",
+          "choices": [
+            "somos",
+            "eres",
+            "soy",
+            "es"
+          ],
+          "answer": 2,
+          "explain": "Ser es irregular: yo soy, tú eres, él es.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u1q11",
+          "type": "mcq",
+          "body": "Para preguntar el origen de una persona se dice:",
+          "choices": [
+            "¿Cómo estás?",
+            "¿Qué hora es?",
+            "¿Cuántos años tienes?",
+            "¿De dónde eres?"
+          ],
+          "answer": 3,
+          "explain": "De dónde pregunta por el lugar de origen.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u1q12",
+          "type": "mcq",
+          "body": "Al contestar el teléfono en español se dice:",
+          "choices": [
+            "¿Diga?",
+            "silencio",
+            "hasta luego",
+            "adiós primero"
+          ],
+          "answer": 0,
+          "explain": "¿Diga? o ¿aló? abren la llamada; luego: ¿está Sara?",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u1q13",
+          "type": "mcq",
+          "body": "Las letras b y v en español:",
+          "choices": [
+            "cambian el género",
+            "se pronuncian casi igual y se distinguen deletreando",
+            "no existen en el abecedario",
+            "una es muda"
+          ],
+          "answer": 1,
+          "explain": "La b y la v suenan casi igual; por eso se deletrea.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u1q14",
+          "type": "mcq",
+          "body": "Treinta y cinco se forma con:",
+          "choices": [
+            "decena menos unidad",
+            "un guion obligatorio",
+            "decena + y + unidad",
+            "una sola palabra siempre"
+          ],
+          "answer": 2,
+          "explain": "Los compuestos unen la decena y la unidad con y.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u1q15",
+          "type": "mcq",
+          "body": "Hasta mañana se usa para:",
+          "choices": [
+            "saludar por la mañana",
+            "presentar a un amigo",
+            "pedir el teléfono",
+            "despedirse"
+          ],
+          "answer": 3,
+          "explain": "Adiós, hasta luego y hasta mañana son despedidas.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u1q16",
+          "type": "tf",
+          "body": "Buenas noches es el saludo de la mañana.",
+          "answer": false,
+          "explain": "Buenas noches es de la noche; por la mañana se dice buenos días.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u1q17",
+          "type": "tf",
+          "body": "En las variedades donde la j se pronuncia con un sonido velar, este se parece a la خ árabe.",
+          "answer": true,
+          "explain": "Como en trabajo y Javier; en otras regiones la j suena más suave, como una h.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u1q18",
+          "type": "tf",
+          "body": "La ñ es un sonido especial del español, como en mañana.",
+          "answer": true,
+          "explain": "La eñe con tilde es letra propia del abecedario español.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u1q19",
+          "type": "tf",
+          "body": "Los números de teléfono se dicen cifra a cifra o en parejas.",
+          "answer": true,
+          "explain": "Cero, uno, cero... o en parejas; las dos formas son correctas.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u1q20",
+          "type": "tf",
+          "body": "Para presentarse se dice mi llamo Ahmed.",
+          "answer": false,
+          "explain": "Se dice me llamo: el pronombre me es parte del verbo.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u1q21",
+          "type": "tf",
+          "body": "La h se pronuncia siempre en español.",
+          "answer": false,
+          "explain": "La h es muda: hola se dice ola, aunque se escribe con hache.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-g10-sp-u2",
+      "topicId": "eg-top-g10-sp-u2",
+      "subjectId": "eg-subj-g10-spanish",
+      "title": "اختبار تدريبي: Unidad 2 - La clase: hay, artículos, género y número",
+      "questions": [
+        {
+          "id": "e638-g10-sp-u2q1",
+          "type": "mcq",
+          "body": "Para decir que algo existe se usa:",
+          "choices": [
+            "estar",
+            "ser",
+            "hay",
+            "tener"
+          ],
+          "answer": 2,
+          "explain": "Hay una pizarra, hay veinte alumnos: no cambia con el número.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u2q2",
+          "type": "mcq",
+          "body": "¿Qué hay en la mesa? La respuesta correcta es:",
+          "choices": [
+            "Tienen un libro",
+            "Está unos libros",
+            "Son un libro y un bolígrafo",
+            "Hay un libro y un bolígrafo"
+          ],
+          "answer": 3,
+          "explain": "Hay expresa existencia con singular y con plural.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u2q3",
+          "type": "mcq",
+          "body": "El artículo definido masculino singular es:",
+          "choices": [
+            "el",
+            "la",
+            "las",
+            "los"
+          ],
+          "answer": 0,
+          "explain": "El libro: el para masculino singular.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u2q4",
+          "type": "mcq",
+          "body": "El artículo definido de mesas es:",
+          "choices": [
+            "los",
+            "las",
+            "el",
+            "la"
+          ],
+          "answer": 1,
+          "explain": "La mesa, las mesas: femenino plural con las.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u2q5",
+          "type": "mcq",
+          "body": "Un nombre femenino por su terminación es:",
+          "choices": [
+            "el lápiz",
+            "el libro",
+            "la lección",
+            "el mapa"
+          ],
+          "answer": 2,
+          "explain": "Las terminaciones -ción, -dad y -tud son femeninas.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u2q6",
+          "type": "mcq",
+          "body": "Un nombre masculino aunque termina en -a es:",
+          "choices": [
+            "la mano",
+            "la moto",
+            "la foto",
+            "el día"
+          ],
+          "answer": 3,
+          "explain": "El día, el mapa y el problema son masculinos a pesar de la -a.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u2q7",
+          "type": "mcq",
+          "body": "El plural de lápiz es:",
+          "choices": [
+            "lápices",
+            "lápizes",
+            "lápis",
+            "lápizs"
+          ],
+          "answer": 0,
+          "explain": "Las palabras en -z cambian a -ces en plural.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u2q8",
+          "type": "mcq",
+          "body": "El plural de profesor es:",
+          "choices": [
+            "profesore",
+            "profesores",
+            "profesoras",
+            "profesors"
+          ],
+          "answer": 1,
+          "explain": "Tras consonante se agrega -es: profesor, profesores.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u2q9",
+          "type": "mcq",
+          "body": "La forma corta del número antes de un sustantivo: ___ mesa.",
+          "choices": [
+            "uno",
+            "un",
+            "una",
+            "unas"
+          ],
+          "answer": 2,
+          "explain": "Una mesa, un libro: la forma corta acompaña al nombre.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u2q10",
+          "type": "mcq",
+          "body": "Este libro está cerca de mí; cerca de ti se dice:",
+          "choices": [
+            "aquel libro",
+            "estos libro",
+            "esa libro",
+            "ese libro"
+          ],
+          "answer": 3,
+          "explain": "Este cerca de mí, ese cerca de ti, aquel lejos de los dos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u2q11",
+          "type": "mcq",
+          "body": "El error la libro es típico; la forma correcta es:",
+          "choices": [
+            "el libro",
+            "la libro",
+            "una libro",
+            "los libro"
+          ],
+          "answer": 0,
+          "explain": "Libro es masculino: el libro, con su artículo.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u2q12",
+          "type": "mcq",
+          "body": "¿Cuántos alumnos hay en la clase? se responde:",
+          "choices": [
+            "Tienen veinticinco",
+            "Hay veinticinco",
+            "Son veinticinco",
+            "Está veinticinco"
+          ],
+          "answer": 1,
+          "explain": "¿Cuántos? pregunta la cantidad y hay responde con el número.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u2q13",
+          "type": "mcq",
+          "body": "Los días, los meses y los idiomas en español son:",
+          "choices": [
+            "femeninos",
+            "siempre plurales",
+            "masculinos",
+            "sin género"
+          ],
+          "answer": 2,
+          "explain": "El lunes, el abril, el español: masculinos.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u2q14",
+          "type": "mcq",
+          "body": "La concordancia correcta es:",
+          "choices": [
+            "los libro nuevos",
+            "las libros nuevo",
+            "el libros nuevos",
+            "los libros nuevos"
+          ],
+          "answer": 3,
+          "explain": "Artículo, nombre y adjetivo comparten género y número.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u2q15",
+          "type": "mcq",
+          "body": "El indefinido presenta algo nuevo: en la clase hay ___ alumno nuevo.",
+          "choices": [
+            "un",
+            "el",
+            "los",
+            "la"
+          ],
+          "answer": 0,
+          "explain": "Un alumno nuevo: el indefinido presenta; el definido señala lo conocido.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u2q16",
+          "type": "tf",
+          "body": "Hay cambia de forma con el plural.",
+          "answer": false,
+          "explain": "Hay una mesa y hay diez mesas: la forma no cambia.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u2q17",
+          "type": "tf",
+          "body": "La mano es femenina aunque termina en -o.",
+          "answer": true,
+          "explain": "La mano, la foto y la moto son femeninas: excepciones famosas.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u2q18",
+          "type": "tf",
+          "body": "Tras vocal, el plural se forma con -s: libro, libros.",
+          "answer": true,
+          "explain": "Tras vocal se agrega -s; tras consonante, -es.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u2q19",
+          "type": "tf",
+          "body": "Los idiomas como el español son femeninos.",
+          "answer": false,
+          "explain": "Los días, los meses y los idiomas son masculinos.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u2q20",
+          "type": "tf",
+          "body": "Los lápices nuevos muestran la z cambiada a c y la concordancia.",
+          "answer": true,
+          "explain": "Lápiz a lápices y los nuevos en masculino plural.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u2q21",
+          "type": "tf",
+          "body": "En negativo se dice no haya libros.",
+          "answer": false,
+          "explain": "La forma es no hay: no delante y hay sin cambiar.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-g10-sp-u3",
+      "topicId": "eg-top-g10-sp-u3",
+      "subjectId": "eg-subj-g10-spanish",
+      "title": "اختبار تدريبي: Unidad 3 - Ser, estar y tener",
+      "questions": [
+        {
+          "id": "e638-g10-sp-u3q1",
+          "type": "mcq",
+          "body": "Para el carácter permanente se usa:",
+          "choices": [
+            "ser",
+            "hay",
+            "estar",
+            "tener"
+          ],
+          "answer": 0,
+          "explain": "Mi hermano es paciente: el carácter estable se describe con ser.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u3q2",
+          "type": "mcq",
+          "body": "Para el lugar de un objeto se usa:",
+          "choices": [
+            "ser",
+            "estar",
+            "tener",
+            "llevar"
+          ],
+          "answer": 1,
+          "explain": "El libro está en la mesa: estar indica posición.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u3q3",
+          "type": "mcq",
+          "body": "Juan es aburrido frente a Juan está aburrido: la diferencia es:",
+          "choices": [
+            "pregunta frente a respuesta",
+            "singular frente a plural",
+            "carácter frente a estado de ahora",
+            "pasado frente a futuro"
+          ],
+          "answer": 2,
+          "explain": "Es aburrido describe su carácter; está aburrido, este momento.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u3q4",
+          "type": "mcq",
+          "body": "La edad en español se expresa con:",
+          "choices": [
+            "estar: estoy quince años",
+            "ser: soy quince años",
+            "hay: hay quince años",
+            "tener: tengo quince años"
+          ],
+          "answer": 3,
+          "explain": "En español se tienen años, jamás se es quince años.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u3q5",
+          "type": "mcq",
+          "body": "La forma de tener con yo es:",
+          "choices": [
+            "tengo",
+            "tiene",
+            "tienes",
+            "tenemos"
+          ],
+          "answer": 0,
+          "explain": "Tener: yo tengo, tú tienes, él tiene.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u3q6",
+          "type": "mcq",
+          "body": "Una expresión de sensación con tener es:",
+          "choices": [
+            "hay hambre",
+            "tengo hambre",
+            "estoy hambre",
+            "soy hambre"
+          ],
+          "answer": 1,
+          "explain": "Tener hambre, sed, frío, sueño, miedo, prisa: sensaciones con tener.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u3q7",
+          "type": "mcq",
+          "body": "El posesivo breve va:",
+          "choices": [
+            "con artículo siempre",
+            "detrás del nombre",
+            "delante del nombre, sin artículo: mi libro",
+            "solo en plural"
+          ],
+          "answer": 2,
+          "explain": "Mi libro, tu casa, sus amigos: delante y sin artículo.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u3q8",
+          "type": "mcq",
+          "body": "La concordancia del adjetivo correcta es:",
+          "choices": [
+            "unas chica altas",
+            "una chica alto",
+            "un chica alto",
+            "una chica alta"
+          ],
+          "answer": 3,
+          "explain": "El adjetivo concuerda: alto, alta, altos, altas.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u3q9",
+          "type": "mcq",
+          "body": "Para la profesión se dice: ella ___ profesora.",
+          "choices": [
+            "es",
+            "hace",
+            "está",
+            "tiene"
+          ],
+          "answer": 0,
+          "explain": "Ser expresa identidad, origen y profesión.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u3q10",
+          "type": "mcq",
+          "body": "Estoy cansado describe:",
+          "choices": [
+            "un origen",
+            "un estado cambiante con estar",
+            "una posesión con tener",
+            "una cualidad permanente con ser"
+          ],
+          "answer": 1,
+          "explain": "Cansado es un estado de ahora: estar.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u3q11",
+          "type": "mcq",
+          "body": "La forma de ser con ellos es:",
+          "choices": [
+            "es",
+            "sois",
+            "son",
+            "somos"
+          ],
+          "answer": 2,
+          "explain": "Ser: somos, sois, son; la -n marca el plural de ellos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u3q12",
+          "type": "mcq",
+          "body": "Tengo el pelo negro usa tener porque:",
+          "choices": [
+            "el pelo es una hora",
+            "el pelo es un lugar",
+            "el pelo es una profesión",
+            "el pelo es un rasgo que se posee"
+          ],
+          "answer": 3,
+          "explain": "Tener describe rasgos físicos: pelo, ojos, estatura.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u3q13",
+          "type": "mcq",
+          "body": "Mi, tu, su concuerdan en:",
+          "choices": [
+            "número: mis libros, tus casas",
+            "solo género",
+            "género y número",
+            "nunca cambian"
+          ],
+          "answer": 0,
+          "explain": "Los posesivos breves cambian en número: mi, mis.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u3q14",
+          "type": "mcq",
+          "body": "Un adjetivo de carácter es:",
+          "choices": [
+            "azul",
+            "trabajador",
+            "pantalones",
+            "mesa"
+          ],
+          "answer": 1,
+          "explain": "Simpático, serio, alegre, trabajador, tímido: carácter.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u3q15",
+          "type": "mcq",
+          "body": "Lleva una camisa azul describe:",
+          "choices": [
+            "el teléfono",
+            "la familia",
+            "la ropa y el color",
+            "la hora"
+          ],
+          "answer": 2,
+          "explain": "Llevar más ropa y colores completa la descripción.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u3q16",
+          "type": "tf",
+          "body": "El libro es en la mesa es una frase correcta.",
+          "answer": false,
+          "explain": "Con objetos se usa estar: el libro está en la mesa; ser solo se acepta para eventos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u3q17",
+          "type": "tf",
+          "body": "Se dice soy hambre para expresar apetito.",
+          "answer": false,
+          "explain": "Se dice tengo hambre: las sensaciones van con tener.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u3q18",
+          "type": "tf",
+          "body": "Está guapa hoy significa que se ve bien hoy, no siempre.",
+          "answer": true,
+          "explain": "Estar guapa es el aspecto de hoy; es guapa es una cualidad.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u3q19",
+          "type": "tf",
+          "body": "El error ellos tiene olvida la -n del plural.",
+          "answer": false,
+          "explain": "Ellos tienen lleva -n: ellos tiene es el error típico.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u3q20",
+          "type": "tf",
+          "body": "Tener razón se dice sin artículo.",
+          "answer": true,
+          "explain": "Es tener razón, no tener la razón.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u3q21",
+          "type": "tf",
+          "body": "Ser describe la hora y la fecha: son las ocho, hoy es lunes.",
+          "answer": true,
+          "explain": "Hora y fecha van con ser: son las ocho, hoy es lunes.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-g10-sp-u4",
+      "topicId": "eg-top-g10-sp-u4",
+      "subjectId": "eg-subj-g10-spanish",
+      "title": "اختبار تدريبي: Unidad 4 - La escuela, gustar y la hora",
+      "questions": [
+        {
+          "id": "e638-g10-sp-u4q1",
+          "type": "mcq",
+          "body": "Con una sola cosa, gustar va en:",
+          "choices": [
+            "me gustan la historia",
+            "yo gusto la historia",
+            "me gusto la historia",
+            "me gusta la historia"
+          ],
+          "answer": 3,
+          "explain": "Gusta con singular, gustan con plural; la cosa es el sujeto.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u4q2",
+          "type": "mcq",
+          "body": "Con varias cosas se dice:",
+          "choices": [
+            "me gustan las matemáticas",
+            "yo gustan las matemáticas",
+            "me gusta las matemáticas",
+            "me gustan la matemática"
+          ],
+          "answer": 0,
+          "explain": "Varias cosas piden gustan: me gustan los deportes.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u4q3",
+          "type": "mcq",
+          "body": "Con infinitivo, gustar va siempre en:",
+          "choices": [
+            "infinitivo: me gustar leer",
+            "singular: me gusta leer y nadar",
+            "plural: me gustan leer",
+            "imperativo: gusta leer"
+          ],
+          "answer": 1,
+          "explain": "Con infinitivo, singular siempre: me gusta leer y nadar.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u4q4",
+          "type": "mcq",
+          "body": "La biblioteca está ___ la primera planta.",
+          "choices": [
+            "con",
+            "de",
+            "en",
+            "a"
+          ],
+          "answer": 2,
+          "explain": "Estar más en más lugar: está en la primera planta.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u4q5",
+          "type": "mcq",
+          "body": "¿Qué hora es? A la una se dice:",
+          "choices": [
+            "Son la una",
+            "Son las unas",
+            "Es las una",
+            "Es la una"
+          ],
+          "answer": 3,
+          "explain": "Solo la una usa singular: es la una; las demás, son las dos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u4q6",
+          "type": "mcq",
+          "body": "Son las cinco menos cuarto significa:",
+          "choices": [
+            "las cuatro y cuarenta y cinco",
+            "las cinco y media",
+            "las seis menos cuarto",
+            "las cinco y cuarto"
+          ],
+          "answer": 0,
+          "explain": "Menos cuarto resta quince minutos a la hora siguiente.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u4q7",
+          "type": "mcq",
+          "body": "Para dar la razón se usa:",
+          "choices": [
+            "pero: opone",
+            "porque: me gusta el inglés porque es fácil",
+            "y: agrega",
+            "que hora"
+          ],
+          "answer": 1,
+          "explain": "Porque da la razón; pero opone; y agrega.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u4q8",
+          "type": "mcq",
+          "body": "La comparación de igualdad usa:",
+          "choices": [
+            "más... que",
+            "menos... que",
+            "tan... como",
+            "muy... de"
+          ],
+          "answer": 2,
+          "explain": "La clase de arte es tan divertida como la de música.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u4q9",
+          "type": "mcq",
+          "body": "Las matemáticas son más difíciles ___ la historia.",
+          "choices": [
+            "con",
+            "de",
+            "como",
+            "que"
+          ],
+          "answer": 3,
+          "explain": "Más... que compara superioridad.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u4q10",
+          "type": "mcq",
+          "body": "El error típico con gustar es:",
+          "choices": [
+            "yo gusto el libro",
+            "me gusta el libro",
+            "no me gusta el frío",
+            "me gustan los libros"
+          ],
+          "answer": 0,
+          "explain": "Gustar funciona al revés: la cosa es el sujeto, me gusta el libro.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u4q11",
+          "type": "mcq",
+          "body": "¿A qué hora empiezan las clases? Se responde:",
+          "choices": [
+            "Son las ocho",
+            "A las ocho",
+            "En las ocho",
+            "Es las ocho"
+          ],
+          "answer": 1,
+          "explain": "Para actividades se usa a las: a las ocho.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u4q12",
+          "type": "mcq",
+          "body": "Una asignatura de la escuela es:",
+          "choices": [
+            "el autobús",
+            "la mochila",
+            "la educación física",
+            "el recreo escolar"
+          ],
+          "answer": 2,
+          "explain": "Lengua, matemáticas, historia, inglés, educación física: asignaturas.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u4q13",
+          "type": "mcq",
+          "body": "Con gustar no se olvida:",
+          "choices": [
+            "el signo ¿",
+            "el plural siempre",
+            "el pronombre yo",
+            "el artículo: me gusta el café"
+          ],
+          "answer": 3,
+          "explain": "El café con artículo se refiere al café en general.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u4q14",
+          "type": "mcq",
+          "body": "El laboratorio está ___ de la clase. (junto)",
+          "choices": [
+            "al lado",
+            "lejos siempre",
+            "dentro",
+            "debajo"
+          ],
+          "answer": 0,
+          "explain": "Al lado de, enfrente de, cerca de: expresiones de lugar.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u4q15",
+          "type": "mcq",
+          "body": "¿Qué tienes a primera? se responde:",
+          "choices": [
+            "Soy matemáticas",
+            "Tengo matemáticas",
+            "Hay matemáticas",
+            "Estoy matemáticas"
+          ],
+          "answer": 1,
+          "explain": "El horario se dice con tener: tengo matemáticas a primera.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u4q16",
+          "type": "tf",
+          "body": "Me gustan el libro es una frase correcta.",
+          "answer": false,
+          "explain": "Singular y plural al revés: me gusta el libro.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u4q17",
+          "type": "tf",
+          "body": "No me gusta el frío es la forma negativa correcta.",
+          "answer": true,
+          "explain": "El negativo pone no delante: no me gusta el frío.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u4q18",
+          "type": "tf",
+          "body": "Son las dos y media es una hora correcta.",
+          "answer": true,
+          "explain": "Con las horas distintas de la una se usa son: son las dos y media.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u4q19",
+          "type": "tf",
+          "body": "Mi asignatura favorita es el arte usa ser.",
+          "answer": true,
+          "explain": "Ser expresa la identidad de la favorita: es el arte.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u4q20",
+          "type": "tf",
+          "body": "Es la una y cuarto sigue la regla general de la hora.",
+          "answer": false,
+          "explain": "La una es la excepción singular; el resto usa son las...",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u4q21",
+          "type": "tf",
+          "body": "El recreo es una asignatura más del horario.",
+          "answer": false,
+          "explain": "El recreo es el descanso entre clases, no una asignatura.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-g10-sp-u5",
+      "topicId": "eg-top-g10-sp-u5",
+      "subjectId": "eg-subj-g10-spanish",
+      "title": "اختبار تدريبي: Unidad 5 - Hábitos, frecuencia y tiempo libre",
+      "questions": [
+        {
+          "id": "e638-g10-sp-u5q1",
+          "type": "mcq",
+          "body": "La primera persona de jugar es:",
+          "choices": [
+            "jugo",
+            "juega yo",
+            "juego",
+            "jugar"
+          ],
+          "answer": 2,
+          "explain": "Jugar cambia la raíz: juego, juegas, juega, jugamos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u5q2",
+          "type": "mcq",
+          "body": "Un adverbio que marca la frecuencia es:",
+          "choices": [
+            "aquí",
+            "despacio",
+            "ayer",
+            "a veces"
+          ],
+          "answer": 3,
+          "explain": "Siempre, normalmente, a veces, nunca marcan la frecuencia.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u5q3",
+          "type": "mcq",
+          "body": "Para deportes se dice jugar ___ fútbol.",
+          "choices": [
+            "al",
+            "en",
+            "el",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "Jugar a más el: jugar al fútbol, al baloncesto, al ajedrez.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u5q4",
+          "type": "mcq",
+          "body": "Para invitar a un amigo se dice:",
+          "choices": [
+            "Hasta mañana",
+            "¿Te apetece ir al cine?",
+            "Gracias, pero otro día",
+            "Lo siento, no puedo"
+          ],
+          "answer": 1,
+          "explain": "¿Quieres...? y ¿te apetece...? invitan; las demás responden.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u5q5",
+          "type": "mcq",
+          "body": "Para aceptar una invitación se dice:",
+          "choices": [
+            "Lo siento, no puedo",
+            "Tengo que estudiar",
+            "¡Me encantaría!",
+            "Quizá la semana que viene"
+          ],
+          "answer": 2,
+          "explain": "Sí, claro, me encantaría, buena idea: aceptar con ganas.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u5q6",
+          "type": "mcq",
+          "body": "Para rechazar con cortesía se dice:",
+          "choices": [
+            "¡Qué guay!",
+            "¡Vale, vamos!",
+            "Vamos al parque",
+            "Lo siento, no puedo, tengo que estudiar"
+          ],
+          "answer": 3,
+          "explain": "Toda invitación merece respuesta amable, sea sí o no.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u5q7",
+          "type": "mcq",
+          "body": "¿Dónde quedamos? fija:",
+          "choices": [
+            "el lugar del plan",
+            "el precio",
+            "la edad",
+            "el tiempo atmosférico"
+          ],
+          "answer": 0,
+          "explain": "Quedar fija plan: dónde, a qué hora, qué hacemos después.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u5q8",
+          "type": "mcq",
+          "body": "Mañana juego con Karim usa el presente para:",
+          "choices": [
+            "una orden",
+            "un plan futuro cercano ya acordado",
+            "una acción pasada",
+            "una duda"
+          ],
+          "answer": 1,
+          "explain": "Con marcadores como mañana o esta tarde, el presente vale por futuro.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u5q9",
+          "type": "mcq",
+          "body": "Voy a estudiar esta noche usa la estructura:",
+          "choices": [
+            "ser más adjetivo",
+            "gustar más verbo",
+            "ir a más infinitivo",
+            "tener que más nombre"
+          ],
+          "answer": 2,
+          "explain": "Ir a más infinitivo: voy a estudiar, vamos a jugar.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u5q10",
+          "type": "mcq",
+          "body": "Salgo es la primera persona de:",
+          "choices": [
+            "ser",
+            "soñar",
+            "saber",
+            "salir"
+          ],
+          "answer": 3,
+          "explain": "Salir es irregular: salgo; hacer: hago; ir: voy.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u5q11",
+          "type": "mcq",
+          "body": "Dos veces por semana expresa:",
+          "choices": [
+            "frecuencia",
+            "posesión",
+            "lugar",
+            "hora exacta"
+          ],
+          "answer": 0,
+          "explain": "Una vez al mes, dos veces por semana: frecuencia.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u5q12",
+          "type": "mcq",
+          "body": "¡Qué guay! es una expresión:",
+          "choices": [
+            "de queja",
+            "coloquial juvenil de aprobación",
+            "de hora",
+            "formal de despedida"
+          ],
+          "answer": 1,
+          "explain": "Qué guay, vale, genial dan naturalidad al habla joven.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u5q13",
+          "type": "mcq",
+          "body": "Los lunes entreno usa:",
+          "choices": [
+            "el imperativo",
+            "el condicional",
+            "el artículo plural para los días repetidos",
+            "el pasado"
+          ],
+          "answer": 2,
+          "explain": "Los lunes, los fines de semana: rutina con artículo.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u5q14",
+          "type": "mcq",
+          "body": "Un verbo regular en -er conjuga como:",
+          "choices": [
+            "ir: voy",
+            "jugar: juego",
+            "salir: salgo",
+            "comer: como, comes, come"
+          ],
+          "answer": 3,
+          "explain": "Los regulares siguen el modelo; jugar, ir y salir son irregulares.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u5q15",
+          "type": "mcq",
+          "body": "¿Qué haces en el recreo? pregunta por:",
+          "choices": [
+            "las actividades habituales del recreo",
+            "la hora de salida",
+            "la nota del examen",
+            "el nombre del profesor"
+          ],
+          "answer": 0,
+          "explain": "El recreo es el momento de hablar de los hábitos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u5q16",
+          "type": "tf",
+          "body": "En la forma que enseña el curso se dice jugar fútbol, sin artículo.",
+          "answer": false,
+          "explain": "El curso enseña jugar al fútbol: a más el; en algunas regiones también se oye sin artículo.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u5q17",
+          "type": "tf",
+          "body": "Nunca llego tarde es una frase de frecuencia correcta.",
+          "answer": true,
+          "explain": "Nunca es adverbio de frecuencia: nunca llego tarde.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u5q18",
+          "type": "tf",
+          "body": "Mañana juego suena más natural que mañana jugaré para planes.",
+          "answer": true,
+          "explain": "El español prefiere el presente para el futuro cercano acordado.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u5q19",
+          "type": "tf",
+          "body": "Decir de acuerdo rechaza una invitación.",
+          "answer": false,
+          "explain": "De acuerdo confirma el plan; rechazar es lo siento, no puedo.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u5q20",
+          "type": "tf",
+          "body": "Jugar es un verbo regular que no cambia la raíz.",
+          "answer": false,
+          "explain": "Jugar cambia la u en ue: juego, juegas, juega.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u5q21",
+          "type": "tf",
+          "body": "Tocar la guitarra es una actividad de tiempo libre.",
+          "answer": true,
+          "explain": "Tocar un instrumento, nadar, dibujar: ocio y deportes.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-g10-sp-u6",
+      "topicId": "eg-top-g10-sp-u6",
+      "subjectId": "eg-subj-g10-spanish",
+      "title": "اختبار تدريبي: Unidad 6 - La familia y las profesiones",
+      "questions": [
+        {
+          "id": "e638-g10-sp-u6q1",
+          "type": "mcq",
+          "body": "Los sobrinos son:",
+          "choices": [
+            "los hijos de los hermanos",
+            "los hijos de los hijos",
+            "los padres del esposo",
+            "los hermanos del padre"
+          ],
+          "answer": 0,
+          "explain": "Sobrinos: hijos de los hermanos; nietos: hijos de los hijos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u6q2",
+          "type": "mcq",
+          "body": "El cuñado es:",
+          "choices": [
+            "el primo del padre",
+            "el hermano del esposo o de la esposa",
+            "el hijo único",
+            "el padre de la madre"
+          ],
+          "answer": 1,
+          "explain": "La familia política llega por el matrimonio: suegros y cuñados.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u6q3",
+          "type": "mcq",
+          "body": "Un hijo único es:",
+          "choices": [
+            "el primer nieto",
+            "el hijo mayor",
+            "un hijo sin hermanos",
+            "el hijo menor"
+          ],
+          "answer": 2,
+          "explain": "Único aquí significa sin hermanos.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u6q4",
+          "type": "mcq",
+          "body": "El posesivo correcto: ___ hermanos (de nosotras).",
+          "choices": [
+            "nuestra",
+            "nuestro",
+            "mis",
+            "nuestros"
+          ],
+          "answer": 3,
+          "explain": "Nuestros hermanos: concuerda en género y número con la cosa poseída.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u6q5",
+          "type": "mcq",
+          "body": "Su libro puede ser:",
+          "choices": [
+            "de él o de ella",
+            "solo de él",
+            "de nadie",
+            "solo de ella"
+          ],
+          "answer": 0,
+          "explain": "El posesivo concuerda con la cosa, no con el dueño.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u6q6",
+          "type": "mcq",
+          "body": "¿A qué se dedica tu padre? se responde:",
+          "choices": [
+            "Está ingeniero",
+            "Es ingeniero",
+            "Es el ingeniero",
+            "Tiene ingeniero"
+          ],
+          "answer": 1,
+          "explain": "Tras ser, la profesión va sin artículo: es ingeniero.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u6q7",
+          "type": "mcq",
+          "body": "La profesión femenina de médico es:",
+          "choices": [
+            "la medicina",
+            "la médica es solo enfermera",
+            "la médica",
+            "la médico"
+          ],
+          "answer": 2,
+          "explain": "Muchas profesiones cambian la terminación: médico, médica.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u6q8",
+          "type": "mcq",
+          "body": "Mi hermano mayor, no más grande, porque:",
+          "choices": [
+            "no existe la palabra mayor",
+            "grande es solo plural",
+            "mayor es solo para cosas",
+            "la edad de personas usa mayor y menor"
+          ],
+          "answer": 3,
+          "explain": "Para la edad de personas: hermano mayor, hermana menor.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u6q9",
+          "type": "mcq",
+          "body": "Mi familia es grande: familia es:",
+          "choices": [
+            "femenina singular",
+            "masculina plural",
+            "femenina plural",
+            "sin género"
+          ],
+          "answer": 0,
+          "explain": "Aunque somos muchos, familia es femenina singular: mi familia es grande.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u6q10",
+          "type": "mcq",
+          "body": "Abuelito y hermanito usan el diminutivo para:",
+          "choices": [
+            "cambiar el género",
+            "agregar cariño, no solo pequeñez",
+            "insultar",
+            "pluralizar"
+          ],
+          "answer": 1,
+          "explain": "El sufijo -ito/-ita agrega afecto: abuelita, hijito.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u6q11",
+          "type": "mcq",
+          "body": "¡Feliz cumpleaños! se dice en:",
+          "choices": [
+            "una boda siempre",
+            "una clase",
+            "la fiesta de cumpleaños",
+            "una despedida"
+          ],
+          "answer": 2,
+          "explain": "Cumpleaños: soplar las velas, el pastel, los regalos.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u6q12",
+          "type": "mcq",
+          "body": "Llevarse bien quiere decir:",
+          "choices": [
+            "viajar juntos",
+            "trabajar mucho",
+            "discutir siempre",
+            "tener buena relación"
+          ],
+          "answer": 3,
+          "explain": "Llevarse bien, pelearse, reunirse: reflexivos de relación.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u6q13",
+          "type": "mcq",
+          "body": "Nos reunimos todos los viernes usa el verbo reflexivo:",
+          "choices": [
+            "reunirse: juntarse",
+            "llamarse: nombrarse",
+            "dedicarse: trabajar",
+            "pelearse: discutir"
+          ],
+          "answer": 0,
+          "explain": "Reunirse es juntarse; el pronombre nos acompaña al verbo.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u6q14",
+          "type": "mcq",
+          "body": "Mis padres significa:",
+          "choices": [
+            "solo mis tíos",
+            "mi padre y mi madre, los dos",
+            "mis abuelos",
+            "solo mi padre"
+          ],
+          "answer": 1,
+          "explain": "Padres son los dos; traducirlo como solo padre es error típico.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u6q15",
+          "type": "mcq",
+          "body": "El estado civil de una persona que nunca se ha casado es:",
+          "choices": [
+            "casado",
+            "viudo",
+            "soltero",
+            "esposo"
+          ],
+          "answer": 2,
+          "explain": "Soltero, casado, divorciado, viudo: estados civiles.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u6q16",
+          "type": "tf",
+          "body": "El suegro es el padre del esposo o de la esposa.",
+          "answer": true,
+          "explain": "Suegro y suegra: los padres del cónyuge, familia política.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u6q17",
+          "type": "tf",
+          "body": "Se dice mi familia son grandes.",
+          "answer": false,
+          "explain": "Familia es femenina singular: mi familia es grande.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u6q18",
+          "type": "tf",
+          "body": "Se pelean pero se perdonan usa reflexivos de relación.",
+          "answer": true,
+          "explain": "Pelearse y perdonarse describen la relación entre ellos.",
+          "difficulty": 2
+        },
+        {
+          "id": "e638-g10-sp-u6q19",
+          "type": "tf",
+          "body": "Mi abuelo es setenta años es la forma correcta.",
+          "answer": false,
+          "explain": "La edad va con tener: mi abuelo tiene setenta años.",
+          "difficulty": 3
+        },
+        {
+          "id": "e638-g10-sp-u6q20",
+          "type": "tf",
+          "body": "Las profesiones nunca cambian según el género.",
+          "answer": false,
+          "explain": "Muchas cambian: el médico, la médica; el profesor, la profesora.",
+          "difficulty": 1
+        },
+        {
+          "id": "e638-g10-sp-u6q21",
+          "type": "tf",
+          "body": "Mamá y papá son las formas cariñosas de llamar a los padres.",
+          "answer": true,
+          "explain": "Mamá y papá se usan en familia; madre y padre son las formas neutras.",
           "difficulty": 1
         }
       ]

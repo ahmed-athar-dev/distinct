@@ -227,7 +227,20 @@ export function initReveal() {
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 }
 
+const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// عارض الصيغ الصريحة: علامة مزدوجة `` .. `` تعني مقطع رياضيات كامل. المحتوى يُهرَّب دائمًا
+// (لا HTML من البيانات أبدًا) ويُعرض بتجاوز اتجاهي LTR حتى تسلسل الأرقام العربية-الهندية
+// (٠-٩) لا ينعكس داخل النص العربي. العلامة المفردة ` تبقى كما هي بلا تجاوز.
 export function md(text) {
+  const segs = String(text).split('``');
+  if (segs.length % 2 === 0) return mdInline(String(text)); // علامات غير متزنة: عامِلها كنص عادي عبر المسار الآمن نفسه
+  return segs.map((seg, i) => i % 2 === 1
+    ? (seg ? '<bdo dir="ltr" style="direction:ltr;unicode-bidi:bidi-override;font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + escHtml(seg) + '</bdo>' : '')
+    : mdInline(seg)).join('');
+}
+
+function mdInline(text) {
   // تقطيع صريح بالأزواج: الأجزاء الفردية بعد الفصل بـ ` هي مقاطع معادلات/شيفرة، وتُعزل ككتل LTR.
   // تُدمج المقاطع المتجاورة فقط إن فصلها نص قصير بلا أحرف عربية ولا حروف لاتينية (مثل " = " أو " + ").
   const parts = String(text).split('\u0060');
