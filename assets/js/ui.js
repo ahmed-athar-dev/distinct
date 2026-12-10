@@ -14,7 +14,6 @@ const NAV = [
   { href: 'pack.html', icon: 'layers', label: 'رزم المواد (ملخص + نموذج امتحان)' },
   { href: 'offline-pack.html', icon: 'download', label: 'حقيبة الطوارئ' },
   { href: 'daily.html',     icon: 'flag',            label: 'تحدي اليوم' },
-  { href: 'teacher-lab.html', icon: 'graduation-cap', label: 'إنت الأستاذ' },
   { href: 'achievements.html', icon: 'trophy',        label: 'إنجازاتي' },
   { href: 'quiz.html',      icon: 'clipboard-check',  label: 'الاختبارات' },
   { href: 'planner.html',   icon: 'calendar-days',    label: 'المنظم' },
@@ -376,7 +375,7 @@ export function boot(active) {
   refreshIcons();
   // إن لم يوجد ملف تعليمي ولسنا في صفحة الإعداد أو الرئيسية، وجّه لإنشائه
   const page = location.pathname.split('/').pop();
-  if (!store.getProfile() && !['onboarding.html', 'index.html', 'settings.html', 'plans.html', 'about.html', 'stats.html', 'teacher-lab.html'].includes(page)) {
+  if (!store.getProfile() && !['onboarding.html', 'index.html', 'settings.html', 'plans.html', 'about.html', 'stats.html'].includes(page)) {
     location.href = 'onboarding.html?next=' + encodeURIComponent(page);
   }
   guardBlank();
