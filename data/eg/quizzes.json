@@ -1913,7 +1913,7 @@
           "type": "tf",
           "body": "في مقياس 1:100 يمثل كل 1سم في الرسم مترًا واحدًا حقيقيًا.",
           "answer": true,
-          "explain": "100سم = 1م.",
+          "explain": "مقياس 1:100 يعني كل 1 سم في الرسم يساوي 100 سم حقيقية أي مترًا واحدًا.",
           "difficulty": 1
         },
         {
@@ -2039,7 +2039,7 @@
             "-11"
           ],
           "answer": 1,
-          "explain": "(-8)+3=-5.",
+          "explain": "طرح عدد سالب يعني جمع موجبه: (-8)-(-3) = -8+3 = -5.",
           "difficulty": 2
         },
         {
@@ -2114,7 +2114,7 @@
           "type": "tf",
           "body": "كل عدد صحيح عدد نسبي.",
           "answer": true,
-          "explain": "مثل 5=5/1.",
+          "explain": "كل عدد صحيح يكتب كسرًا مقامه 1 مثل 5=5/1 فهو عدد نسبي.",
           "difficulty": 1
         },
         {
@@ -2240,7 +2240,7 @@
             "8"
           ],
           "answer": 1,
-          "explain": "2س=14، س=7.",
+          "explain": "نضيف 4 للطرفين: 2س=14 ثم نقسم على 2 فتكون س=7.",
           "difficulty": 2
         },
         {
@@ -2449,7 +2449,7 @@
           "type": "tf",
           "body": "كلما زاد التكرار زادت زاوية القطاع.",
           "answer": true,
-          "explain": "تناسب طردي.",
+          "explain": "العلاقة طردية: كلما زاد التكرار زادت زاوية القطاع في الدائرة.",
           "difficulty": 1
         },
         {
@@ -2508,7 +2508,7 @@
             "100°"
           ],
           "answer": 3,
-          "explain": "180-80=100.",
+          "explain": "المكملة تكمل 180 درجة: 180-80=100 درجة.",
           "difficulty": 2
         },
         {
@@ -2575,7 +2575,7 @@
             "متساويتان فقط"
           ],
           "answer": 2,
-          "explain": "متكاملتان.",
+          "explain": "الزاويتان المتحالفتان متكاملتان مجموعهما 180 درجة.",
           "difficulty": 1
         },
         {
@@ -2628,7 +2628,7 @@
             "40°"
           ],
           "answer": 0,
-          "explain": "180-110=70.",
+          "explain": "مجموع زوايا المثلث 180 درجة: 180-110=70 درجة.",
           "difficulty": 2
         },
         {
@@ -2681,7 +2681,7 @@
             "270°"
           ],
           "answer": 1,
-          "explain": "(4-2)×180.",
+          "explain": "مجموع زوايا الشكل الرباعي (4-2)×180=360 درجة.",
           "difficulty": 1
         },
         {
@@ -2717,7 +2717,7 @@
           "type": "tf",
           "body": "كل مربع مستطيل، وليس كل مستطيل مربعًا.",
           "answer": true,
-          "explain": "المربع أخص.",
+          "explain": "المربع حالة أخص من المستطيل: كل مربع مستطيل وليس العكس.",
           "difficulty": 1
         },
         {
@@ -2748,7 +2748,7 @@
             "720°"
           ],
           "answer": 0,
-          "explain": "(5-2)×180.",
+          "explain": "مجموع زوايا الخماسي الداخلية (5-2)×180=540 درجة.",
           "difficulty": 2
         },
         {
@@ -2762,7 +2762,7 @@
             "90°"
           ],
           "answer": 2,
-          "explain": "720÷6=120.",
+          "explain": "مجموع زوايا السداسي 720 درجة والزاوية الواحدة 720÷6=120 درجة.",
           "difficulty": 2
         },
         {
@@ -2843,7 +2843,7 @@
             "الإحداثي السيني"
           ],
           "answer": 3,
-          "explain": "الأول سيني.",
+          "explain": "في الزوج المرتب العدد الأول هو الإحداثي السيني.",
           "difficulty": 1
         },
         {
@@ -2851,7 +2851,7 @@
           "type": "tf",
           "body": "النقطة (-3،-4) في الربع الثالث.",
           "answer": true,
-          "explain": "سالب وسالب.",
+          "explain": "الربع الثالث إحداثياه سالبان معًا مثل النقطة (-3،-4).",
           "difficulty": 1
         },
         {
@@ -4599,7 +4599,7 @@
             "64"
           ],
           "answer": 0,
-          "explain": "3×3×3×3=81.",
+          "explain": "3⁴ تعني 3×3×3×3=81.",
           "difficulty": 2
         },
         {
@@ -4867,7 +4867,7 @@
             "6س²"
           ],
           "answer": 2,
-          "explain": "6 وس⁽¹⁺²⁾.",
+          "explain": "نضرب المعاملات ونجمع الأسس: 2×3=6 وس⁽¹⁺²⁾=س³ فيكون 6س³.",
           "difficulty": 2
         },
         {
@@ -4895,7 +4895,7 @@
             "2ص²-10ص"
           ],
           "answer": 0,
-          "explain": "-2ص×-5=10ص.",
+          "explain": "نوزع -2ص على القوسين: -2ص²+10ص لأن -2ص×-5=10ص.",
           "difficulty": 2
         },
         {
@@ -4903,7 +4903,7 @@
           "type": "tf",
           "body": "س(س+1)=س²+س.",
           "answer": true,
-          "explain": "توزيع صحيح.",
+          "explain": "بالتوزيع س×س=س² وس×1=س فيكون الناتج س²+س.",
           "difficulty": 1
         },
         {
@@ -4948,7 +4948,7 @@
             "س²+25"
           ],
           "answer": 0,
-          "explain": "مربع كامل.",
+          "explain": "مربع المجموع: الأول² + 2×الأول×الثاني + الثاني² = س²+10س+25.",
           "difficulty": 2
         },
         {
@@ -5015,7 +5015,7 @@
             "س+8"
           ],
           "answer": 2,
-          "explain": "اقسم كل حد.",
+          "explain": "نقسم كل حد على 4س: 4س²÷4س=س و8س÷4س=2 فيكون س+2.",
           "difficulty": 2
         },
         {
@@ -5045,7 +5045,7 @@
           "type": "written",
           "body": "بسّط: (10أ³-15أ²)÷5أ².",
           "modelAnswer": "10أ³÷5أ²=2أ، -15أ²÷5أ²=-3، الناتج 2أ-3.",
-          "explain": "اقسم كل حد.",
+          "explain": "نقسم كل حد: 10أ³÷5أ²=2أ و-15أ²÷5أ²=-3 فيكون 2أ-3.",
           "difficulty": 3
         }
       ]
@@ -5068,7 +5068,7 @@
             "60سم²"
           ],
           "answer": 2,
-          "explain": "12×5÷2=30.",
+          "explain": "مساحة المثلث = القاعدة×الارتفاع÷2 = 12×5÷2=30 سم².",
           "difficulty": 2
         },
         {
@@ -5216,7 +5216,7 @@
             "تكبير"
           ],
           "answer": 2,
-          "explain": "إزاحة فقط.",
+          "explain": "الانتقال إزاحة للشكل دون تدوير أو انعكاس فيبقى الشكل مطابقًا.",
           "difficulty": 1
         },
         {
@@ -5230,7 +5230,7 @@
             "اللون"
           ],
           "answer": 0,
-          "explain": "تطابق تام.",
+          "explain": "التحويلات الثلاثة تحفظ الأطوال وقياسات الزوايا فيحدث تطابق تام.",
           "difficulty": 1
         },
         {
@@ -5372,7 +5372,7 @@
           "type": "tf",
           "body": "فضاء العينة لحجر النرد فيه 6 نواتج.",
           "answer": true,
-          "explain": "من 1 إلى 6.",
+          "explain": "فضاء عينة حجر النرد النواتج الممكنة من 1 إلى 6 أي 6 نواتج.",
           "difficulty": 1
         },
         {
@@ -5431,7 +5431,7 @@
             "0"
           ],
           "answer": 2,
-          "explain": "المؤكد = 1.",
+          "explain": "احتمال الحدث المؤكد يساوي 1 لأنه يقع دائمًا.",
           "difficulty": 1
         },
         {
@@ -7455,7 +7455,7 @@
             "غير نسبي"
           ],
           "answer": 2,
-          "explain": "دوري = 2/3.",
+          "explain": "العدد الدوري 0.666... يساوي 2/3 فهو عدد نسبي.",
           "difficulty": 1
         },
         {
@@ -7477,7 +7477,7 @@
           "type": "tf",
           "body": "كل عدد صحيح هو عدد نسبي.",
           "answer": true,
-          "explain": "مثل 5=5/1.",
+          "explain": "كل عدد صحيح يكتب كسرًا مقامه 1 مثل 5=5/1 فهو عدد نسبي.",
           "difficulty": 1
         },
         {
@@ -7536,7 +7536,7 @@
             "[2،5]"
           ],
           "answer": 1,
-          "explain": "اتحاد متصل.",
+          "explain": "الاتحاد يغطي الفترة كاملة من 0 إلى 5 مع ضم الطرف 5.",
           "difficulty": 2
         },
         {
@@ -7686,7 +7686,7 @@
           "type": "written",
           "body": "بسّط: √200 + √8 - 10/√2.",
           "modelAnswer": "10√2+2√2-5√2 = 7√2.",
-          "explain": "بسّط كل حد.",
+          "explain": "نبسط كل حد: √200=10√2 و√8=2√2 و10/√2=5√2 فيكون 7√2.",
           "difficulty": 3
         }
       ]
@@ -7709,7 +7709,7 @@
             "8"
           ],
           "answer": 0,
-          "explain": "جذر تربيعي.",
+          "explain": "الأس 1/2 يعني الجذر التربيعي: √16=4.",
           "difficulty": 1
         },
         {
@@ -7790,7 +7790,7 @@
             "4س(2س+12)"
           ],
           "answer": 2,
-          "explain": "ع.م.أ = 4س.",
+          "explain": "العامل المشترك الأكبر 4س فيكون التحليل 4س(2س+3).",
           "difficulty": 2
         },
         {
@@ -7826,7 +7826,7 @@
           "type": "tf",
           "body": "10أب+5أ = 5أ(2ب+1).",
           "answer": true,
-          "explain": "تحليل صحيح.",
+          "explain": "العامل المشترك 5أ: 10أب+5أ = 5أ(2ب+1) تحليل صحيح.",
           "difficulty": 1
         },
         {
@@ -7834,7 +7834,7 @@
           "type": "written",
           "body": "حلل تحليلًا تامًا: 14س³-21س²+7س.",
           "modelAnswer": "7س(2س²-3س+1).",
-          "explain": "ع.م.أ = 7س.",
+          "explain": "العامل المشترك الأكبر 7س فيكون 7س(2س²-3س+1).",
           "difficulty": 3
         }
       ]
@@ -7893,7 +7893,7 @@
           "type": "tf",
           "body": "س²-9=(س+3)(س-3) حالة خاصة (فرق بين مربعين).",
           "answer": true,
-          "explain": "ن=-9 وم=0.",
+          "explain": "فرق بين مربعين: س²-9=(س+3)(س-3) لأن 9=3².",
           "difficulty": 1
         },
         {
@@ -7938,7 +7938,7 @@
             "(س+14)²"
           ],
           "answer": 2,
-          "explain": "مربع كامل.",
+          "explain": "مربع كامل: س²+14س+49=(س+7)² لأن 49=7² و2×7=14.",
           "difficulty": 2
         },
         {
@@ -8086,7 +8086,7 @@
             "الضلعان القائمان فقط"
           ],
           "answer": 1,
-          "explain": "مسلمة و ض.",
+          "explain": "في المثلث القائم تكفي مسلمة الوتر وأحد الضلعين (و، ض) للتطابق.",
           "difficulty": 1
         },
         {
@@ -8094,7 +8094,7 @@
           "type": "tf",
           "body": "المثلثان المتطابقان لهما المساحة نفسها.",
           "answer": true,
-          "explain": "تطابق تام.",
+          "explain": "المثلثان المتطابقان تطابق تام فيتساويان في المساحة.",
           "difficulty": 1
         },
         {
@@ -8139,7 +8139,7 @@
             "متساوي أضلاع"
           ],
           "answer": 2,
-          "explain": "25+144=169.",
+          "explain": "25+144=169=13² فتحققت عكس فيثاغورس فهو قائم.",
           "difficulty": 2
         },
         {
@@ -8161,7 +8161,7 @@
           "type": "tf",
           "body": "مثلث أضلاعه 2،3،4 ليس قائمًا.",
           "answer": true,
-          "explain": "4+9=13≠16.",
+          "explain": "4+9=13 لا تساوي 16=4² فالمثلث ليس قائمًا.",
           "difficulty": 1
         },
         {
@@ -8287,7 +8287,7 @@
             "7.5سم"
           ],
           "answer": 0,
-          "explain": "2/3×15=10.",
+          "explain": "نقطة تقاطع المتوسطات تقسمها بنسبة 2:1 من الرأس: 2/3×15=10 سم.",
           "difficulty": 2
         },
         {
@@ -8362,7 +8362,7 @@
           "type": "tf",
           "body": "كل مثلث متساوي الأضلاع متساوي الساقين.",
           "answer": true,
-          "explain": "حالة خاصة.",
+          "explain": "متساوي الأضلاع حالة خاصة من متساوي الساقين إذ يتساوى ضلعان على الأقل.",
           "difficulty": 1
         },
         {
@@ -8393,7 +8393,7 @@
             "900°"
           ],
           "answer": 2,
-          "explain": "(6-2)×180.",
+          "explain": "مجموع زوايا السداسي الداخلية (6-2)×180=720 درجة.",
           "difficulty": 2
         },
         {
@@ -8527,7 +8527,7 @@
             "20"
           ],
           "answer": 2,
-          "explain": "(20+30)÷2.",
+          "explain": "مركز الفئة = (الحد الأدنى+الحد الأعلى)÷2 = (20+30)÷2=25.",
           "difficulty": 1
         },
         {
@@ -9669,7 +9669,7 @@
             "12"
           ],
           "answer": 3,
-          "explain": "9×4÷3 = 12.",
+          "explain": "بالضرب التبادلي س=9×4÷3=12.",
           "difficulty": 2
         },
         {
@@ -9683,7 +9683,7 @@
             "2:3"
           ],
           "answer": 1,
-          "explain": "نقسم على 2.",
+          "explain": "نقسم الحدين على العامل المشترك 2 فتصبح النسبة 3:4.",
           "difficulty": 1
         },
         {
@@ -9750,7 +9750,7 @@
             "24"
           ],
           "answer": 3,
-          "explain": "أ=8، ج=16.",
+          "explain": "أ=4×2=8 وج=8×2=16 فيكون أ+ج=24.",
           "difficulty": 2
         },
         {
@@ -9825,7 +9825,7 @@
           "type": "tf",
           "body": "5 وسط نسبي بين 5 و5.",
           "answer": true,
-          "explain": "5²=25=5×5.",
+          "explain": "الوسط النسبي م بين أ وب يحقق م²=أ×ب: 5²=25=5×5.",
           "difficulty": 1
         },
         {
@@ -9833,7 +9833,7 @@
           "type": "written",
           "body": "وزع 210 جنيهًا على ثلاثة أشخاص بالنسبة 2:3:5.",
           "modelAnswer": "المجموع 10 أسهم؛ 42 و63 و105 جنيهًا.",
-          "explain": "كل سهم 21.",
+          "explain": "مجموع الأسهم 2+3+5=10 وقيمة السهم 21 فيكون النصيب 42 و63 و105.",
           "difficulty": 3
         }
       ]
@@ -10196,7 +10196,7 @@
           "type": "written",
           "body": "إذا كان س>3 فقارن بين -4س و-12.",
           "modelAnswer": "س>3 يعني -4س < -12 (نعكس الإشارة للضرب في سالب).",
-          "explain": "اضرب في -4.",
+          "explain": "عند الضرب في عدد سالب نعكس إشارة المتباينة: س>3 تعطي -4س<-12.",
           "difficulty": 3
         }
       ]
@@ -10233,7 +10233,7 @@
             "الرأس الأعلى"
           ],
           "answer": 2,
-          "explain": "تناسب طردي.",
+          "explain": "في المثلث يقابل الضلع الأكبر الزاوية الأكبر والعكس صحيح.",
           "difficulty": 1
         },
         {
@@ -10367,7 +10367,7 @@
             "200°"
           ],
           "answer": 1,
-          "explain": "نصف القوس.",
+          "explain": "الزاوية المحيطية تساوي نصف قياس قوسها: 100÷2=50 درجة.",
           "difficulty": 1
         },
         {
@@ -10501,7 +10501,7 @@
             "√7"
           ],
           "answer": 2,
-          "explain": "√(9+16)=5.",
+          "explain": "البعد = √(3²+4²)=√(9+16)=√25=5.",
           "difficulty": 1
         },
         {
@@ -10663,7 +10663,7 @@
             "عشوائية بسيطة"
           ],
           "answer": 2,
-          "explain": "فترة ثابتة.",
+          "explain": "اختيار كل اسم خامس بفترة ثابتة من قائمة مرتبة يسمى عينة منتظمة.",
           "difficulty": 1
         },
         {
@@ -10716,7 +10716,7 @@
             "0"
           ],
           "answer": 1,
-          "explain": "يقع دائمًا.",
+          "explain": "الحدث المؤكد يقع دائمًا فاحتماله يساوي 1.",
           "difficulty": 1
         },
         {
@@ -12470,7 +12470,7 @@
             "32"
           ],
           "answer": 1,
-          "explain": "مربع العدد.",
+          "explain": "ن(أ×أ)=ن(أ)×ن(أ)=5×5=25.",
           "difficulty": 2
         },
         {
@@ -12559,7 +12559,7 @@
           "type": "tf",
           "body": "كل علاقة لها مجال ومدى.",
           "answer": true,
-          "explain": "من تعريفها.",
+          "explain": "من تعريف العلاقة أن لها مجالًا ومدى.",
           "difficulty": 1
         },
         {
@@ -12657,7 +12657,7 @@
             "خطية"
           ],
           "answer": 0,
-          "explain": "أكبر أس 2.",
+          "explain": "أكبر أس للمتغير هو 2 لذلك الدالة تربيعية.",
           "difficulty": 1
         },
         {
@@ -13090,7 +13090,7 @@
             "مربعات الانحرافات عن الوسط"
           ],
           "answer": 3,
-          "explain": "قبل الجذر.",
+          "explain": "التباين متوسط مربعات الانحرافات عن الوسط الحسابي قبل أخذ الجذر.",
           "difficulty": 2
         },
         {
@@ -13548,7 +13548,7 @@
             "ص=2س+1"
           ],
           "answer": 3,
-          "explain": "م=2 ثم ج=1.",
+          "explain": "الميل (5-1)÷(2-0)=2 وبما أنه يمر بـ(0،1) فج=1 فتكون ص=2س+1.",
           "difficulty": 3
         },
         {
@@ -13562,7 +13562,7 @@
             "ص=7"
           ],
           "answer": 3,
-          "explain": "صادة ثابتة.",
+          "explain": "المستقيم الأفقي صادته ثابتة: يمر بـ(3،7) فمعادلته ص=7.",
           "difficulty": 2
         },
         {
@@ -15249,7 +15249,7 @@
             "س=-5 فقط"
           ],
           "answer": 0,
-          "explain": "س=±√25=±5.",
+          "explain": "س²=25 تعني س=±√25 أي س=5 أو س=-5.",
           "difficulty": 1
         },
         {
@@ -16235,7 +16235,7 @@
             "120 درجة"
           ],
           "answer": 0,
-          "explain": "360-60=300.",
+          "explain": "القوسان الصغير والكبير مجموعهما 360 درجة: 360-60=300 درجة.",
           "difficulty": 2
         },
         {
@@ -16369,7 +16369,7 @@
             "115 درجة"
           ],
           "answer": 3,
-          "explain": "180-65=115.",
+          "explain": "الزاويتان المتقابلتان في الرباعي الدائري متكاملتان: 180-65=115 درجة.",
           "difficulty": 1
         },
         {
@@ -26591,7 +26591,7 @@
             "بيضة، حورية، حشرة"
           ],
           "answer": 2,
-          "explain": "أربع مراحل.",
+          "explain": "التحول الكامل للفراشة أربع مراحل مرتبة: بيضة ثم يرقة ثم عذراء ثم حشرة كاملة.",
           "difficulty": 1
         },
         {
@@ -26619,7 +26619,7 @@
             "نقل الأمراض"
           ],
           "answer": 0,
-          "explain": "حشرة نافعة.",
+          "explain": "النحل حشرة نافعة تنتج العسل وتلقح الأزهار أثناء انتقالها بينها.",
           "difficulty": 2
         },
         {
@@ -26686,7 +26686,7 @@
             "النيتروجين"
           ],
           "answer": 2,
-          "explain": "نتنفسه نحن.",
+          "explain": "في البناء الضوئي تمتص النباتات ثاني أكسيد الكربون وتطلق غاز الأكسجين الذي نتنفسه.",
           "difficulty": 1
         },
         {
@@ -26848,7 +26848,7 @@
             "خافت"
           ],
           "answer": 2,
-          "explain": "حدة عالية.",
+          "explain": "الصوت الرفيع يوصف بأنه حاد أي عالي الحدة.",
           "difficulty": 1
         },
         {
@@ -26862,7 +26862,7 @@
             "غناء الطيور"
           ],
           "answer": 0,
-          "explain": "تؤذي الأذن.",
+          "explain": "الضوضاء العالية من الأصوات الضارة التي تؤذي الأذن ويجب تجنبها.",
           "difficulty": 2
         },
         {
@@ -27121,7 +27121,7 @@
           "type": "written",
           "body": "اقترح ثلاث طرق للمحافظة على موارد مصر من التربة والماء.",
           "modelAnswer": "ترشيد استهلاك المياه، ومنع إلقاء المخلفات في النيل والتربة، وحماية الأرض الزراعية من البناء، والتشجير.",
-          "explain": "حلول عملية.",
+          "explain": "نذكر حلولًا عملية مثل ترشيد المياه ومنع إلقاء المخلفات في النيل ووقف التعدي على الأرض الزراعية.",
           "difficulty": 3
         }
       ]
@@ -27225,7 +27225,7 @@
             "العين"
           ],
           "answer": 3,
-          "explain": "حاسة البصر.",
+          "explain": "العين هي عضو الحس الذي يستقبل المؤثرات الضوئية وهي عضو حاسة البصر.",
           "difficulty": 1
         },
         {
@@ -27401,7 +27401,7 @@
             "لا تتغير"
           ],
           "answer": 3,
-          "explain": "قوى متزنة.",
+          "explain": "تساوي قوتين متعاكستين يعني قوى متزنة فلا تتغير الحالة الحركية للجسم.",
           "difficulty": 1
         },
         {
@@ -27630,7 +27630,7 @@
             "ضوئية وحرارية"
           ],
           "answer": 3,
-          "explain": "يضيء ويسخن.",
+          "explain": "المصباح يحول الطاقة الكهربائية إلى طاقة ضوئية يضيء بها وحرارية يسخن بها.",
           "difficulty": 1
         },
         {
@@ -27820,7 +27820,7 @@
             "الرياح"
           ],
           "answer": 0,
-          "explain": "طاقة مائية.",
+          "explain": "اندفاع المياه عبر السد يدير التوربينات فتتولد الكهرباء من الطاقة المائية.",
           "difficulty": 1
         },
         {
@@ -27968,7 +27968,7 @@
             "الترسيب"
           ],
           "answer": 3,
-          "explain": "طمي متراكم.",
+          "explain": "تتكون الدلتا من تراكم الطمي الذي ترسبه مياه النهر عند مصبه.",
           "difficulty": 1
         },
         {
@@ -31937,7 +31937,7 @@
             "a"
           ],
           "answer": 2,
-          "explain": "We say wok.",
+          "explain": "In walk the letter l is silent, so we say wok.",
           "difficulty": 1
         },
         {
@@ -37238,7 +37238,7 @@
           "type": "tf",
           "body": "الطاقة تتدفق باتجاه واحد ولا تعود للشمس.",
           "answer": true,
-          "explain": "تفقد حرارة.",
+          "explain": "الطاقة تتدفق في اتجاه واحد في السلسلة الغذائية وتفقد حرارة في كل حلقة فلا تعود للشمس.",
           "difficulty": 1
         },
         {
@@ -37400,7 +37400,7 @@
           "type": "tf",
           "body": "سجل الملاحظات اليومية أداة عالم لرصد التغيرات.",
           "answer": true,
-          "explain": "توثيق علمي.",
+          "explain": "تسجيل الملاحظات اليومية توثيق علمي يتيح رصد التغيرات ومقارنتها.",
           "difficulty": 1
         },
         {
@@ -38079,7 +38079,7 @@
             "الرئتين"
           ],
           "answer": 2,
-          "explain": "تكيف مائي.",
+          "explain": "الأسماك تتنفس بالخياشيم التي تمتص الأكسجين الذائب في الماء.",
           "difficulty": 1
         },
         {
@@ -38174,7 +38174,7 @@
             "التبخر يترك الأملاح في البحر"
           ],
           "answer": 3,
-          "explain": "البخار نقي.",
+          "explain": "البخار المتصاعد من البحر نقي لأن التبخر يترك الأملاح خلفه فتصل الأمطار عذبة.",
           "difficulty": 1
         },
         {
@@ -38299,7 +38299,7 @@
           "type": "written",
           "body": "فسر: لو كانت مياه الأرض كلها 100 لتر، فكم لترًا منها عذب، وكم لترًا متاحًا فعليًا للاستخدام، وما الدرس المستفاد؟",
           "modelAnswer": "العذب نحو 3 لترات فقط، يتجمد منها نحو لترين، فيبقى المتاح في الأنهار والبحيرات والجوفية أقل من لتر واحد. الدرس: الماء العذب شحيح جدًا ويجب ترشيده وحمايته من التلوث.",
-          "explain": "نسب محسوسة.",
+          "explain": "الماء العذب نحو 3 لترات فقط من كل 100 لتر، والمتاح للشرب أقل من لتر واحد.",
           "difficulty": 3
         }
       ]
@@ -38674,7 +38674,7 @@
             "حقيقة مطلقة"
           ],
           "answer": 0,
-          "explain": "يمكن قياسه.",
+          "explain": "السؤال القابل للاختبار سؤال يمكن الإجابة عنه بتجربة وقياس.",
           "difficulty": 2
         },
         {
@@ -41157,7 +41157,7 @@
             "always"
           ],
           "answer": 3,
-          "explain": "Every time.",
+          "explain": "Always means 100 percent of the time, every single time.",
           "difficulty": 1
         },
         {
@@ -41252,7 +41252,7 @@
             "cut all the trees"
           ],
           "answer": 1,
-          "explain": "Give back.",
+          "explain": "The moral is to appreciate the people who care for us and give back to them.",
           "difficulty": 1
         },
         {
@@ -41604,7 +41604,7 @@
             "wear heavy coats"
           ],
           "answer": 0,
-          "explain": "Keep cool.",
+          "explain": "In a heat wave we keep cool by staying in the shade and drinking cool water.",
           "difficulty": 2
         },
         {
@@ -41766,7 +41766,7 @@
             "three consonants"
           ],
           "answer": 0,
-          "explain": "One sound.",
+          "explain": "A vowel digraph is two vowels together that make one sound, like ea in read.",
           "difficulty": 2
         },
         {
@@ -41774,7 +41774,7 @@
           "type": "tf",
           "body": "«Leaped» is the past of «leap» and it means jumped.",
           "answer": true,
-          "explain": "Past form.",
+          "explain": "Leaped is the past form of leap and it means jumped.",
           "difficulty": 1
         },
         {
@@ -41847,7 +41847,7 @@
             "barn"
           ],
           "answer": 0,
-          "explain": "Market day.",
+          "explain": "On Saturdays the main square is the busiest place because it is market day.",
           "difficulty": 2
         },
         {
@@ -42210,7 +42210,7 @@
             "the ice"
           ],
           "answer": 0,
-          "explain": "Stuck ship.",
+          "explain": "In the story the big ship got stuck in the mud and could not move.",
           "difficulty": 1
         },
         {
@@ -42260,7 +42260,7 @@
           "type": "tf",
           "body": "«Cargo» means goods that are carried by a large ship.",
           "answer": true,
-          "explain": "Ship goods.",
+          "explain": "Cargo means the goods that a large ship carries from place to place.",
           "difficulty": 1
         },
         {
@@ -42333,7 +42333,7 @@
             "sing at night"
           ],
           "answer": 1,
-          "explain": "Protection.",
+          "explain": "The turtles taught Billie to hide in their shells when danger was near.",
           "difficulty": 2
         },
         {
@@ -42341,7 +42341,7 @@
           "type": "tf",
           "body": "An owl is a bird that comes out and hoots at night.",
           "answer": true,
-          "explain": "Night bird.",
+          "explain": "An owl is a night bird: it comes out and hoots after dark.",
           "difficulty": 1
         },
         {
@@ -42422,7 +42422,7 @@
           "type": "tf",
           "body": "«Everything in nature is connected» is written in the present simple because it is a general truth.",
           "answer": true,
-          "explain": "Fact tense.",
+          "explain": "We use the present simple for facts that are always true, like things in nature.",
           "difficulty": 1
         },
         {
@@ -42467,7 +42467,7 @@
             "science was useless"
           ],
           "answer": 1,
-          "explain": "Old wisdom.",
+          "explain": "The elders believed the Earth could talk and share its wisdom with people.",
           "difficulty": 2
         },
         {
@@ -42495,7 +42495,7 @@
             "science is wrong"
           ],
           "answer": 1,
-          "explain": "Connection.",
+          "explain": "The main theme of the story is that everything in nature is connected.",
           "difficulty": 2
         },
         {
@@ -42534,7 +42534,7 @@
             "a kind of food"
           ],
           "answer": 0,
-          "explain": "Born skill.",
+          "explain": "A talent is a natural skill that a person is born with.",
           "difficulty": 1
         },
         {
@@ -42548,7 +42548,7 @@
             "reading stories"
           ],
           "answer": 2,
-          "explain": "Hand work.",
+          "explain": "Crafting with paper means making things with your hands.",
           "difficulty": 1
         },
         {
@@ -42562,7 +42562,7 @@
             "painting and crafting"
           ],
           "answer": 2,
-          "explain": "Her hobby.",
+          "explain": "Nour's hobby is story writing and keeping journals.",
           "difficulty": 2
         },
         {
@@ -42576,7 +42576,7 @@
             "sleep early"
           ],
           "answer": 1,
-          "explain": "Show time.",
+          "explain": "In a talent show people perform their skills in front of an audience.",
           "difficulty": 2
         },
         {
@@ -42710,7 +42710,7 @@
             "a noun meaning an action or result"
           ],
           "answer": 3,
-          "explain": "Noun maker.",
+          "explain": "The suffix -ment turns a verb into a noun that means an action or its result.",
           "difficulty": 2
         },
         {
@@ -42724,7 +42724,7 @@
             "movement"
           ],
           "answer": 2,
-          "explain": "State noun.",
+          "explain": "Friendship has the suffix -ship which makes a noun meaning a state or relation.",
           "difficulty": 2
         },
         {
@@ -42939,7 +42939,7 @@
             "send everyone home"
           ],
           "answer": 0,
-          "explain": "Fast help.",
+          "explain": "The school nurse has to help a hurt student right away.",
           "difficulty": 1
         },
         {
@@ -43020,7 +43020,7 @@
             "to open a gift"
           ],
           "answer": 0,
-          "explain": "Get ready.",
+          "explain": "To pack a suitcase means to put your things inside it before a trip.",
           "difficulty": 1
         },
         {
@@ -43101,7 +43101,7 @@
             "going to"
           ],
           "answer": 2,
-          "explain": "I takes am.",
+          "explain": "We use am going to with I for future plans: I am going to take my passport.",
           "difficulty": 1
         },
         {
@@ -43159,7 +43159,7 @@
           "type": "written",
           "body": "Imagine you are going on a trip. Write five things you are going to do using going to in each sentence.",
           "modelAnswer": "Example: I am going to take my passport. I am going to pack my summer clothes. I am going to visit the temples in Luxor. I am going to take photos with my camera. I am going to buy gifts for my friends.",
-          "explain": "Trip plans.",
+          "explain": "Use be going to plus the base verb for each of the five planned trip actions.",
           "difficulty": 3
         }
       ]
@@ -43291,7 +43291,7 @@
             "cow milk"
           ],
           "answer": 2,
-          "explain": "Warm wool.",
+          "explain": "Sweaters and blankets are made from warm sheep wool.",
           "difficulty": 2
         },
         {
@@ -43386,7 +43386,7 @@
             "something happening now"
           ],
           "answer": 3,
-          "explain": "Right now.",
+          "explain": "At this moment signals the present continuous: something happening right now.",
           "difficulty": 2
         },
         {
@@ -43425,7 +43425,7 @@
             "never"
           ],
           "answer": 2,
-          "explain": "Yearly cut.",
+          "explain": "Workers cut the wool of sheep once a year, in the shearing season.",
           "difficulty": 1
         },
         {
@@ -43506,7 +43506,7 @@
             "the Solar Wind"
           ],
           "answer": 1,
-          "explain": "Milky name.",
+          "explain": "Our galaxy is called the Milky Way.",
           "difficulty": 1
         },
         {
@@ -43534,7 +43534,7 @@
             "a kind of rocket"
           ],
           "answer": 0,
-          "explain": "Star shows.",
+          "explain": "A planetarium is a place where you watch shows about stars and planets.",
           "difficulty": 2
         },
         {
@@ -43601,7 +43601,7 @@
             "most largest"
           ],
           "answer": 1,
-          "explain": "The + -est.",
+          "explain": "For the superlative we use the plus -est: Jupiter is the largest planet.",
           "difficulty": 1
         },
         {
@@ -43763,7 +43763,7 @@
             "a strong storm"
           ],
           "answer": 1,
-          "explain": "Soft wind.",
+          "explain": "A breeze is a light, gentle wind.",
           "difficulty": 1
         },
         {
@@ -43777,7 +43777,7 @@
             "wrote on the wall"
           ],
           "answer": 1,
-          "explain": "Soft voice.",
+          "explain": "Whispered means spoke very softly, in a quiet voice.",
           "difficulty": 2
         },
         {
@@ -43791,7 +43791,7 @@
             "a new tablet"
           ],
           "answer": 1,
-          "explain": "Game stage.",
+          "explain": "A level in a game is a stage where you finish tasks to move forward.",
           "difficulty": 2
         },
         {
@@ -43880,7 +43880,7 @@
           "type": "tf",
           "body": "Yesterday and last week are time words that signal the past simple.",
           "answer": true,
-          "explain": "Past words.",
+          "explain": "Time words like yesterday and last week signal the past simple tense.",
           "difficulty": 1
         },
         {
@@ -43992,7 +43992,7 @@
             "to buy souvenirs"
           ],
           "answer": 1,
-          "explain": "Sea sport.",
+          "explain": "To snorkel means to swim with a mask and a short breathing tube.",
           "difficulty": 1
         },
         {
@@ -44073,7 +44073,7 @@
             "take"
           ],
           "answer": 1,
-          "explain": "She takes.",
+          "explain": "With she in the present simple we add -s: she takes photos.",
           "difficulty": 1
         },
         {
@@ -44235,7 +44235,7 @@
             "a garden tool"
           ],
           "answer": 0,
-          "explain": "Plant food.",
+          "explain": "A natural fertilizer is food for plants made from natural things.",
           "difficulty": 1
         },
         {
@@ -44277,7 +44277,7 @@
             "make a tasty drink"
           ],
           "answer": 3,
-          "explain": "Red drink.",
+          "explain": "The family uses hibiscus to make a tasty red drink.",
           "difficulty": 2
         },
         {
@@ -44316,7 +44316,7 @@
             "is flying"
           ],
           "answer": 0,
-          "explain": "Are + ing.",
+          "explain": "Listen! signals now, so we use the present continuous: the birds are flying.",
           "difficulty": 1
         },
         {
@@ -44411,7 +44411,7 @@
             "protect themselves from the sun"
           ],
           "answer": 3,
-          "explain": "Strong sun.",
+          "explain": "In Aswan the sun is very strong, so people sit in the shade to protect themselves.",
           "difficulty": 2
         },
         {
@@ -44455,7 +44455,7 @@
           "type": "written",
           "body": "Write a short narrative story about a trip you took: a beginning (when and where), a middle (what you saw and did), and an end (how you felt).",
           "modelAnswer": "Example: Last Friday, my family and I visited a beautiful park in our city. We saw colorful flowers, tall trees, and a small lake with ducks. We walked, took photos, and ate lunch under a big tree. I felt very happy, and I want to go there again.",
-          "explain": "Trip story.",
+          "explain": "A narrative has a beginning, a middle, and an end, told in the past tense.",
           "difficulty": 3
         }
       ]
@@ -44478,7 +44478,7 @@
             "a shop"
           ],
           "answer": 2,
-          "explain": "Fast help.",
+          "explain": "A paramedic helps people in an emergency and gives fast medical help.",
           "difficulty": 1
         },
         {
@@ -44573,7 +44573,7 @@
             "able"
           ],
           "answer": 0,
-          "explain": "Is able to.",
+          "explain": "We say is able to: she is able to speak with the officer.",
           "difficulty": 1
         },
         {
@@ -44609,7 +44609,7 @@
           "type": "tf",
           "body": "After can we always use the base verb: can play, not can to play.",
           "answer": true,
-          "explain": "Base verb.",
+          "explain": "After can we always use the base verb: can play, not can to play.",
           "difficulty": 1
         },
         {
@@ -44763,7 +44763,7 @@
             "sunlight into electricity"
           ],
           "answer": 3,
-          "explain": "Sun power.",
+          "explain": "Solar panels turn sunlight into electricity.",
           "difficulty": 2
         },
         {
@@ -44771,7 +44771,7 @@
           "type": "tf",
           "body": "Granite is a very hard stone that ancient Egyptians used for statues.",
           "answer": true,
-          "explain": "Hard stone.",
+          "explain": "Granite is a very hard stone; ancient Egyptians used it for statues.",
           "difficulty": 1
         },
         {
@@ -44816,7 +44816,7 @@
             "not allowed"
           ],
           "answer": 3,
-          "explain": "Forbidden.",
+          "explain": "Mustn't means something is not allowed, like throwing rubbish.",
           "difficulty": 1
         },
         {
@@ -44933,7 +44933,7 @@
           "type": "tf",
           "body": "Linen was perfect for hot weather because it is light and cool.",
           "answer": true,
-          "explain": "Cool cloth.",
+          "explain": "Linen was perfect for hot weather because it is a light, cool cloth.",
           "difficulty": 1
         },
         {
@@ -44964,7 +44964,7 @@
             "a small book with pictures and information about a place"
           ],
           "answer": 3,
-          "explain": "Info book.",
+          "explain": "A brochure is a small book with pictures and information about a place.",
           "difficulty": 1
         },
         {
@@ -45014,7 +45014,7 @@
           "type": "tf",
           "body": "To board means to get on a plane, a bus, or a train.",
           "answer": true,
-          "explain": "Getting on.",
+          "explain": "To board means to get on a plane, a bus, or a train.",
           "difficulty": 1
         },
         {
@@ -45087,7 +45087,7 @@
             "went"
           ],
           "answer": 3,
-          "explain": "Go to went.",
+          "explain": "The past of go is went, an irregular verb.",
           "difficulty": 2
         },
         {
@@ -45249,7 +45249,7 @@
             "she broke a stick"
           ],
           "answer": 1,
-          "explain": "Idea sign.",
+          "explain": "She snapped her fingers to make a quick sound because she had an idea.",
           "difficulty": 2
         },
         {
@@ -45338,7 +45338,7 @@
           "type": "tf",
           "body": "After didn't we use the base verb: they didn't listen.",
           "answer": true,
-          "explain": "Base verb.",
+          "explain": "After didn't we use the base verb: they didn't listen.",
           "difficulty": 1
         },
         {
@@ -45478,7 +45478,7 @@
             "shapes stone, wood, or metal into art"
           ],
           "answer": 3,
-          "explain": "Shapes art.",
+          "explain": "A sculptor is an artist who shapes stone, wood, or metal into art.",
           "difficulty": 2
         },
         {
@@ -45500,7 +45500,7 @@
           "type": "tf",
           "body": "A masterpiece is a piece of art made with great skill that people remember.",
           "answer": true,
-          "explain": "Great art.",
+          "explain": "A masterpiece is a piece of art made with great skill that people remember.",
           "difficulty": 1
         },
         {
@@ -45670,7 +45670,7 @@
           "type": "written",
           "body": "Write a short paragraph about an artwork you would like to create: what it is, what tools you need, and why it is special to you.",
           "modelAnswer": "Example: I would like to paint a big canvas of the Nile at sunset. I need a canvas, a paintbrush, and a palette with orange, blue, and gold colors. It is special to me because the Nile is the heart of Egypt, and I want people to feel its beauty when they see my painting.",
-          "explain": "My artwork.",
+          "explain": "Describe your artwork: what it is, what it is made of, and why you chose it.",
           "difficulty": 3
         }
       ]
@@ -45707,7 +45707,7 @@
             "moving from side to side to keep time"
           ],
           "answer": 3,
-          "explain": "Keeps time.",
+          "explain": "A pendulum keeps time by moving from side to side at a steady rate.",
           "difficulty": 1
         },
         {
@@ -45855,7 +45855,7 @@
             "assembled the wood"
           ],
           "answer": 0,
-          "explain": "Plan first.",
+          "explain": "Before building, the engineer drew a blueprint: a plan comes first.",
           "difficulty": 1
         },
         {
@@ -45883,7 +45883,7 @@
             "moves from side to side to keep time accurately"
           ],
           "answer": 3,
-          "explain": "Keeps time.",
+          "explain": "The pendulum moves from side to side to keep the clock's time accurate.",
           "difficulty": 2
         },
         {
@@ -45936,7 +45936,7 @@
             "sea animals"
           ],
           "answer": 2,
-          "explain": "Old things.",
+          "explain": "An archaeologist studies ancient places and old objects.",
           "difficulty": 1
         },
         {
@@ -45950,7 +45950,7 @@
             "a tall gate"
           ],
           "answer": 2,
-          "explain": "Tomb room.",
+          "explain": "A chamber is a special room inside a tomb.",
           "difficulty": 1
         },
         {
@@ -46017,7 +46017,7 @@
             "have"
           ],
           "answer": 3,
-          "explain": "They have.",
+          "explain": "Present perfect with a plural subject: experts have restored the temple.",
           "difficulty": 1
         },
         {
@@ -46112,7 +46112,7 @@
             "Alexandria, by the sea"
           ],
           "answer": 1,
-          "explain": "Far south.",
+          "explain": "The Temple of Dakka stood in Nubia, near Egypt's southern border.",
           "difficulty": 1
         },
         {
@@ -46148,7 +46148,7 @@
           "type": "tf",
           "body": "Toth is the ancient god of wisdom mentioned in the Dakka text.",
           "answer": true,
-          "explain": "Wisdom god.",
+          "explain": "Toth is the ancient god of wisdom mentioned in the Dakka text.",
           "difficulty": 1
         },
         {
@@ -46260,7 +46260,7 @@
             "are used to"
           ],
           "answer": 0,
-          "explain": "Past habit.",
+          "explain": "Used to shows a past habit: students used to write on small boards.",
           "difficulty": 1
         },
         {
@@ -46302,7 +46302,7 @@
             "with -ed"
           ],
           "answer": 0,
-          "explain": "Base form.",
+          "explain": "After used to, the verb is always in the base form.",
           "difficulty": 2
         },
         {
@@ -46422,7 +46422,7 @@
             "a train that runs on a single track above the ground"
           ],
           "answer": 3,
-          "explain": "One track.",
+          "explain": "A monorail is a train that runs on a single track above the ground.",
           "difficulty": 1
         },
         {
@@ -46472,7 +46472,7 @@
           "type": "tf",
           "body": "The electric bus helps the environment because it makes no smoke.",
           "answer": true,
-          "explain": "Clean bus.",
+          "explain": "The electric bus makes no smoke, so it helps keep the environment clean.",
           "difficulty": 1
         },
         {
@@ -46553,7 +46553,7 @@
           "type": "tf",
           "body": "When the if-clause comes first, we put a comma after it.",
           "answer": true,
-          "explain": "Comma rule.",
+          "explain": "When the if-clause comes first, we put a comma after it.",
           "difficulty": 1
         },
         {
@@ -46634,7 +46634,7 @@
           "type": "tf",
           "body": "Eating or drinking on the electric bus is against the rules.",
           "answer": true,
-          "explain": "Bus rules.",
+          "explain": "Eating or drinking on the electric bus is against the rules.",
           "difficulty": 1
         },
         {
@@ -46665,7 +46665,7 @@
             "covered with reddish-brown spots from getting old and wet"
           ],
           "answer": 3,
-          "explain": "Old metal.",
+          "explain": "Rusty describes metal covered with reddish-brown spots from getting wet and old.",
           "difficulty": 1
         },
         {
@@ -46693,7 +46693,7 @@
             "fix pipes"
           ],
           "answer": 1,
-          "explain": "Free help.",
+          "explain": "Volunteers are people who offer to help without being paid.",
           "difficulty": 2
         },
         {
@@ -46715,7 +46715,7 @@
           "type": "tf",
           "body": "A fountain is a structure that sends water up into the air.",
           "answer": true,
-          "explain": "Water show.",
+          "explain": "A fountain is a structure that sends water up into the air.",
           "difficulty": 1
         },
         {
@@ -49447,7 +49447,7 @@
             "ضوء الشمس مباشرة"
           ],
           "answer": 0,
-          "explain": "تنفس خلوي.",
+          "explain": "تنتج الطاقة في الخلايا من حرق الغذاء بالأكسجين في عملية التنفس الخلوي.",
           "difficulty": 2
         },
         {
@@ -49712,7 +49712,7 @@
           "type": "tf",
           "body": "يمتص الجذر الماء من التربة وينتقل عبر الساق إلى الأوراق لتستخدمه في البناء الضوئي.",
           "answer": true,
-          "explain": "مسار الماء.",
+          "explain": "يمتص الجذر الماء من التربة فينتقل عبر الساق إلى الأوراق لتصنع الغذاء بالبناء الضوئي.",
           "difficulty": 1
         },
         {
@@ -49866,7 +49866,7 @@
             "الشمس تبعد عنه"
           ],
           "answer": 0,
-          "explain": "فقد الطاقة.",
+          "explain": "يستهلك الكائن أغلب الطاقة في أنشطته الحيوية فتقل الطاقة المنتقلة للحلقة التالية.",
           "difficulty": 2
         },
         {
@@ -49905,7 +49905,7 @@
             "ينقل البذور فقط"
           ],
           "answer": 2,
-          "explain": "بوم وفئران.",
+          "explain": "البوم يفترس الفئران التي تتلف المحاصيل لذلك يعد صديقًا للفلاح.",
           "difficulty": 1
         },
         {
@@ -49955,7 +49955,7 @@
           "type": "tf",
           "body": "الصيد الجائر والتلوث يكسران حلقات السلاسل الغذائية ويخلان بتوازن البيئة.",
           "answer": true,
-          "explain": "تهديد بيئي.",
+          "explain": "الصيد الجائر والتلوث يكسران حلقات السلاسل الغذائية ويخلان بتوازن البيئة.",
           "difficulty": 1
         },
         {
@@ -50109,7 +50109,7 @@
             "أسهل فلزين صهرًا"
           ],
           "answer": 0,
-          "explain": "نشاط قليل.",
+          "explain": "الذهب والفضة فلزان قليلا النشاط الكيميائي فلا يصدآن بسهولة لذلك تصنع منهما الحلي.",
           "difficulty": 2
         },
         {
@@ -50190,7 +50190,7 @@
             "الرياح والرمال"
           ],
           "answer": 1,
-          "explain": "صور الهطول.",
+          "explain": "من صور الهطول المطر والثلج وحبات البرد.",
           "difficulty": 2
         },
         {
@@ -50243,7 +50243,7 @@
             "شدة الإشعاع الشمسي أكبر فتزيد طاقة جزيئات الماء"
           ],
           "answer": 3,
-          "explain": "حرارة أكبر.",
+          "explain": "في المناطق الحارة تزيد شدة الإشعاع الشمسي فتزيد طاقة جزيئات الماء ويسرع التبخر.",
           "difficulty": 2
         },
         {
@@ -50257,7 +50257,7 @@
             "يفقد ذراته"
           ],
           "answer": 0,
-          "explain": "إطلاق طاقة.",
+          "explain": "عند التكاثف يطلق بخار الماء الطاقة التي اكتسبها عند تبخره.",
           "difficulty": 2
         },
         {
@@ -50271,7 +50271,7 @@
             "الهواء يمتص الماء"
           ],
           "answer": 0,
-          "explain": "تبخر أسرع.",
+          "explain": "حرارة الشمس تزيد سرعة تبخر الماء من الملابس فتجف أسرع.",
           "difficulty": 2
         },
         {
@@ -50352,7 +50352,7 @@
             "تقل فيصعد لأعلى"
           ],
           "answer": 3,
-          "explain": "كثافة أقل.",
+          "explain": "الماء الساخن كثافته أقل من البارد فيصعد لأعلى في تيار الحمل الحراري.",
           "difficulty": 2
         },
         {
@@ -50360,7 +50360,7 @@
           "type": "tf",
           "body": "الخشب والبلاستيك موصلات رديئة للحرارة لذلك تصنع منها مقابض الأواني.",
           "answer": true,
-          "explain": "عزل حراري.",
+          "explain": "الخشب والبلاستيك موصلات رديئة للحرارة أي عوازل جيدة لذلك تصنع منها مقابض الأواني.",
           "difficulty": 1
         },
         {
@@ -50391,7 +50391,7 @@
             "لا يتغير أبدًا"
           ],
           "answer": 0,
-          "explain": "طقس ومناخ.",
+          "explain": "الطقس حالة الجو في وقت قصير أما المناخ فمتوسط حالة الجو عبر سنوات طويلة.",
           "difficulty": 1
         },
         {
@@ -50433,7 +50433,7 @@
             "منع الأمطار"
           ],
           "answer": 0,
-          "explain": "تحذير مبكر.",
+          "explain": "التنبؤ بالطقس يتيح التحذير المبكر من العواصف والفيضانات.",
           "difficulty": 2
         },
         {
@@ -50472,7 +50472,7 @@
             "التسخين غير المتساوي لسطح الأرض بالشمس"
           ],
           "answer": 3,
-          "explain": "سبب الرياح.",
+          "explain": "تهب الرياح بسبب التسخين غير المتساوي لسطح الأرض بأشعة الشمس.",
           "difficulty": 1
         },
         {
@@ -50500,7 +50500,7 @@
             "الأمواج تدفعه"
           ],
           "answer": 2,
-          "explain": "نسيم نهاري.",
+          "explain": "نهارًا يسخن البر أسرع من الماء فيهب نسيم البحر من البحر إلى البر.",
           "difficulty": 2
         },
         {
@@ -50603,7 +50603,7 @@
           "type": "tf",
           "body": "نشاط حيوانات الصحراء ليلًا مثال على التكيف السلوكي هربًا من حرارة النهار.",
           "answer": true,
-          "explain": "نشاط ليلي.",
+          "explain": "نشاط حيوانات الصحراء ليلًا تكيف سلوكي هربًا من حرارة النهار.",
           "difficulty": 1
         },
         {
@@ -50634,7 +50634,7 @@
             "سماع الفريسة فقط"
           ],
           "answer": 1,
-          "explain": "آذان الفنك.",
+          "explain": "آذان الثعلب الفنك الكبيرة تساعده على التخلص من الحرارة الزائدة.",
           "difficulty": 1
         },
         {
@@ -50648,7 +50648,7 @@
             "لون أسود"
           ],
           "answer": 1,
-          "explain": "تكيف قطبى.",
+          "explain": "يتكيف الدب القطبي بفراء كثيف وطبقة دهنية عازلة ولون أبيض للتمويه.",
           "difficulty": 1
         },
         {
@@ -50662,7 +50662,7 @@
             "حجب الضوء"
           ],
           "answer": 1,
-          "explain": "جذور عميقة.",
+          "explain": "جذور النباتات الصحراوية الطويلة تصل إلى الماء الجوفي العميق.",
           "difficulty": 2
         },
         {
@@ -50676,7 +50676,7 @@
             "يحولها لنباتات"
           ],
           "answer": 0,
-          "explain": "خطر التغير.",
+          "explain": "إذا تغيرت البيئة أسرع من قدرة الكائنات على التكيف هددها ذلك بالانقراض.",
           "difficulty": 2
         },
         {
@@ -50684,7 +50684,7 @@
           "type": "tf",
           "body": "الصفة التكيفية المفيدة في بيئة ما قد تكون عبئًا في بيئة أخرى مختلفة.",
           "answer": true,
-          "explain": "تكيف نسبي.",
+          "explain": "التكيف نسبي: صفة مفيدة في بيئة قد تصبح عبئًا في بيئة مختلفة.",
           "difficulty": 1
         },
         {
@@ -50692,7 +50692,7 @@
           "type": "written",
           "body": "قارن بين كائنين يعيش أحدهما في الصحراء والآخر في القطب من حيث تكيفات كل منهما مع الحرارة والماء والغذاء.",
           "modelAnswer": "مثال: الجمل في الصحراء: يتحمل العطش طويلًا ويخزن دهونًا في سنامه تمد بالطاقة، وأطرافه تناسب الرمال. الدب القطبي: يعزل فراؤه الكثيف ودهنه السميك جسمه من البرد، ولونه الأبيض يخفيه أثناء الصيد. الصحراء تحديها الحرارة والجفاف، والقطب تحديه البرودة وقلة الغذاء؛ ولكل كائن حلوله الخاصة.",
-          "explain": "صحراء وقطب.",
+          "explain": "نقارن تكيف كائن صحراوي يواجه الحر والجفاف بكائن قطبي يواجه البرد والجليد.",
           "difficulty": 3
         }
       ]
@@ -50757,7 +50757,7 @@
             "يسبب الأمراض فقط"
           ],
           "answer": 0,
-          "explain": "تنوع مفيد.",
+          "explain": "تنوع الصفات الموروثة يتيح لبعض الأفراد النجاة عند تغير البيئة فيستمر النوع.",
           "difficulty": 2
         },
         {
@@ -50838,7 +50838,7 @@
             "الصخر الأم"
           ],
           "answer": 1,
-          "explain": "طبقة سطحية.",
+          "explain": "أفضل طبقات التربة للزراعة الطبقة السطحية الغنية بالدبال.",
           "difficulty": 2
         },
         {
@@ -50919,7 +50919,7 @@
             "قطع الأشجار"
           ],
           "answer": 2,
-          "explain": "مدن خضراء.",
+          "explain": "المدن الصديقة للبيئة تعتمد النقل النظيف والطاقة الشمسية والمساحات الخضراء.",
           "difficulty": 2
         },
         {
@@ -50935,7 +50935,7 @@
           "type": "written",
           "body": "اكتب خطة من خمس نقاط لجعل مدرستك أو حيك أكثر صداقة للبيئة.",
           "modelAnswer": "مثال: أولًا وضع سلال مخصصة لفرز الورق والبلاستيك لإعادة التدوير. ثانيًا زراعة أشجار ومساحات خضراء حول المدرسة لتنقية الهواء. ثالثًا ترشيد الكهرباء بإطفاء الأنوار والمراوح في الفصول الخالية. رابعًا تنظيم حملة أسبوعية لنظافة الشوارع المحيطة. خامسًا نشر الوعي بين الزملاء بعدم إلقاء المخلفات في الأرض أو المصارف المائية.",
-          "explain": "خطة خضراء.",
+          "explain": "الخطة تضع خطوات عملية مثل فرز المخلفات وترشيد الكهرباء والمياه وزراعة الأسطح.",
           "difficulty": 3
         }
       ]
@@ -54725,7 +54725,7 @@
             "small"
           ],
           "answer": 0,
-          "explain": "Inside: in.",
+          "explain": "In means inside: the bird is in the cage.",
           "difficulty": 1
         },
         {
@@ -54859,7 +54859,7 @@
             "five"
           ],
           "answer": 2,
-          "explain": "Seven days.",
+          "explain": "There are seven days in a week.",
           "difficulty": 1
         },
         {
@@ -55197,7 +55197,7 @@
             "It's sunny"
           ],
           "answer": 3,
-          "explain": "Sun: sunny.",
+          "explain": "When the sun shines, the weather is sunny.",
           "difficulty": 1
         },
         {
@@ -55292,7 +55292,7 @@
             "keep"
           ],
           "answer": 2,
-          "explain": "c-a-p: cap.",
+          "explain": "Blend the sounds c-a-p together and you get the word cap.",
           "difficulty": 1
         },
         {
@@ -55454,7 +55454,7 @@
             "log"
           ],
           "answer": 3,
-          "explain": "l-o-g: log.",
+          "explain": "Blend the sounds l-o-g together and you get the word log.",
           "difficulty": 1
         },
         {
@@ -55616,7 +55616,7 @@
             "bug"
           ],
           "answer": 3,
-          "explain": "b-u-g: bug.",
+          "explain": "Blend the sounds b-u-g together and you get the word bug.",
           "difficulty": 1
         },
         {
@@ -55764,7 +55764,7 @@
             "bird, fish, frog"
           ],
           "answer": 0,
-          "explain": "Farm group.",
+          "explain": "A cow, a duck, and a goat all live on a farm.",
           "difficulty": 1
         },
         {
@@ -55800,7 +55800,7 @@
           "type": "tf",
           "body": "We say «There are 3 ducks» for many things and «There is 1 duck» for one.",
           "answer": true,
-          "explain": "Is vs are.",
+          "explain": "We use there is for one thing and there are for many things.",
           "difficulty": 1
         },
         {
@@ -58708,7 +58708,7 @@
             "rad"
           ],
           "answer": 2,
-          "explain": "r-e-d: red.",
+          "explain": "Sound out r-e-d and blend the sounds to read the word red.",
           "difficulty": 2
         },
         {
@@ -58775,7 +58775,7 @@
             "five"
           ],
           "answer": 0,
-          "explain": "5 + 5 = 10.",
+          "explain": "Each hand has five fingers, so two hands have ten: 5 + 5 = 10.",
           "difficulty": 1
         },
         {
@@ -58870,7 +58870,7 @@
             "kitty"
           ],
           "answer": 2,
-          "explain": "kit - kite.",
+          "explain": "Magic e makes the vowel say its name: kit becomes kite.",
           "difficulty": 2
         },
         {
@@ -59018,7 +59018,7 @@
             "read"
           ],
           "answer": 2,
-          "explain": "draw: /d/.",
+          "explain": "The word draw starts with the sound /d/.",
           "difficulty": 1
         },
         {
@@ -59599,7 +59599,7 @@
             "buzzing"
           ],
           "answer": 3,
-          "explain": "Bees buzz.",
+          "explain": "A bee makes a buzzing sound.",
           "difficulty": 2
         },
         {
@@ -59666,7 +59666,7 @@
             "pine"
           ],
           "answer": 3,
-          "explain": "pin - pine.",
+          "explain": "Magic e makes the vowel say its name: pin becomes pine.",
           "difficulty": 1
         },
         {
@@ -59800,7 +59800,7 @@
             "belt"
           ],
           "answer": 1,
-          "explain": "jump: -mp.",
+          "explain": "The word jump ends with the blend -mp.",
           "difficulty": 1
         },
         {
@@ -59814,7 +59814,7 @@
             "gift"
           ],
           "answer": 3,
-          "explain": "gift: -ft.",
+          "explain": "The word gift ends with the blend -ft.",
           "difficulty": 1
         },
         {
@@ -60071,7 +60071,7 @@
             "taxi"
           ],
           "answer": 0,
-          "explain": "Planes fly.",
+          "explain": "A plane is the one that flies in the sky.",
           "difficulty": 1
         },
         {
@@ -60247,7 +60247,7 @@
             "short"
           ],
           "answer": 2,
-          "explain": "Huge = ضخم.",
+          "explain": "Huge means very big, like the pyramids.",
           "difficulty": 2
         },
         {
@@ -60448,7 +60448,7 @@
             "no things"
           ],
           "answer": 2,
-          "explain": "Many = are.",
+          "explain": "We use there are when we talk about many things.",
           "difficulty": 1
         },
         {
@@ -60462,7 +60462,7 @@
             "bird"
           ],
           "answer": 1,
-          "explain": "Man's head.",
+          "explain": "The Sphinx has the body of a lion and the head of a man.",
           "difficulty": 1
         },
         {
@@ -60476,7 +60476,7 @@
             "song"
           ],
           "answer": 1,
-          "explain": "salt: -lt.",
+          "explain": "The word salt ends with the final blend -lt.",
           "difficulty": 1
         },
         {
@@ -69564,7 +69564,7 @@
             "red"
           ],
           "answer": 1,
-          "explain": "ll in bell.",
+          "explain": "The word bell has the double consonants ll.",
           "difficulty": 1
         },
         {
@@ -69938,7 +69938,7 @@
           "type": "tf",
           "body": "In a good team, every teammate has a job and we listen to every idea.",
           "answer": true,
-          "explain": "Team rules.",
+          "explain": "In a good team every teammate has a job and we listen to every idea.",
           "difficulty": 1
         },
         {
@@ -70050,7 +70050,7 @@
             "go"
           ],
           "answer": 2,
-          "explain": "Past of go.",
+          "explain": "Yesterday signals the past, and the past of go is went.",
           "difficulty": 1
         },
         {
@@ -70100,7 +70100,7 @@
           "type": "tf",
           "body": "This term we learned greetings, family words, places, stories, cooperation, and dreams.",
           "answer": true,
-          "explain": "Term recap.",
+          "explain": "This is a recap of the term: greetings, family words, places, stories, and cooperation.",
           "difficulty": 1
         },
         {
@@ -86549,7 +86549,7 @@
             "التبخر"
           ],
           "answer": 1,
-          "explain": "تقصر وتطول.",
+          "explain": "تعمل العضلة عن طريق الانقباض فيتقصر طولها ثم الانبساط فتعود لطولها.",
           "difficulty": 1
         },
         {
@@ -86599,7 +86599,7 @@
           "type": "tf",
           "body": "عضلات المعدة التي تهضم الطعام تعمل دون أن نتحكم فيها.",
           "answer": true,
-          "explain": "لا إرادية.",
+          "explain": "عضلات المعدة عضلات لا إرادية تعمل دون تحكم منا لتهضم الطعام.",
           "difficulty": 1
         },
         {
@@ -86630,7 +86630,7 @@
             "مطاط يتمدد"
           ],
           "answer": 1,
-          "explain": "اتجاه واحد.",
+          "explain": "مفصل الكوع يتحرك في اتجاه واحد مثل مفصلة الباب.",
           "difficulty": 1
         },
         {
@@ -86680,7 +86680,7 @@
           "type": "tf",
           "body": "فيتامين د من شمس الصباح يساعد العظام على الاستفادة من الكالسيوم.",
           "answer": true,
-          "explain": "شمس وعظام.",
+          "explain": "فيتامين د الذي يصنعه الجلد بشمس الصباح يساعد العظام على الاستفادة من الكالسيوم.",
           "difficulty": 1
         },
         {
@@ -86739,7 +86739,7 @@
             "حركة الرياح فقط"
           ],
           "answer": 2,
-          "explain": "مدار وميل.",
+          "explain": "تحدث الفصول بدوران الأرض حول الشمس مع ميل محورها.",
           "difficulty": 1
         },
         {
@@ -86842,7 +86842,7 @@
           "type": "tf",
           "body": "في الصيف يشتد نمو النبات وتنضج الثمار كالمانجو.",
           "answer": true,
-          "explain": "صيف الحصاد.",
+          "explain": "في الصيف يشتد نمو النبات وتنضج الثمار مثل المانجو لذلك يعد موسم حصاد.",
           "difficulty": 1
         },
         {
@@ -86915,7 +86915,7 @@
             "الملابس القطنية الخفيفة"
           ],
           "answer": 0,
-          "explain": "دفء الشتاء.",
+          "explain": "يتكيف الإنسان مع الشتاء بلبس الصوف وتناول المشروبات الدافئة.",
           "difficulty": 2
         },
         {
@@ -86982,7 +86982,7 @@
             "حماية البذرة"
           ],
           "answer": 3,
-          "explain": "غلاف حماية.",
+          "explain": "قشرة البذرة غلاف خارجي وظيفته حماية البذرة.",
           "difficulty": 1
         },
         {
@@ -87116,7 +87116,7 @@
             "الزهرة"
           ],
           "answer": 0,
-          "explain": "جذير أولًا.",
+          "explain": "أول ما يخرج من البذرة عند الإنبات هو الجذير.",
           "difficulty": 1
         },
         {
@@ -87130,7 +87130,7 @@
             "يمتص الماء ويثبت النبتة"
           ],
           "answer": 3,
-          "explain": "ماء وتثبيت.",
+          "explain": "يخرج الجذير أولًا ليمتص الماء من التربة ويثبت النبتة فيها.",
           "difficulty": 1
         },
         {
@@ -87144,7 +87144,7 @@
             "التربة"
           ],
           "answer": 0,
-          "explain": "ريشة للضوء.",
+          "explain": "تتجه الريشة نحو أعلى في اتجاه الضوء.",
           "difficulty": 1
         },
         {
@@ -87239,7 +87239,7 @@
             "جذور أطول فقط"
           ],
           "answer": 2,
-          "explain": "تنافس يضعف.",
+          "explain": "تتنافس النباتات المتزاحمة على الضوء والماء فيضعف نموها.",
           "difficulty": 2
         },
         {
@@ -87320,7 +87320,7 @@
             "توفير الوقت"
           ],
           "answer": 1,
-          "explain": "تكرار يؤكد.",
+          "explain": "نكرر التجربة على أكثر من نبتة للتأكد أن النتيجة ليست صدفة.",
           "difficulty": 2
         },
         {
@@ -87454,7 +87454,7 @@
             "المتك على رأس السداة"
           ],
           "answer": 3,
-          "explain": "متك السداة.",
+          "explain": "تنتج حبوب اللقاح في المتك الموجود على رأس السداة.",
           "difficulty": 1
         },
         {
@@ -87468,7 +87468,7 @@
             "الميسم (المتاع)"
           ],
           "answer": 3,
-          "explain": "ميسم أنثوي.",
+          "explain": "الميسم (المتاع) هو العضو الأنثوي في الزهرة وفيه المبيض.",
           "difficulty": 1
         },
         {
@@ -87644,7 +87644,7 @@
             "امتصاص الماء من الهواء"
           ],
           "answer": 1,
-          "explain": "حماية ونشر.",
+          "explain": "الثمرة تحمي البذور وتساعد على نشرها بعيدًا عن النبات الأم.",
           "difficulty": 2
         },
         {
@@ -87764,7 +87764,7 @@
             "شهر واحد"
           ],
           "answer": 2,
-          "explain": "تسعة أشهر.",
+          "explain": "يكتمل نمو الجنين في رحم أمه في مدة نحو تسعة أشهر.",
           "difficulty": 1
         },
         {
@@ -88138,7 +88138,7 @@
           "type": "tf",
           "body": "تنقل القطة صغارها بفمها إلى مكان آمن عند شعورها بالخطر.",
           "answer": true,
-          "explain": "نقل للأمان.",
+          "explain": "تنقل القطة صغارها بفمها إلى مكان آمن عند شعورها بالخطر.",
           "difficulty": 1
         },
         {
@@ -88197,7 +88197,7 @@
             "هواء يتحرك من ضغط مرتفع لمنخفض"
           ],
           "answer": 3,
-          "explain": "هواء متحرك.",
+          "explain": "الرياح هواء يتحرك من منطقة ضغط مرتفع إلى منطقة ضغط منخفض.",
           "difficulty": 1
         },
         {
@@ -88454,7 +88454,7 @@
             "مئة مئوية"
           ],
           "answer": 0,
-          "explain": "صفر = تجمد.",
+          "explain": "يتجمد الماء ويتحول إلى جليد عند درجة صفر مئوية أو أقل.",
           "difficulty": 2
         },
         {
@@ -88588,7 +88588,7 @@
             "50%"
           ],
           "answer": 0,
-          "explain": "أقل من 1%.",
+          "explain": "الماء العذب المتاح للشرب فعليًا أقل من 1% من مياه الأرض.",
           "difficulty": 1
         },
         {
@@ -88602,7 +88602,7 @@
             "الثلج"
           ],
           "answer": 1,
-          "explain": "تنقيط يوفر.",
+          "explain": "الري بالتنقيط يوفر الماء كثيرًا مقارنة بالري بالغمر.",
           "difficulty": 1
         },
         {
@@ -88683,7 +88683,7 @@
             "تعمل منفردة"
           ],
           "answer": 1,
-          "explain": "تخصص خلايا.",
+          "explain": "في الكائنات عديدة الخلايا تتخصص الخلايا فلكل مجموعة وظيفة.",
           "difficulty": 1
         },
         {
@@ -88778,7 +88778,7 @@
             "غذاء الخلية"
           ],
           "answer": 1,
-          "explain": "هلام داخلي.",
+          "explain": "السيتوبلازم مادة هلامية داخل الخلية تسبح فيها أجزاؤها.",
           "difficulty": 2
         },
         {
@@ -88817,7 +88817,7 @@
             "لا شيء"
           ],
           "answer": 0,
-          "explain": "جدار نباتي.",
+          "explain": "الجدار الخلوي يوجد في الخلية النباتية فقط ولا يوجد في الحيوانية.",
           "difficulty": 1
         },
         {
@@ -88926,7 +88926,7 @@
             "جهاز"
           ],
           "answer": 1,
-          "explain": "معدة = عضو.",
+          "explain": "المعدة عضو لأنها بنية من أنسجة مختلفة تؤدي وظيفة واحدة.",
           "difficulty": 1
         },
         {
@@ -89272,7 +89272,7 @@
           "type": "tf",
           "body": "اللمبة حمل يحول الطاقة الكهربية إلى ضوء وحرارة.",
           "answer": true,
-          "explain": "لمبة = حمل.",
+          "explain": "اللمبة حمل في الدائرة يحول الطاقة الكهربية إلى ضوء وحرارة.",
           "difficulty": 1
         },
         {
@@ -89722,7 +89722,7 @@
             "أثقل من المعدن"
           ],
           "answer": 2,
-          "explain": "مقبض عازل.",
+          "explain": "البلاستيك عازل للحرارة لذلك يصنع منه مقبض المقلاة ليحمي اليد.",
           "difficulty": 1
         },
         {
