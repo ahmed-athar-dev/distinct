@@ -503418,6 +503418,1518 @@
           "difficulty": 1
         }
       ]
+    },
+    {
+      "id": "eg-q-prac-pri6-math-t2-surface-volume",
+      "topicId": "eg-top-pri6-math-t2-surface-volume",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار تدريبي: مساحة السطح والحجم",
+      "questions": [
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq1",
+          "type": "mcq",
+          "body": "كم وجها لمتوازي المستطيلات؟",
+          "choices": [
+            "5 أوجه",
+            "6 أوجه",
+            "4 أوجه",
+            "8 أوجه"
+          ],
+          "answer": 1,
+          "explain": "علبة الحلوى لها ستة أوجه مستطيلة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq2",
+          "type": "mcq",
+          "body": "أي وصف يصلح شبكة لمتوازي المستطيلات؟",
+          "choices": [
+            "خمسة مستطيلات متصلة فقط",
+            "ستة مثلثات",
+            "أربعة مستطيلات متصلة في صف ومستطيلان فوق وتحت أحدها",
+            "ستة مستطيلات منفصلة غير متصلة"
+          ],
+          "answer": 2,
+          "explain": "الشبكة أوجه متصلة تطوى لتكوين المجسم.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq3",
+          "type": "mcq",
+          "body": "مساحة سطح المجسم تساوي ماذا؟",
+          "choices": [
+            "أكبر وجه",
+            "حجمه",
+            "محيط قاعدته فقط",
+            "مجموع مساحات أوجهه"
+          ],
+          "answer": 3,
+          "explain": "نجمع مساحات الأوجه الستة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq4",
+          "type": "mcq",
+          "body": "متوازي مستطيلات أبعاده 5 و3 و2، ما أزواج أوجهه الثلاثة؟",
+          "choices": [
+            "5×3 و5×2 و3×2",
+            "6 أوجه متماثلة",
+            "5×3×2",
+            "5×3 فقط"
+          ],
+          "answer": 0,
+          "explain": "كل زوج يتكرر مرتين.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq5",
+          "type": "mcq",
+          "body": "احسب مساحة سطح متوازي المستطيلات 5 و3 و2.",
+          "choices": [
+            "52 وحدة",
+            "62 وحدة مربعة",
+            "30 وحدة",
+            "31 وحدة"
+          ],
+          "answer": 1,
+          "explain": "2 × (15 + 10 + 6) = 62.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq6",
+          "type": "mcq",
+          "body": "ما حجم متوازي المستطيلات 5 × 3 × 2؟",
+          "choices": [
+            "10 سم³",
+            "15 سم³",
+            "30 سم³",
+            "62 سم³"
+          ],
+          "answer": 2,
+          "explain": "الطول × العرض × الارتفاع = 30.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq7",
+          "type": "mcq",
+          "body": "حجم المكعب يساوي ماذا؟",
+          "choices": [
+            "الضلع × 6",
+            "الضلع × 4",
+            "الضلع × الضلع فقط",
+            "الضلع × الضلع × الضلع"
+          ],
+          "answer": 3,
+          "explain": "أبعاده الثلاثة متساوية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq8",
+          "type": "mcq",
+          "body": "أوجد حجم مكعب طول ضلعه 3 سم.",
+          "choices": [
+            "27 سم³",
+            "12 سم³",
+            "9 سم³",
+            "18 سم³"
+          ],
+          "answer": 0,
+          "explain": "3 × 3 × 3 = 27.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq9",
+          "type": "mcq",
+          "body": "بماذا نقيس الحجم؟",
+          "choices": [
+            "الجرام",
+            "الوحدات المكعبة مثل سم³",
+            "الوحدات المربعة",
+            "السنتيمتر فقط"
+          ],
+          "answer": 1,
+          "explain": "مكعب ضلعه 1 سم حجمه 1 سم³.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq10",
+          "type": "mcq",
+          "body": "بماذا نقيس مساحة السطح؟",
+          "choices": [
+            "الطولية",
+            "اللتر",
+            "الوحدات المربعة مثل سم²",
+            "المكعبة"
+          ],
+          "answer": 2,
+          "explain": "المساحة وحدات مربعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq11",
+          "type": "mcq",
+          "body": "صندوق مملوء بمكعبات ضلع كل منها 1 سم، ماذا يخبرنا عددها؟",
+          "choices": [
+            "لونه",
+            "وزنه",
+            "شكله",
+            "حجم الصندوق"
+          ],
+          "answer": 3,
+          "explain": "عدد المكعبات هو الحجم بالسم³.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq12",
+          "type": "mcq",
+          "body": "مكعب ضلعه 2 سم، ما مساحة سطحه؟",
+          "choices": [
+            "24 سم²",
+            "12 سم²",
+            "16 سم²",
+            "8 سم²"
+          ],
+          "answer": 0,
+          "explain": "6 أوجه مربعة: 6 × (2×2) = 24.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq13",
+          "type": "tf",
+          "body": "حجم متوازي المستطيلات = الطول × العرض × الارتفاع.",
+          "answer": true,
+          "explain": "قانون الحجم الأساسي.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq14",
+          "type": "tf",
+          "body": "جميع أوجه متوازي المستطيلات مربعة دائما.",
+          "answer": false,
+          "explain": "أوجهه مستطيلة تتطابق بالأزواج.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq15",
+          "type": "tf",
+          "body": "مساحة سطح المكعب = 6 × مساحة الوجه الواحد.",
+          "answer": true,
+          "explain": "الأوجه الستة متساوية.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq16",
+          "type": "tf",
+          "body": "الحجم يقاس بالوحدات المربعة.",
+          "answer": false,
+          "explain": "الحجم وحدات مكعبة والمساحة مربعة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq17",
+          "type": "tf",
+          "body": "متوازي المستطيلات له 4 أوجه فقط.",
+          "answer": false,
+          "explain": "الصحيح: له 6 أوجه مستطيلة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq18",
+          "type": "tf",
+          "body": "مكعب ضلعه 2 سم حجمه 8 سم³.",
+          "answer": true,
+          "explain": "2 × 2 × 2 = 8.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq19",
+          "type": "mcq",
+          "body": "متوازي مستطيلات أبعاده 4 × 2 × 1، ما حجمه؟",
+          "choices": [
+            "7 سم³",
+            "8 سم³",
+            "12 سم³",
+            "6 سم³"
+          ],
+          "answer": 1,
+          "explain": "4 × 2 × 1 = 8.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri6-math-t2-surface-volumeq20",
+          "type": "mcq",
+          "body": "أي مجسم أبعاده الثلاثة متساوية؟",
+          "choices": [
+            "متوازي المستطيلات",
+            "المنشور الثلاثي",
+            "المكعب",
+            "المخروط"
+          ],
+          "answer": 2,
+          "explain": "كل أضلاع المكعب متساوية.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-pri1-math-t1-numbers",
+      "topicId": "eg-top-pri1-math-t1-numbers",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار تدريبي: الأعداد من 1 إلى 10",
+      "questions": [
+        {
+          "id": "e629-pri1-math-t1-numbersq1",
+          "type": "mcq",
+          "body": "كم إصبعا في اليد الواحدة؟",
+          "choices": [
+            "5",
+            "4",
+            "6",
+            "10"
+          ],
+          "answer": 0,
+          "explain": "نعد: واحد اثنان ثلاثة أربعة خمسة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq2",
+          "type": "mcq",
+          "body": "كم إصبعا في اليدين معا؟",
+          "choices": [
+            "5",
+            "10",
+            "9",
+            "20"
+          ],
+          "answer": 1,
+          "explain": "5 و5 يكونان 10.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq3",
+          "type": "mcq",
+          "body": "أي عدد يأتي بعد الخمسة في العد؟",
+          "choices": [
+            "4",
+            "10",
+            "6",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "خمسة ثم ستة.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq4",
+          "type": "mcq",
+          "body": "أي عدد يأتي قبل الثمانية؟",
+          "choices": [
+            "9",
+            "10",
+            "6",
+            "7"
+          ],
+          "answer": 3,
+          "explain": "سبعة ثم ثمانية.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq5",
+          "type": "mcq",
+          "body": "ما العدد الذي يعني لا شيء؟",
+          "choices": [
+            "صفر",
+            "خمسة",
+            "عشرة",
+            "واحد"
+          ],
+          "answer": 0,
+          "explain": "الصفر يعني لا شيء.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq6",
+          "type": "mcq",
+          "body": "العدد 5 يتكون من 2 وكم؟",
+          "choices": [
+            "1",
+            "3",
+            "2",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "2 و3 يكونان 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq7",
+          "type": "mcq",
+          "body": "أكمل: العدد 5 يتكون من 1 و...",
+          "choices": [
+            "5",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "1 و4 يكونان 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq8",
+          "type": "mcq",
+          "body": "أي زوج من المكونات للعدد 5؟",
+          "choices": [
+            "2 و2",
+            "3 و3",
+            "1 و3",
+            "5 و0"
+          ],
+          "answer": 3,
+          "explain": "5 و0 يكونان 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq9",
+          "type": "mcq",
+          "body": "أيهما العدد الأكبر: 6 أم 4؟",
+          "choices": [
+            "6",
+            "4",
+            "لا نعرف",
+            "متساويان"
+          ],
+          "answer": 0,
+          "explain": "6 يأتي بعد 4 في العد.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq10",
+          "type": "mcq",
+          "body": "أي عدد أصغر: 3 أم 7؟",
+          "choices": [
+            "7",
+            "3",
+            "متساويان",
+            "لا نعرف"
+          ],
+          "answer": 1,
+          "explain": "3 يأتي قبل 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq11",
+          "type": "mcq",
+          "body": "طبق فيه 6 فراولات وآخر فيه 4، أي الطبقين فيه أكثر؟",
+          "choices": [
+            "الذي فيه 4",
+            "متساويان",
+            "الذي فيه 6",
+            "لا نعرف"
+          ],
+          "answer": 2,
+          "explain": "6 أكبر من 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq12",
+          "type": "mcq",
+          "body": "العدد الذي يأتي لاحقا في العد يكون كيف؟",
+          "choices": [
+            "صفرا",
+            "أصغر",
+            "مساويا",
+            "أكبر"
+          ],
+          "answer": 3,
+          "explain": "كلما تأخر العدد كبر.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq13",
+          "type": "tf",
+          "body": "نعد الأشياء بالإشارة إلى كل شيء وقول العدد بصوت عال.",
+          "answer": true,
+          "explain": "نشير ونعد واحدا واحدا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq14",
+          "type": "tf",
+          "body": "الصفر يعني العدد عشرة.",
+          "answer": false,
+          "explain": "الصفر يعني لا شيء على الإطلاق.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq15",
+          "type": "tf",
+          "body": "العدد 5 = 1 و4.",
+          "answer": true,
+          "explain": "من مكونات العدد 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq16",
+          "type": "tf",
+          "body": "العدد 8 يأتي قبل العدد 7 في العد.",
+          "answer": false,
+          "explain": "7 ثم 8 في الترتيب.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq17",
+          "type": "tf",
+          "body": "العدد 4 أكبر من العدد 6.",
+          "answer": false,
+          "explain": "4 أصغر من 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq18",
+          "type": "tf",
+          "body": "كل عدد يتكون من جزأين يجمعانه.",
+          "answer": true,
+          "explain": "مثل 5 = 2 و3.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq19",
+          "type": "mcq",
+          "body": "ما أكبر عدد نتعلمه حتى العشرة؟",
+          "choices": [
+            "10",
+            "8",
+            "9",
+            "5"
+          ],
+          "answer": 0,
+          "explain": "العشرة آخر هذه الأعداد.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-numbersq20",
+          "type": "mcq",
+          "body": "عددنا الزهور: واحد اثنان ثلاثة، فكم زهرة؟",
+          "choices": [
+            "5",
+            "3",
+            "2",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "آخر عدد نذكره هو عدد الزهور.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-pri1-math-t1-position",
+      "topicId": "eg-top-pri1-math-t1-position",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار تدريبي: كلمات الموقع",
+      "questions": [
+        {
+          "id": "e629-pri1-math-t1-positionq1",
+          "type": "mcq",
+          "body": "في طابور المدرسة يقف أحمد قبل سامي مباشرة، فأين يقف أحمد من سامي؟",
+          "choices": [
+            "فوقه",
+            "أمامه",
+            "خلفه",
+            "بجانبه فقط"
+          ],
+          "answer": 1,
+          "explain": "من يقف قبلك في الطابور يكون أمامك.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq2",
+          "type": "mcq",
+          "body": "صديقي يقف ورائي في الطابور، فهو يقف ماذا؟",
+          "choices": [
+            "فوقي",
+            "تحتي",
+            "خلفي",
+            "أمامي"
+          ],
+          "answer": 2,
+          "explain": "خلف تعني وراء.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq3",
+          "type": "mcq",
+          "body": "الكتاب فوق المكتب يعني أين؟",
+          "choices": [
+            "داخل المكتب",
+            "تحت المكتب",
+            "خلف المكتب",
+            "أعلى المكتب"
+          ],
+          "answer": 3,
+          "explain": "فوق وأعلى بمعنى واحد هنا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq4",
+          "type": "mcq",
+          "body": "السمكة في الماء نصفها بكلمة ماذا؟",
+          "choices": [
+            "تحت سطح الماء",
+            "أمام الماء",
+            "خلف الماء",
+            "فوق الماء"
+          ],
+          "answer": 0,
+          "explain": "تحت تعني للجهة السفلى.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq5",
+          "type": "mcq",
+          "body": "الطائر على الشجرة نصفه بكلمة ماذا؟",
+          "choices": [
+            "داخل الشجرة",
+            "فوق الشجرة",
+            "تحت الشجرة",
+            "بين الشجرتين"
+          ],
+          "answer": 1,
+          "explain": "فوق تعني للجهة العليا.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq6",
+          "type": "mcq",
+          "body": "كلمة «بين» تعني ماذا؟",
+          "choices": [
+            "فوق الشيء",
+            "بعيدا عن كل شيء",
+            "في المنتصف بين شيئين",
+            "داخل الشيء"
+          ],
+          "answer": 2,
+          "explain": "الكرة بين الصندوق والكتاب.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq7",
+          "type": "mcq",
+          "body": "الكرة بين الصندوق والكتاب تعني أين الكرة؟",
+          "choices": [
+            "فوق الصندوق",
+            "خلف الكتاب",
+            "بعيدة عنهما",
+            "في الوسط بينهما"
+          ],
+          "answer": 3,
+          "explain": "بين تعني في المنتصف.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq8",
+          "type": "mcq",
+          "body": "«بجوار» تعني ماذا؟",
+          "choices": [
+            "قريبا ملاصقا للشيء",
+            "بعيدا",
+            "تحت",
+            "فوق"
+          ],
+          "answer": 0,
+          "explain": "بجوار الباب أي قريب منه.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq9",
+          "type": "mcq",
+          "body": "اللعبة داخل الصندوق تعني أين؟",
+          "choices": [
+            "فوقه",
+            "في داخله",
+            "خلفه",
+            "أمامه"
+          ],
+          "answer": 1,
+          "explain": "داخل عكس خارج.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq10",
+          "type": "mcq",
+          "body": "القطة خارج البيت تعني أين؟",
+          "choices": [
+            "داخله",
+            "تحته فقط",
+            "ليس في داخله",
+            "فوق سطحه فقط"
+          ],
+          "answer": 2,
+          "explain": "خارج عكس داخل.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq11",
+          "type": "mcq",
+          "body": "وضعت سلمى القلم على يمين الكتاب والممحاة على يساره، فأين القلم من الكتاب؟",
+          "choices": [
+            "تحته",
+            "على يساره",
+            "خلفه",
+            "على يمينه"
+          ],
+          "answer": 3,
+          "explain": "اليمين واليسار جهتان متعاكستان.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq12",
+          "type": "mcq",
+          "body": "أمام وخلف وفوق وتحت ويمين ويسار كلمات تصف ماذا؟",
+          "choices": [
+            "الموقع",
+            "الأشكال",
+            "الأعداد",
+            "الألوان"
+          ],
+          "answer": 0,
+          "explain": "نصف بها مكان الأشياء.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq13",
+          "type": "tf",
+          "body": "أمام تعني قدام وخلف تعني وراء.",
+          "answer": true,
+          "explain": "كلمتان متعاكستان.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq14",
+          "type": "tf",
+          "body": "بين تعني في الوسط بين شيئين.",
+          "answer": true,
+          "explain": "مثل الكرة بين الكتاب والقلم.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq15",
+          "type": "tf",
+          "body": "داخل وخارج كلمتان بالمعنى نفسه.",
+          "answer": false,
+          "explain": "داخل وخارج متعاكستان تماما.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq16",
+          "type": "tf",
+          "body": "فوق تعني أسفل الشيء.",
+          "answer": false,
+          "explain": "فوق للأعلى وتحت للأسفل.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq17",
+          "type": "tf",
+          "body": "بجوار تعني بعيدا عن الشيء.",
+          "answer": false,
+          "explain": "بجوار تعني قريبا ملاصقا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq18",
+          "type": "tf",
+          "body": "يمين ويسار كلمتان لجهتين متعاكستين.",
+          "answer": true,
+          "explain": "اليد اليمنى عكس اليسرى.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq19",
+          "type": "mcq",
+          "body": "القلم بجوار الكتاب، فأين يكون؟",
+          "choices": [
+            "بعيدا عنه",
+            "ملاصقا له قريبا منه",
+            "داخله",
+            "تحته"
+          ],
+          "answer": 1,
+          "explain": "بجوار تعني قريبا ملاصقا.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-positionq20",
+          "type": "mcq",
+          "body": "الكرة أمام الصندوق تعني قريبة من جهة ماذا؟",
+          "choices": [
+            "أعلى منه",
+            "خلفه",
+            "وجهه",
+            "أسفل منه"
+          ],
+          "answer": 2,
+          "explain": "أمام تعني قريبة من وجهه.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-pri1-math-t1-add",
+      "topicId": "eg-top-pri1-math-t1-add",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار تدريبي: الجمع",
+      "questions": [
+        {
+          "id": "e629-pri1-math-t1-addq1",
+          "type": "mcq",
+          "body": "في السلة 3 تفاحات وأضفنا 2، فكم تفاحة صارت؟",
+          "choices": [
+            "4",
+            "6",
+            "5",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "نضم المجموعتين: 3 + 2 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-addq2",
+          "type": "mcq",
+          "body": "ماذا نقرأ علامة +؟",
+          "choices": [
+            "ضرب",
+            "يساوي",
+            "ناقص",
+            "زائد"
+          ],
+          "answer": 3,
+          "explain": "علامة الجمع زائد.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-addq3",
+          "type": "mcq",
+          "body": "ماذا نقرأ علامة =؟",
+          "choices": [
+            "يساوي",
+            "زائد",
+            "أكبر",
+            "ناقص"
+          ],
+          "answer": 0,
+          "explain": "علامة = تقرأ يساوي.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-addq4",
+          "type": "mcq",
+          "body": "اجمع 3 + 4 على خط الأعداد.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "نبدأ عند 3 ونقفز 4 قفزات.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-addq5",
+          "type": "mcq",
+          "body": "كم يساوي جمع 5 و2؟",
+          "choices": [
+            "6",
+            "3",
+            "7",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "5 زائد 2 يساوي 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-addq6",
+          "type": "mcq",
+          "body": "اجمع العددين 6 و3.",
+          "choices": [
+            "3",
+            "8",
+            "10",
+            "9"
+          ],
+          "answer": 3,
+          "explain": "6 زائد 3 يساوي 9.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-addq7",
+          "type": "mcq",
+          "body": "كم يساوي 8 + 0؟",
+          "choices": [
+            "8",
+            "0",
+            "80",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "جمع الصفر لا يغير العدد.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-addq8",
+          "type": "mcq",
+          "body": "في الحوض 4 أسماك وأضفنا 3، كم سمكة صارت؟",
+          "choices": [
+            "6",
+            "7",
+            "1",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "نضم الأسماك: 4 + 3 = 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-addq9",
+          "type": "mcq",
+          "body": "القاعدة الذهبية في قصص الجمع: نقرأ القصة كم مرة؟",
+          "choices": [
+            "ثلاث مرات",
+            "مرة واحدة",
+            "مرتين",
+            "لا نقرأ"
+          ],
+          "answer": 2,
+          "explain": "نقرأ مرتين ونسأل ما المعلوم والمطلوب.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-addq10",
+          "type": "mcq",
+          "body": "إذا كبرت المجموعة في القصة فالعملية ماذا؟",
+          "choices": [
+            "لا شيء",
+            "طرح",
+            "قسمة",
+            "جمع"
+          ],
+          "answer": 3,
+          "explain": "تكبر يعني جمع.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-addq11",
+          "type": "mcq",
+          "body": "على خط الأعداد لنجمع 3 + 4 نبدأ من أي عدد؟",
+          "choices": [
+            "3",
+            "7",
+            "4",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "نبدأ من العدد الأول.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-addq12",
+          "type": "mcq",
+          "body": "نقفز في 3 + 4 كم قفزة للأمام؟",
+          "choices": [
+            "7",
+            "4",
+            "3",
+            "1"
+          ],
+          "answer": 1,
+          "explain": "نقفز بمقدار العدد الثاني.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-addq13",
+          "type": "tf",
+          "body": "الجمع معناه ضم مجموعتين لنعرف العدد الكلي.",
+          "answer": true,
+          "explain": "مثال: 3 تفاحات و2 تصير 5.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-addq14",
+          "type": "tf",
+          "body": "لا نستطيع استعمال الأصابع في الجمع أبدا.",
+          "answer": false,
+          "explain": "الأصابع طريقة سهلة للجمع.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-addq15",
+          "type": "tf",
+          "body": "جمع 8 وصفر يعطي 8.",
+          "answer": true,
+          "explain": "الصفر لا يغير العدد.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-addq16",
+          "type": "tf",
+          "body": "علامة + تقرأ ناقص.",
+          "answer": false,
+          "explain": "تقرأ زائد؛ ناقص للطرح.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-addq17",
+          "type": "tf",
+          "body": "ناتج جمع 3 و4 هو 6.",
+          "answer": false,
+          "explain": "الناتج الصحيح هو 7.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-addq18",
+          "type": "tf",
+          "body": "في الجمع يمكن تبديل العددين والناتج نفسه.",
+          "answer": true,
+          "explain": "ترتيب العملية لا يغير الناتج.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-addq19",
+          "type": "mcq",
+          "body": "اجمع 4 + 4.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "explain": "4 زائد 4 يساوي 8.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-addq20",
+          "type": "mcq",
+          "body": "مع ليلى قلمان وأعطتها أمها 3 أقلام، كم قلما معها الآن؟",
+          "choices": [
+            "6",
+            "4",
+            "1",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "2 + 3 = 5 أقلام.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-pri1-math-t1-subtract",
+      "topicId": "eg-top-pri1-math-t1-subtract",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار تدريبي: الطرح",
+      "questions": [
+        {
+          "id": "e629-pri1-math-t1-subtractq1",
+          "type": "mcq",
+          "body": "على الغصن 7 عصافير طار 2 منها، كم بقي؟",
+          "choices": [
+            "5",
+            "4",
+            "9",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "نطرح الطائرين: 7 - 2 = 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq2",
+          "type": "mcq",
+          "body": "ماذا نقرأ علامة −؟",
+          "choices": [
+            "ضرب",
+            "ناقص",
+            "زائد",
+            "يساوي"
+          ],
+          "answer": 1,
+          "explain": "علامة الطرح ناقص.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq3",
+          "type": "mcq",
+          "body": "الطرح معناه ماذا؟",
+          "choices": [
+            "نضاعف العدد",
+            "نجمع الكل",
+            "نأخذ جزءا من الكل لنعرف الباقي",
+            "نضم مجموعتين"
+          ],
+          "answer": 2,
+          "explain": "العدد ينقص عند الطرح.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq4",
+          "type": "mcq",
+          "body": "اطرح 9 - 4 بالعد للخلف على الخط.",
+          "choices": [
+            "6",
+            "13",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explain": "نبدأ عند 9 ونعد 4 للخلف.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq5",
+          "type": "mcq",
+          "body": "كم ناتج طرح 3 من 8؟",
+          "choices": [
+            "5",
+            "4",
+            "11",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "8 ناقص 3 يساوي 5.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq6",
+          "type": "mcq",
+          "body": "ما ناتج طرح صفر من 7؟",
+          "choices": [
+            "6",
+            "7",
+            "70",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "لم نأخذ شيئا.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq7",
+          "type": "mcq",
+          "body": "اطرح 6 - 6 واكتب الناتج.",
+          "choices": [
+            "1",
+            "12",
+            "0",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "أخذنا كل شيء.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq8",
+          "type": "mcq",
+          "body": "عند آدم 7 سيارات وعند عمر 3، كم سيارة عند آدم أكثر؟",
+          "choices": [
+            "3",
+            "10",
+            "7",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "الفرق: 7 - 3 = 4.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq9",
+          "type": "mcq",
+          "body": "سؤال «ما الفرق؟» نجيب عنه بأي عملية؟",
+          "choices": [
+            "الطرح",
+            "الجمع",
+            "الضرب",
+            "القسمة"
+          ],
+          "answer": 0,
+          "explain": "نكتب الأكبر أولا ونطرح الأصغر.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq10",
+          "type": "mcq",
+          "body": "ما الفرق بين 8 و5؟",
+          "choices": [
+            "5",
+            "3",
+            "2",
+            "13"
+          ],
+          "answer": 1,
+          "explain": "نطرح: 8 - 5 = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq11",
+          "type": "mcq",
+          "body": "في الطرح نكتب أي عدد أولا؟",
+          "choices": [
+            "أي عدد",
+            "الصفر",
+            "العدد الأكبر",
+            "الأصغر"
+          ],
+          "answer": 2,
+          "explain": "ثم نطرح الأصغر.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq12",
+          "type": "mcq",
+          "body": "مع كريم 9 بالونات طار منها 3، كم بقي معه؟",
+          "choices": [
+            "3",
+            "12",
+            "5",
+            "6"
+          ],
+          "answer": 3,
+          "explain": "نطرح البالونات: 9 - 3 = 6.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq13",
+          "type": "tf",
+          "body": "الطرح يعني أن العدد ينقص.",
+          "answer": true,
+          "explain": "نأخذ جزءا فيبقى أقل.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq14",
+          "type": "tf",
+          "body": "نستعمل العد التصاعدي للأمام في الطرح.",
+          "answer": false,
+          "explain": "الطرح بالعد التنازلي للخلف.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq15",
+          "type": "tf",
+          "body": "الفرق هو كم يزيد عدد على آخر.",
+          "answer": true,
+          "explain": "مثل الفرق بين 8 و5 هو 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq16",
+          "type": "tf",
+          "body": "علامة الطرح تقرأ زائد.",
+          "answer": false,
+          "explain": "علامة − تقرأ ناقص.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq17",
+          "type": "tf",
+          "body": "طرح صفر من 7 يعطي 0.",
+          "answer": false,
+          "explain": "الناتج 7 لأننا لم نأخذ شيئا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq18",
+          "type": "tf",
+          "body": "في قصة «طار وفر منها» المجموعة تصغر فالعملية طرح.",
+          "answer": true,
+          "explain": "تصغر يعني طرح.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq19",
+          "type": "mcq",
+          "body": "ما الفرق بين 10 و5؟ بالطرح.",
+          "choices": [
+            "5",
+            "4",
+            "15",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "10 ناقص 5 يساوي 5.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-subtractq20",
+          "type": "mcq",
+          "body": "في السلة 8 تفاحات أكلنا 2 منها، كم تفاحة بقيت؟",
+          "choices": [
+            "10",
+            "6",
+            "5",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "نطرح المأكول: 8 - 2 = 6.",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "eg-q-prac-pri1-math-t1-length",
+      "topicId": "eg-top-pri1-math-t1-length",
+      "subjectId": "eg-subj-pri-math",
+      "title": "اختبار تدريبي: مقارنة الأطوال والقياس",
+      "questions": [
+        {
+          "id": "e629-pri1-math-t1-lengthq1",
+          "type": "mcq",
+          "body": "أول طريقة لمقارنة حبلين أيهما أطول؟",
+          "choices": [
+            "نعد عقدها",
+            "نزنهما",
+            "نضعهما جنبا إلى جنب من النقطة نفسها",
+            "نخمن بالنظر فقط"
+          ],
+          "answer": 2,
+          "explain": "المقارنة المباشرة من بداية واحدة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq2",
+          "type": "mcq",
+          "body": "الحبل الملتف يبدو كيف وهو في الحقيقة طويل؟",
+          "choices": [
+            "أطول",
+            "مساويا",
+            "سميكا",
+            "قصيرا"
+          ],
+          "answer": 3,
+          "explain": "انتبه للخدعة: فرد الحبل يبين طوله.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq3",
+          "type": "mcq",
+          "body": "ما الوحدات غير الرسمية للقياس؟",
+          "choices": [
+            "المشبك والمكعب والممحاة وكف اليد",
+            "الميزان",
+            "الساعة",
+            "المسطرة فقط"
+          ],
+          "answer": 0,
+          "explain": "أدوات بسيطة من حولنا.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq4",
+          "type": "mcq",
+          "body": "قلم طوله 6 مكعبات وكراسة 8 مكعبات، أيهما أطول؟",
+          "choices": [
+            "القلم",
+            "الكراسة",
+            "متساويان",
+            "لا نعرف"
+          ],
+          "answer": 1,
+          "explain": "8 أكبر من 6.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq5",
+          "type": "mcq",
+          "body": "الكراسة أطول من القلم بكم مكعبا في المثال السابق؟",
+          "choices": [
+            "بثلاثة",
+            "بمكعب واحد",
+            "بمكعبين",
+            "بأربعة"
+          ],
+          "answer": 2,
+          "explain": "الفرق: 8 - 6 = 2.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq6",
+          "type": "mcq",
+          "body": "عند القياس بالمكعبات يجب أن تكون كيف؟",
+          "choices": [
+            "متباعدة",
+            "بلا ترتيب",
+            "مكدسة فوق بعضها",
+            "متلاصقة دون فراغ من نقطة البداية"
+          ],
+          "answer": 3,
+          "explain": "الفراغات تفسد القياس.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq7",
+          "type": "mcq",
+          "body": "كتاب طوله 6 مشابك، ماذا يعني ذلك؟",
+          "choices": [
+            "وضعنا 6 مشابك متلاصقة على طوله",
+            "سعره 6",
+            "وزنه 6",
+            "فيه 6 صفحات"
+          ],
+          "answer": 0,
+          "explain": "نعد الوحدات على الطول.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq8",
+          "type": "mcq",
+          "body": "أي كلمات المقارنة نستعمل للأطوال؟",
+          "choices": [
+            "أثقل وأخف",
+            "أطول وأقصر",
+            "أكبر وأصغر رقما",
+            "أسرع وأبطأ"
+          ],
+          "answer": 1,
+          "explain": "نقارن الأطوال بهاتين الكلمتين.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq9",
+          "type": "mcq",
+          "body": "لماذا نبدأ المقارنة من نقطة البداية نفسها؟",
+          "choices": [
+            "ليكون أسرع",
+            "للتزيين",
+            "لتكون المقارنة عادلة ودقيقة",
+            "لا سبب"
+          ],
+          "answer": 2,
+          "explain": "البداية المختلفة تخدع.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq10",
+          "type": "mcq",
+          "body": "حبل أزرق 10 مكعبات وحبل أحمر 7 مكعبات، أيهما أطول؟",
+          "choices": [
+            "لا نعرف",
+            "الأحمر",
+            "متساويان",
+            "الأزرق"
+          ],
+          "answer": 3,
+          "explain": "10 أكبر من 7.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq11",
+          "type": "mcq",
+          "body": "الحبل الأحمر أقصر من الأزرق بكم مكعبا؟",
+          "choices": [
+            "3 مكعبات",
+            "17 مكعبا",
+            "7 مكعبات",
+            "مكعبين"
+          ],
+          "answer": 0,
+          "explain": "الفرق: 10 - 7 = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq12",
+          "type": "tf",
+          "body": "القلم الأطول يمتد أكثر من القلم الأقصر.",
+          "answer": true,
+          "explain": "هذا معنى أطول.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq13",
+          "type": "tf",
+          "body": "نقيس الطول بوحدات مثل المشبك والمكعب.",
+          "answer": true,
+          "explain": "وحدات غير رسمية.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq14",
+          "type": "tf",
+          "body": "يجب تلاصق المكعبات دون فراغ عند القياس.",
+          "answer": true,
+          "explain": "الفراغ يعطي قياسا خاطئا.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq15",
+          "type": "tf",
+          "body": "الحبل الملتف يكون دائما أقصر فعلا.",
+          "answer": false,
+          "explain": "قد يبدو قصيرا وهو طويل.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq16",
+          "type": "tf",
+          "body": "نبدأ القياس من أي نقطة مختلفة لكل شيء.",
+          "answer": false,
+          "explain": "نبدأ من النقطة نفسهما لعدل المقارنة.",
+          "difficulty": 1
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq17",
+          "type": "tf",
+          "body": "6 مكعبات أطول من 8 مكعبات.",
+          "answer": false,
+          "explain": "8 أكبر من 6 فهي الأطول.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq18",
+          "type": "mcq",
+          "body": "ممحاة طولها مكعبان وقلم طوله 6 مكعبات، أيهما أقصر؟",
+          "choices": [
+            "القلم",
+            "الممحاة",
+            "لا نعرف",
+            "متساويان"
+          ],
+          "answer": 1,
+          "explain": "2 أقل من 6 فالممحاة أقصر.",
+          "difficulty": 2
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq19",
+          "type": "mcq",
+          "body": "أي مما يلي وحدة قياس غير رسمية؟",
+          "choices": [
+            "الساعة",
+            "الميزان",
+            "كف اليد",
+            "المسطرة المدرسية"
+          ],
+          "answer": 2,
+          "explain": "كف اليد والمشبك والمكعب وحدات غير رسمية.",
+          "difficulty": 3
+        },
+        {
+          "id": "e629-pri1-math-t1-lengthq20",
+          "type": "mcq",
+          "body": "لماذا لا نترك فراغا بين المشابك عند القياس؟",
+          "choices": [
+            "لأسباب لونية",
+            "لا فرق بينهما",
+            "لتجميل الشكل",
+            "لأن الفراغ يجعل العدد أقل من الحقيقي"
+          ],
+          "answer": 3,
+          "explain": "القياس الدقيق يحتاج تلاصق الوحدات.",
+          "difficulty": 1
+        }
+      ]
     }
   ]
 }
