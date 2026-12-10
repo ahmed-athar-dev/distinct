@@ -14,6 +14,7 @@
 <main class="container section" style="max-width:760px" id="app"></main>
 <script type="module">
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+import { lessonProse } from './assets/js/lessonmath.js';
 import { oldChip } from './assets/js/oldcurr.js';
 import { boot, refreshIcons, emptyState, toast, md } from './assets/js/ui.js';
 import { getCurriculum, hydrateLesson, getQuizzes, getResources, findLesson, getVideos, videosForLesson, videoUrl, allVideos, getExams } from './assets/js/data.js';
@@ -84,11 +85,11 @@ if (!found) {
     <div class="card" style="margin-bottom:16px">
       <h3 style="margin-bottom:10px"><i data-lucide="book-open"></i> الخلاصة</h3>
       <div id="voice-slot" style="margin-bottom:10px"></div>
-      <p data-ln>${md(lesson.summary)}</p>
+      <p data-ln>${lessonProse(lesson.summary)}</p>
     </div>
     <div class="card" style="margin-bottom:20px">
       <h3 style="margin-bottom:12px"><i data-lucide="list-checks"></i> النقاط الأساسية</h3>
-      <ul class="clean">${(lesson.points || []).map(p => `<li class="tick" data-ln><i data-lucide="circle-check"></i><span>${md(p)}</span></li>`).join('')}</ul>
+      <ul class="clean">${(lesson.points || []).map(p => `<li class="tick" data-ln><i data-lucide="circle-check"></i><span>${lessonProse(p)}</span></li>`).join('')}</ul>
     </div>
     ${(lesson.terms || []).length ? `<div class="card" style="margin-bottom:20px">
       <h3 style="margin-bottom:12px"><i data-lucide="shapes"></i> المصطلحات المهمة</h3>
@@ -96,7 +97,7 @@ if (!found) {
     </div>` : ''}
     ${(lesson.examples || []).length ? `<div class="card" style="margin-bottom:24px">
       <h3 style="margin-bottom:12px"><i data-lucide="target"></i> أمثلة محلولة</h3>
-      <div class="stack" style="gap:10px">${lesson.examples.map(e => `<div class="explain" style="margin:0" data-ln><p style="margin:0">${md(e)}</p></div>`).join('')}</div>
+      <div class="stack" style="gap:10px">${lesson.examples.map(e => `<div class="explain" style="margin:0" data-ln><p style="margin:0">${lessonProse(e)}</p></div>`).join('')}</div>
     </div>` : ''}
     ${quiz ? `<div id="lesson-quiz" data-q="${quiz.id}"></div>` : ''}
     ${contentRefs.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--teal,#14b8a6)">
