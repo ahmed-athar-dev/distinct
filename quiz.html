@@ -25,6 +25,7 @@ const qz = await getQuizzes();
 const cur = await getCurriculum();
 const app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const choiceText = value => md(value, { isolateEquations: true });
 const quizId = new URLSearchParams(location.search).get('quiz');
 // مؤقت اختياري بالدقائق عبر timer=N — يُحسب من وقت الحائط ويستمر عند مغادرة الصفحة (منطق الامتحان المؤقت)
 const timerMin = Math.min(120, Math.max(0, parseInt(new URLSearchParams(location.search).get('timer') || '0', 10) || 0));
@@ -92,7 +93,7 @@ if (!quizId) {
             <a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}">أعد الاختبار</a>
           </div>
           <p dir="auto" style="margin:0 0 8px"><strong>${md(q.body)}</strong></p>
-          <p dir="auto" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : q.choices[q.answer])}</p>
+          <p dir="auto" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer]))}</p>
           <p dir="auto" class="muted small" style="margin:0">${md(q.explain)}</p>
         </div>`).join('')}</div>` : '') +
     Object.entries(groups).map(([sid, qs]) => `
@@ -197,7 +198,7 @@ function runQuiz(quiz0, resume) {
           </div>
         </div>` : `
         <div class="stack" id="choices">
-          ${choices.map((c, k) => `<button class="choice" data-k="${k}"><span class="dot"></span><span dir="auto"><span style="unicode-bidi:isolate">${md(c)}</span></span></button>`).join('')}
+          ${choices.map((c, k) => `<button class="choice" data-k="${k}"><span class="dot"></span><span dir="auto"><span style="unicode-bidi:isolate">${choiceText(c)}</span></span></button>`).join('')}
         </div>`}
         <div id="explain" style="margin-top:14px"></div>
         <div class="between" style="margin-top:18px">
@@ -241,7 +242,7 @@ function runQuiz(quiz0, resume) {
         else if (k === picked) { b.classList.add('wrong'); b.querySelector('.dot').innerHTML = '<i data-lucide="x"></i>'; }
       });
       document.getElementById('explain').innerHTML =
-        `<div class="explain"><p style="margin:0 0 6px"><strong>${ok ? 'إجابة صحيحة.' : 'الإجابة الصحيحة: <span dir="auto">' + md(choices[correctIdx]) + '</span>.'}</strong></p><p dir="auto" style="margin:0">${md(q.explain)}</p></div>`;
+        `<div class="explain"><p style="margin:0 0 6px"><strong>${ok ? 'إجابة صحيحة.' : 'الإجابة الصحيحة: <span dir="auto">' + choiceText(choices[correctIdx]) + '</span>.'}</strong></p><p dir="auto" style="margin:0">${md(q.explain)}</p></div>`;
       document.getElementById('next').disabled = false;
       refreshIcons();
     }));
