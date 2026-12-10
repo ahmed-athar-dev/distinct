@@ -785559,6 +785559,1496 @@
           "difficulty": 3
         }
       ]
+    },
+    {
+      "id": "q-les-sl-idx",
+      "lessonId": "les-sl-idx",
+      "topicId": "top-slx01-1",
+      "subjectId": "subj-it-slcx",
+      "title": "تدريب: الفهرسة وlen والفهرس السالب",
+      "questions": [
+        {
+          "id": "qb1301a01",
+          "type": "mcq",
+          "body": "s = \"python\". ناتج s[0]:",
+          "choices": [
+            "p",
+            "h",
+            "y",
+            "n"
+          ],
+          "answer": 0,
+          "explain": "الفهرس 0 يعطي الحرف 'p'.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a02",
+          "type": "mcq",
+          "body": "s = \"network\". ناتج s[3]:",
+          "choices": [
+            "o",
+            "w",
+            "t",
+            "n"
+          ],
+          "answer": 1,
+          "explain": "الفهرس 3 يعطي الحرف 'w'.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a03",
+          "type": "mcq",
+          "body": "s = \"database\". ناتج s[-1]:",
+          "choices": [
+            "a",
+            "d",
+            "e",
+            "s"
+          ],
+          "answer": 2,
+          "explain": "الفهرس -1 يعطي الحرف 'e'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301a04",
+          "type": "mcq",
+          "body": "s = \"computer\". ناتج s[-3]:",
+          "choices": [
+            "u",
+            "e",
+            "c",
+            "t"
+          ],
+          "answer": 3,
+          "explain": "الفهرس -3 يعطي الحرف 't'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301a05",
+          "type": "mcq",
+          "body": "s = \"keyboard\". ناتج s[2]:",
+          "choices": [
+            "y",
+            "k",
+            "b",
+            "e"
+          ],
+          "answer": 0,
+          "explain": "الفهرس 2 يعطي الحرف 'y'.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a06",
+          "type": "mcq",
+          "body": "s = \"internet\". ناتج s[-2]:",
+          "choices": [
+            "t",
+            "e",
+            "i",
+            "n"
+          ],
+          "answer": 1,
+          "explain": "الفهرس -2 يعطي الحرف 'e'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301a07",
+          "type": "mcq",
+          "body": "len(\"python\") =",
+          "choices": [
+            "5",
+            "7",
+            "6",
+            "8"
+          ],
+          "answer": 2,
+          "explain": "نعد حروف python: 6.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a08",
+          "type": "mcq",
+          "body": "len(\"database\") =",
+          "choices": [
+            "10",
+            "9",
+            "7",
+            "8"
+          ],
+          "answer": 3,
+          "explain": "نعد حروف database: 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a09",
+          "type": "mcq",
+          "body": "len(\"keyboard\") =",
+          "choices": [
+            "8",
+            "7",
+            "10",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "نعد حروف keyboard: 8.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a10",
+          "type": "mcq",
+          "body": "آخر فهرس موجب في \"network\":",
+          "choices": [
+            "7",
+            "6",
+            "5",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "الفهرس الأخير = الطول − 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301a11",
+          "type": "mcq",
+          "body": "آخر فهرس موجب في \"computer\":",
+          "choices": [
+            "8",
+            "9",
+            "7",
+            "6"
+          ],
+          "answer": 2,
+          "explain": "الفهرس الأخير = الطول − 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301a12",
+          "type": "mcq",
+          "body": "فهرس أول حرف في السلسلة:",
+          "choices": [
+            "الطول",
+            "1",
+            "-1",
+            "0"
+          ],
+          "answer": 3,
+          "explain": "يبدأ العد من الصفر.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a13",
+          "type": "mcq",
+          "body": "s = \"abc\". ماذا يحدث عند s[3]؟",
+          "choices": [
+            "خطأ IndexError",
+            "a",
+            "لا شيء",
+            "c"
+          ],
+          "answer": 0,
+          "explain": "أكبر فهرس موجب 2.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301a14",
+          "type": "mcq",
+          "body": "s = \"hello\". s[-1]:",
+          "choices": [
+            "h",
+            "o",
+            "l",
+            "e"
+          ],
+          "answer": 1,
+          "explain": "الفهرس −1 هو الأخير.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a15",
+          "type": "tf",
+          "body": "الفهرس −1 يشير إلى آخر حرف.",
+          "answer": true,
+          "explain": "العد من النهاية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a16",
+          "type": "tf",
+          "body": "السلسلة التي طولها 5 يصلح لها s[5].",
+          "answer": false,
+          "explain": "التفسير: أكبر فهرس 4.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a17",
+          "type": "tf",
+          "body": "len تعيد عدد الحروف شاملاً المسافات.",
+          "answer": true,
+          "explain": "التفسير: المسافة حرف.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301a18",
+          "type": "tf",
+          "body": "السلاسل في بايثون قابلة للتعديل حرفاً حرفاً بـ s[0] = 'x'.",
+          "answer": false,
+          "explain": "التفسير: السلاسل ثابتة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1301a19",
+          "type": "tf",
+          "body": "s[0] هو الحرف الأول.",
+          "answer": true,
+          "explain": "يبدأ الفهرس من 0.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301a20",
+          "type": "tf",
+          "body": "len('') تساوي 1.",
+          "answer": false,
+          "explain": "التفسير: تساوي 0.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301a21",
+          "type": "written",
+          "body": "s = \"python\". جد s[2] وs[-2] وlen(s).",
+          "modelAnswer": "s[2] = t وs[-2] = o وlen(s) = 6 (أرقام افتراضية توضيحية).",
+          "explain": "نعد من 0 ومن النهاية.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1301a22",
+          "type": "written",
+          "body": "لماذا يبدأ الفهرس من صفر؟",
+          "modelAnswer": "لأن الفهرس يمثل الإزاحة عن بداية السلسلة، فالحرف الأول لا إزاحة له فيكون 0؛ ولذلك آخر فهرس هو الطول ناقص 1.",
+          "explain": "التفسير: الإزاحة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1301a23",
+          "type": "written",
+          "body": "كم حرفاً في \"hello world\" وما فهرس المسافة؟",
+          "modelAnswer": "11 حرفاً شاملاً المسافة وفهرس المسافة 5 (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نعد المسافة.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-sl-slc",
+      "lessonId": "les-sl-slc",
+      "topicId": "top-slx01-1",
+      "subjectId": "subj-it-slcx",
+      "title": "تدريب: التقطيع s[a:b:k]",
+      "questions": [
+        {
+          "id": "qb1301b01",
+          "type": "mcq",
+          "body": "s = \"python\". ناتج s[1:4]:",
+          "choices": [
+            "yth",
+            "pyth",
+            "ytho",
+            "th"
+          ],
+          "answer": 0,
+          "explain": "من الفهرس 1 حتى قبل 4: 'yth'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b02",
+          "type": "mcq",
+          "body": "s = \"network\". ناتج s[0:3]:",
+          "choices": [
+            "netw",
+            "net",
+            "ne",
+            "et"
+          ],
+          "answer": 1,
+          "explain": "من الفهرس 0 حتى قبل 3: 'net'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b03",
+          "type": "mcq",
+          "body": "s = \"database\". ناتج s[2:6]:",
+          "choices": [
+            "aba",
+            "tabas",
+            "taba",
+            "ataba"
+          ],
+          "answer": 2,
+          "explain": "من الفهرس 2 حتى قبل 6: 'taba'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b04",
+          "type": "mcq",
+          "body": "s = \"computer\". ناتج s[3:8]:",
+          "choices": [
+            "pute",
+            "uter",
+            "mputer",
+            "puter"
+          ],
+          "answer": 3,
+          "explain": "من الفهرس 3 حتى قبل 8: 'puter'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b05",
+          "type": "mcq",
+          "body": "s = \"keyboard\". ناتج s[2:5]:",
+          "choices": [
+            "ybo",
+            "eybo",
+            "yboa",
+            "bo"
+          ],
+          "answer": 0,
+          "explain": "من الفهرس 2 حتى قبل 5: 'ybo'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b06",
+          "type": "mcq",
+          "body": "s = \"internet\". ناتج s[4:8]:",
+          "choices": [
+            "rne",
+            "rnet",
+            "ernet",
+            "net"
+          ],
+          "answer": 1,
+          "explain": "من الفهرس 4 حتى قبل 8: 'rnet'.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b07",
+          "type": "mcq",
+          "body": "s = \"python\". ناتج s[:3]:",
+          "choices": [
+            "pyth",
+            "hon",
+            "pyt",
+            "yt"
+          ],
+          "answer": 2,
+          "explain": "التفسير: أول 3 حروف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301b08",
+          "type": "mcq",
+          "body": "s = \"network\". ناتج s[:4]:",
+          "choices": [
+            "ork",
+            "netwo",
+            "etw",
+            "netw"
+          ],
+          "answer": 3,
+          "explain": "التفسير: أول 4 حروف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301b09",
+          "type": "mcq",
+          "body": "s = \"python\". ناتج s[2:]:",
+          "choices": [
+            "thon",
+            "pyth",
+            "ython",
+            "tho"
+          ],
+          "answer": 0,
+          "explain": "من الفهرس 2 إلى النهاية.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301b10",
+          "type": "mcq",
+          "body": "s = \"python\". ناتج s[::-1]:",
+          "choices": [
+            "nothyp",
+            "nohtyp",
+            "python",
+            "pyhton"
+          ],
+          "answer": 1,
+          "explain": "التفسير: الخطوة −1 تعكس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b11",
+          "type": "mcq",
+          "body": "s = \"abcdef\". ناتج s[::2]:",
+          "choices": [
+            "abc",
+            "aceg",
+            "ace",
+            "bdf"
+          ],
+          "answer": 2,
+          "explain": "كل حرف ثانٍ من البداية.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b12",
+          "type": "mcq",
+          "body": "s = \"abcdef\". طول s[1:4]:",
+          "choices": [
+            "2",
+            "4",
+            "5",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "التفسير: 4 − 1.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b13",
+          "type": "tf",
+          "body": "s[1:4] تتضمن الحرف ذا الفهرس 4.",
+          "answer": false,
+          "explain": "النهاية لا تدخل.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301b14",
+          "type": "tf",
+          "body": "طول s[a:b] يساوي b − a عندما يكون المجال داخل السلسلة.",
+          "answer": true,
+          "explain": "التفسير: عدد الفهارس.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b15",
+          "type": "tf",
+          "body": "s[:] تنسخ السلسلة كلها.",
+          "answer": true,
+          "explain": "التفسير: بلا حدود.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1301b16",
+          "type": "tf",
+          "body": "s[::-1] تعكس السلسلة.",
+          "answer": true,
+          "explain": "التفسير: الخطوة السالبة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1301b17",
+          "type": "tf",
+          "body": "التقطيع خارج الحدود يسبب خطأ دائماً.",
+          "answer": false,
+          "explain": "يقتصر على الموجود.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1301b18",
+          "type": "written",
+          "body": "s = \"database\". جد s[2:6] وs[:4] وs[-3:].",
+          "modelAnswer": "s[2:6] = taba وs[:4] = data وs[-3:] = ase (أرقام افتراضية توضيحية).",
+          "explain": "نطبق النهاية غير الشاملة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1301b19",
+          "type": "written",
+          "body": "اكتب تعبيراً يعطي آخر 3 حروف من \"network\" وجد الناتج.",
+          "modelAnswer": "s[-3:] والناتج ork (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نبدأ من −3.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1301b20",
+          "type": "written",
+          "body": "اشرح لماذا طول المقطع s[2:7] يساوي 5.",
+          "modelAnswer": "لأن البداية مشمولة والنهاية غير مشمولة فنأخذ الفهارس 2 و3 و4 و5 و6 وهي 5 فهارس.",
+          "explain": "النهاية لا تدخل.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-ve-uni",
+      "lessonId": "les-ve-uni",
+      "topicId": "top-vex02-1",
+      "subjectId": "subj-unib-venx",
+      "title": "تدريب: قانون الاتحاد والتقاطع",
+      "questions": [
+        {
+          "id": "qb1302a01",
+          "type": "mcq",
+          "body": "|A| = 30 و|B| = 20 و|A ∩ B| = 8. |A ∪ B| =",
+          "choices": [
+            "42",
+            "58",
+            "50",
+            "41"
+          ],
+          "answer": 0,
+          "explain": "30 + 20 − 8 = 42.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a02",
+          "type": "mcq",
+          "body": "|A| = 50 و|B| = 40 و|A ∩ B| = 15. |A ∪ B| =",
+          "choices": [
+            "105",
+            "75",
+            "90",
+            "74"
+          ],
+          "answer": 1,
+          "explain": "50 + 40 − 15 = 75.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a03",
+          "type": "mcq",
+          "body": "|A| = 25 و|B| = 25 و|A ∩ B| = 10. |A ∪ B| =",
+          "choices": [
+            "60",
+            "50",
+            "40",
+            "39"
+          ],
+          "answer": 2,
+          "explain": "25 + 25 − 10 = 40.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a04",
+          "type": "mcq",
+          "body": "|A| = 60 و|B| = 35 و|A ∩ B| = 20. |A ∪ B| =",
+          "choices": [
+            "95",
+            "74",
+            "115",
+            "75"
+          ],
+          "answer": 3,
+          "explain": "60 + 35 − 20 = 75.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a05",
+          "type": "mcq",
+          "body": "|A| = 18 و|B| = 12 و|A ∩ B| = 5. |A ∪ B| =",
+          "choices": [
+            "25",
+            "24",
+            "30",
+            "35"
+          ],
+          "answer": 0,
+          "explain": "18 + 12 − 5 = 25.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a06",
+          "type": "mcq",
+          "body": "|A| = 100 و|B| = 80 و|A ∩ B| = 30. |A ∪ B| =",
+          "choices": [
+            "180",
+            "150",
+            "210",
+            "149"
+          ],
+          "answer": 1,
+          "explain": "100 + 80 − 30 = 150.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a07",
+          "type": "mcq",
+          "body": "|A| = 30 و|B| = 20 و|A ∪ B| = 40. |A ∩ B| =",
+          "choices": [
+            "8",
+            "90",
+            "10",
+            "15"
+          ],
+          "answer": 2,
+          "explain": "30 + 20 − 40 = 10.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302a08",
+          "type": "mcq",
+          "body": "|A| = 50 و|B| = 40 و|A ∪ B| = 70. |A ∩ B| =",
+          "choices": [
+            "18",
+            "160",
+            "25",
+            "20"
+          ],
+          "answer": 3,
+          "explain": "50 + 40 − 70 = 20.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302a09",
+          "type": "mcq",
+          "body": "إذا كانت المجموعتان منفصلتين فـ |A ∩ B| =",
+          "choices": [
+            "0",
+            "|A|",
+            "|B|",
+            "1"
+          ],
+          "answer": 0,
+          "explain": "لا عناصر مشتركة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1302a10",
+          "type": "mcq",
+          "body": "في صف: 20 يدرسون الرياضيات و15 الفيزياء و5 كليهما. من يدرس إحداهما على الأقل؟",
+          "choices": [
+            "40",
+            "30",
+            "35",
+            "25"
+          ],
+          "answer": 1,
+          "explain": "التفسير: 20+15−5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a11",
+          "type": "mcq",
+          "body": "لماذا نطرح التقاطع في قانون الاتحاد؟",
+          "choices": [
+            "لأنه كبير",
+            "لأنه صفر",
+            "لأنه عُدّ مرتين",
+            "لأنه خطأ"
+          ],
+          "answer": 2,
+          "explain": "العناصر المشتركة تدخل في A وفي B.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a12",
+          "type": "mcq",
+          "body": "|A| = 12 و|B| = 12 و|A ∩ B| = 12. |A ∪ B| =",
+          "choices": [
+            "24",
+            "36",
+            "0",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "المجموعتان متطابقتان.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a13",
+          "type": "tf",
+          "body": "|A ∪ B| = |A| + |B| دائماً.",
+          "answer": false,
+          "explain": "فقط إن لم يشتركا.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1302a14",
+          "type": "tf",
+          "body": "إذا كان A داخل B فـ |A ∪ B| = |B|.",
+          "answer": true,
+          "explain": "التفسير: A جزء من B.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a15",
+          "type": "tf",
+          "body": "|A ∩ B| لا يزيد عن أصغر المجموعتين.",
+          "answer": true,
+          "explain": "المشترك جزء منهما.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a16",
+          "type": "tf",
+          "body": "|A ∪ B| قد يكون أقل من |A|.",
+          "answer": false,
+          "explain": "الاتحاد يحتوي A.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302a17",
+          "type": "tf",
+          "body": "التقاطع هو العناصر الموجودة في المجموعتين.",
+          "answer": true,
+          "explain": "التفسير: التعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1302a18",
+          "type": "written",
+          "body": "40 طالباً يشتركون في النادي A و25 في B و10 في كليهما. كم طالباً في أحدهما على الأقل؟",
+          "modelAnswer": "40 + 25 − 10 = 55 طالباً (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: قانون الاتحاد.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302a19",
+          "type": "written",
+          "body": "إذا كان الاتحاد 70 وA = 45 وB = 40 فجد التقاطع.",
+          "modelAnswer": "45 + 40 − 70 = 15 (أرقام افتراضية توضيحية).",
+          "explain": "نعيد ترتيب القانون.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302a20",
+          "type": "written",
+          "body": "لماذا لا يكفي جمع |A| و|B| لإيجاد الاتحاد؟",
+          "modelAnswer": "لأن العناصر المشتركة تعد مرتين في الجمع، فنطرح التقاطع مرة واحدة لنعدها مرة واحدة.",
+          "explain": "التفسير: العد المزدوج.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-ve-only",
+      "lessonId": "les-ve-only",
+      "topicId": "top-vex02-1",
+      "subjectId": "subj-unib-venx",
+      "title": "تدريب: المناطق في مخطط فن ومن خارج المجموعتين",
+      "questions": [
+        {
+          "id": "qb1302b01",
+          "type": "mcq",
+          "body": "في مجموعة من 100: 40 في A و30 في B و10 في كليهما. كم عنصراً ليس في A ولا في B؟",
+          "choices": [
+            "40",
+            "60",
+            "50",
+            "30"
+          ],
+          "answer": 0,
+          "explain": "100 − (40+30−10) = 40.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302b02",
+          "type": "mcq",
+          "body": "في مجموعة من 80: 30 في A و25 في B و5 في كليهما. كم عنصراً ليس في A ولا في B؟",
+          "choices": [
+            "50",
+            "30",
+            "25",
+            "35"
+          ],
+          "answer": 1,
+          "explain": "80 − (30+25−5) = 30.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302b03",
+          "type": "mcq",
+          "body": "في مجموعة من 60: 20 في A و25 في B و8 في كليهما. كم عنصراً ليس في A ولا في B؟",
+          "choices": [
+            "15",
+            "31",
+            "23",
+            "37"
+          ],
+          "answer": 2,
+          "explain": "60 − (20+25−8) = 23.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302b04",
+          "type": "mcq",
+          "body": "في مجموعة من 200: 90 في A و70 في B و30 في كليهما. كم عنصراً ليس في A ولا في B؟",
+          "choices": [
+            "100",
+            "40",
+            "130",
+            "70"
+          ],
+          "answer": 3,
+          "explain": "200 − (90+70−30) = 70.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302b05",
+          "type": "mcq",
+          "body": "في مجموعة من 50: 25 في A و20 في B و10 في كليهما. كم عنصراً ليس في A ولا في B؟",
+          "choices": [
+            "15",
+            "5",
+            "25",
+            "35"
+          ],
+          "answer": 0,
+          "explain": "50 − (25+20−10) = 15.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302b06",
+          "type": "mcq",
+          "body": "|A| = 40 و|A ∩ B| = 10. عدد من في A فقط:",
+          "choices": [
+            "10",
+            "30",
+            "40",
+            "50"
+          ],
+          "answer": 1,
+          "explain": "التفسير: 40 − 10 = 30.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302b07",
+          "type": "mcq",
+          "body": "|A| = 30 و|A ∩ B| = 5. عدد من في A فقط:",
+          "choices": [
+            "30",
+            "35",
+            "25",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "التفسير: 30 − 5 = 25.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302b08",
+          "type": "mcq",
+          "body": "|A| = 90 و|A ∩ B| = 30. عدد من في A فقط:",
+          "choices": [
+            "120",
+            "30",
+            "90",
+            "60"
+          ],
+          "answer": 3,
+          "explain": "التفسير: 90 − 30 = 60.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302b09",
+          "type": "mcq",
+          "body": "الأعضاء في A فقط = ",
+          "choices": [
+            "|A| − |A ∩ B|",
+            "|B| − |A|",
+            "|A ∪ B|",
+            "|A| + |B|"
+          ],
+          "answer": 0,
+          "explain": "التفسير: نستبعد المشترك.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302b10",
+          "type": "mcq",
+          "body": "المجموعة الكلية 50 والاتحاد 35. من خارج الاتحاد؟",
+          "choices": [
+            "85",
+            "15",
+            "50",
+            "35"
+          ],
+          "answer": 1,
+          "explain": "التفسير: 50 − 35.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1302b11",
+          "type": "mcq",
+          "body": "إذا |A only| = 15 و|B only| = 10 و|A ∩ B| = 5 فالاتحاد:",
+          "choices": [
+            "25",
+            "35",
+            "30",
+            "20"
+          ],
+          "answer": 2,
+          "explain": "التفسير: 15+10+5.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302b12",
+          "type": "mcq",
+          "body": "مجموع مناطق مخطط فن الأربع (A فقط، B فقط، التقاطع، الخارج) يساوي:",
+          "choices": [
+            "|A ∪ B|",
+            "|A|+|B|",
+            "صفر",
+            "المجموعة الكلية"
+          ],
+          "answer": 3,
+          "explain": "المناطق تقسم الكل.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302b13",
+          "type": "tf",
+          "body": "المنطقة الخارجية في مخطط فن تتبع المجموعة الكلية وليس A ولا B.",
+          "answer": true,
+          "explain": "التفسير: التعريف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1302b14",
+          "type": "tf",
+          "body": "A فقط تساوي |A ∪ B| − |B|.",
+          "answer": true,
+          "explain": "التفسير: نزيل B.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302b15",
+          "type": "tf",
+          "body": "A فقط تساوي |A| + |A ∩ B|.",
+          "answer": false,
+          "explain": "التفسير: نطرح لا نجمع.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302b16",
+          "type": "tf",
+          "body": "مجموع A فقط وB فقط والتقاطع يعطي الاتحاد.",
+          "answer": true,
+          "explain": "التفسير: تقسيم الاتحاد.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1302b17",
+          "type": "tf",
+          "body": "في مخطط فن لا يمكن أن يكون التقاطع صفراً.",
+          "answer": false,
+          "explain": "قد تكون المجموعتان منفصلتين.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1302b18",
+          "type": "written",
+          "body": "100 طالب: 60 يحبون القهوة و50 الشاي و30 كليهما. كم لا يحبون أياً منهما؟",
+          "modelAnswer": "الاتحاد 60 + 50 − 30 = 80 فالباقي 20 (أرقام افتراضية توضيحية).",
+          "explain": "نطرح الاتحاد من الكل.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302b19",
+          "type": "written",
+          "body": "إذا A = 45 والتقاطع 15 فكم في A فقط؟",
+          "modelAnswer": "45 − 15 = 30 (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نستبعد المشترك.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1302b20",
+          "type": "written",
+          "body": "ارسم وصفاً لمخطط فن لمجموعتين واذكر مناطقه.",
+          "modelAnswer": "دائرتان متداخلتان داخل مستطيل: منطقة A فقط، ومنطقة التقاطع، ومنطقة B فقط، ثم الخارج داخل المستطيل ضمن المجموعة الكلية.",
+          "explain": "التفسير: نصف المناطق.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-pr-dir",
+      "lessonId": "les-pr-dir",
+      "topicId": "top-prx03-1",
+      "subjectId": "subj-unib-prox",
+      "title": "تدريب: التناسب الطردي",
+      "questions": [
+        {
+          "id": "qb1303a01",
+          "type": "mcq",
+          "body": "4 عبوات بسعر 20. سعر 10 عبوات بالتناسب الطردي:",
+          "choices": [
+            "50",
+            "200",
+            "55",
+            "26"
+          ],
+          "answer": 0,
+          "explain": "السعر للوحدة 5 فـ × 10 = 50.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a02",
+          "type": "mcq",
+          "body": "3 عبوات بسعر 45. سعر 7 عبوات بالتناسب الطردي:",
+          "choices": [
+            "49",
+            "105",
+            "110",
+            "315"
+          ],
+          "answer": 1,
+          "explain": "السعر للوحدة 15 فـ × 7 = 105.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a03",
+          "type": "mcq",
+          "body": "5 عبوات بسعر 35. سعر 12 عبوات بالتناسب الطردي:",
+          "choices": [
+            "42",
+            "89",
+            "84",
+            "420"
+          ],
+          "answer": 2,
+          "explain": "السعر للوحدة 7 فـ × 12 = 84.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a04",
+          "type": "mcq",
+          "body": "6 عبوات بسعر 18. سعر 10 عبوات بالتناسب الطردي:",
+          "choices": [
+            "22",
+            "180",
+            "35",
+            "30"
+          ],
+          "answer": 3,
+          "explain": "السعر للوحدة 3 فـ × 10 = 30.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a05",
+          "type": "mcq",
+          "body": "2 عبوات بسعر 30. سعر 9 عبوات بالتناسب الطردي:",
+          "choices": [
+            "135",
+            "140",
+            "37",
+            "270"
+          ],
+          "answer": 0,
+          "explain": "السعر للوحدة 15 فـ × 9 = 135.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a06",
+          "type": "mcq",
+          "body": "y يتناسب طردياً مع x. عند x = 5 تكون y = 15. قيمة y عند x = 8:",
+          "choices": [
+            "120",
+            "24",
+            "27",
+            "18"
+          ],
+          "answer": 1,
+          "explain": "k = 3 فـ y = k×8 = 24.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a07",
+          "type": "mcq",
+          "body": "y يتناسب طردياً مع x. عند x = 4 تكون y = 10. قيمة y عند x = 10:",
+          "choices": [
+            "28",
+            "100",
+            "25",
+            "16"
+          ],
+          "answer": 2,
+          "explain": "k = 2.5 فـ y = k×10 = 25.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a08",
+          "type": "mcq",
+          "body": "y يتناسب طردياً مع x. عند x = 3 تكون y = 18. قيمة y عند x = 5:",
+          "choices": [
+            "20",
+            "33",
+            "90",
+            "30"
+          ],
+          "answer": 3,
+          "explain": "k = 6 فـ y = k×5 = 30.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a09",
+          "type": "mcq",
+          "body": "في التناسب الطردي النسبة y/x:",
+          "choices": [
+            "ثابتة",
+            "متغيرة",
+            "سالبة دائماً",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "التفسير: k ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303a10",
+          "type": "mcq",
+          "body": "إذا تضاعف x في تناسب طردي فإن y:",
+          "choices": [
+            "لا تتغير",
+            "تتضاعف",
+            "تنصف",
+            "تربع"
+          ],
+          "answer": 1,
+          "explain": "التفسير: y = kx.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303a11",
+          "type": "mcq",
+          "body": "وصفة تكفي 4 أشخاص بـ 200 جم. لـ 10 أشخاص:",
+          "choices": [
+            "250",
+            "800",
+            "500",
+            "350"
+          ],
+          "answer": 2,
+          "explain": "التفسير: 50 جم للشخص.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a12",
+          "type": "mcq",
+          "body": "سيارة تقطع 120 كم في 2 ساعة بسرعة ثابتة. في 5 ساعات:",
+          "choices": [
+            "200",
+            "600",
+            "240",
+            "300"
+          ],
+          "answer": 3,
+          "explain": "التفسير: 60 كم/ساعة.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a13",
+          "type": "tf",
+          "body": "إذا كان y = 3x فالعلاقة طردية.",
+          "answer": true,
+          "explain": "التفسير: k = 3.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303a14",
+          "type": "tf",
+          "body": "في التناسب الطردي ناتج الضرب xy ثابت.",
+          "answer": false,
+          "explain": "التفسير: الثابت هو y/x.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303a15",
+          "type": "tf",
+          "body": "نقطة (0,0) تقع على مستقيم التناسب الطردي.",
+          "answer": true,
+          "explain": "التفسير: y = k×0 = 0.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303a16",
+          "type": "tf",
+          "body": "y = x + 2 علاقة تناسب طردي.",
+          "answer": false,
+          "explain": "التفسير: لا تمر بالأصل.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303a17",
+          "type": "tf",
+          "body": "سعر أكثر من القطع يعني زيادة المجموع طردياً.",
+          "answer": true,
+          "explain": "السعر للوحدة ثابت.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303a18",
+          "type": "tf",
+          "body": "إذا زاد x فإن y في تناسب طردي تنقص.",
+          "answer": false,
+          "explain": "التفسير: تزيد أيضاً.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303a19",
+          "type": "written",
+          "body": "6 كتب بـ 90. كم سعر 9 كتب؟",
+          "modelAnswer": "السعر للكتاب 15 فـ 9×15 = 135 (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: نجد الوحدة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303a20",
+          "type": "written",
+          "body": "إذا كانت y = 4 عند x = 2 فجد k وy عند x = 7.",
+          "modelAnswer": "k = 2 وy = 2×7 = 14 (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: k = y/x.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303a21",
+          "type": "written",
+          "body": "كيف نتحقق أن جدولاً يمثل تناسباً طردياً؟",
+          "modelAnswer": "نقسم y على x لكل صف، فإذا كان الناتج ثابتاً فالعلاقة طردية، مثل (2,6) و(5,15) كلاهما 3.",
+          "explain": "التفسير: نقارن النسب.",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "q-les-pr-inv",
+      "lessonId": "les-pr-inv",
+      "topicId": "top-prx03-1",
+      "subjectId": "subj-unib-prox",
+      "title": "تدريب: التناسب العكسي",
+      "questions": [
+        {
+          "id": "qb1303b01",
+          "type": "mcq",
+          "body": "4 عمال ينجزون عملاً في 12 أيام. 6 عمال (بالسرعة نفسها) ينجزونه في:",
+          "choices": [
+            "8",
+            "10",
+            "14",
+            "72"
+          ],
+          "answer": 0,
+          "explain": "المجموع 48 عامل-يوم ÷ 6 = 8.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b02",
+          "type": "mcq",
+          "body": "5 عمال ينجزون عملاً في 10 أيام. 2 عمال (بالسرعة نفسها) ينجزونه في:",
+          "choices": [
+            "20",
+            "25",
+            "27",
+            "7"
+          ],
+          "answer": 1,
+          "explain": "المجموع 50 عامل-يوم ÷ 2 = 25.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b03",
+          "type": "mcq",
+          "body": "6 عمال ينجزون عملاً في 8 أيام. 4 عمال (بالسرعة نفسها) ينجزونه في:",
+          "choices": [
+            "32",
+            "6",
+            "12",
+            "14"
+          ],
+          "answer": 2,
+          "explain": "المجموع 48 عامل-يوم ÷ 4 = 12.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b04",
+          "type": "mcq",
+          "body": "3 عمال ينجزون عملاً في 20 أيام. 5 عمال (بالسرعة نفسها) ينجزونه في:",
+          "choices": [
+            "100",
+            "14",
+            "22",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "المجموع 60 عامل-يوم ÷ 5 = 12.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b05",
+          "type": "mcq",
+          "body": "10 عمال ينجزون عملاً في 6 أيام. 12 عمال (بالسرعة نفسها) ينجزونه في:",
+          "choices": [
+            "5",
+            "72",
+            "7",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "المجموع 60 عامل-يوم ÷ 12 = 5.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b06",
+          "type": "mcq",
+          "body": "مسافة تقطع بسرعة 60 في 4 ساعات. بسرعة 80 الزمن:",
+          "choices": [
+            "320",
+            "3",
+            "4",
+            "24"
+          ],
+          "answer": 1,
+          "explain": "المسافة 240 ÷ 80 = 3.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b07",
+          "type": "mcq",
+          "body": "مسافة تقطع بسرعة 50 في 6 ساعات. بسرعة 75 الزمن:",
+          "choices": [
+            "5",
+            "31",
+            "4",
+            "450"
+          ],
+          "answer": 2,
+          "explain": "المسافة 300 ÷ 75 = 4.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b08",
+          "type": "mcq",
+          "body": "مسافة تقطع بسرعة 40 في 3 ساعات. بسرعة 30 الزمن:",
+          "choices": [
+            "-7",
+            "90",
+            "5",
+            "4"
+          ],
+          "answer": 3,
+          "explain": "المسافة 120 ÷ 30 = 4.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b09",
+          "type": "mcq",
+          "body": "في التناسب العكسي حاصل الضرب xy:",
+          "choices": [
+            "ثابت",
+            "يساوي x",
+            "يتغير",
+            "صفر"
+          ],
+          "answer": 0,
+          "explain": "التفسير: xy = k.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303b10",
+          "type": "mcq",
+          "body": "إذا تضاعف x في تناسب عكسي فإن y:",
+          "choices": [
+            "لا تتغير",
+            "تنصف",
+            "تربع",
+            "تتضاعف"
+          ],
+          "answer": 1,
+          "explain": "التفسير: xy ثابت.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303b11",
+          "type": "mcq",
+          "body": "خزان يملؤه أنبوبان في 6 ساعات. بأنبوب واحد مماثل:",
+          "choices": [
+            "18",
+            "6",
+            "12",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "العمل نفسه بنصف القوة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b12",
+          "type": "mcq",
+          "body": "زيادة عدد العمال مع بقاء العمل ثابتاً:",
+          "choices": [
+            "لا تغيره",
+            "تلغيه",
+            "تزيد الزمن",
+            "تقلل الزمن"
+          ],
+          "answer": 3,
+          "explain": "التفسير: تناسب عكسي.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303b13",
+          "type": "tf",
+          "body": "السرعة والزمن لمسافة ثابتة تناسب عكسي.",
+          "answer": true,
+          "explain": "السرعة × الزمن = المسافة.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303b14",
+          "type": "tf",
+          "body": "y = 12/x علاقة تناسب عكسي.",
+          "answer": true,
+          "explain": "التفسير: xy = 12.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303b15",
+          "type": "tf",
+          "body": "إذا تضاعف عدد العمال تضاعف زمن العمل.",
+          "answer": false,
+          "explain": "التفسير: ينقص للنصف.",
+          "difficulty": 1
+        },
+        {
+          "id": "qb1303b16",
+          "type": "tf",
+          "body": "نقطة (0,0) تقع على منحنى التناسب العكسي.",
+          "answer": false,
+          "explain": "x لا يساوي صفراً.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b17",
+          "type": "tf",
+          "body": "في التناسب العكسي النسبة y/x ثابتة.",
+          "answer": false,
+          "explain": "التفسير: الثابت هو xy.",
+          "difficulty": 2
+        },
+        {
+          "id": "qb1303b18",
+          "type": "written",
+          "body": "8 عمال ينهون طلاءً في 6 أيام. كم يوماً يحتاج 12 عاملاً؟",
+          "modelAnswer": "8×6 = 48 عامل-يوم ÷ 12 = 4 أيام (أرقام افتراضية توضيحية).",
+          "explain": "نحسب العمل الكلي.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b19",
+          "type": "written",
+          "body": "سيارة بسرعة 90 كم/س تحتاج 4 ساعات. كم ساعة بسرعة 60؟",
+          "modelAnswer": "المسافة 360 ÷ 60 = 6 ساعات (أرقام افتراضية توضيحية).",
+          "explain": "التفسير: المسافة ثابتة.",
+          "difficulty": 3
+        },
+        {
+          "id": "qb1303b20",
+          "type": "written",
+          "body": "اشرح الفرق بين التناسب الطردي والعكسي.",
+          "modelAnswer": "في الطردي تزيد y بزيادة x والنسبة y/x ثابتة، وفي العكسي تنقص y بزيادة x وحاصل الضرب xy ثابت.",
+          "explain": "النسبة مقابل الضرب.",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }
