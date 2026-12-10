@@ -36,6 +36,10 @@ const subjects = [];
 for (const st of cur.stages) for (const tr of st.tracks || []) for (const s of tr.subjects || [])
   if (!s.sharedAlias && (s.topics || []).some(t => (t.lessons || []).length)) subjects.push({ s, st, tr });
 const sid = new URLSearchParams(location.search).get('subject') || '';
+const TYPES = { quiz: { label: 'كويز', size: 10, min: 20 }, mid: { label: 'امتحان شهري / نصفي', size: 20, min: 40 }, final: { label: 'امتحان نهائي', size: 30, min: 60 }, std: { label: 'امتحان المادة', size: EXAM_SIZE, min: EXAM_MINUTES } };
+const tkey = new URLSearchParams(location.search).get('type');
+const ty = TYPES[tkey] || TYPES.std;
+const typePicker = () => `<div class="row" style="gap:8px;flex-wrap:wrap;margin:10px 0">${['quiz','mid','final'].map(k => `<a class="btn sm ${ty === TYPES[k] ? '' : 'ghost'}" href="subject-exam.html?${sid ? 'subject=' + encodeURIComponent(sid) + '&' : ''}type=${k}">${TYPES[k].label} · ${TYPES[k].size} سؤالًا</a>`).join('')}</div>`;
 let timer = null;
 
 function chooser() {
@@ -43,24 +47,24 @@ function chooser() {
   for (const x of subjects) (groups[x.st.name + ' · ' + x.tr.name] ||= []).push(x.s);
   const hist = readHist().slice(0, 5);
   app.innerHTML = `<h2>امتحان المادة</h2>
-    <p class="sub">اختر مادة لتؤدي امتحانًا من ${EXAM_SIZE} سؤالًا بمستويات صعوبة (سهل ومتوسط وصعب)، خلال ${EXAM_MINUTES} دقيقة. النتائج تُحفظ على جهازك فقط.</p>
+    ${typePicker()}<p class="sub">اختر نوع الامتحان ثم المادة: كويز 10 أسئلة، شهري/نصفي 20، نهائي 30، بمستويات صعوبة (سهل ومتوسط وصعب) وبمؤقت. النتائج تُحفظ على جهازك فقط.</p>
     <div class="card"><label class="small">المادة<select id="pick" style="width:100%;margin-top:6px"><option value="">اختر مادة…</option>${Object.entries(groups).map(([g, ss]) => `<optgroup label="${esc(g)}">${ss.map(s => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('')}</optgroup>`).join('')}</select></label></div>
     ${hist.length ? `<div class="card" style="margin-top:12px"><h3 style="margin-bottom:8px">آخر امتحاناتك</h3>${hist.map(h => `<div class="between small" style="padding:6px 0;border-top:1px solid var(--border)"><span>${esc(h.name)}</span><span><strong>${h.score}/${h.total}</strong> · ${esc(h.date)}</span></div>`).join('')}</div>` : ''}`;
-  document.getElementById('pick').onchange = e => { if (e.target.value) location.href = 'subject-exam.html?subject=' + encodeURIComponent(e.target.value); };
+  document.getElementById('pick').onchange = e => { if (e.target.value) location.href = 'subject-exam.html?subject=' + encodeURIComponent(e.target.value) + (tkey ? '&type=' + tkey : ''); };
 }
 
 async function intro() {
   const x = subjects.find(y => y.s.id === sid);
   if (!x) { chooser(); return; }
-  app.innerHTML = `<h2>امتحان ${esc(x.s.name)}</h2>
-    <div class="card" style="margin-top:12px"><ul class="clean" style="line-height:2"><li>${EXAM_SIZE} سؤالًا: 5 سهلة، و5 متوسطة، و5 صعبة (يُعاد التوزيع إن نقص مستوى).</li><li>الزمن ${EXAM_MINUTES} دقيقة، وينتهي الامتحان تلقائيًا عند انتهائه.</li><li>لا تظهر الإجابات الصحيحة إلا بعد التسليم.</li><li>أسئلة جديدة عشوائية في كل مرة. يُحفظ تقدمك على جهازك فقط.</li></ul>
+  app.innerHTML = `<h2>${esc(ty.label)}: ${esc(x.s.name)}</h2>${typePicker()}
+    <div class="card" style="margin-top:12px"><ul class="clean" style="line-height:2"><li>${ty.size} سؤالًا موزعة بالتساوي على سهل ومتوسط وصعب (يُعاد التوزيع إن نقص مستوى، وقد يقل العدد إن كانت أسئلة المادة قليلة).</li><li>الزمن ${ty.min} دقيقة، وينتهي الامتحان تلقائيًا عند انتهائه.</li><li>لا تظهر الإجابات الصحيحة إلا بعد التسليم.</li><li>أسئلة جديدة عشوائية في كل مرة. يُحفظ تقدمك على جهازك فقط.</li></ul>
     <div class="row" style="gap:8px;margin-top:10px"><button class="btn" id="go">ابدأ الامتحان</button><a class="btn ghost" href="subject.html?subject=${esc(sid)}">رجوع للمادة</a></div><p class="muted small" id="msg" style="margin-top:8px"></p></div>`;
   document.getElementById('go').onclick = async () => {
     const msg = document.getElementById('msg'); msg.textContent = 'يُجهَّز الامتحان…';
     let data; try { data = (await getSubjectQuizzes(sid)).quizzes; } catch { data = null; }
     const qs = [], seen = new Set();
     for (const qz of data || []) for (const q of qz.questions || []) { const k = qz.id + '|' + q.id; if (seen.has(k)) continue; seen.add(k); qs.push({ ...q, quizId: qz.id }); }
-    const exam = buildExam(qs);
+    const exam = buildExam(qs, ty.size);
     if (exam.length < 5) { msg.textContent = 'لا توجد أسئلة موضوعية كافية لهذه المادة بعد، أو تعذّر التحميل. جرّب مادة أخرى أو حاول لاحقًا.'; return; }
     run(x.s, exam);
   };
@@ -68,7 +72,7 @@ async function intro() {
 
 function run(subj, exam) {
   const answers = new Array(exam.length).fill(null);
-  const endAt = Date.now() + EXAM_MINUTES * 60000;
+  const endAt = Date.now() + ty.min * 60000;
   let i = 0, finished = false;
   const render = () => {
     const q = exam[i];
@@ -96,7 +100,7 @@ function run(subj, exam) {
     if (finished) return; finished = true; clearInterval(timer);
     const g = grade(exam, answers);
     exam.forEach((q, k) => { if (answers[k] != null) { try { store.recordAttempt(q.quizId, q.id, isCorrect(q, answers[k]), answers[k]); } catch {} } });
-    try { localStorage.setItem(HK, JSON.stringify(addHistory(readHist(), { sid: subj.id, name: subj.name, score: g.score, total: g.total, date: new Date().toISOString().slice(0, 10) }))); } catch {}
+    try { localStorage.setItem(HK, JSON.stringify(addHistory(readHist(), { sid: subj.id, name: (tkey ? ty.label + ': ' : '') + subj.name, score: g.score, total: g.total, date: new Date().toISOString().slice(0, 10) }))); } catch {}
     const wrong = exam.map((q, k) => ({ q, k })).filter(({ q, k }) => !(answers[k] != null && isCorrect(q, answers[k])));
     const ansText = q => q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : (q.choices || [])[q.answer];
     const pickText = (q, a) => a == null ? 'لم تجب' : q.type === 'tf' ? (a === 'true' ? 'صح' : 'خطأ') : (q.choices || [])[Number(a)];
