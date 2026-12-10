@@ -90,6 +90,8 @@ export async function hydrateLesson(subjectId, lesson) {
   return lesson;
 }
 export const getResources  = () => load('resources');
+export const getQuizzesIndex = () => load('quizzes.index').catch(() =>
+  getQuizzes().then(qz => ({ total: qz.quizzes.length, quizzes: qz.quizzes.slice(0, 12).map(q => ({ id: q.id, title: q.title, subjectId: q.subjectId, n: (q.questions || []).length })) }))); // فهرس الاختبارات فقط: id والعنوان والمادة والعدد — للصفحة الرئيسية
 export const getQuizzes    = () => load('quizzes.lite'); // أسئلة مختصرة: id والصعوبة والنوع فقط
 export const getQuizzesFull = () => load('quizzes');
 export const getTeachers   = () => load('teachers');

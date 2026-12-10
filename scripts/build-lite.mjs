@@ -24,4 +24,7 @@ for (const q of qz.quizzes) (bySub[q.subjectId || '_'] ||= []).push(q);
 for (const [sid, qs] of Object.entries(bySub)) fs.writeFileSync(`${D}/quizzes/${sid}.json`, JSON.stringify({ quizzes: qs }));
 const liteQ = { ...qz, quizzes: qz.quizzes.map(q => ({ ...q, questions: (q.questions || []).map(x => ({ id: x.id, difficulty: x.difficulty, type: x.type })) })) };
 fs.writeFileSync(D+'/quizzes.lite.json', JSON.stringify(liteQ));
+// فهرس خفيف جدًا للصفحة الرئيسية: المعرّف والعنوان والمادة وعدد الأسئلة فقط (بلا نصوص الأسئلة)
+const idxQ = { total: qz.quizzes.length, quizzes: qz.quizzes.slice(0, 12).map(q => ({ id: q.id, title: q.title, subjectId: q.subjectId, n: (q.questions || []).length })) };
+fs.writeFileSync(D+'/quizzes.index.json', JSON.stringify(idxQ));
 console.log('lite built', fs.statSync(D+'/curriculum.lite.json').size, fs.statSync(D+'/quizzes.lite.json').size);

@@ -165,7 +165,7 @@
 
 <script type="module">
 import { boot, refreshIcons, subjectCard, emptyState, initReveal } from './assets/js/ui.js';
-import { getCurriculum, getResources, getQuizzes, findSubject, allLessons } from './assets/js/data.js';
+import { getCurriculum, getResources, getQuizzesIndex, findSubject, allLessons } from './assets/js/data.js';
 import { runSearch, renderResults, suggest, SEARCH_FILTERS } from './assets/js/search.js';
 import { store } from './assets/js/store.js';
 import { mountCountrySwitch } from './assets/js/country.js';
@@ -178,12 +178,12 @@ const cur = await getCurriculum();
 
 // شريط الأرقام — من البيانات الفعلية فقط
 const lessons = allLessons(cur);
-const quizzesData = await getQuizzes();
+const quizzesData = await getQuizzesIndex();
 const resourcesData = await getResources();
 const withContent = cur.stages.reduce((n, s) => n + s.tracks.reduce((m, t) => m + t.subjects.filter(sub => !sub.sharedAlias && (sub.topics||[]).some(tp => (tp.lessons||[]).length)).length, 0), 0);
 document.getElementById('stats').innerHTML = [
   { n: lessons.length, t: 'درسًا متاحًا' },
-  { n: quizzesData.quizzes.length, t: 'اختبارًا حقيقيًا' },
+  { n: quizzesData.total, t: 'اختبارًا حقيقيًا' },
   { n: resourcesData.resources.length, t: 'مصدرًا موثقًا' },
   { n: withContent, t: 'مادة بمحتوى فعلي' },
 ].map(s => `<div class="stat"><b>${s.n}</b><span>${s.t}</span></div>`).join('');
@@ -261,7 +261,7 @@ document.getElementById('quizzes').innerHTML = quizzesData.quizzes.slice(0, 12).
   return `<a class="card hover" href="quiz.html?quiz=${q.id}">
     <span class="subject-icon" style="width:44px;height:44px;background:linear-gradient(135deg,var(--cyan-500),var(--teal-400));margin-bottom:12px"><i data-lucide="clipboard-check"></i></span>
     <h3 style="font-size:16px;margin-bottom:4px">${q.title}</h3>
-    <p class="muted small">${found ? found.subject.name + ' · ' : ''}${q.questions.length} أسئلة</p></a>`;
+    <p class="muted small">${found ? found.subject.name + ' · ' : ''}${q.n} أسئلة</p></a>`;
 }).join('');
 
 // المصادر المجانية (أحدث 3 متحقق منها)
