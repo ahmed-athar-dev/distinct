@@ -91,9 +91,9 @@ if (!quizId) {
             <span class="chip">${quiz.title.replace(/^اختبار:\s*/, '')}</span> ${diffChip(q.difficulty)}
             <a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}">أعد الاختبار</a>
           </div>
-          <p style="margin:0 0 8px"><strong>${md(q.body)}</strong></p>
-          <p style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : q.choices[q.answer])}</p>
-          <p class="muted small" style="margin:0">${md(q.explain)}</p>
+          <p dir="auto" style="margin:0 0 8px"><strong>${md(q.body)}</strong></p>
+          <p dir="auto" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : q.choices[q.answer])}</p>
+          <p dir="auto" class="muted small" style="margin:0">${md(q.explain)}</p>
         </div>`).join('')}</div>` : '') +
     Object.entries(groups).map(([sid, qs]) => `
       <details class="qgroup" data-sid="${sid}" style="margin:14px 0"><summary style="cursor:pointer;font-weight:700;font-size:17px;padding:8px 0">${subjName(sid)} <span class="chip">${qs.length}</span></summary>
@@ -183,7 +183,7 @@ function runQuiz(quiz0, resume) {
       </div>
       <div class="progress" style="margin-bottom:20px"><span style="width:${(i / quiz.questions.length) * 100}%"></span></div>
       <div class="card">
-        <p style="font-size:17px;font-weight:700;margin-bottom:18px">${md(q.body)}</p>
+        <p dir="auto" style="font-size:17px;font-weight:700;margin-bottom:18px">${md(q.body)}</p>
         <button class="rep-btn" type="button" data-report="${esc(String(q.body).slice(0, 300))}" data-ref="سؤال ${esc(q.id || '')} في ${esc(quiz.id)}" style="margin:-10px 0 10px">⚑ أبلغ عن خطأ في هذا السؤال</button>
         ${q.type === 'written' ? `
         <div class="field"><textarea id="wa" rows="4" placeholder="اكتب إجابتك هنا بأسلوبك، ثم اعرض الإجابة النموذجية وقارن"></textarea></div>
@@ -197,7 +197,7 @@ function runQuiz(quiz0, resume) {
           </div>
         </div>` : `
         <div class="stack" id="choices">
-          ${choices.map((c, k) => `<button class="choice" data-k="${k}"><span class="dot"></span><span dir="rtl"><span style="unicode-bidi:isolate">${md(c)}</span></span></button>`).join('')}
+          ${choices.map((c, k) => `<button class="choice" data-k="${k}"><span class="dot"></span><span dir="auto"><span style="unicode-bidi:isolate">${md(c)}</span></span></button>`).join('')}
         </div>`}
         <div id="explain" style="margin-top:14px"></div>
         <div class="between" style="margin-top:18px">
@@ -210,7 +210,7 @@ function runQuiz(quiz0, resume) {
     if (q.type === 'written') {
       // سؤال كتابي: لا تصحيح آلي للنص الحر — الطالب يقارن بالإجابة النموذجية ويقيّم نفسه
       document.getElementById('wa-compare').addEventListener('click', () => {
-        document.getElementById('wa-model').innerHTML = `<div class="explain"><p style="margin:0 0 6px"><strong>الإجابة النموذجية:</strong></p><p style="margin:0">${md(q.modelAnswer)}</p></div>`;
+        document.getElementById('wa-model').innerHTML = `<div class="explain"><p style="margin:0 0 6px"><strong>الإجابة النموذجية:</strong></p><p dir="auto" style="margin:0">${md(q.modelAnswer)}</p></div>`;
         document.getElementById('wa-mark').style.display = 'block';
         document.getElementById('wa-compare').style.display = 'none';
         refreshIcons();
@@ -241,7 +241,7 @@ function runQuiz(quiz0, resume) {
         else if (k === picked) { b.classList.add('wrong'); b.querySelector('.dot').innerHTML = '<i data-lucide="x"></i>'; }
       });
       document.getElementById('explain').innerHTML =
-        `<div class="explain"><p style="margin:0 0 6px"><strong>${ok ? 'إجابة صحيحة.' : 'الإجابة الصحيحة: ' + md(choices[correctIdx]) + '.'}</strong></p><p style="margin:0">${md(q.explain)}</p></div>`;
+        `<div class="explain"><p style="margin:0 0 6px"><strong>${ok ? 'إجابة صحيحة.' : 'الإجابة الصحيحة: <span dir="auto">' + md(choices[correctIdx]) + '</span>.'}</strong></p><p dir="auto" style="margin:0">${md(q.explain)}</p></div>`;
       document.getElementById('next').disabled = false;
       refreshIcons();
     }));
@@ -320,7 +320,7 @@ function runQuiz(quiz0, resume) {
         <h3 style="font-size:17px;margin-bottom:6px">تقرير الامتحان</h3>
         <p class="muted small" style="margin:0 0 10px">${esc(quiz.exam.title)} · المصدر: ${esc(quiz.exam.source)}${allowed ? ` · الوقت المستخدم ${fmtDur(durationSec)} من ${fmtDur(allowed)}` : ''}</p>
         ${Object.entries(byType).map(([ty, t]) => `<div class="between" style="padding:8px 0;border-top:1px solid var(--border)"><span>${typeName[ty] || ty}</span><strong>${t.score} / ${t.total}</strong></div>`).join('')}
-        ${wrong.length ? `<h4 style="margin:14px 0 6px">الأسئلة التي أخطأت فيها (${wrong.length})</h4>` + wrong.map(({ q, k }) => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div style="font-weight:700">${k + 1}. ${md(q.body)}</div><div class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${md(String(ansText(q) ?? ''))}</div>${q.explain ? `<div class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}</div>`).join('') : '<p style="margin:10px 0 0">لا أخطاء. أحسنت.</p>'}
+        ${wrong.length ? `<h4 style="margin:14px 0 6px">الأسئلة التي أخطأت فيها (${wrong.length})</h4>` + wrong.map(({ q, k }) => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div dir="auto" style="font-weight:700">${k + 1}. ${md(q.body)}</div><div dir="auto" class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${md(String(ansText(q) ?? ''))}</div>${q.explain ? `<div dir="auto" class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}</div>`).join('') : '<p style="margin:10px 0 0">لا أخطاء. أحسنت.</p>'}
       </div>`;
     }
     const lessonLink = quiz.lessonId ? findLesson(cur, quiz.lessonId) : null;
