@@ -74,6 +74,7 @@ if (!found) {
       <a class="btn sm ghost" href="library.html?subject=${subject.id}"><i data-lucide="library"></i> مصادر المادة</a>
       <a class="btn sm ghost" href="qbank.html?subject=${subject.id}"><i data-lucide="database"></i> بنك الأسئلة</a>
       <a class="btn sm" href="subject-exam.html?subject=${subject.id}"><i data-lucide="clipboard-check"></i> امتحان المادة (15 سؤالًا)</a>
+      <a class="btn sm ghost" href="pack.html?subject=${subject.id}"><i data-lucide="layers"></i> رزمة المادة (ملخص + نموذج امتحان)</a>
       ${/prog|python|oop|dsai13|dsai23|dsai2301/i.test(subject.id) ? `<a class="btn sm ghost" href="lab.html"><i data-lucide="terminal"></i> مختبر بايثون</a>` : ''}
       <a class="btn sm ghost" href="#exams"><i data-lucide="clock"></i> امتحانات سابقة</a>
     </div>

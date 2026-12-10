@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رزمة المادة — Distinct</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<noscript><link href="assets/fonts/cairo.css" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="assets/css/app.css">
+<script src="assets/vendor/lucide.min.js" defer></script>
+<style>
+.pk details{border:1px solid var(--border);border-radius:12px;background:var(--surface);margin:8px 0;padding:0}
+.pk summary{cursor:pointer;padding:12px 14px;font-weight:700;list-style:none}
+.pk summary::-webkit-details-marker{display:none}
+.pk details[open] summary{border-bottom:1px solid var(--border)}
+.pk .pb{padding:10px 14px 14px;line-height:1.9}
+.pk .pb ul{margin:6px 0;padding-inline-start:20px}
+.pk .tm{padding:6px 0;border-top:1px dashed var(--border)}
+.pk .qn{border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--surface);break-inside:avoid}
+.pk .ans{display:none;margin-top:8px;padding:8px 10px;border-radius:10px;background:rgba(34,197,94,.12)}
+.pk.show .ans{display:block}
+.pk .lv{font-size:12px;color:var(--muted)}
+@media print{
+  body{background:#fff!important;color:#000!important}
+  .topbar,.bottomnav,.noprint,nav,header,footer,.bg-neural{display:none!important}
+  .pk details{border:0}.pk details>*{display:block}
+  .pk details[open] summary,.pk summary{border:0}
+  .pk .card,.pk .qn{background:#fff;border-color:#bbb;color:#000}
+}
+</style>
+</head>
+<body>
+<main class="container section pk" id="app" style="max-width:780px"></main>
+<script type="module">
+import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { getCurriculum, getLessonBodies, getSubjectQuizzes } from './assets/js/data.js';
+import { buildExam, LEVELS } from './assets/js/subjexamcore.js';
+
+boot('pack.html');
+const app = document.getElementById('app');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const cur = await getCurriculum();
+const subjects = [];
+for (const st of cur.stages) for (const tr of st.tracks || []) for (const s of tr.subjects || [])
+  if (!s.sharedAlias && (s.topics || []).some(t => (t.lessons || []).length)) subjects.push({ s, st, tr });
+const sid = new URLSearchParams(location.search).get('subject') || '';
+const x = subjects.find(y => y.s.id === sid);
+
+if (!x) {
+  const groups = {};
+  for (const y of subjects) (groups[y.st.name + ' · ' + y.tr.name] ||= []).push(y.s);
+  app.innerHTML = `<h2>رزمة المادة</h2><p class="sub">ملخص كامل للمنهج مع قاموس المصطلحات ونموذج امتحان واقعي. اختر مادة.</p>
+    <div class="card"><select id="pick" style="width:100%"><option value="">اختر مادة…</option>${Object.entries(groups).map(([g, ss]) => `<optgroup label="${esc(g)}">${ss.map(s => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('')}</optgroup>`).join('')}</select></div>`;
+  document.getElementById('pick').onchange = e => { if (e.target.value) location.href = 'pack.html?subject=' + encodeURIComponent(e.target.value); };
+} else {
+  const subj = x.s;
+  app.innerHTML = `<p class="muted small">يُجهَّز…</p>`;
+  let bodies = {}, quizzes = [];
+  try { bodies = (await getLessonBodies(sid)).lessons || {}; } catch {}
+  try { quizzes = (await getSubjectQuizzes(sid)).quizzes || []; } catch {}
+  const topics = (subj.topics || []).filter(t => (t.lessons || []).length);
+  const lessons = topics.flatMap(t => t.lessons);
+  const terms = [], seenT = new Set();
+  for (const l of lessons) for (const t of (bodies[l.id]?.terms || [])) { const k = String(t.t); if (!seenT.has(k)) { seenT.add(k); terms.push({ ...t, from: l.title }); } }
+  const pool = [], seenQ = new Set();
+  for (const qz of quizzes) for (const q of qz.questions || []) { const k = qz.id + '|' + q.id; if (seenQ.has(k)) continue; seenQ.add(k); pool.push(q); }
+  const withBody = lessons.filter(l => bodies[l.id]).length;
+
+  const lessonHtml = l => { const b = bodies[l.id]; if (!b) return '';
+    return `<details><summary>${esc(l.title)}</summary><div class="pb">
+      ${b.summary ? `<p>${md(b.summary)}</p>` : ''}
+      ${(b.points || []).length ? `<ul>${b.points.map(p => `<li>${md(p)}</li>`).join('')}</ul>` : ''}
+      ${(b.examples || []).length ? `<h4 style="margin:10px 0 4px">أمثلة</h4>${b.examples.map(e => `<p style="margin:4px 0">${md(e)}</p>`).join('')}` : ''}
+      <a class="noprint small" href="lesson.html?lesson=${esc(l.id)}">فتح الدرس كاملًا ←</a></div></details>`; };
+
+  const examHtml = () => {
+    const ex = buildExam(pool);
+    if (ex.length < 5) return `<p class="muted">لا توجد أسئلة موضوعية كافية لنموذج امتحان بعد.</p>`;
+    return ex.map((q, i) => {
+      const opts = q.type === 'tf' ? ['صح', 'خطأ'] : (q.choices || []);
+      const ai = q.type === 'tf' ? (String(q.answer) === 'true' ? 0 : 1) : Number(q.answer);
+      return `<div class="qn"><div class="lv">${i + 1} · ${LEVELS[q._lvl]}</div><div style="font-weight:700;margin:4px 0">${md(String(q.body))}</div>
+        <ol type="أ" style="margin:6px 0;padding-inline-start:22px">${opts.map(c => `<li>${md(String(c))}</li>`).join('')}</ol>
+        <div class="ans"><strong>الإجابة:</strong> ${md(String(opts[ai] ?? ''))}${q.explain ? `<div class="small" style="margin-top:4px">${md(String(q.explain))}</div>` : ''}</div></div>`; }).join('');
+  };
+
+  app.innerHTML = `<div class="between noprint"><a class="muted small" href="subject.html?subject=${esc(sid)}">← المادة</a><button class="btn sm ghost" id="pr">طباعة / حفظ PDF</button></div>
+    <h2 style="margin-top:8px">رزمة ${esc(subj.name)}</h2>
+    <p class="sub">${esc(x.st.name)} · ${esc(x.tr.name)}</p>
+    <div class="row" style="gap:8px;flex-wrap:wrap;margin:8px 0 16px"><span class="chip">${lessons.length} درسًا</span><span class="chip">${terms.length} مصطلحًا</span><span class="chip">${pool.length} سؤالًا</span></div>
+    <p class="small muted">ملخصات وأسئلة أصلية كتبها فريق Distinct على نمط المنهج، وليست نسخًا من كتب أو امتحانات رسمية. استخدمها للمراجعة والتدرّب الصادق، وليست بديلًا عن الكتاب المدرسي.</p>
+    ${withBody < lessons.length ? `<p class="small muted">بعض الدروس ما زالت قيد الإعداد وستظهر هنا تلقائيًا حين تكتمل.</p>` : ''}
+    <div class="row noprint" style="gap:8px;margin:12px 0"><button class="btn sm ghost" id="oa">فتح الكل</button><button class="btn sm ghost" id="ca">طيّ الكل</button><a class="btn sm" href="subject-exam.html?subject=${esc(sid)}">امتحان بمؤقت (15 سؤالًا)</a></div>
+    <h3 style="margin:18px 0 6px">1. ملخص المنهج</h3>
+    ${topics.map(t => `<h4 style="margin:14px 0 4px;color:var(--muted)">${esc(t.name)}</h4>${t.lessons.map(lessonHtml).join('')}`).join('')}
+    <h3 style="margin:26px 0 6px">2. قاموس المصطلحات</h3>
+    ${terms.length ? `<div class="card">${terms.map(t => `<div class="tm"><strong>${md(String(t.t))}</strong> <span class="muted">— ${md(String(t.d))}</span></div>`).join('')}</div>` : `<p class="muted">لا مصطلحات بعد.</p>`}
+    <h3 style="margin:26px 0 6px">3. نموذج امتحان واقعي</h3>
+    <div class="row noprint" style="gap:8px;margin-bottom:8px"><button class="btn sm ghost" id="sa">إظهار/إخفاء الإجابات</button><button class="btn sm ghost" id="nx">نموذج جديد</button></div>
+    <p class="small muted">حاول الحل أولًا ثم أظهر الإجابات. الأسئلة موزعة على سهل ومتوسط وصعب.</p>
+    <div id="exam">${examHtml()}</div>`;
+  const det = () => [...document.querySelectorAll('.pk details')];
+  document.getElementById('oa').onclick = () => det().forEach(d => d.open = true);
+  document.getElementById('ca').onclick = () => det().forEach(d => d.open = false);
+  document.getElementById('sa').onclick = () => app.classList.toggle('show');
+  document.getElementById('nx').onclick = () => { document.getElementById('exam').innerHTML = examHtml(); app.classList.remove('show'); };
+  document.getElementById('pr').onclick = () => { det().forEach(d => d.open = true); window.print(); };
+}
+refreshIcons();
+</script>
+</body>
+</html>
