@@ -52,6 +52,16 @@ if (!found) {
   const grounded = refIds.map(rid => res.resources.find(r => r.id === rid)).filter(Boolean);
   const placement = grounded.filter(r => r.role === 'placement');
   const contentRefs = grounded.filter(r => r.role !== 'placement');
+  // Do not imply that a source was checked without both the right status and a recorded date.
+  const referenceDate = r => typeof r.verified_at === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(r.verified_at.trim()) && !Number.isNaN(Date.parse(r.verified_at.trim())) && new Date(r.verified_at.trim()).toISOString().slice(0, 10) === r.verified_at.trim() ? esc(r.verified_at.trim()) : '';
+  const referenceDateHtml = d => `<span dir="ltr" style="unicode-bidi:isolate">${d}</span>`;
+  const referenceBadge = (r, kind) => {
+    const date = referenceDate(r);
+    if (!date) return '';
+    if (kind === 'placement') return r.verified === 'index-confirmed' ? `<span class="chip small"><i data-lucide="map-pin"></i> فحص الفهرس فقط ${referenceDateHtml(date)}</span>` : '';
+    return r.verified === 'fetched' ? `<span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${referenceDateHtml(date)}</span>` : '';
+  };
+  const referenceDescription = r => typeof r.description === 'string' && r.description.trim() ? `<p class="muted small">${esc(r.description.trim())}</p>` : '';
   const srcs = res.resources.filter(r => (r.subjects || []).includes(subject.id) && !refIds.includes(r.id));
   const reqs = (lesson.requires || []).map(rid => findLesson(cur, rid)).filter(Boolean);
   const nb = lessonNeighbors(cur, lesson.id);
@@ -103,16 +113,16 @@ if (!found) {
     ${contentRefs.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--teal,#14b8a6)">
       <h3 style="margin-bottom:8px"><i data-lucide="badge-check"></i> المرجع الذي قورن به هذا الدرس</h3>
       <p class="muted small" style="margin-bottom:10px">هذه المراجع هي التي قورنت بها مادة هذا الدرس تحديدًا. الشرح هنا بصياغة أصلية، وليس نسخة منها، ولا يعني المرجع مطابقة الدرس لمنهاج التوجيهي أو مراجعة معلم له.</p>
-      <div class="stack" style="gap:10px">${contentRefs.map(r => `<a class="card hover" href="${r.url}" target="_blank" rel="noopener">
-        <div class="between"><strong>${r.title}</strong><span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${r.verified_at}</span></div>
-        <p class="muted small">${r.description}</p></a>`).join('')}</div>
+      <div class="stack" style="gap:10px">${contentRefs.map(r => `<a class="card hover" href="${esc(r.url)}" target="_blank" rel="noopener">
+        <div class="between"><strong>${esc(r.title)}</strong>${referenceBadge(r, 'content')}</div>
+        ${referenceDescription(r)}</a>`).join('')}</div>
     </div>` : ''}
     ${placement.length ? `<div class="card" style="margin-bottom:24px;border-inline-start:4px solid var(--amber,#f59e0b)">
       <h3 style="margin-bottom:8px"><i data-lucide="map-pin"></i> مرجع لتحديد موضع الدرس في المنهاج</h3>
       <p class="muted small" style="margin-bottom:10px">هذا المرجع يُستعمل لمعرفة موضع الموضوع في منهاج الوزارة فقط. لم يُستخدم للتحقق من صحة الشرح أو الأمثلة أو الأسئلة، ولا يعني مطابقة الدرس للكتاب المدرسي أو مراجعة معلم له.</p>
-      <div class="stack" style="gap:10px">${placement.map(r => `<a class="card hover" href="${r.url}" target="_blank" rel="noopener">
-        <div class="between"><strong>${r.title}</strong><span class="chip small"><i data-lucide="map-pin"></i> فحص الفهرس فقط ${r.verified_at}</span></div>
-        <p class="muted small">${r.description}</p></a>`).join('')}</div>
+      <div class="stack" style="gap:10px">${placement.map(r => `<a class="card hover" href="${esc(r.url)}" target="_blank" rel="noopener">
+        <div class="between"><strong>${esc(r.title)}</strong>${referenceBadge(r, 'placement')}</div>
+        ${referenceDescription(r)}</a>`).join('')}</div>
     </div>` : ''}
     ${mainVid ? `<div class="card" id="lesson-video" style="margin-bottom:20px" data-yt="${mainVid.video.yt}">
       <div class="between" style="margin-bottom:10px"><h3 style="font-size:17px"><i data-lucide="play-circle"></i> شرح الدرس بالفيديو</h3><span class="chip small">${(mainVid.video.channel || '').replace(/</g, '&lt;')}</span></div>
@@ -151,9 +161,9 @@ if (!found) {
     ${srcs.length ? `<h3 style="margin-bottom:6px">مصادر عامة للتعمق في المادة</h3>
     <p class="muted small" style="margin-bottom:12px">قائمة عامة للمادة كلها. وجودها هنا لا يعني أنها قورنت بنص هذا الدرس.</p>
     <div class="grid c2">${srcs.map(r => `
-      <a class="card hover" href="${r.url}" target="_blank" rel="noopener">
-        <div class="between"><strong>${r.title}</strong><span class="chip ok small"><i data-lucide="badge-check"></i> متحقق ${r.verified_at}</span></div>
-        <p class="muted small">${r.description}</p>
+      <a class="card hover" href="${esc(r.url)}" target="_blank" rel="noopener">
+        <div class="between"><strong>${esc(r.title)}</strong>${referenceBadge(r, 'content')}</div>
+        ${referenceDescription(r)}
       </a>`).join('')}</div>` : ''}`;
   import('./assets/js/focusui.js').then(m => { m.mountFocus(document.getElementById('focus-box')); refreshIcons(); });
   document.getElementById('lv-play')?.addEventListener('click', () => {
