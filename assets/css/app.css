@@ -434,6 +434,7 @@ html[data-country="eg"][data-bg="mesh"] body::before{background:
 html[data-country="eg"][data-theme="dark"] a{color:#E8B923}
 html[data-country="eg"][data-theme="light"] a{color:#9F1220}
 html[data-country="eg"][data-theme="light"] a.btn{color:#fff}
+html[data-country="eg"][data-theme="light"] a.btn.ghost{color:var(--text)}
 html[data-country="eg"][data-theme="light"] .chip.info,html[data-country="eg"][data-theme="light"] .bottomnav a.active{color:#9F1220}
 html[data-country="eg"][data-theme="dark"] .bottomnav a.active,html[data-country="eg"][data-theme="dark"] .chip.info{color:#E8B923}
 .eg-ico{display:block}
