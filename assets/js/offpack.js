@@ -3,7 +3,7 @@
 export const PACK_CACHE = 'offpack-v1';
 export const META_KEY = 'nabiq.offpack';
 export const SHELL_PAGES = ['lesson.html', 'subject.html', 'subjects.html', 'quiz.html', 'qbank.html', 'review.html', 'daily.html', 'subject-exam.html', 'index.html', 'dashboard.html'];
-export const SHELL_EXTRA = ['assets/js/voice.js', 'assets/js/listen.js', 'assets/js/lessonquiz.js', 'assets/js/tawjihi-edition.js', 'assets/js/country.js'];
+export const SHELL_EXTRA = ['assets/js/voice.js', 'assets/js/listen.js', 'assets/js/lessonquiz.js', 'assets/js/tawjihi-edition.js', 'assets/js/country.js', 'assets/js/eg-legacy.js'];
 const prefix = c => (c && c !== 'ps') ? `data/${c}/` : 'data/';
 // ملفات بيانات المادة نفسها (الأحجام الكبيرة) وملفات مشتركة صغيرة تحتاجها صفحات الدرس والمادة
 export function subjectFiles(country, sid) { const p = prefix(country); return [`${p}lessons/${sid}.json`, `${p}quizzes/${sid}.json`]; }

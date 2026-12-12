@@ -14,6 +14,7 @@
 <main class="container section" style="max-width:720px" id="app"></main>
 <script type="module">
 import { isPreviousTawjihiLesson, isCurrentEditionQuiz, previousTawjihiLabel, previousTawjihiNotice } from './assets/js/tawjihi-edition.js';
+import { isEgLegacyLesson, isEgLegacyQuiz, egLegacyQuizNotice, egSupplementalChip } from './assets/js/eg-legacy.js';
 import { boot, refreshIcons, emptyState, md } from './assets/js/ui.js';
 import { getQuizzes, getSubjectQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
 import { variantOf, newSeed } from './assets/js/quizvariant.js';
@@ -44,7 +45,7 @@ const diffRange = qs => {
 if (!quizId) {
   // قائمة الاختبارات المتاحة
   const groups = {};
-  for (const q of qz.quizzes.filter(isCurrentEditionQuiz)) (groups[q.subjectId] ||= []).push(q);
+  for (const q of qz.quizzes.filter(q => isCurrentEditionQuiz(q) && !isEgLegacyQuiz(q))) (groups[q.subjectId] ||= []).push(q);
   // أفضل نتيجة وعدد المحاولات لكل اختبار من نتائج المستخدم المحلية
   const best = {};
   for (const r of store.getResults()) {
@@ -103,7 +104,7 @@ if (!quizId) {
       <div class="stack" data-lazy="${sid}"></div></details>`).join('');
   const cardsFor = qs => `${qs.map(q => `
         <div class="card hover between">
-          <div><strong>${q.title}</strong><div class="muted small">${q.questions.length} أسئلة${q.placement ? ' · تحديد مستوى' : ''}${diffRange(q.questions)}${bestLine(q.id)}</div></div>
+          <div><strong>${q.title}</strong> ${egSupplementalChip(q.lessonId)}<div class="muted small">${q.questions.length} أسئلة${q.placement ? ' · تحديد مستوى' : ''}${diffRange(q.questions)}${bestLine(q.id)}</div></div>
           <div class="row" style="gap:8px;align-items:center">
             <select class="timer-sel" data-quiz="${q.id}" title="مؤقت اختياري — الأسئلة غير المجابة عند انتهاء الوقت تُحسب خاطئة">
               <option value="">بلا مؤقت</option><option value="5">مؤقت 5 د</option><option value="10">مؤقت 10 د</option><option value="15">مؤقت 15 د</option><option value="20">مؤقت 20 د</option>
@@ -141,7 +142,7 @@ if (!quizId) {
     if (saved && Array.isArray(saved.answers) && saved.i > 0 && saved.i < quiz.questions.length) {
       app.innerHTML = `
         <div class="card" style="text-align:center;padding:32px 20px">
-          <h2 style="font-size:20px;margin-bottom:8px">${quiz.title}</h2>${previousTawjihiNotice(quiz.lessonId)}
+          <h2 style="font-size:20px;margin-bottom:8px">${quiz.title}</h2>${previousTawjihiNotice(quiz.lessonId)}${egSupplementalChip(quiz.lessonId)}${egLegacyQuizNotice(quiz.id, quiz.lessonId)}
           <p class="muted" style="margin-bottom:20px">لديك محاولة غير مكتملة: وصلت إلى السؤال ${saved.i + 1} من ${quiz.questions.length}.</p>
           <div class="hero-actions">
             <button class="btn" id="resume"><i data-lucide="play"></i> أكمل من حيث توقفت</button>
@@ -178,9 +179,9 @@ function runQuiz(quiz0, resume) {
   function render() {
     const q = quiz.questions[i];
     const choices = q.type === 'tf' ? ['صح', 'خطأ'] : q.choices;
-    app.innerHTML = `${previousTawjihiNotice(quiz.lessonId)}
+    app.innerHTML = `${previousTawjihiNotice(quiz.lessonId)}${egSupplementalChip(quiz.lessonId)}${egLegacyQuizNotice(quiz.id, quiz.lessonId)}
       <div class="between" style="margin-bottom:14px">
-        <h2 style="font-size:20px">${quiz.title}</h2>
+        <h2 style="font-size:20px">${quiz.title}</h2>${egSupplementalChip(quiz.lessonId)}
         <span class="chip info">سؤال <bdi>${i + 1} / ${quiz.questions.length}</bdi></span> ${diffChip(q.difficulty)}
         ${deadline ? '<span class="chip" id="qtimer" title="المؤقت يستمر حتى لو غادرت الصفحة">--:--</span>' : ''}
       </div>
@@ -326,9 +327,9 @@ function runQuiz(quiz0, resume) {
         ${wrong.length ? `<h4 style="margin:14px 0 6px">الأسئلة التي أخطأت فيها (${wrong.length})</h4>` + wrong.map(({ q, k }) => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div dir="auto" style="font-weight:700">${k + 1}. ${md(q.body)}</div><div dir="auto" class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${md(String(ansText(q) ?? ''))}</div>${q.explain ? `<div dir="auto" class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}</div>`).join('') : '<p style="margin:10px 0 0">لا أخطاء. أحسنت.</p>'}
       </div>`;
     }
-    const lessonLink = quiz.lessonId ? (findLesson(cur, quiz.lessonId)?.lesson.id || (isPreviousTawjihiLesson(quiz.lessonId) ? quiz.lessonId : null)) : null;
+    const lessonLink = quiz.lessonId ? (findLesson(cur, quiz.lessonId)?.lesson.id || (isPreviousTawjihiLesson(quiz.lessonId) || isEgLegacyLesson(quiz.lessonId) ? quiz.lessonId : null)) : null;
     const nbQ = quiz.lessonId ? lessonNeighbors(cur, quiz.lessonId) : null;
-    app.innerHTML = `${previousTawjihiNotice(quiz.lessonId)}
+    app.innerHTML = `${previousTawjihiNotice(quiz.lessonId)}${egSupplementalChip(quiz.lessonId)}${egLegacyQuizNotice(quiz.id, quiz.lessonId)}
       <div class="card" style="text-align:center;padding:36px 20px">
         <span class="subject-icon" style="margin:0 auto 16px;background:linear-gradient(135deg,${pct >= 60 ? 'var(--teal-400),var(--cyan-500)' : 'var(--warning),var(--danger)'})"><i data-lucide="${pct >= 60 ? 'target' : 'rotate-ccw'}"></i></span>
         <h2 style="font-size:30px">${score} من ${total} <span class="muted" style="font-size:18px">(${pct}%)</span></h2>

@@ -14,6 +14,7 @@
 <main class="container section" id="app" style="max-width:720px"></main>
 <script type="module">
 import { isCurrentEditionQuiz } from './assets/js/tawjihi-edition.js';
+import { isEgLegacyQuiz } from './assets/js/eg-legacy.js';
 import { boot, refreshIcons, emptyState, toast } from './assets/js/ui.js';
 import { getQuizzes, getSubjectQuizzes, getCurriculum, findSubject } from './assets/js/data.js';
 import { api } from './assets/js/api.js';
@@ -43,7 +44,7 @@ if (!allowed) {
   // تجميع بنك الأسئلة: كل أسئلة الاختبارات الموجودة، مع مادة وموضوع وصعوبة كل سؤال
   qz = await getQuizzes(); // مختصر: معرّف السؤال وصعوبته ونوعه فقط. نصوص الأسئلة تُحمَّل لمادة واحدة عند التركيب.
   const pool = [];
-  for (const q of qz.quizzes.filter(isCurrentEditionQuiz))
+  for (const q of qz.quizzes.filter(q => isCurrentEditionQuiz(q) && !isEgLegacyQuiz(q)))
     for (const question of q.questions)
       pool.push({ ...question, subjectId: q.subjectId, topicId: q.topicId || question.topicId });
   const subjects = [...new Set(pool.map(p => p.subjectId))];

@@ -1,4 +1,5 @@
 import { isPreviousTawjihiLesson } from './tawjihi-edition.js';
+import { isEgLegacyLesson } from './eg-legacy.js';
 
 // مادة تعيد استخدام وحدات مادة أخرى بالإشارة (reuseTopicsOf) بلا نسخ: تشير إلى كائنات الوحدات نفسها.
 function shareReusedTopics(cur) {
@@ -83,7 +84,12 @@ function dropHidden(c) {
   return c;
 }
 let previousTawjihiEntries = [];
+let egLegacyEntries = [];
 export const getCurriculum = () => load('curriculum.lite').then(c => {
+  const seen = new Set(egLegacyEntries.map(e => e.lesson.id));
+  for (const stage of c.stages || []) for (const track of stage.tracks || []) for (const subject of track.subjects || [])
+    for (const topic of subject.topics || []) for (const lesson of topic.lessons || [])
+      if (isEgLegacyLesson(lesson.id) && !seen.has(lesson.id)) { seen.add(lesson.id); egLegacyEntries.push({ stage, track, subject, topic, lesson }); }
   dropHidden(c);
   if (getCountry() !== 'ps') return c;
   previousTawjihiEntries = [];
@@ -106,6 +112,12 @@ export const findPreviousTawjihiLesson = async id => {
   if (getCountry() !== 'ps' || !isPreviousTawjihiLesson(id)) return null;
   if (!previousTawjihiEntries.length) await getCurriculum();
   return previousTawjihiEntries.find(e => e.lesson.id === id) || null;
+};
+export const findEgLegacyLesson = async id => {
+  if (getCountry() !== 'eg' || !isEgLegacyLesson(id)) return null;
+  if (!egLegacyEntries.length) await getCurriculum();
+  return egLegacyEntries.find(e => e.lesson.id === id) || null;
+
 };
 export const getCurriculumFull = () => load('curriculum');
 export const getLessonBodies = subjectId => load('lessons/' + subjectId);

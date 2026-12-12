@@ -14,6 +14,7 @@
 <main class="container section" id="app"></main>
 <script type="module">
 import { previousTawjihiLabel } from './assets/js/tawjihi-edition.js';
+import { isEgLegacyLesson, isEgLegacyPairCanonical, egSupplementalLabel, egSupplementalHint } from './assets/js/eg-legacy.js';
 import { oldChip } from './assets/js/oldcurr.js';
 import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
 import { getCurriculum, getPreviousTawjihiLessons, getQuizzes, findSubject, getExams } from './assets/js/data.js';
@@ -45,7 +46,7 @@ if (!found) {
   // تجميع الوحدات حسب الصف عندما تحمل أسماؤها بادئة «الصف …:» لصفين أو أكثر (مثل علوم المرحلة الأساسية)
   // الفصل الدراسي: l.term = 1 أو 2 أو 0 (السنة كاملة)؛ غائب = غير مصنّف بعد
   const termLabel = v => v === 1 ? 'الفصل الأول' : v === 2 ? 'الفصل الثاني' : v === 0 ? 'السنة كاملة' : '';
-  const termChip = v => v === undefined ? '' : `<span class="chip ${v === 2 ? 'info' : v === 1 ? 'ok' : ''}" style="padding:1px 8px;font-size:11px">${termLabel(v)}</span>`;
+  const termChip = (v, lid) => (v === undefined || isEgLegacyPairCanonical(lid) || isEgLegacyLesson(lid)) ? '' : `<span class="chip ${v === 2 ? 'info' : v === 1 ? 'ok' : ''}" style="padding:1px 8px;font-size:11px">${termLabel(v)}</span>`;
   const hasTerms = (subject.topics || []).some(t => (t.lessons || []).some(l => l.term === 1 || l.term === 2));
   const gradeOf = t => ((t.name || '').match(/^الصف\s+([^:]+):/) || [])[1]?.trim() || '';
   const gOrder = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر'];
@@ -59,7 +60,7 @@ if (!found) {
     const items = buildJourney(subject, { results: store.getResults(), progress: store.getProgress(), activity: store.getActivity(), quizzes: qz.quizzes.filter(q => q.subjectId === subject.id && !q.placement) });
     const ns = nextStep(subject, items, { placement });
     const e = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-    if (ns && ns.href) jhtml = `<div class="notice" style="margin:0 0 20px;border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.07)"><i data-lucide="compass" style="color:var(--cyan-500)"></i><div style="flex:1"><strong>خطوتك التالية: ${e(ns.title)}</strong><p class="muted small" style="margin:4px 0 10px">${e(ns.why)}</p><div class="row" style="gap:8px;flex-wrap:wrap"><a class="btn sm" href="${e(ns.href)}">${e(ns.cta)}</a><a class="btn sm ghost" href="journey.html?subject=${e(subject.id)}">رحلتي في المادة</a></div></div></div>`;
+    if (ns && ns.href) jhtml = `<div class="notice" style="margin:0 0 20px;border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.07)"><i data-lucide="compass" style="color:var(--cyan-500)"></i><div style="flex:1"><strong>خطوتك التالية: ${e(ns.title)}</strong>${isEgLegacyPairCanonical(ns.lessonId) ? ` <span class="chip info" style="font-size:11px">مادة إثرائية · الفصل الثاني غير مؤكد</span>` : ""}<p class="muted small" style="margin:4px 0 10px">${e(ns.why)}</p><div class="row" style="gap:8px;flex-wrap:wrap"><a class="btn sm" href="${e(ns.href)}">${e(ns.cta)}</a><a class="btn sm ghost" href="journey.html?subject=${e(subject.id)}">رحلتي في المادة</a></div></div></div>`;
   } catch {}
   app.innerHTML = `
     <div class="row" style="margin-bottom:8px">
@@ -94,7 +95,7 @@ if (!found) {
             const quiz = qz.quizzes.find(q => q.lessonId === l.id);
             return `<div class="between lesson-row" data-term="${l.term ?? ''}" style="padding:12px 14px;border:1px solid var(--border);border-radius:12px">
               <div>
-                <a href="lesson.html?lesson=${l.id}" style="color:var(--text);font-weight:700">${l.title}</a> ${termChip(l.term)}
+                <a href="lesson.html?lesson=${l.id}" style="color:var(--text);font-weight:700">${l.title}</a> ${termChip(l.term, l.id)}${isEgLegacyPairCanonical(l.id) ? `<span class="chip info" title="${egSupplementalHint}" style="font-size:12px">${egSupplementalLabel}</span>` : ''}
                 <div class="muted small">نحو ${l.minutes} دقيقة (تقدير)${l.reviewStatus === 'original-intro' ? ' · تمهيدي أصلي، لم يُراجع بعد' : ''}${l.requires?.length ? ' · يتطلب دروسًا سابقة' : ''}${l.tier === 'pro' ? ' · <span class="chip warn" style="padding:1px 8px;font-size:11px">PRO</span>' : ''}</div>
               </div>
               <div class="row">

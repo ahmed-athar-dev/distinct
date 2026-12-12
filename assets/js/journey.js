@@ -1,5 +1,6 @@
 // رحلة الإتقان (المرحلة C): منطق خالص بلا DOM، يقرأ بيانات الطالب الفعلية فقط.
 // لا يعتبر فتح الدرس دليل فهم. كل حالة قابلة للتفسير بقاعدة مكتوبة في RULES.
+import { egRelatedLessonIds } from './eg-legacy.js';
 import { store } from './store.js';
 
 export const RULES = {
@@ -45,7 +46,7 @@ export function buildJourney(subject, { results, progress, activity = [], quizze
 
   const items = [];
   for (const topic of subject.topics || []) for (const lesson of topic.lessons || []) {
-    const rs = (byLesson[lesson.id] || []).sort((x, y) => String(x.at).localeCompare(String(y.at)));
+    const rs = egRelatedLessonIds(lesson.id).flatMap(id => byLesson[id] || []).sort((x, y) => String(x.at).localeCompare(String(y.at)));
     const attempts = store.countAttempts(rs);
     const last = rs[rs.length - 1];
     const pct = last ? Math.round(100 * last.score / last.total) : null;
@@ -59,7 +60,7 @@ export function buildJourney(subject, { results, progress, activity = [], quizze
     items.push({
       lesson, topic, quiz, state, pct, best, attempts, due, nextReviewAt: rv?.dueAt || null,
       wrong: quiz ? (wrongOf[quiz.id] || 0) : 0,
-      completed: progress.lessons[lesson.id]?.status === 'completed',
+      completed: egRelatedLessonIds(lesson.id).some(id => progress.lessons[id]?.status === 'completed'),
       prereqMissing: (lesson.requires || []).filter(id => progress.lessons[id]?.status !== 'completed'),
     });
   }
