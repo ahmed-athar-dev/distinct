@@ -179,7 +179,7 @@ function runQuiz(quiz0, resume) {
   function render() {
     const q = quiz.questions[i];
     const choices = q.type === 'tf' ? ['صح', 'خطأ'] : q.choices;
-    app.innerHTML = `${previousTawjihiNotice(quiz.lessonId)}${egSupplementalChip(quiz.lessonId)}${egLegacyQuizNotice(quiz.id, quiz.lessonId)}
+    app.innerHTML = `${previousTawjihiNotice(quiz.lessonId)}${egLegacyQuizNotice(quiz.id, quiz.lessonId)}
       <div class="between" style="margin-bottom:14px">
         <h2 style="font-size:20px">${quiz.title}</h2>${egSupplementalChip(quiz.lessonId)}
         <span class="chip info">سؤال <bdi>${i + 1} / ${quiz.questions.length}</bdi></span> ${diffChip(q.difficulty)}

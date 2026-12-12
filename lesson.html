@@ -96,7 +96,6 @@ if (!found) {
     ${lesson.reviewStatus === 'original-intro' ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="info"></i><div>${isPreviousTawjihiLesson(lesson.id) ? 'هذا الدرس شرح تمهيدي بصياغة أصلية من طبعة سابقة، وهو غير مدرج في الكتاب المرتبط حاليًا لدى الوزارة، ولم يراجعه معلم بعد.' : 'هذا الدرس شرح تمهيدي بصياغة أصلية، ولا يغطي كل أهداف المقرر الدراسي ولم يراجعه معلم بعد. ارجع إلى كتاب مقررك ومعلمك.'}</div></div>` : ''}
     ${previousTawjihiNotice(lesson.id)}
     ${egLegacyLessonNotice(lesson.id)}
-    ${egSupplementalChip(lesson.id)}
     ${reqs.length ? `<div class="notice" style="margin-bottom:20px"><i data-lucide="git-fork"></i><div>قبل هذا الدرس يُفترض إتقان: ${reqs.map(r => `<a href="lesson.html?lesson=${r.lesson.id}">${md(r.lesson.title)}</a>`).join('، ')}</div></div>` : ''}
     <div class="card" style="margin-bottom:16px">
       <h3 style="margin-bottom:10px"><i data-lucide="book-open"></i> الخلاصة</h3>
