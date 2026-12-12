@@ -20,6 +20,7 @@
 <body>
 <main class="container section" id="app" style="max-width:820px"></main>
 <script type="module">
+import { isCurrentEditionQuiz } from './assets/js/tawjihi-edition.js';
 import { boot, refreshIcons, md } from './assets/js/ui.js';
 import { getCurriculum, getSubjectQuizzes } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
@@ -47,7 +48,7 @@ async function load(sid) {
   let data; try { data = (await getSubjectQuizzes(sid)).quizzes; } catch { data = null; }
   if (!data) { loaded = ''; throw new Error('load'); }
   const seen = new Set();
-  for (const qz of data) for (const q of qz.questions || []) {
+  for (const qz of data.filter(isCurrentEditionQuiz)) for (const q of qz.questions || []) {
     const key = qz.id + '|' + q.id; if (seen.has(key)) continue; seen.add(key);
     const li = lessonInfo[qz.lessonId] || {};
     const topicId = q.topicId || qz.topicId || li.topicId || '';

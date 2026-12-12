@@ -3,7 +3,7 @@
 export const PACK_CACHE = 'offpack-v1';
 export const META_KEY = 'nabiq.offpack';
 export const SHELL_PAGES = ['lesson.html', 'subject.html', 'subjects.html', 'quiz.html', 'qbank.html', 'review.html', 'daily.html', 'subject-exam.html', 'index.html', 'dashboard.html'];
-export const SHELL_EXTRA = ['assets/js/voice.js', 'assets/js/listen.js', 'assets/js/lessonquiz.js'];
+export const SHELL_EXTRA = ['assets/js/voice.js', 'assets/js/listen.js', 'assets/js/lessonquiz.js', 'assets/js/tawjihi-edition.js', 'assets/js/country.js'];
 const prefix = c => (c && c !== 'ps') ? `data/${c}/` : 'data/';
 // ملفات بيانات المادة نفسها (الأحجام الكبيرة) وملفات مشتركة صغيرة تحتاجها صفحات الدرس والمادة
 export function subjectFiles(country, sid) { const p = prefix(country); return [`${p}lessons/${sid}.json`, `${p}quizzes/${sid}.json`]; }
@@ -27,13 +27,22 @@ async function putFile(cache, url) {
   await cache.put(new Request(url), res);
   return blob.size;
 }
-async function shellList() {
+// Reject the prior worker's ignoreSearch fallback, whose Response.url lacks this request's nonce.
+async function freshShellResponse(file, key) {
+  const url = new URL(file, document.baseURI);
+  url.searchParams.set(key, crypto.randomUUID());
+  const response = await fetch(url, { cache: 'no-store' });
+  if (!response.ok || response.url !== url.href) throw new Error('Shell network response unavailable');
+  return response;
+}
+const shellVersion = worker => worker.match(/const CACHE = '([^']+)'/)?.[1];
+async function shellList(worker) {
   const list = new Set([...SHELL_PAGES, ...SHELL_EXTRA]);
-  try {
-    const t = await (await fetch('sw.js', { cache: 'no-cache' })).text();
-    const m = t.match(/PRECACHE\s*=\s*\[([\s\S]*?)\]/);
-    if (m) for (const x of m[1].matchAll(/'([^']+)'/g)) if (!x[1].startsWith('data/') && x[1] !== './') list.add(x[1]);
-  } catch {}
+  if (worker === undefined) {
+    try { worker = await (await freshShellResponse('sw.js', 'shell-check')).text(); } catch {}
+  }
+  const m = worker?.match(/PRECACHE\s*=\s*\[([\s\S]*?)\]/);
+  if (m) for (const x of m[1].matchAll(/'([^']+)'/g)) if (!x[1].startsWith('data/') && x[1] !== './') list.add(x[1]);
   return [...list];
 }
 // يحمّل المادة. onProgress(done, total). يرمي عند فشل ملفات المادة نفسها؛ فشل ملف من الهيكل لا يُفشل التنزيل.
@@ -53,6 +62,40 @@ export async function downloadPack({ country, sid, name }, onProgress = () => {}
   saveMeta(meta);
   return bytes;
 }
+// لا تبدّل الهيكل إذا فشل طلب أو انقطع أثناء تنزيل محتوى أحد الملفات.
+let shellRefreshInFlight;
+export function refreshPackShells() {
+  if (!shellRefreshInFlight) shellRefreshInFlight = migrateShells().finally(() => { shellRefreshInFlight = null; });
+  return shellRefreshInFlight;
+}
+async function migrateShells() {
+  const skipped = { refreshed: 0, failed: 0, skipped: true };
+  if (!supported() || navigator.onLine === false) return skipped;
+  const hasPack = meta => Object.keys(meta.packs || {}).length > 0;
+  const meta = readMeta();
+  if (!hasPack(meta)) return skipped;
+  const staged = [];
+  try {
+    const worker = await (await freshShellResponse('sw.js', 'shell-check')).text();
+    const version = shellVersion(worker);
+    if (!version || !/PRECACHE\s*=\s*\[/.test(worker)) throw new Error('Shell release unavailable');
+    if (meta.shellRefreshedFor === version) return skipped;
+    for (const file of await shellList(worker)) {
+      const response = await freshShellResponse(file, 'pack-refresh');
+      // Read the whole body before any cache writes. HTTP headers alone don't prove the file arrived.
+      await response.clone().arrayBuffer();
+      staged.push([file, response]);
+    }
+    if (worker !== await (await freshShellResponse('sw.js', 'shell-check')).text()) throw new Error('Shell release changed');
+    if (!hasPack(readMeta())) return skipped;
+    const cache = await caches.open(PACK_CACHE);
+    for (const [file, response] of staged) await cache.put(new Request(file), response);
+    const current = readMeta();
+    if (hasPack(current)) { current.shellRefreshedFor = version; saveMeta(current); }
+    return { refreshed: staged.length, failed: 0, skipped: false, aborted: false };
+  } catch { return { refreshed: 0, failed: 1, skipped: false, aborted: true }; }
+}
+export function maybeRefreshPackShells() { return refreshPackShells(); }
 export async function deletePack(country, sid) {
   const meta = readMeta(), key = country + ':' + sid, p = meta.packs[key];
   const cache = await caches.open(PACK_CACHE);

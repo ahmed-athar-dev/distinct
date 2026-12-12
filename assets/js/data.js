@@ -1,3 +1,5 @@
+import { isPreviousTawjihiLesson } from './tawjihi-edition.js';
+
 // مادة تعيد استخدام وحدات مادة أخرى بالإشارة (reuseTopicsOf) بلا نسخ: تشير إلى كائنات الوحدات نفسها.
 function shareReusedTopics(cur) {
   const subs = cur.stages.flatMap(st => st.tracks).flatMap(t => t.subjects);
@@ -9,7 +11,7 @@ function shareReusedTopics(cur) {
       if (src && !tr.subjects.some(x => x.id === id)) tr.subjects.push({ ...src, sharedAlias: true, reuseTopicsOf: id });
     }
   }
-  for (const s of cur.stages.flatMap(st => st.tracks).flatMap(t => t.subjects)) if (s.reuseTopicsOf) { const src = subs.find(x => x.id === s.reuseTopicsOf); if (src) s.topics = src.topics; }
+  for (const s of cur.stages.flatMap(st => st.tracks).flatMap(t => t.subjects)) if (s.reuseTopicsOf) { const src = subs.find(x => x.id === s.reuseTopicsOf); if (src) { if (!s.__ownTopics) s.__ownTopics = s.topics; s.topics = src.topics; } }
 }
 // تحميل محتوى المنصة (بيانات JSON) مع تخزين مؤقت بالذاكرة
 const cache = {};
@@ -80,7 +82,31 @@ function dropHidden(c) {
   } }
   return c;
 }
-export const getCurriculum = () => load('curriculum.lite').then(dropHidden);
+let previousTawjihiEntries = [];
+export const getCurriculum = () => load('curriculum.lite').then(c => {
+  dropHidden(c);
+  if (getCountry() !== 'ps') return c;
+  previousTawjihiEntries = [];
+  const stages = c.stages.map(stage => ({ ...stage, tracks: stage.tracks.map(track => ({ ...track,
+    subjects: track.subjects.map(subject => {
+      if (subject.id !== 'subj-islamic-twj' && subject.id !== 'subj-islamic-lit') return subject;
+      for (const topic of (subject.__ownTopics || subject.topics || []))
+        for (const lesson of topic.lessons || []) if (isPreviousTawjihiLesson(lesson.id))
+          previousTawjihiEntries.push({ stage, track, subject, topic, lesson });
+      return { ...subject, topics: (subject.topics || []).map(topic => ({ ...topic, lessons: (topic.lessons || []).filter(l => !isPreviousTawjihiLesson(l.id)) })).filter(topic => topic.lessons.length) };
+    })
+  })) }));
+  return { ...c, stages };
+});
+export const getPreviousTawjihiLessons = async subjectId => {
+  if (!previousTawjihiEntries.length) await getCurriculum();
+  return [...new Map(previousTawjihiEntries.filter(e => e.subject.id === subjectId).map(e => [e.lesson.id, e])).values()];
+};
+export const findPreviousTawjihiLesson = async id => {
+  if (getCountry() !== 'ps' || !isPreviousTawjihiLesson(id)) return null;
+  if (!previousTawjihiEntries.length) await getCurriculum();
+  return previousTawjihiEntries.find(e => e.lesson.id === id) || null;
+};
 export const getCurriculumFull = () => load('curriculum');
 export const getLessonBodies = subjectId => load('lessons/' + subjectId);
 export const getSubjectQuizzes = subjectId => load('quizzes/' + subjectId);

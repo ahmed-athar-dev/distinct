@@ -13,6 +13,7 @@
 <body>
 <main class="container section" style="max-width:720px" id="app"></main>
 <script type="module">
+import { isPreviousTawjihiLesson, isCurrentEditionQuiz, previousTawjihiLabel, previousTawjihiNotice } from './assets/js/tawjihi-edition.js';
 import { boot, refreshIcons, emptyState, md } from './assets/js/ui.js';
 import { getQuizzes, getSubjectQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
 import { variantOf, newSeed } from './assets/js/quizvariant.js';
@@ -43,7 +44,7 @@ const diffRange = qs => {
 if (!quizId) {
   // قائمة الاختبارات المتاحة
   const groups = {};
-  for (const q of qz.quizzes) (groups[q.subjectId] ||= []).push(q);
+  for (const q of qz.quizzes.filter(isCurrentEditionQuiz)) (groups[q.subjectId] ||= []).push(q);
   // أفضل نتيجة وعدد المحاولات لكل اختبار من نتائج المستخدم المحلية
   const best = {};
   for (const r of store.getResults()) {
@@ -89,13 +90,14 @@ if (!quizId) {
       <div class="stack">${wrong.map(({ quiz, q }) => `
         <div class="card">
           <div class="row" style="justify-content:space-between;margin-bottom:8px">
-            <span class="chip">${quiz.title.replace(/^اختبار:\s*/, '')}</span> ${diffChip(q.difficulty)}
+            <span class="chip">${quiz.title.replace(/^اختبار:\s*/, '')}</span> ${diffChip(q.difficulty)}${!isCurrentEditionQuiz(quiz) ? `<span class="chip warn">${previousTawjihiLabel}</span>` : ''}
             <a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}">أعد الاختبار</a>
           </div>
           <p dir="auto" style="margin:0 0 8px"><strong>${md(q.body)}</strong></p>
           <p dir="auto" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer]))}</p>
           <p dir="auto" class="muted small" style="margin:0">${md(q.explain)}</p>
         </div>`).join('')}</div>` : '') +
+    (qz.quizzes.some(q => !isCurrentEditionQuiz(q)) ? `<details class="card"><summary>اختبارات إثرائية من طبعة سابقة</summary><ul class="clean">${qz.quizzes.filter(q => !isCurrentEditionQuiz(q)).map(q => `<li class="tick"><a href="quiz.html?quiz=${q.id}">${q.title}</a><span class="chip warn">${previousTawjihiLabel}</span></li>`).join('')}</ul></details>` : '') +
     Object.entries(groups).map(([sid, qs]) => `
       <details class="qgroup" data-sid="${sid}" style="margin:14px 0"><summary style="cursor:pointer;font-weight:700;font-size:17px;padding:8px 0">${subjName(sid)} <span class="chip">${qs.length}</span></summary>
       <div class="stack" data-lazy="${sid}"></div></details>`).join('');
@@ -139,7 +141,7 @@ if (!quizId) {
     if (saved && Array.isArray(saved.answers) && saved.i > 0 && saved.i < quiz.questions.length) {
       app.innerHTML = `
         <div class="card" style="text-align:center;padding:32px 20px">
-          <h2 style="font-size:20px;margin-bottom:8px">${quiz.title}</h2>
+          <h2 style="font-size:20px;margin-bottom:8px">${quiz.title}</h2>${previousTawjihiNotice(quiz.lessonId)}
           <p class="muted" style="margin-bottom:20px">لديك محاولة غير مكتملة: وصلت إلى السؤال ${saved.i + 1} من ${quiz.questions.length}.</p>
           <div class="hero-actions">
             <button class="btn" id="resume"><i data-lucide="play"></i> أكمل من حيث توقفت</button>
@@ -176,7 +178,7 @@ function runQuiz(quiz0, resume) {
   function render() {
     const q = quiz.questions[i];
     const choices = q.type === 'tf' ? ['صح', 'خطأ'] : q.choices;
-    app.innerHTML = `
+    app.innerHTML = `${previousTawjihiNotice(quiz.lessonId)}
       <div class="between" style="margin-bottom:14px">
         <h2 style="font-size:20px">${quiz.title}</h2>
         <span class="chip info">سؤال <bdi>${i + 1} / ${quiz.questions.length}</bdi></span> ${diffChip(q.difficulty)}
@@ -324,9 +326,9 @@ function runQuiz(quiz0, resume) {
         ${wrong.length ? `<h4 style="margin:14px 0 6px">الأسئلة التي أخطأت فيها (${wrong.length})</h4>` + wrong.map(({ q, k }) => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div dir="auto" style="font-weight:700">${k + 1}. ${md(q.body)}</div><div dir="auto" class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${md(String(ansText(q) ?? ''))}</div>${q.explain ? `<div dir="auto" class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}</div>`).join('') : '<p style="margin:10px 0 0">لا أخطاء. أحسنت.</p>'}
       </div>`;
     }
-    const lessonLink = quiz.lessonId ? findLesson(cur, quiz.lessonId) : null;
+    const lessonLink = quiz.lessonId ? (findLesson(cur, quiz.lessonId)?.lesson.id || (isPreviousTawjihiLesson(quiz.lessonId) ? quiz.lessonId : null)) : null;
     const nbQ = quiz.lessonId ? lessonNeighbors(cur, quiz.lessonId) : null;
-    app.innerHTML = `
+    app.innerHTML = `${previousTawjihiNotice(quiz.lessonId)}
       <div class="card" style="text-align:center;padding:36px 20px">
         <span class="subject-icon" style="margin:0 auto 16px;background:linear-gradient(135deg,${pct >= 60 ? 'var(--teal-400),var(--cyan-500)' : 'var(--warning),var(--danger)'})"><i data-lucide="${pct >= 60 ? 'target' : 'rotate-ccw'}"></i></span>
         <h2 style="font-size:30px">${score} من ${total} <span class="muted" style="font-size:18px">(${pct}%)</span></h2>
@@ -334,7 +336,7 @@ function runQuiz(quiz0, resume) {
         <p class="muted small" style="margin-bottom:20px">${timedOut ? 'انتهى الوقت — حُسبت الأسئلة غير المجابة خاطئة. ' : ''}وقت الحل الفعلي: ${fmtDur(durationSec)} — حُفظت النتيجة في تحليل مستواك (STUDY DNA) على جهازك.</p>
         <div class="hero-actions">
           ${nbQ?.next ? `<a class="btn${pct >= 60 ? '' : ' ghost'}" href="lesson.html?lesson=${encodeURIComponent(nbQ.next.lesson.id)}"><i data-lucide="arrow-left"></i> الدرس التالي: ${nbQ.next.lesson.title}</a>` : ''}
-          ${lessonLink ? `<a class="btn ghost" href="lesson.html?lesson=${lessonLink.lesson.id}"><i data-lucide="book-open"></i> راجع الدرس</a>` : ''}
+          ${lessonLink ? `<a class="btn ghost" href="lesson.html?lesson=${lessonLink}"><i data-lucide="book-open"></i> راجع الدرس</a>` : ''}
           <a class="btn ghost" href="results.html"><i data-lucide="chart-no-axes-combined"></i> تحليل مستواي</a>
           <a class="btn" href="quiz.html?quiz=${quiz.id}"><i data-lucide="rotate-ccw"></i> إعادة الاختبار</a>
         </div>

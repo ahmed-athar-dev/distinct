@@ -13,9 +13,10 @@
 <body>
 <main class="container section" id="app"></main>
 <script type="module">
+import { previousTawjihiLabel } from './assets/js/tawjihi-edition.js';
 import { oldChip } from './assets/js/oldcurr.js';
 import { boot, refreshIcons, emptyState } from './assets/js/ui.js';
-import { getCurriculum, getQuizzes, findSubject, getExams } from './assets/js/data.js';
+import { getCurriculum, getPreviousTawjihiLessons, getQuizzes, findSubject, getExams } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 import { buildJourney, nextStep } from './assets/js/journey.js';
 
@@ -31,6 +32,7 @@ if (!found) {
     `<div style="text-align:center"><a class="btn ghost" href="subjects.html">كل المواد</a></div>`;
 } else {
   const { stage, track, subject } = found;
+  const previous = await getPreviousTawjihiLessons(subject.id);
   const mastery = store.getMastery();
   const placement = qz.quizzes.find(q => q.subjectId === subject.id && q.placement);
   const statusChip = t => {
@@ -102,7 +104,11 @@ if (!found) {
             </div>`;
           }).join('')}
         </div>
-      </div>`).join('')}`;
+      </div>`).join('')}
+    ${previous.length ? `<section class="card" data-previous-tawjihi-list><h3>مواد إثرائية من طبعة سابقة</h3><p class="muted small">غير مدرجة في الكتاب المرتبط حاليًا بصفحة الوزارة.</p><ul class="clean">${previous.map(({lesson}) => {
+      const q = qz.quizzes.find(q => q.lessonId === lesson.id);
+      return `<li class="tick"><a href="lesson.html?lesson=${lesson.id}">${lesson.title}</a><span class="chip warn">${previousTawjihiLabel}</span>${q ? `<a href="quiz.html?quiz=${q.id}">اختبار إثرائي</a>` : ''}</li>`;
+    }).join('')}</ul></section>` : ''}`;
 }
 // امتحانات سابقة: بيانات اختيارية؛ غيابها أو فشل تحميلها يعرض «قريبًا» ولا يظهر أي خطأ
 if (found) {

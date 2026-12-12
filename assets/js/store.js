@@ -1,5 +1,6 @@
 // طبقة البيانات القابلة للتبديل — LocalAdapter (الإصدار 1)
 // عند الانتقال إلى Supabase: نفّذ نفس الدوال بمحول جديد واستبدل السطر الأخير فقط.
+import { isPreviousTawjihiLesson, isPreviousTawjihiQuiz } from './tawjihi-edition.js';
 import { LS } from './config.js';
 import { pushSilently, pushProgress } from './api.js';
 
@@ -50,7 +51,7 @@ export const store = {
   getMastery() {
     const byTopic = {};
     for (const r of this.getResults()) {
-      if (!r.topicId) continue;
+      if (!r.topicId || isPreviousTawjihiLesson(r.lessonId) || isPreviousTawjihiQuiz(r.quizId)) continue;
       const t = byTopic[r.topicId] ||= { correct: 0, total: 0, attempts: 0, lastAt: null };
       t.correct += r.score; t.total += r.total; t.attempts += 1; t.lastAt = r.at;
     }

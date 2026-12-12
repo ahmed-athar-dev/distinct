@@ -376,6 +376,8 @@ export function boot(active) {
   refreshIcons();
   // إن لم يوجد ملف تعليمي ولسنا في صفحة الإعداد أو الرئيسية، وجّه لإنشائه
   const page = location.pathname.split('/').pop();
+  // رزم الطوارئ المحفوظة: حدّث هيكلها بأمان عند الاتصال (يشمل فتح رابط قديم مباشرة دون صفحة الحقيبة)
+  import('./offpack.js').then(m => m.maybeRefreshPackShells()).catch(() => {});
   if (!store.getProfile() && !['onboarding.html', 'index.html', 'settings.html', 'plans.html', 'about.html', 'stats.html', 'teacher-lab.html'].includes(page)) {
     location.href = 'onboarding.html?next=' + encodeURIComponent(page);
   }

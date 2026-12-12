@@ -1,6 +1,7 @@
 // مساعد المدرس بلا ذكاء اصطناعي: أسئلة من بيانات الدرس نفسها، وشرح أخطائك الأخيرة من حقل الشرح المخزّن مع كل سؤال.
 // لا طلبات للخادم ولا استهلاك لحد الأسئلة اليومي: كل شيء محلي من ملفات المحتوى.
-import { getQuizzes, getSubjectQuizzes, getCurriculum, getLessonBodies, findLesson } from './data.js';
+import { isPreviousTawjihiLesson, isPreviousTawjihiQuiz } from './tawjihi-edition.js';
+import { getQuizzes, getSubjectQuizzes, getCurriculum, getLessonBodies, findLesson, findPreviousTawjihiLesson } from './data.js';
 import { store } from './store.js';
 import { md } from './ui.js';
 
@@ -43,18 +44,18 @@ export async function mountFreeHelper(host, lessonId) {
     const full = m && await quizFull(m.id, meta);
     const qs = full ? pickRandom(full.questions || [], 5) : [];
     if (!qs.length) { out.innerHTML = '<p class="muted small">لا أسئلة لهذا الدرس بعد.</p>'; return; }
-    out.innerHTML = qs.map(qHtml).join(''); wire(out, qs);
+    out.innerHTML = (isPreviousTawjihiLesson(lessonId) ? `<p class="small" style="margin:0 0 8px"><span class="chip warn">مادة إثرائية من طبعة سابقة</span></p>` : '') + qs.map(qHtml).join(''); wire(out, qs);
   });
   const lessonPart = async (kind) => {
     out.innerHTML = '<p class="muted small">جارٍ التحميل…</p>';
     // نصوص الدرس من ملف مادته فقط (لا من المنهاج الكامل)
-    let l = null; try { const hit = findLesson(await getCurriculum(), lessonId); l = hit && (await getLessonBodies(hit.subject.id)).lessons[lessonId]; } catch {}
+    let l = null; try { const hit = findLesson(await getCurriculum(), lessonId) || await findPreviousTawjihiLesson(lessonId); l = hit && (await getLessonBodies(hit.subject.id)).lessons[lessonId]; } catch {}
     const list = a => `<ul style="margin:6px 0 0;padding-inline-start:20px">${a.map(x => `<li>${md(String(x))}</li>`).join('')}</ul>`;
     let html = '';
     if (l && kind === 's') html = `${l.summary ? `<p style="margin:0">${md(String(l.summary))}</p>` : ''}${Array.isArray(l.points) && l.points.length ? `<strong style="display:block;margin-top:8px">أهم النقاط</strong>${list(l.points)}` : ''}`;
     if (l && kind === 't' && Array.isArray(l.terms)) html = list(l.terms.map(t => typeof t === 'string' ? t : `**${t.t || t.term || ''}**: ${t.d || t.def || ''}`));
     if (l && kind === 'e' && Array.isArray(l.examples)) html = list(l.examples.map(e => typeof e === 'string' ? e : JSON.stringify(e)));
-    out.innerHTML = html ? `<div class="card" style="padding:14px">${html}<div class="muted small" style="margin-top:8px">من محتوى الدرس نفسه، بدون ذكاء اصطناعي وبدون استهلاك من أسئلتك.</div></div>` : '<p class="muted small">لا يوجد محتوى من هذا النوع لهذا الدرس بعد.</p>';
+    out.innerHTML = html ? `<div class="card" style="padding:14px">${isPreviousTawjihiLesson(lessonId) ? '<div style="margin-bottom:8px"><span class="chip warn">مادة إثرائية من طبعة سابقة</span></div>' : ''}${html}<div class="muted small" style="margin-top:8px">من محتوى الدرس نفسه، بدون ذكاء اصطناعي وبدون استهلاك من أسئلتك.</div></div>` : '<p class="muted small">لا يوجد محتوى من هذا النوع لهذا الدرس بعد.</p>';
   };
   host.querySelector('#tf-s')?.addEventListener('click', () => lessonPart('s'));
   host.querySelector('#tf-t')?.addEventListener('click', () => lessonPart('t'));
@@ -68,7 +69,7 @@ export async function mountFreeHelper(host, lessonId) {
       cache[a.quizId] ??= await quizFull(a.quizId, meta);
       const q = (cache[a.quizId]?.questions || []).find(x => x.id === a.questionId); if (!q) continue;
       const mine = q.type === 'mcq' && a.chosen != null ? (q.choices || [])[+a.chosen] : null;
-      html.push(`<div class="card" style="padding:14px"><div style="font-weight:700;margin-bottom:6px">${md(String(q.body))}</div>${mine ? `<div class="small"><span class="chip warn">إجابتك</span> ${md(String(mine))}</div>` : ''}<div class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${md(String(correctText(q) ?? ''))}</div>${q.explain ? `<div class="muted small" style="margin-top:6px"><strong>لماذا؟</strong> ${md(q.explain)}</div>` : '<div class="muted small" style="margin-top:6px">لا شرح مخزّن لهذا السؤال. اسأل المدرس عنه.</div>'}</div>`);
+      html.push(`<div class="card" style="padding:14px">${isPreviousTawjihiQuiz(a.quizId) ? '<div style="margin-bottom:6px"><span class="chip warn">مادة إثرائية من طبعة سابقة</span></div>' : ''}<div style="font-weight:700;margin-bottom:6px">${md(String(q.body))}</div>${mine ? `<div class="small"><span class="chip warn">إجابتك</span> ${md(String(mine))}</div>` : ''}<div class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${md(String(correctText(q) ?? ''))}</div>${q.explain ? `<div class="muted small" style="margin-top:6px"><strong>لماذا؟</strong> ${md(q.explain)}</div>` : '<div class="muted small" style="margin-top:6px">لا شرح مخزّن لهذا السؤال. اسأل المدرس عنه.</div>'}</div>`);
     }
     out.innerHTML = html.join('') || '<p class="muted small">تعذر العثور على أسئلة أخطائك الآن.</p>';
   });

@@ -33,6 +33,7 @@
 <body>
 <main class="container section pk" id="app" style="max-width:780px"></main>
 <script type="module">
+import { isCurrentEditionQuiz } from './assets/js/tawjihi-edition.js';
 import { boot, refreshIcons, md } from './assets/js/ui.js';
 import { getCurriculum, getLessonBodies, getSubjectQuizzes } from './assets/js/data.js';
 import { buildExam, LEVELS } from './assets/js/subjexamcore.js';
@@ -64,7 +65,7 @@ if (!x) {
   const terms = [], seenT = new Set();
   for (const l of lessons) for (const t of (bodies[l.id]?.terms || [])) { const k = String(t.t); if (!seenT.has(k)) { seenT.add(k); terms.push({ ...t, from: l.title }); } }
   const pool = [], seenQ = new Set();
-  for (const qz of quizzes) for (const q of qz.questions || []) { const k = qz.id + '|' + q.id; if (seenQ.has(k)) continue; seenQ.add(k); pool.push(q); }
+  for (const qz of quizzes.filter(isCurrentEditionQuiz)) for (const q of qz.questions || []) { const k = qz.id + '|' + q.id; if (seenQ.has(k)) continue; seenQ.add(k); pool.push(q); }
   const withBody = lessons.filter(l => bodies[l.id]).length;
 
   const lessonHtml = l => { const b = bodies[l.id]; if (!b) return '';

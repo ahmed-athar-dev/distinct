@@ -1,5 +1,6 @@
 // البحث الذكي الموحد: مواد، دروس، فيديوهات، اختبارات، مصادر — نتائج حقيقية فقط
 // تطبيع عربي + مطابقة رموز متساهلة مع الأخطاء الإملائية الشائعة
+import { isCurrentEditionQuiz, previousTawjihiLabel } from './tawjihi-edition.js';
 import { getCurriculum, getResources, getQuizzes, getVideos, getExams, allVideos, videoUrl } from './data.js';
 import { rowsFrom, termName } from './exams.js';
 import { emptyState } from './ui.js';
@@ -60,7 +61,7 @@ async function corpus() {
             items.push({ type: 'lesson', title: les.title, sub: `${sub.name} · ${tp.name}`, href: `lesson.html?lesson=${les.id}`, hay: norm(`${les.title} ${les.summary || ''} ${tp.name} ${sub.name}`) });
       }
   for (const q of qz.quizzes || [])
-    items.push({ type: 'quiz', title: q.title, sub: 'اختبار', href: `quiz.html?quiz=${q.id}`, hay: norm(q.title) });
+    items.push({ type: 'quiz', title: q.title, sub: isCurrentEditionQuiz(q) ? 'اختبار' : previousTawjihiLabel, href: `quiz.html?quiz=${q.id}`, hay: norm(q.title) });
   for (const x of allVideos(vid))
     items.push({ type: 'video', title: x.video.title, sub: `${x.video.channel} · ${x.video.kind}`, href: videoUrl(x.video), hay: norm(`${x.video.title} ${x.video.channel}`) });
   for (const r of rowsFrom(cur, exd))
