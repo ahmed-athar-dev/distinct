@@ -290,6 +290,60 @@ function isoEn(s) {
   });
 }
 
+// ——— عارض الخيارات النصي الصِرف (تصليح دفاعي) ———
+// نفس مقاطع md وتنسيقها (شيفرة `، معادلات ``، عزل اتجاه للاتيني) لكن كل جزء نصي يُهرَّب دائمًا،
+// فلا يتحوّل نص خيار إلى وسوم؛ والوسوم التعليمية في أسئلة تعليم HTML (مثل <script>) تظهر حرفيًا.
+// نصوص الأسئلة والشروح ومحتوى الدروس المنسّق وروابطها المقصودة تبقى على md كما هي.
+export function mdPlain(text, { isolateEquations = false } = {}) {
+  const segs = String(text).split('``');
+  if (segs.length % 2 === 0) return mdPlainInline(String(text), isolateEquations); // علامات غير متزنة: نص عادي مُهرَّب
+  return segs.map((seg, i) => i % 2 === 1
+    ? (seg ? '<bdo dir="ltr" style="direction:ltr;unicode-bidi:bidi-override;font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + escHtml(seg) + '</bdo>' : '')
+    : mdPlainInline(seg, isolateEquations)).join('');
+}
+
+function mdPlainInline(text, isolateEquations) {
+  const parts = String(text).split('\u0060');
+  if (parts.length % 2 === 0) return escHtml(text); // أقواس غير متزنة: نص عادي مُهرَّب
+  const toks = [];
+  for (let k = 0; k < parts.length; k++) {
+    const code = k % 2 === 1;
+    if (code && toks.length >= 2 && toks[toks.length - 2].code && /^[^\u0600-\u06FFA-Za-z0-9]{1,4}$/.test(toks[toks.length - 1].s) && /\S/.test(toks[toks.length - 1].s)) {
+      const sep = toks.pop(); const prev = toks.pop();
+      toks.push({ code, s: prev.s + sep.s + parts[k] });
+    } else toks.push({ code, s: parts[k] });
+  }
+  return toks.map(t => t.code
+    ? (t.s ? '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px 1px ' + (/^\u222b/.test(t.s) ? '12px' : '7px') + ';border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + escHtml(t.s) + '</code>' : '')
+    : (isolateEquations ? isoEquationsPlain(t.s) : isoEnPlain(t.s))).join('');
+}
+
+const enRunPlain = /[A-Za-z][A-Za-z0-9_]*(?:[ .\-\/&:+#'()]{1,3}[A-Za-z0-9][A-Za-z0-9_]*)*\)?/g;
+function isoEnPlain(s) {
+  if (!s || s.includes('<') || /&[a-z#0-9]+;/i.test(s)) return escHtml(s);
+  let out = '', prev = 0;
+  for (const m of s.matchAll(enRunPlain)) {
+    out += escHtml(s.slice(prev, m.index));
+    let t = m[0], tail = '';
+    // قوس زائد يُخرج من العزل فقط إن كان فعلًا آخر المقطع؛ لا يُحذف أي حرف من النص أبدًا
+    if (t.endsWith(')') && (t.match(/\)/g) || []).length > (t.match(/\(/g) || []).length) { t = t.slice(0, -1); tail = ')'; }
+    out += '<bdi dir="ltr" class="en-iso">' + escHtml(t) + '</bdi>' + tail;
+    prev = m.index + m[0].length;
+  }
+  return out + escHtml(s.slice(prev));
+}
+
+function isoEquationsPlain(s) {
+  if (!/(?=\p{Letter})\p{Script=Arabic}/u.test(s) || s.includes('<') || /&[a-z#0-9]+;/i.test(s)) return isoEnPlain(s);
+  let out = '', prev = 0;
+  for (const m of s.matchAll(equation)) {
+    if (!/[0-9٠-٩۰-۹]/.test(m[0])) continue;
+    out += isoEnPlain(s.slice(prev, m.index)) + '<bdo dir="ltr" style="unicode-bidi:isolate-override">' + escHtml(m[0]) + '</bdo>';
+    prev = m.index + m[0].length;
+  }
+  return out + isoEnPlain(s.slice(prev));
+}
+
 export function toast(msg) {
   let t = document.querySelector('.toast');
   if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }

@@ -22,7 +22,7 @@
 <script type="module">
 import { isCurrentEditionQuiz } from './assets/js/tawjihi-edition.js';
 import { isEgLegacyQuiz } from './assets/js/eg-legacy.js';
-import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { boot, refreshIcons, md, mdPlain } from './assets/js/ui.js';
 import { getCurriculum, getSubjectQuizzes } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 
@@ -84,7 +84,7 @@ function shell() {
 function card(q, i) {
   const head = `<div class="row muted small" style="gap:6px;flex-wrap:wrap;margin-bottom:8px"><span class="chip">${TYPES[q.type] || q.type}</span><span class="chip">${DIFFS[q.difficulty || 2] || ''}</span>${q.topicName ? `<span>${esc(q.topicName)}</span>` : ''}${q.lessonTitle ? `<span>· ${esc(q.lessonTitle)}</span>` : ''}${q.unreviewed ? '<span class="chip warn" style="padding:1px 8px;font-size:11px">درسه لم يُراجع علميًا بعد</span>' : ''}</div>`;
   let body = '';
-  if (q.type === 'mcq') body = (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${md(String(c))}</button>`).join('');
+  if (q.type === 'mcq') body = (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${mdPlain(String(c))}</button>`).join('');
   else if (q.type === 'tf') body = `<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>`;
   else body = `<textarea class="wr" rows="3" placeholder="اكتب إجابتك هنا (لا تُحفظ)" style="width:100%;margin-top:8px"></textarea><button class="btn sm ghost show" style="margin-top:8px">اعرض الإجابة النموذجية</button>`;
   return `<div class="card qc" data-i="${i}" style="margin-bottom:12px">${head}<div style="font-weight:700">${md(String(q.body))}</div>${body}<div class="fb" style="margin-top:10px"></div><button class="rep-btn" type="button" data-report="${esc(String(q.body).slice(0, 300))}" data-ref="سؤال ${esc(q.id || '')} في ${esc(q.quizId || '')}">⚑ أبلغ عن خطأ في هذا السؤال</button></div>`;

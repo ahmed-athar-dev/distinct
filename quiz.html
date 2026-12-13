@@ -15,7 +15,7 @@
 <script type="module">
 import { isPreviousTawjihiLesson, isCurrentEditionQuiz, previousTawjihiLabel, previousTawjihiNotice } from './assets/js/tawjihi-edition.js';
 import { isEgLegacyLesson, isEgLegacyQuiz, egLegacyQuizNotice, egSupplementalChip } from './assets/js/eg-legacy.js';
-import { boot, refreshIcons, emptyState, md } from './assets/js/ui.js';
+import { boot, refreshIcons, emptyState, md, mdPlain } from './assets/js/ui.js';
 import { getQuizzes, getSubjectQuizzes, getCurriculum, findLesson, findSubject } from './assets/js/data.js';
 import { variantOf, newSeed } from './assets/js/quizvariant.js';
 import { lessonNeighbors } from './assets/js/nextlesson.js';
@@ -27,7 +27,7 @@ const qz = await getQuizzes();
 const cur = await getCurriculum();
 const app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const choiceText = value => md(value, { isolateEquations: true });
+const choiceText = value => mdPlain(value, { isolateEquations: true });
 // مواد اللغات الأجنبية بمعرّفاتها الثابتة: إجاباتها نصوص لاتينية طويلة تحتاج عزلًا اتجاهيًا في ملخص التصحيح.
 // لا تشمل مواد العلوم والرياضيات بالإنجليزية أو الفرنسية (eg-subj-*-en/-fr) ولا الهندسة ولا العمارة،
 // فإجابات تلك عربية أو معادلات وشيفرة تبقى على العرض الأصلي. أي مادة لغات جديدة تُضاف هنا بمراجعة المحتوى.
@@ -343,7 +343,7 @@ function runQuiz(quiz0, resume) {
         <h3 style="font-size:17px;margin-bottom:6px">تقرير الامتحان</h3>
         <p class="muted small" style="margin:0 0 10px">${esc(quiz.exam.title)} · المصدر: ${esc(quiz.exam.source)}${allowed ? ` · الوقت المستخدم ${fmtDur(durationSec)} من ${fmtDur(allowed)}` : ''}</p>
         ${Object.entries(byType).map(([ty, t]) => `<div class="between" style="padding:8px 0;border-top:1px solid var(--border)"><span>${typeName[ty] || ty}</span><strong>${t.score} / ${t.total}</strong></div>`).join('')}
-        ${wrong.length ? `<h4 style="margin:14px 0 6px">الأسئلة التي أخطأت فيها (${wrong.length})</h4>` + wrong.map(({ q, k }) => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div dir="auto" style="font-weight:700">${k + 1}. ${md(q.body)}</div><div dir="auto" class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${md(String(ansText(q) ?? ''))}</div>${q.explain ? `<div dir="auto" class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}</div>`).join('') : '<p style="margin:10px 0 0">لا أخطاء. أحسنت.</p>'}
+        ${wrong.length ? `<h4 style="margin:14px 0 6px">الأسئلة التي أخطأت فيها (${wrong.length})</h4>` + wrong.map(({ q, k }) => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div dir="auto" style="font-weight:700">${k + 1}. ${md(q.body)}</div><div dir="auto" class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${(q.type === 'mcq' ? mdPlain : md)(String(ansText(q) ?? ''))}</div>${q.explain ? `<div dir="auto" class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}</div>`).join('') : '<p style="margin:10px 0 0">لا أخطاء. أحسنت.</p>'}
       </div>`;
     }
     const lessonLink = quiz.lessonId ? (findLesson(cur, quiz.lessonId)?.lesson.id || (isPreviousTawjihiLesson(quiz.lessonId) || isEgLegacyLesson(quiz.lessonId) ? quiz.lessonId : null)) : null;

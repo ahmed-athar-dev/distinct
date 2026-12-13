@@ -21,7 +21,7 @@
 <script type="module">
 import { isCurrentEditionQuiz } from './assets/js/tawjihi-edition.js';
 import { isEgLegacyQuiz } from './assets/js/eg-legacy.js';
-import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { boot, refreshIcons, md, mdPlain } from './assets/js/ui.js';
 import { getCurriculum, getSubjectQuizzes } from './assets/js/data.js';
 import { store } from './assets/js/store.js';
 import { DAILY_SIZE, dateKey, seededPick, pickSubject, streak, complete } from './assets/js/dailycore.js';
@@ -69,7 +69,7 @@ async function main() {
   const render = () => {
     const q = picked[i];
     const body = q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>'
-      : (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${md(String(c))}</button>`).join('');
+      : (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${mdPlain(String(c))}</button>`).join('');
     app.innerHTML = head(st) + `<div class="card dq">
       <div class="between"><span class="chip">${subj.name}</span><span class="muted small">السؤال ${i + 1} من ${picked.length}</span></div>
       <div class="dbar"><i style="width:${(i / picked.length) * 100}%"></i></div>

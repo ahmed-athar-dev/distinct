@@ -1,6 +1,7 @@
 // تحقق سلامة محتوى المنصة — يشغّل: node scripts/validate-content.mjs
 // يفحص: المراجع المتبادلة، إلزامية الشرح، صحة فهارس الإجابات، تغطية الاختبارات للدروس.
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 const D = process.env.DATA_DIR || 'data'; // data (فلسطين) أو data/eg (مصر)
 const cur = JSON.parse(readFileSync(D+'/curriculum.json', 'utf8'));
 const qz = JSON.parse(readFileSync(D+'/quizzes.json', 'utf8'));
@@ -71,6 +72,29 @@ for (const z of qz.quizzes) {
 
 // متطلبات الدروس تشير لدروس موجودة
 for (const [id, l] of lessons) for (const r of l.requires || []) t(`${id}: requires ${r} exists`, lessons.has(r));
+
+// Publication review for literal-looking markup outside code spans. Rendering safety does not depend on this list.
+const markupBaseline = JSON.parse(readFileSync(new URL('./choice-markup-baseline.json', import.meta.url), 'utf8')).choices;
+const country = /(?:^|\/)(jo|eg)\/?$/.exec(D)?.[1] || 'ps';
+const stripCodeSpans = s => s.replace(/``[^`]*``/g, '').replace(/`[^`]*`/g, '');
+function validateChoices(source, quizzes) {
+  for (const z of quizzes) for (const q of z.questions || []) {
+    if (q.type !== 'mcq' || !Array.isArray(q.choices)) continue;
+    for (const [ci, c] of q.choices.entries()) {
+      const key = `${country}/${z.id}/${q.id}`;
+      t(`${source} ${key}: choice #${ci} is text`, typeof c === 'string' && c.trim().length > 0);
+      if (typeof c !== 'string' || !/<\/?[a-zA-Z!]/.test(stripCodeSpans(c))) continue;
+      const hash = createHash('sha256').update(c).digest('hex');
+      t(`${source} ${key}: markup-like text in choice #${ci} reviewed`, (markupBaseline[key] || []).includes(hash));
+    }
+  }
+}
+validateChoices('canonical', qz.quizzes);
+for (const file of readdirSync(`${D}/quizzes`).filter(name => name.endsWith('.json'))) {
+  validateChoices(file, JSON.parse(readFileSync(`${D}/quizzes/${file}`, 'utf8')).quizzes || []);
+}
+const exams = JSON.parse(readFileSync(`${D}/exams.json`, 'utf8'));
+validateChoices('exams', Object.values(exams.subjects).flat());
 
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

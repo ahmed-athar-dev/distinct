@@ -21,7 +21,7 @@
 <body>
 <main class="container section" id="app" style="max-width:760px"></main>
 <script type="module">
-import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { boot, refreshIcons, md, mdPlain } from './assets/js/ui.js';
 import { isPreviousTawjihiLesson } from './assets/js/tawjihi-edition.js';
 import { isEgLegacyLesson } from './assets/js/eg-legacy.js';
 import { getCurriculum, getQuizzes, getLessonBodies, getSubjectQuizzes, findPreviousTawjihiLesson, findEgLegacyLesson } from './assets/js/data.js';
@@ -137,7 +137,7 @@ async function mistakesTab() {
   const items = mis.map(m => qmap[m.quizId + '|' + m.questionId]).filter(Boolean).slice(0, 40);
   const hidden = mis.length - items.length;
   if (!items.length) { pane.innerHTML = '<div class="card muted" style="text-align:center">تعذّر تحميل نصوص الأسئلة الخاطئة. تحقق من الاتصال.</div>'; return; }
-  pane.innerHTML = (state.topic ? `<p class="small" style="margin:0 0 8px"><span class="chip info">الموضوع: ${esc(topicName)}</span> <a href="#" id="all-mis">إظهار كل الأخطاء</a></p>` : '') + `<p class="muted small">${mis.length} سؤالًا خاطئًا. أجب عن السؤال مجددًا؛ الإجابة الصحيحة تزيله من القائمة.</p>` + items.map((q, i) => `<div class="card" data-i="${i}" style="margin-bottom:12px"><div class="muted small" style="margin-bottom:6px">${esc(subjName(q.subjectId))}${q.lessonId ? ' · ' + esc(lessonTitle[q.lessonId] || '') : ''}${isPreviousTawjihiLesson(q.lessonId) ? ' <span class="chip warn" style="font-size:11px">مادة إثرائية من طبعة سابقة</span>' : ''}</div><div style="font-weight:700">${md(String(q.body))}</div>${q.type === 'mcq' ? (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${md(String(c))}</button>`).join('') : q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>' : `<button class="btn sm ghost show" style="margin-top:8px">اعرض الإجابة النموذجية</button>`}<div class="fb" style="margin-top:10px"></div></div>`).join('') + (hidden > 0 ? `<p class="muted small">${hidden} سؤالًا آخر لم يُعرض (حد الجلسة 40 أو تعذّر تحميله).</p>` : '');
+  pane.innerHTML = (state.topic ? `<p class="small" style="margin:0 0 8px"><span class="chip info">الموضوع: ${esc(topicName)}</span> <a href="#" id="all-mis">إظهار كل الأخطاء</a></p>` : '') + `<p class="muted small">${mis.length} سؤالًا خاطئًا. أجب عن السؤال مجددًا؛ الإجابة الصحيحة تزيله من القائمة.</p>` + items.map((q, i) => `<div class="card" data-i="${i}" style="margin-bottom:12px"><div class="muted small" style="margin-bottom:6px">${esc(subjName(q.subjectId))}${q.lessonId ? ' · ' + esc(lessonTitle[q.lessonId] || '') : ''}${isPreviousTawjihiLesson(q.lessonId) ? ' <span class="chip warn" style="font-size:11px">مادة إثرائية من طبعة سابقة</span>' : ''}</div><div style="font-weight:700">${md(String(q.body))}</div>${q.type === 'mcq' ? (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${mdPlain(String(c))}</button>`).join('') : q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>' : `<button class="btn sm ghost show" style="margin-top:8px">اعرض الإجابة النموذجية</button>`}<div class="fb" style="margin-top:10px"></div></div>`).join('') + (hidden > 0 ? `<p class="muted small">${hidden} سؤالًا آخر لم يُعرض (حد الجلسة 40 أو تعذّر تحميله).</p>` : '');
   pane.onclick = e => {
     const card = e.target.closest('[data-i]'); if (!card) return;
     const q = items[+card.dataset.i], fb = card.querySelector('.fb'), ch = e.target.closest('.ch');

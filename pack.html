@@ -35,7 +35,7 @@
 <script type="module">
 import { isCurrentEditionQuiz } from './assets/js/tawjihi-edition.js';
 import { isEgLegacyQuiz } from './assets/js/eg-legacy.js';
-import { boot, refreshIcons, md } from './assets/js/ui.js';
+import { boot, refreshIcons, md, mdPlain } from './assets/js/ui.js';
 import { getCurriculum, getLessonBodies, getSubjectQuizzes } from './assets/js/data.js';
 import { buildExam, LEVELS } from './assets/js/subjexamcore.js';
 
@@ -83,8 +83,8 @@ if (!x) {
       const opts = q.type === 'tf' ? ['صح', 'خطأ'] : (q.choices || []);
       const ai = q.type === 'tf' ? (String(q.answer) === 'true' ? 0 : 1) : Number(q.answer);
       return `<div class="qn"><div class="lv">${i + 1} · ${LEVELS[q._lvl]}</div><div style="font-weight:700;margin:4px 0">${md(String(q.body))}</div>
-        <ol type="أ" style="margin:6px 0;padding-inline-start:22px">${opts.map(c => `<li>${md(String(c))}</li>`).join('')}</ol>
-        <div class="ans"><strong>الإجابة:</strong> ${md(String(opts[ai] ?? ''))}${q.explain ? `<div class="small" style="margin-top:4px">${md(String(q.explain))}</div>` : ''}</div></div>`; }).join('');
+        <ol type="أ" style="margin:6px 0;padding-inline-start:22px">${opts.map(c => `<li>${mdPlain(String(c))}</li>`).join('')}</ol>
+        <div class="ans"><strong>الإجابة:</strong> ${mdPlain(String(opts[ai] ?? ''))}${q.explain ? `<div class="small" style="margin-top:4px">${md(String(q.explain))}</div>` : ''}</div></div>`; }).join('');
   };
 
   app.innerHTML = `<div class="between noprint"><a class="muted small" href="subject.html?subject=${esc(sid)}">← المادة</a><button class="btn sm ghost" id="pr">طباعة / حفظ PDF</button></div>

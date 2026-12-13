@@ -4,7 +4,7 @@ import { isPreviousTawjihiLesson, isPreviousTawjihiQuiz } from './tawjihi-editio
 import { isEgLegacyLesson } from './eg-legacy.js';
 import { getQuizzes, getSubjectQuizzes, getCurriculum, getLessonBodies, findLesson, findPreviousTawjihiLesson, findEgLegacyLesson } from './data.js';
 import { store } from './store.js';
-import { md } from './ui.js';
+import { md, mdPlain } from './ui.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 import { correctText, pickRandom, recentWrong } from './freecore.js';
@@ -15,7 +15,7 @@ async function quizFull(quizId, meta) {
 }
 const qHtml = (q, i) => {
   const body = `<div style="font-weight:700;margin-bottom:6px">${i + 1}. ${md(String(q.body))}</div>`;
-  const opts = q.type === 'mcq' ? `<div class="stack" style="gap:6px">${(q.choices || []).map((c, k) => `<button class="btn sm ghost tf-opt" type="button" data-k="${k}" style="justify-content:flex-start;text-align:start">${md(String(c))}</button>`).join('')}</div>`
+  const opts = q.type === 'mcq' ? `<div class="stack" style="gap:6px">${(q.choices || []).map((c, k) => `<button class="btn sm ghost tf-opt" type="button" data-k="${k}" style="justify-content:flex-start;text-align:start">${mdPlain(String(c))}</button>`).join('')}</div>`
     : q.type === 'tf' ? `<div class="row" style="gap:8px"><button class="btn sm ghost tf-opt" type="button" data-k="1">صح</button><button class="btn sm ghost tf-opt" type="button" data-k="0">خطأ</button></div>`
     : `<button class="btn sm ghost tf-show" type="button">اعرض الإجابة النموذجية</button>`;
   return `<div class="card" data-qi="${i}" style="padding:14px">${body}${opts}<div class="tf-fb" style="margin-top:8px"></div></div>`;
@@ -23,7 +23,7 @@ const qHtml = (q, i) => {
 function wire(box, qs) {
   box.querySelectorAll('[data-qi]').forEach(card => {
     const q = qs[+card.dataset.qi], fb = card.querySelector('.tf-fb');
-    const reveal = (ok) => { fb.innerHTML = `${ok == null ? '' : `<span class="chip ${ok ? 'ok' : 'warn'}">${ok ? 'صحيحة' : 'غير صحيحة'}</span> `}<strong>الصحيح:</strong> ${md(String(correctText(q) ?? ''))}${q.explain ? `<div class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}`; };
+    const reveal = (ok) => { fb.innerHTML = `${ok == null ? '' : `<span class="chip ${ok ? 'ok' : 'warn'}">${ok ? 'صحيحة' : 'غير صحيحة'}</span> `}<strong>الصحيح:</strong> ${(q.type === 'mcq' ? mdPlain : md)(String(correctText(q) ?? ''))}${q.explain ? `<div class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}`; };
     card.querySelectorAll('.tf-opt').forEach(b => b.addEventListener('click', () => {
       const k = +b.dataset.k, ok = q.type === 'tf' ? (k === 1) === q.answer : k === q.answer;
       card.querySelectorAll('.tf-opt').forEach(x => { x.disabled = true; }); reveal(ok);
@@ -70,7 +70,7 @@ export async function mountFreeHelper(host, lessonId) {
       cache[a.quizId] ??= await quizFull(a.quizId, meta);
       const q = (cache[a.quizId]?.questions || []).find(x => x.id === a.questionId); if (!q) continue;
       const mine = q.type === 'mcq' && a.chosen != null ? (q.choices || [])[+a.chosen] : null;
-      html.push(`<div class="card" style="padding:14px">${isPreviousTawjihiQuiz(a.quizId) ? '<div style="margin-bottom:6px"><span class="chip warn">مادة إثرائية من طبعة سابقة</span></div>' : ''}<div style="font-weight:700;margin-bottom:6px">${md(String(q.body))}</div>${mine ? `<div class="small"><span class="chip warn">إجابتك</span> ${md(String(mine))}</div>` : ''}<div class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${md(String(correctText(q) ?? ''))}</div>${q.explain ? `<div class="muted small" style="margin-top:6px"><strong>لماذا؟</strong> ${md(q.explain)}</div>` : '<div class="muted small" style="margin-top:6px">لا شرح مخزّن لهذا السؤال. اسأل المدرس عنه.</div>'}</div>`);
+      html.push(`<div class="card" style="padding:14px">${isPreviousTawjihiQuiz(a.quizId) ? '<div style="margin-bottom:6px"><span class="chip warn">مادة إثرائية من طبعة سابقة</span></div>' : ''}<div style="font-weight:700;margin-bottom:6px">${md(String(q.body))}</div>${mine ? `<div class="small"><span class="chip warn">إجابتك</span> ${mdPlain(String(mine))}</div>` : ''}<div class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${(q.type === 'mcq' ? mdPlain : md)(String(correctText(q) ?? ''))}</div>${q.explain ? `<div class="muted small" style="margin-top:6px"><strong>لماذا؟</strong> ${md(q.explain)}</div>` : '<div class="muted small" style="margin-top:6px">لا شرح مخزّن لهذا السؤال. اسأل المدرس عنه.</div>'}</div>`);
     }
     out.innerHTML = html.join('') || '<p class="muted small">تعذر العثور على أسئلة أخطائك الآن.</p>';
   });
