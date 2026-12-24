@@ -2,6 +2,7 @@
 // يفحص: المراجع المتبادلة، إلزامية الشرح، صحة فهارس الإجابات، تغطية الاختبارات للدروس.
 import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { findWrittenCuts, newWrittenCuts, retiredWrittenCuts, readWrittenCutBaseline, createWrittenShardCheck } from './written-cut-guard.mjs';
 const D = process.env.DATA_DIR || 'data'; // data (فلسطين) أو data/eg (مصر)
 const cur = JSON.parse(readFileSync(D+'/curriculum.json', 'utf8'));
 const qz = JSON.parse(readFileSync(D+'/quizzes.json', 'utf8'));
@@ -9,14 +10,14 @@ const qz = JSON.parse(readFileSync(D+'/quizzes.json', 'utf8'));
 let pass = 0, fail = 0;
 const t = (name, cond) => { cond ? pass++ : (fail++, console.log('FAIL ' + name)); };
 
-const lessons = new Map(), topics = new Set(), subjects = new Set();
+const lessons = new Map(), lessonSubjects = new Map(), topics = new Set(), subjects = new Set();
 for (const st of cur.stages)
   for (const tr of st.tracks || [])
     for (const s of tr.subjects || []) {
       subjects.add(s.id);
       for (const tp of s.topics || []) {
         topics.add(tp.id);
-        for (const l of tp.lessons || []) lessons.set(l.id, l);
+        for (const l of tp.lessons || []) { lessons.set(l.id, l); lessonSubjects.set(l.id, s.id); }
       }
     }
 
@@ -90,11 +91,37 @@ function validateChoices(source, quizzes) {
   }
 }
 validateChoices('canonical', qz.quizzes);
-for (const file of readdirSync(`${D}/quizzes`).filter(name => name.endsWith('.json'))) {
-  validateChoices(file, JSON.parse(readFileSync(`${D}/quizzes/${file}`, 'utf8')).quizzes || []);
+const readData = file => JSON.parse(readFileSync(`${D}/${file}`, 'utf8'));
+const liteLessonSubjects = new Map();
+for (const st of readData('curriculum.lite.json').stages) for (const tr of st.tracks || []) for (const s of tr.subjects || []) {
+  for (const tp of s.topics || []) for (const l of tp.lessons || []) {
+    if (liteLessonSubjects.has(l.id)) throw Error(`Duplicate lite lesson route: ${l.id}`);
+    liteLessonSubjects.set(l.id, s.id);
+  }
 }
+const writtenShards = createWrittenShardCheck(qz.quizzes, readData('quizzes.lite.json').quizzes, lessons, lessonSubjects,
+  liteLessonSubjects, sid => readData(`lessons/${sid}.json`), t);
+for (const file of readdirSync(`${D}/quizzes`).filter(name => name.endsWith('.json'))) {
+  const shard = readData(`quizzes/${file}`).quizzes;
+  writtenShards.observe(file.slice(0, -5), shard);
+  validateChoices(file, shard);
+}
+writtenShards.finish();
 const exams = JSON.parse(readFileSync(`${D}/exams.json`, 'utf8'));
 validateChoices('exams', Object.values(exams.subjects).flat());
 
+// Written summary-copy cuts: known debt stays visible, while any new or changed key fails.
+const writtenBaseline = readWrittenCutBaseline(() => readFileSync(new URL('./written-cut-baseline.json', import.meta.url), 'utf8'));
+const { hits: writtenCuts, covered, unbound } = findWrittenCuts(country, qz.quizzes, lessons);
+const writtenNew = newWrittenCuts(writtenCuts, writtenBaseline);
+const writtenNewSet = new Set(writtenNew);
+for (const key of writtenCuts.keys()) console.log(`${writtenNewSet.has(key) ? 'NEW' : 'KNOWN'} written-cut ${key}`);
+const retired = retiredWrittenCuts(country, writtenCuts, writtenBaseline);
+for (const key of retired) console.log(`RETIRED written-cut ${key}`);
+console.log(`written cuts ${country}: ${writtenCuts.size} findings; ${writtenNew.length} new or changed; ${retired.length} retired; ${covered} bound written items; ${unbound} unbound (not compared)`);
+t('no new written summary-copy cuts', writtenNew.length === 0);
+// Remove baseline entries alongside their repairs so a later reintroduction cannot pass.
+t('no retired written-cut baseline entries', retired.length === 0);
+
 console.log(`\n${pass} passed, ${fail} failed`);
-process.exit(fail ? 1 : 0);
+process.exitCode = fail ? 1 : 0;
