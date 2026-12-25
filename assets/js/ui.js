@@ -233,15 +233,15 @@ const escHtml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').repl
 // عارض الصيغ الصريحة: علامة مزدوجة `` .. `` تعني مقطع رياضيات كامل. المحتوى يُهرَّب دائمًا
 // (لا HTML من البيانات أبدًا) ويُعرض بتجاوز اتجاهي LTR حتى تسلسل الأرقام العربية-الهندية
 // (٠-٩) لا ينعكس داخل النص العربي. العلامة المفردة ` تبقى كما هي بلا تجاوز.
-export function md(text, { isolateEquations = false } = {}) {
+export function md(text, { isolateEquations = false, isolateMath = false } = {}) {
   const segs = String(text).split('``');
-  if (segs.length % 2 === 0) return mdInline(String(text), isolateEquations); // علامات غير متزنة: عامِلها كنص عادي عبر المسار الآمن نفسه
+  if (segs.length % 2 === 0) return mdInline(String(text), isolateEquations, isolateMath); // علامات غير متزنة: عامِلها كنص عادي عبر المسار الآمن نفسه
   return segs.map((seg, i) => i % 2 === 1
     ? (seg ? '<bdo dir="ltr" style="direction:ltr;unicode-bidi:bidi-override;font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + escHtml(seg) + '</bdo>' : '')
-    : mdInline(seg, isolateEquations)).join('');
+    : mdInline(seg, isolateEquations, isolateMath)).join('');
 }
 
-function mdInline(text, isolateEquations) {
+function mdInline(text, isolateEquations, isolateMath) {
   // تقطيع صريح بالأزواج: الأجزاء الفردية بعد الفصل بـ ` هي مقاطع معادلات/شيفرة، وتُعزل ككتل LTR.
   // تُدمج المقاطع المتجاورة فقط إن فصلها نص قصير بلا أحرف عربية ولا حروف لاتينية (مثل " = " أو " + ").
   const parts = String(text).split('\u0060');
@@ -256,7 +256,7 @@ function mdInline(text, isolateEquations) {
   }
   return toks.map(t => t.code
     ? (t.s ? '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px 1px ' + (/^\u222b/.test(t.s) ? '12px' : '7px') + ';border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + t.s + '</code>' : '')
-    : (isolateEquations ? isoEquations(t.s) : isoEn(t.s))).join('');
+    : (isolateEquations ? isoEquations(t.s) : isolateMath ? isoMath(t.s) : isoEn(t.s))).join('');
 }
 
 // Opt-in for quiz choice labels: isolate a complete, plain-text equation in Arabic prose,
@@ -274,6 +274,25 @@ function isoEquations(s) {
     if (!/[0-9٠-٩۰-۹]/.test(m[0])) continue;
     out += isoEn(s.slice(prev, m.index)) + '<bdo dir="ltr" style="unicode-bidi:isolate-override">' + escHtml(m[0]) + '</bdo>';
     prev = m.index + m[0].length;
+  }
+  return out + isoEn(s.slice(prev));
+}
+
+// Opt-in for written model answers on quiz surfaces: عزل كل جزر الرياضيات/اللاتينية داخل الفقرة
+// العربية كوحدة LTR واحدة، فلا تنفصل الأعمدة والإشارات والدرجات وأسماء الاقترانات عن متغيّراتها.
+// (isoEquations يشترط علاقة «=» وصيغة طرف بسيطة؛ هذه الدالة تعزل أي مقطع رياضي كامل.)
+const mathRun = /[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF\u2070-\u209F\u00B2\u00B3\u00B9\u00B0\u00BD\u00BC\u00BE\u2150-\u215F\u2212+\-×÷*/^=<>≤≥≠≈±≡|()[\]{}√∫∑∞∠,.\s]+/g;
+const mathEdge = /^[\s.,]+|[\s.,]+$/g;
+function isoMath(s) {
+  if (!s || /<\/?[A-Za-z][^>]*>/.test(s) || /&[a-z#0-9]+;/i.test(s)) return s; // وسوم HTML: لا تغيير
+  if (!/(?=\p{Letter})\p{Script=Arabic}/u.test(s)) return isoEn(s); // نص غير عربي: يكفيه عزل اللاتيني
+  let out = '', prev = 0;
+  for (const m of s.matchAll(mathRun)) {
+    const raw = m[0], body = raw.replace(mathEdge, '');
+    if (!body || !/[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF]/.test(body)) continue;
+    const start = m.index + raw.indexOf(body);
+    out += isoEn(s.slice(prev, start)) + '<bdo dir="ltr" style="unicode-bidi:isolate-override">' + escHtml(body) + '</bdo>';
+    prev = start + body.length;
   }
   return out + isoEn(s.slice(prev));
 }

@@ -113,8 +113,8 @@ if (!quizId) {
             <a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}">أعد الاختبار</a>
           </div>
           <p dir="auto" style="margin:0 0 8px"><strong>${md(q.body)}</strong></p>
-          <p dir="${reviewDir(q.type === 'written' ? q.modelAnswer : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer])))}" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer]))}</p>
-          <p dir="${reviewDir(q.explain)}" class="muted small" style="margin:0">${md(q.explain)}</p>
+          <p dir="${reviewDir(q.type === 'written' ? q.modelAnswer : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer])))}" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer, { isolateMath: true }) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer]))}</p>
+          <p dir="${reviewDir(q.explain)}" class="muted small" style="margin:0">${md(q.explain, { isolateMath: true })}</p>
         </div>`).join('')}</div>` : '') +
     (qz.quizzes.some(q => !isCurrentEditionQuiz(q)) ? `<details class="card"><summary>اختبارات إثرائية من طبعة سابقة</summary><ul class="clean">${qz.quizzes.filter(q => !isCurrentEditionQuiz(q)).map(q => `<li class="tick"><a href="quiz.html?quiz=${q.id}">${q.title}</a><span class="chip warn">${previousTawjihiLabel}</span></li>`).join('')}</ul></details>` : '') +
     Object.entries(groups).map(([sid, qs]) => `
@@ -232,7 +232,7 @@ function runQuiz(quiz0, resume) {
     if (q.type === 'written') {
       // سؤال كتابي: لا تصحيح آلي للنص الحر — الطالب يقارن بالإجابة النموذجية ويقيّم نفسه
       document.getElementById('wa-compare').addEventListener('click', () => {
-        document.getElementById('wa-model').innerHTML = `<div class="explain"><p style="margin:0 0 6px"><strong>الإجابة النموذجية:</strong></p><p dir="auto" style="margin:0">${md(q.modelAnswer)}</p></div>`;
+        document.getElementById('wa-model').innerHTML = `<div class="explain"><p style="margin:0 0 6px"><strong>الإجابة النموذجية:</strong></p><p dir="auto" style="margin:0">${md(q.modelAnswer, { isolateMath: true })}</p></div>`;
         document.getElementById('wa-mark').style.display = 'block';
         document.getElementById('wa-compare').style.display = 'none';
         refreshIcons();
