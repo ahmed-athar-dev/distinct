@@ -285,7 +285,7 @@ function isoEn(s) {
   return s.replace(/[A-Za-z][A-Za-z0-9_]*(?:[ .\-\/&:+#'()]{1,3}[A-Za-z0-9][A-Za-z0-9_]*)*\)?/g, m => {
     const open = (m.match(/\(/g) || []).length, close = (m.match(/\)/g) || []).length;
     let t = m, tail = '';
-    if (close > open) { t = m.slice(0, -1); tail = ')'; }
+    if (m.endsWith(')') && close > open) { t = m.slice(0, -1); tail = ')'; } // لا يُحذف حرف إلا إذا كان القوس فعلًا آخر المقطع
     return '<bdi dir="ltr" class="en-iso">' + t + '</bdi>' + tail;
   });
 }

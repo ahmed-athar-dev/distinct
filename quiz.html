@@ -70,6 +70,13 @@ if (!quizId) {
     if (!b) return '';
     return ` · أفضل نتيجة ${b.pct}% (${b.n === 1 ? 'محاولة واحدة' : b.n + ' محاولات'})`;
   };
+  // اتجاه نص المراجعة يُحسب من المحتوى نفسه لا من وسم عربي في أوّله:
+  // نتجاهل وسمًا عربيًا مختومًا بنقطتين (مثل «الإجابة النموذجية:») ثم نأخذ أول حرف قوي.
+  const reviewDir = s => {
+    const t = String(s || '').replace(/^\s*[\u0600-\u06FF][\u0600-\u06FF\s]{0,40}[:：]\s*/, '');
+    const m = t.match(/[A-Za-z\u0600-\u06FF]/);
+    return m && /[A-Za-z]/.test(m[0]) ? 'ltr' : 'rtl';
+  };
   // مراجعة الأخطاء — أسئلة أخطأ فيها المستخدم في أحدث محاولة محفوظة لكل اختبار
   const latest = {};
   for (const r of store.getResults()) latest[r.quizId] = r;
@@ -106,8 +113,8 @@ if (!quizId) {
             <a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}">أعد الاختبار</a>
           </div>
           <p dir="auto" style="margin:0 0 8px"><strong>${md(q.body)}</strong></p>
-          <p dir="auto" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer]))}</p>
-          <p dir="auto" class="muted small" style="margin:0">${md(q.explain)}</p>
+          <p dir="${reviewDir(q.type === 'written' ? q.modelAnswer : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer])))}" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer]))}</p>
+          <p dir="${reviewDir(q.explain)}" class="muted small" style="margin:0">${md(q.explain)}</p>
         </div>`).join('')}</div>` : '') +
     (qz.quizzes.some(q => !isCurrentEditionQuiz(q)) ? `<details class="card"><summary>اختبارات إثرائية من طبعة سابقة</summary><ul class="clean">${qz.quizzes.filter(q => !isCurrentEditionQuiz(q)).map(q => `<li class="tick"><a href="quiz.html?quiz=${q.id}">${q.title}</a><span class="chip warn">${previousTawjihiLabel}</span></li>`).join('')}</ul></details>` : '') +
     Object.entries(groups).map(([sid, qs]) => `
