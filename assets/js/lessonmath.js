@@ -20,6 +20,17 @@ const continuesAfter = /^\s*(?:[=≡≈≠≤≥×÷*^·/()+−-]|(?:mod\b))/u;
 const proseAhead = /^\s+[a-z]{2,}\b/u;
 const escape = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 
+// اتجاه حقل الدرس يُحسب من محتواه لا من اتجاه الصفحة: نص لاتيني (درس إنجليزي) يأخذ LTR
+// فتبقى الفواصل والنقاط في طرفها الصحيح، ويُقرأ المصطلح قبل تعريفه في صفوف المصطلحات.
+// النص العربي يبقى RTL كما هو، والنص المختلط يبدأ عربيًا فيبقى RTL مع عزل المقاطع اللاتينية.
+export function lessonDir(lesson) {
+  const L = lesson || {};
+  const parts = [L.summary, ...(Array.isArray(L.points) ? L.points : []), ...(Array.isArray(L.examples) ? L.examples : [])];
+  const s = parts.filter(Boolean).join(' ');
+  if (/[\u0600-\u06FF]/.test(s)) return 'rtl'; // درس عربي: يبقى RTL كما هو اليوم
+  return /[A-Za-z]/.test(s) ? 'ltr' : 'rtl';    // درس إنجليزي: LTR كي تستقر الفواصل والنقاط وترتيب المصطلح
+}
+
 export function lessonProse(text) {
   const s = String(text);
   if (s.length > 4096 || !/(?=\p{Letter})\p{Script=Arabic}/u.test(s) || /[`<&]/.test(s)) return md(s);
