@@ -1,23 +1,6 @@
 // Only lesson prose opts in. Existing rich/explicit math fields go through md unchanged.
 import { md } from './ui.js';
 
-const digit = '[0-9٠-٩۰-۹]';
-const number = `${digit}+(?:[.٫]${digit}+)?`;
-const symbol = '(?:[A-Z]{1,3}|[a-zα-ωΑ-Ω](?:[a-zα-ω]{0,2})?)';
-const atom = `(?:${number}(?:${symbol})?|${symbol})[²³°]?`;
-const operand = `(?:[+−-]?${atom})`;
-const binary = '[-+−×÷*/^·]';
-const rel = '[=≡≈≠≤≥]';
-const ws = '[ \\t]*';
-const side = `${operand}(?:${ws}${binary}${ws}${operand})*`;
-const core = `(?:${side}(?:${ws}${rel}${ws}${side})+|${operand}(?:${ws}${binary}${ws}${operand})+)`;
-const island = new RegExp(`(?<![\\p{Letter}\\p{Number}_٫])${core}(?![\\p{Letter}\\p{Number}_]|[.٫]${digit})`, 'gu');
-const hasDigit = new RegExp(digit);
-const hasRelation = new RegExp(rel);
-// Don't style a fragment of a formula when an adjacent token is outside this grammar.
-const continuesBefore = /[=≡≈≠≤≥×÷*^·/()+−-]\s*$/u;
-const continuesAfter = /^\s*(?:[=≡≈≠≤≥×÷*^·/()+−-]|(?:mod\b))/u;
-const proseAhead = /^\s+[a-z]{2,}\b/u;
 const escape = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 
 // اتجاه حقل الدرس يُحسب من محتواه لا من اتجاه الصفحة: نص لاتيني (درس إنجليزي) يأخذ LTR
@@ -31,21 +14,21 @@ export function lessonDir(lesson) {
   return /[A-Za-z]/.test(s) ? 'ltr' : 'rtl';    // درس إنجليزي: LTR كي تستقر الفواصل والنقاط وترتيب المصطلح
 }
 
+// عزل كل جزيرة رياضية/لاتينية داخل فقرة عربية كوحدة LTR واحدة: صيغ تبدأ برقم أو بحرف كبير
+// وبمشتقات (′ ″) وبعلاقات (< >) كانت تُقسَّم فينعكس ترتيبها داخل الفقرة العربية.
+const mathRun = /[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF\u2070-\u209F\u00B2\u00B3\u00B9\u00B0\u00BD\u00BC\u00BE\u2150-\u215F\u2212+\-\u00D7\u00F7*/^=<>\u2264\u2265\u2260\u2248\u00B1\u2261|()[\]{}\u221A\u222B\u2211\u221E\u2220\u2032\u2033\u2034,.\s]+/g;
 export function lessonProse(text) {
   const s = String(text);
-  if (s.length > 4096 || !/(?=\p{Letter})\p{Script=Arabic}/u.test(s) || /[`<&]/.test(s)) return md(s);
+  if (s.length > 4096 || !/(?=\p{Letter})\p{Script=Arabic}/u.test(s)) return md(s);
+  if (s.includes('`') || /<\/?[A-Za-z][^>]*>/.test(s) || /&[a-z#0-9]+;/i.test(s)) return md(s); // وسوم/علامات صيغ صريحة: المسار القديم
   let out = '', end = 0;
-  for (const hit of s.matchAll(island)) {
-    const formula = hit[0];
-    const left = s.slice(0,hit.index), right = s.slice(hit.index + formula.length);
-    if (continuesBefore.test(left) || continuesAfter.test(right) || proseAhead.test(right)) continue;
-    // With no relation, require both digits and a symbol (excludes dates, number ranges, prose).
-    if (!hasRelation.test(formula) && (!hasDigit.test(formula) || !/[A-Za-zα-ωΑ-Ω]/.test(formula))) continue;
-    // Symbol-only relations need math-like operands. Reject prose such as "a = the value".
-    if (!hasDigit.test(formula) && !/[α-ωΑ-Ω²³]/.test(formula) && !/^[A-Z]{1,3}\s*[=≡≈≠≤≥]\s*[A-Z]{1,3}$/.test(formula)) continue;
-    if (/^\s*[A-Za-z]/.test(right)) continue;
-    out += md(s.slice(end,hit.index)) + `<bdo dir="ltr" style="unicode-bidi:isolate-override;display:inline-block;max-width:100%;overflow-wrap:anywhere">${escape(formula)}</bdo>`;
-    end = hit.index + formula.length;
+  for (const hit of s.matchAll(mathRun)) {
+    const raw = hit[0];
+    const body = raw.replace(/^[\s.,]+/, '').replace(/[\s.,]+$/, '');
+    if (!body || !/[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF]/.test(body)) continue;
+    const at = hit.index + raw.indexOf(body);
+    out += md(s.slice(end, at)) + `<bdo dir="ltr" style="unicode-bidi:isolate-override;display:inline-block;max-width:100%;overflow-wrap:anywhere">${escape(body)}</bdo>`;
+    end = at + body.length;
   }
   return out + md(s.slice(end));
 }
