@@ -281,8 +281,10 @@ function isoEquations(s) {
 // Opt-in for written model answers on quiz surfaces: عزل كل جزر الرياضيات/اللاتينية داخل الفقرة
 // العربية كوحدة LTR واحدة، فلا تنفصل الأعمدة والإشارات والدرجات وأسماء الاقترانات عن متغيّراتها.
 // (isoEquations يشترط علاقة «=» وصيغة طرف بسيطة؛ هذه الدالة تعزل أي مقطع رياضي كامل.)
-const mathRun = /[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF\u2070-\u209F\u00B2\u00B3\u00B9\u00B0\u00BD\u00BC\u00BE\u2150-\u215F\u2212+\-×÷*/^=<>≤≥≠≈±≡|()[\]{}√∫∑∞∠\u2032-\u2034\u1D00-\u1DBF,.\s]+/g;
+const mathRun = /[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF\u2070-\u209F\u00B2\u00B3\u00B9\u00B0\u00BD\u00BC\u00BE\u2150-\u215F\u2212+\-×÷*/^=<>≤≥≠≈±≡|()[\]{}√∫∑∞∠\u2032-\u2034\u1D00-\u1DBF\u2190-\u2199\u21CC\u21D0-\u21D4,.\s]+/g;
 const mathEdge = /^[\s.,]+|[\s.,]+$/g;
+// جزيرة رياضية واحدة: قصيرة تبقى غير قابلة للكسر، وطويلة تلتف بلا فيض أفقي
+const islandHtml = body => '<bdo dir="ltr" style="' + (body.length <= 24 ? 'unicode-bidi:isolate-override;white-space:nowrap' : 'unicode-bidi:isolate-override;overflow-wrap:anywhere') + '">' + escHtml(body) + '</bdo>';
 function isoMath(s) {
   if (!s || /<\/?[A-Za-z][^>]*>/.test(s) || /&[a-z#0-9]+;/i.test(s)) return s; // وسوم HTML: لا تغيير
   if (!/(?=\p{Letter})\p{Script=Arabic}/u.test(s)) return isoEn(s); // نص غير عربي: يكفيه عزل اللاتيني
@@ -291,11 +293,25 @@ function isoMath(s) {
     const raw = m[0], body = raw.replace(mathEdge, '');
     if (!body || !/[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF]/.test(body)) continue;
     const start = m.index + raw.indexOf(body);
-    const wrap = body.length <= 24 ? 'unicode-bidi:isolate-override;white-space:nowrap' : 'unicode-bidi:isolate-override;overflow-wrap:anywhere';
-    out += isoEn(s.slice(prev, start)) + '<bdo dir="ltr" style="' + wrap + '">' + escHtml(body) + '</bdo>';
+    out += isoEn(s.slice(prev, start)) + islandHtml(body);
     prev = start + body.length;
   }
   return out + isoEn(s.slice(prev));
+}
+
+// نفس العزل لمسار الخيارات النصي: كل شيء يُهرَّب
+function isoMathPlain(s) {
+  if (!s || /<\/?[A-Za-z][^>]*>/.test(s) || /&[a-z#0-9]+;/i.test(s)) return escHtml(s);
+  if (!/(?=\p{Letter})\p{Script=Arabic}/u.test(s)) return isoEnPlain(s);
+  let out = '', prev = 0;
+  for (const m of s.matchAll(mathRun)) {
+    const raw = m[0], body = raw.replace(mathEdge, '');
+    if (!body || !/[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF]/.test(body)) continue;
+    const start = m.index + raw.indexOf(body);
+    out += isoEnPlain(s.slice(prev, start)) + islandHtml(body);
+    prev = start + body.length;
+  }
+  return out + isoEnPlain(s.slice(prev));
 }
 
 // عزل المقاطع اللاتينية خارج علامات ` كي لا يُعاد ترتيبها بجوار النص العربي (إصلاح الاتجاه ثنائي الجهة)
@@ -314,15 +330,15 @@ function isoEn(s) {
 // نفس مقاطع md وتنسيقها (شيفرة `، معادلات ``، عزل اتجاه للاتيني) لكن كل جزء نصي يُهرَّب دائمًا،
 // فلا يتحوّل نص خيار إلى وسوم؛ والوسوم التعليمية في أسئلة تعليم HTML (مثل <script>) تظهر حرفيًا.
 // نصوص الأسئلة والشروح ومحتوى الدروس المنسّق وروابطها المقصودة تبقى على md كما هي.
-export function mdPlain(text, { isolateEquations = false } = {}) {
+export function mdPlain(text, { isolateEquations = false, isolateMath = false } = {}) {
   const segs = String(text).split('``');
-  if (segs.length % 2 === 0) return mdPlainInline(String(text), isolateEquations); // علامات غير متزنة: نص عادي مُهرَّب
+  if (segs.length % 2 === 0) return mdPlainInline(String(text), isolateEquations, isolateMath); // علامات غير متزنة: نص عادي مُهرَّب
   return segs.map((seg, i) => i % 2 === 1
     ? (seg ? '<bdo dir="ltr" style="direction:ltr;unicode-bidi:bidi-override;font-family:monospace;background:var(--surface-2);padding:1px 7px;border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + escHtml(seg) + '</bdo>' : '')
-    : mdPlainInline(seg, isolateEquations)).join('');
+    : mdPlainInline(seg, isolateEquations, isolateMath)).join('');
 }
 
-function mdPlainInline(text, isolateEquations) {
+function mdPlainInline(text, isolateEquations, isolateMath) {
   const parts = String(text).split('\u0060');
   if (parts.length % 2 === 0) return escHtml(text); // أقواس غير متزنة: نص عادي مُهرَّب
   const toks = [];
@@ -335,7 +351,7 @@ function mdPlainInline(text, isolateEquations) {
   }
   return toks.map(t => t.code
     ? (t.s ? '<code dir="ltr" class="tag-dir" style="font-family:monospace;background:var(--surface-2);padding:1px 7px 1px ' + (/^\u222b/.test(t.s) ? '12px' : '7px') + ';border-radius:6px;display:inline-block;white-space:normal;overflow-wrap:break-word;word-break:break-word;text-align:left;max-width:100%;vertical-align:bottom;line-height:1.9">' + escHtml(t.s) + '</code>' : '')
-    : (isolateEquations ? isoEquationsPlain(t.s) : isoEnPlain(t.s))).join('');
+    : (isolateMath ? isoMathPlain(t.s) : isolateEquations ? isoEquationsPlain(t.s) : isoEnPlain(t.s))).join('');
 }
 
 const enRunPlain = /[A-Za-z][A-Za-z0-9_]*(?:[ .\-\/&:+#'()]{1,3}[A-Za-z0-9][A-Za-z0-9_]*)*\)?/g;

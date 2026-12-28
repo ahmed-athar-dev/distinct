@@ -27,7 +27,7 @@ const qz = await getQuizzes();
 const cur = await getCurriculum();
 const app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const choiceText = value => mdPlain(value, { isolateEquations: true });
+const choiceText = value => mdPlain(value, { isolateMath: true });
 // مواد اللغات الأجنبية بمعرّفاتها الثابتة: إجاباتها نصوص لاتينية طويلة تحتاج عزلًا اتجاهيًا في ملخص التصحيح.
 // لا تشمل مواد العلوم والرياضيات بالإنجليزية أو الفرنسية (eg-subj-*-en/-fr) ولا الهندسة ولا العمارة،
 // فإجابات تلك عربية أو معادلات وشيفرة تبقى على العرض الأصلي. أي مادة لغات جديدة تُضاف هنا بمراجعة المحتوى.
@@ -112,7 +112,7 @@ if (!quizId) {
             <span class="chip">${quiz.title.replace(/^اختبار:\s*/, '')}</span> ${diffChip(q.difficulty)}${!isCurrentEditionQuiz(quiz) ? `<span class="chip warn">${previousTawjihiLabel}</span>` : ''}
             <a class="btn sm ghost" href="quiz.html?quiz=${quiz.id}">أعد الاختبار</a>
           </div>
-          <p dir="auto" style="margin:0 0 8px"><strong>${md(q.body)}</strong></p>
+          <p dir="auto" style="margin:0 0 8px"><strong>${md(q.body, { isolateMath: true })}</strong></p>
           <p dir="${reviewDir(q.type === 'written' ? q.modelAnswer : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer])))}" style="margin:0 0 6px" class="small"><span class="chip ok">الإجابة الصحيحة</span> ${q.type === 'written' ? md(q.modelAnswer, { isolateMath: true }) : (q.type === 'tf' ? (q.answer ? 'صح' : 'خطأ') : choiceText(q.choices[q.answer]))}</p>
           <p dir="${reviewDir(q.explain)}" class="muted small" style="margin:0">${md(q.explain, { isolateMath: true })}</p>
         </div>`).join('')}</div>` : '') +
@@ -205,7 +205,7 @@ function runQuiz(quiz0, resume) {
       </div>
       <div class="progress" style="margin-bottom:20px"><span style="width:${(i / quiz.questions.length) * 100}%"></span></div>
       <div class="card">
-        <p dir="auto" style="font-size:17px;font-weight:700;margin-bottom:18px">${md(q.body)}</p>
+        <p dir="auto" style="font-size:17px;font-weight:700;margin-bottom:18px">${md(q.body, { isolateMath: true })}</p>
         <button class="rep-btn" type="button" data-report="${esc(String(q.body).slice(0, 300))}" data-ref="سؤال ${esc(q.id || '')} في ${esc(quiz.id)}" style="margin:-10px 0 10px">⚑ أبلغ عن خطأ في هذا السؤال</button>
         ${q.type === 'written' ? `
         <div class="field"><textarea id="wa" rows="4" placeholder="اكتب إجابتك هنا بأسلوبك، ثم اعرض الإجابة النموذجية وقارن"></textarea></div>
@@ -350,7 +350,7 @@ function runQuiz(quiz0, resume) {
         <h3 style="font-size:17px;margin-bottom:6px">تقرير الامتحان</h3>
         <p class="muted small" style="margin:0 0 10px">${esc(quiz.exam.title)} · المصدر: ${esc(quiz.exam.source)}${allowed ? ` · الوقت المستخدم ${fmtDur(durationSec)} من ${fmtDur(allowed)}` : ''}</p>
         ${Object.entries(byType).map(([ty, t]) => `<div class="between" style="padding:8px 0;border-top:1px solid var(--border)"><span>${typeName[ty] || ty}</span><strong>${t.score} / ${t.total}</strong></div>`).join('')}
-        ${wrong.length ? `<h4 style="margin:14px 0 6px">الأسئلة التي أخطأت فيها (${wrong.length})</h4>` + wrong.map(({ q, k }) => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div dir="auto" style="font-weight:700">${k + 1}. ${md(q.body)}</div><div dir="auto" class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${(q.type === 'mcq' ? mdPlain : md)(String(ansText(q) ?? ''))}</div>${q.explain ? `<div dir="auto" class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}</div>`).join('') : '<p style="margin:10px 0 0">لا أخطاء. أحسنت.</p>'}
+        ${wrong.length ? `<h4 style="margin:14px 0 6px">الأسئلة التي أخطأت فيها (${wrong.length})</h4>` + wrong.map(({ q, k }) => `<div style="padding:10px 0;border-top:1px solid var(--border)"><div dir="auto" style="font-weight:700">${k + 1}. ${md(q.body, { isolateMath: true })}</div><div dir="auto" class="small" style="margin-top:4px"><span class="chip ok">الصحيح</span> ${(q.type === 'mcq' ? mdPlain : md)(String(ansText(q) ?? ''))}</div>${q.explain ? `<div dir="auto" class="muted small" style="margin-top:4px">${md(q.explain)}</div>` : ''}</div>`).join('') : '<p style="margin:10px 0 0">لا أخطاء. أحسنت.</p>'}
       </div>`;
     }
     const lessonLink = quiz.lessonId ? (findLesson(cur, quiz.lessonId)?.lesson.id || (isPreviousTawjihiLesson(quiz.lessonId) || isEgLegacyLesson(quiz.lessonId) ? quiz.lessonId : null)) : null;
