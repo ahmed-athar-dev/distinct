@@ -281,9 +281,28 @@ function isoEquations(s) {
 // Opt-in for written model answers on quiz surfaces: عزل كل جزر الرياضيات/اللاتينية داخل الفقرة
 // العربية كوحدة LTR واحدة، فلا تنفصل الأعمدة والإشارات والدرجات وأسماء الاقترانات عن متغيّراتها.
 // (isoEquations يشترط علاقة «=» وصيغة طرف بسيطة؛ هذه الدالة تعزل أي مقطع رياضي كامل.)
-const mathRun = /[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF\u2070-\u209F\u00B2\u00B3\u00B9\u00B0\u00BD\u00BC\u00BE\u2150-\u215F\u2212+\-×÷*/^=<>≤≥≠≈±≡|()[\]{}√∫∑∞∠\u2032-\u2034\u1D00-\u1DBF\u2010-\u2015\u2190-\u2199\u21CC\u21D0-\u21D4,.\s]+/g;
-const mathEdge = /^[\s.,]+|[\s.,]+$/g;
+const mathRun = /[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF\u2070-\u209F\u00B2\u00B3\u00B9\u00B0\u00BD\u00BC\u00BE\u2150-\u215F\u2212+\-×÷*/^=<>≤≥≠≈±≡|()[\]{}√∫∑∞∠\u2032-\u2034\u1D00-\u1DBF\u2010-\u2015\u2190-\u2199\u060C\u061B\u21CC\u21D0-\u21D4,.\s]+/g;
+const mathEdge = /^[\s.,\u060C\u061B]+|[\s.,\u060C\u061B]+$/g;
 // جزيرة رياضية واحدة: قصيرة تبقى غير قابلة للكسر، وطويلة تلتف بلا فيض أفقي
+// فاصلة عربية داخل قوس لا تقطع الجزيرة؛ وخارجه تبقى فاصلًا بين جزيرتين
+const arListSplit = body => {
+  const parts = []; let depth = 0, cur = '';
+  for (const ch of body) {
+    if (ch === '(' || ch === '[' || ch === '{') depth++;
+    else if (ch === ')' || ch === ']' || ch === '}') depth = depth > 0 ? depth - 1 : 0;
+    if ((ch === '\u060C' || ch === '\u061B') && depth === 0) { parts.push(cur, ch); cur = ''; continue; }
+    cur += ch;
+  }
+  parts.push(cur);
+  return parts;
+};
+const islandPart = part => {
+  const lead = (part.match(/^[\s.,\u060C\u061B]+/) || [''])[0];
+  const trail = (part.match(/[\s.,\u060C\u061B]+$/) || [''])[0];
+  const core = part.slice(lead.length, part.length - trail.length);
+  // لا جزيرة بلا حرف أو رقم: قوس أو فاصلة وحدها تبقى نصًا عاديًا كما كانت
+  return core && /[A-Za-z0-9٠-٩۰-۹Ͱ-Ͽ]/.test(core) ? lead + islandHtml(core) + trail : part;
+};
 const islandHtml = body => '<bdo dir="ltr" style="' + (body.length <= 30 ? 'unicode-bidi:isolate-override;white-space:nowrap' : 'unicode-bidi:isolate-override;overflow-wrap:anywhere') + '">' + escHtml(body) + '</bdo>';
 function isoMath(s) {
   if (!s || /<\/?[A-Za-z][^>]*>/.test(s) || /&[a-z#0-9]+;/i.test(s)) return s; // وسوم HTML: لا تغيير
@@ -293,7 +312,8 @@ function isoMath(s) {
     const raw = m[0], body = raw.replace(mathEdge, '');
     if (!body || !/[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF]/.test(body)) continue;
     const start = m.index + raw.indexOf(body);
-    out += isoEn(s.slice(prev, start)) + islandHtml(body);
+    out += isoEn(s.slice(prev, start));
+    for (const part of arListSplit(body)) out += (part === '\u060C' || part === '\u061B') ? part : islandPart(part);
     prev = start + body.length;
   }
   return out + isoEn(s.slice(prev));
@@ -308,7 +328,8 @@ function isoMathPlain(s) {
     const raw = m[0], body = raw.replace(mathEdge, '');
     if (!body || !/[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF]/.test(body)) continue;
     const start = m.index + raw.indexOf(body);
-    out += isoEnPlain(s.slice(prev, start)) + islandHtml(body);
+    out += isoEnPlain(s.slice(prev, start));
+    for (const part of arListSplit(body)) out += (part === '\u060C' || part === '\u061B') ? escHtml(part) : islandPart(part);
     prev = start + body.length;
   }
   return out + isoEnPlain(s.slice(prev));
