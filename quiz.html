@@ -271,7 +271,7 @@ function runQuiz(quiz0, resume) {
         : recapLatin ? `<p style="margin:0 0 2px"><strong>الإجابة الصحيحة:</strong></p><p dir="auto" style="margin:0 0 6px"><strong>${choiceText(choices[correctIdx])}</strong></p>`
         : `<p style="margin:0 0 6px"><strong>${'الإجابة الصحيحة: <span dir="auto">' + choiceText(choices[correctIdx]) + '</span>.'}</strong></p>`;
       document.getElementById('explain').innerHTML =
-        `<div class="explain">${recapHtml}<p dir="auto" style="margin:0">${md(q.explain)}</p></div>`;
+        `<div class="explain">${recapHtml}<p dir="auto" style="margin:0">${md(q.explain, { isolateMath: true })}</p></div>`;
       document.getElementById('next').disabled = false;
       refreshIcons();
     }));

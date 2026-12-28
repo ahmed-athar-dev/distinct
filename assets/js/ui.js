@@ -281,7 +281,7 @@ function isoEquations(s) {
 // Opt-in for written model answers on quiz surfaces: عزل كل جزر الرياضيات/اللاتينية داخل الفقرة
 // العربية كوحدة LTR واحدة، فلا تنفصل الأعمدة والإشارات والدرجات وأسماء الاقترانات عن متغيّراتها.
 // (isoEquations يشترط علاقة «=» وصيغة طرف بسيطة؛ هذه الدالة تعزل أي مقطع رياضي كامل.)
-const mathRun = /[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF\u2070-\u209F\u00B2\u00B3\u00B9\u00B0\u00BD\u00BC\u00BE\u2150-\u215F\u2212+\-×÷*/^=<>≤≥≠≈±≡|()[\]{}√∫∑∞∠\u2032-\u2034,.\s]+/g;
+const mathRun = /[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF\u2070-\u209F\u00B2\u00B3\u00B9\u00B0\u00BD\u00BC\u00BE\u2150-\u215F\u2212+\-×÷*/^=<>≤≥≠≈±≡|()[\]{}√∫∑∞∠\u2032-\u2034\u1D00-\u1DBF,.\s]+/g;
 const mathEdge = /^[\s.,]+|[\s.,]+$/g;
 function isoMath(s) {
   if (!s || /<\/?[A-Za-z][^>]*>/.test(s) || /&[a-z#0-9]+;/i.test(s)) return s; // وسوم HTML: لا تغيير
@@ -291,7 +291,8 @@ function isoMath(s) {
     const raw = m[0], body = raw.replace(mathEdge, '');
     if (!body || !/[A-Za-z0-9\u0660-\u0669\u06F0-\u06F9\u0370-\u03FF]/.test(body)) continue;
     const start = m.index + raw.indexOf(body);
-    out += isoEn(s.slice(prev, start)) + '<bdo dir="ltr" style="unicode-bidi:isolate-override">' + escHtml(body) + '</bdo>';
+    const wrap = body.length <= 24 ? 'unicode-bidi:isolate-override;white-space:nowrap' : 'unicode-bidi:isolate-override;overflow-wrap:anywhere';
+    out += isoEn(s.slice(prev, start)) + '<bdo dir="ltr" style="' + wrap + '">' + escHtml(body) + '</bdo>';
     prev = start + body.length;
   }
   return out + isoEn(s.slice(prev));
