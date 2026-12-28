@@ -25,7 +25,7 @@ export function mountLessonQuiz(el, { subjectId, lessonId, quizId }) {
     let done = 0, right = 0;
     el.innerHTML = `<div class="card lq" style="margin-bottom:24px"><div class="between" style="margin-bottom:6px"><h3><i data-lucide="clipboard-check"></i> اختبر نفسك الآن</h3><span class="chip small" id="lq-prog">0 من ${qs.length}</span></div>
       <p class="muted small" style="margin:0 0 4px">أجب عن أسئلة هذا الدرس وسيظهر التصحيح فورًا. نتيجتك تبقى على جهازك.</p>
-      ${qs.map((q, i) => `<div class="qb" data-i="${i}"><div style="font-weight:700">${i + 1}. ${md(String(q.body))}</div>${q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>' : (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}"><span dir="auto"><span style="unicode-bidi:isolate">${mdPlain(String(c), { isolateEquations: true })}</span></span></button>`).join('')}<div class="fb" style="margin-top:8px"></div></div>`).join('')}
+      ${qs.map((q, i) => `<div class="qb" data-i="${i}"><div style="font-weight:700">${i + 1}. ${md(String(q.body), { isolateMath: true })}</div>${q.type === 'tf' ? '<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>' : (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}"><span dir="auto"><span style="unicode-bidi:isolate">${mdPlain(String(c), { isolateMath: true })}</span></span></button>`).join('')}<div class="fb" style="margin-top:8px"></div></div>`).join('')}
       <div id="lq-end" style="margin-top:10px"></div></div>`;
     const box = el.querySelector('.lq');
     box.onclick = e => {
@@ -33,7 +33,7 @@ export function mountLessonQuiz(el, { subjectId, lessonId, quizId }) {
       const qb = ch.closest('.qb'); if (qb.dataset.done) return; qb.dataset.done = '1';
       const q = qs[+qb.dataset.i], ok = isRight(q, ch.dataset.k);
       qb.querySelectorAll('.ch').forEach(b => { const r = isRight(q, b.dataset.k); if (r) b.classList.add('ok'); else if (b === ch) b.classList.add('bad'); });
-      qb.querySelector('.fb').innerHTML = `<strong style="color:var(${ok ? '--success' : '--warning'})">${ok ? 'إجابة صحيحة' : 'إجابة غير صحيحة'}</strong>${q.explain ? `<div class="muted small" style="margin-top:4px">${md(String(q.explain))}</div>` : ''}`;
+      qb.querySelector('.fb').innerHTML = `<strong style="color:var(${ok ? '--success' : '--warning'})">${ok ? 'إجابة صحيحة' : 'إجابة غير صحيحة'}</strong>${q.explain ? `<div class="muted small" style="margin-top:4px">${md(String(q.explain), { isolateMath: true })}</div>` : ''}`;
       try { store.recordAttempt(quiz.id, q.id, ok, ch.dataset.k); } catch {}
       done++; if (ok) right++;
       box.querySelector('#lq-prog').textContent = `${done} من ${qs.length}`;

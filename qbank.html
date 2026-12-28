@@ -84,10 +84,10 @@ function shell() {
 function card(q, i) {
   const head = `<div class="row muted small" style="gap:6px;flex-wrap:wrap;margin-bottom:8px"><span class="chip">${TYPES[q.type] || q.type}</span><span class="chip">${DIFFS[q.difficulty || 2] || ''}</span>${q.topicName ? `<span>${esc(q.topicName)}</span>` : ''}${q.lessonTitle ? `<span>· ${esc(q.lessonTitle)}</span>` : ''}${q.unreviewed ? '<span class="chip warn" style="padding:1px 8px;font-size:11px">درسه لم يُراجع علميًا بعد</span>' : ''}</div>`;
   let body = '';
-  if (q.type === 'mcq') body = (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${mdPlain(String(c))}</button>`).join('');
+  if (q.type === 'mcq') body = (q.choices || []).map((c, k) => `<button class="ch" data-k="${k}">${mdPlain(String(c), { isolateMath: true })}</button>`).join('');
   else if (q.type === 'tf') body = `<button class="ch" data-k="true">صح</button><button class="ch" data-k="false">خطأ</button>`;
   else body = `<textarea class="wr" rows="3" placeholder="اكتب إجابتك هنا (لا تُحفظ)" style="width:100%;margin-top:8px"></textarea><button class="btn sm ghost show" style="margin-top:8px">اعرض الإجابة النموذجية</button>`;
-  return `<div class="card qc" data-i="${i}" style="margin-bottom:12px">${head}<div style="font-weight:700">${md(String(q.body))}</div>${body}<div class="fb" style="margin-top:10px"></div><button class="rep-btn" type="button" data-report="${esc(String(q.body).slice(0, 300))}" data-ref="سؤال ${esc(q.id || '')} في ${esc(q.quizId || '')}">⚑ أبلغ عن خطأ في هذا السؤال</button></div>`;
+  return `<div class="card qc" data-i="${i}" style="margin-bottom:12px">${head}<div style="font-weight:700">${md(String(q.body), { isolateMath: true })}</div>${body}<div class="fb" style="margin-top:10px"></div><button class="rep-btn" type="button" data-report="${esc(String(q.body).slice(0, 300))}" data-ref="سؤال ${esc(q.id || '')} في ${esc(q.quizId || '')}">⚑ أبلغ عن خطأ في هذا السؤال</button></div>`;
 }
 
 function list() {
@@ -106,12 +106,12 @@ function list() {
       const chosen = ch.dataset.k;
       const correct = q.type === 'tf' ? String(q.answer) === chosen : Number(chosen) === Number(q.answer);
       cardEl.querySelectorAll('.ch').forEach(b => { const right = q.type === 'tf' ? String(q.answer) === b.dataset.k : Number(b.dataset.k) === Number(q.answer); if (right) b.classList.add('ok'); else if (b === ch) b.classList.add('bad'); });
-      fb.innerHTML = `<strong style="color:var(${correct ? '--success' : '--warning'})">${correct ? 'إجابة صحيحة' : 'إجابة غير صحيحة'}</strong>${q.explain ? `<div class="muted small" style="margin-top:6px">${md(String(q.explain))}</div>` : ''}`;
+      fb.innerHTML = `<strong style="color:var(${correct ? '--success' : '--warning'})">${correct ? 'إجابة صحيحة' : 'إجابة غير صحيحة'}</strong>${q.explain ? `<div class="muted small" style="margin-top:6px">${md(String(q.explain), { isolateMath: true })}</div>` : ''}`;
       try { store.recordAttempt(q.quizId, q.id, correct, chosen); } catch {}
       refreshIcons();
     } else if (e.target.closest('.show')) {
       e.target.closest('.show').remove();
-      fb.innerHTML = `<div class="notice"><div><strong>الإجابة النموذجية</strong><div class="muted small" style="margin-top:6px">${md(String(q.modelAnswer || q.explain || ''))}</div><div class="row" style="gap:8px;margin-top:10px"><button class="btn sm ghost self" data-v="1">أجبت بشكل صحيح</button><button class="btn sm ghost self" data-v="0">أحتاج مراجعة</button></div></div></div>`;
+      fb.innerHTML = `<div class="notice"><div><strong>الإجابة النموذجية</strong><div class="muted small" style="margin-top:6px">${md(String(q.modelAnswer || q.explain || ''), { isolateMath: true })}</div><div class="row" style="gap:8px;margin-top:10px"><button class="btn sm ghost self" data-v="1">أجبت بشكل صحيح</button><button class="btn sm ghost self" data-v="0">أحتاج مراجعة</button></div></div></div>`;
     } else if (e.target.closest('.self')) {
       const v = e.target.closest('.self').dataset.v === '1';
       try { store.recordAttempt(q.quizId, q.id, v, 'self'); } catch {}

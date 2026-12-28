@@ -82,9 +82,9 @@ if (!x) {
     return ex.map((q, i) => {
       const opts = q.type === 'tf' ? ['صح', 'خطأ'] : (q.choices || []);
       const ai = q.type === 'tf' ? (String(q.answer) === 'true' ? 0 : 1) : Number(q.answer);
-      return `<div class="qn"><div class="lv">${i + 1} · ${LEVELS[q._lvl]}</div><div style="font-weight:700;margin:4px 0">${md(String(q.body))}</div>
-        <ol type="أ" style="margin:6px 0;padding-inline-start:22px">${opts.map(c => `<li>${mdPlain(String(c))}</li>`).join('')}</ol>
-        <div class="ans"><strong>الإجابة:</strong> ${mdPlain(String(opts[ai] ?? ''))}${q.explain ? `<div class="small" style="margin-top:4px">${md(String(q.explain))}</div>` : ''}</div></div>`; }).join('');
+      return `<div class="qn"><div class="lv">${i + 1} · ${LEVELS[q._lvl]}</div><div style="font-weight:700;margin:4px 0">${md(String(q.body), { isolateMath: true })}</div>
+        <ol type="أ" style="margin:6px 0;padding-inline-start:22px">${opts.map(c => `<li>${mdPlain(String(c), { isolateMath: true })}</li>`).join('')}</ol>
+        <div class="ans"><strong>الإجابة:</strong> ${mdPlain(String(opts[ai] ?? ''), { isolateMath: true })}${q.explain ? `<div class="small" style="margin-top:4px">${md(String(q.explain), { isolateMath: true })}</div>` : ''}</div></div>`; }).join('');
   };
 
   app.innerHTML = `<div class="between noprint"><a class="muted small" href="subject.html?subject=${esc(sid)}">← المادة</a><button class="btn sm ghost" id="pr">طباعة / حفظ PDF</button></div>
